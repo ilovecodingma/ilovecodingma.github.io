@@ -1,14 +1,14 @@
 {
  "date": "2026-11-29",
- "updated": "2026-11-29 06:50",
+ "updated": "2026-11-29 07:50",
  "sites": 13,
- "npost": 2564,
+ "npost": 2566,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "MLB파크",
-   "np": 18,
-   "nc": 1129,
+   "np": 19,
+   "nc": 1141,
    "topics": [
     {
      "t": "서빙로봇에 부딪힌 아이, 갈비탕에 화상…\"고소 진행 중\"",
@@ -18,10 +18,10 @@
      "issue_np": 8,
      "issue_nc": 236,
      "kw": [
-      "화상",
       "아이",
-      "로봇",
-      "서빙"
+      "서빙",
+      "화상",
+      "로봇"
      ],
      "top_post": {
       "t": "서빙로봇에 부딪힌 아이, 갈비탕에 화상…\"고소 진행 중\"",
@@ -37,9 +37,9 @@
      "issue_np": 5,
      "issue_nc": 188,
      "kw": [
-      "집합",
       "회장",
-      "DL",
+      "집합",
+      "그룹",
       "직원"
      ],
      "top_post": {
@@ -56,8 +56,8 @@
      "issue_np": 4,
      "issue_nc": 166,
      "kw": [
-      "요청",
       "사항",
+      "요청",
       "배달"
      ],
      "top_post": {
@@ -74,10 +74,10 @@
      "issue_np": 5,
      "issue_nc": 149,
      "kw": [
-      "듀오",
       "아이폰",
-      "박살",
-      "방송"
+      "듀오",
+      "방송",
+      "박살"
      ],
      "top_post": {
       "t": "아이폰 듀오 내구도 수준 ㄷㄷ",
@@ -93,10 +93,10 @@
      "issue_np": 2,
      "issue_nc": 92,
      "kw": [
-      "한국",
-      "권한",
       "정면",
-      "반박"
+      "잠수함",
+      "국무부",
+      "허락"
      ],
      "top_post": {
       "t": "한국 핵잠수함 추진에 “허락받고 하라” 딴지 건 중국… 美 국무부 “고유 권한” 정면 반박",
@@ -112,10 +112,10 @@
      "issue_np": 4,
      "issue_nc": 65,
      "kw": [
-      "피해자",
-      "다이소",
       "모자",
-      "속출"
+      "속출",
+      "피해자",
+      "다이소"
      ],
      "top_post": {
       "t": "피해자 속출 한다는 논란의 다이소 모자",
@@ -131,8 +131,8 @@
      "issue_np": 2,
      "issue_nc": 62,
      "kw": [
-      "게이머",
-      "프로"
+      "프로",
+      "게이머"
      ],
      "top_post": {
       "t": "역대 프로토스 게이머 티어",
@@ -148,9 +148,9 @@
      "issue_np": 2,
      "issue_nc": 57,
      "kw": [
-      "휴게소",
       "광주",
-      "편의점"
+      "편의점",
+      "휴게소"
      ],
      "top_post": {
       "t": "광주휴게소 편의점 근황",
@@ -162,16 +162,16 @@
   },
   {
    "name": "클리앙",
-   "np": 19,
-   "nc": 486,
+   "np": 16,
+   "nc": 434,
    "topics": [
     {
      "t": "김민석 대표 사퇴각 떴네요",
      "nsite": 2,
-     "np_here": 3,
-     "nc_here": 113,
-     "issue_np": 4,
-     "issue_nc": 113,
+     "np_here": 2,
+     "nc_here": 103,
+     "issue_np": 3,
+     "issue_nc": 103,
      "kw": [
       "김민석",
       "사퇴",
@@ -184,29 +184,12 @@
      }
     },
     {
-     "t": "최민희 중징계로 완전 지지층 갈라놓네요",
-     "nsite": 2,
-     "np_here": 3,
-     "nc_here": 83,
-     "issue_np": 4,
-     "issue_nc": 83,
-     "kw": [
-      "최민희",
-      "중징계"
-     ],
-     "top_post": {
-      "t": "최민희 중징계로 완전 지지층 갈라놓네요",
-      "u": "https://www.clien.net/service/board/park/19299495?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 60
-     }
-    },
-    {
-     "t": "사퇴집회 뒤에서 앞까지 걸어보기",
+     "t": "김민석 사퇴집회 MBC보도. 많은인원",
      "nsite": 3,
-     "np_here": 4,
-     "nc_here": 78,
-     "issue_np": 6,
-     "issue_nc": 97,
+     "np_here": 5,
+     "nc_here": 89,
+     "issue_np": 7,
+     "issue_nc": 108,
      "kw": [
       "집회",
       "사퇴",
@@ -216,6 +199,23 @@
       "t": "김민석 사퇴 여의도 집회사진",
       "u": "https://www.clien.net/service/board/park/19299704?od=T33&po=0&category=0&groupCd=clien_all",
       "nc": 37
+     }
+    },
+    {
+     "t": "최민희 중징계로 완전 지지층 갈라놓네요",
+     "nsite": 2,
+     "np_here": 2,
+     "nc_here": 80,
+     "issue_np": 3,
+     "issue_nc": 80,
+     "kw": [
+      "최민희",
+      "중징계"
+     ],
+     "top_post": {
+      "t": "최민희 중징계로 완전 지지층 갈라놓네요",
+      "u": "https://www.clien.net/service/board/park/19299495?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 60
      }
     },
     {
@@ -236,35 +236,17 @@
      }
     },
     {
-     "t": "최민희는 국회의원 제명감이지요",
-     "nsite": 2,
-     "np_here": 2,
-     "nc_here": 52,
-     "issue_np": 3,
-     "issue_nc": 65,
-     "kw": [
-      "최민희",
-      "의원",
-      "제명"
-     ],
-     "top_post": {
-      "t": "최민희는 국회의원 제명감이지요",
-      "u": "https://www.clien.net/service/board/park/19299400?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 29
-     }
-    },
-    {
      "t": "최민희가 2년 당원권이 정지 됐군요... 그럼 이제 김민석 징계는요?",
      "nsite": 3,
      "np_here": 2,
-     "nc_here": 43,
+     "nc_here": 44,
      "issue_np": 5,
-     "issue_nc": 49,
+     "issue_nc": 50,
      "kw": [
-      "당원",
       "정지",
+      "당원",
       "최민희",
-      "김민석"
+      "징계"
      ],
      "top_post": {
       "t": "최민희가 2년 당원권이 정지 됐군요... 그럼 이제 김민석 징계는요?",
@@ -280,8 +262,8 @@
      "issue_np": 3,
      "issue_nc": 61,
      "kw": [
-      "받침",
       "한글",
+      "받침",
       "아이디어"
      ],
      "top_post": {
@@ -298,14 +280,31 @@
      "issue_np": 4,
      "issue_nc": 44,
      "kw": [
+      "리만",
       "가설",
-      "증명",
-      "리만"
+      "증명"
      ],
      "top_post": {
       "t": "리만 가설 증명에 대해 : 단순함은 세계의 성질일까, 우리 뇌의 한계일까",
       "u": "https://www.clien.net/service/board/park/19299576?od=T33&po=0&category=0&groupCd=clien_all",
       "nc": 14
+     }
+    },
+    {
+     "t": "11월 28일 여의도 집회에 등장한 깃발",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 16,
+     "issue_np": 5,
+     "issue_nc": 84,
+     "kw": [
+      "집회",
+      "여의도"
+     ],
+     "top_post": {
+      "t": "11월 28일 여의도 집회에 등장한 깃발",
+      "u": "https://www.clien.net/service/board/park/19299822?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 16
      }
     }
    ]
@@ -313,15 +312,15 @@
   {
    "name": "개드립",
    "np": 16,
-   "nc": 461,
+   "nc": 423,
    "topics": [
     {
      "t": "한국에서 일본인이 밥먹은거 보고 분노하는 한국인들",
      "nsite": 3,
      "np_here": 3,
-     "nc_here": 84,
-     "issue_np": 9,
-     "issue_nc": 91,
+     "nc_here": 85,
+     "issue_np": 8,
+     "issue_nc": 92,
      "kw": [
       "일본인",
       "한국",
@@ -342,8 +341,8 @@
      "issue_np": 3,
      "issue_nc": 47,
      "kw": [
-      "포지션",
       "아이돌",
+      "포지션",
       "강소라",
       "데뷔"
      ],
@@ -354,56 +353,38 @@
      }
     },
     {
-     "t": "각 외국 경제 유튜버들 저마다 \"우리가 옛날에는 한국보다 잘살았다!!\"",
+     "t": "부모 선동으로 억울하게 '국물녀'라 불렸던 사건",
      "nsite": 2,
      "np_here": 1,
      "nc_here": 45,
      "issue_np": 2,
-     "issue_nc": 85,
+     "issue_nc": 45,
      "kw": [
-      "한국",
-      "유튜버",
-      "경제"
+      "국물녀",
+      "사건"
      ],
      "top_post": {
-      "t": "베트남 경제 유튜버가 본 한국",
-      "u": "https://www.dogdrip.net/dogdrip/737114980?sort_index=popular&page=1",
+      "t": "부모 선동으로 억울하게 '국물녀'라 불렸던 사건",
+      "u": "https://www.dogdrip.net/dogdrip/737078314?sort_index=popular&page=1",
       "nc": 45
-     }
-    },
-    {
-     "t": "시험관 아기 이렇게 생기는 줄 알았음",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 44,
-     "issue_np": 2,
-     "issue_nc": 44,
-     "kw": [
-      "시험관",
-      "아기"
-     ],
-     "top_post": {
-      "t": "시험관 아기 이렇게 생기는 줄 알았음",
-      "u": "https://www.dogdrip.net/dogdrip/736964360?sort_index=popular&page=1",
-      "nc": 44
      }
     },
     {
      "t": "교통사고난 뒤 병원에서 귀인을 만남.",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 41,
+     "nc_here": 42,
      "issue_np": 3,
-     "issue_nc": 43,
+     "issue_nc": 44,
      "kw": [
       "교통사고",
-      "귀인",
-      "병원"
+      "병원",
+      "귀인"
      ],
      "top_post": {
       "t": "교통사고난 뒤 병원에서 귀인을 만남.",
       "u": "https://www.dogdrip.net/dogdrip/737080779?sort_index=popular&page=1",
-      "nc": 41
+      "nc": 42
      }
     },
     {
@@ -414,8 +395,8 @@
      "issue_np": 3,
      "issue_nc": 61,
      "kw": [
-      "받침",
       "한글",
+      "받침",
       "아이디어"
      ],
      "top_post": {
@@ -432,10 +413,10 @@
      "issue_np": 8,
      "issue_nc": 236,
      "kw": [
-      "화상",
       "아이",
-      "로봇",
-      "서빙"
+      "서빙",
+      "화상",
+      "로봇"
      ],
      "top_post": {
       "t": "서빙로봇에 부딪힌 아이, 갈비탕에 화상…\"고소 진행 중\"",
@@ -451,13 +432,32 @@
      "issue_np": 5,
      "issue_nc": 32,
      "kw": [
-      "이재용",
-      "머스크"
+      "머스크",
+      "이재용"
      ],
      "top_post": {
       "t": "머스크 : 이재용..이야기가 안 끝난다",
       "u": "https://www.dogdrip.net/dogdrip/737068551?sort_index=popular&page=1",
       "nc": 32
+     }
+    },
+    {
+     "t": "중국에서 사람 행동을 99.8% 따라하는 로봇 출시",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 31,
+     "issue_np": 2,
+     "issue_nc": 73,
+     "kw": [
+      "로봇",
+      "행동",
+      "중국",
+      "출시"
+     ],
+     "top_post": {
+      "t": "중국에서 사람 행동을 99.8% 따라하는 로봇 출시",
+      "u": "https://www.dogdrip.net/dogdrip/736975097?sort_index=popular&page=1",
+      "nc": 31
      }
     }
    ]
@@ -465,7 +465,7 @@
   {
    "name": "82쿡",
    "np": 6,
-   "nc": 107,
+   "nc": 95,
    "topics": [
     {
      "t": "11월 28일 여의도 집회에 등장한 깃발",
@@ -473,7 +473,7 @@
      "np_here": 3,
      "nc_here": 68,
      "issue_np": 5,
-     "issue_nc": 83,
+     "issue_nc": 84,
      "kw": [
       "집회",
       "여의도"
@@ -485,12 +485,12 @@
      }
     },
     {
-     "t": "사퇴집회 뒤에서 앞까지 걸어보기",
+     "t": "김민석 사퇴집회 MBC보도. 많은인원",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 19,
-     "issue_np": 6,
-     "issue_nc": 97,
+     "issue_np": 7,
+     "issue_nc": 108,
      "kw": [
       "집회",
       "사퇴",
@@ -503,30 +503,12 @@
      }
     },
     {
-     "t": "최민희는 국회의원 제명감이지요",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 13,
-     "issue_np": 3,
-     "issue_nc": 65,
-     "kw": [
-      "최민희",
-      "의원",
-      "제명"
-     ],
-     "top_post": {
-      "t": "최민희는 제명시켰어야죠",
-      "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4263630&page=1",
-      "nc": 13
-     }
-    },
-    {
      "t": "한국에서 일본인이 밥먹은거 보고 분노하는 한국인들",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 7,
-     "issue_np": 9,
-     "issue_nc": 91,
+     "issue_np": 8,
+     "issue_nc": 92,
      "kw": [
       "일본인",
       "한국",
@@ -537,6 +519,23 @@
       "t": "외국인들이 보는 한국인 / 중국인 / 일본인",
       "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4263751&page=1",
       "nc": 7
+     }
+    },
+    {
+     "t": "요즘 유치원 민원 레전드",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 1,
+     "issue_np": 3,
+     "issue_nc": 2,
+     "kw": [
+      "민원",
+      "유치원"
+     ],
+     "top_post": {
+      "t": "유치원 민원 수준 ㅋㅋㅋ",
+      "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4263780&page=1",
+      "nc": 1
      }
     }
    ]
@@ -549,14 +548,14 @@
     {
      "t": "남자들은 발전이 없음 인스타에도 예쁜여자는 진짜 널렸는데 잘생남은 진짜 적고 그나마 얼굴 ...",
      "nsite": 3,
-     "np_here": 1,
-     "nc_here": 20,
-     "issue_np": 3,
-     "issue_nc": 47,
+     "np_here": 2,
+     "nc_here": 22,
+     "issue_np": 6,
+     "issue_nc": 77,
      "kw": [
       "여자",
-      "얼굴",
-      "남자"
+      "남자",
+      "얼굴"
      ],
      "top_post": {
       "t": "남자들은 발전이 없음 인스타에도 예쁜여자는 진짜 널렸는데 잘생남은 진짜 적고 그나마 얼굴 ...",
@@ -566,16 +565,16 @@
     },
     {
      "t": "결혼 준비하면 남자도 이렇게 빡세게 다욧트하고 하나요?아 전 여자인데 남친도 저도 좀 통통한 ...",
-     "nsite": 4,
-     "np_here": 2,
-     "nc_here": 8,
-     "issue_np": 5,
-     "issue_nc": 24,
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 6,
+     "issue_np": 3,
+     "issue_nc": 6,
      "kw": [
       "여자",
       "남자",
-      "남친",
-      "결혼"
+      "결혼",
+      "남친"
      ],
      "top_post": {
       "t": "결혼 준비하면 남자도 이렇게 빡세게 다욧트하고 하나요?아 전 여자인데 남친도 저도 좀 통통한 ...",
@@ -591,7 +590,7 @@
    "nc": 15,
    "topics": [
     {
-     "t": "충격적이라는 소방관 삼촌 현재 상황",
+     "t": "소방관 삼촌 아찔한 근황ㄷㄷㄷ",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 15,
@@ -612,7 +611,7 @@
   {
    "name": "보배드림",
    "np": 9,
-   "nc": 13,
+   "nc": 14,
    "topics": [
     {
      "t": "최민희가 2년 당원권이 정지 됐군요... 그럼 이제 김민석 징계는요?",
@@ -620,12 +619,12 @@
      "np_here": 2,
      "nc_here": 6,
      "issue_np": 5,
-     "issue_nc": 49,
+     "issue_nc": 50,
      "kw": [
-      "당원",
       "정지",
+      "당원",
       "최민희",
-      "김민석"
+      "징계"
      ],
      "top_post": {
       "t": "최민희 당원권 정지 2년은 아주 당연한 조치",
@@ -641,8 +640,8 @@
      "issue_np": 4,
      "issue_nc": 166,
      "kw": [
-      "요청",
       "사항",
+      "요청",
       "배달"
      ],
      "top_post": {
@@ -657,11 +656,11 @@
      "np_here": 1,
      "nc_here": 2,
      "issue_np": 3,
-     "issue_nc": 43,
+     "issue_nc": 44,
      "kw": [
       "교통사고",
-      "귀인",
-      "병원"
+      "병원",
+      "귀인"
      ],
      "top_post": {
       "t": "교통사고난 뒤 병원에서 귀인을 만남",
@@ -677,14 +676,31 @@
      "issue_np": 5,
      "issue_nc": 149,
      "kw": [
-      "듀오",
       "아이폰",
-      "박살",
-      "방송"
+      "듀오",
+      "방송",
+      "박살"
      ],
      "top_post": {
       "t": "생방송 중 사망하는 아이폰 듀오",
       "u": "https://www.bobaedream.co.kr/view?code=best&No=1050734&vdate=",
+      "nc": 1
+     }
+    },
+    {
+     "t": "요즘 유치원 민원 레전드",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 1,
+     "issue_np": 3,
+     "issue_nc": 2,
+     "kw": [
+      "민원",
+      "유치원"
+     ],
+     "top_post": {
+      "t": "요즘 유치원 민원 레전드",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1050813&vdate=",
       "nc": 1
      }
     },
@@ -706,24 +722,6 @@
      }
     },
     {
-     "t": "사퇴집회 뒤에서 앞까지 걸어보기",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 6,
-     "issue_nc": 97,
-     "kw": [
-      "집회",
-      "사퇴",
-      "김민석"
-     ],
-     "top_post": {
-      "t": "누가 보면 김민석 사퇴 집회에 10만명은 온줄 ㅋㅋㅋㅋ",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1050736&vdate=",
-      "nc": 0
-     }
-    },
-    {
      "t": "한글의 받침이라는 건 너무 미친 아이디어인 듯...",
      "nsite": 3,
      "np_here": 1,
@@ -731,8 +729,8 @@
      "issue_np": 3,
      "issue_nc": 61,
      "kw": [
-      "받침",
       "한글",
+      "받침",
       "아이디어"
      ],
      "top_post": {
@@ -749,9 +747,9 @@
      "issue_np": 2,
      "issue_nc": 57,
      "kw": [
-      "휴게소",
       "광주",
-      "편의점"
+      "편의점",
+      "휴게소"
      ],
      "top_post": {
       "t": "광주 휴게소 편의점",
@@ -763,7 +761,7 @@
   },
   {
    "name": "디시인사이드",
-   "np": 6,
+   "np": 7,
    "nc": 0,
    "topics": [
     {
@@ -774,10 +772,10 @@
      "issue_np": 8,
      "issue_nc": 236,
      "kw": [
-      "화상",
       "아이",
-      "로봇",
-      "서빙"
+      "서빙",
+      "화상",
+      "로봇"
      ],
      "top_post": {
       "t": "서빙 로봇과 부딪힌 아이..2도 화상 입어 논란.",
@@ -793,9 +791,9 @@
      "issue_np": 5,
      "issue_nc": 188,
      "kw": [
-      "집합",
       "회장",
-      "DL",
+      "집합",
+      "그룹",
       "직원"
      ],
      "top_post": {
@@ -805,35 +803,16 @@
      }
     },
     {
-     "t": "결혼 준비하면 남자도 이렇게 빡세게 다욧트하고 하나요?아 전 여자인데 남친도 저도 좀 통통한 ...",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 24,
-     "kw": [
-      "여자",
-      "남자",
-      "남친",
-      "결혼"
-     ],
-     "top_post": {
-      "t": "결혼 하려면 남자가 집을 해가야 한다는 두 나라 여자들을 비교해보자",
-      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482088&_dcbest=1&page=1",
-      "nc": 0
-     }
-    },
-    {
      "t": "일본 성인배우 한국 원정 성매매",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 7,
+     "issue_np": 6,
      "issue_nc": 0,
      "kw": [
       "일본",
-      "성매매",
       "배우",
+      "성매매",
       "한국"
      ],
      "top_post": {
@@ -848,12 +827,12 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 5,
-     "issue_nc": 49,
+     "issue_nc": 50,
      "kw": [
-      "당원",
       "정지",
+      "당원",
       "최민희",
-      "김민석"
+      "징계"
      ],
      "top_post": {
       "t": "[속보] 최민희 당원권정지 2년",
@@ -869,12 +848,48 @@
      "issue_np": 5,
      "issue_nc": 32,
      "kw": [
-      "이재용",
-      "머스크"
+      "머스크",
+      "이재용"
      ],
      "top_post": {
       "t": "싱글벙글 최근 일론 머스크를 당황하게한 이재용 회장 일화",
       "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482058&_dcbest=1&page=1",
+      "nc": 0
+     }
+    },
+    {
+     "t": "결혼 준비하면 남자도 이렇게 빡세게 다욧트하고 하나요?아 전 여자인데 남친도 저도 좀 통통한 ...",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 6,
+     "kw": [
+      "여자",
+      "남자",
+      "결혼",
+      "남친"
+     ],
+     "top_post": {
+      "t": "결혼 하려면 남자가 집을 해가야 한다는 두 나라 여자들을 비교해보자",
+      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482088&_dcbest=1&page=1",
+      "nc": 0
+     }
+    },
+    {
+     "t": "요즘 유치원 민원 레전드",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 2,
+     "kw": [
+      "민원",
+      "유치원"
+     ],
+     "top_post": {
+      "t": "요즘 유치원 민원 레전드",
+      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482201&_dcbest=1&page=1",
       "nc": 0
      }
     }
@@ -882,7 +897,7 @@
   },
   {
    "name": "더쿠",
-   "np": 4,
+   "np": 5,
    "nc": 0,
    "topics": [
     {
@@ -893,10 +908,10 @@
      "issue_np": 8,
      "issue_nc": 236,
      "kw": [
-      "화상",
       "아이",
-      "로봇",
-      "서빙"
+      "서빙",
+      "화상",
+      "로봇"
      ],
      "top_post": {
       "t": "서빙로봇에 부딪힌 아이, 갈비탕에 화상…\"고소 진행 중\" [영상]",
@@ -912,8 +927,8 @@
      "issue_np": 3,
      "issue_nc": 47,
      "kw": [
-      "포지션",
       "아이돌",
+      "포지션",
       "강소라",
       "데뷔"
      ],
@@ -931,8 +946,8 @@
      "issue_np": 6,
      "issue_nc": 1,
      "kw": [
-      "네이버",
       "페이",
+      "네이버",
       "랜덤",
       "보험"
      ],
@@ -941,12 +956,29 @@
       "u": "https://theqoo.net/hot/4420093046",
       "nc": 0
      }
+    },
+    {
+     "t": "부모 선동으로 억울하게 '국물녀'라 불렸던 사건",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 2,
+     "issue_nc": 45,
+     "kw": [
+      "국물녀",
+      "사건"
+     ],
+     "top_post": {
+      "t": "애가 부딪혀 화상 입어놓고 여자가 억울하게 국물녀라 불렸던 사건",
+      "u": "https://theqoo.net/hot/4420619985",
+      "nc": 0
+     }
     }
    ]
   },
   {
    "name": "루리웹",
-   "np": 25,
+   "np": 24,
    "nc": 0,
    "topics": [
     {
@@ -957,9 +989,9 @@
      "issue_np": 5,
      "issue_nc": 188,
      "kw": [
-      "집합",
       "회장",
-      "DL",
+      "집합",
+      "그룹",
       "직원"
      ],
      "top_post": {
@@ -976,8 +1008,8 @@
      "issue_np": 4,
      "issue_nc": 166,
      "kw": [
-      "요청",
       "사항",
+      "요청",
       "배달"
      ],
      "top_post": {
@@ -987,40 +1019,21 @@
      }
     },
     {
-     "t": "결혼 준비하면 남자도 이렇게 빡세게 다욧트하고 하나요?아 전 여자인데 남친도 저도 좀 통통한 ...",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 24,
-     "kw": [
-      "여자",
-      "남자",
-      "남친",
-      "결혼"
-     ],
-     "top_post": {
-      "t": "남친이 세상 경험 없어서 고민인 여자",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77545648?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
      "t": "일본 성인배우 한국 원정 성매매",
      "nsite": 4,
      "np_here": 3,
      "nc_here": 0,
-     "issue_np": 7,
+     "issue_np": 6,
      "issue_nc": 0,
      "kw": [
       "일본",
-      "성매매",
       "배우",
+      "성매매",
       "한국"
      ],
      "top_post": {
-      "t": "일본 AV배우 20명. 한국에서 성매매 '시간당 1,000만원'",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77542163?m=all&t=now",
+      "t": "일본 성인물 배우, 한국으로 원정 성매매....",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77542943?m=all&t=now",
       "nc": 0
      }
     },
@@ -1029,8 +1042,8 @@
      "nsite": 3,
      "np_here": 2,
      "nc_here": 0,
-     "issue_np": 9,
-     "issue_nc": 91,
+     "issue_np": 8,
+     "issue_nc": 92,
      "kw": [
       "일본인",
       "한국",
@@ -1044,6 +1057,24 @@
      }
     },
     {
+     "t": "남자들은 발전이 없음 인스타에도 예쁜여자는 진짜 널렸는데 잘생남은 진짜 적고 그나마 얼굴 ...",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 6,
+     "issue_nc": 77,
+     "kw": [
+      "여자",
+      "남자",
+      "얼굴"
+     ],
+     "top_post": {
+      "t": "남자 얼굴 안본다는 여자들의 속마음",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77551292?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
      "t": "피해자 속출 한다는 논란의 다이소 모자",
      "nsite": 3,
      "np_here": 2,
@@ -1051,32 +1082,14 @@
      "issue_np": 4,
      "issue_nc": 65,
      "kw": [
-      "피해자",
-      "다이소",
       "모자",
-      "속출"
+      "속출",
+      "피해자",
+      "다이소"
      ],
      "top_post": {
       "t": "피해자가 속출 한다는 다이소 강아지 모자",
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77552515?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "남자들은 발전이 없음 인스타에도 예쁜여자는 진짜 널렸는데 잘생남은 진짜 적고 그나마 얼굴 ...",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 47,
-     "kw": [
-      "여자",
-      "얼굴",
-      "남자"
-     ],
-     "top_post": {
-      "t": "남자 얼굴 안본다는 여자들의 속마음",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77551292?m=all&t=now",
       "nc": 0
      }
     },
@@ -1088,14 +1101,32 @@
      "issue_np": 3,
      "issue_nc": 47,
      "kw": [
-      "포지션",
       "아이돌",
+      "포지션",
       "강소라",
       "데뷔"
      ],
      "top_post": {
       "t": "강소라 작가가 생각하는 아이돌 그룹 본인 포지션",
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77546496?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "리만 가설 증명에 대해 : 단순함은 세계의 성질일까, 우리 뇌의 한계일까",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 44,
+     "kw": [
+      "리만",
+      "가설",
+      "증명"
+     ],
+     "top_post": {
+      "t": "유게이도 이해할수 있는 리만가설 증명 해설",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77551592?m=all&t=now",
       "nc": 0
      }
     }
@@ -1114,8 +1145,8 @@
      "issue_np": 4,
      "issue_nc": 166,
      "kw": [
-      "요청",
       "사항",
+      "요청",
       "배달"
      ],
      "top_post": {
@@ -1129,12 +1160,12 @@
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 7,
+     "issue_np": 6,
      "issue_nc": 0,
      "kw": [
       "일본",
-      "성매매",
       "배우",
+      "성매매",
       "한국"
      ],
      "top_post": {
@@ -1151,10 +1182,10 @@
      "issue_np": 5,
      "issue_nc": 149,
      "kw": [
-      "듀오",
       "아이폰",
-      "박살",
-      "방송"
+      "듀오",
+      "방송",
+      "박살"
      ],
      "top_post": {
       "t": "방송 중 아이폰 듀오 박살 ㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷㄷ",
@@ -1168,7 +1199,7 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 5,
-     "issue_nc": 83,
+     "issue_nc": 84,
      "kw": [
       "집회",
       "여의도"
@@ -1184,8 +1215,8 @@
      "nsite": 2,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 113,
+     "issue_np": 3,
+     "issue_nc": 103,
      "kw": [
       "김민석",
       "사퇴",
@@ -1202,8 +1233,8 @@
      "nsite": 2,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 83,
+     "issue_np": 3,
+     "issue_nc": 80,
      "kw": [
       "최민희",
       "중징계"
