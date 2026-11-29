@@ -1,14 +1,14 @@
 {
  "date": "2026-11-30",
- "updated": "2026-11-30 02:50",
+ "updated": "2026-11-30 03:50",
  "sites": 12,
- "npost": 2407,
+ "npost": 2417,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "MLB파크",
-   "np": 14,
-   "nc": 864,
+   "np": 12,
+   "nc": 702,
    "topics": [
     {
      "t": "인천 중학생 학폭 영상",
@@ -18,8 +18,8 @@
      "issue_np": 2,
      "issue_nc": 146,
      "kw": [
-      "중학",
-      "인천"
+      "인천",
+      "중학"
      ],
      "top_post": {
       "t": "인천 중학생 학폭 영상",
@@ -36,32 +36,13 @@
      "issue_nc": 121,
      "kw": [
       "고기",
-      "교도소",
-      "밥상"
+      "밥상",
+      "교도소"
      ],
      "top_post": {
       "t": "“고기 없어”… 고기 사라진 일본 교도소 밥상",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611290120356580&m=view",
       "nc": 120
-     }
-    },
-    {
-     "t": "[단독] 강남서 이별 통보한 40대 남친 흉기로 찌른 20대女 체포",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 116,
-     "issue_np": 2,
-     "issue_nc": 116,
-     "kw": [
-      "이별",
-      "남친",
-      "통보",
-      "흉기"
-     ],
-     "top_post": {
-      "t": "[단독] 강남서 이별 통보한 40대 남친 흉기로 찌른 20대女 체포",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611290120358830&m=view",
-      "nc": 116
      }
     },
     {
@@ -72,14 +53,31 @@
      "issue_np": 2,
      "issue_nc": 104,
      "kw": [
+      "수석",
       "연소",
-      "합격자",
-      "수석"
+      "합격자"
      ],
      "top_post": {
       "t": "부정의혹을 받고있는 행시 수석 최연소 합격자",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611280120350880&m=view",
       "nc": 104
+     }
+    },
+    {
+     "t": "문무같은 쓰레기 같은 드라마는 왜 만드나요",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 69,
+     "issue_np": 2,
+     "issue_nc": 69,
+     "kw": [
+      "문무",
+      "드라마"
+     ],
+     "top_post": {
+      "t": "문무같은 쓰레기 같은 드라마는 왜 만드나요",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120365724&m=view",
+      "nc": 69
      }
     },
     {
@@ -101,64 +99,66 @@
      }
     },
     {
-     "t": "(약후) 오늘자 산타 카리나 고화질",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 64,
-     "issue_np": 2,
-     "issue_nc": 86,
-     "kw": [
-      "산타",
-      "카리"
-     ],
-     "top_post": {
-      "t": "(약후) 오늘자 산타 카리나 고화질",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611280120349854&m=view",
-      "nc": 64
-     }
-    },
-    {
-     "t": "한국남자들 참 불쌍해요",
-     "nsite": 2,
-     "np_here": 2,
-     "nc_here": 63,
-     "issue_np": 3,
-     "issue_nc": 63,
-     "kw": [
-      "남자",
-      "한국"
-     ],
-     "top_post": {
-      "t": "한국남자들 참 불쌍해요",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611290120353169&m=view",
-      "nc": 35
-     }
-    },
-    {
      "t": "40대 중후반 남자가 20대 회사 여직원",
-     "nsite": 4,
+     "nsite": 3,
      "np_here": 1,
      "nc_here": 54,
-     "issue_np": 4,
-     "issue_nc": 61,
+     "issue_np": 3,
+     "issue_nc": 55,
      "kw": [
-      "여직원",
       "남자",
-      "생리대",
-      "직원"
+      "여직원",
+      "생리대"
      ],
      "top_post": {
       "t": "40대 중후반 남자가 20대 회사 여직원",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611290120356112&m=view",
       "nc": 54
      }
+    },
+    {
+     "t": "베트남 경제 유튜버가 본 한국",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 40,
+     "issue_np": 5,
+     "issue_nc": 58,
+     "kw": [
+      "한국",
+      "유튜버",
+      "경제",
+      "베트남"
+     ],
+     "top_post": {
+      "t": "각 외국 경제 유튜버들 저마다 \"우리가 옛날에는 한국보다 잘살았다!!\"",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611280120350997&m=view",
+      "nc": 40
+     }
+    },
+    {
+     "t": "인기가요 점수표",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 39,
+     "issue_np": 7,
+     "issue_nc": 57,
+     "kw": [
+      "가요",
+      "인기",
+      "참사"
+     ],
+     "top_post": {
+      "t": "오늘 SBS 인기가요 1위 머무르",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611290120358989&m=view",
+      "nc": 39
+     }
     }
    ]
   },
   {
    "name": "개드립",
-   "np": 19,
-   "nc": 327,
+   "np": 18,
+   "nc": 349,
    "topics": [
     {
      "t": "한국에서 일본인이 밥먹은거 보고 분노하는 한국인들",
@@ -198,6 +198,23 @@
      }
     },
     {
+     "t": "바이브 코더들의 근황",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 49,
+     "issue_np": 2,
+     "issue_nc": 49,
+     "kw": [
+      "바이브",
+      "코더"
+     ],
+     "top_post": {
+      "t": "바이브 코더들의 근황",
+      "u": "https://www.dogdrip.net/dogdrip/737075728?sort_index=popular&page=1",
+      "nc": 49
+     }
+    },
+    {
      "t": "교통사고난 뒤 병원에서 귀인을 만남.",
      "nsite": 2,
      "np_here": 1,
@@ -205,9 +222,9 @@
      "issue_np": 2,
      "issue_nc": 50,
      "kw": [
+      "병원",
       "귀인",
-      "교통사고",
-      "병원"
+      "교통사고"
      ],
      "top_post": {
       "t": "교통사고난 뒤 병원에서 귀인을 만남.",
@@ -233,24 +250,7 @@
      }
     },
     {
-     "t": "(약후) 오늘자 산타 카리나 고화질",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 22,
-     "issue_np": 2,
-     "issue_nc": 86,
-     "kw": [
-      "산타",
-      "카리"
-     ],
-     "top_post": {
-      "t": "ㅇㅎ) 산타 카리나 새로운 각도",
-      "u": "https://www.dogdrip.net/dogdrip/737098678?sort_index=popular&page=1",
-      "nc": 22
-     }
-    },
-    {
-     "t": "오늘 SBS 인기가요 1위 머무르",
+     "t": "인기가요 점수표",
      "nsite": 5,
      "np_here": 1,
      "nc_here": 18,
@@ -308,8 +308,8 @@
   },
   {
    "name": "클리앙",
-   "np": 9,
-   "nc": 284,
+   "np": 11,
+   "nc": 317,
    "topics": [
     {
      "t": "김민석 퇴진집회의 기괴함",
@@ -319,8 +319,8 @@
      "issue_np": 10,
      "issue_nc": 232,
      "kw": [
-      "집회",
       "김민석",
+      "집회",
       "퇴진",
       "이재명"
      ],
@@ -345,6 +345,25 @@
       "t": "김민석 대표 사퇴각 떴네요",
       "u": "https://www.clien.net/service/board/park/19299695?od=T33&po=0&category=0&groupCd=clien_all",
       "nc": 73
+     }
+    },
+    {
+     "t": "집값이 크게 하락하고 있네요",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 33,
+     "issue_np": 4,
+     "issue_nc": 43,
+     "kw": [
+      "하락",
+      "집값",
+      "전환",
+      "서울"
+     ],
+     "top_post": {
+      "t": "집값이 크게 하락하고 있네요",
+      "u": "https://www.clien.net/service/board/park/19299986?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 23
      }
     },
     {
@@ -379,8 +398,8 @@
      "issue_np": 2,
      "issue_nc": 57,
      "kw": [
-      "출산",
-      "남편"
+      "남편",
+      "출산"
      ],
      "top_post": {
       "t": "출산 두달 앞두고 남편이랑 처음으로 냉전..",
@@ -410,7 +429,7 @@
   {
    "name": "아카라이브",
    "np": 2,
-   "nc": 20,
+   "nc": 21,
    "topics": [
     {
      "t": "싱글벙글 중국인이 vpn까지 써가며 트위터에 쓴글....",
@@ -434,58 +453,17 @@
      "t": "눈좀낮추면 어지간해선 가더라 결혼한 여자들봐라 몬생겨도 다감 눈이 높아서 글치 남자들이 혼...",
      "nsite": 5,
      "np_here": 1,
-     "nc_here": 9,
+     "nc_here": 10,
      "issue_np": 7,
-     "issue_nc": 21,
+     "issue_nc": 22,
      "kw": [
-      "남자",
-      "여자"
+      "여자",
+      "남자"
      ],
      "top_post": {
       "t": "의외로 남자가 여자 신음소리 흉내 잘 냄",
       "u": "https://arca.live/b/live/190618021?p=1",
-      "nc": 9
-     }
-    }
-   ]
-  },
-  {
-   "name": "네이트판",
-   "np": 3,
-   "nc": 12,
-   "topics": [
-    {
-     "t": "눈좀낮추면 어지간해선 가더라 결혼한 여자들봐라 몬생겨도 다감 눈이 높아서 글치 남자들이 혼...",
-     "nsite": 5,
-     "np_here": 2,
-     "nc_here": 12,
-     "issue_np": 7,
-     "issue_nc": 21,
-     "kw": [
-      "남자",
-      "여자"
-     ],
-     "top_post": {
-      "t": "눈좀낮추면 어지간해선 가더라 결혼한 여자들봐라 몬생겨도 다감 눈이 높아서 글치 남자들이 혼...",
-      "u": "https://pann.nate.com/talk/375742546",
-      "nc": 8
-     }
-    },
-    {
-     "t": "자식이 50살 넘도록 결혼 안하면, 부모님이 답답해 하실까요 ?",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 3,
-     "kw": [
-      "부모",
-      "자식"
-     ],
-     "top_post": {
-      "t": "아.. 애기가 죽은 건가봐....자식 잃은 부모 마음 누가 알까 심지어 너무 어린 애기인...",
-      "u": "https://pann.nate.com/talk/375741350",
-      "nc": 0
+      "nc": 10
      }
     }
    ]
@@ -493,7 +471,7 @@
   {
    "name": "보배드림",
    "np": 8,
-   "nc": 11,
+   "nc": 12,
    "topics": [
     {
      "t": "응급실 하나 만들겠다고 200억 박아버린 의사",
@@ -521,8 +499,8 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "부모",
-      "자식"
+      "자식",
+      "부모"
      ],
      "top_post": {
       "t": "부모는 자식이 ㅈ살해서 죽으면 어떤 느낌이에요?",
@@ -556,9 +534,9 @@
      "issue_np": 2,
      "issue_nc": 50,
      "kw": [
+      "병원",
       "귀인",
-      "교통사고",
-      "병원"
+      "교통사고"
      ],
      "top_post": {
       "t": "교통사고난 뒤 병원에서 귀인을 만남",
@@ -568,20 +546,37 @@
     },
     {
      "t": "40대 중후반 남자가 20대 회사 여직원",
-     "nsite": 4,
+     "nsite": 3,
      "np_here": 1,
      "nc_here": 1,
-     "issue_np": 4,
-     "issue_nc": 61,
+     "issue_np": 3,
+     "issue_nc": 55,
      "kw": [
-      "여직원",
       "남자",
-      "생리대",
-      "직원"
+      "여직원",
+      "생리대"
      ],
      "top_post": {
       "t": "20대 여직원에게 생리대 있냐고 물어보는 50대 남자 직원",
       "u": "https://www.bobaedream.co.kr/view?code=best&No=1050907&vdate=",
+      "nc": 1
+     }
+    },
+    {
+     "t": "요즘 서구권에서 문제 되고 있다는 주거 문화(?)",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 1,
+     "issue_np": 3,
+     "issue_nc": 8,
+     "kw": [
+      "서구",
+      "주거",
+      "문화"
+     ],
+     "top_post": {
+      "t": "요즘 서구권에서 문제 되고 있다는 주거 문화",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1050980&vdate=",
       "nc": 1
      }
     },
@@ -610,34 +605,57 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 8,
+     "issue_nc": 9,
      "kw": [
+      "필리핀인",
       "워홀",
       "러시아",
-      "참사",
-      "필리핀인"
+      "참사"
      ],
      "top_post": {
       "t": "러시아로 워홀간 필리핀인 30명 대참사 ㄷㄷ",
       "u": "https://www.bobaedream.co.kr/view?code=best&No=1050977&vdate=",
       "nc": 0
      }
+    }
+   ]
+  },
+  {
+   "name": "네이트판",
+   "np": 3,
+   "nc": 12,
+   "topics": [
+    {
+     "t": "눈좀낮추면 어지간해선 가더라 결혼한 여자들봐라 몬생겨도 다감 눈이 높아서 글치 남자들이 혼...",
+     "nsite": 5,
+     "np_here": 2,
+     "nc_here": 12,
+     "issue_np": 7,
+     "issue_nc": 22,
+     "kw": [
+      "여자",
+      "남자"
+     ],
+     "top_post": {
+      "t": "눈좀낮추면 어지간해선 가더라 결혼한 여자들봐라 몬생겨도 다감 눈이 높아서 글치 남자들이 혼...",
+      "u": "https://pann.nate.com/talk/375742546",
+      "nc": 8
+     }
     },
     {
-     "t": "요즘 서구권에서 문제 되고 있다는 주거 문화(?)",
+     "t": "자식이 50살 넘도록 결혼 안하면, 부모님이 답답해 하실까요 ?",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 7,
+     "issue_nc": 3,
      "kw": [
-      "문화",
-      "주거",
-      "서구"
+      "자식",
+      "부모"
      ],
      "top_post": {
-      "t": "요즘 서구권에서 문제 되고 있다는 주거 문화",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1050980&vdate=",
+      "t": "아.. 애기가 죽은 건가봐....자식 잃은 부모 마음 누가 알까 심지어 너무 어린 애기인...",
+      "u": "https://pann.nate.com/talk/375741350",
       "nc": 0
      }
     }
@@ -649,7 +667,7 @@
    "nc": 0,
    "topics": [
     {
-     "t": "오늘 SBS 인기가요 1위 머무르",
+     "t": "인기가요 점수표",
      "nsite": 5,
      "np_here": 2,
      "nc_here": 0,
@@ -691,10 +709,10 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 7,
-     "issue_nc": 21,
+     "issue_nc": 22,
      "kw": [
-      "남자",
-      "여자"
+      "여자",
+      "남자"
      ],
      "top_post": {
       "t": "자기 말대로 안 따라오고 말 많은 여자가 짜증나는 남자",
@@ -708,10 +726,10 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 5,
-     "issue_nc": 20,
+     "issue_nc": 22,
      "kw": [
-      "여자",
-      "친구"
+      "친구",
+      "여자"
      ],
      "top_post": {
       "t": "일본여자친구에게 고시원에 산다고 밝힌 남자",
@@ -780,9 +798,9 @@
      "issue_np": 2,
      "issue_nc": 104,
      "kw": [
+      "수석",
       "연소",
-      "합격자",
-      "수석"
+      "합격자"
      ],
      "top_post": {
       "t": "최연소 행시 수석합격자 \"AI커닝, 반드시 들통날 것\"",
@@ -793,12 +811,164 @@
    ]
   },
   {
-   "name": "더쿠",
-   "np": 6,
+   "name": "루리웹",
+   "np": 27,
    "nc": 0,
    "topics": [
     {
-     "t": "오늘 SBS 인기가요 1위 머무르",
+     "t": "인기가요 점수표",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 7,
+     "issue_nc": 57,
+     "kw": [
+      "가요",
+      "인기",
+      "참사"
+     ],
+     "top_post": {
+      "t": "결국 인기가요 뉴스 탔네 ㅋㅋㅋㅋ",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77560123?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "1회당 150만원~1000만원 원정성매매 일본 av배우들 검거JPG",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 6,
+     "issue_nc": 34,
+     "kw": [
+      "성매매",
+      "배우",
+      "원정",
+      "AV"
+     ],
+     "top_post": {
+      "t": "일본 여성들 원정 성매매 증가 한이유",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77559357?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "눈좀낮추면 어지간해선 가더라 결혼한 여자들봐라 몬생겨도 다감 눈이 높아서 글치 남자들이 혼...",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 7,
+     "issue_nc": 22,
+     "kw": [
+      "여자",
+      "남자"
+     ],
+     "top_post": {
+      "t": "남자인 줄 알았어? 여자였습니다~~~",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77562325?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "베트남 경제 유튜버가 본 한국",
+     "nsite": 4,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 5,
+     "issue_nc": 58,
+     "kw": [
+      "한국",
+      "유튜버",
+      "경제",
+      "베트남"
+     ],
+     "top_post": {
+      "t": "베트남 경제 유튜버가 본 한국",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77553367?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "여자친구가 예쁘고 날씬한 게 이리 좋은 거군요.",
+     "nsite": 4,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 5,
+     "issue_nc": 22,
+     "kw": [
+      "친구",
+      "여자"
+     ],
+     "top_post": {
+      "t": "엄마가 나보고 여자친구 없냐고 자꾸 물어봄",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77553257?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "“고기 없어”… 고기 사라진 일본 교도소 밥상",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 121,
+     "kw": [
+      "고기",
+      "밥상",
+      "교도소"
+     ],
+     "top_post": {
+      "t": "고기 없어 세끼 5천원...고물가 교소도 밥상..",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77557447?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "한국에서 일본인이 밥먹은거 보고 분노하는 한국인들",
+     "nsite": 3,
+     "np_here": 3,
+     "nc_here": 0,
+     "issue_np": 7,
+     "issue_nc": 71,
+     "kw": [
+      "일본인",
+      "한국",
+      "한국인",
+      "분노"
+     ],
+     "top_post": {
+      "t": "한국에서 일본인이 밥먹은거 보고 분노하는 한국인들",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77554877?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "한 10년후에는 일본 애니산업도 한국이 다 따라잡겠죠?",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 67,
+     "kw": [
+      "일본",
+      "한국",
+      "애니"
+     ],
+     "top_post": {
+      "t": "일본 애니 속 커플 키차이",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77554995?m=all&t=now",
+      "nc": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "더쿠",
+   "np": 8,
+   "nc": 0,
+   "topics": [
+    {
+     "t": "인기가요 점수표",
      "nsite": 5,
      "np_here": 1,
      "nc_here": 0,
@@ -854,6 +1024,25 @@
      }
     },
     {
+     "t": "집값이 크게 하락하고 있네요",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 43,
+     "kw": [
+      "하락",
+      "집값",
+      "전환",
+      "서울"
+     ],
+     "top_post": {
+      "t": "서울 집값 전망, 하락 전환",
+      "u": "https://theqoo.net/hot/4421415604",
+      "nc": 0
+     }
+    },
+    {
      "t": "캐나다 안락사 근황..",
      "nsite": 3,
      "np_here": 1,
@@ -905,157 +1094,21 @@
       "u": "https://theqoo.net/hot/4421866798",
       "nc": 0
      }
-    }
-   ]
-  },
-  {
-   "name": "루리웹",
-   "np": 28,
-   "nc": 0,
-   "topics": [
+    },
     {
-     "t": "오늘 SBS 인기가요 1위 머무르",
-     "nsite": 5,
+     "t": "문무같은 쓰레기 같은 드라마는 왜 만드나요",
+     "nsite": 2,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 57,
+     "issue_np": 2,
+     "issue_nc": 69,
      "kw": [
-      "가요",
-      "인기",
-      "참사"
+      "문무",
+      "드라마"
      ],
      "top_post": {
-      "t": "오늘 사상초유의 대참사가 나버린 인기가요",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77557395?m=humor",
-      "nc": 0
-     }
-    },
-    {
-     "t": "1회당 150만원~1000만원 원정성매매 일본 av배우들 검거JPG",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 6,
-     "issue_nc": 34,
-     "kw": [
-      "성매매",
-      "배우",
-      "원정",
-      "AV"
-     ],
-     "top_post": {
-      "t": "일본 여성들 원정 성매매 증가 한이유",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77559357?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "눈좀낮추면 어지간해선 가더라 결혼한 여자들봐라 몬생겨도 다감 눈이 높아서 글치 남자들이 혼...",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 21,
-     "kw": [
-      "남자",
-      "여자"
-     ],
-     "top_post": {
-      "t": "남자인 줄 알았어? 여자였습니다~~~",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77562325?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "40대 중후반 남자가 20대 회사 여직원",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 61,
-     "kw": [
-      "여직원",
-      "남자",
-      "생리대",
-      "직원"
-     ],
-     "top_post": {
-      "t": "20대 여직원에게 생리대 있냐고 물어보는 50대 남자",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77557299?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "베트남 경제 유튜버가 본 한국",
-     "nsite": 4,
-     "np_here": 2,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 58,
-     "kw": [
-      "한국",
-      "유튜버",
-      "경제",
-      "베트남"
-     ],
-     "top_post": {
-      "t": "베트남 경제 유튜버가 본 한국",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77553367?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "여자친구가 예쁘고 날씬한 게 이리 좋은 거군요.",
-     "nsite": 4,
-     "np_here": 2,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 20,
-     "kw": [
-      "여자",
-      "친구"
-     ],
-     "top_post": {
-      "t": "엄마가 나보고 여자친구 없냐고 자꾸 물어봄",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77553257?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "“고기 없어”… 고기 사라진 일본 교도소 밥상",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 121,
-     "kw": [
-      "고기",
-      "교도소",
-      "밥상"
-     ],
-     "top_post": {
-      "t": "고기 없어 세끼 5천원...고물가 교소도 밥상..",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77557447?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "한국에서 일본인이 밥먹은거 보고 분노하는 한국인들",
-     "nsite": 3,
-     "np_here": 3,
-     "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 71,
-     "kw": [
-      "일본인",
-      "한국",
-      "한국인",
-      "분노"
-     ],
-     "top_post": {
-      "t": "한국에서 일본인이 밥먹은거 보고 분노하는 한국인들",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77554877?m=all&t=now",
+      "t": "드라마 <문무>에서 나온 덬질 만능용 짤",
+      "u": "https://theqoo.net/hot/4421582886",
       "nc": 0
      }
     }
@@ -1091,10 +1144,10 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 7,
-     "issue_nc": 21,
+     "issue_nc": 22,
      "kw": [
-      "남자",
-      "여자"
+      "여자",
+      "남자"
      ],
      "top_post": {
       "t": "여자 남자 관점이 다르다는 여자 연예인들",
@@ -1127,8 +1180,8 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "부모",
-      "자식"
+      "자식",
+      "부모"
      ],
      "top_post": {
       "t": "자식이 50살 넘도록 결혼 안하면, 부모님이 답답해 하실까요 ?",
@@ -1144,8 +1197,8 @@
      "issue_np": 2,
      "issue_nc": 146,
      "kw": [
-      "중학",
-      "인천"
+      "인천",
+      "중학"
      ],
      "top_post": {
       "t": "인천 중학생 단체폭행. JPG",
