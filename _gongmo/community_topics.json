@@ -1,26 +1,26 @@
 {
  "date": "2026-11-29",
- "updated": "2026-11-29 16:50",
+ "updated": "2026-11-29 17:50",
  "sites": 13,
- "npost": 2481,
+ "npost": 2464,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "MLB파크",
-   "np": 26,
-   "nc": 1259,
+   "np": 25,
+   "nc": 1180,
    "topics": [
     {
      "t": "서빙로봇에 부딪힌 아이, 갈비탕에 화상…\"고소 진행 중\"",
-     "nsite": 5,
+     "nsite": 4,
      "np_here": 2,
      "nc_here": 197,
-     "issue_np": 7,
+     "issue_np": 6,
      "issue_nc": 236,
      "kw": [
-      "아이",
-      "서빙",
       "화상",
+      "서빙",
+      "아이",
       "로봇"
      ],
      "top_post": {
@@ -30,29 +30,11 @@
      }
     },
     {
-     "t": "최근 논란이 심한 배달 요청 사항 ㄷㄷ",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 163,
-     "issue_np": 2,
-     "issue_nc": 166,
-     "kw": [
-      "배달",
-      "사항",
-      "요청"
-     ],
-     "top_post": {
-      "t": "최근 논란이 심한 배달 요청 사항 ㄷㄷ",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611280120345525&m=view",
-      "nc": 163
-     }
-    },
-    {
      "t": "아이폰 듀오 내구도 수준 ㄷㄷ",
      "nsite": 4,
      "np_here": 2,
      "nc_here": 148,
-     "issue_np": 8,
+     "issue_np": 7,
      "issue_nc": 149,
      "kw": [
       "듀오",
@@ -71,18 +53,35 @@
      "nsite": 4,
      "np_here": 3,
      "nc_here": 99,
-     "issue_np": 7,
+     "issue_np": 6,
      "issue_nc": 99,
      "kw": [
       "배우",
-      "AV",
       "원정",
-      "성매매"
+      "성매매",
+      "AV"
      ],
      "top_post": {
       "t": "텔레그램으로 성매매 홍보한 av배우",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611280120346131&m=view",
       "nc": 65
+     }
+    },
+    {
+     "t": "“고기 없어”… 고기 사라진 일본 교도소 밥상",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 78,
+     "issue_np": 2,
+     "issue_nc": 78,
+     "kw": [
+      "고기",
+      "밥상"
+     ],
+     "top_post": {
+      "t": "“고기 없어”… 고기 사라진 일본 교도소 밥상",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611290120356580&m=view",
+      "nc": 78
      }
     },
     {
@@ -93,8 +92,8 @@
      "issue_np": 2,
      "issue_nc": 72,
      "kw": [
-      "투자",
-      "장기"
+      "장기",
+      "투자"
      ],
      "top_post": {
       "t": "장기 투자가 엄청 어려운 이유 ㄷㄷㄷ",
@@ -127,10 +126,10 @@
      "issue_np": 4,
      "issue_nc": 65,
      "kw": [
-      "피해자",
-      "다이소",
       "모자",
-      "속출"
+      "다이소",
+      "속출",
+      "피해자"
      ],
      "top_post": {
       "t": "피해자 속출 한다는 논란의 다이소 모자",
@@ -146,8 +145,8 @@
      "issue_np": 3,
      "issue_nc": 63,
      "kw": [
-      "남자",
-      "한국"
+      "한국",
+      "남자"
      ],
      "top_post": {
       "t": "한국남자들 참 불쌍해요",
@@ -160,20 +159,20 @@
   {
    "name": "개드립",
    "np": 15,
-   "nc": 404,
+   "nc": 369,
    "topics": [
     {
      "t": "한국에서 일본인이 밥먹은거 보고 분노하는 한국인들",
-     "nsite": 3,
+     "nsite": 2,
      "np_here": 3,
      "nc_here": 99,
-     "issue_np": 10,
-     "issue_nc": 106,
+     "issue_np": 9,
+     "issue_nc": 99,
      "kw": [
       "일본인",
       "한국",
-      "한국인",
-      "한국어"
+      "한국어",
+      "분노"
      ],
      "top_post": {
       "t": "한국에서 일본인이 밥먹은거 보고 분노하는 한국인들",
@@ -207,29 +206,12 @@
      "issue_nc": 50,
      "kw": [
       "교통사고",
-      "귀인",
-      "병원"
+      "병원",
+      "귀인"
      ],
      "top_post": {
       "t": "교통사고난 뒤 병원에서 귀인을 만남.",
       "u": "https://www.dogdrip.net/dogdrip/737080779?sort_index=popular&page=1",
-      "nc": 48
-     }
-    },
-    {
-     "t": "최근 초대박난 한국 인디게임",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 48,
-     "issue_np": 2,
-     "issue_nc": 48,
-     "kw": [
-      "인디",
-      "게임"
-     ],
-     "top_post": {
-      "t": "최근 초대박난 한국 인디게임",
-      "u": "https://www.dogdrip.net/dogdrip/737105885?sort_index=popular&page=1",
       "nc": 48
      }
     },
@@ -241,8 +223,8 @@
      "issue_np": 3,
      "issue_nc": 61,
      "kw": [
-      "한글",
       "받침",
+      "한글",
       "아이디어"
      ],
      "top_post": {
@@ -253,15 +235,15 @@
     },
     {
      "t": "서빙로봇에 부딪힌 아이, 갈비탕에 화상…\"고소 진행 중\"",
-     "nsite": 5,
+     "nsite": 4,
      "np_here": 2,
      "nc_here": 39,
-     "issue_np": 7,
+     "issue_np": 6,
      "issue_nc": 236,
      "kw": [
-      "아이",
-      "서빙",
       "화상",
+      "서빙",
+      "아이",
       "로봇"
      ],
      "top_post": {
@@ -278,10 +260,10 @@
      "issue_np": 3,
      "issue_nc": 28,
      "kw": [
-      "매매",
+      "배우",
       "강남",
-      "AV",
-      "배우"
+      "매매",
+      "AV"
      ],
      "top_post": {
       "t": "AV배우 강남 성매매 기획사 밝혀짐",
@@ -305,40 +287,59 @@
       "u": "https://www.dogdrip.net/dogdrip/737098678?sort_index=popular&page=1",
       "nc": 22
      }
+    },
+    {
+     "t": "베트남 경제 유튜버가 본 한국",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 18,
+     "issue_np": 5,
+     "issue_nc": 58,
+     "kw": [
+      "한국",
+      "경제",
+      "유튜버",
+      "베트남"
+     ],
+     "top_post": {
+      "t": "베트남 경제 유튜버가 본 한국",
+      "u": "https://www.dogdrip.net/dogdrip/737114980?sort_index=popular&page=1",
+      "nc": 18
+     }
     }
    ]
   },
   {
    "name": "클리앙",
-   "np": 10,
-   "nc": 294,
+   "np": 11,
+   "nc": 306,
    "topics": [
     {
      "t": "김민석 퇴진집회의 기괴함",
      "nsite": 2,
      "np_here": 6,
-     "nc_here": 182,
+     "nc_here": 190,
      "issue_np": 10,
-     "issue_nc": 215,
+     "issue_nc": 223,
      "kw": [
       "김민석",
-      "집회",
       "퇴진",
+      "집회",
       "이재명"
      ],
      "top_post": {
       "t": "김민석 퇴진집회의 기괴함",
       "u": "https://www.clien.net/service/board/park/19299859?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 54
+      "nc": 55
      }
     },
     {
      "t": "김민석 대표 사퇴각 떴네요",
      "nsite": 3,
-     "np_here": 1,
-     "nc_here": 73,
-     "issue_np": 3,
-     "issue_nc": 73,
+     "np_here": 2,
+     "nc_here": 77,
+     "issue_np": 4,
+     "issue_nc": 77,
      "kw": [
       "사퇴",
       "김민석",
@@ -358,8 +359,8 @@
      "issue_np": 3,
      "issue_nc": 61,
      "kw": [
-      "한글",
       "받침",
+      "한글",
       "아이디어"
      ],
      "top_post": {
@@ -376,8 +377,8 @@
      "issue_np": 5,
      "issue_nc": 85,
      "kw": [
-      "집회",
-      "여의도"
+      "여의도",
+      "집회"
      ],
      "top_post": {
       "t": "11월 28일 여의도 집회에 등장한 깃발",
@@ -406,8 +407,8 @@
   },
   {
    "name": "82쿡",
-   "np": 5,
-   "nc": 76,
+   "np": 4,
+   "nc": 69,
    "topics": [
     {
      "t": "11월 28일 여의도 집회에 등장한 깃발",
@@ -417,32 +418,13 @@
      "issue_np": 5,
      "issue_nc": 85,
      "kw": [
-      "집회",
-      "여의도"
+      "여의도",
+      "집회"
      ],
      "top_post": {
       "t": "지금 여의도 집회 갔다왔어요",
       "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4263799&page=1",
       "nc": 32
-     }
-    },
-    {
-     "t": "한국에서 일본인이 밥먹은거 보고 분노하는 한국인들",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 7,
-     "issue_np": 10,
-     "issue_nc": 106,
-     "kw": [
-      "일본인",
-      "한국",
-      "한국인",
-      "한국어"
-     ],
-     "top_post": {
-      "t": "외국인들이 보는 한국인 / 중국인 / 일본인",
-      "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4263751&page=1",
-      "nc": 7
      }
     },
     {
@@ -453,8 +435,8 @@
      "issue_np": 3,
      "issue_nc": 4,
      "kw": [
-      "민원",
-      "유치원"
+      "유치원",
+      "민원"
      ],
      "top_post": {
       "t": "유치원 민원 수준 ㅋㅋㅋ",
@@ -474,12 +456,12 @@
      "nsite": 3,
      "np_here": 2,
      "nc_here": 26,
-     "issue_np": 6,
-     "issue_nc": 81,
+     "issue_np": 5,
+     "issue_nc": 65,
      "kw": [
       "여자",
-      "남자",
-      "얼굴"
+      "얼굴",
+      "남자"
      ],
      "top_post": {
       "t": "남자들은 발전이 없음 인스타에도 예쁜여자는 진짜 널렸는데 잘생남은 진짜 적고 그나마 얼굴 ...",
@@ -495,8 +477,8 @@
      "issue_np": 2,
      "issue_nc": 50,
      "kw": [
-      "주말",
-      "저녁"
+      "저녁",
+      "주말"
      ],
      "top_post": {
       "t": "아침에 보낸거 점심 지나서 읽고 저녁에 ㅇㅇ 하나 보냄 뭐했냐니까 걍 잤대 주말인데 하루종일 ...",
@@ -509,7 +491,7 @@
   {
    "name": "보배드림",
    "np": 10,
-   "nc": 11,
+   "nc": 9,
    "topics": [
     {
      "t": "요즘 유치원 민원 레전드",
@@ -519,30 +501,12 @@
      "issue_np": 3,
      "issue_nc": 4,
      "kw": [
-      "민원",
-      "유치원"
+      "유치원",
+      "민원"
      ],
      "top_post": {
       "t": "요즘 유치원 민원 레전드",
       "u": "https://www.bobaedream.co.kr/view?code=best&No=1050813&vdate=",
-      "nc": 3
-     }
-    },
-    {
-     "t": "최근 논란이 심한 배달 요청 사항 ㄷㄷ",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 2,
-     "issue_nc": 166,
-     "kw": [
-      "배달",
-      "사항",
-      "요청"
-     ],
-     "top_post": {
-      "t": "과일집 택배 배달 요청사항",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1050622&vdate=",
       "nc": 3
      }
     },
@@ -555,8 +519,8 @@
      "issue_nc": 50,
      "kw": [
       "교통사고",
-      "귀인",
-      "병원"
+      "병원",
+      "귀인"
      ],
      "top_post": {
       "t": "교통사고난 뒤 병원에서 귀인을 만남",
@@ -572,8 +536,8 @@
      "issue_np": 4,
      "issue_nc": 7,
      "kw": [
-      "쏘나타",
       "보험",
+      "쏘나타",
       "이력"
      ],
      "top_post": {
@@ -587,7 +551,7 @@
      "nsite": 4,
      "np_here": 1,
      "nc_here": 1,
-     "issue_np": 8,
+     "issue_np": 7,
      "issue_nc": 149,
      "kw": [
       "듀오",
@@ -602,17 +566,36 @@
      }
     },
     {
+     "t": "20대 여직원에게 생리대 있냐고 물어보는 50대 남자 직원",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 1,
+     "issue_np": 4,
+     "issue_nc": 52,
+     "kw": [
+      "여직원",
+      "남자",
+      "생리대",
+      "직원"
+     ],
+     "top_post": {
+      "t": "20대 여직원에게 생리대 있냐고 물어보는 50대 남자 직원",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1050907&vdate=",
+      "nc": 1
+     }
+    },
+    {
      "t": "텔레그램으로 성매매 홍보한 av배우",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 7,
+     "issue_np": 6,
      "issue_nc": 99,
      "kw": [
       "배우",
-      "AV",
       "원정",
-      "성매매"
+      "성매매",
+      "AV"
      ],
      "top_post": {
       "t": "한시간에 천만원, 일본 성매매 배우들 원정 성매매 구속",
@@ -625,8 +608,8 @@
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 73,
+     "issue_np": 4,
+     "issue_nc": 77,
      "kw": [
       "사퇴",
       "김민석",
@@ -646,8 +629,8 @@
      "issue_np": 3,
      "issue_nc": 61,
      "kw": [
-      "한글",
       "받침",
+      "한글",
       "아이디어"
      ],
      "top_post": {
@@ -665,15 +648,15 @@
    "topics": [
     {
      "t": "서빙로봇에 부딪힌 아이, 갈비탕에 화상…\"고소 진행 중\"",
-     "nsite": 5,
+     "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 7,
+     "issue_np": 6,
      "issue_nc": 236,
      "kw": [
-      "아이",
-      "서빙",
       "화상",
+      "서빙",
+      "아이",
       "로봇"
      ],
      "top_post": {
@@ -687,13 +670,13 @@
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 7,
+     "issue_np": 6,
      "issue_nc": 99,
      "kw": [
       "배우",
-      "AV",
       "원정",
-      "성매매"
+      "성매매",
+      "AV"
      ],
      "top_post": {
       "t": "1회당 150만원~1000만원 원정성매매 일본 av배우들 검거JPG",
@@ -707,7 +690,7 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 35,
+     "issue_nc": 44,
      "kw": [
       "한국",
       "일본"
@@ -743,8 +726,8 @@
      "issue_np": 3,
      "issue_nc": 4,
      "kw": [
-      "민원",
-      "유치원"
+      "유치원",
+      "민원"
      ],
      "top_post": {
       "t": "요즘 유치원 민원 레전드",
@@ -772,62 +755,157 @@
    ]
   },
   {
-   "name": "더쿠",
-   "np": 3,
+   "name": "루리웹",
+   "np": 29,
    "nc": 0,
    "topics": [
     {
      "t": "서빙로봇에 부딪힌 아이, 갈비탕에 화상…\"고소 진행 중\"",
-     "nsite": 5,
+     "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 7,
+     "issue_np": 6,
      "issue_nc": 236,
      "kw": [
-      "아이",
-      "서빙",
       "화상",
+      "서빙",
+      "아이",
       "로봇"
      ],
      "top_post": {
-      "t": "핫게 서빙로봇에 부딪힌 아이, 갈비탕에 화상…\"고소 진행 중\" [영상] 의 다른 영상",
-      "u": "https://theqoo.net/hot/4420221502",
+      "t": "서빙로봇에 부딪힌 아이, 갈비탕에 화상…고소 진행 중",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77544715?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "아이폰 듀오 내구도 수준 ㄷㄷ",
+     "nsite": 4,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 7,
+     "issue_nc": 149,
+     "kw": [
+      "듀오",
+      "아이폰",
+      "방송",
+      "박살"
+     ],
+     "top_post": {
+      "t": "방송 중에 아이폰 듀오 액정이 맛탱이 가버린 스트리머",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77547555?m=humor",
+      "nc": 0
+     }
+    },
+    {
+     "t": "텔레그램으로 성매매 홍보한 av배우",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 6,
+     "issue_nc": 99,
+     "kw": [
+      "배우",
+      "원정",
+      "성매매",
+      "AV"
+     ],
+     "top_post": {
+      "t": "법무부 피셜 원정 av배우",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77550823?m=all&t=now",
       "nc": 0
      }
     },
     {
      "t": "베트남 경제 유튜버가 본 한국",
      "nsite": 4,
-     "np_here": 1,
+     "np_here": 2,
      "nc_here": 0,
      "issue_np": 5,
      "issue_nc": 58,
      "kw": [
       "한국",
-      "유튜버",
       "경제",
+      "유튜버",
       "베트남"
      ],
      "top_post": {
-      "t": "각 외국 경제 유튜버들 저마다 \"우리가 옛날에는 한국보다 잘살았다!!\"",
-      "u": "https://theqoo.net/hot/4421065933",
+      "t": "베트남 경제 유튜버가 본 한국",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77553367?m=all&t=now",
       "nc": 0
      }
     },
     {
-     "t": "옆에서 본 산타 카리나",
+     "t": "20대 여직원에게 생리대 있냐고 물어보는 50대 남자 직원",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 52,
+     "kw": [
+      "여직원",
+      "남자",
+      "생리대",
+      "직원"
+     ],
+     "top_post": {
+      "t": "20대 여직원에게 생리대 있냐고 물어보는 50대 남자",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77557299?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "남자들은 발전이 없음 인스타에도 예쁜여자는 진짜 널렸는데 잘생남은 진짜 적고 그나마 얼굴 ...",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 6,
-     "issue_nc": 0,
+     "issue_np": 5,
+     "issue_nc": 65,
      "kw": [
-      "산타",
-      "카리나"
+      "여자",
+      "얼굴",
+      "남자"
      ],
      "top_post": {
-      "t": "맘찍 터지고 있는 산타복 입은 카리나",
-      "u": "https://theqoo.net/hot/4421140523",
+      "t": "남자 얼굴 안본다는 여자들의 속마음",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77551292?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "피해자 속출 한다는 논란의 다이소 모자",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 65,
+     "kw": [
+      "모자",
+      "다이소",
+      "속출",
+      "피해자"
+     ],
+     "top_post": {
+      "t": "피해자가 속출 한다는 다이소 강아지 모자",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77552515?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "교통사고난 뒤 병원에서 귀인을 만남.",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 50,
+     "kw": [
+      "교통사고",
+      "병원",
+      "귀인"
+     ],
+     "top_post": {
+      "t": "교통사고난 뒤 병원에서 귀인을 만남.",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77548927?m=all&t=now",
       "nc": 0
      }
     }
@@ -835,7 +913,7 @@
   },
   {
    "name": "SLR클럽",
-   "np": 5,
+   "np": 6,
    "nc": 0,
    "topics": [
     {
@@ -843,7 +921,7 @@
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 8,
+     "issue_np": 7,
      "issue_nc": 149,
      "kw": [
       "듀오",
@@ -865,8 +943,8 @@
      "issue_np": 5,
      "issue_nc": 85,
      "kw": [
-      "집회",
-      "여의도"
+      "여의도",
+      "집회"
      ],
      "top_post": {
       "t": "2030은 지금 여의도 집회에 관심을 가져야 합니다.",
@@ -879,8 +957,8 @@
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 73,
+     "issue_np": 4,
+     "issue_nc": 77,
      "kw": [
       "사퇴",
       "김민석",
@@ -900,14 +978,31 @@
      "issue_np": 3,
      "issue_nc": 28,
      "kw": [
-      "매매",
+      "배우",
       "강남",
-      "AV",
-      "배우"
+      "매매",
+      "AV"
      ],
      "top_post": {
       "t": "강남 S매매 AV배우 20명 중 2명 나옴",
       "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678455",
+      "nc": 0
+     }
+    },
+    {
+     "t": "av최애 배우와 하룻밤 보낼수 있다면 보내실건가요",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 13,
+     "kw": [
+      "배우",
+      "AV"
+     ],
+     "top_post": {
+      "t": "av최애 배우와 하룻밤 보낼수 있다면 보내실건가요",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678397",
       "nc": 0
      }
     },
@@ -931,157 +1026,43 @@
    ]
   },
   {
-   "name": "루리웹",
-   "np": 27,
+   "name": "더쿠",
+   "np": 2,
    "nc": 0,
    "topics": [
     {
-     "t": "아이폰 듀오 내구도 수준 ㄷㄷ",
-     "nsite": 4,
-     "np_here": 2,
-     "nc_here": 0,
-     "issue_np": 8,
-     "issue_nc": 149,
-     "kw": [
-      "듀오",
-      "아이폰",
-      "방송",
-      "박살"
-     ],
-     "top_post": {
-      "t": "방송 중에 아이폰 듀오 액정이 맛탱이 가버린 스트리머",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77547555?m=humor",
-      "nc": 0
-     }
-    },
-    {
-     "t": "텔레그램으로 성매매 홍보한 av배우",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 99,
-     "kw": [
-      "배우",
-      "AV",
-      "원정",
-      "성매매"
-     ],
-     "top_post": {
-      "t": "일본AV배우들도 다 한국인이었어?",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77547300?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
      "t": "베트남 경제 유튜버가 본 한국",
      "nsite": 4,
-     "np_here": 2,
+     "np_here": 1,
      "nc_here": 0,
      "issue_np": 5,
      "issue_nc": 58,
      "kw": [
       "한국",
-      "유튜버",
       "경제",
+      "유튜버",
       "베트남"
      ],
      "top_post": {
-      "t": "베트남 경제 유튜버가 본 한국",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77553367?m=all&t=now",
+      "t": "각 외국 경제 유튜버들 저마다 \"우리가 옛날에는 한국보다 잘살았다!!\"",
+      "u": "https://theqoo.net/hot/4421065933",
       "nc": 0
      }
     },
     {
-     "t": "한국에서 일본인이 밥먹은거 보고 분노하는 한국인들",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 0,
-     "issue_np": 10,
-     "issue_nc": 106,
-     "kw": [
-      "일본인",
-      "한국",
-      "한국인",
-      "한국어"
-     ],
-     "top_post": {
-      "t": "한국에서 일본인이 밥먹은거 보고 분노하는 한국인들",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77554877?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "남자들은 발전이 없음 인스타에도 예쁜여자는 진짜 널렸는데 잘생남은 진짜 적고 그나마 얼굴 ...",
+     "t": "옆에서 본 산타 카리나",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 6,
-     "issue_nc": 81,
+     "issue_nc": 0,
      "kw": [
-      "여자",
-      "남자",
-      "얼굴"
+      "카리나",
+      "산타"
      ],
      "top_post": {
-      "t": "남자 얼굴 안본다는 여자들의 속마음",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77551292?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "피해자 속출 한다는 논란의 다이소 모자",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 65,
-     "kw": [
-      "피해자",
-      "다이소",
-      "모자",
-      "속출"
-     ],
-     "top_post": {
-      "t": "피해자가 속출 한다는 다이소 강아지 모자",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77552515?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "교통사고난 뒤 병원에서 귀인을 만남.",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 50,
-     "kw": [
-      "교통사고",
-      "귀인",
-      "병원"
-     ],
-     "top_post": {
-      "t": "교통사고난 뒤 병원에서 귀인을 만남.",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77548927?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "20대 여직원에게 생리대 있냐고 물어보는 50대 남자 직원",
-     "nsite": 3,
-     "np_here": 3,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 38,
-     "kw": [
-      "여직원",
-      "남자",
-      "생리대",
-      "직원"
-     ],
-     "top_post": {
-      "t": "20대 여직원에게 생리대 있냐고 물어보는 50대 남자 직원",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77547182?m=all&t=now",
+      "t": "맘찍 터지고 있는 산타복 입은 카리나",
+      "u": "https://theqoo.net/hot/4421140523",
       "nc": 0
      }
     }
