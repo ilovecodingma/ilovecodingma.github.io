@@ -1,6 +1,6 @@
 {
- "at": "2026-11-29 15:30",
- "nitems": 513,
+ "at": "2026-11-29 16:30",
+ "nitems": 514,
  "cands": [
   {
    "kw": "연속",
@@ -140,10 +140,10 @@
    ]
   },
   {
-   "kw": "전도연",
+   "kw": "나이",
    "nsrc": 5,
    "srcs": [
-    "SBS",
+    "뉴시스",
     "연합뉴스",
     "조선일보",
     "한국경제",
@@ -153,23 +153,23 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "청룡영화상 작품상에 '호프'…설경구·전도연 남녀주연상 석권",
-     "link": "https://www.yna.co.kr/view/AKR20261125187600005"
+     "title": "도합 85년 우정 여행…한지민 \"나이·성별 떠나 친구 됐죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261126143000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'기분 좋은 날' 방송 20주년…MC 김한석 \"함께 나이 들어가고파\"",
+     "link": "https://www.yna.co.kr/view/AKR20261125053100005"
     },
     {
      "src": "한국경제",
-     "title": "[포토+] 전도연, '여전히 사랑스러운 미소'",
-     "link": "https://www.hankyung.com/article/202611260767H"
+     "title": "'그사친' 이서진 \"짐꾼 할 나이 지나\"…김용건 \"팔짱 많이 끼더라\"",
+     "link": "https://www.hankyung.com/article/202611262194H"
     },
     {
      "src": "헤럴드경제",
      "title": "전도연 얼굴이 어떻기에? 찬사 쏟아졌다…“나도 저렇게 나이 들고 싶다”",
      "link": "https://biz.heraldcorp.com/article/10952607"
-    },
-    {
-     "src": "SBS",
-     "title": "설경구 쿼드러플·전도연 트리플 크라운…'청룡'의 기록을 쓴 명배우 그리고 '호프'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008864275&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -284,7 +284,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 16,
+   "n": 17,
    "headlines": [
     {
      "src": "동아일보",
@@ -408,39 +408,6 @@
    ]
   },
   {
-   "kw": "얼굴",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "박유림, 김다미·신시아 잇는다…박훈정 '슬픈 열대'의 얼굴",
-     "link": "https://www.segye.com/newsView/20261128501871"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘승리 아내 얼굴 공개’ 만삭 사진 확산…출처·진위 확인 안 돼, AI 합성 의혹도",
-     "link": "https://biz.heraldcorp.com/article/10952745"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘성매매 벌금형’ 지나, 심각한 얼굴 노화 화제 되더니…반전 해명",
-     "link": "https://biz.heraldcorp.com/article/10952150"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'승리 아내 얼굴' 사진 확산…AI 조작 등 진위 확인 안 돼",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887517"
-    }
-   ]
-  },
-  {
    "kw": "직접",
    "nsrc": 4,
    "srcs": [
@@ -470,6 +437,39 @@
      "src": "SBS",
      "title": "'폭설', 캐나다서 리메이크…홍의정 감독 직접 연출",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008866245&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "얼굴",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "박유림, 김다미·신시아 잇는다…박훈정 '슬픈 열대'의 얼굴",
+     "link": "https://www.segye.com/newsView/20261128501871"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘승리 아내 얼굴 공개’ 만삭 사진 확산…출처·진위 확인 안 돼, AI 합성 의혹도",
+     "link": "https://biz.heraldcorp.com/article/10952745"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘성매매 벌금형’ 지나, 심각한 얼굴 노화 화제 되더니…반전 해명",
+     "link": "https://biz.heraldcorp.com/article/10952150"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'승리 아내 얼굴' 사진 확산…AI 조작 등 진위 확인 안 돼",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887517"
     }
    ]
   },
@@ -507,68 +507,35 @@
    ]
   },
   {
-   "kw": "결혼식",
+   "kw": "눈물",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "동아일보",
     "조선일보",
-    "헤럴드경제"
+    "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "곽시양♥유지애 결혼식 포착…‘아츄’ 입장에 노브레인 축가까지",
-     "link": "https://sports.donga.com/ent/article/all/20261129/135108244/1"
+     "src": "한국경제",
+     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
+     "link": "https://www.hankyung.com/article/2026112860637"
     },
     {
-     "src": "헤럴드경제",
-     "title": "‘약물 의혹’ 정면 반박한 양홍원…결혼식 37일 만에 이혼·고소전, 왜",
-     "link": "https://biz.heraldcorp.com/article/10952357"
-    },
-    {
-     "src": "뉴시스",
-     "title": "곽시양 유지애 결혼식 현장 공개됐다",
-     "link": "https://www.newsis.com/view/NISX20261127_0003886928"
+     "src": "SBS",
+     "title": "'최대주주 특혜 논란' 이정재, 수척해진 모습으로 공식 석상…고인 떠올리며 눈물",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008864834&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "솔비, 4월 결혼식 앞두고 2세 계획 언급 \"내년이 마지노선\"",
-     "link": "https://www.newsis.com/view/NISX20261128_0003887072"
-    }
-   ]
-  },
-  {
-   "kw": "곽시양",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "곽시양♥유지애 결혼식 포착…‘아츄’ 입장에 노브레인 축가까지",
-     "link": "https://sports.donga.com/ent/article/all/20261129/135108244/1"
+     "title": "은가은 어머니 \"딸 빼앗긴 기분…서운했다\" 눈물 쏟아",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887485"
     },
     {
-     "src": "헤럴드경제",
-     "title": "“행복하게 살게요” 큰절 올린 곽시양…러블리즈 유지애와 오늘 결혼",
-     "link": "https://biz.heraldcorp.com/article/10952402"
-    },
-    {
-     "src": "뉴시스",
-     "title": "곽시양 유지애 결혼식 현장 공개됐다",
-     "link": "https://www.newsis.com/view/NISX20261127_0003886928"
-    },
-    {
-     "src": "뉴시스",
-     "title": "곽시양♥유지애, 오늘 결혼 \"행복하게 살게요\"",
-     "link": "https://www.newsis.com/view/NISX20261128_0003887026"
+     "src": "조선일보",
+     "title": "\"자수하자\" 눈물 호소부터 핏자국 은폐까지..이신기, 유연석 사망 사건의 변수 ('라이어')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/29/G4ZTCNDCGNSWKOBTMZRGKYLCGA/"
     }
    ]
   },
@@ -804,72 +771,6 @@
    ]
   },
   {
-   "kw": "나이",
-   "nsrc": 4,
-   "srcs": [
-    "연합뉴스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "도합 85년 우정 여행…한지민 \"나이·성별 떠나 친구 됐죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261126143000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'기분 좋은 날' 방송 20주년…MC 김한석 \"함께 나이 들어가고파\"",
-     "link": "https://www.yna.co.kr/view/AKR20261125053100005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'그사친' 이서진 \"짐꾼 할 나이 지나\"…김용건 \"팔짱 많이 끼더라\"",
-     "link": "https://www.hankyung.com/article/202611262194H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "전도연 얼굴이 어떻기에? 찬사 쏟아졌다…“나도 저렇게 나이 들고 싶다”",
-     "link": "https://biz.heraldcorp.com/article/10952607"
-    }
-   ]
-  },
-  {
-   "kw": "최고",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "국가별 최고 인기 K팝 스타는…韓 리센느·中 에스파·日 BTS",
-     "link": "https://www.yna.co.kr/view/AKR20261126086700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "장나라, 김혜윤 실책에도 통쾌한 역습…최고 12.2% (굿파트너2)",
-     "link": "https://sports.donga.com/ent/article/all/20261129/135108045/1"
-    },
-    {
-     "src": "SBS",
-     "title": "스티븐 스필버그 연출에 PTA 각본?…'겨울의 심장', 환상의 조합+최고 배우진",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008862775&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "조선일보",
-     "title": "[SC리뷰] 장나라, 또 해냈다…'굿파트너2', 순간 최고 시청률 12.2% 기록",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/29/GNSWCZRZMNSGGYRWGU3GGODBGM/"
-    }
-   ]
-  },
-  {
    "kw": "출격",
    "nsrc": 4,
    "srcs": [
@@ -899,6 +800,39 @@
      "src": "뉴시스",
      "title": "트와이스 지효, 칠레 '비냐 델 마르 페스티벌' 출격…K-팝 솔로 최초",
      "link": "https://www.newsis.com/view/NISX20261128_0003886979"
+    }
+   ]
+  },
+  {
+   "kw": "전도연",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "청룡영화상 작품상에 '호프'…설경구·전도연 남녀주연상 석권",
+     "link": "https://www.yna.co.kr/view/AKR20261125187600005"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 전도연, '여전히 사랑스러운 미소'",
+     "link": "https://www.hankyung.com/article/202611260767H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "전도연 얼굴이 어떻기에? 찬사 쏟아졌다…“나도 저렇게 나이 들고 싶다”",
+     "link": "https://biz.heraldcorp.com/article/10952607"
+    },
+    {
+     "src": "SBS",
+     "title": "설경구 쿼드러플·전도연 트리플 크라운…'청룡'의 기록을 쓴 명배우 그리고 '호프'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008864275&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -936,39 +870,6 @@
    ]
   },
   {
-   "kw": "해외",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "TXT, 日 오리콘 15개 음반 연속 1위…해외 가수 최다 기록",
-     "link": "https://www.yna.co.kr/view/AKR20261124052600005"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘학폭 의혹→카페 사장’ 박혜수, 해외 팬들 응원 인증",
-     "link": "https://biz.heraldcorp.com/article/10952027"
-    },
-    {
-     "src": "SBS",
-     "title": "결별 아픔 활동으로 잊는다…이도현, 해외 프로모션·연기 활동 박차",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008866154&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "문화재 해외 유출 막는다…황정민X염정아 '크로스2', 더 강해진 액션과 웃음",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008864796&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "수지",
    "nsrc": 4,
    "srcs": [
@@ -998,6 +899,72 @@
      "src": "조선일보",
      "title": "제니·수지 깜짝 만남, 장소도 남달라…톱스타 '50명 한정' 강남 사우나[SC이슈]",
      "link": "https://www.chosun.com/entertainments/celebrity/2026/11/29/G5TGENJVMJSDGMRTMZRDGYJYMQ/"
+    }
+   ]
+  },
+  {
+   "kw": "곽시양",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "곽시양♥유지애 결혼식 포착…‘아츄’ 입장에 노브레인 축가까지",
+     "link": "https://sports.donga.com/ent/article/all/20261129/135108244/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“행복하게 살게요” 큰절 올린 곽시양…러블리즈 유지애와 오늘 결혼",
+     "link": "https://biz.heraldcorp.com/article/10952402"
+    },
+    {
+     "src": "뉴시스",
+     "title": "곽시양 유지애 결혼식 현장 공개됐다",
+     "link": "https://www.newsis.com/view/NISX20261127_0003886928"
+    },
+    {
+     "src": "뉴시스",
+     "title": "곽시양♥유지애, 오늘 결혼 \"행복하게 살게요\"",
+     "link": "https://www.newsis.com/view/NISX20261128_0003887026"
+    }
+   ]
+  },
+  {
+   "kw": "결혼식",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "곽시양♥유지애 결혼식 포착…‘아츄’ 입장에 노브레인 축가까지",
+     "link": "https://sports.donga.com/ent/article/all/20261129/135108244/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘약물 의혹’ 정면 반박한 양홍원…결혼식 37일 만에 이혼·고소전, 왜",
+     "link": "https://biz.heraldcorp.com/article/10952357"
+    },
+    {
+     "src": "뉴시스",
+     "title": "곽시양 유지애 결혼식 현장 공개됐다",
+     "link": "https://www.newsis.com/view/NISX20261127_0003886928"
+    },
+    {
+     "src": "뉴시스",
+     "title": "솔비, 4월 결혼식 앞두고 2세 계획 언급 \"내년이 마지노선\"",
+     "link": "https://www.newsis.com/view/NISX20261128_0003887072"
     }
    ]
   },
@@ -1035,35 +1002,35 @@
    ]
   },
   {
-   "kw": "눈물",
+   "kw": "지나",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
     "조선일보",
-    "한국경제"
+    "한국경제",
+    "헤럴드경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "한국경제",
-     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
-     "link": "https://www.hankyung.com/article/2026112860637"
+     "title": "'그사친' 이서진 \"짐꾼 할 나이 지나\"…김용건 \"팔짱 많이 끼더라\"",
+     "link": "https://www.hankyung.com/article/202611262194H"
     },
     {
-     "src": "SBS",
-     "title": "'최대주주 특혜 논란' 이정재, 수척해진 모습으로 공식 석상…고인 떠올리며 눈물",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008864834&plink=RSSLINK&cooper=RSSREADER"
+     "src": "헤럴드경제",
+     "title": "‘성매매 벌금형’ 지나, 심각한 얼굴 노화 화제 되더니…반전 해명",
+     "link": "https://biz.heraldcorp.com/article/10952150"
     },
     {
      "src": "뉴시스",
-     "title": "은가은 어머니 \"딸 빼앗긴 기분…서운했다\" 눈물 쏟아",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887485"
+     "title": "급속노화 지적 지나, 결국 피부과에 \"예쁘게 나이 들자\"",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887680"
     },
     {
-     "src": "조선일보",
-     "title": "유연석, 성폭행범의 소름 부성애..\"사랑해 우리 아들\" 눈물 ('라이어')",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/29/GU2WINBUMIYGKNZQGAZDAZDGMY/"
+     "src": "뉴시스",
+     "title": "'10년 공백' 지나, 외모 변화 직접 해명 \"AI에요\"",
+     "link": "https://www.newsis.com/view/NISX20261128_0003887031"
     }
    ]
   },
@@ -1134,101 +1101,35 @@
    ]
   },
   {
-   "kw": "이유",
+   "kw": "결국",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
+    "동아일보",
     "조선일보",
-    "한겨레",
-    "헤럴드경제"
+    "한국경제"
    ],
    "n": 4,
    "headlines": [
     {
-     "src": "한겨레",
-     "title": "19세기 노동자들이 시계 박살 낸 이유…시간의 정치화·무기화 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1289357.html"
+     "src": "동아일보",
+     "title": "장나라, ‘전남편’ 지승현에 결국 분노…딸 상처 마주했다 (굿파트너2)",
+     "link": "https://sports.donga.com/ent/article/all/20261129/135109028/1"
     },
-    {
-     "src": "헤럴드경제",
-     "title": "장항준, ‘왕사남’ 수익 26억 안 줘도 되는데 나눈 이유…“한국영화 100년사 가장 돈 많이 벌어”",
-     "link": "https://biz.heraldcorp.com/article/10951978"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이혁, 노라조 탈퇴 결심한 이유 \"제2의 '녹색지대'로 알고 계약\"",
-     "link": "https://www.newsis.com/view/NISX20261128_0003887234"
-    },
-    {
-     "src": "조선일보",
-     "title": "카리나, 고화질 산타걸 사진 쏟아진 이유 있었네…촬영 제지에 직접 마이크 들었다",
-     "link": "https://www.chosun.com/entertainments/enter_general/2026/11/29/MVQTQY3FMU4DEYRTHA4TSMTDMQ/"
-    }
-   ]
-  },
-  {
-   "kw": "지나",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
     {
      "src": "한국경제",
-     "title": "'그사친' 이서진 \"짐꾼 할 나이 지나\"…김용건 \"팔짱 많이 끼더라\"",
-     "link": "https://www.hankyung.com/article/202611262194H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘성매매 벌금형’ 지나, 심각한 얼굴 노화 화제 되더니…반전 해명",
-     "link": "https://biz.heraldcorp.com/article/10952150"
+     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
+     "link": "https://www.hankyung.com/article/202611274651H"
     },
     {
      "src": "뉴시스",
-     "title": "'10년 공백' 지나, 외모 변화 직접 해명 \"AI에요\"",
-     "link": "https://www.newsis.com/view/NISX20261128_0003887031"
+     "title": "급속노화 지적 지나, 결국 피부과에 \"예쁘게 나이 들자\"",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887680"
     },
     {
      "src": "조선일보",
-     "title": "'고속 노화' 지나 맞아? \"10년 지났잖아\" 기싸움→관리 공개 초강수..\"즐기는 시간\" [핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/29/GNSTCYJWME2WINRUMIYDIN3FMM/"
-    }
-   ]
-  },
-  {
-   "kw": "노화",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "\"얼굴이 왜 이래?\" S.E.S. 슈, '급속 노화' 비주얼에 '깜짝'",
-     "link": "https://www.segye.com/newsView/20261128502608"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘성매매 벌금형’ 지나, 심각한 얼굴 노화 화제 되더니…반전 해명",
-     "link": "https://biz.heraldcorp.com/article/10952150"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"내 얼굴이 왜 이래\"…슈, '고속 노화' 재조명",
-     "link": "https://www.newsis.com/view/NISX20261128_0003887075"
-    },
-    {
-     "src": "조선일보",
-     "title": "'고속 노화' 지나 맞아? \"10년 지났잖아\" 기싸움→관리 공개 초강수..\"즐기는 시간\" [핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/29/GNSTCYJWME2WINRUMIYDIN3FMM/"
+     "title": "日 가수 리사, 성우 남편과 결국 이혼…불륜 파문에도 결혼 유지?�는�?",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/11/29/GMYWKZRVHA4GMZRUGJQTAMZWHA/"
     }
    ]
   },
@@ -1266,34 +1167,35 @@
    ]
   },
   {
-   "kw": "시간",
-   "nsrc": 3,
+   "kw": "노화",
+   "nsrc": 4,
    "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
    ],
-   "n": 8,
+   "n": 4,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "경찰, 음주운전 고경표 1시간40분 조사…울먹이며 \"정말 죄송\"(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261123151352004"
+     "src": "세계일보",
+     "title": "\"얼굴이 왜 이래?\" S.E.S. 슈, '급속 노화' 비주얼에 '깜짝'",
+     "link": "https://www.segye.com/newsView/20261128502608"
     },
     {
-     "src": "동아일보",
-     "title": "이수경, 3시간 기다려 받은 임영웅 굿즈의 정체는? (개콘)",
-     "link": "https://sports.donga.com/ent/article/all/20261129/135108179/1"
+     "src": "헤럴드경제",
+     "title": "‘성매매 벌금형’ 지나, 심각한 얼굴 노화 화제 되더니…반전 해명",
+     "link": "https://biz.heraldcorp.com/article/10952150"
     },
     {
-     "src": "동아일보",
-     "title": "박서진, 국가대표 무대 앞두고 6시간 사투…명장도 감동 (살림남)",
-     "link": "https://sports.donga.com/ent/article/all/20261129/135108072/1"
+     "src": "뉴시스",
+     "title": "\"내 얼굴이 왜 이래\"…슈, '고속 노화' 재조명",
+     "link": "https://www.newsis.com/view/NISX20261128_0003887075"
     },
     {
      "src": "조선일보",
-     "title": "'차정원♥'하정우, '8시간 공연' 김남길에 신신당부 \"父 김용건 친구들 80대, 적당히 해달라\"",
-     "link": "https://www.chosun.com/entertainments/celebrity/2026/11/29/GRRWKZJUG5STONBYGY3WCNJSME/"
+     "title": "'고속 노화' 지나 맞아? \"10년 지났잖아\" 기싸움→관리 공개 초강수..\"즐기는 시간\" [핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/29/GNSTCYJWME2WINRUMIYDIN3FMM/"
     }
    ]
   },
@@ -1305,7 +1207,7 @@
     "세계일보",
     "조선일보"
    ],
-   "n": 8,
+   "n": 9,
    "headlines": [
     {
      "src": "세계일보",
@@ -1324,8 +1226,104 @@
     },
     {
      "src": "조선일보",
-     "title": "카리나 이모, 지드래곤 삼촌..태어나보니 K팝 '금수저' 문 조카들 [Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/29/G4YDAZBZMZRTKODGMVRTOYLEGY/"
+     "title": "'비만치료제 내성' 퀸와사비, 뱃살 충격 \"카리나 서구형 몸매? 가소로워\" [핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/29/MNSDSZBWMJQTENZXGQ4TEZTEGE/"
+    }
+   ]
+  },
+  {
+   "kw": "몸매",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "미나, 수영복 입고 뽐낸 가녀린 몸매…다이어트 비법은",
+     "link": "https://www.segye.com/newsView/20261129500164"
+    },
+    {
+     "src": "세계일보",
+     "title": "카리나, 똑단발 스타일도 완벽 소화…글래머 몸매 '눈길'",
+     "link": "https://www.segye.com/newsView/20261126518076"
+    },
+    {
+     "src": "뉴시스",
+     "title": "카리나, 크리스마스 앞두고 산타걸 변신…건강미 넘치는 몸매 비결은",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887534"
+    },
+    {
+     "src": "뉴시스",
+     "title": "미나, 수영복 입고 뽐낸 가녀린 몸매…다이어트 비법은",
+     "link": "https://www.newsis.com/view/NISX20261127_0003886633"
+    }
+   ]
+  },
+  {
+   "kw": "주년",
+   "nsrc": 3,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "강릉씨네마떼끄 30주년…11일부터 '환영의 영화' 기획전",
+     "link": "https://www.yna.co.kr/view/AKR20261127035700062"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "웅산, 오색찬란한 30주년 자축…\"재즈 만찬에 감개무량\"",
+     "link": "https://www.yna.co.kr/view/AKR20261126069600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'기분 좋은 날' 방송 20주년…MC 김한석 \"함께 나이 들어가고파\"",
+     "link": "https://www.yna.co.kr/view/AKR20261125053100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] tvN, 개국 20주년 기념 '즐거움 체크인' 캠페인",
+     "link": "https://www.yna.co.kr/view/AKR20261124171900005"
+    }
+   ]
+  },
+  {
+   "kw": "시간",
+   "nsrc": 3,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "경찰, 음주운전 고경표 1시간40분 조사…울먹이며 \"정말 죄송\"(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261123151352004"
+    },
+    {
+     "src": "동아일보",
+     "title": "이수경, 3시간 기다려 받은 임영웅 굿즈의 정체는? (개콘)",
+     "link": "https://sports.donga.com/ent/article/all/20261129/135108179/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "박서진, 국가대표 무대 앞두고 6시간 사투…명장도 감동 (살림남)",
+     "link": "https://sports.donga.com/ent/article/all/20261129/135108072/1"
+    },
+    {
+     "src": "조선일보",
+     "title": "김남길, '팬 납치설' 또 나오겠네…자정까지 8시간 공연 \"이럴 거면 밥을 주든가\"",
+     "link": "https://www.chosun.com/entertainments/celebrity/2026/11/29/GQYWCNRRMNRDGZJZGMYTAOLGGU/"
     }
    ]
   }
