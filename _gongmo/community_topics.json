@@ -1,14 +1,14 @@
 {
  "date": "2026-11-29",
- "updated": "2026-11-29 21:50",
+ "updated": "2026-11-29 22:50",
  "sites": 13,
- "npost": 2401,
+ "npost": 2384,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "MLB파크",
-   "np": 23,
-   "nc": 1024,
+   "np": 21,
+   "nc": 979,
    "topics": [
     {
      "t": "“고기 없어”… 고기 사라진 일본 교도소 밥상",
@@ -16,16 +16,35 @@
      "np_here": 1,
      "nc_here": 120,
      "issue_np": 3,
-     "issue_nc": 153,
+     "issue_nc": 159,
      "kw": [
       "고기",
-      "밥상",
-      "교도소"
+      "교도소",
+      "밥상"
      ],
      "top_post": {
       "t": "“고기 없어”… 고기 사라진 일본 교도소 밥상",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611290120356580&m=view",
       "nc": 120
+     }
+    },
+    {
+     "t": "[단독] 강남서 이별 통보한 40대 남친 흉기로 찌른 20대女 체포",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 106,
+     "issue_np": 2,
+     "issue_nc": 106,
+     "kw": [
+      "체포",
+      "이별",
+      "흉기",
+      "남친"
+     ],
+     "top_post": {
+      "t": "[단독] 강남서 이별 통보한 40대 남친 흉기로 찌른 20대女 체포",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611290120358830&m=view",
+      "nc": 106
      }
     },
     {
@@ -37,32 +56,13 @@
      "issue_nc": 104,
      "kw": [
       "수석",
-      "연소",
-      "합격자"
+      "합격자",
+      "연소"
      ],
      "top_post": {
       "t": "부정의혹을 받고있는 행시 수석 최연소 합격자",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611280120350880&m=view",
       "nc": 104
-     }
-    },
-    {
-     "t": "[단독] 강남서 이별 통보한 40대 남친 흉기로 찌른 20대女 체포",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 99,
-     "issue_np": 2,
-     "issue_nc": 99,
-     "kw": [
-      "흉기",
-      "남친",
-      "체포",
-      "이별"
-     ],
-     "top_post": {
-      "t": "[단독] 강남서 이별 통보한 40대 남친 흉기로 찌른 20대女 체포",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611290120358830&m=view",
-      "nc": 99
      }
     },
     {
@@ -91,8 +91,8 @@
      "issue_np": 2,
      "issue_nc": 86,
      "kw": [
-      "산타",
-      "카리"
+      "카리",
+      "산타"
      ],
      "top_post": {
       "t": "(약후) 오늘자 산타 카리나 고화질",
@@ -108,8 +108,8 @@
      "issue_np": 4,
      "issue_nc": 65,
      "kw": [
-      "다이소",
       "속출",
+      "다이소",
       "모자",
       "피해자"
      ],
@@ -127,8 +127,8 @@
      "issue_np": 3,
      "issue_nc": 63,
      "kw": [
-      "한국",
-      "남자"
+      "남자",
+      "한국"
      ],
      "top_post": {
       "t": "한국남자들 참 불쌍해요",
@@ -157,8 +157,8 @@
   },
   {
    "name": "개드립",
-   "np": 14,
-   "nc": 337,
+   "np": 16,
+   "nc": 375,
    "topics": [
     {
      "t": "한국에서 일본인이 밥먹은거 보고 분노하는 한국인들",
@@ -204,9 +204,9 @@
      "issue_np": 2,
      "issue_nc": 50,
      "kw": [
+      "귀인",
       "교통사고",
-      "병원",
-      "귀인"
+      "병원"
      ],
      "top_post": {
       "t": "교통사고난 뒤 병원에서 귀인을 만남.",
@@ -215,39 +215,39 @@
      }
     },
     {
-     "t": "한글의 받침이라는 건 너무 미친 아이디어인 듯...",
+     "t": "싱글벙글 중국인이 vpn까지 써가며 트위터에 쓴글....",
      "nsite": 2,
-     "np_here": 1,
+     "np_here": 2,
      "nc_here": 40,
-     "issue_np": 2,
-     "issue_nc": 61,
+     "issue_np": 3,
+     "issue_nc": 51,
      "kw": [
-      "아이디어",
-      "한글",
-      "받침"
+      "트위터",
+      "중국인",
+      "VPN"
      ],
      "top_post": {
-      "t": "한글의 받침은 ㄹㅇ 미친 아이디어임.....",
-      "u": "https://www.dogdrip.net/dogdrip/737040501?sort_index=popular&page=1",
-      "nc": 40
+      "t": "트위터에서 한국 사람에게 뭐라하는 중국인들",
+      "u": "https://www.dogdrip.net/dogdrip/737216954?sort_index=popular&page=1",
+      "nc": 22
      }
     },
     {
      "t": "“고기 없어”… 고기 사라진 일본 교도소 밥상",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 33,
+     "nc_here": 39,
      "issue_np": 3,
-     "issue_nc": 153,
+     "issue_nc": 159,
      "kw": [
       "고기",
-      "밥상",
-      "교도소"
+      "교도소",
+      "밥상"
      ],
      "top_post": {
       "t": "\"고기는 비싸니까 주지 마라\" 교도소 식단서 빠져",
       "u": "https://www.dogdrip.net/dogdrip/737201382?sort_index=popular&page=1",
-      "nc": 33
+      "nc": 39
      }
     },
     {
@@ -258,15 +258,32 @@
      "issue_np": 3,
      "issue_nc": 28,
      "kw": [
+      "매매",
       "배우",
       "강남",
-      "AV",
-      "매매"
+      "AV"
      ],
      "top_post": {
       "t": "AV배우 강남 성매매 기획사 밝혀짐",
       "u": "https://www.dogdrip.net/dogdrip/737098564?sort_index=popular&page=1",
       "nc": 28
+     }
+    },
+    {
+     "t": "캐나다 안락사 근황..",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 27,
+     "issue_np": 3,
+     "issue_nc": 27,
+     "kw": [
+      "캐나다",
+      "안락사"
+     ],
+     "top_post": {
+      "t": "캐나다 안락사 근황..",
+      "u": "https://www.dogdrip.net/dogdrip/737184843?sort_index=popular&page=1",
+      "nc": 27
      }
     },
     {
@@ -277,40 +294,21 @@
      "issue_np": 2,
      "issue_nc": 86,
      "kw": [
-      "산타",
-      "카리"
+      "카리",
+      "산타"
      ],
      "top_post": {
       "t": "ㅇㅎ) 산타 카리나 새로운 각도",
       "u": "https://www.dogdrip.net/dogdrip/737098678?sort_index=popular&page=1",
       "nc": 22
      }
-    },
-    {
-     "t": "베트남 경제 유튜버가 본 한국",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 18,
-     "issue_np": 5,
-     "issue_nc": 58,
-     "kw": [
-      "한국",
-      "유튜버",
-      "경제",
-      "베트남"
-     ],
-     "top_post": {
-      "t": "베트남 경제 유튜버가 본 한국",
-      "u": "https://www.dogdrip.net/dogdrip/737114980?sort_index=popular&page=1",
-      "nc": 18
-     }
     }
    ]
   },
   {
    "name": "클리앙",
-   "np": 10,
-   "nc": 305,
+   "np": 9,
+   "nc": 284,
    "topics": [
     {
      "t": "김민석 퇴진집회의 기괴함",
@@ -318,10 +316,10 @@
      "np_here": 6,
      "nc_here": 199,
      "issue_np": 10,
-     "issue_nc": 230,
+     "issue_nc": 232,
      "kw": [
-      "김민석",
       "집회",
+      "김민석",
       "퇴진",
       "이재명"
      ],
@@ -339,31 +337,13 @@
      "issue_np": 3,
      "issue_nc": 84,
      "kw": [
-      "김민석",
-      "사퇴"
+      "사퇴",
+      "김민석"
      ],
      "top_post": {
       "t": "김민석 대표 사퇴각 떴네요",
       "u": "https://www.clien.net/service/board/park/19299695?od=T33&po=0&category=0&groupCd=clien_all",
       "nc": 73
-     }
-    },
-    {
-     "t": "한글의 받침이라는 건 너무 미친 아이디어인 듯...",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 21,
-     "issue_np": 2,
-     "issue_nc": 61,
-     "kw": [
-      "아이디어",
-      "한글",
-      "받침"
-     ],
-     "top_post": {
-      "t": "한글의 받침이라는 건 너무 미친 아이디어인 듯...",
-      "u": "https://www.clien.net/service/board/park/19299598?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 21
      }
     },
     {
@@ -381,6 +361,30 @@
       "t": "이강인 엘체전 리그 3호골",
       "u": "https://www.clien.net/service/board/park/19299832?od=T33&po=0&category=0&groupCd=clien_all",
       "nc": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "인스티즈",
+   "np": 1,
+   "nc": 57,
+   "topics": [
+    {
+     "t": "출산 두달 앞두고 남편이랑 처음으로 냉전..",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 57,
+     "issue_np": 2,
+     "issue_nc": 57,
+     "kw": [
+      "출산",
+      "남편"
+     ],
+     "top_post": {
+      "t": "출산 두달 앞두고 남편이랑 처음으로 냉전..",
+      "u": "https://www.instiz.net/pt/7929503?page=1&srt=3&k=",
+      "nc": 57
      }
     }
    ]
@@ -416,8 +420,8 @@
      "issue_np": 2,
      "issue_nc": 50,
      "kw": [
-      "저녁",
-      "주말"
+      "주말",
+      "저녁"
      ],
      "top_post": {
       "t": "아침에 보낸거 점심 지나서 읽고 저녁에 ㅇㅇ 하나 보냄 뭐했냐니까 걍 잤대 주말인데 하루종일 ...",
@@ -433,13 +437,38 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "자식",
-      "부모"
+      "부모",
+      "자식"
      ],
      "top_post": {
       "t": "아.. 애기가 죽은 건가봐....자식 잃은 부모 마음 누가 알까 심지어 너무 어린 애기인...",
       "u": "https://pann.nate.com/talk/375741350",
       "nc": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "아카라이브",
+   "np": 1,
+   "nc": 11,
+   "topics": [
+    {
+     "t": "싱글벙글 중국인이 vpn까지 써가며 트위터에 쓴글....",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 11,
+     "issue_np": 3,
+     "issue_nc": 51,
+     "kw": [
+      "트위터",
+      "중국인",
+      "VPN"
+     ],
+     "top_post": {
+      "t": "싱글벙글 중국인이 vpn까지 써가며 트위터에 쓴글....",
+      "u": "https://arca.live/b/live/190589428?p=1",
+      "nc": 11
      }
     }
    ]
@@ -457,8 +486,8 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "자식",
-      "부모"
+      "부모",
+      "자식"
      ],
      "top_post": {
       "t": "부모는 자식이 ㅈ살해서 죽으면 어떤 느낌이에요?",
@@ -474,9 +503,9 @@
      "issue_np": 3,
      "issue_nc": 7,
      "kw": [
-      "보험",
+      "이력",
       "쏘나타",
-      "이력"
+      "보험"
      ],
      "top_post": {
       "t": "보험이력 5600만원 쏘나타. jpg",
@@ -492,9 +521,9 @@
      "issue_np": 2,
      "issue_nc": 50,
      "kw": [
+      "귀인",
       "교통사고",
-      "병원",
-      "귀인"
+      "병원"
      ],
      "top_post": {
       "t": "교통사고난 뒤 병원에서 귀인을 만남",
@@ -543,88 +572,8 @@
    ]
   },
   {
-   "name": "더쿠",
-   "np": 4,
-   "nc": 0,
-   "topics": [
-    {
-     "t": "오늘 SBS 인기가요 1위 머무르",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 8,
-     "issue_nc": 40,
-     "kw": [
-      "가요",
-      "인기",
-      "참사"
-     ],
-     "top_post": {
-      "t": "Ai 노래가 1위한 오늘자 인기가요",
-      "u": "https://theqoo.net/hot/4421287763",
-      "nc": 0
-     }
-    },
-    {
-     "t": "베트남 경제 유튜버가 본 한국",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 58,
-     "kw": [
-      "한국",
-      "유튜버",
-      "경제",
-      "베트남"
-     ],
-     "top_post": {
-      "t": "각 외국 경제 유튜버들 저마다 \"우리가 옛날에는 한국보다 잘살았다!!\"",
-      "u": "https://theqoo.net/hot/4421065933",
-      "nc": 0
-     }
-    },
-    {
-     "t": "한국에서 일본인이 밥먹은거 보고 분노하는 한국인들",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 9,
-     "issue_nc": 71,
-     "kw": [
-      "일본인",
-      "한국",
-      "한국인",
-      "분노"
-     ],
-     "top_post": {
-      "t": "마운자로 쓸어가는 한국인에 화난 일본인",
-      "u": "https://theqoo.net/hot/4421361448",
-      "nc": 0
-     }
-    },
-    {
-     "t": "옆에서 본 산타 카리나",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 0,
-     "kw": [
-      "산타",
-      "카리나"
-     ],
-     "top_post": {
-      "t": "맘찍 터지고 있는 산타복 입은 카리나",
-      "u": "https://theqoo.net/hot/4421140523",
-      "nc": 0
-     }
-    }
-   ]
-  },
-  {
    "name": "디시인사이드",
-   "np": 9,
+   "np": 8,
    "nc": 0,
    "topics": [
     {
@@ -632,11 +581,11 @@
      "nsite": 5,
      "np_here": 2,
      "nc_here": 0,
-     "issue_np": 8,
-     "issue_nc": 40,
+     "issue_np": 7,
+     "issue_nc": 56,
      "kw": [
-      "가요",
       "인기",
+      "가요",
       "참사"
      ],
      "top_post": {
@@ -691,29 +640,12 @@
      "issue_nc": 28,
      "kw": [
       "여자",
-      "일본",
-      "남편"
+      "남편",
+      "일본"
      ],
      "top_post": {
       "t": "일본여자는 남편이 바람펴도 용서해준다?",
       "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482354&_dcbest=1&page=1",
-      "nc": 0
-     }
-    },
-    {
-     "t": "국민연금 3분기 202조 증발",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 13,
-     "kw": [
-      "국민연금",
-      "증발"
-     ],
-     "top_post": {
-      "t": "국민연금 3분기 202조 증발",
-      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482238&_dcbest=1&page=1",
       "nc": 0
      }
     },
@@ -743,8 +675,8 @@
      "issue_nc": 104,
      "kw": [
       "수석",
-      "연소",
-      "합격자"
+      "합격자",
+      "연소"
      ],
      "top_post": {
       "t": "최연소 행시 수석합격자 \"AI커닝, 반드시 들통날 것\"",
@@ -755,8 +687,8 @@
    ]
   },
   {
-   "name": "루리웹",
-   "np": 28,
+   "name": "더쿠",
+   "np": 5,
    "nc": 0,
    "topics": [
     {
@@ -764,11 +696,108 @@
      "nsite": 5,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 8,
-     "issue_nc": 40,
+     "issue_np": 7,
+     "issue_nc": 56,
      "kw": [
-      "가요",
       "인기",
+      "가요",
+      "참사"
+     ],
+     "top_post": {
+      "t": "Ai 노래가 1위한 오늘자 인기가요",
+      "u": "https://theqoo.net/hot/4421287763",
+      "nc": 0
+     }
+    },
+    {
+     "t": "베트남 경제 유튜버가 본 한국",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 5,
+     "issue_nc": 58,
+     "kw": [
+      "한국",
+      "유튜버",
+      "경제",
+      "베트남"
+     ],
+     "top_post": {
+      "t": "각 외국 경제 유튜버들 저마다 \"우리가 옛날에는 한국보다 잘살았다!!\"",
+      "u": "https://theqoo.net/hot/4421065933",
+      "nc": 0
+     }
+    },
+    {
+     "t": "한국에서 일본인이 밥먹은거 보고 분노하는 한국인들",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 9,
+     "issue_nc": 71,
+     "kw": [
+      "일본인",
+      "한국",
+      "한국인",
+      "분노"
+     ],
+     "top_post": {
+      "t": "마운자로 쓸어가는 한국인에 화난 일본인",
+      "u": "https://theqoo.net/hot/4421361448",
+      "nc": 0
+     }
+    },
+    {
+     "t": "캐나다 안락사 근황..",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 27,
+     "kw": [
+      "캐나다",
+      "안락사"
+     ],
+     "top_post": {
+      "t": "캐나다 안락사 근황 ㄷㄷㄷ",
+      "u": "https://theqoo.net/hot/4421479264",
+      "nc": 0
+     }
+    },
+    {
+     "t": "옆에서 본 산타 카리나",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 5,
+     "issue_nc": 0,
+     "kw": [
+      "산타",
+      "카리나"
+     ],
+     "top_post": {
+      "t": "맘찍 터지고 있는 산타복 입은 카리나",
+      "u": "https://theqoo.net/hot/4421140523",
+      "nc": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "루리웹",
+   "np": 29,
+   "nc": 0,
+   "topics": [
+    {
+     "t": "오늘 SBS 인기가요 1위 머무르",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 7,
+     "issue_nc": 56,
+     "kw": [
+      "인기",
+      "가요",
       "참사"
      ],
      "top_post": {
@@ -840,11 +869,11 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 153,
+     "issue_nc": 159,
      "kw": [
       "고기",
-      "밥상",
-      "교도소"
+      "교도소",
+      "밥상"
      ],
      "top_post": {
       "t": "고기 없어 세끼 5천원...고물가 교소도 밥상..",
@@ -911,7 +940,7 @@
   },
   {
    "name": "SLR클럽",
-   "np": 5,
+   "np": 4,
    "nc": 0,
    "topics": [
     {
@@ -922,31 +951,14 @@
      "issue_np": 3,
      "issue_nc": 28,
      "kw": [
+      "매매",
       "배우",
       "강남",
-      "AV",
-      "매매"
+      "AV"
      ],
      "top_post": {
       "t": "강남 S매매 AV배우 20명 중 2명 나옴",
       "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678455",
-      "nc": 0
-     }
-    },
-    {
-     "t": "국민연금 3분기 202조 증발",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 13,
-     "kw": [
-      "국민연금",
-      "증발"
-     ],
-     "top_post": {
-      "t": "국민연금 202조 증발 ㄷㄷ",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678433",
       "nc": 0
      }
     },
@@ -975,8 +987,8 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "자식",
-      "부모"
+      "부모",
+      "자식"
      ],
      "top_post": {
       "t": "자식이 50살 넘도록 결혼 안하면, 부모님이 답답해 하실까요 ?",
@@ -992,8 +1004,8 @@
      "issue_np": 3,
      "issue_nc": 84,
      "kw": [
-      "김민석",
-      "사퇴"
+      "사퇴",
+      "김민석"
      ],
      "top_post": {
       "t": "김민석 사퇴촉구 집회현황",
