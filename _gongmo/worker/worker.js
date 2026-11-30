@@ -638,6 +638,32 @@ export default {
         const hid = br && br[0] && br[0].meta ? br[0].meta.last_row_id : 0;
         return json(req, { ok: 1, id: hid || 0 });
       }
+      // 퍼널 이벤트(2026-11-30): 이름은 정해진 5개만. 처음 들어온 채널·캠페인을 같이 저장해 채널별 가입 전환을 본다
+      if (p === '/api/ev' && req.method === 'POST') {
+        const ua = req.headers.get('User-Agent') || '';
+        if (/bot|crawl|spider|slurp|headless|lighthouse|preview|python|curl|wget|go-http|axios|node-fetch|scrapy/i.test(ua)) return json(req, { ok: 1 });
+        const NM = ['quiz_graded', 'signup_cta_click', 'signup_complete', 'goal_set', 'push_granted'];
+        const nm = String(body.n || ''); if (!NM.includes(nm)) return json(req, { ok: 1 });
+        const d = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+        const vid = /^[0-9a-f]{16}$/.test(body.v || '') ? body.v : '';
+        if (!vid) return json(req, { ok: 1 });
+        const u = await me(req, env);
+        const sx = x => /^[a-z0-9_:.-]{0,40}$/i.test(x || '') ? (x || '').toLowerCase() : '';
+        await env.DB.prepare('INSERT INTO events (day, ts, vid, uid, name, meta, fs, fc) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')
+          .bind(d, now(), vid, u ? u.id : 0, nm, clean(String(body.m || ''), 60), sx(body.fs), sx(body.fc)).run();
+        return json(req, { ok: 1 });
+      }
+      // 퍼널 요약(관리자): 최근 14일 이벤트별 방문자 수, 처음 채널별 집계. 3분 캐시
+      if (p === '/api/admin/funnel') {
+        const u = await me(req, env); if (!u || !ADMINS.includes(u.id)) return err(req, '권한이 없어요.', 403);
+        const ck = 'funnel:v1', c = await env.DB.prepare('SELECT v FROM kvcache WHERE k = ? AND exp > ?').bind(ck, now()).first();
+        if (c && url.searchParams.get('fresh') !== '1') return json(req, JSON.parse(c.v));
+        const d14 = new Date(Date.now() + 9 * 3600e3 - 13 * 86400e3).toISOString().slice(0, 10);
+        const r = await env.DB.prepare('SELECT day, name, fs, COUNT(*) n, COUNT(DISTINCT vid) v FROM events WHERE day >= ? GROUP BY day, name, fs').bind(d14).all();
+        const out = { rows: r.results || [], cached: now() };
+        await env.DB.prepare('INSERT INTO kvcache (k, v, exp) VALUES (?, ?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v, exp = excluded.exp').bind(ck, JSON.stringify(out), now() + 180).run();
+        return json(req, out);
+      }
       // 읽음 신호(2026-10-20): 방문 1건당 한 번, 최대 스크롤 깊이(%)와 체류 초. hit 때 받은 id 와 같은 익명 방문 번호가 맞을 때만 갱신
       if (p === '/api/read' && req.method === 'POST') {
         const ua = req.headers.get('User-Agent') || '';

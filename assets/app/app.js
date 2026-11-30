@@ -30,6 +30,7 @@
     const sub = (await reg.pushManager.getSubscription()) || await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key() });
     await post('/api/push/sub', { sub: sub.toJSON(), cats: opt.cats, newc: opt.newc ? 1 : 0, dl: opt.dl ? 1 : 0, meal: opt.meal === false ? 0 : 1, fit: opt.fit ? 1 : 0, fh: opt.fh == null ? 19 : opt.fh, dl2: opt.dl2 ? 1 : 0 });
     put(opt);
+    try { window.jamEv && jamEv('push_granted', location.pathname); } catch (e) {}
     return reg;
   }
   async function unsubscribe() {

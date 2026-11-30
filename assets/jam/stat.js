@@ -205,7 +205,7 @@
     var np = { job: wiz.job, goal: wiz.goal, gdate: wiz.gdate, gstart: ymd(now) };
     if (!/^\d{4}-\d\d-\d\d$/.test(np.gdate)) { if (msg) msg.textContent = '날짜가 이상하다.'; return; }
     call('/api/me').then(function (m) { var pf = Object.assign({}, m.prefs || {}, np); return call('/api/prefs', { data: pf }); })
-      .then(function () { P = np; try { localStorage.setItem('jam_prof', JSON.stringify(np)); } catch (e) {} vnFrame('perfect_1', '좋아, 플랜 짰다. 도망치면 알림으로 쫓아간다.', '<button class="js-next" id="js-next">▶ 상태창 보기</button>', 'js-open'); document.getElementById('js-next').onclick = view; })
+      .then(function () { P = np; try { localStorage.setItem('jam_prof', JSON.stringify(np)); } catch (e) {} try { window.jamEv && jamEv('goal_set', np.goal); } catch (e) {} vnFrame('perfect_1', '좋아, 플랜 짰다. 도망치면 알림으로 쫓아간다.', '<button class="js-next" id="js-next">▶ 상태창 보기</button>', 'js-open'); document.getElementById('js-next').onclick = view; })
       .catch(function (e) { if (msg) msg.textContent = (e.message || '실패') + ' 다시 눌러라.'; });
   }
 

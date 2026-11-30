@@ -246,3 +246,7 @@ CREATE INDEX IF NOT EXISTS goal_req_status ON goal_req (status, created);
 
 -- 2026-11-27 이세계 상태창 기록(활동·문제 점수)을 회원 계정에 저장. 기존 DB 는 아래 CREATE 한 번 실행.
 CREATE TABLE IF NOT EXISTS jam_log (uid INTEGER PRIMARY KEY, data TEXT, updated INTEGER);
+
+-- 2026-11-30 퍼널 이벤트(기획_자기개발관리 P0): 문제 채점·가입 버튼·가입 완료·목표 설정·푸시 허용. 처음 들어온 채널(fs)·캠페인(fc)을 같이 저장
+CREATE TABLE IF NOT EXISTS events (id INTEGER PRIMARY KEY, day TEXT NOT NULL, ts INTEGER NOT NULL, vid TEXT NOT NULL, uid INTEGER NOT NULL DEFAULT 0, name TEXT NOT NULL, meta TEXT DEFAULT '', fs TEXT DEFAULT '', fc TEXT DEFAULT '');
+CREATE INDEX IF NOT EXISTS events_day ON events(day, name);

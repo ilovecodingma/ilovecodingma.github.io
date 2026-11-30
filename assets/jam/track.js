@@ -67,6 +67,28 @@
     try { window.dispatchEvent(new Event('jam:update')); } catch (e) {}
     return true;
   };
+  // ── 퍼널 이벤트(2026-11-30): 처음 들어온 채널을 한 번 기록해 두고, 이벤트마다 같이 보낸다. 운영 도메인에서만.
+  function first() {
+    try {
+      var f = JSON.parse(localStorage.getItem('jam_first') || 'null');
+      if (f && f.s) return f;
+      var q = new URLSearchParams(location.search), s = (q.get('src') || q.get('utm_source') || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 16).toLowerCase();
+      var c = (q.get('utm_campaign') || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 40).toLowerCase();
+      if (!s) { try { var h = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : ''; s = (h && h.indexOf('sungprofile.cloud') < 0) ? ('ref:' + h).slice(0, 40) : 'direct'; } catch (e) { s = 'direct'; } }
+      f = { s: s, c: c }; localStorage.setItem('jam_first', JSON.stringify(f)); return f;
+    } catch (e) { return { s: '', c: '' }; }
+  }
+  first();
+  window.jamEv = function (name, meta) {
+    try {
+      if (location.hostname !== 'sungprofile.cloud') return;
+      try { if (localStorage.getItem('jupjup_nohit') === '1') return; } catch (e) {}
+      var v = localStorage.getItem('jupjup_vid'); if (!/^[0-9a-f]{16}$/.test(v || '')) return;
+      var f = first(), t = ''; try { t = localStorage.getItem('jupjup_tok') || ''; } catch (e) {}
+      var h = { 'Content-Type': 'application/json' }; if (t) h.Authorization = 'Bearer ' + t;
+      fetch(API + '/api/ev', { method: 'POST', keepalive: true, headers: h, body: JSON.stringify({ n: name, m: String(meta || '').slice(0, 60), v: v, fs: f.s, fc: f.c }) }).catch(function () {});
+    } catch (e) {}
+  };
   window.jamQ = function (bank, n, score) {
     var x = ld(); x.q = x.q || []; x.d = x.d || {};
     x.q.push({ t: Date.now(), b: bank, n: n, s: score });
@@ -74,6 +96,7 @@
     var E = x.d[t] = x.d[t] || { v: {}, p: [] };
     E.v.quiz = (E.v.quiz || 0) + n;
     sv(x); pushLog(true);
+    try { window.jamEv('quiz_graded', bank); } catch (e) {}
     try { window.dispatchEvent(new Event('jam:update')); } catch (e) {}
   };
 })();

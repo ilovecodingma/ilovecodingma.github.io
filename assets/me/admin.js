@@ -34,3 +34,23 @@ ${card('찜', d.favs)}${card('냈어요', d.applied, `당첨 ${d.won}`)}${card('
 // 매 빌드 건강 점검 (/admin/health.json, 2026-10-18)
 fetch('/admin/health.json?t=' + Date.now()).then(r => r.json()).then(h => { const t = () => { const el = document.getElementById('hl'); if (!el) return setTimeout(t, 800);
   el.innerHTML = `<section style="margin:12px 0;padding:12px;border-radius:12px;background:${h.warn.length ? '#fef2f2' : '#ecfdf5'}"><h3>${h.warn.length ? '⚠️ 사이트 점검 경고' : '✅ 사이트 점검 정상'} <small>${h.at}</small></h3><p>사이트맵 ${h.sitemap}쪽 · 검색 제외 ${h.noindex_pct}% · 깨진 링크 ${h.broken} · 빈 페이지 ${h.empty} · 중복 제목 ${h.dup_titles} · 고아 ${h.orphans}</p>${h.warn.length ? '<p><b>' + h.warn.join(' / ') + '</b></p>' : ''}</section>`; }; t(); }).catch(() => {});
+
+// 퍼널 이벤트 (2026-11-30): 최근 14일 이벤트별 방문자 수와 처음 채널별 표
+(function () {
+  const J = window.JUP; if (!J || !J.st || !J.st.t) return;
+  const NM = [['quiz_graded', '문제 채점'], ['signup_cta_click', '가입 버튼'], ['signup_complete', '가입 완료'], ['goal_set', '목표 설정'], ['push_granted', '푸시 허용']];
+  const t = () => {
+    const A = document.getElementById('admin') || document.querySelector('main'); if (!A || !A.querySelector('h1')) return setTimeout(t, 800);
+    J.api('/api/admin/funnel').then(d => {
+      const tot = {}, bySrc = {};
+      for (const r of d.rows || []) { tot[r.name] = (tot[r.name] || 0) + r.v; const k = r.fs || '(없음)'; (bySrc[k] = bySrc[k] || {})[r.name] = ((bySrc[k] || {})[r.name] || 0) + r.v; }
+      const head = '<tr><th>처음 온 곳</th>' + NM.map(n => '<th>' + n[1] + '</th>').join('') + '</tr>';
+      const rows = Object.keys(bySrc).sort((a, b) => (bySrc[b].quiz_graded || 0) - (bySrc[a].quiz_graded || 0)).slice(0, 15).map(k => '<tr><td>' + J.esc(k) + '</td>' + NM.map(n => '<td>' + (bySrc[k][n[0]] || 0) + '</td>').join('') + '</tr>').join('');
+      const conv = tot.quiz_graded ? ((tot.signup_complete || 0) / tot.quiz_graded * 100).toFixed(1) + '%' : '-';
+      const sec = document.createElement('section'); sec.className = 'ad-fn';
+      sec.innerHTML = '<h2>🧭 가입 퍼널 (14일)</h2><p>' + NM.map(n => n[1] + ' ' + (tot[n[0]] || 0)).join(' · ') + ' · 가입 전환 ' + conv + '</p><div style="overflow-x:auto"><table>' + head + rows + '</table></div>';
+      A.appendChild(sec);
+    }).catch(() => {});
+  };
+  setTimeout(t, 1200);
+})();
