@@ -46,7 +46,7 @@ def build(banks):
         kw = KW.get(d['id'], '')
         toks = [t for t in re.split(r'[\s·()]+', d['name']) if len(t) >= 2 and not SKIP.match(t)]
         idx.append({'id': d['id'], 'name': d['name'], 'n': len(qs), 'kw': (kw + '|' + '|'.join(toks)).strip('|')})
-        out = [{'q': q['q'], 'c': q['choices'], 'a': q['answer'], 'e': q.get('explain', '')} for q in qs if not q.get('fig')]
+        out = [{'q': q['q'], 'c': q['choices'], 'a': q['answer'], 'e': q.get('explain', '')} for q in qs]
         json.dump({'id': d['id'], 'name': d['name'], 'qs': out}, open(os.path.join(od, 'b', d['id'] + '.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, separators=(',', ':'))
     json.dump(idx, open(os.path.join(od, 'idx.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, separators=(',', ':'))
     print('관련 시험 위젯 색인', len(idx))
@@ -68,11 +68,11 @@ def build_daily(banks):
     import random, datetime
     today = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).date().isoformat()
     rnd = random.Random('d3|' + today)
-    pool = [d for d in banks if any(not q.get('fig') for q in d['questions'])]
+    pool = list(banks)
     pick = rnd.sample(pool, min(3, len(pool)))
     qs = []
     for d in pick:
-        c = [q for q in d['questions'] if not q.get('fig')]
+        c = list(d['questions'])
         q = rnd.choice(c)
         qs.append({'b': d['id'], 'bn': d['name'], 'q': q['q'], 'c': q['choices'], 'a': q['answer'], 'e': q.get('explain', '')})
     od = os.path.join(ROOT, 'assets', 'daily'); os.makedirs(od, exist_ok=True)

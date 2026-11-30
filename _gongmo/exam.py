@@ -50,6 +50,12 @@ def _period(x, note=True):
     return (E(t) + (f' <small>({E(x["reg_note"])})</small>' if (note and x.get('reg_note')) else '')) if t else '-'
 
 
+def _closed(x):
+    import datetime as _dt
+    t = _dt.date.today().isoformat()
+    return bool(x.get('reg_end')) and x['reg_end'] < t <= (x.get('exam_date') or '0')[:10]
+
+
 def _badge(x):
     try:
         by = int(str(x.get('basis_year') or 0)[:4])
@@ -58,7 +64,7 @@ def _badge(x):
     if x.get('status') == '작년 시기' or (by and by < 2027):
         return '<span class="bd" title="2027년 공고 전이라 작년 일정이야">작년 기준</span>'
     if x.get('status') == '확정':
-        return '<span class="bd ok">확정</span>'
+        return '<span class="bd ok">확정</span>' + ('<span class="bd">접수 마감</span>' if _closed(x) else '')
     return f'<span class="bd">{E(x["status"])}</span>' if x.get('status') else ''
 
 
