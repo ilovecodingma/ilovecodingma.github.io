@@ -184,7 +184,7 @@ def pages(page):
     if not banks:
         return []
     try:
-        import hook_exam; hook_exam.build(banks)
+        import hook_exam; hook_exam.build(banks); hook_exam.build_daily(banks)
     except Exception as e:
         print('hook_exam 실패', e)
     urls = []
@@ -232,6 +232,7 @@ def pages(page):
         if _L:
             li += '<h2>' + _gn + ' <small>' + str(len(_L)) + '개</small></h2><ul>' + _li(_L) + '</ul>'
     hub = ('<div class="bk"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험</a> › 문제은행</p><h1>시험 문제은행</h1>'
+           '<div id="d3"></div><script defer src="/assets/daily/d3.js?v=1"></script>'
            '<p>시험별 연습문제. 풀고 풀이 봐. AI 에이전트가 만들고 다른 AI 에이전트가 검수했어.</p>'
            f'{li}</div>' + HUBJS + CSS + CSS2)
     page('/exam/bank/', '시험 문제은행 — 자격증·공무원·수능 무료 연습문제 — 가난한 박과장', '자격증·공무원·수능 시험별 연습문제를 풀고 정답과 해설, 근거 링크를 확인해. 틀린 문제만 다시 풀 수 있어.', hub, [('홈', '/'), ('시험', '/exam/'), ('문제은행', '/exam/bank/')])

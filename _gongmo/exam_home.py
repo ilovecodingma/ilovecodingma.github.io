@@ -129,6 +129,7 @@ def sections(ctx, ic):
     for x in ex:
         cnt[x.get('category')] = cnt.get(x.get('category'), 0) + 1
     out = hero(ic)
+    out += '<section class="ct-sec"><div id="d3"></div><script defer src="/assets/daily/d3.js?v=1"></script></section>'
     out += ('<section class="ct-sec" id="join"><div class="ct-hd"><h2>가입하면 해주는 것 <small>전부 무료</small></h2></div><ul class="ct-grid">'
             '<li><a class="ct-card" href="/me/"><span class="d far">상태창</span><h3>헬조선 생존 확률</h3><p>능력치 6개와 레벨. 활동할 때마다 바뀐다</p></a></li>'
             '<li><a class="ct-card" href="/me/"><span class="d far">플랜</span><h3>목표 · 기한 · 할 일</h3><p>시험·자격증·습관 중 골라라. 짜 준다</p></a></li>'
@@ -167,6 +168,12 @@ def sections(ctx, ic):
             f'<li><a href="{E(u)}">{E(t)}</a></li>' for u, t in ar) + '</ul></div>'
     if left or right:
         out += f'<section class="ct-sec"><div class="ct-two">{left}{right}</div></section>'
+    try:
+        _tp = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'home_top.json'), encoding='utf-8')).get('items', [])
+        if _tp:
+            out += '<section class="ct-sec">' + _hd('요즘 제일 많이 찾는 글', ('/money/guide/', '가이드 전체')) + '<ul class="ct-list">' + ''.join(f'<li><a href="{E(x["url"])}">{E(x["title"])}</a></li>' for x in _tp) + '</ul></section>'
+    except Exception:
+        pass
     n_c = ctx.get('n_contest')
     out += ('<section class="ct-sec">' + _hd('공모전', ('/contest/', '공모전 찾기'))
             + '<div class="ct-ban"><img src="/assets/ruri/o_sn_point.webp" alt="" width="84" height="116"><div><b>학생·취준생이 낼 수 있는 공모전'

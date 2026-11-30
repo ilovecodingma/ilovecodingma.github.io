@@ -61,3 +61,20 @@ def tag(path):
     if not HOOK_RX.match(path):
         return ''
     return '<div id="xhook" data-p="' + path + '"></div><script defer src="/assets/hook/hook.js?v=1"></script>'
+
+
+def build_daily(banks):
+    """오늘의 3문제: 날짜를 씨앗으로 서로 다른 시험 3곳에서 한 문제씩(그림 문제 제외). 빌드할 때마다 같은 날엔 같은 문제가 나온다."""
+    import random, datetime
+    today = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).date().isoformat()
+    rnd = random.Random('d3|' + today)
+    pool = [d for d in banks if any(not q.get('fig') for q in d['questions'])]
+    pick = rnd.sample(pool, min(3, len(pool)))
+    qs = []
+    for d in pick:
+        c = [q for q in d['questions'] if not q.get('fig')]
+        q = rnd.choice(c)
+        qs.append({'b': d['id'], 'bn': d['name'], 'q': q['q'], 'c': q['choices'], 'a': q['answer'], 'e': q.get('explain', '')})
+    od = os.path.join(ROOT, 'assets', 'daily'); os.makedirs(od, exist_ok=True)
+    json.dump({'day': today, 'qs': qs}, open(os.path.join(od, 'today.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, separators=(',', ':'))
+    print('오늘의 3문제', today, [x['b'] for x in qs])

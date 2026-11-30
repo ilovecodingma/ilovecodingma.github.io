@@ -703,6 +703,11 @@ export default {
           total,
           byDay: [...RU].filter(([dy]) => dy >= d14).map(([dy, o]) => ({ d: dy, v: o.v, pv: o.pv })).sort((p1, q1) => p1.d < q1.d ? -1 : 1),
           pages: rank(W7, x => x.path, 15).map(x => ({ path: x.k, pv: x.pv, v: x.v })),
+          cross: (() => {   // 2026-11-30 채널×랜딩 교차표: 방문자별 그날 첫 진입 행 기준, 채널마다 첫 도착 주소 상위 6
+            const m = new Map();
+            for (const x of firsts(W7)) { const c = chan(x.ref || ''), o = m.get(c) || { v: 0, p: new Map() }; o.v++; o.p.set(x.path, (o.p.get(x.path) || 0) + 1); m.set(c, o); }
+            return [...m].map(([c, o]) => ({ r: c, v: o.v, land: [...o.p].sort((p1, q1) => q1[1] - p1[1]).slice(0, 6).map(([pp, n]) => ({ path: pp, v: n })) })).sort((p1, q1) => q1.v - p1.v).slice(0, 12);
+          })(),
           refs: chans(W7), refsToday: chans(TD),
           cities: rank(W7, x => (x.country || '') + ' ' + (x.city || ''), 10).map(x => ({ c: x.k, v: x.v })),
           mobile: { m: new Set(W7.filter(x => x.mobile === 1).map(x => x.vid)).size, v: uv(W7) },
