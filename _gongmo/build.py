@@ -387,7 +387,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
     if ld:
         lds.append(ld)
     ldh = ''.join('<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False).replace('</', '<\\/') for x in lds)
-    nav = ''.join(f'<a href="/{s}/">{n}</a>' for s, n in NAV + ([('community', '원정대')] if COMM_API else []))
+    nav = ''.join(f'<a href="/{s}/">{n}</a>' for s, n in NAV)
     doc = f'''<!doctype html>
 <html lang="{lang}" data-built="{TODAY.isoformat()}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(t)}</title>
@@ -3212,7 +3212,7 @@ def prep_page():
 {say("o_desk", "공모전 하나 고르면 마감일에 맞춰 할 일을 날짜별로 짜 줄게. 체크하면서 따라오기만 하면 돼!")}
 <section id="prep" aria-label="공모전 준비 보드">
 <h2>🧰 준비 도구</h2><div class="pp-tools"><div class="pp-tool"><h3>📏 분량 계산기 <small>글자 수·원고지 매수·A4 쪽수</small></h3><div id="pp-count"><noscript>자바스크립트가 필요해.</noscript></div></div>
-<div class="pp-links"><a href="/lab/#diag"><b>🏆 내 문구 진단</b>슬로건·네이밍을 수상작 공식과 비교</a><a href="/lab/"><b>🔬 수상 연구소</b>실제 수상작과 분석</a><a href="/community/"><b>🚩 원정대</b>같이 할 팀원 찾기</a><a href="/qa/"><b>💬 고민 해결</b>준비하다 막힌 것들</a></div></div>
+<div class="pp-links"><a href="/lab/#diag"><b>🏆 내 문구 진단</b>슬로건·네이밍을 수상작 공식과 비교</a><a href="/lab/"><b>🔬 수상 연구소</b>실제 수상작과 분석</a><a href="/qa/"><b>💬 고민 해결</b>준비하다 막힌 것들</a></div></div>
 <section id="tips"><h2>🍯 장르별 공모전 꿀팁 <small>루리 팁 + 회원들이 직접 나눈 팁</small></h2><div class="tp-chips"></div><ul class="tp-list">{seed}</ul><div class="tp-form"></div></section>
 </section><link rel="stylesheet" href="/assets/prep/prep.css?v=3"><script defer src="/assets/prep/prep.js?v=3"></script>'''
     page('/prep/', '루리의 공모전 준비실 — 마감 역산 일정·체크리스트·꿀팁', '공모전을 고르면 마감일에 맞춘 준비 일정과 장르별 체크리스트를 만들어 줘. 슬로건·수기·디자인·영상·사진·정책 제안 꿀팁과 분량 계산기까지.',
@@ -6124,7 +6124,7 @@ def all_page():
                        ('/satire/', '루리 풍자', '매일 한 컷 만평'), ('/mag/', '데일리 매거진', '이슈 리딩·하루 정보 한 장'), ('/review/', '루리의 평론', '이슈·정책 해설 칼럼')]),
          ('📊 투자 정보', [('/analyst/', '애널리스트 분석', '목표가 상향·하향 노드 트리'), ('/analyst/coin/btc/', '코인 전망', '비트코인·이더리움 강세·약세')]),
          ('🏆 공모전', [('/', '공모전 추천 상담', '질문 몇 개로 딱 맞는 공모전'), ('/cat/literature/', '분야별 공모전', '문학·아이디어·디자인·영상·IT·요리'), ('/prep/', '준비실', '마감 역산 일정·체크리스트·꿀팁'),
-                       ('/lab/', '수상 연구소', '수상작 분석·당선 공식'), ('/community/', '원정대', '같이 나갈 팀 모으기'), ('/guide/', '응모 가이드', '공모전 처음이라면')]),
+                       ('/lab/', '수상 연구소', '수상작 분석·당선 공식'), ('/guide/', '응모 가이드', '공모전 처음이라면')]),
          ('💰 생활 정보', [('/apply/', '지원금·청약', '청년 지원금·청약 일정'), ('/event/', '경품 이벤트', '응모만 하면 되는 이벤트'), ('/fridge/', '냉장고 파먹기', '있는 재료로 오늘 메뉴'), ('/qa/', '고민 해결', '실제 고민에 답 정리')]),
          ('⚙️ 더 보기', [('/app/', '앱·알림', '홈 화면 설치·폰 알림'), ('/me/', '내 공간', '찜·응모 기록'), ('/ailog/', 'AI 제작 로그', '이 사이트를 만든 방법'), ('/plaza/', '줍줍 광장', '내 글·레시피·썰 올리기')])]
     body = '<p class="bc"><a href="/">홈</a> › 전체 메뉴</p><h1>☰ 루리 줍줍 전체 메뉴</h1>' + ''.join(
@@ -7404,20 +7404,14 @@ def community(live=()):
     # 팀 만들 때 고르는 공모전 목록 (진행 중만)
     with open(os.path.join(ROOT, 'assets', 'community', 'contests.json'), 'w', encoding='utf-8', newline='\n') as f:
         json.dump([{'id': c['id'], 't': c['title'], 'e': c['end'], 'p': c.get('prize', ''), 'pv': c.get('pv', 0), 'g': (c.get('tags') or [''])[0], 'i': CAT_ICON.get((c.get('tags') or ['기타'])[0], '💗'), 'th': c.get('th', 0)} for c in live], f, ensure_ascii=False, separators=(',', ':'))
-    page('/community/', '공모전 원정대 · 커뮤니티', '공모전에 같이 나갈 사람을 찾는 루리 줍줍 원정대. 원정대를 꾸리고 대원을 모아.',
-         f'''<p class="bc"><a href="/">홈</a> › 커뮤니티</p><h1 class="vn-h1">🚩 공모전 원정대</h1>
-<section id="vn" aria-label="루리와 공모전 원정대 찾기"></section>
-<button class="btn2 cm-join-cta" hidden>무료 가입 · 로그인 (이메일만 있으면 돼)</button>
-<div class="cm-tabs"><button data-k="team">🚩 전체 원정대</button><button data-k="crew">🙋 동료 찾기</button><button data-k="board">💬 후기·질문</button></div>
-<section id="cm-teams" data-all data-tab="team"></section>
-<section id="cm-crew" data-all data-tab="crew" hidden></section><section id="cm-board" data-all data-tab="board" hidden></section>
-<script defer src="/assets/community/vn.js?v=8"></script>''', [('루리 줍줍', '/'), ('커뮤니티', '/community/')])
+    page('/community/', '내 상태창으로 이동', '원정대는 없어졌어. 자기개발은 내 상태창에서 관리해.',
+         '<meta http-equiv="refresh" content="0;url=/me/"><p>원정대는 없어졌다. <a href="/me/">내 상태창으로 가</a>.</p>', [('홈', '/')], noindex=True)
 
 
 def me_pages():
     """내 공간(가입 혜택 모음) · 관리자 (2026-10-17)"""
     page('/me/', '내 공간 — 찜·응모 기록·마감 알림', '찜한 공모전·청약, 응모 기록, 마감 알림 메일, 자격 프로필, 청약 가점 계산기를 한곳에서.',
-         '''<div id="jam-stat"></div><link rel="stylesheet" href="/assets/jam/stat.css?v=1"><script defer src="/assets/jam/stat.js?v=1"></script><section id="me" aria-label="내 공간"></section>''' + (('<section class="me-sec"><h2>💬 톡방</h2><p class="note">공모전·지원금 마감 소식을 매일 나눠.</p><p class="ft-c">' + comm_btns() + '</p></section>') if COMM_LINKS else '') + '''<link rel="stylesheet" href="/assets/me/me.css?v=4"><script defer src="/assets/me/me.js?v=6"></script>''', [('루리 줍줍', '/'), ('내 공간', '/me/')])
+         '''<div id="jam-stat"></div><link rel="stylesheet" href="/assets/jam/stat.css?v=1"><script defer src="/assets/jam/stat.js?v=1"></script><section id="me" aria-label="내 공간"></section>''' + (('<section class="me-sec"><h2>💬 톡방</h2><p class="note">공모전·지원금 마감 소식을 매일 나눠.</p><p class="ft-c">' + comm_btns() + '</p></section>') if COMM_LINKS else '') + '''<link rel="stylesheet" href="/assets/me/me.css?v=4"><script defer src="/assets/me/me.js?v=7"></script>''', [('루리 줍줍', '/'), ('내 공간', '/me/')])
     page('/login/', '로그인', '루리 줍줍 로그인 — 내 공간으로 이동해.', '<p>내 공간으로 이동하고 있어… <a href="/me/">이동하지 않으면 여기를 눌러 줘</a></p><script>location.replace("/me/"+location.search+location.hash)</script>', noindex=True)   # 2026-10-19 /login/ 404 → 내 공간(로그인 화면 포함)
     page('/admin/', '관리자', '관리자', '''<section id="admin"></section><section id="gsc-admin"></section><link rel="stylesheet" href="/assets/me/me.css?v=4"><script defer src="/assets/me/admin.js?v=7"></script>''', noindex=True)
 

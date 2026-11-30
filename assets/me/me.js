@@ -64,7 +64,7 @@
 <label>주택 <select data-k="house">${['선택 안 함', '무주택', '1주택', '다주택'].map(v => `<option${P.house === v ? ' selected' : ''}>${v}</option>`).join('')}</select></label></div><p class="note me-saved"></p></section>
 ${gjHTML()}
 <section class="me-sec"><h2>🏆 내 문구 진단 기록</h2><ul class="me-list">${lab.map(h => `<li><q>${esc(h.q)}</q> <b>${h.score}점</b> <small>${esc(h.th || '')}</small></li>`).join('') || '<li class="note"><a href="/lab/#diag">수상 연구소</a>에서 문구를 진단하면 여기 남는다.</li>'}</ul></section>
-<section class="me-sec me-links"><a href="/community/">🚩 원정대</a><a href="/lab/">🏆 수상 연구소</a><a href="/">💬 루리 상담</a></section>`;
+<section class="me-sec me-links"><a href="/exam/bank/">📝 문제은행</a><a href="/lab/">🏆 수상 연구소</a><a href="/">💬 루리 상담</a></section>`;
     (function () {   // 2026-11-27 프로필 개편: 활동 기록(28일) 위로, 예전 공모전·청약 기능은 접는다
       var A = {}; try { A = JSON.parse(localStorage.getItem('jam_act') || '{}'); } catch (e) {}
       var D = A.d || {}, cells = '', tot = 0, days = 0, now = new Date();
