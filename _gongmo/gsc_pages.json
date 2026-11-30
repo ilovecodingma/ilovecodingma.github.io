@@ -1,36 +1,40 @@
 {
- "at": "2026-11-23 09:41",
+ "at": "2026-11-30 09:41",
  "sample": 90,
  "errors": 0,
- "sitemap_urls": 1560,
- "indexed_in_sample": 41,
- "indexed_pct": 45.6,
+ "sitemap_urls": 1351,
+ "indexed_in_sample": 46,
+ "indexed_pct": 51.1,
  "states": [
   [
    "Submitted and indexed",
-   41
+   46
   ],
   [
    "Discovered - currently not indexed",
-   27
+   30
   ],
   [
    "URL is unknown to Google",
-   21
+   12
   ],
   [
    "Excluded by ‘noindex’ tag",
+   1
+  ],
+  [
+   "Not found (404)",
    1
   ]
  ],
  "top3_not_indexed": [
   [
    "Discovered - currently not indexed",
-   27
+   30
   ],
   [
    "URL is unknown to Google",
-   21
+   12
   ],
   [
    "Excluded by ‘noindex’ tag",
@@ -72,6 +76,11 @@
   {
    "at": "2026-11-23 09:41",
    "indexed_pct": 45.6,
+   "sample": 90
+  },
+  {
+   "at": "2026-11-30 09:41",
+   "indexed_pct": 51.1,
    "sample": 90
   }
  ]

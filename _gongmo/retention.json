@@ -1,87 +1,87 @@
 {
- "at": "2026-11-23 09:20",
- "since": "2026-11-09",
+ "at": "2026-11-30 09:20",
+ "since": "2026-11-16",
  "stable_since": "2026-10-20",
  "days_observed": 15,
- "visitors": 6321,
- "returning_2plus_days": 164,
+ "visitors": 6589,
+ "returning_2plus_days": 200,
  "daily": [
-  {
-   "day": "2026-11-09",
-   "visitors": 379,
-   "returning": 0
-  },
-  {
-   "day": "2026-11-10",
-   "visitors": 406,
-   "returning": 7
-  },
-  {
-   "day": "2026-11-11",
-   "visitors": 360,
-   "returning": 10
-  },
-  {
-   "day": "2026-11-12",
-   "visitors": 378,
-   "returning": 6
-  },
-  {
-   "day": "2026-11-13",
-   "visitors": 344,
-   "returning": 14
-  },
-  {
-   "day": "2026-11-14",
-   "visitors": 185,
-   "returning": 13
-  },
-  {
-   "day": "2026-11-15",
-   "visitors": 214,
-   "returning": 12
-  },
   {
    "day": "2026-11-16",
    "visitors": 387,
-   "returning": 19
+   "returning": 0
   },
   {
    "day": "2026-11-17",
    "visitors": 653,
-   "returning": 28
+   "returning": 13
   },
   {
    "day": "2026-11-18",
    "visitors": 507,
-   "returning": 12
+   "returning": 11
   },
   {
    "day": "2026-11-19",
    "visitors": 1113,
-   "returning": 23
+   "returning": 17
   },
   {
    "day": "2026-11-20",
    "visitors": 996,
-   "returning": 37
+   "returning": 30
   },
   {
    "day": "2026-11-21",
    "visitors": 300,
-   "returning": 28
+   "returning": 23
   },
   {
    "day": "2026-11-22",
    "visitors": 243,
-   "returning": 27
+   "returning": 26
   },
   {
    "day": "2026-11-23",
-   "visitors": 99,
-   "returning": 7
+   "visitors": 483,
+   "returning": 34
+  },
+  {
+   "day": "2026-11-24",
+   "visitors": 385,
+   "returning": 23
+  },
+  {
+   "day": "2026-11-25",
+   "visitors": 400,
+   "returning": 26
+  },
+  {
+   "day": "2026-11-26",
+   "visitors": 383,
+   "returning": 25
+  },
+  {
+   "day": "2026-11-27",
+   "visitors": 418,
+   "returning": 30
+  },
+  {
+   "day": "2026-11-28",
+   "visitors": 319,
+   "returning": 27
+  },
+  {
+   "day": "2026-11-29",
+   "visitors": 225,
+   "returning": 35
+  },
+  {
+   "day": "2026-11-30",
+   "visitors": 103,
+   "returning": 6
   }
  ],
  "note": "같은 방문 번호가 2일 이상 방문한 비율. 번호는 브라우저 저장소 기준이라 브라우저·기기를 바꾸거나 저장소를 지우면 새 방문자로 셈해요.",
- "rate": 2.6
+ "rate": 3.0
 }
