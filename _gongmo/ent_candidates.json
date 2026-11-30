@@ -1,6 +1,6 @@
 {
- "at": "2026-11-30 09:30",
- "nitems": 502,
+ "at": "2026-11-30 10:30",
+ "nitems": 514,
  "cands": [
   {
    "kw": "결혼",
@@ -14,7 +14,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 22,
+   "n": 23,
    "headlines": [
     {
      "src": "동아일보",
@@ -39,6 +39,41 @@
    ]
   },
   {
+   "kw": "결국",
+   "nsrc": 6,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "남편의 눈물…아내, 결국 제작진에 긴급 SOS (결혼 지옥)",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135112526/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
+     "link": "https://www.hankyung.com/article/202611274651H"
+    },
+    {
+     "src": "세계일보",
+     "title": "AI 가수 머무르, 결국 음악방송까지 장악…'인기가요' 이례적인 1위",
+     "link": "https://www.segye.com/newsView/20261129510348"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "성형 논란 ‘미코 眞’ 우지원 딸 우서윤, 결국 “치아 시술” 당당 고백",
+     "link": "https://biz.heraldcorp.com/article/10953513"
+    }
+   ]
+  },
+  {
    "kw": "깜짝",
    "nsrc": 6,
    "srcs": [
@@ -49,7 +84,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 9,
    "headlines": [
     {
      "src": "동아일보",
@@ -70,76 +105,6 @@
      "src": "SBS",
      "title": "갓세븐 마크, 손편지로 깜짝 결혼 발표…\"소중한 사람과 인생 함께하기로 결심\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869292&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "마크",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "갓세븐 마크, 자필 편지로 깜짝 결혼 발표",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112447/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "[전문] 갓세븐 마크 결혼발표 “소중한 사람 생겨…인생 함께하기로”",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112372/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
-     "link": "https://www.hankyung.com/article/202611307975H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“갑작스러운 소식 많이 놀라실수도”…갓세븐 마크, ‘깜짝 손편지’로 결혼 발표",
-     "link": "https://biz.heraldcorp.com/article/10953120"
-    }
-   ]
-  },
-  {
-   "kw": "갓세븐",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "갓세븐 마크, 자필 편지로 깜짝 결혼 발표",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112447/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "[전문] 갓세븐 마크 결혼발표 “소중한 사람 생겨…인생 함께하기로”",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112372/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
-     "link": "https://www.hankyung.com/article/202611307975H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“갑작스러운 소식 많이 놀라실수도”…갓세븐 마크, ‘깜짝 손편지’로 결혼 발표",
-     "link": "https://biz.heraldcorp.com/article/10953120"
     }
    ]
   },
@@ -179,37 +144,72 @@
    ]
   },
   {
-   "kw": "눈물",
+   "kw": "갓세븐",
    "nsrc": 6,
    "srcs": [
     "SBS",
     "뉴시스",
     "동아일보",
-    "세계일보",
     "조선일보",
-    "한국경제"
+    "한국경제",
+    "헤럴드경제"
    ],
    "n": 7,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "남편의 눈물…아내, 결국 제작진에 긴급 SOS (결혼 지옥)",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112526/1"
+     "title": "갓세븐 마크, 자필 편지로 깜짝 결혼 발표",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135112447/1"
     },
     {
      "src": "한국경제",
-     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
-     "link": "https://www.hankyung.com/article/2026112860637"
+     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
+     "link": "https://www.hankyung.com/article/202611307975H"
     },
     {
-     "src": "세계일보",
-     "title": "베스티 \"5년 활동 정산서엔 마이너스 1억…많이 버거웠다\" 눈물",
-     "link": "https://www.segye.com/newsView/20261129508358"
+     "src": "헤럴드경제",
+     "title": "“갑작스러운 소식 많이 놀라실수도”…갓세븐 마크, ‘깜짝 손편지’로 결혼 발표",
+     "link": "https://biz.heraldcorp.com/article/10953120"
     },
     {
      "src": "SBS",
-     "title": "'최대주주 특혜 논란' 이정재, 수척해진 모습으로 공식 석상…고인 떠올리며 눈물",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008864834&plink=RSSLINK&cooper=RSSREADER"
+     "title": "갓세븐 마크, 손편지로 깜짝 결혼 발표…\"소중한 사람과 인생 함께하기로 결심\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869292&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "마크",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "갓세븐 마크, 자필 편지로 깜짝 결혼 발표",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135112447/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
+     "link": "https://www.hankyung.com/article/202611307975H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“갑작스러운 소식 많이 놀라실수도”…갓세븐 마크, ‘깜짝 손편지’로 결혼 발표",
+     "link": "https://biz.heraldcorp.com/article/10953120"
+    },
+    {
+     "src": "SBS",
+     "title": "갓세븐 마크, 손편지로 깜짝 결혼 발표…\"소중한 사람과 인생 함께하기로 결심\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869292&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -249,51 +249,84 @@
    ]
   },
   {
-   "kw": "인생",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[전문] 갓세븐 마크 결혼발표 “소중한 사람 생겨…인생 함께하기로”",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112372/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
-     "link": "https://www.hankyung.com/article/202611307975H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘48년 격투 인생 마침표’ 추성훈 “팬 덕분에 마지막까지 서 있었다”",
-     "link": "https://biz.heraldcorp.com/article/10952720"
-    },
-    {
-     "src": "SBS",
-     "title": "갓세븐 마크, 손편지로 깜짝 결혼 발표…\"소중한 사람과 인생 함께하기로 결심\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869292&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "결국",
+   "kw": "만원",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
     "동아일보",
     "세계일보",
-    "조선일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'연인 폭행' 황철순, 민사 항소심도 패소 \"1천550만원 배상\"",
+     "link": "https://www.yna.co.kr/view/AKR20261124076300004"
+    },
+    {
+     "src": "동아일보",
+     "title": "“시간당 최대 1000만원”, 유명 AV배우 성매매 일당 적발",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135113229/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "누적 200억 기부한 김장훈, 64세 초혼 도전…“전 재산 6300만원”",
+     "link": "https://www.segye.com/newsView/20261130502631"
+    },
+    {
+     "src": "세계일보",
+     "title": "'63세 초혼 최고령' 김장훈 \"전 재산 6300만원\"",
+     "link": "https://www.segye.com/newsView/20261130501098"
+    }
+   ]
+  },
+  {
+   "kw": "재혼",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "방송인 김새롬, 비연예인과 재혼…\"오래도록 사랑하겠다\"",
+     "link": "https://www.yna.co.kr/view/AKR20261124150400005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘재혼 황후’ 이세영, 제국의 운명 뒤흔드는 ‘햇살 악녀’로 [인터뷰]",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135108857/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘재혼 황후’ 타이틀롤 짊어진 신민아 “눈물이 다 날 정도였죠.” [인터뷰]",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135108643/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "'12월 재혼' 서인영, 예비남편과 러브 스토리 공개…\"연락 끊으려다 키스했다\"",
+     "link": "https://www.segye.com/newsView/20261129510960"
+    }
+   ]
+  },
+  {
+   "kw": "눈물",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보",
     "한국경제"
    ],
-   "n": 11,
+   "n": 6,
    "headlines": [
     {
      "src": "동아일보",
@@ -301,19 +334,19 @@
      "link": "https://sports.donga.com/ent/article/all/20261130/135112526/1"
     },
     {
-     "src": "동아일보",
-     "title": "박경혜, 엘리베이터도 없는 14평 새집서 결국 울컥",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112304/1"
-    },
-    {
      "src": "한국경제",
-     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
-     "link": "https://www.hankyung.com/article/202611274651H"
+     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
+     "link": "https://www.hankyung.com/article/2026112860637"
     },
     {
      "src": "세계일보",
-     "title": "AI 가수 머무르, 결국 음악방송까지 장악…'인기가요' 이례적인 1위",
-     "link": "https://www.segye.com/newsView/20261129510348"
+     "title": "베스티 \"5년 활동 정산서엔 마이너스 1억…많이 버거웠다\" 눈물",
+     "link": "https://www.segye.com/newsView/20261129508358"
+    },
+    {
+     "src": "SBS",
+     "title": "'최대주주 특혜 논란' 이정재, 수척해진 모습으로 공식 석상…고인 떠올리며 눈물",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008864834&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -327,7 +360,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -361,7 +394,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -386,36 +419,202 @@
    ]
   },
   {
-   "kw": "소중한",
+   "kw": "만남",
    "nsrc": 5,
    "srcs": [
     "SBS",
-    "뉴시스",
     "동아일보",
-    "조선일보",
-    "한국경제"
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "[전문] 갓세븐 마크 결혼발표 “소중한 사람 생겨…인생 함께하기로”",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112372/1"
+     "src": "연합뉴스",
+     "title": "악연 같은 박민영·육성재의 첫 만남…'나인 투 식스' 3.6% 출발",
+     "link": "https://www.yna.co.kr/view/AKR20261126036100005"
     },
     {
-     "src": "한국경제",
-     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
-     "link": "https://www.hankyung.com/article/202611307975H"
+     "src": "동아일보",
+     "title": "현실과 버추얼의 만남…라이즈·플레이브, 특급 협업곡 ‘로우키’ 오늘(30일) 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135112753/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "'1박2일' 멤버들, 리센느와 깜짝 만남…원이 \"선배님들보다 더 웃길 수 있어요\"",
+     "link": "https://www.segye.com/newsView/20261129510636"
     },
     {
      "src": "SBS",
-     "title": "갓세븐 마크, 손편지로 깜짝 결혼 발표…\"소중한 사람과 인생 함께하기로 결심\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869292&plink=RSSLINK&cooper=RSSREADER"
+     "title": "'푸른길' 손석구 \"'한-일 대표 배우의 만남' 의미 부여, 설레는 포인트\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863304&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "김종국",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "김종국, 결혼식 축의금 1위는 하하…별은 초대도 못 받아 (옥문아)",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135113064/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "김종국, 비공개 결혼 이어 웨딩사진도 안 찍었다…유재석 “신부 있는 거 맞냐”",
+     "link": "https://www.segye.com/newsView/20261130502045"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘62억 집 산 짠돌이’ 김종국 “웨딩사진 안 찍었다”…“1960년대서 왔나”",
+     "link": "https://biz.heraldcorp.com/article/10953060"
     },
     {
      "src": "뉴시스",
-     "title": "갓세븐 마크, 깜짝 결혼 발표…\"소중한 사람과 인생 함께하기로\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003887913"
+     "title": "극비 결혼 김종국 \"웨딩사진 없다\" 유재석 \"결혼한 거 맞냐\"",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887825"
+    }
+   ]
+  },
+  {
+   "kw": "내년",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 18,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "전북은행, 내년 2월까지 금·토에 독립영화 무료 상영",
+     "link": "https://www.yna.co.kr/view/AKR20261130039300055"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "에이티즈, 내년 3월 런던서 '제로 투 올' 유럽 투어 출발",
+     "link": "https://www.yna.co.kr/view/AKR20261128033900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] FT아일랜드, 내년 1월 아시아 투어 '에프티소드'",
+     "link": "https://www.yna.co.kr/view/AKR20261127043700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'잔혹한 천사의 테제' 부른 日 다카하시 요코 내년 2월 내한",
+     "link": "https://www.yna.co.kr/view/AKR20261126175200005"
+    }
+   ]
+  },
+  {
+   "kw": "일의",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "사토 총감 응징한 김유정…'100일의 거짓말' 14.3%로 종영",
+     "link": "https://www.yna.co.kr/view/AKR20261130034600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "김유정, 박진영 잃고 맞은 광복…14.3% 자체 최고 (100일의 거짓말)",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135112690/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "김유정, 박진영 잃고 맞이한 광복 결말 (100일의 거짓말)",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135112667/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김유정, 진선규 응징하고 광복 맞았다…'100일의 거짓말' 14.3%로 종영",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888135"
+    }
+   ]
+  },
+  {
+   "kw": "김유정",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "사토 총감 응징한 김유정…'100일의 거짓말' 14.3%로 종영",
+     "link": "https://www.yna.co.kr/view/AKR20261130034600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "김유정, 박진영 잃고 맞은 광복…14.3% 자체 최고 (100일의 거짓말)",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135112690/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "김유정, 박진영 잃고 맞이한 광복 결말 (100일의 거짓말)",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135112667/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김유정, 진선규 응징하고 광복 맞았다…'100일의 거짓말' 14.3%로 종영",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888135"
+    }
+   ]
+  },
+  {
+   "kw": "거짓말",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "사토 총감 응징한 김유정…'100일의 거짓말' 14.3%로 종영",
+     "link": "https://www.yna.co.kr/view/AKR20261130034600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "김유정, 박진영 잃고 맞은 광복…14.3% 자체 최고 (100일의 거짓말)",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135112690/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "김유정, 박진영 잃고 맞이한 광복 결말 (100일의 거짓말)",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135112667/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김유정, 진선규 응징하고 광복 맞았다…'100일의 거짓말' 14.3%로 종영",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888135"
     }
    ]
   },
@@ -428,7 +627,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 9,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -453,11 +652,11 @@
    ]
   },
   {
-   "kw": "만원",
+   "kw": "어벤져스",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
-    "세계일보",
+    "SBS",
+    "동아일보",
     "연합뉴스",
     "조선일보"
    ],
@@ -465,23 +664,56 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "'연인 폭행' 황철순, 민사 항소심도 패소 \"1천550만원 배상\"",
-     "link": "https://www.yna.co.kr/view/AKR20261124076300004"
+     "title": "'어벤져스: 둠스데이', 국내서도 아이맥스 상영 안 한다",
+     "link": "https://www.yna.co.kr/view/AKR20261128044800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "돌아온 토르부터 ‘캡아 연인’ 페기 카터까지…‘어벤져스: 둠스데이’ 새 스틸",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135112513/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘어벤져스: 둠스데이’ 아이맥스 상영 안한다…인피니티 비전 승부수 통할까",
+     "link": "https://sports.donga.com/ent/article/all/20261129/135108527/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'어벤져스: 둠스데이', 아이맥스 대신 '인피니티 비전'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869001&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "진짜",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "김우리, 종부세 고지서에 분노 “진짜 미쳤구나” [DA★]",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135113055/1"
     },
     {
      "src": "세계일보",
-     "title": "누적 200억 기부한 김장훈, 64세 초혼 도전…“전 재산 6300만원”",
-     "link": "https://www.segye.com/newsView/20261130502631"
-    },
-    {
-     "src": "세계일보",
-     "title": "'63세 초혼 최고령' 김장훈 \"전 재산 6300만원\"",
-     "link": "https://www.segye.com/newsView/20261130501098"
+     "title": "'왕사남' 착시일 뿐…한국영화 올해가 진짜 최악이다",
+     "link": "https://www.segye.com/newsView/20261130500070"
     },
     {
      "src": "뉴시스",
-     "title": "'63세 초혼 최고령' 김장훈 \"전 재산 6300만원\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003887889"
+     "title": "김재중, AI 음원 지상파 음방 1위에 \"진짜 1위는 무대 위 가수들\"",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888046"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'왕사남' 착시일 뿐…한국영화 올해가 진짜 최악이다",
+     "link": "https://www.newsis.com/view/NISX20261127_0003885908"
     }
    ]
   },
@@ -519,204 +751,6 @@
    ]
   },
   {
-   "kw": "어벤져스",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이', 국내서도 아이맥스 상영 안 한다",
-     "link": "https://www.yna.co.kr/view/AKR20261128044800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "돌아온 토르부터 ‘캡아 연인’ 페기 카터까지…‘어벤져스: 둠스데이’ 새 스틸",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112513/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘어벤져스: 둠스데이’ 아이맥스 상영 안한다…인피니티 비전 승부수 통할까",
-     "link": "https://sports.donga.com/ent/article/all/20261129/135108527/1"
-    },
-    {
-     "src": "SBS",
-     "title": "'어벤져스: 둠스데이', 아이맥스 대신 '인피니티 비전'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869001&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "재혼",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "방송인 김새롬, 비연예인과 재혼…\"오래도록 사랑하겠다\"",
-     "link": "https://www.yna.co.kr/view/AKR20261124150400005"
-    },
-    {
-     "src": "세계일보",
-     "title": "'12월 재혼' 서인영, 예비남편과 러브 스토리 공개…\"연락 끊으려다 키스했다\"",
-     "link": "https://www.segye.com/newsView/20261129510960"
-    },
-    {
-     "src": "뉴시스",
-     "title": "재혼 서인영 \"6세 연상 초혼 예비신랑에 미안\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003887890"
-    },
-    {
-     "src": "조선일보",
-     "title": "재혼 서인영 \"6세 연상 초혼 예비신랑에 미안\"",
-     "link": "https://www.chosun.com/entertainments/2026/11/30/MOULGZ4YT5DNJAT4NAMZANF2CI/"
-    }
-   ]
-  },
-  {
-   "kw": "시간",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "경찰, 음주운전 고경표 1시간40분 조사…울먹이며 \"정말 죄송\"(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261123151352004"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘듄: 파트 3’ 예매 48시간 만에 10만 장 돌파…폴·챠니 운명의 대립 포스터 공개",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112711/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "조권, 양성애자 구용규와 양양 여행…루머 아랑곳 즐거운 시간",
-     "link": "https://biz.heraldcorp.com/article/10953063"
-    },
-    {
-     "src": "조선일보",
-     "title": "'팬 납치설'이 또..김남길, 8시간 공연 후 추가 사과 “내 잘못, 배고프고 추웠지”[핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/30/HFSDEYZVMFSGGNBYMZRTCN3BGE/"
-    }
-   ]
-  },
-  {
-   "kw": "감량",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘아내의 유혹’ 채영인, 이혼 후 95kg까지 늘었다…7년 은둔 끝 40kg 감량 (물어보살)",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112381/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "20㎏ 감량 운동 유튜버 제이제이…\"근육은 꼭 지켜요\"",
-     "link": "https://www.segye.com/newsView/20261130500109"
-    },
-    {
-     "src": "뉴시스",
-     "title": "20㎏ 감량 운동 유튜버 제이제이…\"근육은 꼭 지켜요\"",
-     "link": "https://www.newsis.com/view/NISX20261125_0003882834"
-    },
-    {
-     "src": "뉴시스",
-     "title": "50세 백지영 \"5㎏ 감량…이제 굶어서 빼면 안 된다\"",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887373"
-    }
-   ]
-  },
-  {
-   "kw": "웨딩사진",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "김종국, 비공개 결혼 이어 웨딩사진도 안 찍었다…유재석 “신부 있는 거 맞냐”",
-     "link": "https://www.segye.com/newsView/20261130502045"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘62억 집 산 짠돌이’ 김종국 “웨딩사진 안 찍었다”…“1960년대서 왔나”",
-     "link": "https://biz.heraldcorp.com/article/10953060"
-    },
-    {
-     "src": "뉴시스",
-     "title": "극비 결혼 김종국 \"웨딩사진 없다\" 유재석 \"결혼한 거 맞냐\"",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887825"
-    },
-    {
-     "src": "조선일보",
-     "title": "‘62억원 신혼집’ 김종국 “웨딩사진 안 찍었다”... 극비 결혼에 유령신부설 재점화",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/30/GFRTKNDGGU2TAMJRGY3DIZLEMI/"
-    }
-   ]
-  },
-  {
-   "kw": "둠스데이",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이', 국내서도 아이맥스 상영 안 한다",
-     "link": "https://www.yna.co.kr/view/AKR20261128044800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "돌아온 토르부터 ‘캡아 연인’ 페기 카터까지…‘어벤져스: 둠스데이’ 새 스틸",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112513/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘어벤져스: 둠스데이’ 아이맥스 상영 안한다…인피니티 비전 승부수 통할까",
-     "link": "https://sports.donga.com/ent/article/all/20261129/135108527/1"
-    },
-    {
-     "src": "SBS",
-     "title": "'어벤져스: 둠스데이', 아이맥스 대신 '인피니티 비전'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869001&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "연속",
    "nsrc": 4,
    "srcs": [
@@ -725,8 +759,13 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 5,
+   "n": 6,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[박스오피스] 김윤석·구교환 '폭설' 2주 연속 주말 1위…누적 관객 80만명",
+     "link": "https://www.yna.co.kr/view/AKR20261130037300005"
+    },
     {
      "src": "연합뉴스",
      "title": "케데헌 '골든', 英 오피셜 싱글 차트 75주 연속 진입",
@@ -741,11 +780,138 @@
      "src": "SBS",
      "title": "'폭설', 8일 연속 박스오피스 1위…누적 관객 50만 돌파",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008864336&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "둠스데이",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이', 국내서도 아이맥스 상영 안 한다",
+     "link": "https://www.yna.co.kr/view/AKR20261128044800005"
     },
     {
-     "src": "뉴시스",
-     "title": "TXT, '빌보드 200' 9연속 '톱5'…제니 참여 'GTA VI' 게임 사운드트랙 최초 1위(종합2보)",
-     "link": "https://www.newsis.com/view/NISX20261130_0003887951"
+     "src": "동아일보",
+     "title": "돌아온 토르부터 ‘캡아 연인’ 페기 카터까지…‘어벤져스: 둠스데이’ 새 스틸",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135112513/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘어벤져스: 둠스데이’ 아이맥스 상영 안한다…인피니티 비전 승부수 통할까",
+     "link": "https://sports.donga.com/ent/article/all/20261129/135108527/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'어벤져스: 둠스데이', 아이맥스 대신 '인피니티 비전'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869001&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "한국영화",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'암살자(들)', 한국영화제작가협회 작품상…유해진은 남우주연상",
+     "link": "https://www.yna.co.kr/view/AKR20261130044200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘암살자(들)’,  한국영화제작가협회상 작품상 수상…유해진·염혜란 주연상",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135112557/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "12월 크리스마스 대목인데 한국영화는 없다…‘듄스데이’의 그림자",
+     "link": "https://sports.donga.com/ent/article/all/20261129/135109202/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "'왕사남' 착시일 뿐…한국영화 올해가 진짜 최악이다",
+     "link": "https://www.segye.com/newsView/20261130500070"
+    }
+   ]
+  },
+  {
+   "kw": "상영",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "전북은행, 내년 2월까지 금·토에 독립영화 무료 상영",
+     "link": "https://www.yna.co.kr/view/AKR20261130039300055"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이', 국내서도 아이맥스 상영 안 한다",
+     "link": "https://www.yna.co.kr/view/AKR20261128044800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘어벤져스: 둠스데이’ 아이맥스 상영 안한다…인피니티 비전 승부수 통할까",
+     "link": "https://sports.donga.com/ent/article/all/20261129/135108527/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "‘자주 상영’ 흐름…나만 보기 아까운 영화, ‘디깅’으로 캐고 상영까지",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289550.html"
+    }
+   ]
+  },
+  {
+   "kw": "예고",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[주말극장가] 김윤석·구교환 '폭설' 9일째 1위…흥행 예고",
+     "link": "https://www.yna.co.kr/view/AKR20261127039400005"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "한지민측 “협박·악성 게시물 행위 피고인, 1심서 벌금형”…엄정대응 예고",
+     "link": "https://biz.heraldcorp.com/article/10953506"
+    },
+    {
+     "src": "SBS",
+     "title": "[스브스夜] '비서진' 월드스타 답지 않은 지수의 쿨한 성격에 '감탄'···지수, \"다음에 기회가 된다면 또\" 재수발 예고",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867565&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "'나인 투 식스' 고수 \"15년 만의 로맨스 복귀 너무 좋아\"…'달빛 남주'의 은은한 매력 예고",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863170&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -783,68 +949,101 @@
    ]
   },
   {
-   "kw": "앞두고",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "버벌진트, 새 앨범 발매 앞두고 20명 초청 '생맥주 음감회'",
-     "link": "https://www.yna.co.kr/view/AKR20261124013300005"
-    },
-    {
-     "src": "세계일보",
-     "title": "서인영, 두 번째 결혼 앞두고 전한 진심…“초혼인 오빠에게 미안”",
-     "link": "https://www.segye.com/newsView/20261130502380"
-    },
-    {
-     "src": "뉴시스",
-     "title": "카리나, 크리스마스 앞두고 산타걸 변신…건강미 넘치는 몸매 비결은",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887534"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김다영, 출산 앞두고 2세 성별 공개 \"늠름한 아들\"",
-     "link": "https://www.newsis.com/view/NISX20261128_0003887278"
-    }
-   ]
-  },
-  {
-   "kw": "김종국",
+   "kw": "아냐",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "세계일보",
     "조선일보",
-    "헤럴드경제"
+    "한겨레"
    ],
    "n": 5,
    "headlines": [
     {
-     "src": "세계일보",
-     "title": "김종국, 비공개 결혼 이어 웨딩사진도 안 찍었다…유재석 “신부 있는 거 맞냐”",
-     "link": "https://www.segye.com/newsView/20261130502045"
+     "src": "한겨레",
+     "title": "김승수 “강유정 후보자 논문 자기 표절”…강 후보자 쪽 “연구윤리 위반 아냐”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289496.html"
     },
     {
-     "src": "헤럴드경제",
-     "title": "‘62억 집 산 짠돌이’ 김종국 “웨딩사진 안 찍었다”…“1960년대서 왔나”",
-     "link": "https://biz.heraldcorp.com/article/10953060"
+     "src": "세계일보",
+     "title": "에스파 카리나, 이모 됐다…\"조카 너무 예뻐, 콩깍지 아냐\"",
+     "link": "https://www.segye.com/newsView/20261129510130"
     },
     {
      "src": "뉴시스",
-     "title": "극비 결혼 김종국 \"웨딩사진 없다\" 유재석 \"결혼한 거 맞냐\"",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887825"
+     "title": "김신영, 14년 '정오의 희망곡' 막방 \"영원한 이별 아냐\"",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887607"
     },
     {
      "src": "조선일보",
-     "title": "‘62억원 신혼집’ 김종국 “웨딩사진 안 찍었다”... 극비 결혼에 유령신부설 재점화",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/30/GFRTKNDGGU2TAMJRGY3DIZLEMI/"
+     "title": "서울대 약대→김앤장 변호사인데…김민경 \"훈남은 아냐\" 단호한 '찐'남매 케미 (전착시)",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/11/30/G5STEZDBGU3GEMBVHA3DMNZWGA/"
+    }
+   ]
+  },
+  {
+   "kw": "소중한",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
+     "link": "https://www.hankyung.com/article/202611307975H"
+    },
+    {
+     "src": "SBS",
+     "title": "갓세븐 마크, 손편지로 깜짝 결혼 발표…\"소중한 사람과 인생 함께하기로 결심\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869292&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "갓세븐 마크, 깜짝 결혼 발표…\"소중한 사람과 인생 함께하기로\"",
+     "link": "https://www.newsis.com/view/NISX20261130_0003887913"
+    },
+    {
+     "src": "조선일보",
+     "title": "[전문] 갓세븐 마크, 한밤중 기습 결혼발표 \"정말 소중한 사람, 조용히 지키고파\"",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/11/30/MY3DIOJWMYYWCNJRGYZWKMRWHA/"
+    }
+   ]
+  },
+  {
+   "kw": "크리스마",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "츄, 내달 8일 '크리스마스 트리'…작사·작곡 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261130055300005"
+    },
+    {
+     "src": "동아일보",
+     "title": "12월 크리스마스 대목인데 한국영화는 없다…‘듄스데이’의 그림자",
+     "link": "https://sports.donga.com/ent/article/all/20261129/135109202/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "브로콜리 트리, 소녀 산타…크리스마스엔 상상이 이뤄질 거야 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1289358.html"
+    },
+    {
+     "src": "뉴시스",
+     "title": "카리나, 크리스마스 앞두고 산타걸 변신…건강미 넘치는 몸매 비결은",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887534"
     }
    ]
   },
@@ -882,35 +1081,35 @@
    ]
   },
   {
-   "kw": "상영",
+   "kw": "엔하이픈",
    "nsrc": 4,
    "srcs": [
-    "SBS",
+    "뉴시스",
     "동아일보",
-    "연합뉴스",
-    "한겨레"
+    "세계일보",
+    "연합뉴스"
    ],
    "n": 4,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이', 국내서도 아이맥스 상영 안 한다",
-     "link": "https://www.yna.co.kr/view/AKR20261128044800005"
+     "title": "[가요소식] 엔하이픈, 스페인 음악 축제 '매드 쿨' 헤드라이너",
+     "link": "https://www.yna.co.kr/view/AKR20261128032300005"
     },
     {
      "src": "동아일보",
-     "title": "‘어벤져스: 둠스데이’ 아이맥스 상영 안한다…인피니티 비전 승부수 통할까",
-     "link": "https://sports.donga.com/ent/article/all/20261129/135108527/1"
+     "title": "이채연, 아이돌픽 통합 1위…BTS 진·엔하이픈·이즈나·JEOLEE 각 부문 정상",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135113397/1"
     },
     {
-     "src": "한겨레",
-     "title": "‘자주 상영’ 흐름…나만 보기 아까운 영화, ‘디깅’으로 캐고 상영까지",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289550.html"
+     "src": "세계일보",
+     "title": "엔하이픈, 2027년 스페인 음악축제 간판 됐다",
+     "link": "https://www.segye.com/newsView/20261129508265"
     },
     {
-     "src": "SBS",
-     "title": "변우석이 후원하는 서독제, 막 올렸다…열흘간 161편 상영",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008864931&plink=RSSLINK&cooper=RSSREADER"
+     "src": "뉴시스",
+     "title": "엔하이픈, 日 오리콘 일간 통산 19번째 정상",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887859"
     }
    ]
   },
@@ -948,6 +1147,39 @@
    ]
   },
   {
+   "kw": "신민아",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "신민아 \"K-로판의 출발점, 왕관의 무게 견뎌야 했죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261127118300005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘재혼 황후’ 타이틀롤 짊어진 신민아 “눈물이 다 날 정도였죠.” [인터뷰]",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135108643/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 신민아, '강렬한 레드의 유혹'",
+     "link": "https://www.hankyung.com/article/202611260765H"
+    },
+    {
+     "src": "조선일보",
+     "title": "신민아, ♥김우빈도 푹 빠졌다더니..‘퀸’ 티셔츠 입고 뽐낸 황후 미모",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/29/GUYGGNTDHA3WGMBRG4ZWEZLFGI/"
+    }
+   ]
+  },
+  {
    "kw": "부부",
    "nsrc": 4,
    "srcs": [
@@ -981,91 +1213,91 @@
    ]
   },
   {
-   "kw": "만남",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "세계일보",
-    "연합뉴스"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "악연 같은 박민영·육성재의 첫 만남…'나인 투 식스' 3.6% 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261126036100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "현실과 버추얼의 만남…라이즈·플레이브, 특급 협업곡 ‘로우키’ 오늘(30일) 공개",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112753/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "'1박2일' 멤버들, 리센느와 깜짝 만남…원이 \"선배님들보다 더 웃길 수 있어요\"",
-     "link": "https://www.segye.com/newsView/20261129510636"
-    },
-    {
-     "src": "SBS",
-     "title": "'푸른길' 손석구 \"'한-일 대표 배우의 만남' 의미 부여, 설레는 포인트\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863304&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "여전히",
-   "nsrc": 4,
-   "srcs": [
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "영화 '여전히 찬란하게' 조용한 돌풍…응원상영회 잇따라",
-     "link": "https://www.yna.co.kr/view/AKR20261125165900054"
-    },
-    {
-     "src": "한겨레",
-     "title": "버렸지만 여전히 연결된…해양쓰레기와 우리들 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1289360.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 전도연, '여전히 사랑스러운 미소'",
-     "link": "https://www.hankyung.com/article/202611260767H"
-    },
-    {
-     "src": "조선일보",
-     "title": "‘세븐♥’ 이다해, ‘출산 D-2’ 퉁퉁 부은 손에도..여전히 늘씬 자태",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/29/HE2TCNDCMU3TCYJXGY2WKOLBMM/"
-    }
-   ]
-  },
-  {
-   "kw": "함께하기",
+   "kw": "만의",
    "nsrc": 4,
    "srcs": [
     "SBS",
     "뉴시스",
-    "동아일보",
-    "한국경제"
+    "연합뉴스",
+    "조선일보"
    ],
    "n": 4,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "[전문] 갓세븐 마크 결혼발표 “소중한 사람 생겨…인생 함께하기로”",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112372/1"
+     "src": "연합뉴스",
+     "title": "혁오, 오늘 6년 만의 정규앨범 '33'…사랑 향한 시선 담아",
+     "link": "https://www.yna.co.kr/view/AKR20261125096500005"
     },
+    {
+     "src": "SBS",
+     "title": "'나인 투 식스' 고수 \"15년 만의 로맨스 복귀 너무 좋아\"…'달빛 남주'의 은은한 매력 예고",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008863170&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "\"반갑지만 스타일링은 글쎄\"…21년 만의 완전체 핑클, 첫 등판부터 '설왕설래'",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888228"
+    },
+    {
+     "src": "조선일보",
+     "title": "빅뱅, 9년 만의 日 돔 투어 화려한 포문…\"다시 만난 이 순간은 운명\"",
+     "link": "https://www.chosun.com/entertainments/music/2026/11/30/G5SGKYRRMJRGMMTGHBQTQYJUG4/"
+    }
+   ]
+  },
+  {
+   "kw": "정규",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] ENA 관찰 예능 '니돈내산' 정규 편성…내달 첫 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261125066700005"
+    },
+    {
+     "src": "SBS",
+     "title": "코드쿤스트, 다음 달 새 정규 낸다…정국·크러쉬 등 참여",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008865907&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "태연, '익숙함 속 특별함' 길어 올리다…정규 4집 '언스페셜'",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888083"
+    },
+    {
+     "src": "조선일보",
+     "title": "'전참시' 스핀오프 일냈다…'전지적 집착 시점' 정규 편성 확정",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/30/GVSTOZRQMI3TQOLFMQYWMOLCGI/"
+    }
+   ]
+  },
+  {
+   "kw": "인생",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
     {
      "src": "한국경제",
      "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
      "link": "https://www.hankyung.com/article/202611307975H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘48년 격투 인생 마침표’ 추성훈 “팬 덕분에 마지막까지 서 있었다”",
+     "link": "https://biz.heraldcorp.com/article/10952720"
     },
     {
      "src": "SBS",
@@ -1080,258 +1312,35 @@
    ]
   },
   {
-   "kw": "내년",
-   "nsrc": 3,
+   "kw": "웨딩사진",
+   "nsrc": 4,
    "srcs": [
-    "SBS",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 16,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "에이티즈, 내년 3월 런던서 '제로 투 올' 유럽 투어 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261128033900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] FT아일랜드, 내년 1월 아시아 투어 '에프티소드'",
-     "link": "https://www.yna.co.kr/view/AKR20261127043700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'잔혹한 천사의 테제' 부른 日 다카하시 요코 내년 2월 내한",
-     "link": "https://www.yna.co.kr/view/AKR20261126175200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "제15회 디아스포라영화제, 내년 5월 인천서 개최",
-     "link": "https://www.yna.co.kr/view/AKR20261126130000371"
-    }
-   ]
-  },
-  {
-   "kw": "등장",
-   "nsrc": 3,
-   "srcs": [
-    "동아일보",
+    "뉴시스",
+    "세계일보",
     "조선일보",
-    "한국경제"
+    "헤럴드경제"
    ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "배현성·차강윤 위험한 거래…경찰 등장, 무슨 일? (대리수능)",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112810/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "HK직캠|주민형, '조금 긴장한 모습으로 등장'",
-     "link": "https://www.hankyung.com/article/202611297564H"
-    },
-    {
-     "src": "한국경제",
-     "title": "HK직캠|이정은, '멋지게 슈트 입고 등장'",
-     "link": "https://www.hankyung.com/article/202611297559H"
-    },
-    {
-     "src": "한국경제",
-     "title": "HK직캠|서현우, '그윽한 눈빛으로 등장'",
-     "link": "https://www.hankyung.com/article/202611297558H"
-    }
-   ]
-  },
-  {
-   "kw": "김장훈",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 8,
+   "n": 4,
    "headlines": [
     {
      "src": "세계일보",
-     "title": "누적 200억 기부한 김장훈, 64세 초혼 도전…“전 재산 6300만원”",
-     "link": "https://www.segye.com/newsView/20261130502631"
+     "title": "김종국, 비공개 결혼 이어 웨딩사진도 안 찍었다…유재석 “신부 있는 거 맞냐”",
+     "link": "https://www.segye.com/newsView/20261130502045"
     },
     {
-     "src": "세계일보",
-     "title": "'63세 초혼 최고령' 김장훈 \"전 재산 6300만원\"",
-     "link": "https://www.segye.com/newsView/20261130501098"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'63세 초혼 최고령' 김장훈 \"전 재산 6300만원\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003887889"
+     "src": "헤럴드경제",
+     "title": "‘62억 집 산 짠돌이’ 김종국 “웨딩사진 안 찍었다”…“1960년대서 왔나”",
+     "link": "https://biz.heraldcorp.com/article/10953060"
     },
     {
      "src": "뉴시스",
-     "title": "200억 기부 김장훈 \"전 재산 3000만원\"…네티즌 \"설마\"",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887812"
-    }
-   ]
-  },
-  {
-   "kw": "초혼",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "누적 200억 기부한 김장훈, 64세 초혼 도전…“전 재산 6300만원”",
-     "link": "https://www.segye.com/newsView/20261130502631"
-    },
-    {
-     "src": "세계일보",
-     "title": "'63세 초혼 최고령' 김장훈 \"전 재산 6300만원\"",
-     "link": "https://www.segye.com/newsView/20261130501098"
-    },
-    {
-     "src": "뉴시스",
-     "title": "재혼 서인영 \"6세 연상 초혼 예비신랑에 미안\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003887890"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'63세 초혼 최고령' 김장훈 \"전 재산 6300만원\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003887889"
-    }
-   ]
-  },
-  {
-   "kw": "서인영",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "서인영, 두 번째 결혼 앞두고 전한 진심…“초혼인 오빠에게 미안”",
-     "link": "https://www.segye.com/newsView/20261130502380"
-    },
-    {
-     "src": "세계일보",
-     "title": "'12월 재혼' 서인영, 예비남편과 러브 스토리 공개…\"연락 끊으려다 키스했다\"",
-     "link": "https://www.segye.com/newsView/20261129510960"
-    },
-    {
-     "src": "뉴시스",
-     "title": "재혼 서인영 \"6세 연상 초혼 예비신랑에 미안\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003887890"
-    },
-    {
-     "src": "뉴시스",
-     "title": "서인영 \"예비신랑은 초혼…내가 재혼이라 고맙다더라\"",
-     "link": "https://www.newsis.com/view/NISX20261129_0003887432"
-    }
-   ]
-  },
-  {
-   "kw": "박보검",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "박보검, 1년 만에 미용사 자격증…첫 파마부터 진땀 (보검 매직컬2)",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112784/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "박보검, 1년 노력 끝에 미용사 자격증…첫 파마 성공 “뭉클” (보검 매직컬2)",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112645/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "궤도, 박보검 용안 마주한 소감 \"얼굴 보자마자 지병 치유\"",
-     "link": "https://www.newsis.com/view/NISX20261128_0003887309"
+     "title": "극비 결혼 김종국 \"웨딩사진 없다\" 유재석 \"결혼한 거 맞냐\"",
+     "link": "https://www.newsis.com/view/NISX20261129_0003887825"
     },
     {
      "src": "조선일보",
-     "title": "고경표 논란에도 '착한 도파민' 빛났다..박보검x이상이 첫 영업 '성공' ('보검매직컬2') [종합]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/29/GZSDSMJQGE4TIZTGHA3DKYJVGY/"
-    }
-   ]
-  },
-  {
-   "kw": "일의",
-   "nsrc": 3,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "사토 총감 응징한 김유정…'100일의 거짓말' 14.3%로 종영",
-     "link": "https://www.yna.co.kr/view/AKR20261130034600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "김유정, 박진영 잃고 맞은 광복…14.3% 자체 최고 (100일의 거짓말)",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112690/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "김유정, 박진영 잃고 맞이한 광복 결말 (100일의 거짓말)",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112667/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "이무생, 김현주 향한 애틋한 순애보…어른 멜로의 깊이 (100일의 거짓말)",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112298/1"
-    }
-   ]
-  },
-  {
-   "kw": "거짓말",
-   "nsrc": 3,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "사토 총감 응징한 김유정…'100일의 거짓말' 14.3%로 종영",
-     "link": "https://www.yna.co.kr/view/AKR20261130034600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "김유정, 박진영 잃고 맞은 광복…14.3% 자체 최고 (100일의 거짓말)",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112690/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "김유정, 박진영 잃고 맞이한 광복 결말 (100일의 거짓말)",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112667/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "이무생, 김현주 향한 애틋한 순애보…어른 멜로의 깊이 (100일의 거짓말)",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135112298/1"
+     "title": "‘62억원 신혼집’ 김종국 “웨딩사진 안 찍었다”... 극비 결혼에 유령신부설 재점화",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/30/GFRTKNDGGU2TAMJRGY3DIZLEMI/"
     }
    ]
   }
