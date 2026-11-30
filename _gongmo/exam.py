@@ -56,6 +56,42 @@ def _closed(x):
     return bool(x.get('reg_end')) and x['reg_end'] < t <= (x.get('exam_date') or '0')[:10]
 
 
+def _prep_html(eid, ename=''):
+    """준비 순서·FAQ(exam_data/prep/<id>.json: {prep:[문장], faq:[{q,a}], links:[{t,u}]}). 파일이 있으면 일정표 아래에 붙이고 FAQPage 구조화 데이터를 만든다."""
+    p = os.path.join(HERE, 'exam_data', 'prep', eid + '.json')
+    if not os.path.exists(p):
+        return ('', None)
+    try:
+        d = json.load(open(p, encoding='utf-8'))
+    except Exception:
+        return ('', None)
+    h = ''
+    if d.get('prep'):
+        h += '<h2>준비 순서</h2><ol>' + ''.join(f'<li>{E(x)}</li>' for x in d['prep']) + '</ol>'
+    fq = [f for f in d.get('faq', []) if f.get('q') and f.get('a')]
+    if fq:
+        h += '<h2>자주 묻는 질문</h2>' + ''.join(f'<h3>{E(f["q"])}</h3><p>{E(f["a"])}</p>' for f in fq)
+    lk = list(d.get('links') or [])
+    try:   # 관련 3개 보충: 같은 이름 키워드의 문제은행·위키 허브를 자동으로 채운다(직접 적은 링크가 우선)
+        _ix = json.load(open(os.path.join(os.path.dirname(HERE), 'assets', 'hook', 'idx.json'), encoding='utf-8'))
+        _nm = (ename or '') + ' ' + eid
+        have = {l.get('u') for l in lk}
+        for b in _ix:
+            u = f'/exam/bank/{b["id"]}/'
+            if u in have or len(lk) >= 4:
+                continue
+            if any(k and len(k) >= 3 and k in _nm for k in b['kw'].split('|')):
+                lk.append({'t': b['name'], 'u': u}); have.add(u)
+        if '/wiki/' not in have:
+            lk.append({'t': '루리위키', 'u': '/wiki/'})
+    except Exception:
+        pass
+    if lk:
+        h += '<h2>같이 보기</h2><ul>' + ''.join(f'<li><a href="{E(l["u"])}">{E(l["t"])}</a></li>' for l in lk if l.get('u') and l.get('t')) + '</ul>'
+    ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': f['q'], 'acceptedAnswer': {'@type': 'Answer', 'text': f['a']}} for f in fq]} if fq else None
+    return ('<div class="ex-prep">' + h + '</div>' if h else '', ld)
+
+
 def _badge(x):
     try:
         by = int(str(x.get('basis_year') or 0)[:4])
@@ -157,12 +193,13 @@ def pages(page):
         tb = '<div class="tw"><table><tbody>' + ''.join(f'<tr><th>{k}</th><td>{v}</td></tr>' for k, v in rows) + '</tbody></table></div>'
         off = f'<p><a href="{E(x["official_url"])}" target="_blank" rel="noopener nofollow">공식 사이트에서 확인하기 →</a></p>' if x.get('official_url') else ''
         gl = f'<p class="ex-g"><a href="/money/guide/{E(x["guide_slug"])}/">이 시험 일정 가이드 자세히 보기 →</a></p>' if guide_ok(x.get('guide_slug')) else ''
+        _pr = _prep_html(eid, x['name'])
         body = (f'<div class="ex"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험 일정</a> › {E(x["name"])}</p><h1>{E(x["name"])} {_badge(x)}</h1>'
                 f'<p>{E(x["name"])}의 접수 기간, 시험일, 발표일. 공식 공고로 확인한 날짜야. 공고 바뀌면 달라지니까 접수 전에 공식 사이트에서 다시 확인해.</p>'
-                + tb + off + gl + (_cut_html(c) if c else '') + '<p><a href="/exam/">← 시험 일정 전체</a></p></div>' + CSS)
+                + tb + off + gl + (_cut_html(c) if c else '') + _pr[0] + '<p><a href="/exam/">← 시험 일정 전체</a></p></div>' + CSS)
         page(f'/exam/{eid}/', f'{x["name"]} 일정·접수·발표일' + (' · 컷' if c else '') + ' — 가난한 박과장',
              f'{x["name"]}의 접수 기간, 시험일, 발표일' + (', 예상 컷' if c else '') + '을 공식 출처와 함께 정리했어.', body,
-             [('홈', '/'), ('시험 일정', '/exam/'), (x['name'], f'/exam/{eid}/')])
+             [('홈', '/'), ('시험 일정', '/exam/'), (x['name'], f'/exam/{eid}/')], ld=_pr[1])
         urls.append(f'/exam/{eid}/')
     ex_s = sorted(ex, key=_key)
     up = [x for x in ex_s if (x.get('exam_date') or '') >= today][:12]
