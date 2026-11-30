@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-11-30 08:00",
+ "updated": "2026-11-30 09:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -16597,6 +16597,19 @@
    "expires": "2026-11-25"
   },
   {
+   "query": "평생학습계좌제란: 어디서 가입하고 어떤 이력을 등록하나",
+   "tier": "중기",
+   "signal": [
+    "뉴스",
+    "구글트렌드"
+   ],
+   "score": 4,
+   "status": "작성",
+   "page": "/issue/lifelong-learning-account-nile-1130/",
+   "registered": "2026-11-30",
+   "expires": "2026-12-30"
+  },
+  {
    "query": "로또 1249회 당첨번호 2·11·16·25·34·35, 1등 14명 당첨금과 지급 방법",
    "tier": "중기",
    "signal": [
@@ -16777,6 +16790,19 @@
    "page": "",
    "registered": "2026-11-05",
    "expires": "2026-11-12"
+  },
+  {
+   "query": "청년도약계좌 중도해지, 깨기 전에 예외 사유부터 확인하세요",
+   "tier": "중기",
+   "signal": [
+    "뉴스",
+    "구글트렌드"
+   ],
+   "score": 4,
+   "status": "작성",
+   "page": "/issue/youth-leap-account-early-termination-1130/",
+   "registered": "2026-11-30",
+   "expires": "2026-12-30"
   },
   {
    "query": "2027 1학기 국가장학금 신청기간",
