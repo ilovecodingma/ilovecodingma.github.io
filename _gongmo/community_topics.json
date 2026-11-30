@@ -1,15 +1,34 @@
 {
  "date": "2026-11-30",
- "updated": "2026-11-30 21:50",
+ "updated": "2026-11-30 22:50",
  "sites": 13,
- "npost": 2763,
+ "npost": 2791,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "MLB파크",
-   "np": 15,
-   "nc": 880,
+   "np": 14,
+   "nc": 988,
    "topics": [
+    {
+     "t": "결혼식날 어린 초딩 시조카 복장 논란..",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 208,
+     "issue_np": 2,
+     "issue_nc": 208,
+     "kw": [
+      "조카",
+      "논란",
+      "결혼식",
+      "복장"
+     ],
+     "top_post": {
+      "t": "결혼식날 어린 초딩 시조카 복장 논란..",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120372321&m=view",
+      "nc": 208
+     }
+    },
     {
      "t": "문무같은 쓰레기 같은 드라마는 왜 만드나요",
      "nsite": 2,
@@ -18,8 +37,8 @@
      "issue_np": 2,
      "issue_nc": 150,
      "kw": [
-      "문무",
-      "드라마"
+      "드라마",
+      "문무"
      ],
      "top_post": {
       "t": "문무같은 쓰레기 같은 드라마는 왜 만드나요",
@@ -31,9 +50,9 @@
      "t": "팬들도 개빡친 13만원 김남길 팬미팅ㄷㄷㄷ",
      "nsite": 3,
      "np_here": 2,
-     "nc_here": 132,
+     "nc_here": 137,
      "issue_np": 4,
-     "issue_nc": 180,
+     "issue_nc": 185,
      "kw": [
       "미팅",
       "김남길"
@@ -52,8 +71,8 @@
      "issue_np": 2,
      "issue_nc": 116,
      "kw": [
-      "폭탄",
-      "종부세"
+      "종부세",
+      "폭탄"
      ],
      "top_post": {
       "t": "종부세 폭탄에 “전 국민이 거지 되길 바라나”...",
@@ -70,8 +89,8 @@
      "issue_nc": 95,
      "kw": [
       "칼부림",
-      "범인",
-      "세종"
+      "세종",
+      "범인"
      ],
      "top_post": {
       "t": "카더라?) 세종 칼부림 범인",
@@ -80,29 +99,12 @@
      }
     },
     {
-     "t": "구급차 안 비켜주는 마라톤 대회",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 92,
-     "issue_np": 2,
-     "issue_nc": 93,
-     "kw": [
-      "대회",
-      "마라톤"
-     ],
-     "top_post": {
-      "t": "구급차 안 비켜주는 마라톤 대회",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611290120356772&m=view",
-      "nc": 92
-     }
-    },
-    {
      "t": "세종시 중학교 칼부림 가해자 정체",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 58,
      "issue_np": 4,
-     "issue_nc": 207,
+     "issue_nc": 211,
      "kw": [
       "중학교",
       "세종시",
@@ -142,8 +144,8 @@
      "issue_np": 8,
      "issue_nc": 133,
      "kw": [
-      "머스탱",
       "강남",
+      "머스탱",
       "대로변",
       "어제"
      ],
@@ -156,124 +158,9 @@
    ]
   },
   {
-   "name": "인스티즈",
-   "np": 6,
-   "nc": 518,
-   "topics": [
-    {
-     "t": "세종시 중학교 칼부림 가해자 정체",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 125,
-     "issue_np": 4,
-     "issue_nc": 207,
-     "kw": [
-      "중학교",
-      "세종시",
-      "칼부림",
-      "가해자"
-     ],
-     "top_post": {
-      "t": "세종시 중학교 칼부림 가해자 정체",
-      "u": "https://www.instiz.net/pt/7931103?green=1",
-      "nc": 125
-     }
-    },
-    {
-     "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 121,
-     "issue_np": 6,
-     "issue_nc": 160,
-     "kw": [
-      "중학교",
-      "흉기",
-      "교직원",
-      "속보"
-     ],
-     "top_post": {
-      "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
-      "u": "https://www.instiz.net/pt/7931080?green=1",
-      "nc": 121
-     }
-    },
-    {
-     "t": "최근 난리난 빌라 15채 산 96년생",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 92,
-     "issue_np": 2,
-     "issue_nc": 92,
-     "kw": [
-      "난리",
-      "빌라"
-     ],
-     "top_post": {
-      "t": "최근 난리난 빌라 15채 산 96년생",
-      "u": "https://www.instiz.net/pt/7930977?green=1",
-      "nc": 92
-     }
-    },
-    {
-     "t": "AI곡 1위하자 인기가요 모든 출연자 순간 정적",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 73,
-     "issue_np": 3,
-     "issue_nc": 73,
-     "kw": [
-      "가요",
-      "인기",
-      "AI"
-     ],
-     "top_post": {
-      "t": "AI곡 1위하자 인기가요 모든 출연자 순간 정적",
-      "u": "https://www.instiz.net/pt/7931051?green=1",
-      "nc": 73
-     }
-    },
-    {
-     "t": "아줌마에게 고함지른 9급 공무원",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 67,
-     "issue_np": 2,
-     "issue_nc": 79,
-     "kw": [
-      "공무원",
-      "고함"
-     ],
-     "top_post": {
-      "t": "아줌마에게 고함지른 9급 공무원",
-      "u": "https://www.instiz.net/pt/7930921?green=1",
-      "nc": 67
-     }
-    },
-    {
-     "t": "태권도 성인반 등록하는 이유",
-     "nsite": 6,
-     "np_here": 1,
-     "nc_here": 40,
-     "issue_np": 7,
-     "issue_nc": 100,
-     "kw": [
-      "성인",
-      "태권도",
-      "신청"
-     ],
-     "top_post": {
-      "t": "태권도 성인반 신청하는 이유",
-      "u": "https://www.instiz.net/pt/7931187?green=1",
-      "nc": 40
-     }
-    }
-   ]
-  },
-  {
    "name": "개드립",
    "np": 18,
-   "nc": 462,
+   "nc": 458,
    "topics": [
     {
      "t": "오늘자 강남 대로변 머스탱",
@@ -283,8 +170,8 @@
      "issue_np": 8,
      "issue_nc": 133,
      "kw": [
-      "머스탱",
       "강남",
+      "머스탱",
       "대로변",
       "어제"
      ],
@@ -319,7 +206,7 @@
      "np_here": 1,
      "nc_here": 48,
      "issue_np": 4,
-     "issue_nc": 180,
+     "issue_nc": 185,
      "kw": [
       "미팅",
       "김남길"
@@ -331,17 +218,17 @@
      }
     },
     {
-     "t": "NHK에서 제시한 뉴스때문에 분노한 일본 사람들",
+     "t": "NHK에서 보도한 \"크리스마스를 절약하며 즐기는 방법\" 이라는 뉴스를 보고 분노한 일본인들.",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 47,
      "issue_np": 4,
      "issue_nc": 47,
      "kw": [
-      "뉴스",
       "분노",
       "NHK",
-      "제시"
+      "뉴스",
+      "일본"
      ],
      "top_post": {
       "t": "NHK에서 제시한 뉴스때문에 분노한 일본 사람들",
@@ -350,34 +237,15 @@
      }
     },
     {
-     "t": "AI 의심이 안드는 21세 수석합격자",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 41,
-     "issue_np": 5,
-     "issue_nc": 41,
-     "kw": [
-      "합격자",
-      "수석",
-      "행시",
-      "연소"
-     ],
-     "top_post": {
-      "t": "AI 의심이 안드는 21세 수석합격자",
-      "u": "https://www.dogdrip.net/dogdrip/737208440?sort_index=popular&page=1",
-      "nc": 41
-     }
-    },
-    {
-     "t": "이 만화는 새드엔딩입니다.manhwa",
+     "t": "이 만화는 새드엔딩입니다!",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 35,
      "issue_np": 3,
-     "issue_nc": 54,
+     "issue_nc": 55,
      "kw": [
-      "만화",
       "새드엔딩",
+      "만화",
       "manhwa"
      ],
      "top_post": {
@@ -394,9 +262,9 @@
      "issue_np": 5,
      "issue_nc": 29,
      "kw": [
-      "방어력",
-      "복부",
       "자랑",
+      "복부",
+      "방어력",
       "세상"
      ],
      "top_post": {
@@ -411,7 +279,7 @@
      "np_here": 1,
      "nc_here": 22,
      "issue_np": 6,
-     "issue_nc": 160,
+     "issue_nc": 164,
      "kw": [
       "중학교",
       "흉기",
@@ -422,6 +290,105 @@
       "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
       "u": "https://www.dogdrip.net/dogdrip/737285213?sort_index=popular&page=1",
       "nc": 22
+     }
+    },
+    {
+     "t": "오늘 개미들의 순매수 종목 레전드 ㅋㅋㅋㅋㅋㅋ",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 22,
+     "issue_np": 3,
+     "issue_nc": 57,
+     "kw": [
+      "개미",
+      "종목",
+      "매수"
+     ],
+     "top_post": {
+      "t": "오늘 개미들의 순매수 종목 레전드 ㅋㅋㅋㅋㅋㅋ",
+      "u": "https://www.dogdrip.net/dogdrip/737345803?sort_index=popular&page=1",
+      "nc": 22
+     }
+    }
+   ]
+  },
+  {
+   "name": "인스티즈",
+   "np": 4,
+   "nc": 385,
+   "topics": [
+    {
+     "t": "세종시 중학교 칼부림 가해자 정체",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 129,
+     "issue_np": 4,
+     "issue_nc": 211,
+     "kw": [
+      "중학교",
+      "세종시",
+      "칼부림",
+      "가해자"
+     ],
+     "top_post": {
+      "t": "세종시 중학교 칼부림 가해자 정체",
+      "u": "https://www.instiz.net/pt/7931103?green=1",
+      "nc": 129
+     }
+    },
+    {
+     "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 125,
+     "issue_np": 6,
+     "issue_nc": 164,
+     "kw": [
+      "중학교",
+      "흉기",
+      "교직원",
+      "속보"
+     ],
+     "top_post": {
+      "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
+      "u": "https://www.instiz.net/pt/7931080?green=1",
+      "nc": 125
+     }
+    },
+    {
+     "t": "AI곡 1위하자 인기가요 모든 출연자 순간 정적",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 83,
+     "issue_np": 3,
+     "issue_nc": 83,
+     "kw": [
+      "가요",
+      "AI",
+      "인기"
+     ],
+     "top_post": {
+      "t": "AI곡 1위하자 인기가요 모든 출연자 순간 정적",
+      "u": "https://www.instiz.net/pt/7931051?green=1",
+      "nc": 83
+     }
+    },
+    {
+     "t": "태권도 성인반 등록하는 이유",
+     "nsite": 7,
+     "np_here": 1,
+     "nc_here": 48,
+     "issue_np": 8,
+     "issue_nc": 114,
+     "kw": [
+      "성인",
+      "태권도",
+      "신청"
+     ],
+     "top_post": {
+      "t": "태권도 성인반 신청하는 이유",
+      "u": "https://www.instiz.net/pt/7931187?green=1",
+      "nc": 48
      }
     }
    ]
@@ -441,8 +408,8 @@
      "kw": [
       "집값",
       "하락",
-      "서울",
-      "전환"
+      "전환",
+      "서울"
      ],
      "top_post": {
       "t": "집값이 크게 하락하고 있네요",
@@ -456,7 +423,7 @@
      "np_here": 1,
      "nc_here": 17,
      "issue_np": 6,
-     "issue_nc": 160,
+     "issue_nc": 164,
      "kw": [
       "중학교",
       "흉기",
@@ -474,33 +441,33 @@
   {
    "name": "아카라이브",
    "np": 2,
-   "nc": 35,
+   "nc": 36,
    "topics": [
     {
-     "t": "이 만화는 새드엔딩입니다.manhwa",
+     "t": "이 만화는 새드엔딩입니다!",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 19,
+     "nc_here": 20,
      "issue_np": 3,
-     "issue_nc": 54,
+     "issue_nc": 55,
      "kw": [
-      "만화",
       "새드엔딩",
+      "만화",
       "manhwa"
      ],
      "top_post": {
       "t": "이 만화는 새드엔딩입니다!",
       "u": "https://arca.live/b/live/190715490?p=1",
-      "nc": 19
+      "nc": 20
      }
     },
     {
      "t": "의외로 남자가 여자 신음소리 흉내 잘 냄",
-     "nsite": 7,
+     "nsite": 6,
      "np_here": 1,
      "nc_here": 16,
      "issue_np": 9,
-     "issue_nc": 45,
+     "issue_nc": 32,
      "kw": [
       "남자",
       "여자"
@@ -515,8 +482,8 @@
   },
   {
    "name": "보배드림",
-   "np": 12,
-   "nc": 27,
+   "np": 13,
+   "nc": 28,
    "topics": [
     {
      "t": "러시아로 워홀 간 필리핀인 30명 대참사.",
@@ -545,8 +512,8 @@
      "issue_np": 8,
      "issue_nc": 133,
      "kw": [
-      "머스탱",
       "강남",
+      "머스탱",
       "대로변",
       "어제"
      ],
@@ -575,6 +542,23 @@
      }
     },
     {
+     "t": "화장실에서 20분째 안돌아오는 소개팅녀",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 5,
+     "issue_nc": 16,
+     "kw": [
+      "소개팅",
+      "화장실"
+     ],
+     "top_post": {
+      "t": "화장실에서 20분째 안돌아오는 소개팅녀",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051152&vdate=",
+      "nc": 3
+     }
+    },
+    {
      "t": "응급실 하나 만들겠다고 200억 박아버린 의사",
      "nsite": 3,
      "np_here": 1,
@@ -582,30 +566,13 @@
      "issue_np": 6,
      "issue_nc": 13,
      "kw": [
-      "의사",
       "응급실",
+      "의사",
       "병원"
      ],
      "top_post": {
       "t": "응급실 하나 만들겠다고 200억 박아버린 의사",
       "u": "https://www.bobaedream.co.kr/view?code=best&No=1050967&vdate=",
-      "nc": 3
-     }
-    },
-    {
-     "t": "화장실에서 20분째 안돌아오는 소개팅녀",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 5,
-     "issue_nc": 12,
-     "kw": [
-      "화장실",
-      "소개팅"
-     ],
-     "top_post": {
-      "t": "화장실에서 20분째 안돌아오는 소개팅녀",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051152&vdate=",
       "nc": 3
      }
     },
@@ -636,9 +603,9 @@
      "issue_np": 3,
      "issue_nc": 7,
      "kw": [
-      "아이폰",
       "후드",
       "금지",
+      "아이폰",
       "성수동"
      ],
      "top_post": {
@@ -698,9 +665,9 @@
      "issue_np": 3,
      "issue_nc": 7,
      "kw": [
-      "아이폰",
       "후드",
       "금지",
+      "아이폰",
       "성수동"
      ],
      "top_post": {
@@ -715,7 +682,7 @@
      "np_here": 1,
      "nc_here": 3,
      "issue_np": 4,
-     "issue_nc": 207,
+     "issue_nc": 211,
      "kw": [
       "중학교",
       "세종시",
@@ -736,9 +703,9 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "카메라",
-      "행위",
-      "부정",
+      "소형",
+      "고사",
+      "한양대",
       "논술"
      ],
      "top_post": {
@@ -755,8 +722,8 @@
      "issue_np": 4,
      "issue_nc": 3,
      "kw": [
-      "세무",
       "수법",
+      "세무",
       "공개"
      ],
      "top_post": {
@@ -766,19 +733,19 @@
      }
     },
     {
-     "t": "구급차 안 비켜주는 마라톤 대회",
-     "nsite": 2,
+     "t": "아는사람만 아는 비국물 라면 GOAT",
+     "nsite": 3,
      "np_here": 1,
      "nc_here": 1,
-     "issue_np": 2,
-     "issue_nc": 93,
+     "issue_np": 3,
+     "issue_nc": 1,
      "kw": [
-      "대회",
-      "마라톤"
+      "라면",
+      "국물"
      ],
      "top_post": {
-      "t": "마라톤 대회는 겨울엔 안 하는 줄 알았어요",
-      "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264445&page=1",
+      "t": "김치왕뚜껑이 국물라면 1타라는 글 보고",
+      "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264476&page=1",
       "nc": 1
      }
     }
@@ -791,11 +758,11 @@
    "topics": [
     {
      "t": "의외로 남자가 여자 신음소리 흉내 잘 냄",
-     "nsite": 7,
+     "nsite": 6,
      "np_here": 2,
      "nc_here": 15,
      "issue_np": 9,
-     "issue_nc": 45,
+     "issue_nc": 32,
      "kw": [
       "남자",
       "여자"
@@ -809,17 +776,324 @@
    ]
   },
   {
+   "name": "SLR클럽",
+   "np": 9,
+   "nc": 0,
+   "topics": [
+    {
+     "t": "태권도 성인반 등록하는 이유",
+     "nsite": 7,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 8,
+     "issue_nc": 114,
+     "kw": [
+      "성인",
+      "태권도",
+      "신청"
+     ],
+     "top_post": {
+      "t": "태권도 성인반 문의",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678539",
+      "nc": 0
+     }
+    },
+    {
+     "t": "의외로 남자가 여자 신음소리 흉내 잘 냄",
+     "nsite": 6,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 9,
+     "issue_nc": 32,
+     "kw": [
+      "남자",
+      "여자"
+     ],
+     "top_post": {
+      "t": "여자 남자 관점이 다르다는 여자 연예인들",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678481",
+      "nc": 0
+     }
+    },
+    {
+     "t": "오늘자 강남 대로변 머스탱",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 8,
+     "issue_nc": 133,
+     "kw": [
+      "강남",
+      "머스탱",
+      "대로변",
+      "어제"
+     ],
+     "top_post": {
+      "t": "강남 머스탱",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678478",
+      "nc": 0
+     }
+    },
+    {
+     "t": "세무냥이 수법 정리",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 3,
+     "kw": [
+      "수법",
+      "세무",
+      "공개"
+     ],
+     "top_post": {
+      "t": "세무냥이 수법 정리",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678505",
+      "nc": 0
+     }
+    },
+    {
+     "t": "AI곡 1위하자 인기가요 모든 출연자 순간 정적",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 83,
+     "kw": [
+      "가요",
+      "AI",
+      "인기"
+     ],
+     "top_post": {
+      "t": "김재중, AI 머무르 '인기가요' 1위에 분노…",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678506",
+      "nc": 0
+     }
+    },
+    {
+     "t": "오늘 개미들의 순매수 종목 레전드 ㅋㅋㅋㅋㅋㅋ",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 57,
+     "kw": [
+      "개미",
+      "종목",
+      "매수"
+     ],
+     "top_post": {
+      "t": "오늘 폭등장에 개미들이 많이 산 종목",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678544",
+      "nc": 0
+     }
+    },
+    {
+     "t": "스타벅스, ‘24년 역사’ 광화문점 폐점…분기 연속 적자에 ‘양보다 질",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 30,
+     "kw": [
+      "역사",
+      "스타벅스",
+      "광화문점",
+      "폐점"
+     ],
+     "top_post": {
+      "t": "[단독] 스타벅스, 24년 역사 광화문점 폐점…",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678517",
+      "nc": 0
+     }
+    },
+    {
+     "t": "인천 중학생 단체폭행. JPG",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 3,
+     "kw": [
+      "인천",
+      "중학"
+     ],
+     "top_post": {
+      "t": "인천 중학생 단체폭행. JPG",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678483",
+      "nc": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "더쿠",
+   "np": 12,
+   "nc": 0,
+   "topics": [
+    {
+     "t": "태권도 성인반 등록하는 이유",
+     "nsite": 7,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 8,
+     "issue_nc": 114,
+     "kw": [
+      "성인",
+      "태권도",
+      "신청"
+     ],
+     "top_post": {
+      "t": "”안녕하세요. 태권도 성인반 신청하고 싶어서 연락드렸습니다.“",
+      "u": "https://theqoo.net/hot/4422419330",
+      "nc": 0
+     }
+    },
+    {
+     "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
+     "nsite": 4,
+     "np_here": 3,
+     "nc_here": 0,
+     "issue_np": 6,
+     "issue_nc": 164,
+     "kw": [
+      "중학교",
+      "흉기",
+      "교직원",
+      "속보"
+     ],
+     "top_post": {
+      "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
+      "u": "https://theqoo.net/hot/4422060476",
+      "nc": 0
+     }
+    },
+    {
+     "t": "집값이 크게 하락하고 있네요",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 5,
+     "issue_nc": 45,
+     "kw": [
+      "집값",
+      "하락",
+      "전환",
+      "서울"
+     ],
+     "top_post": {
+      "t": "서울 집값 전망, 하락 전환",
+      "u": "https://theqoo.net/hot/4421415604",
+      "nc": 0
+     }
+    },
+    {
+     "t": "스타벅스, ‘24년 역사’ 광화문점 폐점…분기 연속 적자에 ‘양보다 질",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 30,
+     "kw": [
+      "역사",
+      "스타벅스",
+      "광화문점",
+      "폐점"
+     ],
+     "top_post": {
+      "t": "스타벅스, ‘24년 역사’ 광화문점 폐점…분기 연속 적자에 ‘양보다 질’",
+      "u": "https://theqoo.net/hot/4422123305",
+      "nc": 0
+     }
+    },
+    {
+     "t": "자신의 복부 방어력을 자랑하다 세상을 떠난 사람 ㄷㄷㄷ",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 5,
+     "issue_nc": 29,
+     "kw": [
+      "자랑",
+      "복부",
+      "방어력",
+      "세상"
+     ],
+     "top_post": {
+      "t": "자신의 복부 방어력을 자랑하다 세상을 떠난 사람",
+      "u": "https://theqoo.net/hot/4422339843",
+      "nc": 0
+     }
+    },
+    {
+     "t": "???: AI가 판사하면 책임은 누가 질건데??",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 22,
+     "kw": [
+      "판사",
+      "AI"
+     ],
+     "top_post": {
+      "t": "AI판사가 판결을 잘못하면 누가 책임지나",
+      "u": "https://theqoo.net/hot/4422694525",
+      "nc": 0
+     }
+    },
+    {
+     "t": "\"40대 넘으면 후드티·아이폰 금지, 성수동도 오지 마\"…갈 데까지 간 '영포티' 논란",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 7,
+     "kw": [
+      "후드",
+      "금지",
+      "아이폰",
+      "성수동"
+     ],
+     "top_post": {
+      "t": "\"40대 넘으면 후드티·아이폰 금지, 성수동도 오지 마\"…갈 데까지 간 '영포티' 논란",
+      "u": "https://theqoo.net/hot/4422004051",
+      "nc": 0
+     }
+    },
+    {
+     "t": "[단독] 한양대 논술고사서 초소형 카메라로 부정행위 시도 20대 男 체포",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 3,
+     "kw": [
+      "소형",
+      "고사",
+      "한양대",
+      "논술"
+     ],
+     "top_post": {
+      "t": "[단독] 한양대 논술고사서 초소형 카메라로 부정행위 시도 20대 男 체포",
+      "u": "https://theqoo.net/hot/4421993096",
+      "nc": 0
+     }
+    }
+   ]
+  },
+  {
    "name": "디시인사이드",
    "np": 9,
    "nc": 0,
    "topics": [
     {
      "t": "의외로 남자가 여자 신음소리 흉내 잘 냄",
-     "nsite": 7,
+     "nsite": 6,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 9,
-     "issue_nc": 45,
+     "issue_nc": 32,
      "kw": [
       "남자",
       "여자"
@@ -831,35 +1105,17 @@
      }
     },
     {
-     "t": "인기가요 점수표",
-     "nsite": 4,
-     "np_here": 2,
-     "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 57,
-     "kw": [
-      "가요",
-      "인기",
-      "참사"
-     ],
-     "top_post": {
-      "t": "인기가요 점수표",
-      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482423&_dcbest=1&page=1",
-      "nc": 0
-     }
-    },
-    {
-     "t": "NHK에서 제시한 뉴스때문에 분노한 일본 사람들",
+     "t": "NHK에서 보도한 \"크리스마스를 절약하며 즐기는 방법\" 이라는 뉴스를 보고 분노한 일본인들.",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
      "issue_nc": 47,
      "kw": [
-      "뉴스",
       "분노",
       "NHK",
-      "제시"
+      "뉴스",
+      "일본"
      ],
      "top_post": {
       "t": "NHK에서 보도한 \"크리스마스를 절약하며 즐기는 방법\" 이라는 뉴스를 보고 분노한 일본인들.",
@@ -877,8 +1133,8 @@
      "kw": [
       "집값",
       "하락",
-      "서울",
-      "전환"
+      "전환",
+      "서울"
      ],
      "top_post": {
       "t": "혼자 판타지 세계관에 살고 있는 이재명 집값 하락 잡아야",
@@ -892,11 +1148,11 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 73,
+     "issue_nc": 83,
      "kw": [
       "가요",
-      "인기",
-      "AI"
+      "AI",
+      "인기"
      ],
      "top_post": {
       "t": "AI노래, SBS 인기가요에서 아이돌들 제치고 \"1위\"",
@@ -924,21 +1180,37 @@
      }
     },
     {
-     "t": "AI 의심이 안드는 21세 수석합격자",
+     "t": "인기가요 점수표",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 6,
+     "issue_nc": 18,
+     "kw": [
+      "가요",
+      "인기",
+      "참사"
+     ],
+     "top_post": {
+      "t": "인기가요 점수표",
+      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482423&_dcbest=1&page=1",
+      "nc": 0
+     }
+    },
+    {
+     "t": "아는사람만 아는 비국물 라면 GOAT",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 41,
+     "issue_np": 3,
+     "issue_nc": 1,
      "kw": [
-      "합격자",
-      "수석",
-      "행시",
-      "연소"
+      "라면",
+      "국물"
      ],
      "top_post": {
-      "t": "최연소 행시 수석합격자 \"AI커닝, 반드시 들통날 것\"",
-      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482368&_dcbest=1&page=1",
+      "t": "아는사람만 아는 비국물 라면 GOAT",
+      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482401&_dcbest=1&page=1",
       "nc": 0
      }
     },
@@ -951,8 +1223,8 @@
      "issue_nc": 95,
      "kw": [
       "칼부림",
-      "범인",
-      "세종"
+      "세종",
+      "범인"
      ],
      "top_post": {
       "t": "싱글벙글 세종 칼부림 범인 정체",
@@ -963,317 +1235,10 @@
    ]
   },
   {
-   "name": "더쿠",
-   "np": 11,
-   "nc": 0,
-   "topics": [
-    {
-     "t": "태권도 성인반 등록하는 이유",
-     "nsite": 6,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 100,
-     "kw": [
-      "성인",
-      "태권도",
-      "신청"
-     ],
-     "top_post": {
-      "t": "”안녕하세요. 태권도 성인반 신청하고 싶어서 연락드렸습니다.“",
-      "u": "https://theqoo.net/hot/4422419330",
-      "nc": 0
-     }
-    },
-    {
-     "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
-     "nsite": 4,
-     "np_here": 3,
-     "nc_here": 0,
-     "issue_np": 6,
-     "issue_nc": 160,
-     "kw": [
-      "중학교",
-      "흉기",
-      "교직원",
-      "속보"
-     ],
-     "top_post": {
-      "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
-      "u": "https://theqoo.net/hot/4422060476",
-      "nc": 0
-     }
-    },
-    {
-     "t": "집값이 크게 하락하고 있네요",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 45,
-     "kw": [
-      "집값",
-      "하락",
-      "서울",
-      "전환"
-     ],
-     "top_post": {
-      "t": "서울 집값 전망, 하락 전환",
-      "u": "https://theqoo.net/hot/4421415604",
-      "nc": 0
-     }
-    },
-    {
-     "t": "스타벅스, ‘24년 역사’ 광화문점 폐점…분기 연속 적자에 ‘양보다 질",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 30,
-     "kw": [
-      "스타벅스",
-      "광화문점",
-      "역사",
-      "폐점"
-     ],
-     "top_post": {
-      "t": "스타벅스, ‘24년 역사’ 광화문점 폐점…분기 연속 적자에 ‘양보다 질’",
-      "u": "https://theqoo.net/hot/4422123305",
-      "nc": 0
-     }
-    },
-    {
-     "t": "자신의 복부 방어력을 자랑하다 세상을 떠난 사람 ㄷㄷㄷ",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 29,
-     "kw": [
-      "방어력",
-      "복부",
-      "자랑",
-      "세상"
-     ],
-     "top_post": {
-      "t": "자신의 복부 방어력을 자랑하다 세상을 떠난 사람",
-      "u": "https://theqoo.net/hot/4422339843",
-      "nc": 0
-     }
-    },
-    {
-     "t": "\"40대 넘으면 후드티·아이폰 금지, 성수동도 오지 마\"…갈 데까지 간 '영포티' 논란",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 7,
-     "kw": [
-      "아이폰",
-      "후드",
-      "금지",
-      "성수동"
-     ],
-     "top_post": {
-      "t": "\"40대 넘으면 후드티·아이폰 금지, 성수동도 오지 마\"…갈 데까지 간 '영포티' 논란",
-      "u": "https://theqoo.net/hot/4422004051",
-      "nc": 0
-     }
-    },
-    {
-     "t": "[단독] 한양대 논술고사서 초소형 카메라로 부정행위 시도 20대 男 체포",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 3,
-     "kw": [
-      "카메라",
-      "행위",
-      "부정",
-      "논술"
-     ],
-     "top_post": {
-      "t": "[단독] 한양대 논술고사서 초소형 카메라로 부정행위 시도 20대 男 체포",
-      "u": "https://theqoo.net/hot/4421993096",
-      "nc": 0
-     }
-    },
-    {
-     "t": "문무같은 쓰레기 같은 드라마는 왜 만드나요",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 2,
-     "issue_nc": 150,
-     "kw": [
-      "문무",
-      "드라마"
-     ],
-     "top_post": {
-      "t": "드라마 <문무>에서 나온 덬질 만능용 짤",
-      "u": "https://theqoo.net/hot/4421582886",
-      "nc": 0
-     }
-    }
-   ]
-  },
-  {
-   "name": "SLR클럽",
-   "np": 7,
-   "nc": 0,
-   "topics": [
-    {
-     "t": "태권도 성인반 등록하는 이유",
-     "nsite": 6,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 100,
-     "kw": [
-      "성인",
-      "태권도",
-      "신청"
-     ],
-     "top_post": {
-      "t": "태권도 성인반 문의",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678539",
-      "nc": 0
-     }
-    },
-    {
-     "t": "오늘자 강남 대로변 머스탱",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 8,
-     "issue_nc": 133,
-     "kw": [
-      "머스탱",
-      "강남",
-      "대로변",
-      "어제"
-     ],
-     "top_post": {
-      "t": "강남 머스탱",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678478",
-      "nc": 0
-     }
-    },
-    {
-     "t": "세무냥이 수법 정리",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 3,
-     "kw": [
-      "세무",
-      "수법",
-      "공개"
-     ],
-     "top_post": {
-      "t": "세무냥이 수법 정리",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678505",
-      "nc": 0
-     }
-    },
-    {
-     "t": "AI곡 1위하자 인기가요 모든 출연자 순간 정적",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 73,
-     "kw": [
-      "가요",
-      "인기",
-      "AI"
-     ],
-     "top_post": {
-      "t": "김재중, AI 머무르 '인기가요' 1위에 분노…",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678506",
-      "nc": 0
-     }
-    },
-    {
-     "t": "스타벅스, ‘24년 역사’ 광화문점 폐점…분기 연속 적자에 ‘양보다 질",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 30,
-     "kw": [
-      "스타벅스",
-      "광화문점",
-      "역사",
-      "폐점"
-     ],
-     "top_post": {
-      "t": "[단독] 스타벅스, 24년 역사 광화문점 폐점…",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678517",
-      "nc": 0
-     }
-    },
-    {
-     "t": "인천 중학생 단체폭행. JPG",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 3,
-     "kw": [
-      "인천",
-      "중학"
-     ],
-     "top_post": {
-      "t": "인천 중학생 단체폭행. JPG",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678483",
-      "nc": 0
-     }
-    },
-    {
-     "t": "종부세 폭탄에 “전 국민이 거지 되길 바라나”...",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 2,
-     "issue_nc": 116,
-     "kw": [
-      "폭탄",
-      "종부세"
-     ],
-     "top_post": {
-      "t": "\"종부세 폭탄에 분노\"",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678552",
-      "nc": 0
-     }
-    }
-   ]
-  },
-  {
    "name": "루리웹",
-   "np": 28,
+   "np": 27,
    "nc": 0,
    "topics": [
-    {
-     "t": "태권도 성인반 등록하는 이유",
-     "nsite": 6,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 100,
-     "kw": [
-      "성인",
-      "태권도",
-      "신청"
-     ],
-     "top_post": {
-      "t": "태권도 성인반 문의드립니다",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77566402?m=all&t=now",
-      "nc": 0
-     }
-    },
     {
      "t": "오늘자 강남 대로변 머스탱",
      "nsite": 5,
@@ -1282,8 +1247,8 @@
      "issue_np": 8,
      "issue_nc": 133,
      "kw": [
-      "머스탱",
       "강남",
+      "머스탱",
       "대로변",
       "어제"
      ],
@@ -1294,35 +1259,17 @@
      }
     },
     {
-     "t": "인기가요 점수표",
-     "nsite": 4,
-     "np_here": 2,
-     "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 57,
-     "kw": [
-      "가요",
-      "인기",
-      "참사"
-     ],
-     "top_post": {
-      "t": "결국 인기가요 뉴스 탔네 ㅋㅋㅋㅋ",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77560123?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "NHK에서 제시한 뉴스때문에 분노한 일본 사람들",
+     "t": "NHK에서 보도한 \"크리스마스를 절약하며 즐기는 방법\" 이라는 뉴스를 보고 분노한 일본인들.",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
      "issue_nc": 47,
      "kw": [
-      "뉴스",
       "분노",
       "NHK",
-      "제시"
+      "뉴스",
+      "일본"
      ],
      "top_post": {
       "t": "NHK에서 제시한 뉴스때문에 분노한 일본 사람들",
@@ -1338,8 +1285,8 @@
      "issue_np": 4,
      "issue_nc": 3,
      "kw": [
-      "세무",
       "수법",
+      "세무",
       "공개"
      ],
      "top_post": {
@@ -1354,7 +1301,7 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 180,
+     "issue_nc": 185,
      "kw": [
       "미팅",
       "김남길"
@@ -1385,20 +1332,58 @@
      }
     },
     {
-     "t": "이 만화는 새드엔딩입니다.manhwa",
+     "t": "이 만화는 새드엔딩입니다!",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 54,
+     "issue_nc": 55,
      "kw": [
-      "만화",
       "새드엔딩",
+      "만화",
       "manhwa"
      ],
      "top_post": {
       "t": "이 만화는 새드엔딩입니다.manhwa",
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77562498?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "일본여자친구에게 고시원에 산다고 밝힌 남자",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 5,
+     "issue_nc": 52,
+     "kw": [
+      "여자",
+      "일본",
+      "친구",
+      "남자"
+     ],
+     "top_post": {
+      "t": "일본 마운자로 빼돌린 여자",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77566116?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "자신의 복부 방어력을 자랑하다 세상을 떠난 사람 ㄷㄷㄷ",
+     "nsite": 3,
+     "np_here": 3,
+     "nc_here": 0,
+     "issue_np": 5,
+     "issue_nc": 29,
+     "kw": [
+      "자랑",
+      "복부",
+      "방어력",
+      "세상"
+     ],
+     "top_post": {
+      "t": "자신의 복부 방어력을 자랑하다 세상을 떠난 사람",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77563809?m=all&t=now",
       "nc": 0
      }
     }
