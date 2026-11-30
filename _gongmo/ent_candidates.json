@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30 19:30",
+ "at": "2026-11-30 20:30",
  "nitems": 524,
  "cands": [
   {
@@ -15,12 +15,17 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 19,
+   "n": 20,
    "headlines": [
     {
      "src": "연합뉴스",
      "title": "갓세븐 마크, 팀 내 첫 결혼 발표…\"소중한 사람과 함께하기로\"",
      "link": "https://www.yna.co.kr/view/AKR20261130064000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "뮤지컬 배우 이진우, 12년 열애 끝 결혼…“예쁘게 살아가겠다” [전문]",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135118295/1"
     },
     {
      "src": "동아일보",
@@ -31,16 +36,11 @@
      "src": "한국경제",
      "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
      "link": "https://www.hankyung.com/article/202611307975H"
-    },
-    {
-     "src": "세계일보",
-     "title": "서인영, 두 번째 결혼 앞두고 전한 진심…“초혼인 오빠에게 미안”",
-     "link": "https://www.segye.com/newsView/20261130502380"
     }
    ]
   },
   {
-   "kw": "마크",
+   "kw": "갓세븐",
    "nsrc": 7,
    "srcs": [
     "SBS",
@@ -76,7 +76,7 @@
    ]
   },
   {
-   "kw": "갓세븐",
+   "kw": "마크",
    "nsrc": 7,
    "srcs": [
     "SBS",
@@ -123,7 +123,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
     {
      "src": "동아일보",
@@ -183,7 +183,7 @@
    ]
   },
   {
-   "kw": "거짓말",
+   "kw": "일의",
    "nsrc": 6,
    "srcs": [
     "SBS",
@@ -218,7 +218,7 @@
    ]
   },
   {
-   "kw": "일의",
+   "kw": "거짓말",
    "nsrc": 6,
    "srcs": [
     "SBS",
@@ -332,7 +332,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 15,
+   "n": 16,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -353,40 +353,6 @@
      "src": "연합뉴스",
      "title": "'잔혹한 천사의 테제' 부른 日 다카하시 요코 내년 2월 내한",
      "link": "https://www.yna.co.kr/view/AKR20261126175200005"
-    }
-   ]
-  },
-  {
-   "kw": "아내",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘제자 성폭행 혐의’ 남경주, 아내·유준상·송승환 탄원에 오열",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135118177/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘승리 아내 얼굴 공개’ 만삭 사진 확산…출처·진위 확인 안 돼, AI 합성 의혹도",
-     "link": "https://biz.heraldcorp.com/article/10952745"
-    },
-    {
-     "src": "SBS",
-     "title": "'틈만나면' 김우빈, 아내 신민아 '유퀴즈' 본방 사수…\"내가 자료화면으로 더 많이 나와\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870494&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "신혜선X김준한X박보경, '대시' 캐스팅 확정…검사 아내·살인 용의자 남편의 위태로운 서스펜스",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869855&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -455,6 +421,74 @@
      "src": "뉴시스",
      "title": "양홍원 측 약물 의혹에 \"사실무근…대응 가치 없어\"",
      "link": "https://www.newsis.com/view/NISX20261130_0003889328"
+    }
+   ]
+  },
+  {
+   "kw": "만원",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "누적 200억 기부한 김장훈, 64세 초혼 도전…“전 재산 6300만원”",
+     "link": "https://www.segye.com/newsView/20261130502631"
+    },
+    {
+     "src": "세계일보",
+     "title": "'63세 초혼 최고령' 김장훈 \"전 재산 6300만원\"",
+     "link": "https://www.segye.com/newsView/20261130501098"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘누적 기부액 200억’ 김장훈 “전 재산은 6300만원”",
+     "link": "https://biz.heraldcorp.com/article/10954015"
+    },
+    {
+     "src": "SBS",
+     "title": "[스브스夜] '미우새' 전재산 3300만원 64세 김장훈, 결혼 정보 회사 가입 비용은?",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869087&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "아내",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘제자 성폭행 혐의’ 남경주, 아내·유준상·송승환 탄원에 오열",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135118177/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘승리 아내 얼굴 공개’ 만삭 사진 확산…출처·진위 확인 안 돼, AI 합성 의혹도",
+     "link": "https://biz.heraldcorp.com/article/10952745"
+    },
+    {
+     "src": "SBS",
+     "title": "'틈만나면' 김우빈, 아내 신민아 '유퀴즈' 본방 사수…\"내가 자료화면으로 더 많이 나와\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870494&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "신혜선X김준한X박보경, '대시' 캐스팅 확정…검사 아내·살인 용의자 남편의 위태로운 서스펜스",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869855&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -604,8 +638,13 @@
     "세계일보",
     "조선일보"
    ],
-   "n": 5,
+   "n": 6,
    "headlines": [
+    {
+     "src": "동아일보",
+     "title": "베스티, 역주행 어디까지…‘연애의 조건’ 1억 스트리밍 돌파",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135118264/1"
+    },
     {
      "src": "동아일보",
      "title": "차트 점령한 ‘어제의 명곡’…구곡 비율 57% 돌파",
@@ -620,11 +659,6 @@
      "src": "SBS",
      "title": "'폭설', 8일 연속 박스오피스 1위…누적 관객 50만 돌파",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008864336&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "티모시 샬라메 '듄:파트3' 벌써 예매 10만명 돌파",
-     "link": "https://www.newsis.com/view/NISX20261130_0003888335"
     }
    ]
   },
@@ -662,72 +696,6 @@
    ]
   },
   {
-   "kw": "만원",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "누적 200억 기부한 김장훈, 64세 초혼 도전…“전 재산 6300만원”",
-     "link": "https://www.segye.com/newsView/20261130502631"
-    },
-    {
-     "src": "세계일보",
-     "title": "'63세 초혼 최고령' 김장훈 \"전 재산 6300만원\"",
-     "link": "https://www.segye.com/newsView/20261130501098"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘누적 기부액 200억’ 김장훈 “전 재산은 6300만원”",
-     "link": "https://biz.heraldcorp.com/article/10954015"
-    },
-    {
-     "src": "SBS",
-     "title": "[스브스夜] '미우새' 전재산 3300만원 64세 김장훈, 결혼 정보 회사 가입 비용은?",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869087&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "수지",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "수지 \"'첫사랑의 아이콘' 넘어 '이별의 아이콘'도 노려볼래요\"",
-     "link": "https://www.yna.co.kr/view/AKR20261130091200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘이별의 아이콘’ 수지·‘회피형 남자’ 이진욱, 설렘 아닌 실연의 멜로 ‘실조찬’(종합)",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135114207/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "수지·이진욱, ‘실조찬’으로 재회…이별의 끝에서 찾은 위로 (종합)[DA현장]",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135114176/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘실조찬’ 감독 “수지, 첫사랑 아닌 ‘이별의 아이콘’으로 만들 것”",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135114121/1"
-    }
-   ]
-  },
-  {
    "kw": "진짜",
    "nsrc": 4,
    "srcs": [
@@ -757,39 +725,6 @@
      "src": "뉴시스",
      "title": "'왕사남' 착시일 뿐…한국영화 올해가 진짜 최악이다",
      "link": "https://www.newsis.com/view/NISX20261127_0003885908"
-    }
-   ]
-  },
-  {
-   "kw": "아이콘",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "수지 \"'첫사랑의 아이콘' 넘어 '이별의 아이콘'도 노려볼래요\"",
-     "link": "https://www.yna.co.kr/view/AKR20261130091200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "1세대 슈퍼모델 베루슈카 별세…1960년대 패션 아이콘",
-     "link": "https://www.yna.co.kr/view/AKR20261126149600009"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘이별의 아이콘’ 수지·‘회피형 남자’ 이진욱, 설렘 아닌 실연의 멜로 ‘실조찬’(종합)",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135114207/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘실조찬’ 감독 “수지, 첫사랑 아닌 ‘이별의 아이콘’으로 만들 것”",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135114121/1"
     }
    ]
   },
@@ -926,6 +861,72 @@
    ]
   },
   {
+   "kw": "수지",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "수지 \"'첫사랑의 아이콘' 넘어 '이별의 아이콘'도 노려볼래요\"",
+     "link": "https://www.yna.co.kr/view/AKR20261130091200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘이별의 아이콘’ 수지·‘회피형 남자’ 이진욱, 설렘 아닌 실연의 멜로 ‘실조찬’(종합)",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135114207/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "실연당한 수지·이진욱 \"이별의 아이콘 탐나…과거 연애 떠올려\"",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888797"
+    },
+    {
+     "src": "조선일보",
+     "title": "첫사랑 아이콘 수지, 이젠 ‘그리움의 아이콘’으로 #수지 #SUZY",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/30/HFSTQNLFMQ4DOZTEGU2TOYTGGA/"
+    }
+   ]
+  },
+  {
+   "kw": "아이콘",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "수지 \"'첫사랑의 아이콘' 넘어 '이별의 아이콘'도 노려볼래요\"",
+     "link": "https://www.yna.co.kr/view/AKR20261130091200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "1세대 슈퍼모델 베루슈카 별세…1960년대 패션 아이콘",
+     "link": "https://www.yna.co.kr/view/AKR20261126149600009"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘이별의 아이콘’ 수지·‘회피형 남자’ 이진욱, 설렘 아닌 실연의 멜로 ‘실조찬’(종합)",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135114207/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "실연당한 수지·이진욱 \"이별의 아이콘 탐나…과거 연애 떠올려\"",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888797"
+    }
+   ]
+  },
+  {
    "kw": "활동",
    "nsrc": 4,
    "srcs": [
@@ -1025,39 +1026,6 @@
    ]
   },
   {
-   "kw": "내가",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "존박, 이번엔 투컷 디스곡 도둑맞았다…“수익은 내가 가져간다”",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135117470/1"
-    },
-    {
-     "src": "SBS",
-     "title": "'틈만나면' 김우빈, 아내 신민아 '유퀴즈' 본방 사수…\"내가 자료화면으로 더 많이 나와\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870494&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "'스파크업' 전현무, 미미미누 극찬 \"내가 저 나이에 저렇게 했나…차세대 예능 이끌 MC\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869797&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "존박이 디스했는데 돈은 투컷이 번다…\"내가 이긴다\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003889022"
-    }
-   ]
-  },
-  {
    "kw": "김종국",
    "nsrc": 4,
    "srcs": [
@@ -1124,7 +1092,40 @@
    ]
   },
   {
-   "kw": "함께하기",
+   "kw": "사과",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
+     "link": "https://www.hankyung.com/article/202611274651H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“지나치다”…김남길 ‘8시간 연속 팬미팅’ 결국 사과",
+     "link": "https://biz.heraldcorp.com/article/10953940"
+    },
+    {
+     "src": "뉴시스",
+     "title": "8시간 공연 김남길 사과 \"노여움 풀라…더 노력하겠다\"",
+     "link": "https://www.newsis.com/view/NISX20261130_0003888829"
+    },
+    {
+     "src": "조선일보",
+     "title": "'민폐하객 논란' 유시은♥이관희, 동반 사과 후 찾은 평온..日서 달달한 투샷",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/11/30/MI4GKMRXMU3DIMRTMIYDSNJUGY/"
+    }
+   ]
+  },
+  {
+   "kw": "사람과",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1190,7 +1191,7 @@
    ]
   },
   {
-   "kw": "사람과",
+   "kw": "함께하기",
    "nsrc": 4,
    "srcs": [
     "SBS",
