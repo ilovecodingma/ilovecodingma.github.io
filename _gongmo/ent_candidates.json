@@ -1,6 +1,6 @@
 {
- "at": "2026-11-30 22:30",
- "nitems": 523,
+ "at": "2026-11-30 23:30",
+ "nitems": 521,
  "cands": [
   {
    "kw": "결혼",
@@ -15,12 +15,17 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 18,
+   "n": 20,
    "headlines": [
     {
      "src": "연합뉴스",
      "title": "갓세븐 마크, 팀 내 첫 결혼 발표…\"소중한 사람과 함께하기로\"",
      "link": "https://www.yna.co.kr/view/AKR20261130064000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "이지혜, 결혼 앞둔 스태프에 통 큰 선물…즉석 50만원 송금",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135118788/1"
     },
     {
      "src": "동아일보",
@@ -31,11 +36,6 @@
      "src": "동아일보",
      "title": "[공식] ‘깜짝 결혼 발표’ 갓세븐 마크 “모든 사항 비공개…활동 계속”",
      "link": "https://sports.donga.com/ent/article/all/20261130/135116525/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
-     "link": "https://www.hankyung.com/article/202611307975H"
     }
    ]
   },
@@ -123,7 +123,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
     {
      "src": "동아일보",
@@ -144,6 +144,76 @@
      "src": "헤럴드경제",
      "title": "52세 배우 주진모 결혼 7년만에 2세…눈물 ‘펑펑’",
      "link": "https://biz.heraldcorp.com/article/10954274"
+    }
+   ]
+  },
+  {
+   "kw": "만원",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "이지혜, 결혼 앞둔 스태프에 통 큰 선물…즉석 50만원 송금",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135118788/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "누적 200억 기부한 김장훈, 64세 초혼 도전…“전 재산 6300만원”",
+     "link": "https://www.segye.com/newsView/20261130502631"
+    },
+    {
+     "src": "세계일보",
+     "title": "'63세 초혼 최고령' 김장훈 \"전 재산 6300만원\"",
+     "link": "https://www.segye.com/newsView/20261130501098"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘누적 기부액 200억’ 김장훈 “전 재산은 6300만원”",
+     "link": "https://biz.heraldcorp.com/article/10954015"
+    }
+   ]
+  },
+  {
+   "kw": "많이",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "이세영 \"욕망하는 악녀, 더 많이 욕먹고 싶었죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261126109100005"
+    },
+    {
+     "src": "한국경제",
+     "title": "'그사친' 이서진 \"짐꾼 할 나이 지나\"…김용건 \"팔짱 많이 끼더라\"",
+     "link": "https://www.hankyung.com/article/202611262194H"
+    },
+    {
+     "src": "세계일보",
+     "title": "베스티 \"5년 활동 정산서엔 마이너스 1억…많이 버거웠다\" 눈물",
+     "link": "https://www.segye.com/newsView/20261129508358"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "유재석 아니었네…김종국 “하하, 내 결혼식에서 축의금 가장 많이 냈다”",
+     "link": "https://biz.heraldcorp.com/article/10953644"
     }
    ]
   },
@@ -285,40 +355,6 @@
    ]
   },
   {
-   "kw": "만원",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "누적 200억 기부한 김장훈, 64세 초혼 도전…“전 재산 6300만원”",
-     "link": "https://www.segye.com/newsView/20261130502631"
-    },
-    {
-     "src": "세계일보",
-     "title": "'63세 초혼 최고령' 김장훈 \"전 재산 6300만원\"",
-     "link": "https://www.segye.com/newsView/20261130501098"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘누적 기부액 200억’ 김장훈 “전 재산은 6300만원”",
-     "link": "https://biz.heraldcorp.com/article/10954015"
-    },
-    {
-     "src": "SBS",
-     "title": "[스브스夜] '미우새' 전재산 3300만원 64세 김장훈, 결혼 정보 회사 가입 비용은?",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869087&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "일의",
    "nsrc": 5,
    "srcs": [
@@ -455,40 +491,6 @@
    ]
   },
   {
-   "kw": "많이",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "연합뉴스",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이세영 \"욕망하는 악녀, 더 많이 욕먹고 싶었죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261126109100005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'그사친' 이서진 \"짐꾼 할 나이 지나\"…김용건 \"팔짱 많이 끼더라\"",
-     "link": "https://www.hankyung.com/article/202611262194H"
-    },
-    {
-     "src": "세계일보",
-     "title": "베스티 \"5년 활동 정산서엔 마이너스 1억…많이 버거웠다\" 눈물",
-     "link": "https://www.segye.com/newsView/20261129508358"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "유재석 아니었네…김종국 “하하, 내 결혼식에서 축의금 가장 많이 냈다”",
-     "link": "https://biz.heraldcorp.com/article/10953644"
-    }
-   ]
-  },
-  {
    "kw": "정규",
    "nsrc": 5,
    "srcs": [
@@ -587,40 +589,6 @@
      "src": "뉴시스",
      "title": "8시간 공연 김남길 사과 \"노여움 풀라…더 노력하겠다\"",
      "link": "https://www.newsis.com/view/NISX20261130_0003888829"
-    }
-   ]
-  },
-  {
-   "kw": "결국",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
-     "link": "https://www.hankyung.com/article/202611274651H"
-    },
-    {
-     "src": "세계일보",
-     "title": "AI 가수 머무르, 결국 음악방송까지 장악…'인기가요' 이례적인 1위",
-     "link": "https://www.segye.com/newsView/20261129510348"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“지나치다”…김남길 ‘8시간 연속 팬미팅’ 결국 사과",
-     "link": "https://biz.heraldcorp.com/article/10953940"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "성형 논란 ‘미코 眞’ 우지원 딸 우서윤, 결국 “치아 시술” 당당 고백",
-     "link": "https://biz.heraldcorp.com/article/10953513"
     }
    ]
   },
@@ -824,6 +792,39 @@
    ]
   },
   {
+   "kw": "결국",
+   "nsrc": 4,
+   "srcs": [
+    "세계일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
+     "link": "https://www.hankyung.com/article/202611274651H"
+    },
+    {
+     "src": "세계일보",
+     "title": "AI 가수 머무르, 결국 음악방송까지 장악…'인기가요' 이례적인 1위",
+     "link": "https://www.segye.com/newsView/20261129510348"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“지나치다”…김남길 ‘8시간 연속 팬미팅’ 결국 사과",
+     "link": "https://biz.heraldcorp.com/article/10953940"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "성형 논란 ‘미코 眞’ 우지원 딸 우서윤, 결국 “치아 시술” 당당 고백",
+     "link": "https://biz.heraldcorp.com/article/10953513"
+    }
+   ]
+  },
+  {
    "kw": "김장훈",
    "nsrc": 4,
    "srcs": [
@@ -956,6 +957,39 @@
    ]
   },
   {
+   "kw": "내가",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "존박, 이번엔 투컷 디스곡 도둑맞았다…“수익은 내가 가져간다”",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135117470/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'틈만나면' 김우빈, 아내 신민아 '유퀴즈' 본방 사수…\"내가 자료화면으로 더 많이 나와\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870494&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "'스파크업' 전현무, 미미미누 극찬 \"내가 저 나이에 저렇게 했나…차세대 예능 이끌 MC\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869797&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "존박이 디스했는데 돈은 투컷이 번다…\"내가 이긴다\"",
+     "link": "https://www.newsis.com/view/NISX20261130_0003889022"
+    }
+   ]
+  },
+  {
    "kw": "김종국",
    "nsrc": 4,
    "srcs": [
@@ -1055,7 +1089,7 @@
    ]
   },
   {
-   "kw": "소중한",
+   "kw": "함께하기",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1088,7 +1122,7 @@
    ]
   },
   {
-   "kw": "함께하기",
+   "kw": "소중한",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1150,6 +1184,39 @@
      "src": "뉴시스",
      "title": "갓세븐 마크, 깜짝 결혼 발표…\"소중한 사람과 인생 함께하기로\"",
      "link": "https://www.newsis.com/view/NISX20261130_0003887913"
+    }
+   ]
+  },
+  {
+   "kw": "크리스마",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "츄, 내달 8일 '크리스마스 트리'…작사·작곡 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261130055300005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘신민아♥’ 김우빈, 유부남 공감 100%…“크리스마스 기분만 내면 돼” (틈만나면)",
+     "link": "https://sports.donga.com/ent/article/all/20261130/135116460/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "브로콜리 트리, 소녀 산타…크리스마스엔 상상이 이뤄질 거야 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1289358.html"
+    },
+    {
+     "src": "뉴시스",
+     "title": "츄, 팬송 준비했습니다…'크리스마스 트리'",
+     "link": "https://www.newsis.com/view/NISX20261130_0003889634"
     }
    ]
   },
@@ -1282,72 +1349,6 @@
      "src": "뉴시스",
      "title": "에스파 \"올 한 해 행복한 일 많았다\"",
      "link": "https://www.newsis.com/view/NISX20261130_0003888942"
-    }
-   ]
-  },
-  {
-   "kw": "만의",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "혁오, 오늘 6년 만의 정규앨범 '33'…사랑 향한 시선 담아",
-     "link": "https://www.yna.co.kr/view/AKR20261125096500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "존박·리센느 미나미 품고 ‘쉬운생각’으로…로꼬, 6년 만의 미니앨범",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135115405/1"
-    },
-    {
-     "src": "SBS",
-     "title": "빅뱅, 9년 만의 日 돔 투어 화려한 포문…오사카 15만 명 홀렸다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869595&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"반갑지만 스타일링은 글쎄\"…21년 만의 완전체 핑클, 첫 등판부터 '설왕설래'",
-     "link": "https://www.newsis.com/view/NISX20261130_0003888228"
-    }
-   ]
-  },
-  {
-   "kw": "돌파",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "베스티, 역주행 어디까지…‘연애의 조건’ 1억 스트리밍 돌파",
-     "link": "https://sports.donga.com/ent/article/all/20261130/135118264/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "티모시 샬라메 '듄:파트3' 벌써 예매 10만명 돌파",
-     "link": "https://www.segye.com/newsView/20261130505688"
-    },
-    {
-     "src": "SBS",
-     "title": "'폭설', 8일 연속 박스오피스 1위…누적 관객 50만 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008864336&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "티모시 샬라메 '듄:파트3' 벌써 예매 10만명 돌파",
-     "link": "https://www.newsis.com/view/NISX20261130_0003888335"
     }
    ]
   }
