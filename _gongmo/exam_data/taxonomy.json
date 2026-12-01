@@ -1,0 +1,424 @@
+[
+ {
+  "key": "civil",
+  "name": "공무원",
+  "children": [
+   {
+    "key": "civil-9",
+    "name": "9급 공채",
+    "exam_ids": [
+     "civil-9-2027"
+    ],
+    "bank_ids": [
+     "admin-law-basic",
+     "administrative-agent-basic",
+     "civil-servant-law-basic",
+     "constitution-basic",
+     "criminal-law-basic",
+     "gov9-public-admin-law-basic"
+    ]
+   },
+   {
+    "key": "civil-7-5",
+    "name": "5급·7급·외교관·PSAT",
+    "exam_ids": [
+     "civil-7-2027",
+     "civil-5-admin-2027",
+     "civil-5-tech-2027",
+     "diplomat-candidate-2027",
+     "psat-advanced-2027",
+     "psat-basic-2027"
+    ],
+    "bank_ids": [
+     "gsat-style-reasoning"
+    ]
+   },
+   {
+    "key": "police-fire",
+    "name": "경찰·소방",
+    "exam_ids": [
+     "police-2026-1",
+     "police-2026-2",
+     "fire-2026"
+    ],
+    "bank_ids": [
+     "fire-law-basic",
+     "fire-science-basic",
+     "police-criminal-procedure-basic",
+     "police-science-basic"
+    ]
+   },
+   {
+    "key": "military-civ",
+    "name": "군무원",
+    "exam_ids": [
+     "military-civilian-2026-open-7-9",
+     "military-civilian-2026-career-5"
+    ],
+    "bank_ids": [
+     "military-civilian-basic"
+    ]
+   },
+   {
+    "key": "teacher",
+    "name": "교원임용",
+    "exam_ids": [
+     "teacher-2027-kinder-elem-special",
+     "teacher-2027-secondary"
+    ],
+    "bank_ids": []
+   }
+  ]
+ },
+ {
+  "key": "license",
+  "name": "자격증",
+  "children": [
+   {
+    "key": "health",
+    "name": "보건·의료 면허",
+    "exam_ids": [
+     "kuksiwon-herbal-pharmacist-28",
+     "kuksiwon-doctor-92",
+     "kuksiwon-dentist-79",
+     "kuksiwon-kmd-82",
+     "kuksiwon-midwife-38",
+     "kuksiwon-pharmacist-78",
+     "kuksiwon-nurse-67",
+     "kuksiwon-prosthetist-27-practical",
+     "kuksiwon-sanitarian-48",
+     "kuksiwon-emt1-32",
+     "kuksiwon-emt2-32",
+     "kuksiwon-ot-54",
+     "kuksiwon-dental-hygienist-54",
+     "kuksiwon-clinical-pathologist-54",
+     "kuksiwon-pt-54",
+     "kuksiwon-radiographer-54",
+     "kuksiwon-dietitian-50"
+    ],
+    "bank_ids": [
+     "dentist-law-basic",
+     "dh-law-basic",
+     "dietitian-law-basic",
+     "doctor-law-basic",
+     "emt-law-basic",
+     "herbal-pharmacist-law-basic",
+     "hygienist-law-basic",
+     "medical-law-basic",
+     "midwife-law-basic",
+     "mt-law-basic",
+     "nurse-law-basic",
+     "oriental-doctor-law-basic",
+     "ot-law-basic",
+     "pharmacist-law-basic",
+     "pharmacy-law-basic",
+     "pt-law-basic",
+     "rt-law-basic"
+    ]
+   },
+   {
+    "key": "welfare",
+    "name": "사회복지·요양보호",
+    "exam_ids": [
+     "qnet-social-worker-1-25",
+     "care-worker-2027-01",
+     "care-worker-2027-02",
+     "care-worker-2027-03",
+     "care-worker-2027-04",
+     "care-worker-2027-05",
+     "care-worker-2027-06",
+     "care-worker-2027-07",
+     "care-worker-2027-08",
+     "care-worker-2027-09",
+     "care-worker-2027-10",
+     "care-worker-2027-11",
+     "care-worker-2027-12"
+    ],
+    "bank_ids": [
+     "social-worker-law-basic",
+     "caregiver-basic"
+    ]
+   },
+   {
+    "key": "realestate",
+    "name": "부동산·노무",
+    "exam_ids": [
+     "qnet-realtor-37",
+     "qnet-realtor-38"
+    ],
+    "bank_ids": [
+     "labor-standards-basic",
+     "lease-law-basic",
+     "qnet-gongin-jungaesa-2025",
+     "qnet-jutaek-2026",
+     "qnet-nomusa-2026",
+     "realtor-law-basic"
+    ]
+   },
+   {
+    "key": "safety-tech",
+    "name": "기술·안전·위험물",
+    "exam_ids": [
+     "qnet-gisa-2026-1",
+     "qnet-gisa-2026-2",
+     "qnet-gisa-2026-3",
+     "qnet-gineungsa-2026-1",
+     "qnet-gineungsa-2026-2",
+     "qnet-gineungsa-2026-2-pilgi-exempt",
+     "qnet-gineungsa-2026-3",
+     "qnet-gineungsa-2026-4",
+     "qnet-gineungjang-2026-79",
+     "qnet-gineungjang-2026-80",
+     "qnet-gisulsa-2026-138",
+     "qnet-gisulsa-2026-139",
+     "qnet-gisulsa-2026-140"
+    ],
+    "bank_ids": [
+     "electric-basic",
+     "hazmat-basic",
+     "heavy-equipment-safety-basic",
+     "industrial-safety-law-basic"
+    ]
+   },
+   {
+    "key": "it-office",
+    "name": "IT·컴퓨터",
+    "exam_ids": [
+     "korcham-computer-skills",
+     "engineer-info-processing-2027-1",
+     "engineer-info-processing-2027-2",
+     "engineer-info-processing-2027-3"
+    ],
+    "bank_ids": [
+     "adsp-basic",
+     "aws-clf-basic",
+     "engineer-info-processing-basic",
+     "excel-functions-basic",
+     "korcham-computer-2",
+     "linux-network-basic",
+     "python-basic",
+     "sqld-basic",
+     "univ-programming-python"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "language",
+  "name": "어학",
+  "children": [
+   {
+    "key": "toeic",
+    "name": "토익·토익스피킹",
+    "exam_ids": [
+     "toeic-584",
+     "toeic-585",
+     "toeic-586",
+     "toeic-587",
+     "toeic-588",
+     "toeic-589",
+     "toeic-590",
+     "toeic-591",
+     "toeic-592",
+     "toeic-593",
+     "toeic-594",
+     "toeic-595",
+     "toeic-596",
+     "toeic-597",
+     "toeic-598",
+     "toeic-599",
+     "toeic-600",
+     "toeic-601",
+     "toeic-602",
+     "toeic-603",
+     "toeic-604",
+     "toeic-605",
+     "toeic-606",
+     "toeic-607",
+     "toeic-608",
+     "toeic-609",
+     "toeic-610",
+     "toeic-611",
+     "toeic-612",
+     "toeic-speaking"
+    ],
+    "bank_ids": [
+     "toeic-grammar-basic",
+     "toeic-vocab-basic"
+    ]
+   },
+   {
+    "key": "opic-topik-jlpt",
+    "name": "오픽·TOPIK·JLPT",
+    "exam_ids": [
+     "opic",
+     "topik-110",
+     "topik-ibt-17",
+     "jlpt-2026-2"
+    ],
+    "bank_ids": []
+   }
+  ]
+ },
+ {
+  "key": "history",
+  "name": "한국사",
+  "children": [
+   {
+    "key": "hanneungum",
+    "name": "한국사능력검정시험",
+    "exam_ids": [
+     "korean-history-77",
+     "korean-history-78",
+     "korean-history-79",
+     "korean-history-80",
+     "korean-history-81",
+     "korean-history-82",
+     "korean-history-83",
+     "korean-history-84",
+     "korean-history-85",
+     "korean-history-86"
+    ],
+    "bank_ids": [
+     "csat-korean-history",
+     "korean-history-advanced",
+     "korean-history-basic"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "admission",
+  "name": "수능·입시",
+  "children": [
+   {
+    "key": "csat",
+    "name": "수능",
+    "exam_ids": [
+     "csat-2027",
+     "csat-2028"
+    ],
+    "bank_ids": [
+     "csat-english-vocab",
+     "csat-math-1",
+     "csat-math-2"
+    ]
+   },
+   {
+    "key": "susi-jeongsi",
+    "name": "수시·정시",
+    "exam_ids": [
+     "susi-2027",
+     "jeongsi-2027"
+    ],
+    "bank_ids": []
+   },
+   {
+    "key": "school",
+    "name": "초·중·고 학습",
+    "exam_ids": [],
+    "bank_ids": [
+     "elem-korean",
+     "elem-math-1-2",
+     "elem-math-3-4",
+     "elem-math-5-6",
+     "high-math-common-1",
+     "high-physics",
+     "mid-korean-grammar",
+     "mid-math-1",
+     "mid-social"
+    ]
+   },
+   {
+    "key": "gumjeong",
+    "name": "검정고시",
+    "exam_ids": [
+     "gumjeong-2026-1",
+     "gumjeong-2026-2"
+    ],
+    "bank_ids": [
+     "gumjeong-social-basic"
+    ]
+   },
+   {
+    "key": "univ",
+    "name": "편입·대학 과목",
+    "exam_ids": [],
+    "bank_ids": [
+     "transfer-english-basic",
+     "univ-calculus",
+     "univ-linear-algebra",
+     "univ-prob-stat"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "driving",
+  "name": "운전면허",
+  "children": [
+   {
+    "key": "driver",
+    "name": "운전면허 필기",
+    "exam_ids": [],
+    "bank_ids": [
+     "driver-class1-extra",
+     "driver-license-written",
+     "driver-road-traffic-law",
+     "driver-safe-driving-first-aid",
+     "driver-signs-markings"
+    ]
+   }
+  ]
+ },
+ {
+  "key": "military",
+  "name": "병역",
+  "children": [
+   {
+    "key": "mma",
+    "name": "병무청·입영",
+    "exam_ids": [
+     "mma-select-2027-1",
+     "mma-select-2027-2",
+     "mma-select-2027-3",
+     "mma-physical-2026",
+     "mma-recruit-army-tech-admin-2027-03",
+     "mma-recruit-army-together-2027-03",
+     "mma-recruit-navy-2027-03",
+     "mma-recruit-airforce-general-2",
+     "mma-recruit-airforce-general-1"
+    ],
+    "bank_ids": []
+   }
+  ]
+ },
+ {
+  "key": "ncs-finance",
+  "name": "취업·금융·생활",
+  "children": [
+   {
+    "key": "ncs",
+    "name": "NCS·적성",
+    "exam_ids": [],
+    "bank_ids": [
+     "ncs-communication",
+     "ncs-numerical"
+    ]
+   },
+   {
+    "key": "finance",
+    "name": "금융·경제·소비자",
+    "exam_ids": [],
+    "bank_ids": [
+     "consumer-contract-basic",
+     "econ-terms-basic",
+     "employment-support-basic",
+     "finance-basics",
+     "investment-law-basic",
+     "personal-info-protection-basic"
+    ]
+   }
+  ]
+ }
+]

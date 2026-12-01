@@ -1,15 +1,33 @@
 {
  "date": "2026-12-01",
- "updated": "2026-12-01 08:50",
+ "updated": "2026-12-01 10:51",
  "sites": 13,
- "npost": 2841,
+ "npost": 2860,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "MLB파크",
-   "np": 13,
-   "nc": 1036,
+   "np": 11,
+   "nc": 878,
    "topics": [
+    {
+     "t": "생활비 벌기 위한 70대 노부부의 사투.",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 240,
+     "issue_np": 6,
+     "issue_nc": 265,
+     "kw": [
+      "부부",
+      "사투",
+      "생활비"
+     ],
+     "top_post": {
+      "t": "생활비 벌기 위한 70대 노부부의 사투.",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120378780&m=view",
+      "nc": 240
+     }
+    },
     {
      "t": "결혼식날 어린 초딩 시조카 복장 논란..",
      "nsite": 3,
@@ -18,33 +36,15 @@
      "issue_np": 3,
      "issue_nc": 222,
      "kw": [
-      "결혼식",
-      "초딩",
+      "복장",
+      "논란",
       "조카",
-      "논란"
+      "초딩"
      ],
      "top_post": {
       "t": "결혼식날 어린 초딩 시조카 복장 논란..",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120372321&m=view",
       "nc": 222
-     }
-    },
-    {
-     "t": "생활비 벌기 위한 70대 노부부의 사투.",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 162,
-     "issue_np": 4,
-     "issue_nc": 178,
-     "kw": [
-      "생활비",
-      "부부",
-      "사투"
-     ],
-     "top_post": {
-      "t": "생활비 벌기 위한 70대 노부부의 사투.",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120378780&m=view",
-      "nc": 162
      }
     },
     {
@@ -62,42 +62,6 @@
       "t": "팬들도 개빡친 13만원 김남길 팬미팅ㄷㄷㄷ",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120370749&m=view",
       "nc": 97
-     }
-    },
-    {
-     "t": "영하 5도 패딩은 사치였던 36년전...",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 120,
-     "issue_np": 2,
-     "issue_nc": 120,
-     "kw": [
-      "패딩",
-      "사치"
-     ],
-     "top_post": {
-      "t": "영하 5도 패딩은 사치였던 36년전...",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120376971&m=view",
-      "nc": 120
-     }
-    },
-    {
-     "t": "종부세 폭탄에 “전 국민이 거지 되길 바라나”...",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 116,
-     "issue_np": 3,
-     "issue_nc": 129,
-     "kw": [
-      "종부세",
-      "거지",
-      "폭탄",
-      "국민"
-     ],
-     "top_post": {
-      "t": "종부세 폭탄에 “전 국민이 거지 되길 바라나”...",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120371637&m=view",
-      "nc": 116
      }
     },
     {
@@ -125,7 +89,7 @@
      "np_here": 1,
      "nc_here": 57,
      "issue_np": 10,
-     "issue_nc": 159,
+     "issue_nc": 168,
      "kw": [
       "태권도",
       "성인",
@@ -155,13 +119,201 @@
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120367263&m=view",
       "nc": 50
      }
+    },
+    {
+     "t": "오늘 개미들의 순매수 종목 레전드 ㅋㅋㅋㅋㅋㅋ",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 35,
+     "issue_np": 3,
+     "issue_nc": 57,
+     "kw": [
+      "종목",
+      "개미",
+      "매수"
+     ],
+     "top_post": {
+      "t": "오늘 개미들의 순매수 종목",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120373149&m=view",
+      "nc": 35
+     }
+    },
+    {
+     "t": "일본여자친구에게 고시원에 산다고 밝힌 남자",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 32,
+     "issue_np": 4,
+     "issue_nc": 32,
+     "kw": [
+      "여자",
+      "일본",
+      "남자"
+     ],
+     "top_post": {
+      "t": "일본남자랑 결혼한 한국여자 ㄷㄷㄷ",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120366822&m=view",
+      "nc": 32
+     }
+    }
+   ]
+  },
+  {
+   "name": "개드립",
+   "np": 17,
+   "nc": 392,
+   "topics": [
+    {
+     "t": "오늘자 강남 대로변 머스탱",
+     "nsite": 5,
+     "np_here": 2,
+     "nc_here": 80,
+     "issue_np": 8,
+     "issue_nc": 133,
+     "kw": [
+      "머스탱",
+      "강남",
+      "대로변",
+      "어제"
+     ],
+     "top_post": {
+      "t": "오늘자 강남 대로변 머스탱",
+      "u": "https://www.dogdrip.net/dogdrip/737230614?sort_index=popular&page=1",
+      "nc": 41
+     }
+    },
+    {
+     "t": "팬들도 개빡친 13만원 김남길 팬미팅ㄷㄷㄷ",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 48,
+     "issue_np": 4,
+     "issue_nc": 185,
+     "kw": [
+      "김남길",
+      "미팅"
+     ],
+     "top_post": {
+      "t": "가성비 개쩌는 13만원 김남길 팬미팅ㄷㄷㄷ",
+      "u": "https://www.dogdrip.net/dogdrip/737292747?sort_index=popular&page=1",
+      "nc": 48
+     }
+    },
+    {
+     "t": "어린 아들을 잃은 어느 일본 엄마",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 44,
+     "issue_np": 3,
+     "issue_nc": 51,
+     "kw": [
+      "엄마",
+      "아들"
+     ],
+     "top_post": {
+      "t": "어린 아들을 잃은 어느 일본 엄마",
+      "u": "https://www.dogdrip.net/dogdrip/737408309?sort_index=popular&page=1",
+      "nc": 44
+     }
+    },
+    {
+     "t": "자신의 복부 방어력을 자랑하다 세상을 떠난 사람 ㄷㄷㄷ",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 29,
+     "issue_np": 4,
+     "issue_nc": 29,
+     "kw": [
+      "자랑",
+      "복부",
+      "방어력",
+      "세상"
+     ],
+     "top_post": {
+      "t": "자신의 복부 방어력을 자랑하다 세상을 떠난 사람 ㄷㄷㄷ",
+      "u": "https://www.dogdrip.net/dogdrip/737273930?sort_index=popular&page=1",
+      "nc": 29
+     }
+    },
+    {
+     "t": "중국집 SSS급 신입 사원",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 24,
+     "issue_np": 3,
+     "issue_nc": 25,
+     "kw": [
+      "신입",
+      "SSS",
+      "중국집",
+      "사원"
+     ],
+     "top_post": {
+      "t": "중국집 SSS급 신입 사원",
+      "u": "https://www.dogdrip.net/dogdrip/737400069?sort_index=popular&page=1",
+      "nc": 24
+     }
+    },
+    {
+     "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 22,
+     "issue_np": 6,
+     "issue_nc": 170,
+     "kw": [
+      "흉기",
+      "중학교",
+      "속보",
+      "교직원"
+     ],
+     "top_post": {
+      "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
+      "u": "https://www.dogdrip.net/dogdrip/737285213?sort_index=popular&page=1",
+      "nc": 22
+     }
+    },
+    {
+     "t": "오늘 개미들의 순매수 종목 레전드 ㅋㅋㅋㅋㅋㅋ",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 22,
+     "issue_np": 3,
+     "issue_nc": 57,
+     "kw": [
+      "종목",
+      "개미",
+      "매수"
+     ],
+     "top_post": {
+      "t": "오늘 개미들의 순매수 종목 레전드 ㅋㅋㅋㅋㅋㅋ",
+      "u": "https://www.dogdrip.net/dogdrip/737345803?sort_index=popular&page=1",
+      "nc": 22
+     }
+    },
+    {
+     "t": "AI판사가 판결을 잘못하면 누가 책임지나",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 22,
+     "issue_np": 3,
+     "issue_nc": 22,
+     "kw": [
+      "AI",
+      "판사"
+     ],
+     "top_post": {
+      "t": "???: AI가 판사하면 책임은 누가 질건데??",
+      "u": "https://www.dogdrip.net/dogdrip/737353944?sort_index=popular&page=1",
+      "nc": 22
+     }
     }
    ]
   },
   {
    "name": "인스티즈",
-   "np": 6,
-   "nc": 469,
+   "np": 5,
+   "nc": 359,
    "topics": [
     {
      "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
@@ -173,30 +325,13 @@
      "kw": [
       "흉기",
       "중학교",
-      "교직원",
-      "속보"
+      "속보",
+      "교직원"
      ],
      "top_post": {
       "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
       "u": "https://www.instiz.net/pt/7931080?green=1",
       "nc": 131
-     }
-    },
-    {
-     "t": "현재 논란중인 해외여행 안가본 30대중반.",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 121,
-     "issue_np": 3,
-     "issue_nc": 156,
-     "kw": [
-      "여행",
-      "해외"
-     ],
-     "top_post": {
-      "t": "현재 논란중인 해외여행 안가본 30대중반.",
-      "u": "https://www.instiz.net/pt/7931285?green=1",
-      "nc": 121
      }
     },
     {
@@ -221,9 +356,9 @@
      "t": "태권도 성인반 신청하는 이유",
      "nsite": 8,
      "np_here": 1,
-     "nc_here": 72,
+     "nc_here": 81,
      "issue_np": 10,
-     "issue_nc": 159,
+     "issue_nc": 168,
      "kw": [
       "태권도",
       "성인",
@@ -232,25 +367,25 @@
      "top_post": {
       "t": "태권도 성인반 신청하는 이유",
       "u": "https://www.instiz.net/pt/7931187?green=1",
-      "nc": 72
+      "nc": 81
      }
     },
     {
      "t": "스시자로 구매 인증한 유튜버들",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 31,
-     "issue_np": 3,
-     "issue_nc": 44,
+     "nc_here": 33,
+     "issue_np": 4,
+     "issue_nc": 46,
      "kw": [
-      "구매",
       "유튜버",
-      "스시"
+      "스시",
+      "구매"
      ],
      "top_post": {
       "t": "스시자로 구매 인증한 유튜버들",
       "u": "https://www.instiz.net/pt/7931226?green=1",
-      "nc": 31
+      "nc": 33
      }
     },
     {
@@ -275,163 +410,9 @@
    ]
   },
   {
-   "name": "개드립",
-   "np": 16,
-   "nc": 435,
-   "topics": [
-    {
-     "t": "오늘자 강남 대로변 머스탱",
-     "nsite": 5,
-     "np_here": 2,
-     "nc_here": 80,
-     "issue_np": 8,
-     "issue_nc": 133,
-     "kw": [
-      "머스탱",
-      "강남",
-      "대로변",
-      "어제"
-     ],
-     "top_post": {
-      "t": "오늘자 강남 대로변 머스탱",
-      "u": "https://www.dogdrip.net/dogdrip/737230614?sort_index=popular&page=1",
-      "nc": 41
-     }
-    },
-    {
-     "t": "러시아로 워홀 간 필리핀인 30명 대참사.",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 52,
-     "issue_np": 5,
-     "issue_nc": 56,
-     "kw": [
-      "필리핀인",
-      "러시아",
-      "참사",
-      "워홀"
-     ],
-     "top_post": {
-      "t": "러시아로 워홀간 필리핀인 30명 대참사",
-      "u": "https://www.dogdrip.net/dogdrip/737249349?sort_index=popular&page=1",
-      "nc": 32
-     }
-    },
-    {
-     "t": "팬들도 개빡친 13만원 김남길 팬미팅ㄷㄷㄷ",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 48,
-     "issue_np": 4,
-     "issue_nc": 185,
-     "kw": [
-      "김남길",
-      "미팅"
-     ],
-     "top_post": {
-      "t": "가성비 개쩌는 13만원 김남길 팬미팅ㄷㄷㄷ",
-      "u": "https://www.dogdrip.net/dogdrip/737292747?sort_index=popular&page=1",
-      "nc": 48
-     }
-    },
-    {
-     "t": "NHK에서 보도한 \"크리스마스를 절약하며 즐기는 방법\" 이라는 뉴스를 보고 분노한 일본인들.",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 47,
-     "issue_np": 3,
-     "issue_nc": 47,
-     "kw": [
-      "NHK",
-      "뉴스",
-      "분노",
-      "제시"
-     ],
-     "top_post": {
-      "t": "NHK에서 제시한 뉴스때문에 분노한 일본 사람들",
-      "u": "https://www.dogdrip.net/dogdrip/737250575?sort_index=popular&page=1",
-      "nc": 47
-     }
-    },
-    {
-     "t": "어린 아들을 잃은 어느 일본 엄마",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 32,
-     "issue_np": 3,
-     "issue_nc": 39,
-     "kw": [
-      "엄마",
-      "아들"
-     ],
-     "top_post": {
-      "t": "어린 아들을 잃은 어느 일본 엄마",
-      "u": "https://www.dogdrip.net/dogdrip/737408309?sort_index=popular&page=1",
-      "nc": 32
-     }
-    },
-    {
-     "t": "자신의 복부 방어력을 자랑하다 세상을 떠난 사람 ㄷㄷㄷ",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 29,
-     "issue_np": 5,
-     "issue_nc": 29,
-     "kw": [
-      "복부",
-      "자랑",
-      "방어력",
-      "세상"
-     ],
-     "top_post": {
-      "t": "자신의 복부 방어력을 자랑하다 세상을 떠난 사람 ㄷㄷㄷ",
-      "u": "https://www.dogdrip.net/dogdrip/737273930?sort_index=popular&page=1",
-      "nc": 29
-     }
-    },
-    {
-     "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 22,
-     "issue_np": 6,
-     "issue_nc": 170,
-     "kw": [
-      "흉기",
-      "중학교",
-      "교직원",
-      "속보"
-     ],
-     "top_post": {
-      "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
-      "u": "https://www.dogdrip.net/dogdrip/737285213?sort_index=popular&page=1",
-      "nc": 22
-     }
-    },
-    {
-     "t": "오늘 개미들의 순매수 종목 레전드 ㅋㅋㅋㅋㅋㅋ",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 22,
-     "issue_np": 3,
-     "issue_nc": 57,
-     "kw": [
-      "개미",
-      "종목",
-      "매수"
-     ],
-     "top_post": {
-      "t": "오늘 개미들의 순매수 종목 레전드 ㅋㅋㅋㅋㅋㅋ",
-      "u": "https://www.dogdrip.net/dogdrip/737345803?sort_index=popular&page=1",
-      "nc": 22
-     }
-    }
-   ]
-  },
-  {
    "name": "클리앙",
    "np": 4,
-   "nc": 49,
+   "nc": 51,
    "topics": [
     {
      "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
@@ -443,8 +424,8 @@
      "kw": [
       "흉기",
       "중학교",
-      "교직원",
-      "속보"
+      "속보",
+      "교직원"
      ],
      "top_post": {
       "t": "[속보] 경찰 '세종시 중학교서 흉기 찔려 심정지 교직원 의식 회복'",
@@ -453,34 +434,33 @@
      }
     },
     {
-     "t": "종부세 폭탄에 “전 국민이 거지 되길 바라나”...",
-     "nsite": 3,
+     "t": "생활비 벌기 위한 70대 노부부의 사투.",
+     "nsite": 5,
      "np_here": 1,
-     "nc_here": 13,
-     "issue_np": 3,
-     "issue_nc": 129,
+     "nc_here": 15,
+     "issue_np": 6,
+     "issue_nc": 265,
      "kw": [
-      "종부세",
-      "거지",
-      "폭탄",
-      "국민"
+      "부부",
+      "사투",
+      "생활비"
      ],
      "top_post": {
-      "t": "\"나랏돈 그리 뿌리더니, 전국민 거지되자고?\" 김우리 '종부세' 고지서 구기며 작심발언",
-      "u": "https://www.clien.net/service/board/park/19300639?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 13
+      "t": "생활비 벌으려는 70대 노부부의 사투",
+      "u": "https://www.clien.net/service/board/park/19300758?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 15
      }
     },
     {
-     "t": "유시민 12월1일 새날방송 출연. 오후5시",
+     "t": "유시민 내일 유튜브 새날 출연",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 11,
      "issue_np": 3,
      "issue_nc": 13,
      "kw": [
-      "출연",
-      "유시민"
+      "유시민",
+      "출연"
      ],
      "top_post": {
       "t": "유시민 12월1일 새날방송 출연. 오후5시",
@@ -494,7 +474,7 @@
      "np_here": 1,
      "nc_here": 8,
      "issue_np": 10,
-     "issue_nc": 159,
+     "issue_nc": 168,
      "kw": [
       "태권도",
       "성인",
@@ -509,42 +489,152 @@
    ]
   },
   {
-   "name": "네이트판",
-   "np": 3,
-   "nc": 42,
+   "name": "보배드림",
+   "np": 14,
+   "nc": 25,
    "topics": [
     {
-     "t": "현재 논란중인 해외여행 안가본 30대중반.",
-     "nsite": 2,
+     "t": "생활비 벌기 위한 70대 노부부의 사투.",
+     "nsite": 5,
      "np_here": 2,
-     "nc_here": 35,
-     "issue_np": 3,
-     "issue_nc": 156,
+     "nc_here": 6,
+     "issue_np": 6,
+     "issue_nc": 265,
      "kw": [
-      "여행",
-      "해외"
+      "부부",
+      "사투",
+      "생활비"
      ],
      "top_post": {
-      "t": "나는 어릴적부터 해외여행을 많이 가봤고 지금은 해외출장도 자주 가서 별로 색다른게 없음. 남...",
-      "u": "https://pann.nate.com/talk/375743946",
-      "nc": 20
+      "t": "생활비를 벌기 위한 70대 노부부의 사투",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051305&vdate=",
+      "nc": 3
      }
     },
     {
-     "t": "어린 아들을 잃은 어느 일본 엄마",
-     "nsite": 3,
+     "t": "오늘자 강남 대로변 머스탱",
+     "nsite": 5,
      "np_here": 1,
-     "nc_here": 7,
-     "issue_np": 3,
-     "issue_nc": 39,
+     "nc_here": 3,
+     "issue_np": 8,
+     "issue_nc": 133,
      "kw": [
-      "엄마",
-      "아들"
+      "머스탱",
+      "강남",
+      "대로변",
+      "어제"
      ],
      "top_post": {
-      "t": "돌 지난 아들 하나 키우고 있는 엄마예요같은 동네 사는 고등학교 친구가 저보다 6개월 먼저 애...",
-      "u": "https://pann.nate.com/talk/375742784",
-      "nc": 7
+      "t": "어제자 강남대로 머스탱",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051102&vdate=",
+      "nc": 3
+     }
+    },
+    {
+     "t": "화장실에서 20분째 안돌아오는 소개팅녀",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 5,
+     "issue_nc": 16,
+     "kw": [
+      "소개팅",
+      "화장실"
+     ],
+     "top_post": {
+      "t": "화장실에서 20분째 안돌아오는 소개팅녀",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051152&vdate=",
+      "nc": 3
+     }
+    },
+    {
+     "t": "\"40대 넘으면 후드티·아이폰 금지, 성수동도 오지 마\"…갈 데까지 간 '영포티' 논란",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 3,
+     "issue_nc": 7,
+     "kw": [
+      "후드",
+      "아이폰",
+      "금지",
+      "성수동"
+     ],
+     "top_post": {
+      "t": "“40대 이상은 후드티·아이폰 금지, 성수도 오지마”…도 넘..",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051095&vdate=",
+      "nc": 3
+     }
+    },
+    {
+     "t": "인천 중학생 단체폭행. JPG",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 3,
+     "issue_nc": 3,
+     "kw": [
+      "인천",
+      "중학"
+     ],
+     "top_post": {
+      "t": "인천 중학생 학폭 영상 ㄷㄷ",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1050994&vdate=",
+      "nc": 3
+     }
+    },
+    {
+     "t": "[속보] 세종시 소담동 K중학교서 흉기 사건…1명 사망·1명 중상",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 3,
+     "issue_np": 5,
+     "issue_nc": 3,
+     "kw": [
+      "세종시",
+      "흉기",
+      "사망",
+      "중학교"
+     ],
+     "top_post": {
+      "t": "세종시 중학교서 흉기에 찔린 교사 1명 심정지",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051092&vdate=",
+      "nc": 2
+     }
+    },
+    {
+     "t": "태권도 성인반 신청하는 이유",
+     "nsite": 8,
+     "np_here": 1,
+     "nc_here": 1,
+     "issue_np": 10,
+     "issue_nc": 168,
+     "kw": [
+      "태권도",
+      "성인",
+      "신청"
+     ],
+     "top_post": {
+      "t": "태권도 학원 성인반 미스테리",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051265&vdate=",
+      "nc": 1
+     }
+    },
+    {
+     "t": "의외로 남자가 여자 신음소리 흉내 잘 냄",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 1,
+     "issue_np": 7,
+     "issue_nc": 17,
+     "kw": [
+      "남자",
+      "여자"
+     ],
+     "top_post": {
+      "t": "형들 지난주말 여자랑 밥을 먹었는데 벤츠타는남자가 좋다고 ㅠ..",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051115&vdate=",
+      "nc": 1
      }
     }
    ]
@@ -594,26 +684,8 @@
   {
    "name": "82쿡",
    "np": 7,
-   "nc": 24,
+   "nc": 20,
    "topics": [
-    {
-     "t": "코스피, 외인 3조원대 폭풍 매수에 6.2% 급등",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 7,
-     "issue_np": 3,
-     "issue_nc": 7,
-     "kw": [
-      "코스피",
-      "매수",
-      "급등"
-     ],
-     "top_post": {
-      "t": "코스피, 외인 3조원대 폭풍 매수에 6.2% 급등",
-      "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264349&page=1",
-      "nc": 7
-     }
-    },
     {
      "t": "\"40대 넘으면 후드티·아이폰 금지, 성수동도 오지 마\"…갈 데까지 간 '영포티' 논란",
      "nsite": 3,
@@ -631,6 +703,25 @@
       "t": "\"40대 넘으면 후드티·아이폰 금지, 성수동도 오지 ..",
       "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264290&page=1",
       "nc": 4
+     }
+    },
+    {
+     "t": "[단독] 세종 중학교 흉기 피습 행정계장 끝내 사망",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 5,
+     "issue_nc": 5,
+     "kw": [
+      "흉기",
+      "피습",
+      "중학교",
+      "세종"
+     ],
+     "top_post": {
+      "t": "세종 한 중학교 흉기 피습 피의자는 스토킹 전력 전직 공무원…세..",
+      "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264337&page=1",
+      "nc": 3
      }
     },
     {
@@ -660,8 +751,8 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "제도",
       "육아",
+      "제도",
       "복지",
       "공기업"
      ],
@@ -679,10 +770,10 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "부정",
-      "소형",
       "고사",
-      "행위"
+      "행위",
+      "부정",
+      "논술"
      ],
      "top_post": {
       "t": "[단독] 한양대 논술고사장서 초소형카메라 부정행위…경찰, 리더기..",
@@ -691,15 +782,15 @@
      }
     },
     {
-     "t": "유시민 12월1일 새날방송 출연. 오후5시",
+     "t": "유시민 내일 유튜브 새날 출연",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 2,
      "issue_np": 3,
      "issue_nc": 13,
      "kw": [
-      "출연",
-      "유시민"
+      "유시민",
+      "출연"
      ],
      "top_post": {
       "t": "내일 유시민 작가님 출연 예정",
@@ -727,159 +818,32 @@
    ]
   },
   {
-   "name": "보배드림",
-   "np": 11,
-   "nc": 22,
+   "name": "네이트판",
+   "np": 1,
+   "nc": 7,
    "topics": [
     {
-     "t": "러시아로 워홀 간 필리핀인 30명 대참사.",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 4,
-     "issue_np": 5,
-     "issue_nc": 56,
-     "kw": [
-      "필리핀인",
-      "러시아",
-      "참사",
-      "워홀"
-     ],
-     "top_post": {
-      "t": "러시아로 워홀간 필리핀인 30명 대참사 ㄷㄷ",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1050977&vdate=",
-      "nc": 3
-     }
-    },
-    {
-     "t": "오늘자 강남 대로변 머스탱",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 8,
-     "issue_nc": 133,
-     "kw": [
-      "머스탱",
-      "강남",
-      "대로변",
-      "어제"
-     ],
-     "top_post": {
-      "t": "어제자 강남대로 머스탱",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051102&vdate=",
-      "nc": 3
-     }
-    },
-    {
-     "t": "생활비 벌기 위한 70대 노부부의 사투.",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 4,
-     "issue_nc": 178,
-     "kw": [
-      "생활비",
-      "부부",
-      "사투"
-     ],
-     "top_post": {
-      "t": "생활비를 벌기 위한 70대 노부부의 사투",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051305&vdate=",
-      "nc": 3
-     }
-    },
-    {
-     "t": "화장실에서 20분째 안돌아오는 소개팅녀",
+     "t": "어린 아들을 잃은 어느 일본 엄마",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 5,
-     "issue_nc": 16,
-     "kw": [
-      "화장실",
-      "소개팅"
-     ],
-     "top_post": {
-      "t": "화장실에서 20분째 안돌아오는 소개팅녀",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051152&vdate=",
-      "nc": 3
-     }
-    },
-    {
-     "t": "\"40대 넘으면 후드티·아이폰 금지, 성수동도 오지 마\"…갈 데까지 간 '영포티' 논란",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 3,
+     "nc_here": 7,
      "issue_np": 3,
-     "issue_nc": 7,
+     "issue_nc": 51,
      "kw": [
-      "후드",
-      "아이폰",
-      "금지",
-      "성수동"
+      "엄마",
+      "아들"
      ],
      "top_post": {
-      "t": "“40대 이상은 후드티·아이폰 금지, 성수도 오지마”…도 넘..",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051095&vdate=",
-      "nc": 3
-     }
-    },
-    {
-     "t": "인천 중학생 단체폭행. JPG",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 3,
-     "issue_nc": 3,
-     "kw": [
-      "인천",
-      "중학"
-     ],
-     "top_post": {
-      "t": "인천 중학생 학폭 영상 ㄷㄷ",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1050994&vdate=",
-      "nc": 3
-     }
-    },
-    {
-     "t": "태권도 성인반 신청하는 이유",
-     "nsite": 8,
-     "np_here": 1,
-     "nc_here": 1,
-     "issue_np": 10,
-     "issue_nc": 159,
-     "kw": [
-      "태권도",
-      "성인",
-      "신청"
-     ],
-     "top_post": {
-      "t": "태권도 학원 성인반 미스테리",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051265&vdate=",
-      "nc": 1
-     }
-    },
-    {
-     "t": "의외로 남자가 여자 신음소리 흉내 잘 냄",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 1,
-     "issue_np": 7,
-     "issue_nc": 17,
-     "kw": [
-      "남자",
-      "여자"
-     ],
-     "top_post": {
-      "t": "형들 지난주말 여자랑 밥을 먹었는데 벤츠타는남자가 좋다고 ㅠ..",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051115&vdate=",
-      "nc": 1
+      "t": "돌 지난 아들 하나 키우고 있는 엄마예요같은 동네 사는 고등학교 친구가 저보다 6개월 먼저 애...",
+      "u": "https://pann.nate.com/talk/375742784",
+      "nc": 7
      }
     }
    ]
   },
   {
    "name": "SLR클럽",
-   "np": 11,
+   "np": 10,
    "nc": 0,
    "topics": [
     {
@@ -888,7 +852,7 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 10,
-     "issue_nc": 159,
+     "issue_nc": 168,
      "kw": [
       "태권도",
       "성인",
@@ -937,21 +901,21 @@
      }
     },
     {
-     "t": "종부세 폭탄에 “전 국민이 거지 되길 바라나”...",
-     "nsite": 3,
+     "t": "[단독] 세종 중학교 흉기 피습 행정계장 끝내 사망",
+     "nsite": 5,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 129,
+     "issue_np": 5,
+     "issue_nc": 5,
      "kw": [
-      "종부세",
-      "거지",
-      "폭탄",
-      "국민"
+      "흉기",
+      "피습",
+      "중학교",
+      "세종"
      ],
      "top_post": {
-      "t": "\"종부세 폭탄에 분노\"",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678552",
+      "t": "[단독] 세종 중학교 흉기 피습 행정계장 끝내 사망",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678588",
       "nc": 0
      }
     },
@@ -981,8 +945,8 @@
      "issue_np": 3,
      "issue_nc": 57,
      "kw": [
-      "개미",
       "종목",
+      "개미",
       "매수"
      ],
      "top_post": {
@@ -1011,15 +975,15 @@
      }
     },
     {
-     "t": "유시민 12월1일 새날방송 출연. 오후5시",
+     "t": "유시민 내일 유튜브 새날 출연",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
      "issue_nc": 13,
      "kw": [
-      "출연",
-      "유시민"
+      "유시민",
+      "출연"
      ],
      "top_post": {
       "t": "유시민 내일 유튜브 새날 출연",
@@ -1031,9 +995,27 @@
   },
   {
    "name": "루리웹",
-   "np": 23,
+   "np": 26,
    "nc": 0,
    "topics": [
+    {
+     "t": "생활비 벌기 위한 70대 노부부의 사투.",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 6,
+     "issue_nc": 265,
+     "kw": [
+      "부부",
+      "사투",
+      "생활비"
+     ],
+     "top_post": {
+      "t": "생활비 벌으려는 70대 노부부의 사투",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77567676?m=all&t=now",
+      "nc": 0
+     }
+    },
     {
      "t": "오늘자 강남 대로변 머스탱",
      "nsite": 5,
@@ -1071,20 +1053,21 @@
      }
     },
     {
-     "t": "생활비 벌기 위한 70대 노부부의 사투.",
-     "nsite": 4,
+     "t": "[단독] 세종 중학교 흉기 피습 행정계장 끝내 사망",
+     "nsite": 5,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 178,
+     "issue_np": 5,
+     "issue_nc": 5,
      "kw": [
-      "생활비",
-      "부부",
-      "사투"
+      "흉기",
+      "피습",
+      "중학교",
+      "세종"
      ],
      "top_post": {
-      "t": "생활비 벌으려는 70대 노부부의 사투",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77567676?m=all&t=now",
+      "t": "세종 중학교 흉기 피습 행정계장 끝내 사망",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77575640?m=all&t=now",
       "nc": 0
      }
     },
@@ -1096,10 +1079,10 @@
      "issue_np": 3,
      "issue_nc": 222,
      "kw": [
-      "결혼식",
-      "초딩",
+      "복장",
+      "논란",
       "조카",
-      "논란"
+      "초딩"
      ],
      "top_post": {
       "t": "결혼식날 어린 초딩 시조카 복장 논란..",
@@ -1125,49 +1108,12 @@
      }
     },
     {
-     "t": "러시아로 워홀 간 필리핀인 30명 대참사.",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 56,
-     "kw": [
-      "필리핀인",
-      "러시아",
-      "참사",
-      "워홀"
-     ],
-     "top_post": {
-      "t": "러시아 워홀간 필리핀인",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77563545?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "스시자로 구매 인증한 유튜버들",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 44,
-     "kw": [
-      "구매",
-      "유튜버",
-      "스시"
-     ],
-     "top_post": {
-      "t": "스시자로 구매 인증한 유튜버들",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77575576?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
      "t": "어린 아들을 잃은 어느 일본 엄마",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 39,
+     "issue_nc": 51,
      "kw": [
       "엄마",
       "아들"
@@ -1175,6 +1121,24 @@
      "top_post": {
       "t": "[블루아카] 어떤 엄마가 아들 위에 올라타는데",
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77564727?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "스시자로 구매 인증한 유튜버들",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 46,
+     "kw": [
+      "유튜버",
+      "스시",
+      "구매"
+     ],
+     "top_post": {
+      "t": "스시자로 구매 인증한 유튜버들",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77575576?m=all&t=now",
       "nc": 0
      }
     }
@@ -1221,25 +1185,6 @@
      }
     },
     {
-     "t": "NHK에서 보도한 \"크리스마스를 절약하며 즐기는 방법\" 이라는 뉴스를 보고 분노한 일본인들.",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 47,
-     "kw": [
-      "NHK",
-      "뉴스",
-      "분노",
-      "제시"
-     ],
-     "top_post": {
-      "t": "NHK에서 보도한 \"크리스마스를 절약하며 즐기는 방법\" 이라는 뉴스를 보고 분노한 일본인들.",
-      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482582&_dcbest=1&page=1",
-      "nc": 0
-     }
-    },
-    {
      "t": "일본여자친구에게 고시원에 산다고 밝힌 남자",
      "nsite": 3,
      "np_here": 1,
@@ -1258,6 +1203,24 @@
      }
     },
     {
+     "t": "요즘 여초 발작 가성비 1위 단어",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 7,
+     "kw": [
+      "단어",
+      "발작",
+      "가성비"
+     ],
+     "top_post": {
+      "t": "싱글벙글 요즘 여초에서 발작하는 단어 1황",
+      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482748&_dcbest=1&page=1",
+      "nc": 0
+     }
+    },
+    {
      "t": "여초에서도 욕 하는 육아휴직 제도",
      "nsite": 3,
      "np_here": 1,
@@ -1265,8 +1228,8 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "제도",
       "육아",
+      "제도",
       "복지",
       "공기업"
      ],
@@ -1280,9 +1243,28 @@
   },
   {
    "name": "더쿠",
-   "np": 10,
+   "np": 14,
    "nc": 0,
    "topics": [
+    {
+     "t": "[단독] 세종 중학교 흉기 피습 행정계장 끝내 사망",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 5,
+     "issue_nc": 5,
+     "kw": [
+      "흉기",
+      "피습",
+      "중학교",
+      "세종"
+     ],
+     "top_post": {
+      "t": "[단독] 세종 중학교 흉기 피습 행정계장 끝내 사망",
+      "u": "https://theqoo.net/hot/4422965662",
+      "nc": 0
+     }
+    },
     {
      "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
      "nsite": 4,
@@ -1293,8 +1275,8 @@
      "kw": [
       "흉기",
       "중학교",
-      "교직원",
-      "속보"
+      "속보",
+      "교직원"
      ],
      "top_post": {
       "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
@@ -1310,10 +1292,10 @@
      "issue_np": 3,
      "issue_nc": 222,
      "kw": [
-      "결혼식",
-      "초딩",
+      "복장",
+      "논란",
       "조카",
-      "논란"
+      "초딩"
      ],
      "top_post": {
       "t": "결혼식날 어린 초딩 시조카 복장 논란..",
@@ -1345,11 +1327,11 @@
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 5,
+     "issue_np": 4,
      "issue_nc": 29,
      "kw": [
-      "복부",
       "자랑",
+      "복부",
       "방어력",
       "세상"
      ],
@@ -1403,33 +1385,14 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "제도",
       "육아",
+      "제도",
       "복지",
       "공기업"
      ],
      "top_post": {
       "t": "공기업 다니는데 육아복지 제도 손 봐야함...",
       "u": "https://theqoo.net/hot/4421931388",
-      "nc": 0
-     }
-    },
-    {
-     "t": "[단독] 한양대 논술고사서 초소형 카메라로 부정행위 시도 20대 男 체포",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 3,
-     "kw": [
-      "부정",
-      "소형",
-      "고사",
-      "행위"
-     ],
-     "top_post": {
-      "t": "[단독] 한양대 논술고사서 초소형 카메라로 부정행위 시도 20대 男 체포",
-      "u": "https://theqoo.net/hot/4421993096",
       "nc": 0
      }
     }
