@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>박과장 생존기 — 무료 뱀서라이크 게임, 월세·카드값 막으며 퇴근까지 버티기</title>
+<meta name="description" content="월세, 카드값, 야근, 상사가 몰려온다. 자동 공격으로 막으면서 퇴근 시간(5분)까지 버텨라. 가입 없이 바로 하는 무료 뱀서라이크 웹게임.">
+<style>/* 루리의 놀이터 — 미니게임 공통 스타일 (모바일 세로 우선, 다크) */
+:root{--bg:#14101f;--card:#211a33;--card2:#2a2142;--tx:#f4f0ff;--mu:#a79cc4;--ac:#b794ff;--ac2:#ff9ec7;--ok:#6ee7a1;--bad:#ff7a8a;--gold:#ffd166}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--tx);font-family:Pretendard,system-ui,"Malgun Gothic",sans-serif}
+body{min-height:100vh;min-height:100dvh}
+a{color:var(--ac)}
+.pw{max-width:520px;margin:0 auto;padding:10px 14px 40px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 0 10px}
+.top a{color:var(--mu);font-size:13px;text-decoration:none}
+.top b{font-size:15px}
+h1{font-size:21px;margin:4px 0 4px}
+.sub{color:var(--mu);font-size:13px;margin:0 0 12px;line-height:1.55}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:14px;padding:13px 18px;font-size:16px;font-weight:800;background:var(--ac);color:#1a1030;cursor:pointer;font-family:inherit}
+.btn:active{transform:scale(.97)}
+.btn.g{background:var(--card2);color:var(--tx)}
+.btn.big{width:100%;padding:16px;font-size:18px;box-shadow:0 8px 24px -8px rgba(183,148,255,.6)}
+.btn[disabled]{opacity:.45;cursor:default}
+.card{background:var(--card);border-radius:16px;padding:12px 14px}
+.stat{display:flex;gap:8px;margin:0 0 10px}
+.stat>div{flex:1;background:var(--card);border-radius:12px;padding:8px 6px;text-align:center}
+.stat small{display:block;color:var(--mu);font-size:11px}
+.stat b{font-size:17px}
+.how{margin-top:18px;color:var(--mu);font-size:13px;line-height:1.7}
+.how h2{font-size:15px;color:var(--tx);margin:14px 0 6px}
+.how ul{margin:0;padding-left:18px}
+#toast{position:fixed;left:50%;bottom:9%;transform:translateX(-50%);background:rgba(0,0,0,.85);color:#fff;padding:10px 18px;border-radius:999px;font-size:14px;z-index:50;opacity:0;transition:opacity .25s;pointer-events:none;max-width:90vw;text-align:center}
+#toast.on{opacity:1}
+.more{margin-top:22px}
+.more h2{font-size:15px;margin:0 0 8px}
+.gl{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gc{display:block;background:var(--card);border-radius:16px;padding:14px;text-decoration:none;color:var(--tx);border:1px solid #ffffff10}
+.gc:active{transform:scale(.98)}
+.gc .em{font-size:30px;display:block;margin-bottom:6px}
+.gc b{display:block;font-size:15px}
+.gc span{display:block;color:var(--mu);font-size:12px;margin-top:3px;line-height:1.45}
+.gc em{display:block;font-style:normal;color:var(--gold);font-size:12px;margin-top:6px}
+.mod{position:fixed;inset:0;background:rgba(0,0,0,.72);display:none;align-items:center;justify-content:center;z-index:40;padding:16px}
+.mod.on{display:flex}
+.mod .box{background:var(--card);border-radius:18px;padding:18px;max-width:380px;width:100%;text-align:center}
+.mod h3{margin:0 0 8px;font-size:19px}
+.mod p{color:var(--mu);font-size:14px;line-height:1.6;margin:0 0 12px}
+.row{display:flex;gap:8px}
+.row>*{flex:1}
+</style>
+<style>
+html,body{overscroll-behavior:none}
+.cvw{position:relative;width:100%;background:#0b0912;border-radius:16px;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+canvas{display:block;width:100%}
+.ov{position:absolute;inset:0;background:rgba(11,9,18,.9);display:none;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;text-align:center;z-index:5;overflow:auto}
+.ov.on{display:flex}.ov h2{margin:0;font-size:23px}.ov p{margin:0;color:var(--mu);font-size:14px;line-height:1.6}
+.up{display:block;width:100%;max-width:340px;text-align:left;padding:12px 14px;border-radius:12px;border:1px solid #ff5c9a88;background:#211a33;color:var(--tx);font:inherit;cursor:pointer}
+.up b{display:block;font-size:15px}.up small{color:var(--mu)}
+.hp{height:8px;background:#ffffff18;border-radius:9px;overflow:hidden;margin:0 0 8px}.hp i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#ff5c9a,#ff9e5c)}
+.cta a{color:#ff9ec7}
+</style>
+</head>
+<body>
+<div class="pw">
+  <div class="top"><b>🫠 박과장 생존기</b></div>
+  <div class="stat"><div><small>퇴근까지</small><b id="tm">5:00</b></div><div><small>레벨</small><b id="lv">1</b></div><div><small>처치</small><b id="kl">0</b></div><div><small>최고</small><b id="bs">-</b></div></div>
+  <div class="hp"><i id="hp"></i></div>
+  <div class="cvw"><canvas id="cv" width="480" height="640"></canvas>
+    <div class="ov on" id="ov"><h2 id="ot">🫠 박과장 생존기</h2><p id="op">월세·카드값·야근·상사가 몰려온다.<br>움직이기만 해라. 공격은 알아서 나간다.<br>5분만 버티면 퇴근이다.</p><button class="btn big" id="go" style="max-width:260px">출근한다</button><button class="btn g" id="sh" style="display:none;max-width:260px">📤 자랑하기</button><div class="cta" id="ct" style="display:none"><p>기록은 이 브라우저에만 남는다.<br>제작: <a href="https://sungprofile.cloud/" target="_blank" rel="noopener">가난한 박과장 (sungprofile.cloud)</a></p></div></div>
+    <div class="ov" id="lu"><h2>레벨 업</h2><p>하나 골라라.</p><div id="uo" style="width:100%;display:flex;flex-direction:column;gap:8px;align-items:center"></div></div>
+  </div>
+  <main class="how">
+    <h2>게임 방법</h2>
+    <ul><li>PC는 방향키·WASD, 모바일은 화면을 누른 채 드래그해서 움직인다. 공격은 자동이다.</li><li>적을 처치하면 경험치(🪙)가 떨어진다. 먹으면 레벨이 오르고 능력을 하나 고른다.</li><li>1분마다 상사가 나온다. 5분 동안 살아남으면 퇴근이다.</li></ul>
+    
+  </main>
+</div>
+<script>/* 루리의 놀이터 공통: 저장·토스트·공유·GA·방문 기록 */
+(function () {
+  var P = window.PLAY = {};
+  P.$ = function (id) { return document.getElementById(id); };
+  P.ga = function (n, p) { try { if (window.gtag && location.hostname === 'sungprofile.cloud') gtag('event', n, p || {}); } catch (e) {} };
+  P.load = function (k, d) { try { var v = localStorage.getItem('play_' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
+  P.save = function (k, v) { try { localStorage.setItem('play_' + k, JSON.stringify(v)); } catch (e) {} };
+  P.toast = function (m, ms) {
+    var t = P.$('toast'); if (!t) { t = document.createElement('div'); t.id = 'toast'; document.body.appendChild(t); }
+    t.textContent = m; t.classList.add('on'); clearTimeout(P.toast.h); P.toast.h = setTimeout(function () { t.classList.remove('on'); }, ms || 2000);
+  };
+  P.vib = function (n) { try { if (navigator.vibrate) navigator.vibrate(n || 15); } catch (e) {} };
+  P.rnd = function (n) { return Math.floor(Math.random() * n); };
+  P.fmt = function (n) { n = Math.floor(n); return n >= 1e8 ? (n / 1e8).toFixed(1) + '억' : n >= 1e4 ? (n / 1e4).toFixed(1) + '만' : String(n); };
+  P.share = function (text, game) {
+    P.ga('play_share', { game: game });
+    var url = location.origin + location.pathname + '?utm_source=share';
+    var d = { title: document.title, text: text, url: url };
+    try {
+      if (navigator.share) return navigator.share(d);
+      navigator.clipboard.writeText(text + ' ' + url); P.toast('링크를 복사했어요. 붙여넣어 공유하세요');
+    } catch (e) {}
+  };
+  // 하루 접속 연속일(재방문 장치): 게임 공통
+  P.streak = function () {
+    var s = P.load('streak', { last: '', n: 0 }), t = new Date(), d = t.getFullYear() + '-' + (t.getMonth() + 1) + '-' + t.getDate();
+    if (s.last !== d) {
+      var y = new Date(t.getTime() - 864e5), yd = y.getFullYear() + '-' + (y.getMonth() + 1) + '-' + y.getDate();
+      s.n = s.last === yd ? s.n + 1 : 1; s.last = d; s.fresh = true; P.save('streak', s);
+    } else s.fresh = false;
+    return s;
+  };
+  // 방문 기록(운영 도메인만): 사이트 공통 /api/hit 형식
+  (function () {
+    if (location.hostname !== 'sungprofile.cloud') return;
+    try {
+      var q = new URLSearchParams(location.search);
+      if (q.get('nohit') === '1') localStorage.setItem('jupjup_nohit', '1');
+      if (q.get('nohit') === '0') localStorage.removeItem('jupjup_nohit');
+      if (localStorage.getItem('jupjup_nohit') === '1') return;
+      var v = localStorage.getItem('jupjup_vid');
+      if (!/^[0-9a-f]{16}$/.test(v || '')) { v = [].map.call(crypto.getRandomValues(new Uint8Array(8)), function (b) { return ('0' + b.toString(16)).slice(-2); }).join(''); localStorage.setItem('jupjup_vid', v); }
+      setTimeout(function () {
+        fetch('https://jupjup-api.sung2011103.workers.dev/api/hit', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ p: location.pathname, r: document.referrer, s: (q.get('src') || (q.get('utm_source') || '').replace(/[^a-z0-9_-]/gi, '')).slice(0, 16), c: (q.get('utm_campaign') || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 40), v: v }) }).catch(function () {});
+      }, 400);
+    } catch (e) {}
+  })();
+  P.ga('play_open', { path: location.pathname });
+})();
+</script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},cv=$('cv'),x=cv.getContext('2d'),W=480,H=640,T=300;
+var S,run=false,last=0,keys={},tp=null,best=PLAY.load('pg_best',0);
+if(best)$('bs').textContent=fmt(best);
+function fmt(s){s=Math.floor(s);return Math.floor(s/60)+':'+('0'+s%60).slice(-2)}
+var EN={rent:{n:'월세',e:'🏠',hp:40,sp:45,dm:14,r:16,xp:3},card:{n:'카드값',e:'💳',hp:14,sp:95,dm:8,r:11,xp:1},ot:{n:'야근',e:'🌙',hp:8,sp:70,dm:5,r:9,xp:1},boss:{n:'상사',e:'👔',hp:420,sp:55,dm:22,r:30,xp:40}};
+var UP=[
+ {id:'cof',n:'☕ 커피 더 세게',d:'커피 공격력 +30%',f:function(){S.w.dmg*=1.3}},
+ {id:'cfs',n:'☕ 커피 연타',d:'발사 속도 +25%',f:function(){S.w.cd*=.8}},
+ {id:'cfn',n:'☕ 커피 두 잔',d:'한 번에 하나 더',f:function(){S.w.n++}},
+ {id:'doc',n:'📄 서류 방패',d:'몸 주위를 도는 서류 +1',f:function(){S.doc++}},
+ {id:'spd',n:'👟 칼퇴 신발',d:'이동 속도 +15%',f:function(){S.sp*=1.15}},
+ {id:'hp',n:'🧃 박카스',d:'체력 +30 회복',f:function(){S.hp=Math.min(S.mhp,S.hp+30)}},
+ {id:'mhp',n:'💪 맷집',d:'최대 체력 +25',f:function(){S.mhp+=25;S.hp+=25}},
+ {id:'mag',n:'🧲 월급 자석',d:'경험치 줍는 범위 +40%',f:function(){S.mg*=1.4}},
+ {id:'aoe',n:'🔊 호통',d:'8초마다 주변 적 밀어내고 피해',f:function(){S.yell=S.yell||8}}
+];
+function init(){S={t:0,px:W/2,py:H/2,hp:100,mhp:100,sp:140,mg:55,lv:1,xp:0,nx:6,kl:0,w:{dmg:10,cd:.75,t:0,n:1},doc:0,da:0,yell:0,yt:0,E:[],B:[],G:[],P:[],sp_t:0,bs:0,inv:0,pause:false,fx:[]};upd_hud()}
+function upd_hud(){$('tm').textContent=fmt(Math.max(0,T-S.t));$('lv').textContent=S.lv;$('kl').textContent=S.kl;$('hp').style.width=Math.max(0,S.hp/S.mhp*100)+'%'}
+function spawn(){var k=S.t,r=Math.random(),type=r<.5?'ot':r<.8?'card':'rent';if(k<40&&type==='rent')type='ot';var a=Math.random()*6.283,d=Math.max(W,H)*.62,e=EN[type];var sc=1+S.t/150;S.E.push({t:type,x:S.px+Math.cos(a)*d,y:S.py+Math.sin(a)*d,hp:e.hp*sc,mh:e.hp*sc,f:0})}
+function boss(){var a=Math.random()*6.283,d=Math.max(W,H)*.62,e=EN.boss,sc=1+S.t/120;S.E.push({t:'boss',x:S.px+Math.cos(a)*d,y:S.py+Math.sin(a)*d,hp:e.hp*sc,mh:e.hp*sc,f:0})}
+function near(){var b=null,bd=1e9;S.E.forEach(function(e){var d=(e.x-S.px)*(e.x-S.px)+(e.y-S.py)*(e.y-S.py);if(d<bd){bd=d;b=e}});return b}
+function dead(e){S.kl++;S.G.push({x:e.x,y:e.y,v:EN[e.t].xp});if(e.t==='boss')for(var i=0;i<4;i++)S.G.push({x:e.x+(i-1.5)*14,y:e.y+8,v:8})}
+function hit(e,d){e.hp-=d;e.f=.08}
+function up(dt){
+ var s=S;s.t+=dt;s.inv=Math.max(0,s.inv-dt);
+ var mx=0,my=0;if(keys.ArrowLeft||keys.a)mx--;if(keys.ArrowRight||keys.d)mx++;if(keys.ArrowUp||keys.w)my--;if(keys.ArrowDown||keys.s)my++;
+ if(tp){var dx=tp.x-tp.sx,dy=tp.y-tp.sy,l=Math.hypot(dx,dy);if(l>8){mx=dx/l;my=dy/l}}
+ var l2=Math.hypot(mx,my)||1;s.px+=mx/l2*s.sp*dt*(mx||my?1:0);s.py+=my/l2*s.sp*dt*(mx||my?1:0);
+ s.px=Math.max(10,Math.min(W-10,s.px));s.py=Math.max(10,Math.min(H-10,s.py));
+ var rate=Math.max(.12,.9-s.t/380);s.sp_t+=dt;if(s.sp_t>rate){s.sp_t=0;spawn();if(s.t>60)spawn();if(s.t>150)spawn()}
+ if(Math.floor(s.t/60)>s.bs&&s.t<T-10){s.bs=Math.floor(s.t/60);boss()}
+ s.w.t+=dt;if(s.w.t>=s.w.cd){s.w.t=0;var tg=near();if(tg){var a=Math.atan2(tg.y-s.py,tg.x-s.px);for(var i=0;i<s.w.n;i++){var aa=a+(i-(s.w.n-1)/2)*.22;s.B.push({x:s.px,y:s.py,vx:Math.cos(aa)*320,vy:Math.sin(aa)*320,d:s.w.dmg,l:1.2})}}}
+ s.B.forEach(function(b){b.x+=b.vx*dt;b.y+=b.vy*dt;b.l-=dt;if(b.l>0)for(var i=0;i<s.E.length;i++){var e=s.E[i],r=EN[e.t].r+5;if((e.x-b.x)*(e.x-b.x)+(e.y-b.y)*(e.y-b.y)<r*r){hit(e,b.d);b.l=0;break}}});
+ s.B=s.B.filter(function(b){return b.l>0});
+ s.da+=dt*2.6;for(var k=0;k<s.doc;k++){var ang=s.da+k*6.283/s.doc,dx2=s.px+Math.cos(ang)*44,dy2=s.py+Math.sin(ang)*44;s.E.forEach(function(e){if(Math.hypot(e.x-dx2,e.y-dy2)<EN[e.t].r+8){hit(e,22*dt*6)}})}
+ if(s.yell){s.yt+=dt;if(s.yt>=s.yell){s.yt=0;s.fx.push({x:s.px,y:s.py,l:.4});s.E.forEach(function(e){var d=Math.hypot(e.x-s.px,e.y-s.py);if(d<130){hit(e,30);e.x+=(e.x-s.px)/d*40;e.y+=(e.y-s.py)/d*40}})}}
+ s.E.forEach(function(e){var d=Math.hypot(s.px-e.x,s.py-e.y)||1,en=EN[e.t];e.x+=(s.px-e.x)/d*en.sp*dt;e.y+=(s.py-e.y)/d*en.sp*dt;e.f=Math.max(0,e.f-dt);if(d<en.r+9&&s.inv<=0){s.hp-=en.dm;s.inv=.5;PLAY.vib(25)}});
+ var alive=[];s.E.forEach(function(e){if(e.hp<=0)dead(e);else alive.push(e)});s.E=alive;
+ s.G=s.G.filter(function(g){var d=Math.hypot(s.px-g.x,s.py-g.y);if(d<s.mg){g.x+=(s.px-g.x)/d*260*dt;g.y+=(s.py-g.y)/d*260*dt}if(d<12){s.xp+=g.v;return false}return true});
+ s.fx.forEach(function(f){f.l-=dt});s.fx=s.fx.filter(function(f){return f.l>0});
+ if(s.xp>=s.nx){s.xp-=s.nx;s.lv++;s.nx=Math.floor(s.nx*1.35+3);lvl()}
+ upd_hud();
+ if(s.hp<=0)end(false);else if(s.t>=T)end(true)}
+function lvl(){S.pause=true;var pool=UP.slice().sort(function(){return Math.random()-.5}).slice(0,3),h='';$('uo').innerHTML='';pool.forEach(function(u){var b=document.createElement('button');b.className='up';b.innerHTML='<b>'+u.n+'</b><small>'+u.d+'</small>';b.onclick=function(){u.f();$('lu').classList.remove('on');S.pause=false;last=performance.now()};$('uo').appendChild(b)});$('lu').classList.add('on')}
+function end(win){run=false;var sc=Math.floor(S.t);if(sc>best){best=sc;PLAY.save('pg_best',best);$('bs').textContent=fmt(best)}
+ $('ot').textContent=win?'🏃 퇴근했다':'💀 과로사';$('op').innerHTML=(win?'5분 버텼다. 오늘은 살았다.':'버틴 시간 '+fmt(S.t)+'. 월세는 내일도 온다.')+'<br>처치 '+S.kl+' · 레벨 '+S.lv;
+ $('go').textContent='다시 출근';$('sh').style.display='';$('ct').style.display='';$('ov').classList.add('on');PLAY.ga('pg_end',{win:win?1:0,sec:sc,lv:S.lv});try{if(window.jamEv)window.jamEv('quiz_graded','game_pg')}catch(e){}}
+function draw(){x.fillStyle='#0b0912';x.fillRect(0,0,W,H);x.fillStyle='#ffffff0d';for(var i=0;i<40;i++)x.fillRect((i*83)%W,(i*131)%H,2,2);
+ if(!S)return;var s=S;
+ s.G.forEach(function(g){x.font='12px sans-serif';x.fillText('🪙',g.x-6,g.y+4)});
+ s.E.forEach(function(e){var en=EN[e.t];x.globalAlpha=e.f>0?.5:1;x.font=(en.r*2)+'px sans-serif';x.textAlign='center';x.fillText(en.e,e.x,e.y+en.r*.7);x.globalAlpha=1;if(e.t==='boss'){x.fillStyle='#ff4d6d';x.fillRect(e.x-24,e.y-en.r-10,48*e.hp/e.mh,4)}});
+ s.B.forEach(function(b){x.font='14px sans-serif';x.fillText('☕',b.x,b.y+5)});
+ for(var k=0;k<s.doc;k++){var a=s.da+k*6.283/s.doc;x.font='18px sans-serif';x.fillText('📄',s.px+Math.cos(a)*44,s.py+Math.sin(a)*44+6)}
+ s.fx.forEach(function(f){x.strokeStyle='rgba(255,92,154,'+f.l*2+')';x.lineWidth=3;x.beginPath();x.arc(f.x,f.y,130*(1-f.l/.4),0,6.283);x.stroke()});
+ x.globalAlpha=s.inv>0&&Math.floor(s.inv*20)%2?.4:1;x.font='30px sans-serif';x.fillText('😮‍💨',s.px,s.py+10);x.globalAlpha=1}
+function loop(n){var dt=Math.min(.04,(n-last)/1000);last=n;if(run&&!S.pause)up(dt);draw();requestAnimationFrame(loop)}
+document.addEventListener('keydown',function(e){keys[e.key]=true;keys[e.key.toLowerCase()]=true;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].indexOf(e.key)>=0)e.preventDefault()});
+document.addEventListener('keyup',function(e){keys[e.key]=false;keys[e.key.toLowerCase()]=false});
+function pt(e){var r=cv.getBoundingClientRect(),t=e.touches?e.touches[0]:e;return{x:(t.clientX-r.left)/r.width*W,y:(t.clientY-r.top)/r.height*H}}
+cv.addEventListener('touchstart',function(e){e.preventDefault();var p=pt(e);tp={sx:p.x,sy:p.y,x:p.x,y:p.y}},{passive:false});
+cv.addEventListener('touchmove',function(e){e.preventDefault();var p=pt(e);if(tp){tp.x=p.x;tp.y=p.y}},{passive:false});
+cv.addEventListener('touchend',function(){tp=null});
+cv.addEventListener('mousedown',function(e){var p=pt(e);tp={sx:p.x,sy:p.y,x:p.x,y:p.y}});window.addEventListener('mousemove',function(e){if(tp){var p=pt(e);tp.x=p.x;tp.y=p.y}});window.addEventListener('mouseup',function(){tp=null});
+function start(){init();run=true;$('ov').classList.remove('on');$('sh').style.display='none';$('ct').style.display='none';last=performance.now();PLAY.ga('pg_start')}
+$('go').onclick=start;$('sh').onclick=function(){PLAY.share('박과장 생존기 '+fmt(S.t)+' 버텼다. 너도 해봐라','parkgwajang')};
+init();requestAnimationFrame(loop)})();
+</script>
+</body>
+</html>

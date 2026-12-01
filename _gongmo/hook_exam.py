@@ -78,7 +78,7 @@ def tag(path):
     if not HOOK_RX.match(path):
         return ''
     _wb = _wiki_back(path) if path.startswith('/money/guide/') else ''
-    return _wb + '<div id="xhook" data-p="' + path + '"></div><script defer src="/assets/hook/hook.js?v=1"></script>'
+    return _wb + '<div id="xhook" data-p="' + path + '"></div><script defer src="/assets/hook/hook.js?v=2"></script>'
 
 
 def build_daily(banks):

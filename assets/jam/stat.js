@@ -253,7 +253,7 @@
     else if (loggedIn) P = lsP();
     try {   // 시험 페이지의 「이 시험 내 목표로」 대기분: 로그인 상태이고 목표가 없으면 그 시험으로 자동 등록
       var pe = JSON.parse(localStorage.getItem('jam_pend') || 'null');
-      if (pe && loggedIn && G && X) { localStorage.removeItem('jam_pend'); if (!(P && P.goal) && pe.fam && /^\d{4}-\d\d-\d\d$/.test(pe.gdate || '') && (Date.now() - (pe.t || 0)) < 864e5 * 3) { wiz = { job: 'examinee', goal: 'exam:' + pe.fam, gdate: pe.gdate, fam: pe.fam }; saveProfile(); return; } }
+      if (pe && loggedIn && G && X) { localStorage.removeItem('jam_pend'); if (!(P && P.goal) && pe.fam && /^\d{4}-\d\d-\d\d$/.test(pe.gdate || '') && (Date.now() - (pe.t || 0)) < 864e5 * 3) { wiz = { job: 'examinee', goal: 'exam:' + pe.fam, gdate: pe.gdate, fam: pe.fam }; saveProfile(); return; } else if (pe.goal && G && !(P && P.goal) && (Date.now() - (pe.t || 0)) < 864e5 * 3) { var gg = goalOf(pe.goal); if (gg) { var dd = new Date(now); dd.setDate(dd.getDate() + Math.max(gg.min_days || 30, 30)); wiz = { job: pe.goal === 'freelance' ? 'free' : 'corp', goal: pe.goal, gdate: ymd(dd), fam: '' }; saveProfile(); return; } } }
     } catch (e) {}
     if (!G) { box.innerHTML = '<p class="js-m">상태창을 못 불러왔다. 새로고침해라.</p>'; return; }
     view();

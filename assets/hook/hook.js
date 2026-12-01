@@ -31,6 +31,23 @@
     return bs >= 3 ? best : null;
   }
   function join() { if (window.JUP && JUP.authModal) JUP.authModal(function () { location.reload(); }); else location.href = '/me/'; }
+  // 생활·돈 글: 시험이 안 맞으면 글 주제에 맞는 생활 목표(상태창 목표)를 권한다.
+  var LG = [['tax', '연말정산·세금 챙기기', '연말정산|세금|소득공제|세액|종부세|양도세|환급|종합소득|부가세'], ['housing', '청약·내 집 마련', '청약|분양|전세|월세|재건축|아파트|주택|대출|부동산'], ['support', '지원금 놓치지 않기', '지원금|급여|수당|바우처|보조금|복지|실업급여|장려금'], ['sidejob', '부업·재테크 시작', '부업|재테크|투자|배당|ETF|주식|적금|이자'], ['habit-ledger', '가계부 매일 쓰기', '가계부|지출|절약|물가|생활비|식비'], ['freelance', '프리랜서·자영업 수입 안정화', '프리랜서|사업자|자영업|종소세|세금계산서'], ['jobswitch', '이직 준비', '이직|퇴사|연봉|최저임금|퇴직금|근로계약|구직']];
+  function lifeGoal() {
+    var t = txt(), best = null, bs = 0;
+    LG.forEach(function (g) { var s = 0; g[2].split('|').forEach(function (k) { var i = 0, c = 0; while ((i = t.indexOf(k, i)) >= 0 && c < 5) { c++; i += k.length; } s += c; }); if (s > bs) { bs = s; best = g; } });
+    return bs >= 2 ? best : null;
+  }
+  function goalCard(g) {
+    box.innerHTML = '<h2>📌 이 글 읽은 김에 「' + esc(g[1]) + '」 목표로 잡아</h2><p>읽고 끝내면 다음 주엔 기억도 안 난다. 목표로 잡으면 오늘 할 일이 나온다. 가입 없이 글은 계속 읽을 수 있다.</p><button class="xb" type="button" id="xgl">목표로 잡기</button>' + (tok ? '' : '<p style="font-size:13px;opacity:.8">가입하면 목표랑 진행이 내 계정에 남는다.</p>');
+    document.getElementById('xgl').onclick = function () {
+      try { localStorage.setItem('jam_pend', JSON.stringify({ goal: g[0], t: Date.now() })); } catch (e) {}
+      try { if (window.jamEv) window.jamEv('signup_cta_click', 'lg_' + g[0]); } catch (e) {}
+      function go() { location.href = '/me/'; }
+      if (tok) return go();
+      if (window.JUP && JUP.authModal) JUP.authModal(go); else go();
+    };
+  }
   function plain() {
     box.innerHTML = '<h2>📝 읽기만 하면 안 남는다</h2><p>시험 문제로 한 번 풀어봐야 남는다. 자격증·공무원·수능 문제은행 전부 무료다.</p><a class="xb" href="/exam/bank/">문제은행 가기</a>' + (tok ? '' : '<button class="xb g" type="button" id="xj">가입하고 살아남기</button>');
     var j = document.getElementById('xj'); if (j) j.onclick = join;
@@ -72,5 +89,5 @@
       document.getElementById('xa').onclick = function () { quiz(b, all); };
     }
   }
-  fetch('/assets/hook/idx.json').then(function (r) { return r.json(); }).then(function (idx) { var b = pick(idx); if (b) run(b); else plain(); }).catch(function () { plain(); });
+  fetch('/assets/hook/idx.json').then(function (r) { return r.json(); }).then(function (idx) { var b = pick(idx); if (b) run(b); else { var lg = lifeGoal(); if (lg) goalCard(lg); else plain(); } }).catch(function () { plain(); });
 })();
