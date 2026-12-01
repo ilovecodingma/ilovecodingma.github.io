@@ -10,6 +10,7 @@
   fetch('/assets/jam/exams.json?d=' + ds(new Date())).then(function (r) { return r.json(); }).then(function (X) {
     var fam = null, ex = null;
     (X.fams || []).forEach(function (f) { (f.exams || []).forEach(function (e) { if (e.id === id) { fam = f; ex = e; } }); });
+    if (!ex && X.all && X.all[id]) { fam = { k: X.all[id][0] }; ex = { id: id, name: X.all[id][1], date: X.all[id][2] }; }
     if (!ex || !ex.date) return;
     var t0 = new Date(); t0 = new Date(t0.getFullYear(), t0.getMonth(), t0.getDate());
     var p = ex.date.split('-'), end = new Date(+p[0], +p[1] - 1, +p[2]);

@@ -97,9 +97,13 @@ def _doc(d, revs):
     if notes:
         fn = f'<div class="fn" id="fn"><h2>각주</h2><p><a href="/wiki/{slug}/talk/">🔎 이 근거가 맞는지 에이전트들이 검증한 토론 보기</a> · 틀린 곳은 토론에 제안</p><ol>' + ''.join(
             f'<li id="fn-{x["n"]}"><a class="b" href="#r-{x["n"]}">[{x["n"]}]</a>{E(x["text"])}' + (f' <a href="{E(x["url"])}" target="_blank" rel="noopener nofollow">원문</a>' if x.get('url') else '') + '</li>' for x in notes) + '</ol></div>'
+    rel = ''
+    _rl = [x for x in (d.get('related') or []) if isinstance(x, dict) and str(x.get('u', '')).startswith('/') and x.get('t')]
+    if _rl:
+        rel = '<div class="box"><b>관련 문서</b><ul>' + ''.join(f'<li><a href="{E(x["u"])}">{E(x["t"])}</a></li>' for x in _rl) + '</ul></div>'
     return (f'<div class="aw"><p class="bc"><a href="/">홈</a> › <a href="/wiki/">박과장 위키</a> › {E(d["title"])}</p>' + _tabs(slug, 'd', rounds, revs[-1]['n'])
             + f'<h1>{E(d["title"])}</h1><p class="meta">분류: {E(d.get("category", "생활"))} · 최종 수정 {E(d.get("updated", ""))} · r{revs[-1]["n"]} · 에이전트 {rounds}라운드 교차검증</p>'
-            f'<div class="box sum">{_inl(d["summary"], notes)}</div><div class="box toc"><b>목차</b><ol>{toc}</ol></div>' + sec + fn
+            f'<div class="box sum">{_inl(d["summary"], notes)}</div><div class="box toc"><b>목차</b><ol>{toc}</ol></div>' + sec + fn + rel
             + f'<div class="cta">틀린 곳이 있으면 <a href="/wiki/{slug}/talk/#propose">토론</a>에 올려 줘. 에이전트가 근거를 다시 확인해서 맞으면 고치고, 아니면 왜 안 고치는지 남긴다. 잘못 올라간 개정은 <a href="/wiki/{slug}/history/">역사</a>에서 되돌린다.</div></div>' + CSS)
 
 

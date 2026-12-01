@@ -1,41 +1,41 @@
 {
- "at": "2026-12-01 10:30",
+ "at": "2026-12-01 11:30",
  "nitems": 523,
  "cands": [
   {
-   "kw": "사과",
+   "kw": "예능",
    "nsrc": 8,
    "srcs": [
     "SBS",
     "뉴시스",
     "동아일보",
     "세계일보",
+    "연합뉴스",
     "조선일보",
-    "한겨레",
     "한국경제",
     "헤럴드경제"
    ],
    "n": 10,
    "headlines": [
     {
+     "src": "연합뉴스",
+     "title": "이혼 부부들의 연애 예능…디즈니+ '내 X가 결혼한다' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261201073500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "고현정, 15년 만에 예능 MC…토크쇼 '최애의 최애' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261201042600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 새 예능 '여행하기 딱 좋은 괌'…27일 첫 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261126169800005"
+    },
+    {
      "src": "동아일보",
-     "title": "유준상, ‘성폭행 유죄’ 남경주 탄원서 논란에 사과 “피해자에 또 다른 상처 드려”[전문]",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135120349/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "[단독] ‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과·인정도 안 해 충격”",
-     "link": "https://www.hani.co.kr/arti/culture/book/1289768.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
-     "link": "https://www.hankyung.com/article/202611274651H"
-    },
-    {
-     "src": "세계일보",
-     "title": "김남길, 8시간 공연 논란에 직접 사과 “시간 계산 못 한 내 잘못”",
-     "link": "https://www.segye.com/newsView/20261201502654"
+     "title": "해외 구독자 비중 85%…제로베이스원 석매튜, 개인 웹 예능 ‘해봤튜’ 시즌2 출격",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135119720/1"
     }
    ]
   },
@@ -51,7 +51,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 13,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -76,38 +76,38 @@
    ]
   },
   {
-   "kw": "많이",
+   "kw": "사과",
    "nsrc": 7,
    "srcs": [
     "SBS",
     "뉴시스",
-    "세계일보",
-    "연합뉴스",
+    "동아일보",
     "조선일보",
+    "한겨레",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 8,
+   "n": 10,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "이세영 \"욕망하는 악녀, 더 많이 욕먹고 싶었죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261126109100005"
+     "src": "동아일보",
+     "title": "[전문] 유준상, ’성폭행 유죄’ 남경주 선처 탄원서 사과 “죄송”",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135120687/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "유준상, ‘성폭행 유죄’ 남경주 탄원서 논란에 사과 “피해자에 또 다른 상처 드려”[전문]",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135120349/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "[단독] ‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과·인정도 안 해 충격”",
+     "link": "https://www.hani.co.kr/arti/culture/book/1289768.html"
     },
     {
      "src": "한국경제",
-     "title": "'그사친' 이서진 \"짐꾼 할 나이 지나\"…김용건 \"팔짱 많이 끼더라\"",
-     "link": "https://www.hankyung.com/article/202611262194H"
-    },
-    {
-     "src": "세계일보",
-     "title": "박경혜, 강남 6평 원룸 떠났다…14평 새집서 울컥 \"여기서 돈 많이 벌어서\"",
-     "link": "https://www.segye.com/newsView/20261201500049"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "유재석 아니었네…김종국 “하하, 내 결혼식에서 축의금 가장 많이 냈다”",
-     "link": "https://biz.heraldcorp.com/article/10953644"
+     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
+     "link": "https://www.hankyung.com/article/202611274651H"
     }
    ]
   },
@@ -122,8 +122,13 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 20,
+   "n": 23,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "이혼 부부들의 연애 예능…디즈니+ '내 X가 결혼한다' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261201073500005"
+    },
     {
      "src": "연합뉴스",
      "title": "'피의 게임5'부터 '무한상사'까지…웨이브 내년 라인업",
@@ -138,186 +143,6 @@
      "src": "연합뉴스",
      "title": "고현정, 15년 만에 예능 MC…토크쇼 '최애의 최애' 내년 방송",
      "link": "https://www.yna.co.kr/view/AKR20261201042600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "웹툰 원작 '무명의 등불' 내년 방송…채종협 첫 사극",
-     "link": "https://www.yna.co.kr/view/AKR20261201033600005"
-    }
-   ]
-  },
-  {
-   "kw": "이혼",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 13,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이혼한 이혼 변호사 장나라…가족으로 시선 넓힌 '굿파트너2'",
-     "link": "https://www.yna.co.kr/view/AKR20261129027800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "강정환, 이혼 후 처음이라더니…한국 거주까지 고민 (계약결혼)",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135119955/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "도파민 터진 황후의 이혼, 글로벌 시청자 홀렸다",
-     "link": "https://www.segye.com/newsView/20261130514672"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘결혼식 1달만에 이혼’ 양홍원, 약물 의혹에 “사실무근…명예훼손 고소”",
-     "link": "https://biz.heraldcorp.com/article/10954796"
-    }
-   ]
-  },
-  {
-   "kw": "예능",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "고현정, 15년 만에 예능 MC…토크쇼 '최애의 최애' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261201042600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 새 예능 '여행하기 딱 좋은 괌'…27일 첫 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261126169800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "해외 구독자 비중 85%…제로베이스원 석매튜, 개인 웹 예능 ‘해봤튜’ 시즌2 출격",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135119720/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "김숙·이준·최미나수, AI까지 동원한 예능 홍보 (니돈내산)",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135119483/1"
-    }
-   ]
-  },
-  {
-   "kw": "거짓말",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "사토 총감 응징한 김유정…'100일의 거짓말' 14.3%로 종영",
-     "link": "https://www.yna.co.kr/view/AKR20261130034600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "이무생, 김현주와 그려낸 어른 멜로 “존경·애절함 차올라” (100일의 거짓말)",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135120281/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "장한별, 女 연예인 DM 의혹 터졌다…거짓말 탐지기까지 (전설의 사내)",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135119703/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "김유정, 진선규 응징하고 광복 맞았다…'100일의 거짓말' 14.3%로 종영",
-     "link": "https://www.segye.com/newsView/20261130504916"
-    }
-   ]
-  },
-  {
-   "kw": "다른",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "영화로 만나는 '신병' 시리즈…\"드라마와는 다른 재미 드릴 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261125102000005"
-    },
-    {
-     "src": "동아일보",
-     "title": "유준상, ‘성폭행 유죄’ 남경주 탄원서 논란에 사과 “피해자에 또 다른 상처 드려”[전문]",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135120349/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "불 꺼진 산업단지, 글 쓰는 노동자들…“다른 세계 빠져드는 행복” [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1289370.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "송해나, 과거 연애사 털어놨다 “남친과 다른 여자 키스 장면 목격”",
-     "link": "https://www.segye.com/newsView/20261201502971"
-    }
-   ]
-  },
-  {
-   "kw": "진선규",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "진선규 \"가슴 뜨거워진 대본…'사토'라 불리니 대표작 바뀌었죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261130112200005"
-    },
-    {
-     "src": "한국경제",
-     "title": "위성락 뛰어넘은 사토 신이치…진선규 \"다들 언제 죽냐 물었죠\" [인터뷰+]",
-     "link": "https://www.hankyung.com/article/202611309317H"
-    },
-    {
-     "src": "세계일보",
-     "title": "김유정, 진선규 응징하고 광복 맞았다…'100일의 거짓말' 14.3%로 종영",
-     "link": "https://www.segye.com/newsView/20261130504916"
-    },
-    {
-     "src": "SBS",
-     "title": "희열에서 광기까지 극단의 변주…'100일의 거짓말' 진선규, 압도적 연기력으로 빚은 처절한 파멸",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869714&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -357,139 +182,138 @@
    ]
   },
   {
-   "kw": "일의",
-   "nsrc": 6,
+   "kw": "이혼",
+   "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
-    "세계일보",
     "연합뉴스",
-    "조선일보"
+    "조선일보",
+    "헤럴드경제"
    ],
-   "n": 6,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "사토 총감 응징한 김유정…'100일의 거짓말' 14.3%로 종영",
-     "link": "https://www.yna.co.kr/view/AKR20261130034600005"
+     "title": "이혼 부부들의 연애 예능…디즈니+ '내 X가 결혼한다' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261201073500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "이혼한 이혼 변호사 장나라…가족으로 시선 넓힌 '굿파트너2'",
+     "link": "https://www.yna.co.kr/view/AKR20261129027800005"
     },
     {
      "src": "동아일보",
-     "title": "이무생, 김현주와 그려낸 어른 멜로 “존경·애절함 차올라” (100일의 거짓말)",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135120281/1"
+     "title": "강정환, 이혼 후 처음이라더니…한국 거주까지 고민 (계약결혼)",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135119955/1"
     },
     {
-     "src": "세계일보",
-     "title": "김유정, 진선규 응징하고 광복 맞았다…'100일의 거짓말' 14.3%로 종영",
-     "link": "https://www.segye.com/newsView/20261130504916"
-    },
-    {
-     "src": "SBS",
-     "title": "희열에서 광기까지 극단의 변주…'100일의 거짓말' 진선규, 압도적 연기력으로 빚은 처절한 파멸",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869714&plink=RSSLINK&cooper=RSSREADER"
+     "src": "헤럴드경제",
+     "title": "‘결혼식 1달만에 이혼’ 양홍원, 약물 의혹에 “사실무근…명예훼손 고소”",
+     "link": "https://biz.heraldcorp.com/article/10954796"
     }
    ]
   },
   {
-   "kw": "고백",
+   "kw": "개월",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "26년 차 가수 남편, 10억 원 부도 후 깊어진 우울…“죽고 싶었다” 고백 (결혼 지옥)",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135119609/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘솔로 6년 차’ 조윤희, 싱글맘의 솔직한 고백…“매 순간 용기 필요해”",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135119571/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "풍자, 37kg 감량 후 솔직 고백…“보톡스 부작용에 입 삐뚤어져”",
-     "link": "https://www.segye.com/newsView/20261201502872"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "성형 논란 ‘미코 眞’ 우지원 딸 우서윤, 결국 “치아 시술” 당당 고백",
-     "link": "https://biz.heraldcorp.com/article/10953513"
-    }
-   ]
-  },
-  {
-   "kw": "깜짝",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "'배우' 스윙스 \"페이 보고 깜짝 놀랐다…너무 적어서\"",
-     "link": "https://www.segye.com/newsView/20261201500067"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "고현정, 15년 만에 깜짝 행보. 민경훈 아내 손 잡고 예능 MC 맡는다…토크쇼 ‘최애의 최애’ 내년 방송",
-     "link": "https://biz.heraldcorp.com/article/10954852"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“갑작스러운 소식 많이 놀라실수도”…갓세븐 마크, ‘깜짝 손편지’로 결혼 발표",
-     "link": "https://biz.heraldcorp.com/article/10953120"
-    },
-    {
-     "src": "SBS",
-     "title": "갓세븐 마크, 손편지로 깜짝 결혼 발표…\"소중한 사람과 인생 함께하기로 결심\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869292&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "아내",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
+    "연합뉴스",
     "조선일보",
     "헤럴드경제"
    ],
    "n": 9,
    "headlines": [
     {
-     "src": "세계일보",
-     "title": "'재혼' 김병만 \"현 아내, 母 권유로 다시 만나\"",
-     "link": "https://www.segye.com/newsView/20261201501515"
+     "src": "연합뉴스",
+     "title": "세븐틴 호시, 제대 3개월 앞두고 의병전역…'십자인대 완전파열'",
+     "link": "https://www.yna.co.kr/view/AKR20261201081600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "아일릿 모카, 5개월 만에 활동 재개…\"이날만 기다렸다\"",
+     "link": "https://www.yna.co.kr/view/AKR20261127147300005"
+    },
+    {
+     "src": "동아일보",
+     "title": "10억 부도 맞은 가수 남편…8개월 수입 0원에도 차만 3대 (결혼 지옥)",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135119524/1"
     },
     {
      "src": "헤럴드경제",
-     "title": "고현정, 15년 만에 깜짝 행보. 민경훈 아내 손 잡고 예능 MC 맡는다…토크쇼 ‘최애의 최애’ 내년 방송",
-     "link": "https://biz.heraldcorp.com/article/10954852"
+     "title": "전역 3개월 앞두고…세븐틴 호시, 전방십자인대 완전 파열로 의병전역",
+     "link": "https://biz.heraldcorp.com/article/10955053"
+    }
+   ]
+  },
+  {
+   "kw": "사랑",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 이창동 감독·오정미 작가, 美고담어워즈 각본상",
+     "link": "https://www.yna.co.kr/view/AKR20261201061100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "이창동 ‘가능한 사랑’, 美 고담어워즈 각본상 이어 국제영화상 공동 수상",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135120847/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "이창동 ‘가능한 사랑’, 美 고담어워즈 각본상 수상…마이크 리·마틴 맥도나 제쳤다",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135120542/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "이창동 ‘가능한 사랑’ 미국 고담어워즈 각본상…오스카 레이스 ‘청신호’",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289894.html"
+    }
+   ]
+  },
+  {
+   "kw": "김민",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "HK직캠|김민, '상남자 그 자체'",
+     "link": "https://www.hankyung.com/article/202611275668H"
     },
     {
      "src": "헤럴드경제",
-     "title": "‘승리 아내 얼굴 공개’ 만삭 사진 확산…출처·진위 확인 안 돼, AI 합성 의혹도",
-     "link": "https://biz.heraldcorp.com/article/10952745"
+     "title": "주민 대피 돕고 산불 확산 막고…배우 김민 등 4명 강원지사 표창 받았다",
+     "link": "https://biz.heraldcorp.com/article/10954190"
     },
     {
      "src": "SBS",
-     "title": "'틈만나면' 김우빈, 아내 신민아 '유퀴즈' 본방 사수…\"내가 자료화면으로 더 많이 나와\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870494&plink=RSSLINK&cooper=RSSREADER"
+     "title": "배우 김민, 표창 받았다…'대형 산불' 번질 뻔한 화재 막아",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870940&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'나혼산' 김민, 고성 산불 진화 공로 표창 받았다",
+     "link": "https://www.newsis.com/view/NISX20261201_0003889892"
     }
    ]
   },
@@ -528,36 +352,104 @@
    ]
   },
   {
-   "kw": "김민",
+   "kw": "많이",
    "nsrc": 5,
    "srcs": [
     "SBS",
     "뉴시스",
-    "조선일보",
+    "연합뉴스",
     "한국경제",
     "헤럴드경제"
    ],
    "n": 6,
    "headlines": [
     {
+     "src": "연합뉴스",
+     "title": "이세영 \"욕망하는 악녀, 더 많이 욕먹고 싶었죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261126109100005"
+    },
+    {
      "src": "한국경제",
-     "title": "HK직캠|김민, '상남자 그 자체'",
-     "link": "https://www.hankyung.com/article/202611275668H"
+     "title": "'그사친' 이서진 \"짐꾼 할 나이 지나\"…김용건 \"팔짱 많이 끼더라\"",
+     "link": "https://www.hankyung.com/article/202611262194H"
     },
     {
      "src": "헤럴드경제",
-     "title": "주민 대피 돕고 산불 확산 막고…배우 김민 등 4명 강원지사 표창 받았다",
-     "link": "https://biz.heraldcorp.com/article/10954190"
+     "title": "유재석 아니었네…김종국 “하하, 내 결혼식에서 축의금 가장 많이 냈다”",
+     "link": "https://biz.heraldcorp.com/article/10953644"
     },
     {
-     "src": "SBS",
-     "title": "배우 김민, 표창 받았다…'대형 산불' 번질 뻔한 화재 막아",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870940&plink=RSSLINK&cooper=RSSREADER"
+     "src": "헤럴드경제",
+     "title": "“갑작스러운 소식 많이 놀라실수도”…갓세븐 마크, ‘깜짝 손편지’로 결혼 발표",
+     "link": "https://biz.heraldcorp.com/article/10953120"
+    }
+   ]
+  },
+  {
+   "kw": "다른",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "유준상, ‘성폭행 유죄’ 남경주 탄원서 논란에 사과 “피해자에 또 다른 상처 드려”[전문]",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135120349/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "불 꺼진 산업단지, 글 쓰는 노동자들…“다른 세계 빠져드는 행복” [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1289370.html"
+    },
+    {
+     "src": "세계일보",
+     "title": "송해나, 과거 연애사 털어놨다 “남친과 다른 여자 키스 장면 목격”",
+     "link": "https://www.segye.com/newsView/20261201502971"
     },
     {
      "src": "뉴시스",
-     "title": "'나혼산' 김민, 고성 산불 진화 공로 표창 받았다",
-     "link": "https://www.newsis.com/view/NISX20261201_0003889892"
+     "title": "'불륜설' 양홍원, 이혼 절차 중 다른 여성 사진 공개",
+     "link": "https://www.newsis.com/view/NISX20261201_0003889866"
+    }
+   ]
+  },
+  {
+   "kw": "고현정",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "고현정, 15년 만에 예능 MC…토크쇼 '최애의 최애' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261201042600005"
+    },
+    {
+     "src": "세계일보",
+     "title": "고현정, 15년 만에 예능 MC 복귀…JTBC '최애의 최애'",
+     "link": "https://www.segye.com/newsView/20261201507067"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "고현정, 15년 만에 깜짝 행보. 민경훈 아내 손 잡고 예능 MC 맡는다…토크쇼 ‘최애의 최애’ 내년 방송",
+     "link": "https://biz.heraldcorp.com/article/10954852"
+    },
+    {
+     "src": "뉴시스",
+     "title": "고현정, 15년 만에 예능 MC 복귀…JTBC '최애의 최애'",
+     "link": "https://www.newsis.com/view/NISX20261201_0003890083"
     }
    ]
   },
@@ -596,108 +488,6 @@
    ]
   },
   {
-   "kw": "떠났다",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "정우성, 이정재와 설립한 아티스트컴퍼니 떠났다…10년 동행 끝",
-     "link": "https://www.yna.co.kr/view/AKR20261127133500005"
-    },
-    {
-     "src": "세계일보",
-     "title": "박경혜, 강남 6평 원룸 떠났다…14평 새집서 울컥 \"여기서 돈 많이 벌어서\"",
-     "link": "https://www.segye.com/newsView/20261201500049"
-    },
-    {
-     "src": "SBS",
-     "title": "정우성, 이정재와 동행 끝…'아티스트컴퍼니' 떠났다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869004&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "박경혜, 강남 6평 원룸 떠났다…14평 새집서 울컥 \"여기서 돈 많이 벌어서\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003889625"
-    }
-   ]
-  },
-  {
-   "kw": "마음",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘두 아이 아빠’ 송중기, 장애 아동 위해 나섰다…“부모님들 생각하면 마음 쓰여”",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135119706/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "HK직캠|이홍내, '팬들 마음 사로잡는 멋진 미소'",
-     "link": "https://www.hankyung.com/article/202611297562H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "김신영, 14년 진행 ‘정오의 희망곡’ 하차 소감…“공황장애로 마음 고생”",
-     "link": "https://biz.heraldcorp.com/article/10952943"
-    },
-    {
-     "src": "뉴시스",
-     "title": "지연수, 재혼 포기했던 마음 달라졌다 \"이제 단풍도 예뻐\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003889579"
-    }
-   ]
-  },
-  {
-   "kw": "눈물",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
-     "link": "https://www.hankyung.com/article/2026112860637"
-    },
-    {
-     "src": "세계일보",
-     "title": "박경혜, 강남 6평 원룸 떠나 14평 새집으로…“눈물 날 것 같아”",
-     "link": "https://www.segye.com/newsView/20261201502811"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "52세 배우 주진모 결혼 7년만에 2세…눈물 ‘펑펑’",
-     "link": "https://biz.heraldcorp.com/article/10954274"
-    },
-    {
-     "src": "뉴시스",
-     "title": "문근영, 힘들었던 학창시절에 눈물…\"스무살 오지 않을 것 같았다\"",
-     "link": "https://www.newsis.com/view/NISX20261201_0003889956"
-    }
-   ]
-  },
-  {
    "kw": "남경주",
    "nsrc": 4,
    "srcs": [
@@ -710,6 +500,11 @@
    "headlines": [
     {
      "src": "동아일보",
+     "title": "[전문] 유준상, ’성폭행 유죄’ 남경주 선처 탄원서 사과 “죄송”",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135120687/1"
+    },
+    {
+     "src": "동아일보",
      "title": "유준상, ‘성폭행 유죄’ 남경주 탄원서 논란에 사과 “피해자에 또 다른 상처 드려”[전문]",
      "link": "https://sports.donga.com/ent/article/all/20261201/135120349/1"
     },
@@ -720,13 +515,8 @@
     },
     {
      "src": "뉴시스",
-     "title": "'제자 성폭행' 남경주 징역형에 유준상 '비판 쇄도'…왜?",
-     "link": "https://www.newsis.com/view/NISX20261201_0003889845"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'제자 성폭행' 남경주, 1심 징역 1년 6개월…法 \"우월적 지위 남용\"(종합)",
-     "link": "https://www.newsis.com/view/NISX20261201_0003889670"
+     "title": "유준상, '제자 성폭행' 남경주 선처 탄원 사과…\"변명 여지 없는 불찰\"",
+     "link": "https://www.newsis.com/view/NISX20261201_0003890231"
     }
    ]
   },
@@ -764,68 +554,35 @@
    ]
   },
   {
-   "kw": "재혼",
+   "kw": "깜짝",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
+    "조선일보",
+    "헤럴드경제"
    ],
-   "n": 10,
+   "n": 9,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "지연수, 재혼 선언 진짜 속내…“예전엔 삶이 팍팍하고 힘들었다”",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135119724/1"
+     "src": "헤럴드경제",
+     "title": "고현정, 15년 만에 깜짝 행보. 민경훈 아내 손 잡고 예능 MC 맡는다…토크쇼 ‘최애의 최애’ 내년 방송",
+     "link": "https://biz.heraldcorp.com/article/10954852"
     },
     {
-     "src": "세계일보",
-     "title": "김병만, 13년 만에 재회한 아내와 재혼…“엄마가 너밖에 없다고”",
-     "link": "https://www.segye.com/newsView/20261201503303"
+     "src": "헤럴드경제",
+     "title": "“갑작스러운 소식 많이 놀라실수도”…갓세븐 마크, ‘깜짝 손편지’로 결혼 발표",
+     "link": "https://biz.heraldcorp.com/article/10953120"
     },
     {
-     "src": "세계일보",
-     "title": "린, 재혼 생각 밝혔다 “돌싱남이 좋아…서로 아픔 보듬었으면”",
-     "link": "https://www.segye.com/newsView/20261201502618"
+     "src": "SBS",
+     "title": "갓세븐 마크, 손편지로 깜짝 결혼 발표…\"소중한 사람과 인생 함께하기로 결심\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869292&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "세계일보",
-     "title": "'재혼' 김병만 \"현 아내, 母 권유로 다시 만나\"",
-     "link": "https://www.segye.com/newsView/20261201501515"
-    }
-   ]
-  },
-  {
-   "kw": "까지",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'피의 게임5'부터 '무한상사'까지…웨이브 내년 라인업",
-     "link": "https://www.yna.co.kr/view/AKR20261201048700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "궁전은 유럽, 대사는 한국어…웹소설서 OTT까지 '서양풍 로판'",
-     "link": "https://www.yna.co.kr/view/AKR20261128038300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "삼국통일부터 여몽전쟁까지…안방극장 돌아온 '정통사극'",
-     "link": "https://www.yna.co.kr/view/AKR20261127167100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'M:리부트'부터 '환승연애 5'까지…티빙 내년 콘텐츠 라인업",
-     "link": "https://www.yna.co.kr/view/AKR20261126121900005"
+     "src": "뉴시스",
+     "title": "전도연, 과감한 드레스 입었다…선명한 등골 라인 '깜짝'",
+     "link": "https://www.newsis.com/view/NISX20261201_0003890203"
     }
    ]
   },
@@ -838,7 +595,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -863,105 +620,6 @@
    ]
   },
   {
-   "kw": "개월",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "아일릿 모카, 5개월 만에 활동 재개…\"이날만 기다렸다\"",
-     "link": "https://www.yna.co.kr/view/AKR20261127147300005"
-    },
-    {
-     "src": "동아일보",
-     "title": "10억 부도 맞은 가수 남편…8개월 수입 0원에도 차만 3대 (결혼 지옥)",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135119524/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'제자 성폭행' 남경주, 1심 징역 1년 6개월…法 \"우월적 지위 남용\"(종합)",
-     "link": "https://www.newsis.com/view/NISX20261201_0003889670"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'제자 성폭행' 혐의 남경주, 1심 징역 1년 6개월…법정구속은 면해",
-     "link": "https://www.newsis.com/view/NISX20261130_0003889643"
-    }
-   ]
-  },
-  {
-   "kw": "감량",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "풍자, 37kg 감량 후 솔직 고백…“보톡스 부작용에 입 삐뚤어져”",
-     "link": "https://www.segye.com/newsView/20261201502872"
-    },
-    {
-     "src": "세계일보",
-     "title": "'21㎏ 감량' 손담비가 한 효소 찜질…체지방도 줄어들까",
-     "link": "https://www.segye.com/newsView/20261201500142"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘37kg 감량’한 풍자 “지방흡입 3번…이제는 못 한다고 판정”",
-     "link": "https://biz.heraldcorp.com/article/10954940"
-    },
-    {
-     "src": "뉴시스",
-     "title": "채영인, 이혼 뒤늦게 고백…\"95㎏까지 늘었다 40㎏ 이상 감량\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003889642"
-    }
-   ]
-  },
-  {
-   "kw": "너무",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'관객 떼창' 지휘한 마에스트로 조용필…\"신청곡 너무 많아\"",
-     "link": "https://www.yna.co.kr/view/AKR20261128030900005"
-    },
-    {
-     "src": "세계일보",
-     "title": "'배우' 스윙스 \"페이 보고 깜짝 놀랐다…너무 적어서\"",
-     "link": "https://www.segye.com/newsView/20261201500067"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'배우' 스윙스 \"페이 보고 깜짝 놀랐다…너무 적어서\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003889593"
-    },
-    {
-     "src": "뉴시스",
-     "title": "백지영, 정석원 향한 애정 과시 \"너무 투명해\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003889526"
-    }
-   ]
-  },
-  {
    "kw": "유준상",
    "nsrc": 4,
    "srcs": [
@@ -970,8 +628,13 @@
     "동아일보",
     "조선일보"
    ],
-   "n": 6,
+   "n": 8,
    "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[전문] 유준상, ’성폭행 유죄’ 남경주 선처 탄원서 사과 “죄송”",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135120687/1"
+    },
     {
      "src": "동아일보",
      "title": "유준상, ‘성폭행 유죄’ 남경주 탄원서 논란에 사과 “피해자에 또 다른 상처 드려”[전문]",
@@ -984,13 +647,206 @@
     },
     {
      "src": "뉴시스",
-     "title": "'제자 성폭행' 남경주 징역형에 유준상 '비판 쇄도'…왜?",
-     "link": "https://www.newsis.com/view/NISX20261201_0003889845"
+     "title": "유준상, '제자 성폭행' 남경주 선처 탄원 사과…\"변명 여지 없는 불찰\"",
+     "link": "https://www.newsis.com/view/NISX20261201_0003890231"
+    }
+   ]
+  },
+  {
+   "kw": "재혼",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "지연수, 재혼 선언 진짜 속내…“예전엔 삶이 팍팍하고 힘들었다”",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135119724/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "김병만, 13년 만에 재회한 아내와 재혼…“엄마가 너밖에 없다고”",
+     "link": "https://www.segye.com/newsView/20261201503303"
+    },
+    {
+     "src": "뉴시스",
+     "title": "지연수, 재혼 포기했던 마음 달라졌다 \"이제 단풍도 예뻐\"",
+     "link": "https://www.newsis.com/view/NISX20261130_0003889579"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'이수와 이혼' 린 \"초혼은 언감생심, 재혼 상대는 돌싱남 선호\"",
+     "link": "https://www.newsis.com/view/NISX20261130_0003889152"
+    }
+   ]
+  },
+  {
+   "kw": "고백",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "26년 차 가수 남편, 10억 원 부도 후 깊어진 우울…“죽고 싶었다” 고백 (결혼 지옥)",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135119609/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘솔로 6년 차’ 조윤희, 싱글맘의 솔직한 고백…“매 순간 용기 필요해”",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135119571/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "풍자, 37kg 감량 후 솔직 고백…“보톡스 부작용에 입 삐뚤어져”",
+     "link": "https://www.segye.com/newsView/20261201502872"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "성형 논란 ‘미코 眞’ 우지원 딸 우서윤, 결국 “치아 시술” 당당 고백",
+     "link": "https://biz.heraldcorp.com/article/10953513"
+    }
+   ]
+  },
+  {
+   "kw": "어벤져스",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이', 국내서도 아이맥스 상영 안 한다",
+     "link": "https://www.yna.co.kr/view/AKR20261128044800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘인커전’부터 닥터 둠·히어로 총집결까지…‘어벤져스: 둠스데이’ 관람 키워드 셋",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135119619/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'어벤져스: 둠스데이', 아이맥스 대신 '인피니티 비전'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869001&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "'어벤져스5' 로버트 다우니 주니어 \"영웅 아이언맨, 빌런 닥터 둠 공통점 있다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867207&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "산불",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "헤럴드경제",
+     "title": "주민 대피 돕고 산불 확산 막고…배우 김민 등 4명 강원지사 표창 받았다",
+     "link": "https://biz.heraldcorp.com/article/10954190"
+    },
+    {
+     "src": "SBS",
+     "title": "배우 김민, 표창 받았다…'대형 산불' 번질 뻔한 화재 막아",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870940&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'나혼산' 김민, 고성 산불 진화 공로 표창 받았다",
+     "link": "https://www.newsis.com/view/NISX20261201_0003889892"
     },
     {
      "src": "조선일보",
-     "title": "[속보] 유준상, 결국 고개 숙였다 \"남경주 탄원서 제출, 피해자께 사죄\" [전문]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/01/GEZWGNTEGM4TCMZUMY4DCMRWGQ/"
+     "title": "'5분 만에 50평 활활' 산불 막은 김민, 도지사 표창…'자연인' 컨셉 아닌 현실이었네",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/11/30/ME3WMM3EGUZGGMJTGA2DENTBHE/"
+    }
+   ]
+  },
+  {
+   "kw": "이창동",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 이창동 감독·오정미 작가, 美고담어워즈 각본상",
+     "link": "https://www.yna.co.kr/view/AKR20261201061100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "이창동 ‘가능한 사랑’, 美 고담어워즈 각본상 이어 국제영화상 공동 수상",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135120847/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "이창동 ‘가능한 사랑’, 美 고담어워즈 각본상 수상…마이크 리·마틴 맥도나 제쳤다",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135120542/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "이창동 ‘가능한 사랑’ 미국 고담어워즈 각본상…오스카 레이스 ‘청신호’",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289894.html"
+    }
+   ]
+  },
+  {
+   "kw": "가능한",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 이창동 감독·오정미 작가, 美고담어워즈 각본상",
+     "link": "https://www.yna.co.kr/view/AKR20261201061100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "이창동 ‘가능한 사랑’, 美 고담어워즈 각본상 이어 국제영화상 공동 수상",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135120847/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "이창동 ‘가능한 사랑’, 美 고담어워즈 각본상 수상…마이크 리·마틴 맥도나 제쳤다",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135120542/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "이창동 ‘가능한 사랑’ 미국 고담어워즈 각본상…오스카 레이스 ‘청신호’",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289894.html"
     }
    ]
   },
@@ -1028,40 +884,73 @@
    ]
   },
   {
-   "kw": "태연",
+   "kw": "최초",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
-    "연합뉴스"
+    "연합뉴스",
+    "조선일보"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "태연, 오늘 4집 '언스페셜'…\"뻔하지 않게, 지금의 정서 담아\"",
-     "link": "https://www.yna.co.kr/view/AKR20261130046000005"
+     "title": "TXT '퍼펙트 스톰', 빌보드 200 3위…'GTA6' 게임 최초 1위(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261130042351005"
     },
     {
      "src": "동아일보",
-     "title": "태연, 정규 4집 통했다…전 세계 10개 지역 1위",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135120389/1"
-    },
-    {
-     "src": "SBS",
-     "title": "태연, 4집 '언스페셜' 발매…\"지금의 정서 담아\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870937&plink=RSSLINK&cooper=RSSREADER"
+     "title": "강균성, 14세 연하 ♥유하진과 신혼집 최초 공개 (동상이몽2)",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135119529/1"
     },
     {
      "src": "뉴시스",
-     "title": "태연, '특별하지 않음'의 해상도를 높이다…정규 4집 '언스페셜'",
-     "link": "https://www.newsis.com/view/NISX20261127_0003886940"
+     "title": "방탄소년단, 美 빌보드 연말 '톱 듀오/그룹' 역대 최초 3회 1위",
+     "link": "https://www.newsis.com/view/NISX20261201_0003889707"
+    },
+    {
+     "src": "조선일보",
+     "title": "'쿠롤'로 대박 난 구혜선, 또 일냈다..국내 최초 아티스트 페인팅 주화 공개",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/01/GA4TANJYMQ3TKZRUGJTGIZJWGE/"
     }
    ]
   },
   {
-   "kw": "어벤져스",
+   "kw": "거짓말",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "사토 총감 응징한 김유정…'100일의 거짓말' 14.3%로 종영",
+     "link": "https://www.yna.co.kr/view/AKR20261130034600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "이무생, 김현주와 그려낸 어른 멜로 “존경·애절함 차올라” (100일의 거짓말)",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135120281/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "장한별, 女 연예인 DM 의혹 터졌다…거짓말 탐지기까지 (전설의 사내)",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135119703/1"
+    },
+    {
+     "src": "SBS",
+     "title": "희열에서 광기까지 극단의 변주…'100일의 거짓말' 진선규, 압도적 연기력으로 빚은 처절한 파멸",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869714&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "둠스데이",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1087,9 +976,9 @@
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869001&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "SBS",
-     "title": "'어벤져스5' 로버트 다우니 주니어 \"영웅 아이언맨, 빌런 닥터 둠 공통점 있다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867207&plink=RSSLINK&cooper=RSSREADER"
+     "src": "조선일보",
+     "title": "'어벤져스' 7년만에 개봉..'둠스데이' 보기 전 알아야할 3가지는?",
+     "link": "https://www.chosun.com/entertainments/movie/2026/12/01/GMZTCYTBMM3GGNRQHEYTAMLEGU/"
     }
    ]
   },
@@ -1127,68 +1016,35 @@
    ]
   },
   {
-   "kw": "발매",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "양방언, 오늘 11년 만에 신보 '뉴 호라이즌' 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261127079500005"
-    },
-    {
-     "src": "SBS",
-     "title": "태연, 4집 '언스페셜' 발매…\"지금의 정서 담아\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870937&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "라이즈·플레이브, 첫 협업곡 '로우키' 발매 \"다른 차원의 만남…신선한 시너지\"",
-     "link": "https://www.newsis.com/view/NISX20261130_0003888615"
-    },
-    {
-     "src": "뉴시스",
-     "title": "베스티 '연애의 조건', 유튜브 뮤직 1억 스밍…발매 13년 만",
-     "link": "https://www.newsis.com/view/NISX20261130_0003888129"
-    }
-   ]
-  },
-  {
-   "kw": "진짜",
+   "kw": "달라진",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
     "조선일보",
-    "한겨레"
+    "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "지연수, 재혼 선언 진짜 속내…“예전엔 삶이 팍팍하고 힘들었다”",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135119724/1"
+     "title": "김종민, 투표로 첫 대장 당선…달라진 ‘대탈출’",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135119881/1"
     },
     {
-     "src": "한겨레",
-     "title": "멸종 흰코뿔소의 ‘씩씩’ 숨소리…인공지능 시대에 묻는 ‘진짜’의 경계",
-     "link": "https://www.hani.co.kr/arti/culture/music/1289772.html"
+     "src": "한국경제",
+     "title": "[포토+] 조이현, '확 달라진 분위기'",
+     "link": "https://www.hankyung.com/article/202611260755H"
     },
     {
      "src": "뉴시스",
-     "title": "스윙스 \"120억 빌렸는데 회사 망해가\"…딘딘과 싸운 진짜 이유",
-     "link": "https://www.newsis.com/view/NISX20261130_0003889583"
+     "title": "'600만' 조회수 터진 카리나 산타복 직캠…둘째 날 달라진 의상 왜?",
+     "link": "https://www.newsis.com/view/NISX20261201_0003890338"
     },
     {
      "src": "조선일보",
-     "title": "정가은, 진짜 20대로 보겠네..수영복 입고 8등신 비율 자랑 \"내가 수영장에 간 이유\"",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/01/GZSTIOJWHBRTMYLGGE2DAZDFGI/"
+     "title": "김고은 맞아? 이런 모습 처음이야 확 달라진 외모…주근깨 가득한 얼굴[핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/01/MFTDSYZQHE2GCNJZMMYTKMDFGY/"
     }
    ]
   },
@@ -1226,7 +1082,7 @@
    ]
   },
   {
-   "kw": "산불",
+   "kw": "표창",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1253,17 +1109,83 @@
     },
     {
      "src": "조선일보",
-     "title": "[공식]김민, 대형 산불 막은 공로로 도지사 표창…\"큰불로 번지지 않아 다행\"",
-     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/01/GFQTKZTFGRTDQOBSGRTGMYJYMU/"
+     "title": "'5분 만에 50평 활활' 산불 막은 김민, 도지사 표창…'자연인' 컨셉 아닌 현실이었네",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/11/30/ME3WMM3EGUZGGMJTGA2DENTBHE/"
     }
    ]
   },
   {
-   "kw": "직접",
+   "kw": "호시",
    "nsrc": 4,
    "srcs": [
-    "SBS",
-    "세계일보",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "세븐틴 호시, 제대 3개월 앞두고 의병전역…'십자인대 완전파열'",
+     "link": "https://www.yna.co.kr/view/AKR20261201081600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 세븐틴 호시 의병전역, “전방십자인대 완전 파열 부상 때문”",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135120571/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "전역 3개월 앞두고…세븐틴 호시, 전방십자인대 완전 파열로 의병전역",
+     "link": "https://biz.heraldcorp.com/article/10955053"
+    },
+    {
+     "src": "조선일보",
+     "title": "[공식] 세븐틴 호시, 軍서 전방십자인대 파열..결국 의병 전역 “정상 군복무 어려워” [전문]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/01/GJTDEYTCGZTDSMZWMU4DCNDCGQ/"
+    }
+   ]
+  },
+  {
+   "kw": "세븐틴",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "세븐틴 호시, 제대 3개월 앞두고 의병전역…'십자인대 완전파열'",
+     "link": "https://www.yna.co.kr/view/AKR20261201081600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 세븐틴 호시 의병전역, “전방십자인대 완전 파열 부상 때문”",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135120571/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "전역 3개월 앞두고…세븐틴 호시, 전방십자인대 완전 파열로 의병전역",
+     "link": "https://biz.heraldcorp.com/article/10955053"
+    },
+    {
+     "src": "조선일보",
+     "title": "[공식] 세븐틴 호시, 軍서 전방십자인대 파열..결국 의병 전역 “정상 군복무 어려워” [전문]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/01/GJTDEYTCGZTDSMZWMU4DCNDCGQ/"
+    }
+   ]
+  },
+  {
+   "kw": "얼라이크",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
     "연합뉴스",
     "조선일보"
    ],
@@ -1271,28 +1193,94 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "전남광주 '작은학교 영화제' 3∼8일 개최…학생들이 직접 제작",
-     "link": "https://www.yna.co.kr/view/AKR20261201052800054"
+     "title": "임지연·위하준의 복수극…'얼라이크' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261201052400005"
     },
     {
-     "src": "세계일보",
-     "title": "김남길, 8시간 공연 논란에 직접 사과 “시간 계산 못 한 내 잘못”",
-     "link": "https://www.segye.com/newsView/20261201502654"
+     "src": "동아일보",
+     "title": "[공식] 임지연이 임지연에게 복수…위하준과 ‘얼라이크’ 출연",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135119850/1"
     },
     {
-     "src": "SBS",
-     "title": "'폭설', 캐나다서 리메이크…홍의정 감독 직접 연출",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008866245&plink=RSSLINK&cooper=RSSREADER"
+     "src": "뉴시스",
+     "title": "임지연·위하준이 그릴 복수극…'얼라이크' 내년 방송",
+     "link": "https://www.newsis.com/view/NISX20261201_0003890289"
     },
     {
      "src": "조선일보",
-     "title": "\"해외투어 불참 아티스트 직접 찾아간다\"..'한터뮤직어워즈 2026', 내년 1월 29일 고양 킨텍스 개최 확정",
-     "link": "https://www.chosun.com/entertainments/music/2026/11/30/GIYDGZBQG5SDQYTDGMYTEOJYMM/"
+     "title": "임지연X위하준 복수극 '얼라이크'로 뭉친다..2027년 첫 방송",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/01/MNTDEMBRGBRDSNJWME4GMOBWGM/"
     }
    ]
   },
   {
-   "kw": "등불",
+   "kw": "최애",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "고현정, 15년 만에 예능 MC…토크쇼 '최애의 최애' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261201042600005"
+    },
+    {
+     "src": "세계일보",
+     "title": "고현정, 15년 만에 예능 MC 복귀…JTBC '최애의 최애'",
+     "link": "https://www.segye.com/newsView/20261201507067"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "고현정, 15년 만에 깜짝 행보. 민경훈 아내 손 잡고 예능 MC 맡는다…토크쇼 ‘최애의 최애’ 내년 방송",
+     "link": "https://biz.heraldcorp.com/article/10954852"
+    },
+    {
+     "src": "뉴시스",
+     "title": "고현정, 15년 만에 예능 MC 복귀…JTBC '최애의 최애'",
+     "link": "https://www.newsis.com/view/NISX20261201_0003890083"
+    }
+   ]
+  },
+  {
+   "kw": "최애의",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "고현정, 15년 만에 예능 MC…토크쇼 '최애의 최애' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261201042600005"
+    },
+    {
+     "src": "세계일보",
+     "title": "고현정, 15년 만에 예능 MC 복귀…JTBC '최애의 최애'",
+     "link": "https://www.segye.com/newsView/20261201507067"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "고현정, 15년 만에 깜짝 행보. 민경훈 아내 손 잡고 예능 MC 맡는다…토크쇼 ‘최애의 최애’ 내년 방송",
+     "link": "https://biz.heraldcorp.com/article/10954852"
+    },
+    {
+     "src": "뉴시스",
+     "title": "고현정, 15년 만에 예능 MC 복귀…JTBC '최애의 최애'",
+     "link": "https://www.newsis.com/view/NISX20261201_0003890083"
+    }
+   ]
+  },
+  {
+   "kw": "채종협",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1325,7 +1313,7 @@
    ]
   },
   {
-   "kw": "사극",
+   "kw": "무명의",
    "nsrc": 4,
    "srcs": [
     "뉴시스",

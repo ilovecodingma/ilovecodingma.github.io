@@ -55,6 +55,20 @@ def build(banks):
 HOOK_RX = re.compile(r'^/(money/guide|guide|wiki|money/tools|apply|mag|review)/[^/]+/$')
 
 
+def _wiki_back(path):
+    """위키 related 에 걸린 가이드·문서 끝에 「이 주제 위키」 링크를 거꾸로 붙인다."""
+    import glob
+    out = []
+    for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "wiki_data", "*.json")):
+        try:
+            d = json.load(open(f, encoding="utf-8"))
+        except Exception:
+            continue
+        if any(isinstance(x, dict) and x.get("u") == path for x in (d.get("related") or [])) and d.get("slug") and d.get("title"):
+            out.append('<li><a href="/wiki/%s/">%s — 박과장 위키</a></li>' % (d["slug"], d["title"].replace("<", "").replace(">", "")))
+    return ('<div class="xwiki"><b>이 주제 위키</b><ul>' + "".join(out) + "</ul></div>") if out else ""
+
+
 def tag(path):
     _m = re.match(r'^/exam/([a-z0-9][a-z0-9-]*)/$', path)
     if _m and _m.group(1) not in ('bank', 'articles'):
@@ -63,7 +77,8 @@ def tag(path):
         return ''
     if not HOOK_RX.match(path):
         return ''
-    return '<div id="xhook" data-p="' + path + '"></div><script defer src="/assets/hook/hook.js?v=1"></script>'
+    _wb = _wiki_back(path) if path.startswith('/money/guide/') else ''
+    return _wb + '<div id="xhook" data-p="' + path + '"></div><script defer src="/assets/hook/hook.js?v=1"></script>'
 
 
 def build_daily(banks):

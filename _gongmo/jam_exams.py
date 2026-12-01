@@ -24,8 +24,13 @@ def main():
         if not ex and not bk:
             continue
         fams.append({'k': k, 'name': name, 'banks': bk, 'exams': [{'id': e['id'], 'name': e['name'], 'date': e['exam_date'], 'reg_end': e.get('reg_end') or ''} for e in ex]})
+    allx = {}
+    for e in interest.exams():
+        k = interest.family_of(e['id'])
+        if k and (e.get('exam_date') or '') >= TODAY:
+            allx[e['id']] = [k, e['name'], e['exam_date']]   # 시험 페이지 목표 카드용(전체 시험)
     out = os.path.join(ROOT, 'assets', 'jam', 'exams.json')
-    json.dump({'built': TODAY, 'fams': fams}, open(out, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    json.dump({'built': TODAY, 'fams': fams, 'all': allx}, open(out, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('jam_exams', len(fams), '계열', sum(len(f['exams']) for f in fams), '회차')
 
 
