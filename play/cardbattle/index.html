@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-G9BPFF95GY"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(location.hostname!=='sungprofile.cloud')window['ga-disable-G-G9BPFF95GY']=true;gtag('config','G-G9BPFF95GY');</script>
+<title>魔装戦姫 カードバトル — 무료 덱 빌딩 카드 전투 게임</title>
+<meta name="description" content="魔装戦姫 카드 배틀. 8명의 마장 소녀 중 한 명을 골라 덱을 키우며 5일 밤 음란마귀 마물을 막아 내는 무료 덱 빌딩 카드 게임. 가입 없이 바로 플레이.">
+<link rel="canonical" href="https://sungprofile.cloud/play/cardbattle/">
+<meta property="og:title" content="魔装戦姫 カードバトル"><meta property="og:description" content="덱을 키워 마귀를 막는 무료 카드 전투 게임."><meta property="og:image" content="https://sungprofile.cloud/assets/ruri/og.jpg"><meta property="og:url" content="https://sungprofile.cloud/play/cardbattle/">
+<link rel="icon" href="/favicon.ico?v=6" sizes="any">
+<link rel="stylesheet" href="/play/play.css?v=1">
+<style>
+html,body{overscroll-behavior:none}
+.bt{position:relative;background:#0e0a1a;border-radius:16px;padding:10px;min-height:560px;user-select:none;-webkit-user-select:none}
+.ov{position:absolute;inset:0;background:rgba(11,9,18,.95);display:none;flex-direction:column;align-items:center;justify-content:center;gap:9px;padding:14px;text-align:center;z-index:5;overflow:auto;border-radius:16px}
+.ov.on{display:flex}.ov h2{margin:0;font-size:22px}.ov p{margin:0;color:var(--mu);font-size:14px;line-height:1.65;max-width:360px}
+.opt{flex-shrink:0;display:block;width:100%;max-width:360px;text-align:left;padding:10px 12px;border-radius:12px;border:1px solid #ff5c9a88;background:#211a33;color:var(--tx);font:inherit;cursor:pointer}
+.opt b{display:block;font-size:15px}.opt small{color:var(--mu)}.opt.dis{opacity:.45}
+.logo{display:flex;flex-direction:column;align-items:center;gap:2px;margin:2px 0 6px}
+.logo .lk{font-size:11px;letter-spacing:6px;color:#ffb3d1}
+.logo .lt{font-size:34px;font-weight:900;letter-spacing:3px;transform:skewX(-7deg);background:linear-gradient(180deg,#fff 0%,#ffd6ea 45%,#ff7fb5 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:2px #2a1140;paint-order:stroke fill;filter:drop-shadow(0 3px 0 #ff3f8e) drop-shadow(0 0 12px rgba(255,92,154,.7))}
+.logo .ls{font-size:12px;letter-spacing:5px;color:#9fd0ff;border-top:1px solid #9fd0ff88;border-bottom:1px solid #9fd0ff88;padding:1px 10px}
+.pic{float:left;margin:0 10px 0 0;width:56px;height:80px;image-rendering:pixelated;background:linear-gradient(180deg,#2a2150,#14102a);border-radius:10px}
+.rar{color:#ffd166;font-size:12px}
+.en{display:flex;flex-direction:column;align-items:center;gap:3px;min-height:150px;justify-content:center}
+.en .em{font-size:64px;line-height:1}.en .nm{font-size:13px;color:var(--mu)}.en .it{font-size:14px;color:#ffd166;font-weight:800}
+.bar{height:9px;background:#ffffff14;border-radius:9px;overflow:hidden;width:160px}.bar i{display:block;height:100%}
+.pl{display:flex;align-items:center;gap:10px;margin:6px 0}
+.pl canvas{width:72px;height:100px;image-rendering:pixelated;background:linear-gradient(180deg,#2a2150,#14102a);border-radius:10px}
+.pl .st{flex:1;font-size:13px}.pl .st b{font-size:15px}
+.hand{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:8px 0}
+.cd{width:84px;min-height:116px;border-radius:10px;padding:6px;background:#241b3a;border:2px solid #6c7bff;cursor:pointer;font-size:11px;line-height:1.4;text-align:center}
+.cd.atk{border-color:#ff5c6c}.cd.def{border-color:#6ee7a1}.cd.skl{border-color:#ffd166}.cd.dis{opacity:.4}
+.cd .co{display:inline-block;background:#6c7bff;color:#fff;border-radius:99px;padding:0 7px;font-weight:800;float:left}
+.cd b{display:block;font-size:12px;margin:14px 0 3px}
+.row{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap}
+.log{font-size:12px;color:#ffe28a;text-align:center;min-height:18px}
+.top2{display:flex;justify-content:space-between;font-size:12px;color:var(--mu)}
+</style>
+</head>
+<body>
+<div class="pw">
+  <div class="top"><a href="/play/">← 게임 모음</a><b>🃏 魔装戦姫 カードバトル</b><a href="/play/parkgwajang/">서바이버즈</a></div>
+  <div class="bt" id="bt"><div class="ov on" id="ov"></div><div id="ui"></div></div>
+  <main class="how">
+    <h2>게임 방법</h2>
+    <ul><li>매 턴 에너지 3을 쓰고 손패 카드를 눌러 낸다. 공격은 마귀의 체력을 깎고, 방어는 이번 턴 피해를 막는다.</li><li>적 머리 위의 표시가 이번 턴 행동이다. 공격이면 방어로 막아라.</li><li>이기면 카드를 하나 얻어 덱이 강해진다. 5일 밤을 막으면 클리어.</li><li>체력이 줄면 방어구가 깨진다. 전부 쓰러지면 서비스컷이 나온다.</li></ul>
+    <p>다른 게임: <a href="/play/parkgwajang/">魔装戦姫 サバイバーズ</a> · <a href="/play/survivor/">루리 서바이벌</a> · <a href="/play/">미니게임 모음</a></p>
+  </main>
+</div>
+<script src="/play/play.js?v=1"></script>
+<script>
+(function(){
+'use strict';
+var $=function(i){return document.getElementById(i)};
+var SV=PLAY.load('cb1',{clear:0,chars:{akari:1},cg:{}});function sv(){PLAY.save('cb1',SV)}
+/* 캐릭터 (サバイバーズ와 동일 설정 / 전원 20대 성인) */
+var CH={
+ akari:{n:'아카리',k:'あかり',r:3,t:'발랄형',hp:70,sig:'fire',cost:0,L:['불꽃은 꺼지지 않아!','돌격이야!'],sp:{style:'twin',hair:'#e8445a',hair2:'#ff9aa8',eye:'#ffd166',suit:'#2a2c58',suit2:'#454a8c',acc:'#ff5c9a',am:'#d7dff2',am2:'#93a4cf'}},
+ nana:{n:'나나',k:'なな',r:3,t:'천진난만 막내형',hp:62,sig:'quick',cost:800,L:['저 잡아 보세요~','열심히 할게요!'],sp:{style:'twin',hair:'#4fd8b8',hair2:'#b8fff0',eye:'#fff08a',suit:'#1f4a48',suit2:'#2f7a74',acc:'#ffd166',am:'#f0fff9',am2:'#a8e8d8'}},
+ sakura:{n:'사쿠라',k:'さくら',r:3,t:'수줍음 순종형',hp:66,sig:'blade',cost:1200,L:['잘 부탁드려요…','대장님을 지킬게요!'],sp:{style:'short',hair:'#b79cff',hair2:'#e0d4ff',eye:'#ff9ad0',suit:'#2e2a52',suit2:'#4f4890',acc:'#ffb3d1',am:'#ece8ff',am2:'#b3a8e0'}},
+ shiori:{n:'시오리',k:'しおり',r:4,t:'차분한 순종형',hp:64,sig:'ward',cost:1500,L:['마도서의 가호가 있기를.','결계는 내가 지킨다.'],sp:{style:'long',glasses:1,hair:'#3b6fd8',hair2:'#8fb4ff',eye:'#9af0ff',suit:'#1f3a3f',suit2:'#2f5f66',acc:'#6ee7e0',am:'#e6ecf7',am2:'#9fb3d6'}},
+ reina:{n:'레이나',k:'れいな',r:4,t:'쿨 츤데레',hp:68,sig:'blade',cost:2000,L:['널 위해 싸우는 건 아니야.','방해되면 베어 버릴 거야.'],sp:{style:'twin',hair:'#23233a',hair2:'#5b5fa0',eye:'#ff5c6c',suit:'#161628',suit2:'#2b2b4a',acc:'#ff5c6c',am:'#c7ccdc',am2:'#80869e'}},
+ miyu:{n:'미유',k:'みゆ',r:5,t:'온화한 누나형',hp:90,sig:'heal',cost:3500,L:['누나가 지켜 줄게요.','자, 이쪽으로 오렴.'],sp:{style:'long',hair:'#ffd27a',hair2:'#fff0c2',eye:'#8fd0ff',suit:'#f4ecff',suit2:'#cdbcf0',acc:'#ffd166',am:'#fff8e0',am2:'#e8d49a'}},
+ koharu:{n:'코하루',k:'こはる',r:5,t:'장난꾸러기 발랄형',hp:78,sig:'meteor',cost:3000,L:['전부 날려 버릴게요~','운석, 떨어져라!'],sp:{style:'short',hair:'#ff8fc8',hair2:'#ffd0e8',eye:'#c79bff',suit:'#4a2754',suit2:'#7a3f86',acc:'#ffd166',am:'#fff0f6',am2:'#e2a8c8'}},
+ erika:{n:'에리카',k:'えりか',r:5,t:'냉철한 여왕형',hp:72,sig:'meteor',cost:5000,L:['무릎 꿇는 건 마귀들 쪽이야.','지시는 한 번만 한다.'],sp:{style:'long',hair:'#dfe6f2',hair2:'#ffffff',eye:'#b08cff',suit:'#241e3a',suit2:'#3d3468',acc:'#b08cff',am:'#f5f0ff',am2:'#bfb4e8'}}
+};
+var SPR={};
+function mkSprite(k,arm){var key=k+arm;if(SPR[key])return SPR[key];var c=document.createElement('canvas');c.width=20;c.height=28;var g=c.getContext('2d'),p=CH[k].sp,SK='#f6d9c8';
+ function R(col,X,Y,w,h){g.fillStyle=col;g.fillRect(X,Y,w,h)}function Cl(X,Y,w,h){g.clearRect(X,Y,w,h)}
+ if(p.style==='twin'){R(p.hair,2,6,3,12);R(p.hair2,2,7,1,9);R(p.hair,15,6,3,12);R(p.hair2,17,7,1,9)}
+ if(p.style==='long'){R(p.hair,3,6,14,16);R(p.hair2,4,8,1,11)}
+ if(p.style==='short'){R(p.hair,4,6,12,8)}
+ R('#2a2230',7,23,3,3);R('#2a2230',11,23,3,3);R(SK,7,23,3,1);R(SK,11,23,3,1);R('#f2f2fa',6,26,4,2);R('#f2f2fa',11,26,4,2);R(p.acc,6,26,1,1);R(p.acc,13,26,1,1);
+ R(p.suit,5,19,10,5);R(p.acc,5,23,10,1);R('#f7f0f4',6,14,8,6);R(p.suit2,5,15,2,5);R(p.suit2,13,15,2,5);R(p.suit2,6,18,8,2);R(p.acc,9,15,2,2);
+ R(SK,4,20,2,2);R(SK,14,20,2,2);R(p.suit2,4,15,2,5);R(p.suit2,14,15,2,5);R(SK,9,13,2,2);R(SK,5,4,10,9);
+ R(p.hair,4,2,12,4);R(p.hair2,6,2,5,1);R(p.hair,5,5,3,2);R(p.hair,12,5,3,2);R(p.hair,9,5,2,1);R(p.hair,4,5,1,8);R(p.hair,15,5,1,8);
+ R('#2b1f3a',7,9,2,3);R('#2b1f3a',11,9,2,3);R(p.eye,7,10,2,1);R(p.eye,11,10,2,1);R('#fff',7,9,1,1);R('#fff',11,9,1,1);R('#ff9aa8',6,12,2,1);R('#ff9aa8',12,12,2,1);R('#c4566c',9,12,2,1);
+ if(p.glasses){R('#2b2b40',6,8,4,1);R('#2b2b40',10,8,4,1);R('#2b2b40',6,12,4,1);R('#2b2b40',10,12,4,1);R('#2b2b40',6,8,1,5);R('#2b2b40',13,8,1,5)}
+ if(arm<=1){R(SK,4,15,2,2);R(SK,14,15,2,2)}
+ if(arm<=0){Cl(5,22,1,2);Cl(8,23,1,1);Cl(11,22,1,2);Cl(14,23,1,1);Cl(6,19,1,1);Cl(13,19,1,1)}
+ if(arm>=3){R(p.am,4,1,12,2);R(p.am2,4,3,12,1);R(p.acc,9,1,2,3);R(p.am,3,6,2,3);R(p.am,15,6,2,3)}
+ if(arm>=2){R(p.am,2,14,4,3);R(p.am2,2,17,4,1);R(p.am,14,14,4,3);R(p.am2,14,17,4,1)}
+ if(arm>=1){R(p.am,6,15,8,5);R(p.am2,6,19,8,1);R(p.acc,9,16,2,3);R(p.am2,5,20,10,1)}
+ SPR[key]=c;return c}
+var ART={};function art(n,cb){if(ART[n]!==undefined)return ART[n];ART[n]=null;var im=new Image();im.onload=function(){ART[n]=im;if(cb)cb()};im.onerror=function(){ART[n]=false};im.src='/play/parkgwajang/art/'+n+'.webp';return null}
+Object.keys(CH).forEach(function(k){art(k+'_full');art(k+'_bust')});
+function portrait(k){var bi=ART[k+'_bust'];var c=document.createElement('canvas');c.width=56;c.height=80;var g=c.getContext('2d');g.imageSmoothingEnabled=false;if(bi){var sc=Math.max(56/bi.width,80/bi.height);g.drawImage(bi,(56-bi.width*sc)/2,0,bi.width*sc,bi.height*sc)}else g.drawImage(mkSprite(k,3),-2,2,60,84);return c.toDataURL()}
+/* 카드 */
+var CD={
+ strike:{n:'화염 일격',t:'atk',c:1,d:'적에게 6 피해',f:function(s){hitE(6)}},
+ heavy:{n:'강타',t:'atk',c:2,d:'적에게 12 피해',f:function(s){hitE(12)}},
+ flurry:{n:'연속 베기',t:'atk',c:1,d:'3 피해 ×2',f:function(s){hitE(3);hitE(3)}},
+ guard:{n:'마장 방어',t:'def',c:1,d:'방어 6',f:function(s){s.blk+=6}},
+ bulwark:{n:'철벽',t:'def',c:2,d:'방어 13',f:function(s){s.blk+=13}},
+ focus:{n:'집중',t:'skl',c:1,d:'카드 2장 뽑기',f:function(s){draw(2)}},
+ charge:{n:'마력 충전',t:'skl',c:0,d:'에너지 +1',f:function(s){s.en++}},
+ weaken:{n:'도발',t:'skl',c:1,d:'적 공격 -3 (이번 턴)',f:function(s){s.E.pw=Math.max(0,(s.E.pw||0)-3)}},
+ fire:{n:'업화',t:'atk',c:2,d:'9 피해 + 방어 4',f:function(s){hitE(9);s.blk+=4}},
+ quick:{n:'질풍',t:'atk',c:0,d:'4 피해',f:function(s){hitE(4)}},
+ blade:{n:'일섬',t:'atk',c:1,d:'8 피해, 카드 1장 뽑기',f:function(s){hitE(8);draw(1)}},
+ ward:{n:'결계',t:'def',c:1,d:'방어 9',f:function(s){s.blk+=9}},
+ heal:{n:'치유',t:'skl',c:1,d:'체력 8 회복, 방어 4',f:function(s){heal(8);s.blk+=4}},
+ meteor:{n:'운석',t:'atk',c:3,d:'22 피해',f:function(s){hitE(22)}},
+ repair:{n:'방어구 수리',t:'skl',c:1,d:'체력 5 회복',f:function(s){heal(5)}}
+};
+var START=['strike','strike','strike','guard','guard','guard','focus','heavy'];
+var POOL=['strike','heavy','flurry','guard','bulwark','focus','charge','weaken','fire','quick','blade','ward','heal','meteor','repair'];
+/* 적 (음란마귀 — 능글맞은 코믹 마물, 접촉·촉수 없음) */
+var EN=[
+ {n:'임프',e:'😈',hp:22,a:[5,7,5],line:'히히, 눈 마주쳤다~'},
+ {n:'박쥐 마귀',e:'🦇',hp:28,a:[4,4,8],line:'이쪽 보고 있는 거 다 알아~'},
+ {n:'꼬마 요마',e:'🧚',hp:34,a:[6,6,10],line:'킥킥… 어디 숨었게?'},
+ {n:'떠돌이 유령',e:'👻',hp:42,a:[8,6,11],line:'후후… 훔쳐보는 중~'},
+ {n:'음란 대마왕',e:'😈',hp:90,a:[12,8,16],boss:1,line:'귀여운 아가씨들이 제 발로 왔군~'}
+];
+var ST=['달빛 숲','폐허 성','지하 묘지','용암 동굴','마왕성'];
+var CGL=[['…임프들이… 너무 많아…','능글맞게 웃지 마… 보지 말라고!'],['박쥐 마귀가… 시선이 끈적해…','…이 정도로는 안 져…!'],['…킥킥거리는 소리가… 사방에서…','어둠 속이라… 아무것도 안 보여…'],['유령이 자꾸… 이쪽을 훔쳐봐…','뜨거워… 이상한 기분이야…'],['…대마왕이… 비웃고 있어…','아직… 끝난 게 아니야…!']];
+var CGM=[['😈','😈','😈'],['🦇','🦇','🦇','😈'],['🧚','😈','🧚','😈'],['👻','👻','👻','😈'],['😈','👹','😈']];
+var CGBG=[['#3a2a44','#150f20'],['#2a2f55','#0f1226'],['#141c3a','#05070f'],['#4a2a30','#1a0e12'],['#352a14','#120d05']];
+/* 상태 */
+var G=null,sel='akari';
+function shuf(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function ov(h){$('ov').innerHTML=h;$('ov').classList.add('on')}function hide(){$('ov').classList.remove('on')}
+function nl(t){return String(t).replace(/\n/g,'<br>')}
+function title(){var h='<div class="logo"><span class="lk">まそう せんき</span><span class="lt">魔装戦姫</span><span class="ls">カードバトル</span></div><p>밤마다 마귀가 몰려온다. 능글맞은 눈으로, 침을 흘리며.<br>덱을 키워 5일 밤을 막아 내라.</p><p class="sm">클리어 '+SV.clear+'회</p><button class="btn big" id="b-go" style="max-width:260px">출격한다</button>';ov(h);$('b-go').onclick=pick}
+function pick(){var h='<h2>오퍼레이터 선택</h2><div style="width:100%;max-width:360px;max-height:380px;overflow:auto;display:flex;flex-direction:column;gap:7px">';
+ Object.keys(CH).forEach(function(k){var c=CH[k],own=SV.chars[k];h+='<button class="opt '+(own?(sel===k?'':''):'dis')+'" data-k="'+k+'" style="min-height:92px;'+(sel===k&&own?'border-color:#6ee7a1':'')+'"><img class="pic" src="'+portrait(k)+'" alt=""><b>'+c.n+' <small>'+c.k+'</small> <span class="rar">'+'★'.repeat(c.r)+'</span> <small style="color:#ffb3d1">'+c.t+'</small>'+(own?'':' 🔒 클리어로 해금')+'</b><small>체력 '+c.hp+' · 고유 카드 「'+CD[c.sig].n+'」</small><br><small style="color:#ffb3d1">「'+c.L[0]+'」</small></button>'});
+ h+='</div><div class="row"><button class="btn big" id="b-st" style="max-width:220px">이걸로 시작</button><button class="btn g" id="b-t">돌아가기</button></div>';ov(h);
+ document.querySelectorAll('#ov .opt').forEach(function(b){b.onclick=function(){if(SV.chars[b.dataset.k]){sel=b.dataset.k;pick()}else PLAY.toast('클리어하면 한 명씩 해금된다')}});$('b-st').onclick=start;$('b-t').onclick=title}
+function start(){var c=CH[sel];G={ch:sel,hp:c.hp,mhp:c.hp,deck:START.concat([c.sig,c.sig]),night:0,arm:3};fight()}
+function fight(){var e=EN[G.night],sc=1+G.night*.0;G.E={n:e.n,e:e.e,hp:e.hp,mh:e.hp,a:e.a,i:0,line:e.line,boss:e.boss,pw:0};G.draw=shuf(G.deck.slice());G.dis=[];G.hand=[];G.en=3;G.blk=0;G.turn=1;hide();$('ui').style.display='';drawN(5);G.msg='「'+CH[G.ch].L[0]+'」';render();PLAY.ga('cb_fight',{n:G.night})}
+function drawN(n){draw(n)}
+function draw(n){for(var i=0;i<n;i++){if(!G.draw.length){G.draw=shuf(G.dis);G.dis=[]}if(G.draw.length&&G.hand.length<10)G.hand.push(G.draw.pop())}}
+function hitE(d){var E=G.E;E.hp-=d;G.msg='💥 '+d+' 피해!'}
+function heal(n){G.hp=Math.min(G.mhp,G.hp+n)}
+function armN(){var r=G.hp/G.mhp;return r>.75?3:r>.5?2:r>.25?1:0}
+function render(){var E=G.E,c=CH[G.ch],an=armN();if(an<G.arm){G.msg='💥 방어구가 깨졌다!'}G.arm=an;
+ var intent=E.a[E.i%E.a.length]+(E.pw||0);
+ var h='<div class="top2"><span>第'+['一','二','三','四','五'][G.night]+'夜 — '+ST[G.night]+'</span><span>턴 '+G.turn+'</span></div>';
+ h+='<div class="en"><div class="em">'+E.e+'</div><div class="nm">'+E.n+' — '+E.line+'</div><div class="bar"><i style="width:'+Math.max(0,E.hp/E.mh*100)+'%;background:#ff5c6c"></i></div><div class="nm">'+Math.max(0,E.hp)+'/'+E.mh+'</div><div class="it">⚔ 이번 턴 공격 '+intent+'</div></div>';
+ h+='<div class="log">'+(G.msg||'')+'</div>';
+ h+='<div class="pl"><canvas id="pc" width="72" height="100"></canvas><div class="st"><b>'+c.n+' '+c.k+'</b><br>체력 '+G.hp+'/'+G.mhp+' <div class="bar"><i style="width:'+G.hp/G.mhp*100+'%;background:#ff9e5c"></i></div><br>🛡 방어 '+G.blk+' · ⚡ 에너지 '+G.en+'/3 · 🃏 덱 '+G.draw.length+' / 버림 '+G.dis.length+'</div></div>';
+ h+='<div class="hand">';G.hand.forEach(function(id,i){var d=CD[id];h+='<div class="cd '+d.t+' '+(d.c>G.en?'dis':'')+'" data-i="'+i+'"><span class="co">'+d.c+'</span><b>'+d.n+'</b>'+d.d+'</div>'});h+='</div>';
+ h+='<div class="row"><button class="btn big" id="b-end" style="max-width:200px">턴 종료</button></div>';
+ $('ui').innerHTML=h;var pc=$('pc').getContext('2d');pc.imageSmoothingEnabled=false;var fi=ART[G.ch+'_full'];if(fi){var sc=Math.min(72/fi.width,100/fi.height);pc.drawImage(fi,(72-fi.width*sc)/2,100-fi.height*sc,fi.width*sc,fi.height*sc)}else pc.drawImage(mkSprite(G.ch,an),4,0,64,92);
+ document.querySelectorAll('.cd').forEach(function(el){el.onclick=function(){play(+el.dataset.i)}});$('b-end').onclick=endTurn}
+function play(i){var id=G.hand[i],d=CD[id];if(!d||d.c>G.en)return;G.en-=d.c;G.hand.splice(i,1);G.dis.push(id);G.msg='';d.f(G);if(G.E.hp<=0){win();return}render()}
+function endTurn(){var E=G.E;G.dis=G.dis.concat(G.hand);G.hand=[];var dm=Math.max(0,E.a[E.i%E.a.length]+(E.pw||0)-G.blk);G.blk=0;E.pw=0;E.i++;G.hp-=dm;G.msg=dm?'😈 '+E.n+'의 공격! '+dm+' 피해…':'🛡 전부 막았다!';
+ if(G.hp<=0){G.hp=0;lose();return}G.turn++;G.en=3;draw(5);render()}
+function win(){var E=G.E;G.hp=Math.min(G.mhp,G.hp+Math.round(G.mhp*.2));if(G.night>=4){SV.clear++;var locked=Object.keys(CH).filter(function(k){return!SV.chars[k]});if(locked.length)SV.chars[locked[0]]=1;sv();$('ui').style.display='none';return ov('<h2>🌅 아침이 왔다</h2><p>5일 밤을 전부 막아 냈다!'+(locked.length?'<br>새 오퍼레이터 <b>'+CH[locked[0]].n+'</b> 해금!':'')+'</p><button class="btn big" id="b-t" style="max-width:220px">타이틀로</button>');$('b-t').onclick=title}
+ var o=shuf(POOL.slice()).slice(0,3);$('ui').style.display='none';var h='<h2>승리! 카드를 하나 골라라</h2><p class="sm">체력 20% 회복 · 다음 밤으로</p>';o.forEach(function(id,i){var d=CD[id];h+='<button class="opt" data-id="'+id+'"><b>'+d.n+' <small>(코스트 '+d.c+')</small></b><small>'+d.d+'</small></button>'});h+='<button class="btn g" id="b-sk" style="max-width:200px">건너뛰기</button>';ov(h);
+ document.querySelectorAll('#ov .opt').forEach(function(b){b.onclick=function(){G.deck.push(b.dataset.id);G.night++;fight()}});$('b-sk').onclick=function(){G.night++;fight()}}
+function lose(){var k=G.ch,n=G.night;SV.cg=SV.cg||{};SV.cg[n+'_'+k]=1;sv();$('ui').style.display='none';
+ var cgi=ART['cg_'+n+'_'+k]||art('cg_'+n+'_'+k,function(){});var h='<h2 style="font-size:15px;letter-spacing:4px;color:#ffb3d1">✦ サービスカット ✦</h2><canvas id="sc" width="240" height="220" style="width:100%;max-width:300px;border-radius:12px;image-rendering:pixelated"></canvas><p>「'+CGL[n][Math.floor(Math.random()*2)]+'」</p><div class="row"><button class="btn big" id="b-r" style="max-width:180px">다시</button><button class="btn g" id="b-t">타이틀</button></div>';ov(h);
+ var c=$('sc'),g=c.getContext('2d');g.imageSmoothingEnabled=false;
+ if(cgi)g.drawImage(cgi,0,0,240,220);else{var gr=g.createLinearGradient(0,0,0,220);gr.addColorStop(0,CGBG[n][0]);gr.addColorStop(1,CGBG[n][1]);g.fillStyle=gr;g.fillRect(0,0,240,220);g.fillStyle='#fff';g.textAlign='center';var M=CGM[n];M.forEach(function(m,i){g.font=(54+((i*17)%26))+'px sans-serif';g.fillText(m,38+i*(170/Math.max(1,M.length-1)),70+((i*23)%30))});g.fillStyle='rgba(0,0,0,.35)';g.beginPath();g.ellipse(120,196,70,9,0,0,6.283);g.fill();g.save();g.translate(150,176);g.rotate(-Math.PI/2);g.drawImage(mkSprite(k,0),-70,-96,100,140);g.restore();var p=CH[k].sp;for(var j=0;j<18;j++){g.fillStyle=[p.am,p.am2,p.acc][j%3];g.fillRect(40+(j*37)%170,150+(j*19)%46,3,3)}g.font='22px sans-serif';g.fillStyle='#ffe28a';g.fillText('✦',92,128);g.fillText('✦',140,110)}
+ $('b-r').onclick=function(){start()};$('b-t').onclick=title;PLAY.ga('cb_lose',{n:n})}
+title();
+})();
+</script>
+</body>
+</html>
