@@ -1,14 +1,14 @@
 {
  "date": "2026-12-01",
- "updated": "2026-12-01 20:50",
+ "updated": "2026-12-01 21:50",
  "sites": 13,
- "npost": 2851,
+ "npost": 2870,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "MLB파크",
-   "np": 11,
-   "nc": 897,
+   "np": 12,
+   "nc": 948,
    "topics": [
     {
      "t": "생활비 벌기 위한 70대 노부부의 사투.",
@@ -18,8 +18,8 @@
      "issue_np": 8,
      "issue_nc": 292,
      "kw": [
-      "부부",
       "생활비",
+      "부부",
       "사투"
      ],
      "top_post": {
@@ -36,15 +36,32 @@
      "issue_np": 4,
      "issue_nc": 222,
      "kw": [
-      "초딩",
-      "결혼식",
       "조카",
+      "결혼식",
+      "초딩",
       "논란"
      ],
      "top_post": {
       "t": "결혼식날 어린 초딩 시조카 복장 논란..",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120372321&m=view",
       "nc": 222
+     }
+    },
+    {
+     "t": "요즘 유행한다는 천연 마운자로ㄷㄷ",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 108,
+     "issue_np": 2,
+     "issue_nc": 108,
+     "kw": [
+      "유행",
+      "마운자"
+     ],
+     "top_post": {
+      "t": "요즘 유행한다는 천연 마운자로ㄷㄷ",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120386622&m=view",
+      "nc": 108
      }
     },
     {
@@ -56,8 +73,8 @@
      "issue_nc": 101,
      "kw": [
       "스타벅스",
-      "적자",
-      "코리아"
+      "코리아",
+      "적자"
      ],
      "top_post": {
       "t": "스타벅스 코리아 26년만에 적자",
@@ -69,9 +86,9 @@
      "t": "논란중인 일본 대기업 회식 공지",
      "nsite": 4,
      "np_here": 1,
-     "nc_here": 86,
+     "nc_here": 94,
      "issue_np": 4,
-     "issue_nc": 93,
+     "issue_nc": 101,
      "kw": [
       "일본",
       "논란",
@@ -80,15 +97,15 @@
      "top_post": {
       "t": "논란중인 일본 대기업 회식 공지",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120386187&m=view",
-      "nc": 86
+      "nc": 94
      }
     },
     {
      "t": "태권도 성인반 신청하는 이유",
-     "nsite": 8,
+     "nsite": 7,
      "np_here": 1,
      "nc_here": 57,
-     "issue_np": 9,
+     "issue_np": 8,
      "issue_nc": 175,
      "kw": [
       "성인",
@@ -102,43 +119,6 @@
      }
     },
     {
-     "t": "호주에서 여자 엉덩이 냄새 맡다가 CCTV에 잡힌 동양인 ㄷㄷ",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 45,
-     "issue_np": 3,
-     "issue_nc": 45,
-     "kw": [
-      "냄새",
-      "여자",
-      "엉덩이",
-      "CCTV"
-     ],
-     "top_post": {
-      "t": "호주에서 여자 엉덩이 냄새 맡다가 CCTV에 잡힌 동양인 ㄷㄷ",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120371787&m=view",
-      "nc": 45
-     }
-    },
-    {
-     "t": "네이버 멤버십 1년 무료 ㄷㄷ",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 41,
-     "issue_np": 4,
-     "issue_nc": 41,
-     "kw": [
-      "네이버",
-      "무료",
-      "멤버십"
-     ],
-     "top_post": {
-      "t": "네이버 멤버십 1년 무료 ㄷㄷ",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120387579&m=view",
-      "nc": 41
-     }
-    },
-    {
      "t": "강릉 산불 현재 심각한 상황(CCTV).",
      "nsite": 3,
      "np_here": 1,
@@ -146,8 +126,8 @@
      "issue_np": 5,
      "issue_nc": 41,
      "kw": [
-      "강릉",
       "산불",
+      "강릉",
       "실시간"
      ],
      "top_post": {
@@ -155,31 +135,49 @@
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120379083&m=view",
       "nc": 40
      }
+    },
+    {
+     "t": "오늘 개미들의 순매수 종목 레전드 ㅋㅋㅋㅋㅋㅋ",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 35,
+     "issue_np": 3,
+     "issue_nc": 57,
+     "kw": [
+      "개미",
+      "종목",
+      "매수"
+     ],
+     "top_post": {
+      "t": "오늘 개미들의 순매수 종목",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120373149&m=view",
+      "nc": 35
+     }
     }
    ]
   },
   {
    "name": "인스티즈",
    "np": 7,
-   "nc": 563,
+   "nc": 587,
    "topics": [
     {
      "t": "기괴하다고 난리 난 남경주 사건 정리",
      "nsite": 6,
      "np_here": 2,
-     "nc_here": 139,
+     "nc_here": 151,
      "issue_np": 9,
-     "issue_nc": 143,
+     "issue_nc": 155,
      "kw": [
-      "난리",
       "사건",
+      "난리",
       "남경주",
       "대한민국"
      ],
      "top_post": {
       "t": "기괴하다고 난리 난 남경주 사건 정리",
       "u": "https://www.instiz.net/pt/7931456?green=1",
-      "nc": 78
+      "nc": 89
      }
     },
     {
@@ -192,8 +190,8 @@
      "kw": [
       "중학교",
       "흉기",
-      "세종",
-      "속보"
+      "속보",
+      "세종"
      ],
      "top_post": {
       "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
@@ -205,27 +203,27 @@
      "t": "[단독] 분당 초등학교서 北 김일성·김정일 생일-인민군 창건 가르쳤다",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 110,
+     "nc_here": 111,
      "issue_np": 3,
-     "issue_nc": 131,
+     "issue_nc": 132,
      "kw": [
-      "김정일",
+      "인민군",
+      "김일성",
       "생일",
-      "단독",
-      "인민군"
+      "분당"
      ],
      "top_post": {
       "t": "[단독] 분당 초등학교서 北 김일성·김정일 생일-인민군 창건 가르쳤다",
       "u": "https://www.instiz.net/pt/7931452?green=1",
-      "nc": 110
+      "nc": 111
      }
     },
     {
      "t": "태권도 성인반 신청하는 이유",
-     "nsite": 8,
+     "nsite": 7,
      "np_here": 1,
      "nc_here": 87,
-     "issue_np": 9,
+     "issue_np": 8,
      "issue_nc": 175,
      "kw": [
       "성인",
@@ -239,6 +237,25 @@
      }
     },
     {
+     "t": "배달로 모은 5000만원 성형수술에 전부 투자한 일남",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 56,
+     "issue_np": 3,
+     "issue_nc": 56,
+     "kw": [
+      "배달",
+      "수술",
+      "성형",
+      "투자"
+     ],
+     "top_post": {
+      "t": "배달로 모은 5000만원 성형수술에 전부 투자한 일남",
+      "u": "https://www.instiz.net/pt/7931516?green=1",
+      "nc": 56
+     }
+    },
+    {
      "t": "러시아 영크크들 사이에서 유행이라는 한국 브랜드",
      "nsite": 3,
      "np_here": 1,
@@ -246,68 +263,31 @@
      "issue_np": 3,
      "issue_nc": 51,
      "kw": [
+      "브랜드",
+      "유행",
       "영크크",
-      "한국",
-      "러시아",
-      "유행"
+      "러시아"
      ],
      "top_post": {
       "t": "러시아 영크크들 사이에서 유행이라는 한국 브랜드",
       "u": "https://www.instiz.net/pt/7931341?green=1",
       "nc": 51
      }
-    },
-    {
-     "t": "배달로 모은 5000만원 성형수술에 전부 투자한 일남",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 45,
-     "issue_np": 3,
-     "issue_nc": 45,
-     "kw": [
-      "투자",
-      "수술",
-      "성형",
-      "배달"
-     ],
-     "top_post": {
-      "t": "배달로 모은 5000만원 성형수술에 전부 투자한 일남",
-      "u": "https://www.instiz.net/pt/7931516?green=1",
-      "nc": 45
-     }
     }
    ]
   },
   {
    "name": "개드립",
-   "np": 17,
-   "nc": 312,
+   "np": 16,
+   "nc": 269,
    "topics": [
-    {
-     "t": "외국인들에게 샤라웃 받는 한국여자라는 단어",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 49,
-     "issue_np": 4,
-     "issue_nc": 49,
-     "kw": [
-      "한국",
-      "여자",
-      "단어"
-     ],
-     "top_post": {
-      "t": "외국인들에게 샤라웃 받는 한국여자라는 단어",
-      "u": "https://www.dogdrip.net/dogdrip/737523321?sort_index=popular&page=1",
-      "nc": 49
-     }
-    },
     {
      "t": "지방 매매혼 심각하다는 판녀.",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 39,
+     "nc_here": 47,
      "issue_np": 3,
-     "issue_nc": 42,
+     "issue_nc": 50,
      "kw": [
       "지방",
       "매매혼"
@@ -315,7 +295,7 @@
      "top_post": {
       "t": "지방 매매혼 심각하다는 판녀.",
       "u": "https://www.dogdrip.net/dogdrip/737540685?sort_index=popular&page=1",
-      "nc": 39
+      "nc": 47
      }
     },
     {
@@ -326,8 +306,8 @@
      "issue_np": 6,
      "issue_nc": 37,
      "kw": [
-      "퇴사",
       "전소연",
+      "퇴사",
       "포인트"
      ],
      "top_post": {
@@ -344,10 +324,10 @@
      "issue_np": 3,
      "issue_nc": 28,
      "kw": [
-      "마케팅",
       "기회",
-      "저작",
-      "신고"
+      "마케팅",
+      "신고",
+      "저작"
      ],
      "top_post": {
       "t": "마케팅 기회 날려버린 몬스터음료",
@@ -364,8 +344,8 @@
      "issue_nc": 25,
      "kw": [
       "신입",
-      "중국집",
       "SSS",
+      "중국집",
       "사원"
      ],
      "top_post": {
@@ -394,10 +374,10 @@
     },
     {
      "t": "태권도 성인반 신청하는 이유",
-     "nsite": 8,
+     "nsite": 7,
      "np_here": 1,
      "nc_here": 21,
-     "issue_np": 9,
+     "issue_np": 8,
      "issue_nc": 175,
      "kw": [
       "성인",
@@ -416,43 +396,61 @@
      "np_here": 1,
      "nc_here": 21,
      "issue_np": 3,
-     "issue_nc": 131,
+     "issue_nc": 132,
      "kw": [
-      "김정일",
+      "인민군",
+      "김일성",
       "생일",
-      "단독",
-      "인민군"
+      "분당"
      ],
      "top_post": {
       "t": "[단독] 분당 초등학교서 北 김일성·김정일 생일-인민군 창건 가르쳤다",
       "u": "https://www.dogdrip.net/dogdrip/737501802?sort_index=popular&page=1",
       "nc": 21
      }
+    },
+    {
+     "t": "초등학교 여교사의 남초딩 제압법",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 20,
+     "issue_np": 3,
+     "issue_nc": 21,
+     "kw": [
+      "남초딩",
+      "여교사",
+      "제압법"
+     ],
+     "top_post": {
+      "t": "초등학교 여교사의 남초딩 제압법",
+      "u": "https://www.dogdrip.net/dogdrip/737379270?sort_index=popular&page=1",
+      "nc": 20
+     }
     }
    ]
   },
   {
    "name": "클리앙",
-   "np": 8,
-   "nc": 149,
+   "np": 9,
+   "nc": 186,
    "topics": [
     {
      "t": "유시민 내일 유튜브 새날 출연",
      "nsite": 4,
      "np_here": 2,
-     "nc_here": 67,
+     "nc_here": 70,
      "issue_np": 5,
-     "issue_nc": 68,
+     "issue_nc": 88,
      "kw": [
-      "출연",
       "유시민",
+      "출연",
       "작가",
       "유튜브"
      ],
      "top_post": {
       "t": "유시민 작가 또 유튜브 출연해서 대통령에 대해 발언하는군요.",
       "u": "https://www.clien.net/service/board/park/19301014?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 56
+      "nc": 59
      }
     },
     {
@@ -463,14 +461,31 @@
      "issue_np": 8,
      "issue_nc": 292,
      "kw": [
-      "부부",
       "생활비",
+      "부부",
       "사투"
      ],
      "top_post": {
       "t": "생활비 벌으려는 70대 노부부의 사투",
       "u": "https://www.clien.net/service/board/park/19300758?od=T33&po=0&category=0&groupCd=clien_all",
       "nc": 42
+     }
+    },
+    {
+     "t": "역대급으로 난리난 유시민 방송 출연 ㄷㄷ",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 34,
+     "issue_np": 3,
+     "issue_nc": 38,
+     "kw": [
+      "방송",
+      "유시민"
+     ],
+     "top_post": {
+      "t": "역대급으로 난리난 유시민 방송 출연 ㄷㄷ",
+      "u": "https://www.clien.net/service/board/park/19301036?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 34
      }
     },
     {
@@ -483,8 +498,8 @@
      "kw": [
       "중학교",
       "흉기",
-      "세종",
-      "속보"
+      "속보",
+      "세종"
      ],
      "top_post": {
       "t": "[속보] 경찰 '세종시 중학교서 흉기 찔려 심정지 교직원 의식 회복'",
@@ -512,10 +527,10 @@
     },
     {
      "t": "태권도 성인반 신청하는 이유",
-     "nsite": 8,
+     "nsite": 7,
      "np_here": 1,
      "nc_here": 8,
-     "issue_np": 9,
+     "issue_np": 8,
      "issue_nc": 175,
      "kw": [
       "성인",
@@ -533,11 +548,11 @@
      "nsite": 3,
      "np_here": 1,
      "nc_here": 3,
-     "issue_np": 4,
+     "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "자율",
-      "주행"
+      "주행",
+      "자율"
      ],
      "top_post": {
       "t": "전남광주에서 오늘부터 자율주행차 운행 시작",
@@ -553,8 +568,8 @@
      "issue_np": 5,
      "issue_nc": 41,
      "kw": [
-      "강릉",
       "산불",
+      "강릉",
       "실시간"
      ],
      "top_post": {
@@ -567,7 +582,7 @@
   },
   {
    "name": "보배드림",
-   "np": 15,
+   "np": 14,
    "nc": 32,
    "topics": [
     {
@@ -578,8 +593,8 @@
      "issue_np": 8,
      "issue_nc": 292,
      "kw": [
-      "부부",
       "생활비",
+      "부부",
       "사투"
      ],
      "top_post": {
@@ -594,10 +609,10 @@
      "np_here": 1,
      "nc_here": 3,
      "issue_np": 9,
-     "issue_nc": 143,
+     "issue_nc": 155,
      "kw": [
-      "난리",
       "사건",
+      "난리",
       "남경주",
       "대한민국"
      ],
@@ -608,16 +623,35 @@
      }
     },
     {
-     "t": "금융감독원이 공개한 스타벅스 코리아 충격 영업이익",
+     "t": "유시민 내일 유튜브 새날 출연",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 5,
+     "issue_nc": 88,
+     "kw": [
+      "유시민",
+      "출연",
+      "작가",
+      "유튜브"
+     ],
+     "top_post": {
+      "t": "새날 유시민작가님 출연 슈퍼챗만 6600만원...ㅎㄷㄷ",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051424&vdate=",
+      "nc": 3
+     }
+    },
+    {
+     "t": "먹어서 응원...스타벅스 코리아 역대급 영업이익",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 3,
      "issue_np": 5,
      "issue_nc": 5,
      "kw": [
-      "이익",
       "영업",
       "스타벅스",
+      "이익",
       "코리아"
      ],
      "top_post": {
@@ -635,8 +669,8 @@
      "issue_nc": 101,
      "kw": [
       "스타벅스",
-      "적자",
-      "코리아"
+      "코리아",
+      "적자"
      ],
      "top_post": {
       "t": "스타벅스 26년만에 처음으로 적자",
@@ -650,7 +684,7 @@
      "np_here": 1,
      "nc_here": 3,
      "issue_np": 3,
-     "issue_nc": 42,
+     "issue_nc": 50,
      "kw": [
       "지방",
       "매매혼"
@@ -667,10 +701,10 @@
      "np_here": 1,
      "nc_here": 3,
      "issue_np": 3,
-     "issue_nc": 8,
+     "issue_nc": 11,
      "kw": [
-      "한국",
-      "중국"
+      "중국",
+      "한국"
      ],
      "top_post": {
       "t": "중국과 한국 사이에 무슨 깊은 원한이 있나요?",
@@ -679,28 +713,11 @@
      }
     },
     {
-     "t": "인천공항 충전녀. JPG",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 3,
-     "issue_nc": 3,
-     "kw": [
-      "인천공항",
-      "충전녀"
-     ],
-     "top_post": {
-      "t": "인천공항 충전녀",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051350&vdate=",
-      "nc": 3
-     }
-    },
-    {
      "t": "태권도 성인반 신청하는 이유",
-     "nsite": 8,
+     "nsite": 7,
      "np_here": 2,
      "nc_here": 2,
-     "issue_np": 9,
+     "issue_np": 8,
      "issue_nc": 175,
      "kw": [
       "성인",
@@ -717,9 +734,28 @@
   },
   {
    "name": "82쿡",
-   "np": 3,
-   "nc": 7,
+   "np": 5,
+   "nc": 29,
    "topics": [
+    {
+     "t": "유시민 내일 유튜브 새날 출연",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 15,
+     "issue_np": 5,
+     "issue_nc": 88,
+     "kw": [
+      "유시민",
+      "출연",
+      "작가",
+      "유튜브"
+     ],
+     "top_post": {
+      "t": "유시민작가님 새날 출연",
+      "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264784&page=1",
+      "nc": 15
+     }
+    },
     {
      "t": "좋아하는 남자 따라 회사까지 입사한 여자",
      "nsite": 3,
@@ -728,8 +764,8 @@
      "issue_np": 5,
      "issue_nc": 5,
      "kw": [
-      "여자",
-      "남자"
+      "남자",
+      "여자"
      ],
      "top_post": {
       "t": "남자가 조심해야할 세가지 ㅡ도박여자술",
@@ -738,6 +774,42 @@
      }
     },
     {
+     "t": "역대급으로 난리난 유시민 방송 출연 ㄷㄷ",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 4,
+     "issue_np": 3,
+     "issue_nc": 38,
+     "kw": [
+      "방송",
+      "유시민"
+     ],
+     "top_post": {
+      "t": "오늘 새날 유시민 방송 대박이네요",
+      "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264803&page=1",
+      "nc": 4
+     }
+    },
+    {
+     "t": "대전 칼부림 30대 여성 피습",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 4,
+     "issue_np": 3,
+     "issue_nc": 21,
+     "kw": [
+      "대전",
+      "피습",
+      "여성",
+      "칼부림"
+     ],
+     "top_post": {
+      "t": "아까지웠는데 대전 칼부림 피해자분 사망하셨네요",
+      "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264810&page=1",
+      "nc": 4
+     }
+    },
+    {
      "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
      "nsite": 5,
      "np_here": 1,
@@ -747,195 +819,46 @@
      "kw": [
       "중학교",
       "흉기",
-      "세종",
-      "속보"
+      "속보",
+      "세종"
      ],
      "top_post": {
       "t": "세종 중학교",
       "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264733&page=1",
       "nc": 1
      }
-    },
-    {
-     "t": "유시민 내일 유튜브 새날 출연",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 1,
-     "issue_np": 5,
-     "issue_nc": 68,
-     "kw": [
-      "출연",
-      "유시민",
-      "작가",
-      "유튜브"
-     ],
-     "top_post": {
-      "t": "유시민작가님 새날 출연",
-      "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264784&page=1",
-      "nc": 1
-     }
     }
    ]
   },
   {
-   "name": "더쿠",
-   "np": 13,
-   "nc": 0,
+   "name": "네이트판",
+   "np": 1,
+   "nc": 5,
    "topics": [
     {
-     "t": "기괴하다고 난리 난 남경주 사건 정리",
-     "nsite": 6,
+     "t": "네이버페이 128원 (신속히 받으세요)",
+     "nsite": 3,
      "np_here": 1,
-     "nc_here": 0,
+     "nc_here": 5,
      "issue_np": 9,
-     "issue_nc": 143,
+     "issue_nc": 9,
      "kw": [
-      "난리",
-      "사건",
-      "남경주",
-      "대한민국"
+      "네이버",
+      "페이",
+      "결제",
+      "적립"
      ],
      "top_post": {
-      "t": "현재 남경주 사건 기괴한 점.txt",
-      "u": "https://theqoo.net/hot/4422543968",
-      "nc": 0
-     }
-    },
-    {
-     "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 164,
-     "kw": [
-      "중학교",
-      "흉기",
-      "세종",
-      "속보"
-     ],
-     "top_post": {
-      "t": "[속보] 흉기 피습 세종시 중학교 교직원 끝내 사망",
-      "u": "https://theqoo.net/hot/4422966973",
-      "nc": 0
-     }
-    },
-    {
-     "t": "논란중인 일본 대기업 회식 공지",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 93,
-     "kw": [
-      "일본",
-      "논란",
-      "회식"
-     ],
-     "top_post": {
-      "t": "일본 회식 참석 논란",
-      "u": "https://theqoo.net/hot/4423252438",
-      "nc": 0
-     }
-    },
-    {
-     "t": "전소연 퇴사할게요 어떤 포인트에서 싫다는건지 말해줄수있어?",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 6,
-     "issue_nc": 37,
-     "kw": [
-      "퇴사",
-      "전소연",
-      "포인트"
-     ],
-     "top_post": {
-      "t": "전소연 퇴사할게요 어떤 포인트에서 싫다는건지 말해줄수있어?",
-      "u": "https://theqoo.net/hot/4423032785",
-      "nc": 0
-     }
-    },
-    {
-     "t": "결혼식날 어린 초딩 시조카 복장 논란..",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 222,
-     "kw": [
-      "초딩",
-      "결혼식",
-      "조카",
-      "논란"
-     ],
-     "top_post": {
-      "t": "결혼식날 어린 초딩 시조카 복장 논란..",
-      "u": "https://theqoo.net/hot/4422886849",
-      "nc": 0
-     }
-    },
-    {
-     "t": "[단독] 분당 초등학교서 北 김일성·김정일 생일-인민군 창건 가르쳤다",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 131,
-     "kw": [
-      "김정일",
-      "생일",
-      "단독",
-      "인민군"
-     ],
-     "top_post": {
-      "t": "[단독] 분당 초등학교서 北 김일성·김정일 생일-인민군 창건 가르쳤다",
-      "u": "https://theqoo.net/hot/4423269410",
-      "nc": 0
-     }
-    },
-    {
-     "t": "스타벅스 코리아 26년만에 적자",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 101,
-     "kw": [
-      "스타벅스",
-      "적자",
-      "코리아"
-     ],
-     "top_post": {
-      "t": "스타벅스 코리아 영업이익 근황",
-      "u": "https://theqoo.net/hot/4423322121",
-      "nc": 0
-     }
-    },
-    {
-     "t": "러시아 영크크들 사이에서 유행이라는 한국 브랜드",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 51,
-     "kw": [
-      "영크크",
-      "한국",
-      "러시아",
-      "유행"
-     ],
-     "top_post": {
-      "t": "러시아 영크크들 사이에서 유행이라는 한국 브랜드",
-      "u": "https://theqoo.net/hot/4422806137",
-      "nc": 0
+      "t": "ㅈㄱㄴ..⭐ 이거 설문조사 앱인데 설문조사 하고나면 네이버페이 포인트나 현금으로 받을수있음 ...",
+      "u": "https://pann.nate.com/talk/375746535",
+      "nc": 5
      }
     }
    ]
   },
   {
    "name": "SLR클럽",
-   "np": 8,
+   "np": 7,
    "nc": 0,
    "topics": [
     {
@@ -944,10 +867,10 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 9,
-     "issue_nc": 143,
+     "issue_nc": 155,
      "kw": [
-      "난리",
       "사건",
+      "난리",
       "남경주",
       "대한민국"
      ],
@@ -963,10 +886,10 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 5,
-     "issue_nc": 68,
+     "issue_nc": 88,
      "kw": [
-      "출연",
       "유시민",
+      "출연",
       "작가",
       "유튜브"
      ],
@@ -977,16 +900,16 @@
      }
     },
     {
-     "t": "금융감독원이 공개한 스타벅스 코리아 충격 영업이익",
+     "t": "먹어서 응원...스타벅스 코리아 역대급 영업이익",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 5,
      "issue_nc": 5,
      "kw": [
-      "이익",
       "영업",
       "스타벅스",
+      "이익",
       "코리아"
      ],
      "top_post": {
@@ -1014,38 +937,19 @@
      }
     },
     {
-     "t": "호주에서 여자 엉덩이 냄새 맡다가 CCTV에 잡힌 동양인 ㄷㄷ",
+     "t": "역대급으로 난리난 유시민 방송 출연 ㄷㄷ",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 45,
+     "issue_nc": 38,
      "kw": [
-      "냄새",
-      "여자",
-      "엉덩이",
-      "CCTV"
+      "방송",
+      "유시민"
      ],
      "top_post": {
-      "t": "계산하는 여자 엉덩이 냄새 몰래 맡다가 CCTV에 포착된 남자",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678609",
-      "nc": 0
-     }
-    },
-    {
-     "t": "인천공항 충전녀. JPG",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 3,
-     "kw": [
-      "인천공항",
-      "충전녀"
-     ],
-     "top_post": {
-      "t": "인천공항 충전녀. JPG",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678533",
+      "t": "유시민 방송만 기다리는 이유",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678619",
       "nc": 0
      }
     },
@@ -1054,11 +958,11 @@
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 4,
+     "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "자율",
-      "주행"
+      "주행",
+      "자율"
      ],
      "top_post": {
       "t": "현대의 자율주행은 이걸로 해결 가능!!!!",
@@ -1074,9 +978,9 @@
      "issue_np": 4,
      "issue_nc": 0,
      "kw": [
-      "중학교",
-      "흉기",
       "피습",
+      "흉기",
+      "중학교",
       "사망"
      ],
      "top_post": {
@@ -1088,8 +992,164 @@
    ]
   },
   {
+   "name": "더쿠",
+   "np": 13,
+   "nc": 0,
+   "topics": [
+    {
+     "t": "기괴하다고 난리 난 남경주 사건 정리",
+     "nsite": 6,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 9,
+     "issue_nc": 155,
+     "kw": [
+      "사건",
+      "난리",
+      "남경주",
+      "대한민국"
+     ],
+     "top_post": {
+      "t": "현재 남경주 사건 기괴한 점.txt",
+      "u": "https://theqoo.net/hot/4422543968",
+      "nc": 0
+     }
+    },
+    {
+     "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 5,
+     "issue_nc": 164,
+     "kw": [
+      "중학교",
+      "흉기",
+      "속보",
+      "세종"
+     ],
+     "top_post": {
+      "t": "[속보] 흉기 피습 세종시 중학교 교직원 끝내 사망",
+      "u": "https://theqoo.net/hot/4422966973",
+      "nc": 0
+     }
+    },
+    {
+     "t": "논란중인 일본 대기업 회식 공지",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 101,
+     "kw": [
+      "일본",
+      "논란",
+      "회식"
+     ],
+     "top_post": {
+      "t": "일본 회식 참석 논란",
+      "u": "https://theqoo.net/hot/4423252438",
+      "nc": 0
+     }
+    },
+    {
+     "t": "전소연 퇴사할게요 어떤 포인트에서 싫다는건지 말해줄수있어?",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 6,
+     "issue_nc": 37,
+     "kw": [
+      "전소연",
+      "퇴사",
+      "포인트"
+     ],
+     "top_post": {
+      "t": "전소연 퇴사할게요 어떤 포인트에서 싫다는건지 말해줄수있어?",
+      "u": "https://theqoo.net/hot/4423032785",
+      "nc": 0
+     }
+    },
+    {
+     "t": "결혼식날 어린 초딩 시조카 복장 논란..",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 222,
+     "kw": [
+      "조카",
+      "결혼식",
+      "초딩",
+      "논란"
+     ],
+     "top_post": {
+      "t": "결혼식날 어린 초딩 시조카 복장 논란..",
+      "u": "https://theqoo.net/hot/4422886849",
+      "nc": 0
+     }
+    },
+    {
+     "t": "[단독] 분당 초등학교서 北 김일성·김정일 생일-인민군 창건 가르쳤다",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 132,
+     "kw": [
+      "인민군",
+      "김일성",
+      "생일",
+      "분당"
+     ],
+     "top_post": {
+      "t": "[단독] 분당 초등학교서 北 김일성·김정일 생일-인민군 창건 가르쳤다",
+      "u": "https://theqoo.net/hot/4423269410",
+      "nc": 0
+     }
+    },
+    {
+     "t": "스타벅스 코리아 26년만에 적자",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 101,
+     "kw": [
+      "스타벅스",
+      "코리아",
+      "적자"
+     ],
+     "top_post": {
+      "t": "스타벅스 코리아 영업이익 근황",
+      "u": "https://theqoo.net/hot/4423322121",
+      "nc": 0
+     }
+    },
+    {
+     "t": "배달로 모은 5000만원 성형수술에 전부 투자한 일남",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 56,
+     "kw": [
+      "배달",
+      "수술",
+      "성형",
+      "투자"
+     ],
+     "top_post": {
+      "t": "배달로 5000만원 모아 성형수술에 투자한 일본 남성",
+      "u": "https://theqoo.net/hot/4423199166",
+      "nc": 0
+     }
+    }
+   ]
+  },
+  {
    "name": "루리웹",
-   "np": 33,
+   "np": 32,
    "nc": 0,
    "topics": [
     {
@@ -1100,8 +1160,8 @@
      "issue_np": 8,
      "issue_nc": 292,
      "kw": [
-      "부부",
       "생활비",
+      "부부",
       "사투"
      ],
      "top_post": {
@@ -1116,7 +1176,7 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 93,
+     "issue_nc": 101,
      "kw": [
       "일본",
       "논란",
@@ -1136,8 +1196,8 @@
      "issue_np": 6,
      "issue_nc": 37,
      "kw": [
-      "퇴사",
       "전소연",
+      "퇴사",
       "포인트"
      ],
      "top_post": {
@@ -1147,16 +1207,16 @@
      }
     },
     {
-     "t": "금융감독원이 공개한 스타벅스 코리아 충격 영업이익",
+     "t": "먹어서 응원...스타벅스 코리아 역대급 영업이익",
      "nsite": 4,
      "np_here": 2,
      "nc_here": 0,
      "issue_np": 5,
      "issue_nc": 5,
      "kw": [
-      "이익",
       "영업",
       "스타벅스",
+      "이익",
       "코리아"
      ],
      "top_post": {
@@ -1173,14 +1233,33 @@
      "issue_np": 4,
      "issue_nc": 222,
      "kw": [
-      "초딩",
-      "결혼식",
       "조카",
+      "결혼식",
+      "초딩",
       "논란"
      ],
      "top_post": {
       "t": "결혼식날 초딩 조카(시누이 자식) 옷차림에 빡친 신부",
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77578021?m=humor",
+      "nc": 0
+     }
+    },
+    {
+     "t": "배달로 모은 5000만원 성형수술에 전부 투자한 일남",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 56,
+     "kw": [
+      "배달",
+      "수술",
+      "성형",
+      "투자"
+     ],
+     "top_post": {
+      "t": "배달로 5000만원 모아 성형수술에 투자한 일본 남성..",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77579137?m=all&t=now",
       "nc": 0
      }
     },
@@ -1192,10 +1271,10 @@
      "issue_np": 3,
      "issue_nc": 51,
      "kw": [
+      "브랜드",
+      "유행",
       "영크크",
-      "한국",
-      "러시아",
-      "유행"
+      "러시아"
      ],
      "top_post": {
       "t": "러시아 영크크 사이에서 유행중인 한국 브랜드",
@@ -1204,40 +1283,19 @@
      }
     },
     {
-     "t": "호주에서 여자 엉덩이 냄새 맡다가 CCTV에 잡힌 동양인 ㄷㄷ",
+     "t": "지방 매매혼 심각하다는 판녀.",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 45,
+     "issue_nc": 50,
      "kw": [
-      "냄새",
-      "여자",
-      "엉덩이",
-      "CCTV"
+      "지방",
+      "매매혼"
      ],
      "top_post": {
-      "t": "여자 엉덩이 냄새 맡튀하는 남자",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77577281?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "배달로 모은 5000만원 성형수술에 전부 투자한 일남",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 45,
-     "kw": [
-      "투자",
-      "수술",
-      "성형",
-      "배달"
-     ],
-     "top_post": {
-      "t": "배달로 5000만원 모아 성형수술에 투자한 일본 남성..",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77579137?m=all&t=now",
+      "t": "지방 매매혼 진짜 심각하네요...",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77578985?m=all&t=now",
       "nc": 0
      }
     }
@@ -1245,42 +1303,24 @@
   },
   {
    "name": "디시인사이드",
-   "np": 3,
+   "np": 2,
    "nc": 0,
    "topics": [
     {
-     "t": "외국인들에게 샤라웃 받는 한국여자라는 단어",
+     "t": "\"한국여자\" 라는 단어는 이제 전세계적으로 엄청나게 심한 욕이 되어버렸다.",
      "nsite": 3,
      "np_here": 2,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 49,
+     "issue_nc": 2,
      "kw": [
-      "한국",
       "여자",
+      "한국",
       "단어"
      ],
      "top_post": {
       "t": "마침내 솔직한 본심을 말한 한국여자",
       "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482827&_dcbest=1&page=1",
-      "nc": 0
-     }
-    },
-    {
-     "t": "싱글벙글 요즘 여초에서 발작하는 단어 1황",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 7,
-     "kw": [
-      "단어",
-      "발작",
-      "가성비"
-     ],
-     "top_post": {
-      "t": "싱글벙글 요즘 여초에서 발작하는 단어 1황",
-      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482748&_dcbest=1&page=1",
       "nc": 0
      }
     }
