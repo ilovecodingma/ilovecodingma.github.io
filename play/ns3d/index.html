@@ -115,7 +115,8 @@ var deco=[];(function(){var trunkM=new THREE.MeshLambertMaterial({color:0x3a2a3e
 var GEO=new THREE.PlaneGeometry(1,1);GEO.translate(0,.5,0);
 function bb(tex,w,h){var m=new THREE.Mesh(GEO,new THREE.MeshBasicMaterial({map:tex,transparent:true,alphaTest:.2,side:THREE.DoubleSide}));m.userData.w=w;m.userData.h=h;m.scale.set(w,h,1);return m}
 var ET={};function etex(e){if(ET[e])return ET[e];var c=document.createElement('canvas');c.width=c.height=96;var g=c.getContext('2d');g.font='72px sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText(e,48,52);var t=new THREE.CanvasTexture(c);return ET[e]=t}
-var PT={};function ptex(k,arm){var fi=ART[k+'_full'];if(fi){var key=k+'F';if(!PT[key]){var t=new THREE.Texture(fi);t.needsUpdate=true;PT[key]=t}return PT[key]}var key2=k+arm;if(!PT[key2]){var t2=new THREE.CanvasTexture(mkSprite(k,arm));t2.magFilter=THREE.NearestFilter;t2.minFilter=THREE.NearestFilter;PT[key2]=t2}return PT[key2]}
+var PT={};function atex(n){var im=ART[n];if(!im)return null;var key='A'+n;if(!PT[key]){var t=new THREE.Texture(im);t.needsUpdate=true;t.anisotropy=4;PT[key]=t}return PT[key]}
+function ptex(k,arm){var fi=ART[k+'_full'];if(fi){var key=k+'F';if(!PT[key]){var t=new THREE.Texture(fi);t.needsUpdate=true;PT[key]=t}return PT[key]}var key2=k+arm;if(!PT[key2]){var t2=new THREE.CanvasTexture(mkSprite(k,arm));t2.magFilter=THREE.NearestFilter;t2.minFilter=THREE.NearestFilter;PT[key2]=t2}return PT[key2]}
 var blobTex=(function(){var c=document.createElement('canvas');c.width=c.height=64;var g=c.getContext('2d');var gr=g.createRadialGradient(32,32,4,32,32,30);gr.addColorStop(0,'rgba(0,0,0,.55)');gr.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=gr;g.fillRect(0,0,64,64);return new THREE.CanvasTexture(c)})();
 function blob(r){var m=new THREE.Mesh(new THREE.PlaneGeometry(r*2,r*2),new THREE.MeshBasicMaterial({map:blobTex,transparent:true,depthWrite:false}));m.rotation.x=-Math.PI/2;m.position.y=.02;return m}
 /* ---- 데이터 ---- */
@@ -153,9 +154,9 @@ function showStages(){mode='stages';var h='<h2>어느 밤을 막을까</h2><div 
  h+='</div><button class="btn g" id="b-back" style="max-width:200px">돌아가기</button>';$ov(h);
  document.querySelectorAll('#ov .opt').forEach(function(b){b.onclick=function(){if(b.classList.contains('dis'))return;selStage=+b.dataset.i;showChars(1)}});$('b-back').onclick=showTitle}
 function showChars(go){mode='chars';var h='<h2>'+(go?'출전할 마장 소녀':'캐릭터')+'</h2><p class="sm">골드 <span class="gold">'+SV.gold+'</span></p><div class="col">';
- Object.keys(CH).forEach(function(k){var c=CH[k],has=SV.chars[k];h+='<button class="opt '+(has||SV.gold>=c.cost?'':'dis')+'" data-k="'+k+'"><canvas class="pic" width="20" height="28" data-k="'+k+'"></canvas><b>'+c.n+' <span class="rar">'+'★'.repeat(c.r)+'</span></b><small>'+c.t+' · '+c.b+'<br>'+c.d+'<br>필살: '+ULT[k][0]+' — '+ULT[k][1]+(has?'':' · <span class="gold">'+c.cost+'골드로 해금</span>')+'</small></button>'});
+ Object.keys(CH).forEach(function(k){var c=CH[k],has=SV.chars[k];h+='<button class="opt '+(has||SV.gold>=c.cost?'':'dis')+'" data-k="'+k+'"><canvas class="pic" width="56" height="80" data-k="'+k+'"></canvas><b>'+c.n+' <span class="rar">'+'★'.repeat(c.r)+'</span></b><small>'+c.t+' · '+c.b+'<br>'+c.d+'<br>필살: '+ULT[k][0]+' — '+ULT[k][1]+(has?'':' · <span class="gold">'+c.cost+'골드로 해금</span>')+'</small></button>'});
  h+='</div><button class="btn g" id="b-back" style="max-width:200px">돌아가기</button>';$ov(h);
- document.querySelectorAll('#ov canvas.pic').forEach(function(cv2){var g=cv2.getContext('2d');g.imageSmoothingEnabled=false;g.drawImage(mkSprite(cv2.dataset.k,3),0,0)});
+ document.querySelectorAll('#ov canvas.pic').forEach(function(cv2){var g=cv2.getContext('2d'),kk=cv2.dataset.k,fi2=ART[kk+'_full'];if(fi2){g.imageSmoothingEnabled=true;var sc2=Math.min(56/fi2.width,80/fi2.height);g.drawImage(fi2,(56-fi2.width*sc2)/2,0,fi2.width*sc2,fi2.height*sc2)}else{g.imageSmoothingEnabled=false;g.drawImage(mkSprite(kk,3),0,0,56,80)}});
  document.querySelectorAll('#ov .opt').forEach(function(b){b.onclick=function(){var k=b.dataset.k,c=CH[k];if(!SV.chars[k]){if(SV.gold<c.cost){PLAY.toast('골드가 모자라다');return}SV.gold-=c.cost;SV.chars[k]=1;sv();beep(880,.2,'triangle',.05);showChars(go);return}selChar=k;if(go)startStage();else showChars(0)}});
  $('b-back').onclick=go?showStages:showTitle}
 function showShop(){mode='shop';var h='<h2>🛒 월급 상점</h2><p class="sm">골드 <span class="gold">'+SV.gold+'</span> · 영구 강화</p><div class="col">';
@@ -171,7 +172,7 @@ function drawCut(g,kind,idx,k,stg){var nm=cutArt(kind,idx,k),im=ART[nm]||art(nm,
  var gr=g.createLinearGradient(0,0,0,220);if(hit||lose){gr.addColorStop(0,['#4a2a50','#552a4a','#5a2a3a'][idx%3]);gr.addColorStop(1,'#140d22')}else{gr.addColorStop(0,'#ffd6ea');gr.addColorStop(.55,'#8fd0ff');gr.addColorStop(1,'#3a8fd8')}
  g.fillStyle=gr;g.fillRect(0,0,240,220);g.fillStyle='rgba(255,255,255,.08)';for(var i=0;i<18;i++)g.fillRect((i*53)%240,(i*37)%220,2,2);
  var arm=hit?[2,1,0][idx%3]:(kind==='w'?0:lose?0:3);
- g.save();if(lose){g.translate(150,176);g.rotate(-Math.PI/2);g.drawImage(mkSprite(k,0),-70,-96,100,140)}else{g.drawImage(mkSprite(k,arm),70,24,100,150)}g.restore();
+ g.save();if(lose){g.translate(150,176);g.rotate(-Math.PI/2);g.drawImage(mkSprite(k,0),-70,-96,100,140)}else{var fa=ART[k+'_full'];if(fa){g.imageSmoothingEnabled=true;var sc3=Math.min(150/fa.width,200/fa.height);g.drawImage(fa,120-fa.width*sc3/2,214-fa.height*sc3,fa.width*sc3,fa.height*sc3)}else g.drawImage(mkSprite(k,arm),70,24,100,150)}g.restore();
  g.textAlign='center';
  if(hit||lose){var mons=['😈','🦇','👺','👻'];g.font='54px sans-serif';g.fillText(mons[(stg||0)%4],40,70);g.font='34px sans-serif';g.fillText(mons[(stg+1)%4],206,96);g.font='bold 20px sans-serif';g.fillStyle='#ff5c9a';g.fillText(SFXW[idx%4],190,40);var pc=[d.am,d.am2,d.acc];for(var j=0;j<10+idx*6;j++){g.fillStyle=pc[j%3];g.fillRect(50+(j*37)%150,60+(j*29)%110,3,3)}g.font='22px sans-serif';g.fillStyle='#ffe28a';g.fillText('✦',90,60);g.fillText('✦',160,120)}
  else{g.font='22px sans-serif';g.fillStyle='#ff5c9a';g.fillText('♥',40,60);g.fillText('♥',204,100);g.fillStyle='#fff';g.fillText('✦',36,130);g.fillText('✦',210,50);if(kind==='w'){g.font='bold 14px sans-serif';g.fillStyle='#ff5c9a';g.fillText('ボロボロ',196,70)}}}
@@ -190,11 +191,12 @@ function showGallery(){mode='gal';var keys2=Object.keys(SV.cg||{});var h='<h2>�
  document.querySelectorAll('#ov .opt').forEach(function(b){b.onclick=function(){var m=b.dataset.key.match(/^([hicw])(\d+)_(.+)$/),os=selChar;selChar=m[3];fullCut(m[1],+m[2],function(){selChar=os;showGallery()})}});$('b-back').onclick=showTitle}
 /* ---- 게임 시작 ---- */
 function startStage(){var st=ST[selStage];$ov('<p style="font-size:16px;min-height:90px;color:#f4f0ff">'+st.pre+'<br><br>「'+CH[selChar].L[0]+'」</p><button class="btn big" id="b-n" style="max-width:220px">시작</button>');$('b-n').onclick=function(){init();hideOv();run=true;mode='play';last=performance.now();PLAY.ga('ns3_start',{stage:selStage,ch:selChar})}}
+['walk','hit','atk'].forEach(function(p){Object.keys(CH).forEach(function(k){art(k+'_'+p)})});
 function init(){clearWorld();$('hud').style.display='block';var c=CH[selChar],u=SV.up,st=ST[selStage];
  S={t:0,px:0,pz:0,fx:0,fz:1,hp:100+c.hp+u.hp*10,mhp:100+c.hp+u.hp*10,lv:1,xp:0,nx:5,kl:0,gold:0,arm:3,ma:3,uc:0,ub:0,ubs:0,inv:0,hitT:0,atkT:0,ultT:0,wp:{},ps:{},sp:0,bossT:0,bossOn:0,pause:false,st:st,cutOn:0,cutT:0,cutCd:0,ts:1,
   base:{spd:6.4*(1+c.spd+u.spd*.05),mag:3.2*(1+u.mag*.15),atk:1+u.atk*.05,gold:1+u.gold*.1},pbob:0};
  S.wp[c.w]={lv:1,t:0,a:0,evo:0};
- var g=new THREE.Group();var m=bb(ptex(selChar,3),2.2,3.1);g.add(m);var sh=blob(.9);g.add(sh);scene.add(g);P3.g=g;P3.m=m;P3.sh=sh;P3.arm=3;
+ var g=new THREE.Group();var m=bb(ptex(selChar,3),2.2,3.3);g.add(m);var sh=blob(.9);g.add(sh);scene.add(g);P3.g=g;P3.m=m;P3.sh=sh;P3.arm=3;P3.asp=0;
  updHud()}
 function stat(k){var s=S,p=s.ps;switch(k){case'spd':return s.base.spd*(1+(p.shoe||0)*.1)*(s.ubs>0?1.5:1);case'mag':return s.base.mag*(1+(p.mag||0)*.3);case'atk':return s.base.atk*(1+(p.might||0)*.12)*(s.ub>0?1.5:1);case'cd':return Math.pow(.92,p.cool||0);case'reg':return(p.bak||0)*.6;case'arm':return p.armor||0;case'gold':return s.base.gold*(1+(p.greed||0)*.2)}}
 function updHud(){var s=S;if(!s)return;$('tm').textContent=fmt(s.st.dur-s.t);$('lv').textContent=s.lv;$('kl').textContent=s.kl;$('gd').textContent=s.gold;$('hp').style.width=Math.max(0,s.hp/s.mhp*100)+'%';$('xp').style.width=Math.min(100,s.xp/s.nx*100)+'%';var r=Math.floor((s.uc||0)/UMAX*100),ub=$('ultb');ub.style.display='block';ub.textContent=r>=100?'✦ 필살!':'필살 '+r+'%';ub.className=r>=100?'ready':''}
@@ -306,8 +308,11 @@ function render(){var s=S;var t=gtime;
   if(s.hitT>0){var h=s.hitT/.35;sway=Math.sin(t*50)*.25*h;sx*=1+.1*h;m.material.color.setRGB(1,1-.6*h,1-.6*h)}else m.material.color.setRGB(1,1,1);
   if(s.inv>0&&s.hitT<=0&&Math.floor(s.inv*20)%2)m.material.opacity=.5;else m.material.opacity=1;
   m.material.transparent=true;m.position.y=bob;m.scale.set(bw*sx*(s.face||1),bh*sq,1);m.rotation.z+=0;m.quaternion.multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(0,0,sway)));
-  if(P3.arm!==s.arm){P3.arm=s.arm;m.material.map=ptex(selChar,s.arm);m.material.needsUpdate=true}
-  else if(ART[selChar+'_full']&&PT[selChar+'F']&&m.material.map!==PT[selChar+'F']){m.material.map=PT[selChar+'F'];m.material.needsUpdate=true}
+  var fi=ART[selChar+'_full'],want;
+  if(fi){var pose=s.hitT>0?'_hit':s.atkT>0?'_atk':mv&&Math.floor(t*4)%2?'_walk':'_full';want=atex(selChar+pose)||atex(selChar+'_full');if(!P3.asp){P3.asp=1;m.userData.w=m.userData.h*fi.width/fi.height}}
+  else want=ptex(selChar,s.arm);
+  if(want&&m.material.map!==want){m.material.map=want;m.material.needsUpdate=true}
+  if(fi&&m.userData.w!==m.userData.h*fi.width/fi.height&&!P3.pw){}
   P3.sh.position.y=.02;P3.sh.scale.set(1.2,1.2,1);
   foes.forEach(function(e){var en=EN[e.k],mm=e.m;mm.position.x=e.x;mm.position.z=e.z;mm.quaternion.copy(cam.quaternion);if(!e.dying){var hop=Math.abs(Math.sin(t*8+e.ph))*.3;mm.position.y=hop;var sqe=1+Math.sin(t*8+e.ph)*.06,w0=en.r*3.2;mm.scale.set(w0*(1/sqe)*(e.x>S.px?-1:1),w0*sqe,1);if(e.f>0)mm.material.color.setRGB(1,.4,.4);else mm.material.color.setRGB(1,1,1);if(e.cry)mm.material.color.setRGB(.6,1,.6)}
    e.sh.position.set(e.x,.02,e.z)});
