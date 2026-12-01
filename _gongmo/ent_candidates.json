@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02 01:30",
+ "at": "2026-12-02 02:30",
  "nitems": 525,
  "cands": [
   {
@@ -523,40 +523,6 @@
    ]
   },
   {
-   "kw": "호시",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "세븐틴 호시, 제대 3개월 앞두고 의병전역…'십자인대 완전파열'",
-     "link": "https://www.yna.co.kr/view/AKR20261201081600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[종합] ‘의병전역’ 세븐틴 호시, 심경 “너무 아쉬워”",
-     "link": "https://sports.donga.com/ent/article/all/20261201/135123157/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "전역 3개월 앞두고…세븐틴 호시, 전방십자인대 완전 파열로 의병전역",
-     "link": "https://biz.heraldcorp.com/article/10955053"
-    },
-    {
-     "src": "SBS",
-     "title": "세븐틴 호시, 전방십자인대 완전 파열로 의병전역…소속사 \"당분간 재활 전념\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871682&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "의병전역",
    "nsrc": 5,
    "srcs": [
@@ -592,6 +558,40 @@
   },
   {
    "kw": "세븐틴",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "세븐틴 호시, 제대 3개월 앞두고 의병전역…'십자인대 완전파열'",
+     "link": "https://www.yna.co.kr/view/AKR20261201081600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "[종합] ‘의병전역’ 세븐틴 호시, 심경 “너무 아쉬워”",
+     "link": "https://sports.donga.com/ent/article/all/20261201/135123157/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "전역 3개월 앞두고…세븐틴 호시, 전방십자인대 완전 파열로 의병전역",
+     "link": "https://biz.heraldcorp.com/article/10955053"
+    },
+    {
+     "src": "SBS",
+     "title": "세븐틴 호시, 전방십자인대 완전 파열로 의병전역…소속사 \"당분간 재활 전념\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871682&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "호시",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -1288,7 +1288,7 @@
    ]
   },
   {
-   "kw": "박나래",
+   "kw": "재판",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1321,7 +1321,7 @@
    ]
   },
   {
-   "kw": "재판",
+   "kw": "매니저",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
