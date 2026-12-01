@@ -1,21 +1,21 @@
 {
  "date": "2026-12-01",
- "updated": "2026-12-01 13:50",
+ "updated": "2026-12-01 14:51",
  "sites": 13,
- "npost": 2822,
+ "npost": 2807,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "MLB파크",
    "np": 10,
-   "nc": 931,
+   "nc": 857,
    "topics": [
     {
      "t": "생활비 벌기 위한 70대 노부부의 사투.",
      "nsite": 5,
      "np_here": 1,
      "nc_here": 240,
-     "issue_np": 7,
+     "issue_np": 8,
      "issue_nc": 291,
      "kw": [
       "부부",
@@ -36,10 +36,10 @@
      "issue_np": 3,
      "issue_nc": 222,
      "kw": [
-      "논란",
-      "초딩",
       "조카",
-      "결혼식"
+      "결혼식",
+      "복장",
+      "초딩"
      ],
      "top_post": {
       "t": "결혼식날 어린 초딩 시조카 복장 논란..",
@@ -55,30 +55,13 @@
      "issue_np": 3,
      "issue_nc": 185,
      "kw": [
-      "김남길",
-      "미팅"
+      "미팅",
+      "김남길"
      ],
      "top_post": {
       "t": "팬들도 개빡친 13만원 김남길 팬미팅ㄷㄷㄷ",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120370749&m=view",
       "nc": 97
-     }
-    },
-    {
-     "t": "영하 5도 패딩은 사치였던 36년전...",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 120,
-     "issue_np": 2,
-     "issue_nc": 120,
-     "kw": [
-      "패딩",
-      "사치"
-     ],
-     "top_post": {
-      "t": "영하 5도 패딩은 사치였던 36년전...",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120376971&m=view",
-      "nc": 120
      }
     },
     {
@@ -91,8 +74,8 @@
      "kw": [
       "세종시",
       "중학교",
-      "칼부림",
-      "가해자"
+      "가해자",
+      "칼부림"
      ],
      "top_post": {
       "t": "세종시 중학교 사건 썰",
@@ -105,7 +88,7 @@
      "nsite": 8,
      "np_here": 1,
      "nc_here": 57,
-     "issue_np": 10,
+     "issue_np": 9,
      "issue_nc": 174,
      "kw": [
       "태권도",
@@ -116,6 +99,25 @@
       "t": "태권도 성인반 등록하는 이유",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120373410&m=view",
       "nc": 57
+     }
+    },
+    {
+     "t": "호주에서 여자 엉덩이 냄새 맡다가 CCTV에 잡힌 동양인 ㄷㄷ",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 45,
+     "issue_np": 3,
+     "issue_nc": 45,
+     "kw": [
+      "냄새",
+      "여자",
+      "엉덩이",
+      "CCTV"
+     ],
+     "top_post": {
+      "t": "호주에서 여자 엉덩이 냄새 맡다가 CCTV에 잡힌 동양인 ㄷㄷ",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120371787&m=view",
+      "nc": 45
      }
     },
     {
@@ -137,29 +139,29 @@
      }
     },
     {
-     "t": "일본여자친구에게 고시원에 산다고 밝힌 남자",
+     "t": "어젯밤 20대 중국인이 일본 여성 살해",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 32,
+     "nc_here": 33,
      "issue_np": 3,
-     "issue_nc": 32,
+     "issue_nc": 44,
      "kw": [
+      "중국인",
       "일본",
-      "여자",
-      "남자"
+      "여성"
      ],
      "top_post": {
-      "t": "일본남자랑 결혼한 한국여자 ㄷㄷㄷ",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120366822&m=view",
-      "nc": 32
+      "t": "어젯밤 20대 중국인이 일본 여성 살해",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120379107&m=view",
+      "nc": 33
      }
     }
    ]
   },
   {
    "name": "개드립",
-   "np": 20,
-   "nc": 405,
+   "np": 22,
+   "nc": 508,
    "topics": [
     {
      "t": "팬들도 개빡친 13만원 김남길 팬미팅ㄷㄷㄷ",
@@ -169,8 +171,8 @@
      "issue_np": 3,
      "issue_nc": 185,
      "kw": [
-      "김남길",
-      "미팅"
+      "미팅",
+      "김남길"
      ],
      "top_post": {
       "t": "가성비 개쩌는 13만원 김남길 팬미팅ㄷㄷㄷ",
@@ -186,8 +188,8 @@
      "issue_np": 4,
      "issue_nc": 42,
      "kw": [
-      "강남",
       "머스탱",
+      "강남",
       "어제",
       "대로변"
      ],
@@ -198,6 +200,23 @@
      }
     },
     {
+     "t": "자기 말대로 안 따라오고 말 많은 여자가 짜증나는 남자",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 38,
+     "issue_np": 8,
+     "issue_nc": 38,
+     "kw": [
+      "남자",
+      "여자"
+     ],
+     "top_post": {
+      "t": "남자를 초반에 잡아야 한다는 씹재능 여자 유튜버",
+      "u": "https://www.dogdrip.net/dogdrip/737452794?sort_index=popular&page=1",
+      "nc": 38
+     }
+    },
+    {
      "t": "\"아파트 안내 데스크가 너무 따뜻해서 기분 나빠\"",
      "nsite": 3,
      "np_here": 1,
@@ -205,9 +224,9 @@
      "issue_np": 3,
      "issue_nc": 38,
      "kw": [
+      "안내",
       "아파트",
       "기분",
-      "안내",
       "데스크"
      ],
      "top_post": {
@@ -221,13 +240,13 @@
      "nsite": 4,
      "np_here": 2,
      "nc_here": 37,
-     "issue_np": 8,
+     "issue_np": 6,
      "issue_nc": 185,
      "kw": [
-      "흉기",
       "중학교",
-      "교직원",
-      "속보"
+      "흉기",
+      "속보",
+      "교직원"
      ],
      "top_post": {
       "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
@@ -236,15 +255,52 @@
      }
     },
     {
+     "t": "세븐틴 호시, 제대 3개월 앞두고 의병전역…'십자인대 완전파열'",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 37,
+     "issue_np": 3,
+     "issue_nc": 37,
+     "kw": [
+      "세븐틴",
+      "전역",
+      "의병",
+      "인대"
+     ],
+     "top_post": {
+      "t": "세븐틴 호시, 제대 3개월 앞두고 의병전역…'십자인대 완전파열'",
+      "u": "https://www.dogdrip.net/dogdrip/737477400?sort_index=popular&page=1",
+      "nc": 37
+     }
+    },
+    {
+     "t": "전소연 퇴사할게요 어떤 포인트에서 싫다는건지 말해줄수있어?",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 30,
+     "issue_np": 4,
+     "issue_nc": 32,
+     "kw": [
+      "포인트",
+      "전소연",
+      "퇴사"
+     ],
+     "top_post": {
+      "t": "전소연 퇴사할게요 어떤 포인트에서 싫다는건지 말해줄수있어?",
+      "u": "https://www.dogdrip.net/dogdrip/737465816?sort_index=popular&page=1",
+      "nc": 30
+     }
+    },
+    {
      "t": "자신의 복부 방어력을 자랑하다 세상을 떠난 사람 ㄷㄷㄷ",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 29,
-     "issue_np": 4,
+     "issue_np": 3,
      "issue_nc": 29,
      "kw": [
-      "방어력",
       "자랑",
+      "방어력",
       "복부",
       "세상"
      ],
@@ -252,62 +308,6 @@
       "t": "자신의 복부 방어력을 자랑하다 세상을 떠난 사람 ㄷㄷㄷ",
       "u": "https://www.dogdrip.net/dogdrip/737273930?sort_index=popular&page=1",
       "nc": 29
-     }
-    },
-    {
-     "t": "중국집 SSS급 신입 사원",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 24,
-     "issue_np": 3,
-     "issue_nc": 25,
-     "kw": [
-      "신입",
-      "사원",
-      "중국집",
-      "SSS"
-     ],
-     "top_post": {
-      "t": "중국집 SSS급 신입 사원",
-      "u": "https://www.dogdrip.net/dogdrip/737400069?sort_index=popular&page=1",
-      "nc": 24
-     }
-    },
-    {
-     "t": "이딴게 최저시급을 달라고 요구하는 세대다!",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 23,
-     "issue_np": 4,
-     "issue_nc": 68,
-     "kw": [
-      "시급",
-      "최저",
-      "세대",
-      "요구"
-     ],
-     "top_post": {
-      "t": "이딴게 최저시급을 달라고 요구하는 세대다!",
-      "u": "https://www.dogdrip.net/dogdrip/737324230?sort_index=popular&page=1",
-      "nc": 23
-     }
-    },
-    {
-     "t": "오늘 개미들의 순매수 종목 레전드 ㅋㅋㅋㅋㅋㅋ",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 22,
-     "issue_np": 3,
-     "issue_nc": 57,
-     "kw": [
-      "개미",
-      "종목",
-      "매수"
-     ],
-     "top_post": {
-      "t": "오늘 개미들의 순매수 종목 레전드 ㅋㅋㅋㅋㅋㅋ",
-      "u": "https://www.dogdrip.net/dogdrip/737345803?sort_index=popular&page=1",
-      "nc": 22
      }
     }
    ]
@@ -322,13 +322,13 @@
      "nsite": 4,
      "np_here": 1,
      "nc_here": 131,
-     "issue_np": 8,
+     "issue_np": 6,
      "issue_nc": 185,
      "kw": [
-      "흉기",
       "중학교",
-      "교직원",
-      "속보"
+      "흉기",
+      "속보",
+      "교직원"
      ],
      "top_post": {
       "t": "[속보] 세종 한 중학교서 교직원 다수 흉기에 찔려",
@@ -359,7 +359,7 @@
      "nsite": 8,
      "np_here": 1,
      "nc_here": 87,
-     "issue_np": 10,
+     "issue_np": 9,
      "issue_nc": 174,
      "kw": [
       "태권도",
@@ -381,8 +381,8 @@
      "issue_nc": 49,
      "kw": [
       "구매",
-      "유튜버",
-      "스시"
+      "스시",
+      "유튜버"
      ],
      "top_post": {
       "t": "스시자로 구매 인증한 유튜버들",
@@ -400,8 +400,8 @@
      "kw": [
       "세종시",
       "중학교",
-      "칼부림",
-      "가해자"
+      "가해자",
+      "칼부림"
      ],
      "top_post": {
       "t": "세종시 중학교 칼부림 가해자 정체",
@@ -421,7 +421,7 @@
      "nsite": 5,
      "np_here": 1,
      "nc_here": 41,
-     "issue_np": 7,
+     "issue_np": 8,
      "issue_nc": 291,
      "kw": [
       "부부",
@@ -439,13 +439,13 @@
      "nsite": 4,
      "np_here": 1,
      "nc_here": 17,
-     "issue_np": 8,
+     "issue_np": 6,
      "issue_nc": 185,
      "kw": [
-      "흉기",
       "중학교",
-      "교직원",
-      "속보"
+      "흉기",
+      "속보",
+      "교직원"
      ],
      "top_post": {
       "t": "[속보] 경찰 '세종시 중학교서 흉기 찔려 심정지 교직원 의식 회복'",
@@ -454,19 +454,20 @@
      }
     },
     {
-     "t": "유시민 내일 유튜브 새날 출연",
+     "t": "어젯밤 20대 중국인이 일본 여성 살해",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 11,
      "issue_np": 3,
-     "issue_nc": 13,
+     "issue_nc": 44,
      "kw": [
-      "유시민",
-      "출연"
+      "중국인",
+      "일본",
+      "여성"
      ],
      "top_post": {
-      "t": "유시민 12월1일 새날방송 출연. 오후5시",
-      "u": "https://www.clien.net/service/board/park/19300380?od=T33&po=0&category=0&groupCd=clien_all",
+      "t": "일본에서 중국인 유학생이 19세 여성을 전철 선로로 밀어 사망",
+      "u": "https://www.clien.net/service/board/park/19300833?od=T33&po=0&category=0&groupCd=clien_all",
       "nc": 11
      }
     },
@@ -475,7 +476,7 @@
      "nsite": 8,
      "np_here": 1,
      "nc_here": 8,
-     "issue_np": 10,
+     "issue_np": 9,
      "issue_nc": 174,
      "kw": [
       "태권도",
@@ -492,8 +493,8 @@
   },
   {
    "name": "아카라이브",
-   "np": 3,
-   "nc": 61,
+   "np": 2,
+   "nc": 45,
    "topics": [
     {
      "t": "이딴게 최저시급을 달라고 요구하는 세대다!",
@@ -513,37 +514,20 @@
       "u": "https://arca.live/b/live/190729163?p=1",
       "nc": 26
      }
-    },
-    {
-     "t": "의외로 남자가 여자 신음소리 흉내 잘 냄",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 16,
-     "issue_np": 7,
-     "issue_nc": 17,
-     "kw": [
-      "여자",
-      "남자"
-     ],
-     "top_post": {
-      "t": "의외로 남자가 여자 신음소리 흉내 잘 냄",
-      "u": "https://arca.live/b/live/190618021?p=1",
-      "nc": 16
-     }
     }
    ]
   },
   {
    "name": "보배드림",
-   "np": 13,
-   "nc": 25,
+   "np": 12,
+   "nc": 24,
    "topics": [
     {
      "t": "생활비 벌기 위한 70대 노부부의 사투.",
      "nsite": 5,
      "np_here": 2,
      "nc_here": 6,
-     "issue_np": 7,
+     "issue_np": 8,
      "issue_nc": 291,
      "kw": [
       "부부",
@@ -564,8 +548,8 @@
      "issue_np": 4,
      "issue_nc": 42,
      "kw": [
-      "강남",
       "머스탱",
+      "강남",
       "어제",
       "대로변"
      ],
@@ -583,8 +567,8 @@
      "issue_np": 5,
      "issue_nc": 16,
      "kw": [
-      "소개팅",
-      "화장실"
+      "화장실",
+      "소개팅"
      ],
      "top_post": {
       "t": "화장실에서 20분째 안돌아오는 소개팅녀",
@@ -610,35 +594,16 @@
      }
     },
     {
-     "t": "[속보] 세종시 소담동 K중학교서 흉기 사건…1명 사망·1명 중상",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 3,
-     "issue_np": 4,
-     "issue_nc": 3,
-     "kw": [
-      "세종시",
-      "사망",
-      "흉기",
-      "중학교"
-     ],
-     "top_post": {
-      "t": "세종시 중학교서 흉기에 찔린 교사 1명 심정지",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051092&vdate=",
-      "nc": 2
-     }
-    },
-    {
      "t": "전소연 퇴사할게요 어떤 포인트에서 싫다는건지 말해줄수있어?",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 2,
      "issue_np": 4,
-     "issue_nc": 10,
+     "issue_nc": 32,
      "kw": [
+      "포인트",
       "전소연",
-      "퇴사",
-      "포인트"
+      "퇴사"
      ],
      "top_post": {
       "t": "전소연 “퇴사할게요” 어떤 포인트에서 싫다는 건지 말해 줄 ..",
@@ -647,11 +612,29 @@
      }
     },
     {
+     "t": "저작권 신고했다가 마케팅 기회 날린 몬스터. jpg",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 2,
+     "issue_np": 3,
+     "issue_nc": 14,
+     "kw": [
+      "마케팅",
+      "몬스터",
+      "기회"
+     ],
+     "top_post": {
+      "t": "저작권 신고했다가 마케팅 기회 날린 몬스터. jpg",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051333&vdate=",
+      "nc": 2
+     }
+    },
+    {
      "t": "태권도 성인반 신청하는 이유",
      "nsite": 8,
      "np_here": 1,
      "nc_here": 1,
-     "issue_np": 10,
+     "issue_np": 9,
      "issue_nc": 174,
      "kw": [
       "태권도",
@@ -665,19 +648,21 @@
      }
     },
     {
-     "t": "의외로 남자가 여자 신음소리 흉내 잘 냄",
-     "nsite": 4,
+     "t": "중국집 SSS급 신입 사원",
+     "nsite": 3,
      "np_here": 1,
      "nc_here": 1,
-     "issue_np": 7,
-     "issue_nc": 17,
+     "issue_np": 3,
+     "issue_nc": 25,
      "kw": [
-      "여자",
-      "남자"
+      "신입",
+      "중국집",
+      "SSS",
+      "사원"
      ],
      "top_post": {
-      "t": "형들 지난주말 여자랑 밥을 먹었는데 벤츠타는남자가 좋다고 ㅠ..",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051115&vdate=",
+      "t": "중국집 SSS급 신입",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051286&vdate=",
       "nc": 1
      }
     }
@@ -685,8 +670,8 @@
   },
   {
    "name": "82쿡",
-   "np": 3,
-   "nc": 7,
+   "np": 2,
+   "nc": 5,
    "topics": [
     {
      "t": "[단독] 세종 중학교 흉기 피습 행정계장 끝내 사망",
@@ -696,32 +681,15 @@
      "issue_np": 4,
      "issue_nc": 3,
      "kw": [
-      "피습",
-      "흉기",
+      "중학교",
       "세종",
-      "중학교"
+      "흉기",
+      "피습"
      ],
      "top_post": {
       "t": "세종 한 중학교 흉기 피습 피의자는 스토킹 전력 전직 공무원…세..",
       "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264337&page=1",
       "nc": 3
-     }
-    },
-    {
-     "t": "유시민 내일 유튜브 새날 출연",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 2,
-     "issue_np": 3,
-     "issue_nc": 13,
-     "kw": [
-      "유시민",
-      "출연"
-     ],
-     "top_post": {
-      "t": "내일 유시민 작가님 출연 예정",
-      "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264277&page=1",
-      "nc": 2
      }
     },
     {
@@ -753,7 +721,7 @@
      "nsite": 8,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 10,
+     "issue_np": 9,
      "issue_nc": 174,
      "kw": [
       "태권도",
@@ -774,10 +742,10 @@
      "issue_np": 4,
      "issue_nc": 3,
      "kw": [
-      "피습",
-      "흉기",
+      "중학교",
       "세종",
-      "중학교"
+      "흉기",
+      "피습"
      ],
      "top_post": {
       "t": "[단독] 세종 중학교 흉기 피습 행정계장 끝내 사망",
@@ -822,6 +790,25 @@
      }
     },
     {
+     "t": "호주에서 여자 엉덩이 냄새 맡다가 CCTV에 잡힌 동양인 ㄷㄷ",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 45,
+     "kw": [
+      "냄새",
+      "여자",
+      "엉덩이",
+      "CCTV"
+     ],
+     "top_post": {
+      "t": "계산하는 여자 엉덩이 냄새 몰래 맡다가 CCTV에 포착된 남자",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678609",
+      "nc": 0
+     }
+    },
+    {
      "t": "\"아파트 안내 데스크가 너무 따뜻해서 기분 나빠\"",
      "nsite": 3,
      "np_here": 1,
@@ -829,9 +816,9 @@
      "issue_np": 3,
      "issue_nc": 38,
      "kw": [
+      "안내",
       "아파트",
       "기분",
-      "안내",
       "데스크"
      ],
      "top_post": {
@@ -849,30 +836,13 @@
      "issue_nc": 30,
      "kw": [
       "광화문점",
-      "역사",
       "폐점",
+      "역사",
       "스타벅스"
      ],
      "top_post": {
       "t": "[단독] 스타벅스, 24년 역사 광화문점 폐점…",
       "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678517",
-      "nc": 0
-     }
-    },
-    {
-     "t": "유시민 내일 유튜브 새날 출연",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 13,
-     "kw": [
-      "유시민",
-      "출연"
-     ],
-     "top_post": {
-      "t": "유시민 내일 유튜브 새날 출연",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678548",
       "nc": 0
      }
     },
@@ -897,7 +867,7 @@
   },
   {
    "name": "루리웹",
-   "np": 28,
+   "np": 26,
    "nc": 0,
    "topics": [
     {
@@ -905,7 +875,7 @@
      "nsite": 5,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 7,
+     "issue_np": 8,
      "issue_nc": 291,
      "kw": [
       "부부",
@@ -919,15 +889,15 @@
      }
     },
     {
-     "t": "의외로 남자가 여자 신음소리 흉내 잘 냄",
+     "t": "자기 말대로 안 따라오고 말 많은 여자가 짜증나는 남자",
      "nsite": 4,
-     "np_here": 3,
+     "np_here": 1,
      "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 17,
+     "issue_np": 8,
+     "issue_nc": 38,
      "kw": [
-      "여자",
-      "남자"
+      "남자",
+      "여자"
      ],
      "top_post": {
       "t": "남자든 여자든 30대부터 진짜임",
@@ -941,11 +911,11 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 10,
+     "issue_nc": 32,
      "kw": [
+      "포인트",
       "전소연",
-      "퇴사",
-      "포인트"
+      "퇴사"
      ],
      "top_post": {
       "t": "전소연 퇴사할게요 어떤 포인트에서 싫다는건지 말해줄수있어?",
@@ -961,10 +931,10 @@
      "issue_np": 4,
      "issue_nc": 3,
      "kw": [
-      "피습",
-      "흉기",
+      "중학교",
       "세종",
-      "중학교"
+      "흉기",
+      "피습"
      ],
      "top_post": {
       "t": "세종 중학교 흉기 피습 행정계장 끝내 사망",
@@ -980,10 +950,10 @@
      "issue_np": 3,
      "issue_nc": 222,
      "kw": [
-      "논란",
-      "초딩",
       "조카",
-      "결혼식"
+      "결혼식",
+      "복장",
+      "초딩"
      ],
      "top_post": {
       "t": "결혼식날 어린 초딩 시조카 복장 논란..",
@@ -1019,8 +989,8 @@
      "issue_nc": 49,
      "kw": [
       "구매",
-      "유튜버",
-      "스시"
+      "스시",
+      "유튜버"
      ],
      "top_post": {
       "t": "스시자로 구매 인증한 유튜버들",
@@ -1029,21 +999,21 @@
      }
     },
     {
-     "t": "어제자 강남 대로변 머스탱",
+     "t": "호주에서 여자 엉덩이 냄새 맡다가 CCTV에 잡힌 동양인 ㄷㄷ",
      "nsite": 3,
-     "np_here": 2,
+     "np_here": 1,
      "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 42,
+     "issue_np": 3,
+     "issue_nc": 45,
      "kw": [
-      "강남",
-      "머스탱",
-      "어제",
-      "대로변"
+      "냄새",
+      "여자",
+      "엉덩이",
+      "CCTV"
      ],
      "top_post": {
-      "t": "어제자 강남 대로변 머스탱",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77565512?m=humor",
+      "t": "여자 엉덩이 냄새 맡튀하는 남자",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77577281?m=all&t=now",
       "nc": 0
      }
     }
@@ -1051,7 +1021,7 @@
   },
   {
    "name": "더쿠",
-   "np": 12,
+   "np": 13,
    "nc": 0,
    "topics": [
     {
@@ -1059,17 +1029,34 @@
      "nsite": 4,
      "np_here": 2,
      "nc_here": 0,
-     "issue_np": 8,
+     "issue_np": 6,
      "issue_nc": 185,
      "kw": [
-      "흉기",
       "중학교",
-      "교직원",
-      "속보"
+      "흉기",
+      "속보",
+      "교직원"
      ],
      "top_post": {
       "t": "[속보] 흉기 피습 세종시 중학교 교직원 끝내 사망",
       "u": "https://theqoo.net/hot/4422966973",
+      "nc": 0
+     }
+    },
+    {
+     "t": "자기 말대로 안 따라오고 말 많은 여자가 짜증나는 남자",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 8,
+     "issue_nc": 38,
+     "kw": [
+      "남자",
+      "여자"
+     ],
+     "top_post": {
+      "t": "영국 연구팀이 공개한 여자 꼬시는 남자 춤",
+      "u": "https://theqoo.net/hot/4422769106",
       "nc": 0
      }
     },
@@ -1079,11 +1066,11 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 10,
+     "issue_nc": 32,
      "kw": [
+      "포인트",
       "전소연",
-      "퇴사",
-      "포인트"
+      "퇴사"
      ],
      "top_post": {
       "t": "전소연 퇴사할게요 어떤 포인트에서 싫다는건지 말해줄수있어?",
@@ -1099,10 +1086,10 @@
      "issue_np": 4,
      "issue_nc": 3,
      "kw": [
-      "피습",
-      "흉기",
+      "중학교",
       "세종",
-      "중학교"
+      "흉기",
+      "피습"
      ],
      "top_post": {
       "t": "[단독] 세종 중학교 흉기 피습 행정계장 끝내 사망",
@@ -1118,10 +1105,10 @@
      "issue_np": 3,
      "issue_nc": 222,
      "kw": [
-      "논란",
-      "초딩",
       "조카",
-      "결혼식"
+      "결혼식",
+      "복장",
+      "초딩"
      ],
      "top_post": {
       "t": "결혼식날 어린 초딩 시조카 복장 논란..",
@@ -1137,14 +1124,33 @@
      "issue_np": 3,
      "issue_nc": 38,
      "kw": [
+      "안내",
       "아파트",
       "기분",
-      "안내",
       "데스크"
      ],
      "top_post": {
       "t": "아파트 커뮤니티센터에 안내데스크에 볼일있어서 갔더니, 엄청 따뜻했다는거야 혹시 이거 나만 기분나빠...?",
       "u": "https://theqoo.net/hot/4422275439",
+      "nc": 0
+     }
+    },
+    {
+     "t": "세븐틴 호시, 제대 3개월 앞두고 의병전역…'십자인대 완전파열'",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 37,
+     "kw": [
+      "세븐틴",
+      "전역",
+      "의병",
+      "인대"
+     ],
+     "top_post": {
+      "t": "[NOTICE] 세븐틴 호시 건강 상태 및 의병전역 안내",
+      "u": "https://theqoo.net/hot/4423039932",
       "nc": 0
      }
     },
@@ -1157,8 +1163,8 @@
      "issue_nc": 30,
      "kw": [
       "광화문점",
-      "역사",
       "폐점",
+      "역사",
       "스타벅스"
      ],
      "top_post": {
@@ -1166,60 +1172,24 @@
       "u": "https://theqoo.net/hot/4422123305",
       "nc": 0
      }
-    },
-    {
-     "t": "자신의 복부 방어력을 자랑하다 세상을 떠난 사람 ㄷㄷㄷ",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 29,
-     "kw": [
-      "방어력",
-      "자랑",
-      "복부",
-      "세상"
-     ],
-     "top_post": {
-      "t": "자신의 복부 방어력을 자랑하다 세상을 떠난 사람",
-      "u": "https://theqoo.net/hot/4422339843",
-      "nc": 0
-     }
-    },
-    {
-     "t": "AI판사가 판결을 잘못하면 누가 책임지나",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 22,
-     "kw": [
-      "AI",
-      "판사"
-     ],
-     "top_post": {
-      "t": "AI판사가 판결을 잘못하면 누가 책임지나",
-      "u": "https://theqoo.net/hot/4422694525",
-      "nc": 0
-     }
     }
    ]
   },
   {
    "name": "디시인사이드",
-   "np": 4,
+   "np": 5,
    "nc": 0,
    "topics": [
     {
-     "t": "의외로 남자가 여자 신음소리 흉내 잘 냄",
+     "t": "자기 말대로 안 따라오고 말 많은 여자가 짜증나는 남자",
      "nsite": 4,
-     "np_here": 1,
+     "np_here": 3,
      "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 17,
+     "issue_np": 8,
+     "issue_nc": 38,
      "kw": [
-      "여자",
-      "남자"
+      "남자",
+      "여자"
      ],
      "top_post": {
       "t": "자기 말대로 안 따라오고 말 많은 여자가 짜증나는 남자",
@@ -1242,24 +1212,6 @@
      "top_post": {
       "t": "AI노래, SBS 인기가요에서 아이돌들 제치고 \"1위\"",
       "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482634&_dcbest=1&page=1",
-      "nc": 0
-     }
-    },
-    {
-     "t": "일본여자친구에게 고시원에 산다고 밝힌 남자",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 32,
-     "kw": [
-      "일본",
-      "여자",
-      "남자"
-     ],
-     "top_post": {
-      "t": "일본여자친구에게 고시원에 산다고 밝힌 남자",
-      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482510&_dcbest=1&page=1",
       "nc": 0
      }
     },
