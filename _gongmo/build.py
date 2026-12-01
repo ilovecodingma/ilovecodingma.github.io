@@ -1208,10 +1208,15 @@ def auto_thin(urls):
             if 'index.html' in _fs:
                 _nx.append('/' + os.path.relpath(_r, ROOT).replace(os.sep, '/') + '/')
     _ed = os.path.join(ROOT, 'exam')
+    # 색인 개방 스위치: exam_data/open_index.txt 에 시험 id 를 한 줄씩(ALL=전부). 파일이 없거나 비어 있으면 지금처럼 제외. 사용자 승인 뒤에만 채울 것.
+    try:
+        _op = {l.strip() for l in open(os.path.join(HERE, 'exam_data', 'open_index.txt'), encoding='utf-8') if l.strip() and not l.startswith('#')}
+    except Exception:
+        _op = set()
     _cuts = {f[:-5] for f in os.listdir(os.path.join(HERE, 'exam_data', 'cuts'))} if os.path.isdir(os.path.join(HERE, 'exam_data', 'cuts')) else set()
     if os.path.isdir(_ed):
         for _e in os.listdir(_ed):
-            if _e not in ('bank', 'articles') and _e not in _cuts and os.path.exists(os.path.join(_ed, _e, 'index.html')):
+            if _e not in ('bank', 'articles') and _e not in _cuts and 'ALL' not in _op and _e not in _op and os.path.exists(os.path.join(_ed, _e, 'index.html')):
                 _nx.append(f'/exam/{_e}/')
     for u in _nx:
         f = os.path.join(ROOT, u.strip('/'), 'index.html')
