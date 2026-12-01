@@ -7018,7 +7018,7 @@ def app_page():
            ('목표가 목록에 없다.', '목표 정하는 화면에서 「목표 추가 요청하기」를 눌러라. 최대 하루 안에 내가 플랜을 새로 세워 놓는다.'),
            ('아이폰도 되냐?', 'iOS 16.4 이상 사파리에서 홈 화면에 추가하고, 그 앱을 열어서 알림을 켜라.'),
            ('끄고 싶다.', '이 화면에서 알림 끄기를 누르거나 폰 설정 → 알림에서 sungprofile.cloud 를 꺼라.')]
-    body = f'''<div id="jam-stat"></div><link rel="stylesheet" href="/assets/jam/stat.css?v=1"><script defer src="/assets/jam/stat.js?v=2"></script>
+    body = f'''<div id="jam-stat"></div><link rel="stylesheet" href="/assets/jam/stat.css?v=1"><script defer src="/assets/jam/stat.js?v=3"></script>
 <section id="jam"><noscript>자바스크립트를 켜야 시험을 고를 수 있다.</noscript></section>
 <h2 style="max-width:640px;margin:24px auto 8px;font-size:17px">자주 묻는 질문</h2><div style="max-width:640px;margin:0 auto" class="jm-card">{"".join(f"<details><summary><b>{E(q)}</b></summary><p class='jm-sm'>{E(a)}</p></details>" for q, a in faq)}</div>
 <p class="note" style="max-width:640px;margin:14px auto">알림을 켜면 브라우저가 만든 알림 주소와 고른 시험·분야만 저장한다. 이름·전화번호는 안 받는다. 끄면 바로 지운다.</p>
@@ -7416,7 +7416,7 @@ def community(live=()):
 def me_pages():
     """내 공간(가입 혜택 모음) · 관리자 (2026-10-17)"""
     page('/me/', '내 공간 — 찜·응모 기록·마감 알림', '찜한 공모전·청약, 응모 기록, 마감 알림 메일, 자격 프로필, 청약 가점 계산기를 한곳에서.',
-         '''<div id="jam-stat"></div><link rel="stylesheet" href="/assets/jam/stat.css?v=1"><script defer src="/assets/jam/stat.js?v=2"></script><section id="me" aria-label="내 공간"></section>''' + (('<section class="me-sec"><h2>💬 톡방</h2><p class="note">공모전·지원금 마감 소식을 매일 나눠.</p><p class="ft-c">' + comm_btns() + '</p></section>') if COMM_LINKS else '') + '''<link rel="stylesheet" href="/assets/me/me.css?v=4"><script defer src="/assets/me/me.js?v=7"></script>''', [('루리 줍줍', '/'), ('내 공간', '/me/')])
+         '''<div id="jam-stat"></div><link rel="stylesheet" href="/assets/jam/stat.css?v=1"><script defer src="/assets/jam/stat.js?v=3"></script><section id="me" aria-label="내 공간"></section>''' + (('<section class="me-sec"><h2>💬 톡방</h2><p class="note">공모전·지원금 마감 소식을 매일 나눠.</p><p class="ft-c">' + comm_btns() + '</p></section>') if COMM_LINKS else '') + '''<link rel="stylesheet" href="/assets/me/me.css?v=4"><script defer src="/assets/me/me.js?v=7"></script>''', [('루리 줍줍', '/'), ('내 공간', '/me/')])
     page('/login/', '로그인', '루리 줍줍 로그인 — 내 공간으로 이동해.', '<p>내 공간으로 이동하고 있어… <a href="/me/">이동하지 않으면 여기를 눌러 줘</a></p><script>location.replace("/me/"+location.search+location.hash)</script>', noindex=True)   # 2026-10-19 /login/ 404 → 내 공간(로그인 화면 포함)
     page('/admin/', '관리자', '관리자', '''<section id="admin"></section><section id="gsc-admin"></section><link rel="stylesheet" href="/assets/me/me.css?v=4"><script defer src="/assets/me/admin.js?v=8"></script>''', noindex=True)
 

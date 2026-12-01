@@ -251,6 +251,10 @@
     if (loggedIn && r[3] === null) loggedIn = false;      // 만료된 로그인
     if (r[3] && r[3].prefs && r[3].prefs.goal) P = { job: r[3].prefs.job, goal: r[3].prefs.goal, gdate: r[3].prefs.gdate, gstart: r[3].prefs.gstart };
     else if (loggedIn) P = lsP();
+    try {   // 시험 페이지의 「이 시험 내 목표로」 대기분: 로그인 상태이고 목표가 없으면 그 시험으로 자동 등록
+      var pe = JSON.parse(localStorage.getItem('jam_pend') || 'null');
+      if (pe && loggedIn && G && X) { localStorage.removeItem('jam_pend'); if (!(P && P.goal) && pe.fam && /^\d{4}-\d\d-\d\d$/.test(pe.gdate || '') && (Date.now() - (pe.t || 0)) < 864e5 * 3) { wiz = { job: 'examinee', goal: 'exam:' + pe.fam, gdate: pe.gdate, fam: pe.fam }; saveProfile(); return; } }
+    } catch (e) {}
     if (!G) { box.innerHTML = '<p class="js-m">상태창을 못 불러왔다. 새로고침해라.</p>'; return; }
     view();
   });

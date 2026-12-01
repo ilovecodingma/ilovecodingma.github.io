@@ -1,0 +1,74 @@
+{
+  "_note": "작가 작성 1201. 말투는 반말 잔소리(카드·과제 문구 한정). 접수 알림·틀린 문제 저장·약점 분석은 아직 라이브가 아니라 쓰지 않음. 자리표시자: {exam}=시험명, {dday}=남은 일수(D-n), {subject}=문제은행 과목명, {n}=문항 수, {next}=다음 일정명(접수 시작/마감/시험일), {next_date}=그 날짜.",
+  "card": {
+    "title": "{exam}, 이거 내 목표로 잡아",
+    "line": "D-day랑 오늘 할 일을 정해 줄 테니까 일단 눌러.",
+    "button": "이 시험 내 목표로",
+    "signup_lines": [
+      "가입하면 목표랑 D-day가 내 계정에 남아. 브라우저 바꿔도 안 날아가.",
+      "목표 잡으면 오늘 할 일 3개가 바로 나와.",
+      "가입 안 해도 문제 풀기랑 일정 보기는 그대로 돼."
+    ],
+    "after_signup_toast": "목표 등록 끝. 이제 오늘 할 일부터 해."
+  },
+  "daily_templates": {
+    "license": {
+      "label": "자격증",
+      "tasks": [
+        {"kind": "quiz", "text": "{subject} 문제 {n}개 풀어. 오늘은 {n}개면 돼.", "default_n": 10},
+        {"kind": "read", "text": "가장 약한 과목 개념 하나만 훑어. 한 과목에서 과락 나면 끝이야."},
+        {"kind": "schedule", "text": "D-{dday}. {next}가 {next_date}야. 달력에 적었어?"}
+      ],
+      "fallback_no_bank": [
+        {"kind": "read", "text": "{exam} 준비 순서 글 한 번 읽어."},
+        {"kind": "read", "text": "공식 공고에서 접수 방법이랑 응시자격만 확인해."},
+        {"kind": "schedule", "text": "D-{dday}. {next}가 {next_date}야."}
+      ]
+    },
+    "civil": {
+      "label": "공무원",
+      "tasks": [
+        {"kind": "quiz", "text": "{subject} 문제 {n}개를 시간 재고 풀어. 시간 안 재면 연습이 아니야.", "default_n": 10},
+        {"kind": "read", "text": "가장 약한 과목 해설만 20분 읽어. 과락 40% 넘기는 게 먼저야."},
+        {"kind": "schedule", "text": "D-{dday}. {next}가 {next_date}야. 놓치면 1년 뒤야."}
+      ],
+      "fallback_no_bank": [
+        {"kind": "read", "text": "{exam} 준비 순서 글 한 번 읽어."},
+        {"kind": "read", "text": "시험 공고에서 과목이랑 접수 기간만 확인해."},
+        {"kind": "schedule", "text": "D-{dday}. {next}가 {next_date}야."}
+      ]
+    },
+    "language": {
+      "label": "어학·한능검",
+      "tasks": [
+        {"kind": "quiz", "text": "{subject} 문제 {n}개 풀어. 틀린 건 그 자리에서 뜻까지 확인해.", "default_n": 10},
+        {"kind": "read", "text": "소리 내서 5분 읽거나 말해 봐. 눈으로만 읽으면 안 늘어."},
+        {"kind": "schedule", "text": "D-{dday}. {next}가 {next_date}야. 정기접수 놓치면 자리 없어."}
+      ],
+      "fallback_no_bank": [
+        {"kind": "read", "text": "{exam} 준비 순서 글 한 번 읽어."},
+        {"kind": "read", "text": "공식 사이트에서 접수 일정이랑 응시료만 확인해."},
+        {"kind": "schedule", "text": "D-{dday}. {next}가 {next_date}야."}
+      ]
+    },
+    "csat": {
+      "label": "수능·정시",
+      "tasks": [
+        {"kind": "quiz", "text": "{subject} 문제 {n}개 풀어. 점수보다 시간 안에 끝내는 게 먼저야.", "default_n": 5},
+        {"kind": "read", "text": "오늘 푼 영역 해설을 20분 읽어. 풀기만 하고 넘어가면 그대로야."},
+        {"kind": "schedule", "text": "D-{dday}. {next}가 {next_date}야. 정시는 날짜 놓치면 끝이야."}
+      ],
+      "fallback_no_bank": [
+        {"kind": "read", "text": "{exam} 준비 순서 글 한 번 읽어."},
+        {"kind": "read", "text": "지원 후보 대학 모집 요강에서 반영 영역만 확인해."},
+        {"kind": "schedule", "text": "D-{dday}. {next}가 {next_date}야."}
+      ]
+    }
+  },
+  "type_map_hint": {
+    "license": "category 국가자격·전문자격",
+    "civil": "category 공무원",
+    "language": "category 어학, 한국사능력검정시험(기타)",
+    "csat": "category 입시"
+  }
+}

@@ -56,6 +56,9 @@ HOOK_RX = re.compile(r'^/(money/guide|guide|wiki|money/tools|apply|mag|review)/[
 
 
 def tag(path):
+    _m = re.match(r'^/exam/([a-z0-9][a-z0-9-]*)/$', path)
+    if _m and _m.group(1) not in ('bank', 'articles'):
+        return '<div id="xgoal" data-id="' + _m.group(1) + '"></div><script defer src="/assets/goal/xgoal.js?v=1"></script>'
     if path.startswith('/wiki/') and path.count('/') != 3:
         return ''
     if not HOOK_RX.match(path):
