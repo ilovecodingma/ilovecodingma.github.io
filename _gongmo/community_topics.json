@@ -1,14 +1,14 @@
 {
  "date": "2026-12-02",
- "updated": "2026-12-02 06:50",
+ "updated": "2026-12-02 07:50",
  "sites": 13,
- "npost": 2870,
+ "npost": 2866,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "MLB파크",
-   "np": 10,
-   "nc": 676,
+   "np": 9,
+   "nc": 480,
    "topics": [
     {
      "t": "생활비 벌기 위한 70대 노부부의 사투.",
@@ -18,8 +18,8 @@
      "issue_np": 7,
      "issue_nc": 292,
      "kw": [
-      "생활비",
       "부부",
+      "생활비",
       "사투"
      ],
      "top_post": {
@@ -29,57 +29,21 @@
      }
     },
     {
-     "t": "요즘 유행한다는 천연 마운자로ㄷㄷ",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 144,
-     "issue_np": 2,
-     "issue_nc": 144,
-     "kw": [
-      "마운자",
-      "유행"
-     ],
-     "top_post": {
-      "t": "요즘 유행한다는 천연 마운자로ㄷㄷ",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120386622&m=view",
-      "nc": 144
-     }
-    },
-    {
      "t": "논란중인 일본 대기업 회식 공지",
-     "nsite": 5,
+     "nsite": 4,
      "np_here": 1,
      "nc_here": 94,
-     "issue_np": 5,
-     "issue_nc": 103,
+     "issue_np": 4,
+     "issue_nc": 96,
      "kw": [
       "논란",
       "일본",
-      "회식",
-      "인턴"
+      "회식"
      ],
      "top_post": {
       "t": "논란중인 일본 대기업 회식 공지",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120386187&m=view",
       "nc": 94
-     }
-    },
-    {
-     "t": "태권도 성인반 신청하는 이유",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 57,
-     "issue_np": 6,
-     "issue_nc": 154,
-     "kw": [
-      "태권도",
-      "성인",
-      "신청"
-     ],
-     "top_post": {
-      "t": "태권도 성인반 등록하는 이유",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202611300120373410&m=view",
-      "nc": 57
      }
     },
     {
@@ -126,8 +90,8 @@
      "issue_np": 3,
      "issue_nc": 44,
      "kw": [
-      "중국인",
       "여성",
+      "중국인",
       "일본"
      ],
      "top_post": {
@@ -144,8 +108,8 @@
      "issue_np": 4,
      "issue_nc": 32,
      "kw": [
-      "유준상",
       "사과문",
+      "유준상",
       "유튜브"
      ],
      "top_post": {
@@ -153,13 +117,49 @@
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120388023&m=view",
       "nc": 18
      }
+    },
+    {
+     "t": "현대의 자율주행은 이걸로 해결 가능!!!!",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 5,
+     "issue_np": 3,
+     "issue_nc": 8,
+     "kw": [
+      "주행",
+      "자율"
+     ],
+     "top_post": {
+      "t": "한국산 자율 주행 시작",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612020120394437&m=view",
+      "nc": 5
+     }
+    },
+    {
+     "t": "네이버페이 128원 (신속히 받으세요)",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 4,
+     "issue_np": 10,
+     "issue_nc": 9,
+     "kw": [
+      "네이버",
+      "페이",
+      "클릭",
+      "일일"
+     ],
+     "top_post": {
+      "t": "네이버페이 128원 (신속히 받으세요)",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120378549&m=view",
+      "nc": 4
+     }
     }
    ]
   },
   {
    "name": "인스티즈",
    "np": 6,
-   "nc": 467,
+   "nc": 471,
    "topics": [
     {
      "t": "[단독] 분당 초등학교서 北 김일성·김정일 생일-인민군 창건 가르쳤다",
@@ -169,10 +169,10 @@
      "issue_np": 3,
      "issue_nc": 144,
      "kw": [
-      "생일",
-      "단독",
       "김일성",
-      "창건"
+      "단독",
+      "분당",
+      "생일"
      ],
      "top_post": {
       "t": "[단독] 분당 초등학교서 北 김일성·김정일 생일-인민군 창건 가르쳤다",
@@ -184,12 +184,12 @@
      "t": "기괴하다고 난리난 남경주 재판 정리",
      "nsite": 4,
      "np_here": 2,
-     "nc_here": 119,
+     "nc_here": 121,
      "issue_np": 5,
-     "issue_nc": 120,
+     "issue_nc": 122,
      "kw": [
-      "난리",
       "남경주",
+      "난리",
       "사건"
      ],
      "top_post": {
@@ -199,12 +199,31 @@
      }
     },
     {
+     "t": "배달로 모은 5000만원 성형수술에 전부 투자한 일남",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 89,
+     "issue_np": 4,
+     "issue_nc": 89,
+     "kw": [
+      "투자",
+      "수술",
+      "성형",
+      "배달"
+     ],
+     "top_post": {
+      "t": "배달로 모은 5000만원 성형수술에 전부 투자한 일남",
+      "u": "https://www.instiz.net/pt/7931516?green=1",
+      "nc": 89
+     }
+    },
+    {
      "t": "태권도 성인반 신청하는 이유",
-     "nsite": 5,
+     "nsite": 4,
      "np_here": 1,
      "nc_here": 87,
-     "issue_np": 6,
-     "issue_nc": 154,
+     "issue_np": 4,
+     "issue_nc": 96,
      "kw": [
       "태권도",
       "성인",
@@ -217,25 +236,6 @@
      }
     },
     {
-     "t": "배달로 모은 5000만원 성형수술에 전부 투자한 일남",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 87,
-     "issue_np": 3,
-     "issue_nc": 87,
-     "kw": [
-      "수술",
-      "투자",
-      "성형",
-      "배달"
-     ],
-     "top_post": {
-      "t": "배달로 모은 5000만원 성형수술에 전부 투자한 일남",
-      "u": "https://www.instiz.net/pt/7931516?green=1",
-      "nc": 87
-     }
-    },
-    {
      "t": "러시아 영크크들 사이에서 유행이라는 한국 브랜드",
      "nsite": 3,
      "np_here": 1,
@@ -243,10 +243,10 @@
      "issue_np": 3,
      "issue_nc": 51,
      "kw": [
-      "러시아",
       "유행",
       "영크크",
-      "브랜드"
+      "러시아",
+      "한국"
      ],
      "top_post": {
       "t": "러시아 영크크들 사이에서 유행이라는 한국 브랜드",
@@ -258,8 +258,8 @@
   },
   {
    "name": "클리앙",
-   "np": 13,
-   "nc": 379,
+   "np": 14,
+   "nc": 382,
    "topics": [
     {
      "t": "유시민작가 새날 방송 보고 이재명이 또 sns 쓰겠네요",
@@ -342,8 +342,8 @@
      "issue_np": 7,
      "issue_nc": 292,
      "kw": [
-      "생활비",
       "부부",
+      "생활비",
       "사투"
      ],
      "top_post": {
@@ -360,8 +360,8 @@
      "issue_np": 3,
      "issue_nc": 44,
      "kw": [
-      "중국인",
       "여성",
+      "중국인",
       "일본"
      ],
      "top_post": {
@@ -372,11 +372,11 @@
     },
     {
      "t": "태권도 성인반 신청하는 이유",
-     "nsite": 5,
+     "nsite": 4,
      "np_here": 1,
      "nc_here": 8,
-     "issue_np": 6,
-     "issue_nc": 154,
+     "issue_np": 4,
+     "issue_nc": 96,
      "kw": [
       "태권도",
       "성인",
@@ -387,13 +387,30 @@
       "u": "https://www.clien.net/service/board/park/19300605?od=T33&po=0&category=0&groupCd=clien_all",
       "nc": 8
      }
+    },
+    {
+     "t": "현대의 자율주행은 이걸로 해결 가능!!!!",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 3,
+     "issue_nc": 8,
+     "kw": [
+      "주행",
+      "자율"
+     ],
+     "top_post": {
+      "t": "전남광주에서 오늘부터 자율주행차 운행 시작",
+      "u": "https://www.clien.net/service/board/park/19300626?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 3
+     }
     }
    ]
   },
   {
    "name": "개드립",
-   "np": 15,
-   "nc": 220,
+   "np": 14,
+   "nc": 216,
    "topics": [
     {
      "t": "여자들은 돈 잘 만쓰는데 남자들은 돈 안 씀ㅋㅋ",
@@ -420,8 +437,8 @@
      "issue_np": 6,
      "issue_nc": 37,
      "kw": [
-      "퇴사",
       "전소연",
+      "퇴사",
       "포인트"
      ],
      "top_post": {
@@ -458,9 +475,9 @@
      "issue_nc": 25,
      "kw": [
       "신입",
-      "SSS",
       "사원",
-      "중국집"
+      "중국집",
+      "SSS"
      ],
      "top_post": {
       "t": "중국집 SSS급 신입 사원",
@@ -476,10 +493,10 @@
      "issue_np": 3,
      "issue_nc": 144,
      "kw": [
-      "생일",
-      "단독",
       "김일성",
-      "창건"
+      "단독",
+      "분당",
+      "생일"
      ],
      "top_post": {
       "t": "[단독] 분당 초등학교서 北 김일성·김정일 생일-인민군 창건 가르쳤다",
@@ -489,15 +506,15 @@
     },
     {
      "t": "초등학교 여교사의 남초딩 제압법",
-     "nsite": 3,
+     "nsite": 4,
      "np_here": 1,
      "nc_here": 20,
-     "issue_np": 3,
+     "issue_np": 4,
      "issue_nc": 21,
      "kw": [
+      "제압법",
       "남초딩",
-      "여교사",
-      "제압법"
+      "여교사"
      ],
      "top_post": {
       "t": "초등학교 여교사의 남초딩 제압법",
@@ -513,9 +530,9 @@
      "issue_np": 7,
      "issue_nc": 15,
      "kw": [
+      "사망",
       "중학교",
       "흉기",
-      "사망",
       "피습"
      ],
      "top_post": {
@@ -532,8 +549,8 @@
      "issue_np": 4,
      "issue_nc": 32,
      "kw": [
-      "유준상",
       "사과문",
+      "유준상",
       "유튜브"
      ],
      "top_post": {
@@ -547,7 +564,7 @@
   {
    "name": "82쿡",
    "np": 11,
-   "nc": 91,
+   "nc": 92,
    "topics": [
     {
      "t": "역대급으로 난리난 유시민 방송 출연 ㄷㄷ",
@@ -590,7 +607,7 @@
      "np_here": 1,
      "nc_here": 17,
      "issue_np": 4,
-     "issue_nc": 22,
+     "issue_nc": 23,
      "kw": [
       "친구",
       "여행",
@@ -630,8 +647,8 @@
      "issue_nc": 9,
      "kw": [
       "칼부림",
-      "인천",
-      "피해자"
+      "피해자",
+      "인천"
      ],
      "top_post": {
       "t": "아까지웠는데 대전 칼부림 피해자분 사망하셨네요",
@@ -660,17 +677,17 @@
      "t": "윤석열과 이재명",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 3,
+     "nc_here": 4,
      "issue_np": 3,
-     "issue_nc": 4,
+     "issue_nc": 5,
      "kw": [
-      "윤석열",
-      "이재명"
+      "이재명",
+      "윤석열"
      ],
      "top_post": {
       "t": "유시민, \"이재명 점점 윤석열 닮아가, 최민희 징계 민..",
       "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264877&page=1",
-      "nc": 3
+      "nc": 4
      }
     },
     {
@@ -681,10 +698,10 @@
      "issue_np": 3,
      "issue_nc": 4,
      "kw": [
-      "여대",
       "선로",
-      "전철",
-      "도쿄"
+      "여대",
+      "도쿄",
+      "전철"
      ],
      "top_post": {
       "t": "전철 선로로 여대생 밀어 살해…“중국인 모두 돌아가라” 日 발칵..",
@@ -697,7 +714,7 @@
   {
    "name": "보배드림",
    "np": 16,
-   "nc": 32,
+   "nc": 31,
    "topics": [
     {
      "t": "생활비 벌기 위한 70대 노부부의 사투.",
@@ -707,8 +724,8 @@
      "issue_np": 7,
      "issue_nc": 292,
      "kw": [
-      "생활비",
       "부부",
+      "생활비",
       "사투"
      ],
      "top_post": {
@@ -799,10 +816,10 @@
      "issue_np": 3,
      "issue_nc": 4,
      "kw": [
-      "여대",
       "선로",
-      "전철",
-      "도쿄"
+      "여대",
+      "도쿄",
+      "전철"
      ],
      "top_post": {
       "t": "도쿄 전철역서 중국인이 日여대생 선로로 밀어 ‘참변’",
@@ -811,39 +828,38 @@
      }
     },
     {
-     "t": "태권도 성인반 신청하는 이유",
-     "nsite": 5,
-     "np_here": 2,
-     "nc_here": 2,
-     "issue_np": 6,
-     "issue_nc": 154,
-     "kw": [
-      "태권도",
-      "성인",
-      "신청"
-     ],
-     "top_post": {
-      "t": "태권도 학원 성인반 미스테리",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051265&vdate=",
-      "nc": 1
-     }
-    },
-    {
      "t": "논란중인 일본 대기업 회식 공지",
-     "nsite": 5,
+     "nsite": 4,
      "np_here": 1,
      "nc_here": 2,
-     "issue_np": 5,
-     "issue_nc": 103,
+     "issue_np": 4,
+     "issue_nc": 96,
      "kw": [
       "논란",
       "일본",
-      "회식",
-      "인턴"
+      "회식"
      ],
      "top_post": {
       "t": "일본 인턴 회식 참여 논란",
       "u": "https://www.bobaedream.co.kr/view?code=best&No=1051516&vdate=",
+      "nc": 2
+     }
+    },
+    {
+     "t": "전소연 퇴사할게요 어떤 포인트에서 싫다는건지 말해줄수있어?",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 2,
+     "issue_np": 6,
+     "issue_nc": 37,
+     "kw": [
+      "전소연",
+      "퇴사",
+      "포인트"
+     ],
+     "top_post": {
+      "t": "전소연 “퇴사할게요” 어떤 포인트에서 싫다는 건지 말해 줄 ..",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051355&vdate=",
       "nc": 2
      }
     }
@@ -852,15 +868,15 @@
   {
    "name": "네이트판",
    "np": 3,
-   "nc": 11,
+   "nc": 12,
    "topics": [
     {
      "t": "20대 아들이 아빠차로 친구들과 여행 괜찮을까요?",
      "nsite": 4,
      "np_here": 1,
-     "nc_here": 5,
+     "nc_here": 6,
      "issue_np": 4,
-     "issue_nc": 22,
+     "issue_nc": 23,
      "kw": [
       "친구",
       "여행",
@@ -869,21 +885,21 @@
      "top_post": {
       "t": "여행 와서 삐져서 말 안 하는 친구는 다신 같이 안 감",
       "u": "https://pann.nate.com/talk/375746273",
-      "nc": 5
+      "nc": 6
      }
     },
     {
      "t": "네이버페이 128원 (신속히 받으세요)",
-     "nsite": 3,
+     "nsite": 4,
      "np_here": 1,
      "nc_here": 5,
-     "issue_np": 9,
+     "issue_np": 10,
      "issue_nc": 9,
      "kw": [
       "네이버",
       "페이",
-      "일일",
-      "클릭"
+      "클릭",
+      "일일"
      ],
      "top_post": {
       "t": "ㅈㄱㄴ..⭐ 이거 설문조사 앱인데 설문조사 하고나면 네이버페이 포인트나 현금으로 받을수있음 ...",
@@ -940,8 +956,8 @@
      "issue_np": 4,
      "issue_nc": 2,
      "kw": [
-      "여자",
       "한국",
+      "여자",
       "단어"
      ],
      "top_post": {
@@ -975,25 +991,6 @@
      }
     },
     {
-     "t": "논란중인 일본 대기업 회식 공지",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 103,
-     "kw": [
-      "논란",
-      "일본",
-      "회식",
-      "인턴"
-     ],
-     "top_post": {
-      "t": "일본 회식 참석 논란",
-      "u": "https://theqoo.net/hot/4423252438",
-      "nc": 0
-     }
-    },
-    {
      "t": "스타벅스 영업이익 근황 有",
      "nsite": 5,
      "np_here": 1,
@@ -1018,15 +1015,52 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 5,
-     "issue_nc": 120,
+     "issue_nc": 122,
      "kw": [
-      "난리",
       "남경주",
+      "난리",
       "사건"
      ],
      "top_post": {
       "t": "기괴하다고 난리난 남경주 사건 정리",
       "u": "https://theqoo.net/hot/4423384082",
+      "nc": 0
+     }
+    },
+    {
+     "t": "논란중인 일본 대기업 회식 공지",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 96,
+     "kw": [
+      "논란",
+      "일본",
+      "회식"
+     ],
+     "top_post": {
+      "t": "일본 회식 참석 논란",
+      "u": "https://theqoo.net/hot/4423252438",
+      "nc": 0
+     }
+    },
+    {
+     "t": "배달로 모은 5000만원 성형수술에 전부 투자한 일남",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 89,
+     "kw": [
+      "투자",
+      "수술",
+      "성형",
+      "배달"
+     ],
+     "top_post": {
+      "t": "배달로 5000만원 모아 성형수술에 투자한 일본 남성",
+      "u": "https://theqoo.net/hot/4423199166",
       "nc": 0
      }
     },
@@ -1038,8 +1072,8 @@
      "issue_np": 6,
      "issue_nc": 37,
      "kw": [
-      "퇴사",
       "전소연",
+      "퇴사",
       "포인트"
      ],
      "top_post": {
@@ -1056,8 +1090,8 @@
      "issue_np": 4,
      "issue_nc": 32,
      "kw": [
-      "유준상",
       "사과문",
+      "유준상",
       "유튜브"
      ],
      "top_post": {
@@ -1074,9 +1108,9 @@
      "issue_np": 7,
      "issue_nc": 15,
      "kw": [
+      "사망",
       "중학교",
       "흉기",
-      "사망",
       "피습"
      ],
      "top_post": {
@@ -1084,31 +1118,12 @@
       "u": "https://theqoo.net/hot/4422966973",
       "nc": 0
      }
-    },
-    {
-     "t": "[단독] 분당 초등학교서 北 김일성·김정일 생일-인민군 창건 가르쳤다",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 144,
-     "kw": [
-      "생일",
-      "단독",
-      "김일성",
-      "창건"
-     ],
-     "top_post": {
-      "t": "[단독] 분당 초등학교서 北 김일성·김정일 생일-인민군 창건 가르쳤다",
-      "u": "https://theqoo.net/hot/4423269410",
-      "nc": 0
-     }
     }
    ]
   },
   {
    "name": "루리웹",
-   "np": 33,
+   "np": 32,
    "nc": 0,
    "topics": [
     {
@@ -1119,50 +1134,13 @@
      "issue_np": 7,
      "issue_nc": 292,
      "kw": [
-      "생활비",
       "부부",
+      "생활비",
       "사투"
      ],
      "top_post": {
       "t": "생활비 벌으려는 70대 노부부의 사투",
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77578749?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "태권도 성인반 신청하는 이유",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 6,
-     "issue_nc": 154,
-     "kw": [
-      "태권도",
-      "성인",
-      "신청"
-     ],
-     "top_post": {
-      "t": "태권도 성인반을 문의한 사람",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77575532?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "논란중인 일본 대기업 회식 공지",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 103,
-     "kw": [
-      "논란",
-      "일본",
-      "회식",
-      "인턴"
-     ],
-     "top_post": {
-      "t": "일본서 부츠카리 논란터질때마다 재평가받는 빌런",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77576322?m=all&t=now",
       "nc": 0
      }
     },
@@ -1186,6 +1164,61 @@
      }
     },
     {
+     "t": "태권도 성인반 신청하는 이유",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 96,
+     "kw": [
+      "태권도",
+      "성인",
+      "신청"
+     ],
+     "top_post": {
+      "t": "태권도 성인반을 문의한 사람",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77575532?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "논란중인 일본 대기업 회식 공지",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 96,
+     "kw": [
+      "논란",
+      "일본",
+      "회식"
+     ],
+     "top_post": {
+      "t": "일본서 부츠카리 논란터질때마다 재평가받는 빌런",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77576322?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "배달로 모은 5000만원 성형수술에 전부 투자한 일남",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 89,
+     "kw": [
+      "투자",
+      "수술",
+      "성형",
+      "배달"
+     ],
+     "top_post": {
+      "t": "배달로 5000만원 모아 성형수술에 투자한 일본 남성..",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77579137?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
      "t": "전소연 퇴사할게요 어떤 포인트에서 싫다는건지 말해줄수있어?",
      "nsite": 4,
      "np_here": 3,
@@ -1193,8 +1226,8 @@
      "issue_np": 6,
      "issue_nc": 37,
      "kw": [
-      "퇴사",
       "전소연",
+      "퇴사",
       "포인트"
      ],
      "top_post": {
@@ -1211,8 +1244,8 @@
      "issue_np": 4,
      "issue_nc": 32,
      "kw": [
-      "유준상",
       "사과문",
+      "유준상",
       "유튜브"
      ],
      "top_post": {
@@ -1227,7 +1260,7 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 22,
+     "issue_nc": 23,
      "kw": [
       "친구",
       "여행",
@@ -1238,31 +1271,12 @@
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77575976?m=all&t=now",
       "nc": 0
      }
-    },
-    {
-     "t": "세종 중학교 흉기 피습 행정계장 끝내 사망",
-     "nsite": 4,
-     "np_here": 2,
-     "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 15,
-     "kw": [
-      "중학교",
-      "흉기",
-      "사망",
-      "피습"
-     ],
-     "top_post": {
-      "t": "세종 중학교 흉기 피습 행정계장 끝내 사망",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77575640?m=all&t=now",
-      "nc": 0
-     }
     }
    ]
   },
   {
    "name": "SLR클럽",
-   "np": 7,
+   "np": 8,
    "nc": 0,
    "topics": [
     {
@@ -1290,10 +1304,10 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 5,
-     "issue_nc": 120,
+     "issue_nc": 122,
      "kw": [
-      "난리",
       "남경주",
+      "난리",
       "사건"
      ],
      "top_post": {
@@ -1329,9 +1343,9 @@
      "issue_np": 7,
      "issue_nc": 15,
      "kw": [
+      "사망",
       "중학교",
       "흉기",
-      "사망",
       "피습"
      ],
      "top_post": {
@@ -1358,21 +1372,19 @@
      }
     },
     {
-     "t": "일본 여대생을 전철 선로로 밀어 죽인 중국남자라는데 ㄷㄷ 도쿄",
+     "t": "현대의 자율주행은 이걸로 해결 가능!!!!",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 4,
+     "issue_nc": 8,
      "kw": [
-      "여대",
-      "선로",
-      "전철",
-      "도쿄"
+      "주행",
+      "자율"
      ],
      "top_post": {
-      "t": "일본 여대생을 전철 선로로 밀어 죽인 중국남자라는데 ㄷㄷ 도쿄",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678633",
+      "t": "현대의 자율주행은 이걸로 해결 가능!!!!",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678644",
       "nc": 0
      }
     },
@@ -1382,14 +1394,58 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 4,
+     "issue_nc": 5,
      "kw": [
-      "윤석열",
-      "이재명"
+      "이재명",
+      "윤석열"
      ],
      "top_post": {
       "t": "윤석열과 이재명",
       "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678667",
+      "nc": 0
+     }
+    },
+    {
+     "t": "일본 여대생을 전철 선로로 밀어 죽인 중국남자라는데 ㄷㄷ 도쿄",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 4,
+     "kw": [
+      "선로",
+      "여대",
+      "도쿄",
+      "전철"
+     ],
+     "top_post": {
+      "t": "일본 여대생을 전철 선로로 밀어 죽인 중국남자라는데 ㄷㄷ 도쿄",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678633",
+      "nc": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "오늘의유머",
+   "np": 1,
+   "nc": 0,
+   "topics": [
+    {
+     "t": "초등학교 여교사의 남초딩 제압법",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 21,
+     "kw": [
+      "제압법",
+      "남초딩",
+      "여교사"
+     ],
+     "top_post": {
+      "t": "여교사의 남초딩 제압법",
+      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484186&s_no=484186&page=1",
       "nc": 0
      }
     }
