@@ -1,6 +1,6 @@
 {
- "at": "2026-12-03 06:30",
- "nitems": 510,
+ "at": "2026-12-03 07:30",
+ "nitems": 515,
  "cands": [
   {
    "kw": "결혼",
@@ -110,6 +110,41 @@
    ]
   },
   {
+   "kw": "탄원서",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "탄원서 32명 누구?…공연계 ‘제 식구 감싸기’ 국민 ‘역린’ 건드렸다",
+     "link": "https://sports.donga.com/ent/article/all/20261202/135131106/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289925.html"
+    },
+    {
+     "src": "세계일보",
+     "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
+     "link": "https://www.segye.com/newsView/20261201520534"
+    },
+    {
+     "src": "SBS",
+     "title": "유준상, '성폭행 혐의' 남경주 탄원서 공식 철회…\"친분에 치우쳐 경솔했다\" 자필 사과",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874760&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "사과",
    "nsrc": 6,
    "srcs": [
@@ -141,41 +176,6 @@
      "src": "세계일보",
      "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
      "link": "https://www.segye.com/newsView/20261201520534"
-    }
-   ]
-  },
-  {
-   "kw": "탄원서",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "탄원서 32명 누구?…공연계 ‘제 식구 감싸기’ 국민 ‘역린’ 건드렸다",
-     "link": "https://sports.donga.com/ent/article/all/20261202/135131106/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289925.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
-     "link": "https://www.segye.com/newsView/20261201520534"
-    },
-    {
-     "src": "SBS",
-     "title": "유준상, '성폭행 혐의' 남경주 탄원서 공식 철회…\"친분에 치우쳐 경솔했다\" 자필 사과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874760&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -215,7 +215,7 @@
    ]
   },
   {
-   "kw": "유준상",
+   "kw": "남경주",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -224,7 +224,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 11,
+   "n": 12,
    "headlines": [
     {
      "src": "한겨레",
@@ -249,7 +249,7 @@
    ]
   },
   {
-   "kw": "남경주",
+   "kw": "유준상",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -258,7 +258,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 11,
+   "n": 12,
    "headlines": [
     {
      "src": "한겨레",
@@ -521,6 +521,40 @@
    ]
   },
   {
+   "kw": "유튜브",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "유튜브 올해 인기 크리에이터 1위 '원이 채널'…상위 9곡 女가수",
+     "link": "https://www.yna.co.kr/view/AKR20261202054500017"
+    },
+    {
+     "src": "동아일보",
+     "title": "반도체·두쫀쿠와 어깨 나란히…코르티스, 올해 유튜브 ‘인기 주제’ 선정",
+     "link": "https://sports.donga.com/ent/article/all/20261202/135130595/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "아일릿, 월드컵급 파급력…유튜브 연말결산서 '존재감'",
+     "link": "https://www.hankyung.com/article/202612025592H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "프로포폴 자숙 4년 가인 유튜브 복귀 \"지금 행복하다\"",
+     "link": "https://www.newsis.com/view/NISX20261203_0003893400"
+    }
+   ]
+  },
+  {
    "kw": "케인",
    "nsrc": 5,
    "srcs": [
@@ -691,35 +725,35 @@
    ]
   },
   {
-   "kw": "빌보드",
+   "kw": "박정수",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "연합뉴스",
+    "조선일보",
     "한국경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "캐럴의 계절이 왔다…'라스트 크리스마스' 등 빌보드 '톱 10'",
-     "link": "https://www.yna.co.kr/view/AKR20261202063300005"
+     "src": "동아일보",
+     "title": "박정수, ‘정경호 父’ ♥정을영에 압구정 작업실 선물…유재석 “누나 멋있다”",
+     "link": "https://sports.donga.com/ent/article/all/20261202/135130075/1"
     },
     {
-     "src": "연합뉴스",
-     "title": "BTS, 美빌보드 '올해의 아티스트' 그룹 부문 정상…전체 18위",
-     "link": "https://www.yna.co.kr/view/AKR20261201008200075"
+     "src": "한국경제",
+     "title": "\"팬티만 빼고 벗어야\" 박정수 각오에…한지민 '당황'",
+     "link": "https://www.hankyung.com/article/2026112860817"
     },
     {
-     "src": "연합뉴스",
-     "title": "TXT '퍼펙트 스톰', 빌보드 200 3위…'GTA6' 게임 최초 1위(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261130042351005"
+     "src": "한국경제",
+     "title": "'그사친' 박정수 \"이서진·한지민 어찌나 싸우던지\"",
+     "link": "https://www.hankyung.com/article/202611262435H"
     },
     {
-     "src": "연합뉴스",
-     "title": "TXT '퍼펙트 스톰', 美 빌보드 앨범 차트 3위",
-     "link": "https://www.yna.co.kr/view/AKR20261130042300005"
+     "src": "뉴시스",
+     "title": "15년만에 은퇴 번복 박정수 \"비참했지만 엄마는 두려움 없어\"",
+     "link": "https://www.newsis.com/view/NISX20261203_0003893410"
     }
    ]
   },
@@ -732,7 +766,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 9,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -751,8 +785,8 @@
     },
     {
      "src": "조선일보",
-     "title": "박정수, ♥정을영과 혐관 로맨스 \"보톡스 때문에 눈물 연기 거절\"('유퀴즈')",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/02/GY4TMNLGGRRGIMJXGY2GIMRQME/"
+     "title": "박정수, 31년 떨어져 산 둘째딸에 눈물 \"美 의대 진학했지만 미안해\"('유퀴즈')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/03/MVSWEZRWMI3TMYTBMEZDINLGGM/"
     }
    ]
   },
@@ -790,6 +824,39 @@
    ]
   },
   {
+   "kw": "빌보드",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "캐럴의 계절이 왔다…'라스트 크리스마스' 등 빌보드 '톱 10'",
+     "link": "https://www.yna.co.kr/view/AKR20261202063300005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 美빌보드 '올해의 아티스트' 그룹 부문 정상…전체 18위",
+     "link": "https://www.yna.co.kr/view/AKR20261201008200075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "TXT '퍼펙트 스톰', 빌보드 200 3위…'GTA6' 게임 최초 1위(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261130042351005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "TXT '퍼펙트 스톰', 美 빌보드 앨범 차트 3위",
+     "link": "https://www.yna.co.kr/view/AKR20261130042300005"
+    }
+   ]
+  },
+  {
    "kw": "아내",
    "nsrc": 4,
    "srcs": [
@@ -819,39 +886,6 @@
      "src": "SBS",
      "title": "'틈만나면' 김우빈, 아내 신민아 '유퀴즈' 본방 사수…\"내가 자료화면으로 더 많이 나와\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870494&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "박정수",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "박정수, ‘정경호 父’ ♥정을영에 압구정 작업실 선물…유재석 “누나 멋있다”",
-     "link": "https://sports.donga.com/ent/article/all/20261202/135130075/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"팬티만 빼고 벗어야\" 박정수 각오에…한지민 '당황'",
-     "link": "https://www.hankyung.com/article/2026112860817"
-    },
-    {
-     "src": "한국경제",
-     "title": "'그사친' 박정수 \"이서진·한지민 어찌나 싸우던지\"",
-     "link": "https://www.hankyung.com/article/202611262435H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "박정수, '정경호 父' 정을영에 '230억대 건물 선물' 입 열었다",
-     "link": "https://www.newsis.com/view/NISX20261203_0003893370"
     }
    ]
   },
@@ -1021,6 +1055,39 @@
    ]
   },
   {
+   "kw": "눈물",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘윤정수♥’ 43세 원진서, 시험관 시술에 지쳐 눈물…“지금도 늦었는데”",
+     "link": "https://sports.donga.com/ent/article/all/20261202/135128701/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
+     "link": "https://www.hankyung.com/article/2026112860637"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'이혼' 클라라, 상하이 초호화 집서 눈물 \"항상 외롭다\"",
+     "link": "https://www.newsis.com/view/NISX20261202_0003891595"
+    },
+    {
+     "src": "조선일보",
+     "title": "박정수, 31년 떨어져 산 둘째딸에 눈물 \"美 의대 진학했지만 미안해\"('유퀴즈')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/03/MVSWEZRWMI3TMYTBMEZDINLGGM/"
+    }
+   ]
+  },
+  {
    "kw": "송승환",
    "nsrc": 4,
    "srcs": [
@@ -1120,7 +1187,7 @@
    ]
   },
   {
-   "kw": "뉴욕비평",
+   "kw": "가협회",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1153,7 +1220,7 @@
    ]
   },
   {
-   "kw": "가협회",
+   "kw": "뉴욕비평",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1281,72 +1348,6 @@
      "src": "뉴시스",
      "title": "설현, 옆구리·등 훤히 드러낸 파격 드레스…아찔한 뒤태",
      "link": "https://www.newsis.com/view/NISX20261201_0003891168"
-    }
-   ]
-  },
-  {
-   "kw": "눈물",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘윤정수♥’ 43세 원진서, 시험관 시술에 지쳐 눈물…“지금도 늦었는데”",
-     "link": "https://sports.donga.com/ent/article/all/20261202/135128701/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
-     "link": "https://www.hankyung.com/article/2026112860637"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'이혼' 클라라, 상하이 초호화 집서 눈물 \"항상 외롭다\"",
-     "link": "https://www.newsis.com/view/NISX20261202_0003891595"
-    },
-    {
-     "src": "조선일보",
-     "title": "박정수, ♥정을영과 혐관 로맨스 \"보톡스 때문에 눈물 연기 거절\"('유퀴즈')",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/02/GY4TMNLGGRRGIMJXGY2GIMRQME/"
-    }
-   ]
-  },
-  {
-   "kw": "선처",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289925.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
-     "link": "https://www.segye.com/newsView/20261201520534"
-    },
-    {
-     "src": "SBS",
-     "title": "유준상, 남경주 선처 탄원서 논란에 결국 사과…\"신중하지 못한 판단\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871477&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "송승환, 유준상 이어 '제자 성폭행' 남경주 선처 탄원 철회…\"피해자께 재차 사과\"",
-     "link": "https://www.newsis.com/view/NISX20261203_0003893369"
     }
    ]
   }
