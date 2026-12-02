@@ -93,11 +93,12 @@ THEMES += [   # 2026-10-23 사용자 「런처·주제별 메인 분리」: 생�
     ('plaza', '광장', '🗣️', '#0891b2', '/plaza/', [('/plaza/', '광장'), ('/qa/', '고민 해결'), ('/ssul/', '썰')], ['/plaza/', '/qa/', '/ssul/']),
     ('watch', '웹툰·애니', '🎯', '#9333ea', '/watch/', [('/watch/', '오늘의 추천'), ('/watch/#webtoon', '웹툰'), ('/watch/#anime', '애니')], ['/watch/']),
     ('wiki', '루리 위키', '📚', '#0f766e', '/wiki/', [('/wiki/', '위키 홈'), ('/money/guide/', '생활 돈 가이드'), ('/guide/', '응모 가이드'), ('/ailog/', '개발 지식')], ['/wiki/'])]
+THEMES.append(('study', '공부 계획', '🏃', '#b45309', '/study/', [('/study/', '자기개발 허브'), ('/exam/', '시험 일정'), ('/exam/cards/', '암기 카드집')], ['/study/']))   # 2026-12-02 자기개발 허브
 THEMES = [t for t in THEMES if t[0] != 'life']
 THEMES.append(('park', '자기개발', '🎓', '#4338ca', '/park/', [('/park/', '수업 홈'), ('/park/#start', '하네스 시작'), ('/park/archive/', '운영 기록'), ('/dev/', '개발 지식')], ['/park/']))
 THEMES.append(('diet', '다이어트', '🥗', '#16a34a', '/diet/', [('/diet/', '다이어트 허브'), ('/diet/meal/', '레시피 식단표'), ('/diet/workout/', '운동 사이클'), ('/diet/workout/#log', '기록'), ('/money/guide/meal-calorie-per-meal/', '식사 칼로리 가이드')], ['/diet/']))
 THEMES.append(('exam', '시험 정보', '📝', '#1d4ed8', '/exam/', [('/exam/', '시험 일정'), ('/exam/bank/', '문제은행'), ('/exam/articles/', '시험 글'), ('/contest/', '공모전'), ('/diet/', '식단')], ['/exam/', '/me/']))   # 2026-11-25 사용자 「메인은 수험」「교육 집중 개편」
-THEMES = [next(t for t in THEMES if t[0] == k) for k in ('exam', 'today', 'recipe', 'watch', 'apply', 'contest', 'event', 'issue', 'money', 'game', 'plaza', 'diet', 'ai', 'wiki', 'park')]
+THEMES = [next(t for t in THEMES if t[0] == k) for k in ('exam', 'study', 'today', 'recipe', 'watch', 'apply', 'contest', 'event', 'issue', 'money', 'game', 'plaza', 'diet', 'ai', 'wiki', 'park')]
 
 
 # 2026-11-05 모바일 점검: 생활 가이드·계산기·고민 해결 글에 「애널리스트 종합·전문가 코멘트」 하위 메뉴가 떠서, 이 주소들은 가이드용 하위 메뉴를 쓴다
@@ -2893,7 +2894,7 @@ def build():
 <div class="hx-links"><a class="hx-primary" href="/watch/">🎯 장르 골라 오늘의 추천 받기</a><a href="/watch/#webtoon">📖 웹툰 추천</a><a href="/watch/#anime">🎬 애니 추천</a></div></section>
 
 <section class="hx-sec hx-t-learn" id="learn"><div class="hx-hd"><div><p>🎓 배우기 · 놀이</p><h2>AI·개발 지식과 무료 게임</h2></div><a href="/ailog/">개발 지식 →</a></div>
-<div class="hx-feat">{AICLASS}<a class="hx-f" href="/ailog/" style="--fc:#2563eb;--fbg:#e8f0ff"><i>💻</i><b>개발 지식</b><span>이 사이트를 AI로 만든 과정과 기록</span></a>
+<div class="hx-feat"><a class="hx-f" href="/study/" style="--fc:#b45309;--fbg:#fff4dc"><i>🏃</i><b>자기개발</b><span>시험 목표 정하고 D-day 계획·공부법 보기</span></a>{AICLASS}<a class="hx-f" href="/ailog/" style="--fc:#2563eb;--fbg:#e8f0ff"><i>💻</i><b>개발 지식</b><span>이 사이트를 AI로 만든 과정과 기록</span></a>
 <a class="hx-f" href="/dev/faq/" style="--fc:#7c3aed;--fbg:#f4efff"><i>❓</i><b>개발 FAQ</b><span>만들면서 막혔던 것 · 비용 · 구조</span></a>
 <a class="hx-f" href="/watch/" style="--fc:#9333ea;--fbg:#f5ecff"><i>🎯</i><b>웹툰·애니 추천</b><span>장르만 고르면 오늘의 추천</span></a>
 <a class="hx-f" href="/game/" style="--fc:#db2777;--fbg:#ffe9f2"><i>🎮</i><b>이번 주 무료 게임</b><span>스팀·에픽 무료 배포 모음</span></a></div></section>
