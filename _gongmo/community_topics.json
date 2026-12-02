@@ -1,14 +1,168 @@
 {
  "date": "2026-12-02",
- "updated": "2026-12-02 12:51",
+ "updated": "2026-12-02 13:51",
  "sites": 13,
- "npost": 2933,
+ "npost": 2927,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
+   "name": "MLB파크",
+   "np": 12,
+   "nc": 487,
+   "topics": [
+    {
+     "t": "논란중인 일본 대기업 회식 공지",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 94,
+     "issue_np": 3,
+     "issue_nc": 96,
+     "kw": [
+      "일본",
+      "논란",
+      "회식"
+     ],
+     "top_post": {
+      "t": "논란중인 일본 대기업 회식 공지",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120386187&m=view",
+      "nc": 94
+     }
+    },
+    {
+     "t": "故워렌 버핏의 마지막 인사",
+     "nsite": 9,
+     "np_here": 2,
+     "nc_here": 85,
+     "issue_np": 14,
+     "issue_nc": 150,
+     "kw": [
+      "워렌",
+      "버핏",
+      "별세",
+      "사망"
+     ],
+     "top_post": {
+      "t": "故워렌 버핏의 마지막 인사",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612020120397059&m=view",
+      "nc": 59
+     }
+    },
+    {
+     "t": "인하대 인정못하는 이서진.",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 64,
+     "issue_np": 3,
+     "issue_nc": 98,
+     "kw": [
+      "인하대",
+      "이서진",
+      "인정"
+     ],
+     "top_post": {
+      "t": "인하대 인정못하는 이서진.",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612020120395877&m=view",
+      "nc": 64
+     }
+    },
+    {
+     "t": "[1보] '오마하의 현인' 워런 버핏 96세로 사망",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 54,
+     "issue_np": 4,
+     "issue_nc": 63,
+     "kw": [
+      "현인",
+      "버핏",
+      "오마하",
+      "워런"
+     ],
+     "top_post": {
+      "t": "[1보] '오마하의 현인' 워런 버핏 96세로 사망",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612020120395475&m=view",
+      "nc": 54
+     }
+    },
+    {
+     "t": "네이버 멤버십 1년 무료 ㄷㄷ",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 52,
+     "issue_np": 6,
+     "issue_nc": 52,
+     "kw": [
+      "무료",
+      "네이버",
+      "멤버십",
+      "구독료"
+     ],
+     "top_post": {
+      "t": "네이버 멤버십 1년 무료 ㄷㄷ",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120387579&m=view",
+      "nc": 52
+     }
+    },
+    {
+     "t": "속보속보 대전 칼대남 칼부림 피해여성 사망...",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 39,
+     "issue_np": 4,
+     "issue_nc": 39,
+     "kw": [
+      "여성",
+      "대전",
+      "속보",
+      "사망"
+     ],
+     "top_post": {
+      "t": "대전 칼부림 30대 여성 피습",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120390225&m=view",
+      "nc": 39
+     }
+    },
+    {
+     "t": "여자들은 돈 잘 만쓰는데 남자들은 돈 안 씀ㅋㅋ",
+     "nsite": 7,
+     "np_here": 1,
+     "nc_here": 34,
+     "issue_np": 10,
+     "issue_nc": 78,
+     "kw": [
+      "여자",
+      "남자"
+     ],
+     "top_post": {
+      "t": "남자 소울푸드 vs 여자 소울푸드",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120388209&m=view",
+      "nc": 34
+     }
+    },
+    {
+     "t": "[넷플릭스] 나홍진 감독 \"호프\" 12월9일 공개",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 34,
+     "issue_np": 3,
+     "issue_nc": 34,
+     "kw": [
+      "호프",
+      "공개",
+      "넷플릭스"
+     ],
+     "top_post": {
+      "t": "[넷플릭스] 나홍진 감독 \"호프\" 12월9일 공개",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612020120395070&m=view",
+      "nc": 34
+     }
+    }
+   ]
+  },
+  {
    "name": "인스티즈",
-   "np": 6,
-   "nc": 432,
+   "np": 7,
+   "nc": 487,
    "topics": [
     {
      "t": "기괴하다고 난리 난 남경주 사건 정리",
@@ -36,10 +190,10 @@
      "issue_np": 3,
      "issue_nc": 146,
      "kw": [
-      "김일성",
-      "초등학교",
       "생일",
-      "단독"
+      "분당",
+      "초등학교",
+      "김일성"
      ],
      "top_post": {
       "t": "[단독] 분당 초등학교서 北 김일성·김정일 생일-인민군 창건 가르쳤다",
@@ -55,10 +209,10 @@
      "issue_np": 4,
      "issue_nc": 106,
      "kw": [
-      "수술",
-      "투자",
+      "배달",
       "성형",
-      "배달"
+      "수술",
+      "투자"
      ],
      "top_post": {
       "t": "배달로 모은 5000만원 성형수술에 전부 투자한 일남",
@@ -88,9 +242,9 @@
      "t": "전소연 퇴사할게요 어떤 포인트에서 싫다는건지 말해줄수있어?",
      "nsite": 5,
      "np_here": 1,
-     "nc_here": 13,
+     "nc_here": 34,
      "issue_np": 6,
-     "issue_nc": 50,
+     "issue_nc": 71,
      "kw": [
       "퇴사",
       "전소연",
@@ -99,15 +253,190 @@
      "top_post": {
       "t": "전소연 퇴사할게요라는 노래가 싫다는 사람들",
       "u": "https://www.instiz.net/pt/7931732?green=1",
+      "nc": 34
+     }
+    },
+    {
+     "t": "인하대 인정못하는 이서진.",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 34,
+     "issue_np": 3,
+     "issue_nc": 98,
+     "kw": [
+      "인하대",
+      "이서진",
+      "인정"
+     ],
+     "top_post": {
+      "t": "인하대 인정못하는 이서진.",
+      "u": "https://www.instiz.net/pt/7931544?green=1",
+      "nc": 34
+     }
+    }
+   ]
+  },
+  {
+   "name": "클리앙",
+   "np": 17,
+   "nc": 422,
+   "topics": [
+    {
+     "t": "유시민작가 새날 방송 보고 이재명이 또 sns 쓰겠네요",
+     "nsite": 4,
+     "np_here": 5,
+     "nc_here": 194,
+     "issue_np": 14,
+     "issue_nc": 247,
+     "kw": [
+      "유시민",
+      "방송",
+      "작가",
+      "이재명"
+     ],
+     "top_post": {
+      "t": "이재명 vs 유시민",
+      "u": "https://www.clien.net/service/board/park/19301294?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 63
+     }
+    },
+    {
+     "t": "'망해간다' 유시민 쓴소리에 국힘 '민주당 귀담아 듣길'",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 60,
+     "issue_np": 4,
+     "issue_nc": 63,
+     "kw": [
+      "유시민",
+      "민주당",
+      "국힘",
+      "쓴소리"
+     ],
+     "top_post": {
+      "t": "'망해간다' 유시민 쓴소리에 국힘 '민주당 귀담아 듣길'",
+      "u": "https://www.clien.net/service/board/park/19301302?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 54
+     }
+    },
+    {
+     "t": "오늘 유시민 작가 경제 분석 결과 보고 느낀점",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 55,
+     "issue_np": 6,
+     "issue_nc": 73,
+     "kw": [
+      "작가",
+      "유시민",
+      "경제"
+     ],
+     "top_post": {
+      "t": "눈물나네요. 유시민 작가님. 실드.",
+      "u": "https://www.clien.net/service/board/park/19301116?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 37
+     }
+    },
+    {
+     "t": "생활비 벌으려는 70대 노부부의 사투",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 42,
+     "issue_np": 4,
+     "issue_nc": 45,
+     "kw": [
+      "생활비",
+      "부부",
+      "사투"
+     ],
+     "top_post": {
+      "t": "생활비 벌으려는 70대 노부부의 사투",
+      "u": "https://www.clien.net/service/board/park/19300758?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 42
+     }
+    },
+    {
+     "t": "유시민 작가 동물농장 비유... 완벽하네요",
+     "nsite": 3,
+     "np_here": 3,
+     "nc_here": 38,
+     "issue_np": 5,
+     "issue_nc": 48,
+     "kw": [
+      "동물",
+      "농장",
+      "작가",
+      "유시민"
+     ],
+     "top_post": {
+      "t": "유시민 작가와 동물 농장",
+      "u": "https://www.clien.net/service/board/park/19301093?od=T33&po=0&category=0&groupCd=clien_all",
       "nc": 13
+     }
+    },
+    {
+     "t": "故워렌 버핏의 마지막 인사",
+     "nsite": 9,
+     "np_here": 2,
+     "nc_here": 17,
+     "issue_np": 14,
+     "issue_nc": 150,
+     "kw": [
+      "워렌",
+      "버핏",
+      "별세",
+      "사망"
+     ],
+     "top_post": {
+      "t": "[속보] 워렌 버핏, 96세로 별세",
+      "u": "https://www.clien.net/service/board/park/19301207?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 16
+     }
+    },
+    {
+     "t": "[1보] '오마하의 현인' 워런 버핏 96세로 사망",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 9,
+     "issue_np": 4,
+     "issue_nc": 63,
+     "kw": [
+      "현인",
+      "버핏",
+      "오마하",
+      "워런"
+     ],
+     "top_post": {
+      "t": "현인 워렌 버핏 96세의 나이로 사망",
+      "u": "https://www.clien.net/service/board/park/19301205?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 9
+     }
+    },
+    {
+     "t": "배우 마이클 케인 별세",
+     "nsite": 7,
+     "np_here": 1,
+     "nc_here": 7,
+     "issue_np": 15,
+     "issue_nc": 59,
+     "kw": [
+      "마이클",
+      "케인",
+      "배우",
+      "별세"
+     ],
+     "top_post": {
+      "t": "배우 마이클 케인 돌아가셨네요.",
+      "u": "https://www.clien.net/service/board/park/19301179?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 7
      }
     }
    ]
   },
   {
    "name": "개드립",
-   "np": 17,
-   "nc": 385,
+   "np": 15,
+   "nc": 348,
    "topics": [
     {
      "t": "퇴사자 가택감금 시도한 회사가 있다",
@@ -117,15 +446,34 @@
      "issue_np": 3,
      "issue_nc": 48,
      "kw": [
+      "시도",
       "회사",
       "감금",
-      "시도",
       "가택"
      ],
      "top_post": {
       "t": "퇴사자 가택감금 시도한 회사가 있다",
       "u": "https://www.dogdrip.net/dogdrip/737556045?sort_index=popular&page=1",
       "nc": 46
+     }
+    },
+    {
+     "t": "배우 마이클 케인 별세",
+     "nsite": 7,
+     "np_here": 2,
+     "nc_here": 40,
+     "issue_np": 15,
+     "issue_nc": 59,
+     "kw": [
+      "마이클",
+      "케인",
+      "배우",
+      "별세"
+     ],
+     "top_post": {
+      "t": "배우 마이클 케인 별세",
+      "u": "https://www.dogdrip.net/dogdrip/737602966?sort_index=popular&page=1",
+      "nc": 21
      }
     },
     {
@@ -146,25 +494,6 @@
      }
     },
     {
-     "t": "배우 마이클 케인 별세",
-     "nsite": 7,
-     "np_here": 2,
-     "nc_here": 39,
-     "issue_np": 15,
-     "issue_nc": 58,
-     "kw": [
-      "마이클",
-      "케인",
-      "배우",
-      "별세"
-     ],
-     "top_post": {
-      "t": "배우 마이클 케인 별세",
-      "u": "https://www.dogdrip.net/dogdrip/737602966?sort_index=popular&page=1",
-      "nc": 21
-     }
-    },
-    {
      "t": "여자들은 돈 잘 만쓰는데 남자들은 돈 안 씀ㅋㅋ",
      "nsite": 7,
      "np_here": 1,
@@ -172,8 +501,8 @@
      "issue_np": 10,
      "issue_nc": 78,
      "kw": [
-      "남자",
-      "여자"
+      "여자",
+      "남자"
      ],
      "top_post": {
       "t": "남자를 초반에 잡아야 한다는 씹재능 여자 유튜버",
@@ -189,9 +518,9 @@
      "issue_np": 3,
      "issue_nc": 36,
      "kw": [
-      "대한민국",
       "여권",
-      "파워"
+      "파워",
+      "대한민국"
      ],
      "top_post": {
       "t": "대한민국 여권파워가 쎄진이유 jpg",
@@ -200,17 +529,17 @@
      }
     },
     {
-     "t": "워렌버핏 사망",
-     "nsite": 8,
+     "t": "故워렌 버핏의 마지막 인사",
+     "nsite": 9,
      "np_here": 1,
      "nc_here": 35,
-     "issue_np": 11,
-     "issue_nc": 110,
+     "issue_np": 14,
+     "issue_nc": 150,
      "kw": [
-      "버핏",
       "워렌",
-      "사망",
-      "별세"
+      "버핏",
+      "별세",
+      "사망"
      ],
      "top_post": {
       "t": "워렌버핏 사망",
@@ -224,7 +553,7 @@
      "np_here": 1,
      "nc_here": 35,
      "issue_np": 6,
-     "issue_nc": 50,
+     "issue_nc": 71,
      "kw": [
       "퇴사",
       "전소연",
@@ -237,295 +566,22 @@
      }
     },
     {
-     "t": "마케팅 기회 날려버린 몬스터음료",
+     "t": "버닝썬 취재한 넷플릭스 다큐 감독 소름돋는 인터뷰",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 26,
+     "nc_here": 23,
      "issue_np": 3,
-     "issue_nc": 28,
+     "issue_nc": 26,
      "kw": [
-      "마케팅",
-      "기회",
-      "저작",
-      "신고"
+      "소름",
+      "인터뷰",
+      "버닝",
+      "취재"
      ],
      "top_post": {
-      "t": "마케팅 기회 날려버린 몬스터음료",
-      "u": "https://www.dogdrip.net/dogdrip/737481626?sort_index=popular&page=1",
-      "nc": 26
-     }
-    }
-   ]
-  },
-  {
-   "name": "MLB파크",
-   "np": 10,
-   "nc": 372,
-   "topics": [
-    {
-     "t": "논란중인 일본 대기업 회식 공지",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 94,
-     "issue_np": 3,
-     "issue_nc": 96,
-     "kw": [
-      "논란",
-      "회식",
-      "일본"
-     ],
-     "top_post": {
-      "t": "논란중인 일본 대기업 회식 공지",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120386187&m=view",
-      "nc": 94
-     }
-    },
-    {
-     "t": "네이버 멤버십 1년 무료 ㄷㄷ",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 52,
-     "issue_np": 6,
-     "issue_nc": 52,
-     "kw": [
-      "무료",
-      "네이버",
-      "멤버십",
-      "구독료"
-     ],
-     "top_post": {
-      "t": "네이버 멤버십 1년 무료 ㄷㄷ",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120387579&m=view",
-      "nc": 52
-     }
-    },
-    {
-     "t": "[1보] '오마하의 현인' 워런 버핏 96세로 사망",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 51,
-     "issue_np": 3,
-     "issue_nc": 51,
-     "kw": [
-      "버핏",
-      "오마하",
-      "현인",
-      "워런"
-     ],
-     "top_post": {
-      "t": "[1보] '오마하의 현인' 워런 버핏 96세로 사망",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612020120395475&m=view",
-      "nc": 51
-     }
-    },
-    {
-     "t": "속보속보 대전 칼대남 칼부림 피해여성 사망...",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 39,
-     "issue_np": 4,
-     "issue_nc": 39,
-     "kw": [
-      "대전",
-      "여성",
-      "속보",
-      "칼부림"
-     ],
-     "top_post": {
-      "t": "대전 칼부림 30대 여성 피습",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120390225&m=view",
-      "nc": 39
-     }
-    },
-    {
-     "t": "워렌버핏 사망",
-     "nsite": 8,
-     "np_here": 1,
-     "nc_here": 37,
-     "issue_np": 11,
-     "issue_nc": 110,
-     "kw": [
-      "버핏",
-      "워렌",
-      "사망",
-      "별세"
-     ],
-     "top_post": {
-      "t": "故워렌 버핏의 마지막 인사",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612020120397059&m=view",
-      "nc": 37
-     }
-    },
-    {
-     "t": "여자들은 돈 잘 만쓰는데 남자들은 돈 안 씀ㅋㅋ",
-     "nsite": 7,
-     "np_here": 1,
-     "nc_here": 34,
-     "issue_np": 10,
-     "issue_nc": 78,
-     "kw": [
-      "남자",
-      "여자"
-     ],
-     "top_post": {
-      "t": "남자 소울푸드 vs 여자 소울푸드",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120388209&m=view",
-      "nc": 34
-     }
-    },
-    {
-     "t": "[넷플릭스] 나홍진 감독 \"호프\" 12월9일 공개",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 34,
-     "issue_np": 3,
-     "issue_nc": 34,
-     "kw": [
-      "호프",
-      "공개",
-      "넷플릭스"
-     ],
-     "top_post": {
-      "t": "[넷플릭스] 나홍진 감독 \"호프\" 12월9일 공개",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612020120395070&m=view",
-      "nc": 34
-     }
-    },
-    {
-     "t": "46만 인스타 대신 4천따리 유튜브에 사과문 올린 유준상 대배우님",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 18,
-     "issue_np": 3,
-     "issue_nc": 32,
-     "kw": [
-      "유준상",
-      "사과문",
-      "유튜브"
-     ],
-     "top_post": {
-      "t": "유준상 사과문 이건좀 짜치긴하네요",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612010120388023&m=view",
-      "nc": 18
-     }
-    }
-   ]
-  },
-  {
-   "name": "클리앙",
-   "np": 14,
-   "nc": 356,
-   "topics": [
-    {
-     "t": "유시민작가 새날 방송 보고 이재명이 또 sns 쓰겠네요",
-     "nsite": 4,
-     "np_here": 5,
-     "nc_here": 190,
-     "issue_np": 14,
-     "issue_nc": 243,
-     "kw": [
-      "유시민",
-      "방송",
-      "작가",
-      "이재명"
-     ],
-     "top_post": {
-      "t": "이재명 vs 유시민",
-      "u": "https://www.clien.net/service/board/park/19301294?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 59
-     }
-    },
-    {
-     "t": "오늘 유시민 작가 경제 분석 결과 보고 느낀점",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 55,
-     "issue_np": 6,
-     "issue_nc": 73,
-     "kw": [
-      "유시민",
-      "작가",
-      "경제"
-     ],
-     "top_post": {
-      "t": "눈물나네요. 유시민 작가님. 실드.",
-      "u": "https://www.clien.net/service/board/park/19301116?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 37
-     }
-    },
-    {
-     "t": "생활비 벌으려는 70대 노부부의 사투",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 42,
-     "issue_np": 4,
-     "issue_nc": 45,
-     "kw": [
-      "부부",
-      "생활비",
-      "사투"
-     ],
-     "top_post": {
-      "t": "생활비 벌으려는 70대 노부부의 사투",
-      "u": "https://www.clien.net/service/board/park/19300758?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 42
-     }
-    },
-    {
-     "t": "유시민 작가 동물농장 비유... 완벽하네요",
-     "nsite": 3,
-     "np_here": 3,
-     "nc_here": 37,
-     "issue_np": 5,
-     "issue_nc": 47,
-     "kw": [
-      "동물",
-      "농장",
-      "유시민",
-      "작가"
-     ],
-     "top_post": {
-      "t": "유시민 작가와 동물 농장",
-      "u": "https://www.clien.net/service/board/park/19301093?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 13
-     }
-    },
-    {
-     "t": "워렌버핏 사망",
-     "nsite": 8,
-     "np_here": 2,
-     "nc_here": 25,
-     "issue_np": 11,
-     "issue_nc": 110,
-     "kw": [
-      "버핏",
-      "워렌",
-      "사망",
-      "별세"
-     ],
-     "top_post": {
-      "t": "[속보] 워렌 버핏, 96세로 별세",
-      "u": "https://www.clien.net/service/board/park/19301207?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 16
-     }
-    },
-    {
-     "t": "배우 마이클 케인 별세",
-     "nsite": 7,
-     "np_here": 1,
-     "nc_here": 7,
-     "issue_np": 15,
-     "issue_nc": 58,
-     "kw": [
-      "마이클",
-      "케인",
-      "배우",
-      "별세"
-     ],
-     "top_post": {
-      "t": "배우 마이클 케인 돌아가셨네요.",
-      "u": "https://www.clien.net/service/board/park/19301179?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 7
+      "t": "버닝썬 취재한 넷플릭스 다큐 감독 소름돋는 인터뷰",
+      "u": "https://www.dogdrip.net/dogdrip/737609619?sort_index=popular&page=1",
+      "nc": 23
      }
     }
    ]
@@ -543,8 +599,8 @@
      "issue_np": 6,
      "issue_nc": 73,
      "kw": [
-      "유시민",
       "작가",
+      "유시민",
       "경제"
      ],
      "top_post": {
@@ -559,7 +615,7 @@
      "np_here": 1,
      "nc_here": 17,
      "issue_np": 14,
-     "issue_nc": 243,
+     "issue_nc": 247,
      "kw": [
       "유시민",
       "방송",
@@ -580,8 +636,8 @@
      "issue_np": 3,
      "issue_nc": 22,
      "kw": [
-      "여행",
-      "친구"
+      "친구",
+      "여행"
      ],
      "top_post": {
       "t": "20대 아들이 아빠차로 친구들과 여행 괜찮을까요?",
@@ -590,17 +646,17 @@
      }
     },
     {
-     "t": "워렌버핏 사망",
-     "nsite": 8,
+     "t": "故워렌 버핏의 마지막 인사",
+     "nsite": 9,
      "np_here": 1,
      "nc_here": 13,
-     "issue_np": 11,
-     "issue_nc": 110,
+     "issue_np": 14,
+     "issue_nc": 150,
      "kw": [
-      "버핏",
       "워렌",
-      "사망",
-      "별세"
+      "버핏",
+      "별세",
+      "사망"
      ],
      "top_post": {
       "t": "워렌 버핏 사망…RIP",
@@ -632,12 +688,12 @@
      "np_here": 1,
      "nc_here": 7,
      "issue_np": 5,
-     "issue_nc": 47,
+     "issue_nc": 48,
      "kw": [
       "동물",
       "농장",
-      "유시민",
-      "작가"
+      "작가",
+      "유시민"
      ],
      "top_post": {
       "t": "유작가님때문에 동물농장 다시 읽는데 소름 돋네요.",
@@ -646,20 +702,19 @@
      }
     },
     {
-     "t": "결혼 1년차고 스물일곱임어제 밥 먹다가 노산 되면 애가 고생한다고 내년엔 꼭 가지래남편은 옆...",
+     "t": "윤석열과 이재명",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 6,
-     "issue_np": 4,
-     "issue_nc": 45,
+     "issue_np": 3,
+     "issue_nc": 7,
      "kw": [
-      "남편",
-      "결혼",
-      "친구"
+      "윤석열",
+      "이재명"
      ],
      "top_post": {
-      "t": "와 이번주 결혼지옥 남편",
-      "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264967&page=1",
+      "t": "유시민, \"이재명 점점 윤석열 닮아가, 최민희 징계 민..",
+      "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264877&page=1",
       "nc": 6
      }
     },
@@ -671,91 +726,13 @@
      "issue_np": 10,
      "issue_nc": 78,
      "kw": [
-      "남자",
-      "여자"
+      "여자",
+      "남자"
      ],
      "top_post": {
       "t": "남자가 조심해야할 세가지 ㅡ도박여자술",
       "u": "https://www.82cook.com/entiz/read.php?bn=15&num=4264704&page=1",
       "nc": 5
-     }
-    }
-   ]
-  },
-  {
-   "name": "네이트판",
-   "np": 5,
-   "nc": 50,
-   "topics": [
-    {
-     "t": "결혼 1년차고 스물일곱임어제 밥 먹다가 노산 되면 애가 고생한다고 내년엔 꼭 가지래남편은 옆...",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 39,
-     "issue_np": 4,
-     "issue_nc": 45,
-     "kw": [
-      "남편",
-      "결혼",
-      "친구"
-     ],
-     "top_post": {
-      "t": "결혼 1년차고 스물일곱임어제 밥 먹다가 노산 되면 애가 고생한다고 내년엔 꼭 가지래남편은 옆...",
-      "u": "https://pann.nate.com/talk/375744540",
-      "nc": 23
-     }
-    },
-    {
-     "t": "네이버페이 30원 (신속히 받으세요)",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 5,
-     "issue_np": 10,
-     "issue_nc": 7,
-     "kw": [
-      "페이",
-      "네이버",
-      "랜덤",
-      "일일"
-     ],
-     "top_post": {
-      "t": "ㅈㄱㄴ..⭐ 이거 설문조사 앱인데 설문조사 하고나면 네이버페이 포인트나 현금으로 받을수있음 ...",
-      "u": "https://pann.nate.com/talk/375746535",
-      "nc": 5
-     }
-    },
-    {
-     "t": "여행 와서 삐져서 말 안 하는 친구는 다신 같이 안 감",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 5,
-     "issue_np": 3,
-     "issue_nc": 22,
-     "kw": [
-      "여행",
-      "친구"
-     ],
-     "top_post": {
-      "t": "여행 와서 삐져서 말 안 하는 친구는 다신 같이 안 감",
-      "u": "https://pann.nate.com/talk/375746273",
-      "nc": 5
-     }
-    },
-    {
-     "t": "여자들은 돈 잘 만쓰는데 남자들은 돈 안 씀ㅋㅋ",
-     "nsite": 7,
-     "np_here": 1,
-     "nc_here": 1,
-     "issue_np": 10,
-     "issue_nc": 78,
-     "kw": [
-      "남자",
-      "여자"
-     ],
-     "top_post": {
-      "t": "저여자 여러명 만나고 관리하다 결국 다떠나고 남은 찌질한 여자 만나며 후회하는 남자들도 많다...",
-      "u": "https://pann.nate.com/talk/375746056",
-      "nc": 1
      }
     }
    ]
@@ -770,11 +747,11 @@
      "nsite": 3,
      "np_here": 2,
      "nc_here": 46,
-     "issue_np": 9,
-     "issue_nc": 51,
+     "issue_np": 8,
+     "issue_nc": 54,
      "kw": [
-      "시급",
       "최저",
+      "시급",
       "세대",
       "요구"
      ],
@@ -788,8 +765,8 @@
   },
   {
    "name": "보배드림",
-   "np": 14,
-   "nc": 28,
+   "np": 15,
+   "nc": 31,
    "topics": [
     {
      "t": "기괴하다고 난리 난 남경주 사건 정리",
@@ -847,17 +824,36 @@
      }
     },
     {
+     "t": "'망해간다' 유시민 쓴소리에 국힘 '민주당 귀담아 듣길'",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 4,
+     "issue_nc": 63,
+     "kw": [
+      "유시민",
+      "민주당",
+      "국힘",
+      "쓴소리"
+     ],
+     "top_post": {
+      "t": "국힘지지자가 바라본 유시민",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051531&vdate=",
+      "nc": 3
+     }
+    },
+    {
      "t": "유시민 작가 동물농장 비유... 완벽하네요",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 3,
      "issue_np": 5,
-     "issue_nc": 47,
+     "issue_nc": 48,
      "kw": [
       "동물",
       "농장",
-      "유시민",
-      "작가"
+      "작가",
+      "유시민"
      ],
      "top_post": {
       "t": "유시민이 동물농장 언급했나보네",
@@ -873,13 +869,32 @@
      "issue_np": 4,
      "issue_nc": 45,
      "kw": [
-      "부부",
       "생활비",
+      "부부",
       "사투"
      ],
      "top_post": {
       "t": "생활비를 벌기 위한 70대 노부부의 사투",
       "u": "https://www.bobaedream.co.kr/view?code=best&No=1051331&vdate=",
+      "nc": 3
+     }
+    },
+    {
+     "t": "버닝썬 취재한 넷플릭스 다큐 감독 소름돋는 인터뷰",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 3,
+     "issue_nc": 26,
+     "kw": [
+      "소름",
+      "인터뷰",
+      "버닝",
+      "취재"
+     ],
+     "top_post": {
+      "t": "버닝썬을 취재한 다큐멘터리 감독의 소름 돋는 인터뷰",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051657&vdate=",
       "nc": 3
      }
     },
@@ -899,69 +914,74 @@
       "u": "https://www.bobaedream.co.kr/view?code=best&No=1051410&vdate=",
       "nc": 3
      }
-    },
+    }
+   ]
+  },
+  {
+   "name": "네이트판",
+   "np": 3,
+   "nc": 11,
+   "topics": [
     {
-     "t": "전소연 퇴사할게요 어떤 포인트에서 싫다는건지 말해줄수있어?",
-     "nsite": 5,
+     "t": "네이버페이 30원 (신속히 받으세요)",
+     "nsite": 4,
      "np_here": 1,
-     "nc_here": 2,
-     "issue_np": 6,
-     "issue_nc": 50,
+     "nc_here": 5,
+     "issue_np": 10,
+     "issue_nc": 7,
      "kw": [
-      "퇴사",
-      "전소연",
-      "포인트"
+      "페이",
+      "네이버",
+      "랜덤",
+      "적립"
      ],
      "top_post": {
-      "t": "전소연 “퇴사할게요” 어떤 포인트에서 싫다는 건지 말해 줄 ..",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051355&vdate=",
-      "nc": 2
+      "t": "ㅈㄱㄴ..⭐ 이거 설문조사 앱인데 설문조사 하고나면 네이버페이 포인트나 현금으로 받을수있음 ...",
+      "u": "https://pann.nate.com/talk/375746535",
+      "nc": 5
      }
     },
     {
-     "t": "논란중인 일본 대기업 회식 공지",
+     "t": "여행 와서 삐져서 말 안 하는 친구는 다신 같이 안 감",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 2,
+     "nc_here": 5,
      "issue_np": 3,
-     "issue_nc": 96,
+     "issue_nc": 22,
      "kw": [
-      "논란",
-      "회식",
-      "일본"
+      "친구",
+      "여행"
      ],
      "top_post": {
-      "t": "일본 인턴 회식 참여 논란",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1051516&vdate=",
-      "nc": 2
+      "t": "여행 와서 삐져서 말 안 하는 친구는 다신 같이 안 감",
+      "u": "https://pann.nate.com/talk/375746273",
+      "nc": 5
+     }
+    },
+    {
+     "t": "여자들은 돈 잘 만쓰는데 남자들은 돈 안 씀ㅋㅋ",
+     "nsite": 7,
+     "np_here": 1,
+     "nc_here": 1,
+     "issue_np": 10,
+     "issue_nc": 78,
+     "kw": [
+      "여자",
+      "남자"
+     ],
+     "top_post": {
+      "t": "저여자 여러명 만나고 관리하다 결국 다떠나고 남은 찌질한 여자 만나며 후회하는 남자들도 많다...",
+      "u": "https://pann.nate.com/talk/375746056",
+      "nc": 1
      }
     }
    ]
   },
   {
-   "name": "더쿠",
-   "np": 17,
+   "name": "디시인사이드",
+   "np": 3,
    "nc": 0,
    "topics": [
-    {
-     "t": "워렌버핏 사망",
-     "nsite": 8,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 11,
-     "issue_nc": 110,
-     "kw": [
-      "버핏",
-      "워렌",
-      "사망",
-      "별세"
-     ],
-     "top_post": {
-      "t": "[속보] 워렌 버핏, 96세로 별세",
-      "u": "https://theqoo.net/hot/4424050654",
-      "nc": 0
-     }
-    },
     {
      "t": "여자들은 돈 잘 만쓰는데 남자들은 돈 안 씀ㅋㅋ",
      "nsite": 7,
@@ -970,8 +990,68 @@
      "issue_np": 10,
      "issue_nc": 78,
      "kw": [
-      "남자",
-      "여자"
+      "여자",
+      "남자"
+     ],
+     "top_post": {
+      "t": "여자들은 돈 잘 만쓰는데 남자들은 돈 안 씀ㅋㅋ",
+      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482789&_dcbest=1&page=1",
+      "nc": 0
+     }
+    },
+    {
+     "t": "치킨치킨 요즘 힘들다는 치킨가게들",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 40,
+     "kw": [
+      "치킨",
+      "가게"
+     ],
+     "top_post": {
+      "t": "치킨치킨 요즘 힘들다는 치킨가게들",
+      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482768&_dcbest=1&page=1",
+      "nc": 0
+     }
+    },
+    {
+     "t": "속보속보 대전 칼대남 칼부림 피해여성 사망...",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 39,
+     "kw": [
+      "여성",
+      "대전",
+      "속보",
+      "사망"
+     ],
+     "top_post": {
+      "t": "속보속보 대전 칼대남 칼부림 피해여성 사망...",
+      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482847&_dcbest=1&page=1",
+      "nc": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "더쿠",
+   "np": 16,
+   "nc": 0,
+   "topics": [
+    {
+     "t": "여자들은 돈 잘 만쓰는데 남자들은 돈 안 씀ㅋㅋ",
+     "nsite": 7,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 10,
+     "issue_nc": 78,
+     "kw": [
+      "여자",
+      "남자"
      ],
      "top_post": {
       "t": "하루가 멀다하고 여자가 남자 손에 죽는 대한민국 상황",
@@ -985,7 +1065,7 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 15,
-     "issue_nc": 58,
+     "issue_nc": 59,
      "kw": [
       "마이클",
       "케인",
@@ -1040,7 +1120,7 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 6,
-     "issue_nc": 50,
+     "issue_nc": 71,
      "kw": [
       "퇴사",
       "전소연",
@@ -1079,74 +1159,33 @@
      "issue_np": 4,
      "issue_nc": 106,
      "kw": [
-      "수술",
-      "투자",
+      "배달",
       "성형",
-      "배달"
+      "수술",
+      "투자"
      ],
      "top_post": {
       "t": "배달로 5000만원 모아 성형수술에 투자한 일본 남성",
       "u": "https://theqoo.net/hot/4423199166",
       "nc": 0
      }
-    }
-   ]
-  },
-  {
-   "name": "디시인사이드",
-   "np": 3,
-   "nc": 0,
-   "topics": [
-    {
-     "t": "여자들은 돈 잘 만쓰는데 남자들은 돈 안 씀ㅋㅋ",
-     "nsite": 7,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 10,
-     "issue_nc": 78,
-     "kw": [
-      "남자",
-      "여자"
-     ],
-     "top_post": {
-      "t": "여자들은 돈 잘 만쓰는데 남자들은 돈 안 씀ㅋㅋ",
-      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482789&_dcbest=1&page=1",
-      "nc": 0
-     }
     },
     {
-     "t": "치킨치킨 요즘 힘들다는 치킨가게들",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 40,
-     "kw": [
-      "치킨",
-      "가게"
-     ],
-     "top_post": {
-      "t": "치킨치킨 요즘 힘들다는 치킨가게들",
-      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482768&_dcbest=1&page=1",
-      "nc": 0
-     }
-    },
-    {
-     "t": "속보속보 대전 칼대남 칼부림 피해여성 사망...",
-     "nsite": 3,
+     "t": "[1보] '오마하의 현인' 워런 버핏 96세로 사망",
+     "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 39,
+     "issue_nc": 63,
      "kw": [
-      "대전",
-      "여성",
-      "속보",
-      "칼부림"
+      "현인",
+      "버핏",
+      "오마하",
+      "워런"
      ],
      "top_post": {
-      "t": "속보속보 대전 칼대남 칼부림 피해여성 사망...",
-      "u": "https://gall.dcinside.com/board/view/?id=dcbest&no=482847&_dcbest=1&page=1",
+      "t": "[속보] '오마하의 현인' 워런 버핏 별세…향년 96세",
+      "u": "https://theqoo.net/hot/4424051831",
       "nc": 0
      }
     }
@@ -1154,7 +1193,7 @@
   },
   {
    "name": "SLR클럽",
-   "np": 4,
+   "np": 5,
    "nc": 0,
    "topics": [
     {
@@ -1195,6 +1234,25 @@
      }
     },
     {
+     "t": "'망해간다' 유시민 쓴소리에 국힘 '민주당 귀담아 듣길'",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 63,
+     "kw": [
+      "유시민",
+      "민주당",
+      "국힘",
+      "쓴소리"
+     ],
+     "top_post": {
+      "t": "송영길, 유시민 '민주당 망해 간다' 발언에 \"틀렸다, 바로서는 길\"",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678681",
+      "nc": 0
+     }
+    },
+    {
      "t": "[넷플릭스] 나홍진 감독 \"호프\" 12월9일 공개",
      "nsite": 3,
      "np_here": 1,
@@ -1213,21 +1271,19 @@
      }
     },
     {
-     "t": "세종 중학교 흉기 피습 행정계장 끝내 사망",
+     "t": "윤석열과 이재명",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 15,
+     "issue_nc": 7,
      "kw": [
-      "피습",
-      "흉기",
-      "사망",
-      "중학교"
+      "윤석열",
+      "이재명"
      ],
      "top_post": {
-      "t": "[단독] 세종 중학교 흉기 피습 행정계장 끝내 사망",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678588",
+      "t": "윤석열과 이재명",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=678667",
       "nc": 0
      }
     }
@@ -1235,7 +1291,7 @@
   },
   {
    "name": "루리웹",
-   "np": 28,
+   "np": 26,
    "nc": 0,
    "topics": [
     {
@@ -1262,7 +1318,7 @@
      "np_here": 2,
      "nc_here": 0,
      "issue_np": 6,
-     "issue_nc": 50,
+     "issue_nc": 71,
      "kw": [
       "퇴사",
       "전소연",
@@ -1301,14 +1357,33 @@
      "issue_np": 4,
      "issue_nc": 106,
      "kw": [
-      "수술",
-      "투자",
+      "배달",
       "성형",
-      "배달"
+      "수술",
+      "투자"
      ],
      "top_post": {
       "t": "배달로 5000만원 모아 성형수술에 투자한 일본 남성..",
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77579137?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "[1보] '오마하의 현인' 워런 버핏 96세로 사망",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 63,
+     "kw": [
+      "현인",
+      "버핏",
+      "오마하",
+      "워런"
+     ],
+     "top_post": {
+      "t": "'오마하의 현인' 워렌 버핏, 96세로 별세",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77590152?m=all&t=now",
       "nc": 0
      }
     },
@@ -1323,11 +1398,30 @@
       "페이",
       "네이버",
       "랜덤",
-      "일일"
+      "적립"
      ],
      "top_post": {
       "t": "핫딜 [네이버페이] 일일적립, 클릭 87원, 라이브예고 11원",
       "u": "https://bbs.ruliweb.com/market/board/1020/read/109493",
+      "nc": 0
+     }
+    },
+    {
+     "t": "이딴게 최저시급을 달라고 요구하는 세대다!",
+     "nsite": 3,
+     "np_here": 3,
+     "nc_here": 0,
+     "issue_np": 8,
+     "issue_nc": 54,
+     "kw": [
+      "최저",
+      "시급",
+      "세대",
+      "요구"
+     ],
+     "top_post": {
+      "t": "최저시급 요구하는 세대의 뻔뻔한 모습",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77589770?m=all&t=now",
       "nc": 0
      }
     },
@@ -1347,44 +1441,6 @@
      "top_post": {
       "t": "핫딜 [네이버] 하늘보리 1.5리터 12입 (10,900원/무료)",
       "u": "https://bbs.ruliweb.com/best/board/1020/read/109459?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "이딴게 최저시급을 달라고 요구하는 세대다!",
-     "nsite": 3,
-     "np_here": 3,
-     "nc_here": 0,
-     "issue_np": 9,
-     "issue_nc": 51,
-     "kw": [
-      "시급",
-      "최저",
-      "세대",
-      "요구"
-     ],
-     "top_post": {
-      "t": "최저시급 요구하는 세대의 뻔뻔한 모습",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77589770?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "[1보] '오마하의 현인' 워런 버핏 96세로 사망",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 51,
-     "kw": [
-      "버핏",
-      "오마하",
-      "현인",
-      "워런"
-     ],
-     "top_post": {
-      "t": "'오마하의 현인' 워렌 버핏, 96세로 별세",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77590152?m=all&t=now",
       "nc": 0
      }
     }
