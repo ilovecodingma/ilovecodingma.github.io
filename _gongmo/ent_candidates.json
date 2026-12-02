@@ -1,6 +1,6 @@
 {
- "at": "2026-12-03 05:30",
- "nitems": 508,
+ "at": "2026-12-03 06:30",
+ "nitems": 510,
  "cands": [
   {
    "kw": "결혼",
@@ -180,7 +180,42 @@
    ]
   },
   {
-   "kw": "남경주",
+   "kw": "결국",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[샷!] \"결국 올 게 왔네요\"…역사의 뒤안길로 가는 음반 매장",
+     "link": "https://www.yna.co.kr/view/AKR20261202124700505"
+    },
+    {
+     "src": "동아일보",
+     "title": "채연, 12cm 하이힐 신고 아이돌 댄스 도전…결국 비명",
+     "link": "https://sports.donga.com/ent/article/all/20261202/135134038/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "‘이야기와 응답도 결국 사람의 몫’…AI 노래 ‘음방 1위’ 머무르 제작자",
+     "link": "https://www.hani.co.kr/arti/culture/music/1290180.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
+     "link": "https://www.hankyung.com/article/202611274651H"
+    }
+   ]
+  },
+  {
+   "kw": "유준상",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -214,7 +249,7 @@
    ]
   },
   {
-   "kw": "유준상",
+   "kw": "남경주",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -316,7 +351,7 @@
    ]
   },
   {
-   "kw": "가능한",
+   "kw": "사랑",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -350,7 +385,7 @@
    ]
   },
   {
-   "kw": "사랑",
+   "kw": "가능한",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -486,7 +521,7 @@
    ]
   },
   {
-   "kw": "마이클",
+   "kw": "케인",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -520,7 +555,7 @@
    ]
   },
   {
-   "kw": "케인",
+   "kw": "마이클",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -788,6 +823,39 @@
    ]
   },
   {
+   "kw": "박정수",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "박정수, ‘정경호 父’ ♥정을영에 압구정 작업실 선물…유재석 “누나 멋있다”",
+     "link": "https://sports.donga.com/ent/article/all/20261202/135130075/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"팬티만 빼고 벗어야\" 박정수 각오에…한지민 '당황'",
+     "link": "https://www.hankyung.com/article/2026112860817"
+    },
+    {
+     "src": "한국경제",
+     "title": "'그사친' 박정수 \"이서진·한지민 어찌나 싸우던지\"",
+     "link": "https://www.hankyung.com/article/202611262435H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박정수, '정경호 父' 정을영에 '230억대 건물 선물' 입 열었다",
+     "link": "https://www.newsis.com/view/NISX20261203_0003893370"
+    }
+   ]
+  },
+  {
    "kw": "신민아",
    "nsrc": 4,
    "srcs": [
@@ -817,39 +885,6 @@
      "src": "한국경제",
      "title": "[포토+] 신민아, '강렬한 레드의 유혹'",
      "link": "https://www.hankyung.com/article/202611260765H"
-    }
-   ]
-  },
-  {
-   "kw": "박정수",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "박정수, ‘정경호 父’ ♥정을영에 압구정 작업실 선물…유재석 “누나 멋있다”",
-     "link": "https://sports.donga.com/ent/article/all/20261202/135130075/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"팬티만 빼고 벗어야\" 박정수 각오에…한지민 '당황'",
-     "link": "https://www.hankyung.com/article/2026112860817"
-    },
-    {
-     "src": "한국경제",
-     "title": "'그사친' 박정수 \"이서진·한지민 어찌나 싸우던지\"",
-     "link": "https://www.hankyung.com/article/202611262435H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"째려보고 시비 걸며 시작\"…박정수, '정경호 父' 정을영과 25년 '혐관 로맨스'",
-     "link": "https://www.newsis.com/view/NISX20261202_0003892426"
     }
    ]
   },
@@ -1085,7 +1120,7 @@
    ]
   },
   {
-   "kw": "가협회",
+   "kw": "뉴욕비평",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1118,7 +1153,7 @@
    ]
   },
   {
-   "kw": "뉴욕비평",
+   "kw": "가협회",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1279,39 +1314,6 @@
      "src": "조선일보",
      "title": "박정수, ♥정을영과 혐관 로맨스 \"보톡스 때문에 눈물 연기 거절\"('유퀴즈')",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/02/GY4TMNLGGRRGIMJXGY2GIMRQME/"
-    }
-   ]
-  },
-  {
-   "kw": "결국",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "‘이야기와 응답도 결국 사람의 몫’…AI 노래 ‘음방 1위’ 머무르 제작자",
-     "link": "https://www.hani.co.kr/arti/culture/music/1290180.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
-     "link": "https://www.hankyung.com/article/202611274651H"
-    },
-    {
-     "src": "SBS",
-     "title": "유준상·송승환, '남경주 탄원서' 논란에 결국 사과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873033&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "유준상, 남경주 선처 탄원서 논란에 결국 사과…\"신중하지 못한 판단\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871477&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
