@@ -3002,7 +3002,7 @@ def build():
     print('홈·목록·상세 불일치', len(SURF), SURF[:6])
     print('얇은 페이지 합침', collapse_thin(urls))
     import wiki as _WK   # 2026-10-23 루리 위키: 정보성 글을 docs 형태(왼쪽 목록·오른쪽 목차·이전/다음)로 묶는다
-    print('루리 위키 글/적용', _WK.build_wiki(urls, NOINDEX, page, ROOT, SITE)); urls.append('/wiki/')
+    print('루리 위키 글/적용', _WK.build_wiki(urls, NOINDEX, page, ROOT, SITE, extra=selfdev_block)); urls.append('/wiki/')
     corrections_page(live); urls.append('/corrections/')
     urls.extend(diet_pages())
     urls.extend(rsi_pages())
@@ -3384,7 +3384,7 @@ def selfdev_block(slug, title=''):
     li = ''.join(f'<li><a href="{E(u)}" data-selfdev="1">{E(t)}</a></li>' for u, t in links)
     return ('<aside class="selfdev" style="margin:22px 0;padding:16px 18px;border:2px solid #fbbf24;border-radius:12px;background:#fffbeb">'
             '<b>🏃 목표로 이어가기</b><p style="margin:6px 0 8px">읽고 끝내지 말고 오늘 할 일 하나를 정하자. 목표로 정하면 일정과 문제가 따라온다.</p>'
-            f'<ul style="margin:0;padding-left:18px;line-height:1.9">{li}</ul></aside>')
+            f'<ul style="margin:0;padding-left:18px;line-height:1.9">{li}</ul></aside><script defer src="/assets/selfdev/selfdev.js?v=1"></script>')
 
 
 def join_home():

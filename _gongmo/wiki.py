@@ -149,7 +149,7 @@ def _pn(arts, a):
     return f'<nav class="wk-pn" aria-label="이전·다음 글">{prev}{nxt}</nav>'
 
 
-def inject(arts, root):
+def inject(arts, root, extra=None):
     n = 0
     near = _near(arts)
     label = {k: (lb, ic) for k, lb, ic, _ in GROUPS}
@@ -164,7 +164,7 @@ def inject(arts, root):
         lb, ic = label[a['g']]
         top = f'<div class="wk-top"><a href="/wiki/">📚 박과장 위키</a><span>›</span><span>{ic} {E(lb)}</span></div>'
         # 본문을 HTML 맨 앞에 둔다(왼쪽 칸은 CSS grid-area 로 자리만 왼쪽)
-        shell = ('<main class="w wk"><div class="wk-grid"><article class="wk-art">' + top + m.group(1) + _pn(arts, a) + '</article>' + _side(arts, a, near) + _toc(a) + '</div>'
+        shell = ('<main class="w wk"><div class="wk-grid"><article class="wk-art">' + top + m.group(1) + (extra(a['u'].strip('/').split('/')[-1], '') if extra else '') + _pn(arts, a) + '</article>' + _side(arts, a, near) + _toc(a) + '</div>'
                  '<link rel="stylesheet" href="/assets/wiki/wiki.css?v=4"><script defer src="/assets/wiki/wiki.js?v=3"></script></main>')
         doc = doc[:m.start()] + shell + doc[m.end():]
         open(f, 'w', encoding='utf-8', newline='\n').write(doc)
@@ -195,7 +195,7 @@ def hub(arts, page_fn, site, aw=''):
             body, [('가난한 박과장', '/'), ('박과장 위키', '/wiki/')])
 
 
-def build_wiki(urls, noindex, page_fn, root, site):
+def build_wiki(urls, noindex, page_fn, root, site, extra=None):
     arts = collect(urls, noindex, root)
     os.makedirs(os.path.join(root, 'assets', 'wiki'), exist_ok=True)
     json.dump([{'u': a['u'], 't': a['title'], 'g': a['g'], 'd': a['desc'], 'dt': a.get('dt', '')} for a in arts],
@@ -207,4 +207,4 @@ def build_wiki(urls, noindex, page_fn, root, site):
         wiki_agent.link_tips(wiki_agent.load(), root)
     except Exception as e:
         print('위키 꿀팁 연결 실패', e)
-    return len(arts), inject(arts, root)
+    return len(arts), inject(arts, root, extra)
