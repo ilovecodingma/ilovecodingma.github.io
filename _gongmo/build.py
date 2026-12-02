@@ -3003,6 +3003,8 @@ def build():
     print('얇은 페이지 합침', collapse_thin(urls))
     import wiki as _WK   # 2026-10-23 루리 위키: 정보성 글을 docs 형태(왼쪽 목록·오른쪽 목차·이전/다음)로 묶는다
     print('루리 위키 글/적용', _WK.build_wiki(urls, NOINDEX, page, ROOT, SITE, extra=selfdev_block)); urls.append('/wiki/')
+    import study as _ST   # 2026-12-02 자기개발 허브 /study/ (study_data/*.json)
+    print('자기개발 허브 문서', _ST.build_study(page, ROOT, urls))
     corrections_page(live); urls.append('/corrections/')
     urls.extend(diet_pages())
     urls.extend(rsi_pages())
@@ -3380,6 +3382,8 @@ def selfdev_block(slug, title=''):
         links.append((f'/exam/bank/{eid}/', '📝 오늘 문제 풀기'))
     if os.path.exists(os.path.join(ROOT, 'exam', 'cards', 'index.html')):
         links.append(('/exam/cards/', '🗂️ 암기 카드집'))
+    if os.path.exists(os.path.join(ROOT, 'study', 'index.html')):
+        links.append(('/study/', '📖 공부 계획·공부법 보기'))
     links.append(('/exam/', '📅 다른 시험 일정 보기'))
     li = ''.join(f'<li><a href="{E(u)}" data-selfdev="1">{E(t)}</a></li>' for u, t in links)
     return ('<aside class="selfdev" style="margin:22px 0;padding:16px 18px;border:2px solid #fbbf24;border-radius:12px;background:#fffbeb">'
