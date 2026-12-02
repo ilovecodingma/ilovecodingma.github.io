@@ -1,6 +1,6 @@
 {
- "at": "2026-12-03 00:30",
- "nitems": 506,
+ "at": "2026-12-03 01:30",
+ "nitems": 507,
  "cands": [
   {
    "kw": "결혼",
@@ -179,6 +179,40 @@
    ]
   },
   {
+   "kw": "사과",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "세계일보",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289925.html"
+    },
+    {
+     "src": "한겨레",
+     "title": "[단독] ‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과·인정도 안 해 충격”",
+     "link": "https://www.hani.co.kr/arti/culture/book/1289768.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
+     "link": "https://www.hankyung.com/article/202611274651H"
+    },
+    {
+     "src": "세계일보",
+     "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
+     "link": "https://www.segye.com/newsView/20261201520534"
+    }
+   ]
+  },
+  {
    "kw": "남경주",
    "nsrc": 5,
    "srcs": [
@@ -247,40 +281,6 @@
    ]
   },
   {
-   "kw": "사과",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289925.html"
-    },
-    {
-     "src": "한겨레",
-     "title": "[단독] ‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과·인정도 안 해 충격”",
-     "link": "https://www.hani.co.kr/arti/culture/book/1289768.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
-     "link": "https://www.hankyung.com/article/202611274651H"
-    },
-    {
-     "src": "세계일보",
-     "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
-     "link": "https://www.segye.com/newsView/20261201520534"
-    }
-   ]
-  },
-  {
    "kw": "전도연",
    "nsrc": 5,
    "srcs": [
@@ -315,7 +315,7 @@
    ]
   },
   {
-   "kw": "가능한",
+   "kw": "사랑",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -349,7 +349,7 @@
    ]
   },
   {
-   "kw": "사랑",
+   "kw": "가능한",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -411,7 +411,7 @@
     },
     {
      "src": "한국경제",
-     "title": "'가능한 사랑' 전도연, 亞 최초…뉴욕비평가협회 여우주연상",
+     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
      "link": "https://www.hankyung.com/article/2026120255271"
     }
    ]
@@ -485,7 +485,7 @@
    ]
   },
   {
-   "kw": "마이클",
+   "kw": "케인",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -519,7 +519,7 @@
    ]
   },
   {
-   "kw": "케인",
+   "kw": "마이클",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -917,6 +917,39 @@
    ]
   },
   {
+   "kw": "겨울",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 남규리, 9일 겨울 시즌송 '첫눈이 뭐길래'",
+     "link": "https://www.yna.co.kr/view/AKR20261202158400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "원주 단구동 롯데시네마11번가 '겨울 불빛 거리' 조성",
+     "link": "https://www.yna.co.kr/view/AKR20261202045900062"
+    },
+    {
+     "src": "한국경제",
+     "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
+     "link": "https://www.hankyung.com/article/202612023859H"
+    },
+    {
+     "src": "SBS",
+     "title": "온앤오프, 오늘(2일) 핑클 '화이트' 리메이크 발매…겨울 감성 저격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873631&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "박보검",
    "nsrc": 4,
    "srcs": [
@@ -977,7 +1010,7 @@
     },
     {
      "src": "한국경제",
-     "title": "'가능한 사랑' 전도연, 亞 최초…뉴욕비평가협회 여우주연상",
+     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
      "link": "https://www.hankyung.com/article/2026120255271"
     }
    ]
@@ -1010,7 +1043,7 @@
     },
     {
      "src": "한국경제",
-     "title": "'가능한 사랑' 전도연, 亞 최초…뉴욕비평가협회 여우주연상",
+     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
      "link": "https://www.hankyung.com/article/2026120255271"
     }
    ]
@@ -1309,39 +1342,6 @@
      "src": "SBS",
      "title": "음원 강자 '악뮤' 첫 캐럴 발매…크리스마스 싱글 '손님'",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873034&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "앞두고",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "세븐틴 호시, 제대 3개월 앞두고 의병전역…'십자인대 완전파열'",
-     "link": "https://www.yna.co.kr/view/AKR20261201081600005"
-    },
-    {
-     "src": "세계일보",
-     "title": "이무진, 12월 8일 디지털 싱글 ‘파스텔’ 발매… 첫 정규 앨범 발매 앞두고 선공개",
-     "link": "https://www.segye.com/newsView/20261202510427"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "전역 3개월 앞두고…세븐틴 호시, 전방십자인대 완전 파열로 의병전역",
-     "link": "https://biz.heraldcorp.com/article/10955053"
-    },
-    {
-     "src": "SBS",
-     "title": "'듄3' 개봉 앞두고 '듄', '듄: 파트 2' 특별관 재개봉",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871684&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   }
