@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-02 08:00",
+ "updated": "2026-12-02 09:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -16318,6 +16318,19 @@
    "page": "",
    "registered": "2026-11-04",
    "expires": "2026-11-18"
+  },
+  {
+   "query": "워런 버핏 별세, 향년 96세: 버크셔 해서웨이 발표 정리",
+   "tier": "중기",
+   "signal": [
+    "뉴스",
+    "구글트렌드"
+   ],
+   "score": 5,
+   "status": "작성",
+   "page": "/issue/warren-buffett-dies-96-1202/",
+   "registered": "2026-12-02",
+   "expires": "2027-01-01"
   },
   {
    "query": "네이밍 공모",
