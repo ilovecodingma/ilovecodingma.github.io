@@ -3362,6 +3362,31 @@ def join_cta(t):
             f'<button class="jn-b" type="button">{JN_BTN.get(t, "알림 받기")}</button></aside><link rel="stylesheet" href="/assets/join/join.css?v=1"><script defer src="/assets/join/join.js?v=1"></script>')
 
 
+SELFDEV_MAP = [   # 2026-12-02 마케터(개발 겸임): 글 → 대표 시험 페이지 (글 끝 자기개발 블록용). 없는 경로는 링크하지 않는다
+    ('police', 'police-2026-2'), ('teacher', 'teacher-2027-secondary'), ('realtor', 'qnet-realtor-38'),
+    ('military-civilian', 'military-civilian-2026-open-7-9'), ('civil-servant', 'civil-9-2027'), ('civil-9', 'civil-9-2027'),
+    ('korean-history', 'korean-history-79'), ('toeic', 'toeic-590'),
+]
+
+
+def selfdev_block(slug, title=''):
+    """글 끝 자기개발 블록(내 목표로 → 일정·문제·카드). 시험과 관련된 글(SELFDEV_MAP 에 걸림)에만 붙는다."""
+    sl = (slug or '').lower()
+    eid = next((e for k, e in SELFDEV_MAP if k in sl), None)
+    if not eid or not os.path.exists(os.path.join(ROOT, 'exam', eid, 'index.html')):
+        return ''
+    links = [(f'/exam/{eid}/', '🎯 이 시험을 내 목표로 정하기 (D-day·접수일 확인)')]
+    if os.path.exists(os.path.join(ROOT, 'exam', 'bank', eid, 'index.html')):
+        links.append((f'/exam/bank/{eid}/', '📝 오늘 문제 풀기'))
+    if os.path.exists(os.path.join(ROOT, 'exam', 'cards', 'index.html')):
+        links.append(('/exam/cards/', '🗂️ 암기 카드집'))
+    links.append(('/exam/', '📅 다른 시험 일정 보기'))
+    li = ''.join(f'<li><a href="{E(u)}" data-selfdev="1">{E(t)}</a></li>' for u, t in links)
+    return ('<aside class="selfdev" style="margin:22px 0;padding:16px 18px;border:2px solid #fbbf24;border-radius:12px;background:#fffbeb">'
+            '<b>🏃 목표로 이어가기</b><p style="margin:6px 0 8px">읽고 끝내지 말고 오늘 할 일 하나를 정하자. 목표로 정하면 일정과 문제가 따라온다.</p>'
+            f'<ul style="margin:0;padding-left:18px;line-height:1.9">{li}</ul></aside>')
+
+
 def join_home():
     """홈: 주제를 골라 받는 입구(눌러서 /me/ 의 소식 설정으로)."""
     chips = ''.join(f'<a href="/me/?t={k}#topics">{ic} {E(ti.split(",")[0][:14])}</a>' for k, (ic, ti, _) in JN_TOPICS.items())
@@ -4051,6 +4076,7 @@ def kin_guides():
                 + f'<section class="g-src" id="src"><h2>📎 공식 출처</h2><ul class="gm-l">{src}</ul>'
                 + f'<p class="note">AI가 위 공식 출처를 바탕으로 확인일 기준으로 정리한 내용이야. 운영자가 한 건씩 직접 검토한 건 아니야. 기준 금액과 신청 기간은 해마다 바뀔 수 있어. 신청 전에 위 공식 출처를 꼭 확인하고, 개별 사정은 {E(g["contact"])}에 문의해. 법률·세무 상담이 아니에요.</p></section>'
                 + _g_appendix(g)
+                + selfdev_block(g['slug'], g.get('title',''))
                 + (f'<aside class="say"><img src="/assets/ruri/o_det_think_s.webp" width="56" height="77" alt="루리" loading="lazy"><div class="bub"><b>루리의 한마디</b><div>{E(g["lury_note"])}</div></div></aside>' if g.get('lury_note') else '')
                 + f'<p class="hm-links">{rel} · <a href="/money/guide/">다른 생활 돈 가이드</a></p>' + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=9">' + (f'<script defer src="{E(g["script"])}"></script>' if g.get('script') else ''))
         _og_g = og_art('guide', g['slug'], _dt_og(g['h1']), '생활 가이드 · ' + g['name'])
@@ -4416,6 +4442,7 @@ def issue_json_pages():
             if c.get('lury_note'):   # 2026-11-02 사용자 방침: 루리는 글 끝 「루리의 한마디」 코너에서만 말한다
                 secs += (f'<aside class="say"><img src="/assets/ruri/o_det_think_s.webp" width="56" height="77" alt="루리" loading="lazy">'
                          f'<div class="bub"><b>루리의 한마디</b><div>{E(c["lury_note"])}</div></div></aside>')
+            secs += selfdev_block(sl, c.get('title', ''))
             _rl_i = [tuple(x) for x in c.get('related', [])]
             for _u, _n in xlinks()['issue'].get(sl) or []:   # 같은 주제의 생활 가이드를 자동으로 덧붙인다(원고에 이미 있으면 건너뜀)
                 if _u not in [x[0] for x in _rl_i]:
