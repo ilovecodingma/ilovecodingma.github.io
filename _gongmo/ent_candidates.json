@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03 03:30",
+ "at": "2026-12-03 04:30",
  "nitems": 507,
  "cands": [
   {
@@ -179,6 +179,40 @@
    ]
   },
   {
+   "kw": "사과",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "세계일보",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289925.html"
+    },
+    {
+     "src": "한겨레",
+     "title": "[단독] ‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과·인정도 안 해 충격”",
+     "link": "https://www.hani.co.kr/arti/culture/book/1289768.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
+     "link": "https://www.hankyung.com/article/202611274651H"
+    },
+    {
+     "src": "세계일보",
+     "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
+     "link": "https://www.segye.com/newsView/20261201520534"
+    }
+   ]
+  },
+  {
    "kw": "남경주",
    "nsrc": 5,
    "srcs": [
@@ -243,40 +277,6 @@
      "src": "SBS",
      "title": "유준상·송승환, '남경주 탄원서' 논란에 결국 사과",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873033&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "사과",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289925.html"
-    },
-    {
-     "src": "한겨레",
-     "title": "[단독] ‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과·인정도 안 해 충격”",
-     "link": "https://www.hani.co.kr/arti/culture/book/1289768.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
-     "link": "https://www.hankyung.com/article/202611274651H"
-    },
-    {
-     "src": "세계일보",
-     "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
-     "link": "https://www.segye.com/newsView/20261201520534"
     }
    ]
   },
@@ -1017,7 +1017,7 @@
    ]
   },
   {
-   "kw": "뉴욕비평",
+   "kw": "가협회",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1050,7 +1050,7 @@
    ]
   },
   {
-   "kw": "가협회",
+   "kw": "뉴욕비평",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
