@@ -56,6 +56,28 @@ def _closed(x):
     return bool(x.get('reg_end')) and x['reg_end'] < t <= (x.get('exam_date') or '0')[:10]
 
 
+STUDY_MAP = [('realtor', 'realtor-prep-order'), ('korean-history', 'korean-history-prep-order'), ('civil-9', 'civil-9-prep-order'), ('civil-7', 'civil-7-prep-order'),
+             ('civil-5', 'civil-5-prep-order'), ('police', 'police-officer-prep-order'), ('teacher', 'teacher-exam-prep-order'), ('military-civilian', 'military-civilian-prep-order'),
+             ('social-worker', 'social-worker-prep-order'), ('toeic', 'toeic-prep-order'), ('care-worker', 'care-worker-prep-order'), ('gisa', 'info-processing-engineer-prep-order'),
+             ('computer', 'computer-skills-prep-order'), ('csat', 'csat-prep-order-2027'), ('suneung', 'csat-prep-order-2027')]   # 2026-12-02 시험 페이지 → /study/ 준비 순서
+
+
+def _study_html(eid):
+    """시험 페이지 끝: 자기개발 허브 연결(해당 시험 준비 순서가 있으면 맨 앞)."""
+    root = os.path.dirname(HERE)
+    items = []
+    for k, sl in STUDY_MAP:
+        if k in eid and 'speaking' not in eid and os.path.exists(os.path.join(root, 'study', sl, 'index.html')):
+            items.append((f'/study/{sl}/', '이 시험 준비 순서'))
+            break
+    for u, t in (('/study/exam-d-day-checklist-100-60-30-7/', 'D-100·60·30·7 체크리스트'), ('/study/study-plan-d-day-backward/', 'D-day 에서 거꾸로 짜는 공부 계획'), ('/study/', '공부 계획·공부법 모음')):
+        if os.path.exists(os.path.join(root, u.strip('/'), 'index.html')):
+            items.append((u, t))
+    if not items:
+        return ''
+    return '<h2>🏃 준비 계획 세우기</h2><ul>' + ''.join(f'<li><a href="{E(u)}" data-selfdev="1">{E(t)}</a></li>' for u, t in items) + '</ul><script defer src="/assets/selfdev/selfdev.js?v=1"></script>'
+
+
 def _prep_html(eid, ename=''):
     """준비 순서·FAQ(exam_data/prep/<id>.json: {prep:[문장], faq:[{q,a}], links:[{t,u}]}). 파일이 있으면 일정표 아래에 붙이고 FAQPage 구조화 데이터를 만든다."""
     p = os.path.join(HERE, 'exam_data', 'prep', eid + '.json')
@@ -196,7 +218,7 @@ def pages(page):
         _pr = _prep_html(eid, x['name'])
         body = (f'<div class="ex"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험 일정</a> › {E(x["name"])}</p><h1>{E(x["name"])} {_badge(x)}</h1>'
                 f'<p>{E(x["name"])}의 접수 기간, 시험일, 발표일. 공식 공고로 확인한 날짜야. 공고 바뀌면 달라지니까 접수 전에 공식 사이트에서 다시 확인해.</p>'
-                + tb + off + gl + (_cut_html(c) if c else '') + _pr[0] + '<p><a href="/exam/">← 시험 일정 전체</a></p></div>' + CSS)
+                + tb + off + gl + (_cut_html(c) if c else '') + _pr[0] + _study_html(eid) + '<p><a href="/exam/">← 시험 일정 전체</a></p></div>' + CSS)
         page(f'/exam/{eid}/', f'{x["name"]} 일정·접수·발표일' + (' · 컷' if c else '') + ' — 가난한 박과장',
              f'{x["name"]}의 접수 기간, 시험일, 발표일' + (', 예상 컷' if c else '') + '을 공식 출처와 함께 정리했어.', body,
              [('홈', '/'), ('시험 일정', '/exam/'), (x['name'], f'/exam/{eid}/')], ld=_pr[1])
