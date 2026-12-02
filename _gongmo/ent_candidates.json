@@ -1,6 +1,6 @@
 {
- "at": "2026-12-03 04:30",
- "nitems": 507,
+ "at": "2026-12-03 05:30",
+ "nitems": 508,
  "cands": [
   {
    "kw": "결혼",
@@ -14,7 +14,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 14,
+   "n": 15,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -110,6 +110,41 @@
    ]
   },
   {
+   "kw": "사과",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289925.html"
+    },
+    {
+     "src": "한겨레",
+     "title": "[단독] ‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과·인정도 안 해 충격”",
+     "link": "https://www.hani.co.kr/arti/culture/book/1289768.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
+     "link": "https://www.hankyung.com/article/202611274651H"
+    },
+    {
+     "src": "세계일보",
+     "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
+     "link": "https://www.segye.com/newsView/20261201520534"
+    }
+   ]
+  },
+  {
    "kw": "탄원서",
    "nsrc": 6,
    "srcs": [
@@ -141,6 +176,74 @@
      "src": "SBS",
      "title": "유준상, '성폭행 혐의' 남경주 탄원서 공식 철회…\"친분에 치우쳐 경솔했다\" 자필 사과",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874760&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "남경주",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289925.html"
+    },
+    {
+     "src": "세계일보",
+     "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
+     "link": "https://www.segye.com/newsView/20261201520534"
+    },
+    {
+     "src": "SBS",
+     "title": "유준상, '성폭행 혐의' 남경주 탄원서 공식 철회…\"친분에 치우쳐 경솔했다\" 자필 사과",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874760&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "유준상·송승환, '남경주 탄원서' 논란에 결국 사과",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873033&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "유준상",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289925.html"
+    },
+    {
+     "src": "세계일보",
+     "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
+     "link": "https://www.segye.com/newsView/20261201520534"
+    },
+    {
+     "src": "SBS",
+     "title": "유준상, '성폭행 혐의' 남경주 탄원서 공식 철회…\"친분에 치우쳐 경솔했다\" 자필 사과",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874760&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "유준상·송승환, '남경주 탄원서' 논란에 결국 사과",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873033&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -179,108 +282,6 @@
    ]
   },
   {
-   "kw": "사과",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289925.html"
-    },
-    {
-     "src": "한겨레",
-     "title": "[단독] ‘파친코’ 이민진 “앤트로픽, 저작권 침해에 사과·인정도 안 해 충격”",
-     "link": "https://www.hani.co.kr/arti/culture/book/1289768.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
-     "link": "https://www.hankyung.com/article/202611274651H"
-    },
-    {
-     "src": "세계일보",
-     "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
-     "link": "https://www.segye.com/newsView/20261201520534"
-    }
-   ]
-  },
-  {
-   "kw": "남경주",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289925.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
-     "link": "https://www.segye.com/newsView/20261201520534"
-    },
-    {
-     "src": "SBS",
-     "title": "유준상, '성폭행 혐의' 남경주 탄원서 공식 철회…\"친분에 치우쳐 경솔했다\" 자필 사과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874760&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "유준상·송승환, '남경주 탄원서' 논란에 결국 사과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873033&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "유준상",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289925.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
-     "link": "https://www.segye.com/newsView/20261201520534"
-    },
-    {
-     "src": "SBS",
-     "title": "유준상, '성폭행 혐의' 남경주 탄원서 공식 철회…\"친분에 치우쳐 경솔했다\" 자필 사과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874760&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "유준상·송승환, '남경주 탄원서' 논란에 결국 사과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873033&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "전도연",
    "nsrc": 5,
    "srcs": [
@@ -315,7 +316,7 @@
    ]
   },
   {
-   "kw": "사랑",
+   "kw": "가능한",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -349,7 +350,7 @@
    ]
   },
   {
-   "kw": "가능한",
+   "kw": "사랑",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -549,6 +550,40 @@
      "src": "SBS",
      "title": "'다크 나이트' 마이클 케인, 93세 일기로 별세…6·25 참전 인연도",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873357&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "앞두고",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "세븐틴 호시, 제대 3개월 앞두고 의병전역…'십자인대 완전파열'",
+     "link": "https://www.yna.co.kr/view/AKR20261201081600005"
+    },
+    {
+     "src": "세계일보",
+     "title": "이무진, 12월 8일 디지털 싱글 ‘파스텔’ 발매… 첫 정규 앨범 발매 앞두고 선공개",
+     "link": "https://www.segye.com/newsView/20261202510427"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "전역 3개월 앞두고…세븐틴 호시, 전방십자인대 완전 파열로 의병전역",
+     "link": "https://biz.heraldcorp.com/article/10955053"
+    },
+    {
+     "src": "SBS",
+     "title": "'듄3' 개봉 앞두고 '듄', '듄: 파트 2' 특별관 재개봉",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871684&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -951,6 +986,39 @@
    ]
   },
   {
+   "kw": "송승환",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
+     "link": "https://www.segye.com/newsView/20261201520534"
+    },
+    {
+     "src": "SBS",
+     "title": "유준상·송승환, '남경주 탄원서' 논란에 결국 사과",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873033&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "송승환, 유준상 이어 '제자 성폭행' 남경주 선처 탄원 철회…\"피해자께 재차 사과\"",
+     "link": "https://www.newsis.com/view/NISX20261203_0003893369"
+    },
+    {
+     "src": "뉴시스",
+     "title": "제자 성폭행 남경주 선처 탄원 후폭풍…\"유준상·송승환 외 30명 명단 공개하라\"",
+     "link": "https://www.newsis.com/view/NISX20261201_0003891504"
+    }
+   ]
+  },
+  {
    "kw": "겨울",
    "nsrc": 4,
    "srcs": [
@@ -1248,49 +1316,21 @@
    ]
   },
   {
-   "kw": "드레스",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "드레스 입고 황후로…'K-로판' 연 신민아 \"묘했지만 재밌었죠\" [인터뷰+]",
-     "link": "https://www.hankyung.com/article/202611307919H"
-    },
-    {
-     "src": "세계일보",
-     "title": "설현, 옆구리·등 훤히 드러낸 파격 드레스…아찔한 뒤태",
-     "link": "https://www.segye.com/newsView/20261202500030"
-    },
-    {
-     "src": "뉴시스",
-     "title": "설현, 옆구리·등 훤히 드러낸 파격 드레스…아찔한 뒤태",
-     "link": "https://www.newsis.com/view/NISX20261201_0003891168"
-    },
-    {
-     "src": "조선일보",
-     "title": "\"다리 짧아 보여\" 이세영, 드레스 고르는 데 난항('유튜브하지영')",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/03/MI2TAZRTMMYWINJXMJTGCYRSGA/"
-    }
-   ]
-  },
-  {
-   "kw": "송승환",
+   "kw": "선처",
    "nsrc": 4,
    "srcs": [
     "SBS",
     "뉴시스",
     "세계일보",
-    "조선일보"
+    "한겨레"
    ],
    "n": 5,
    "headlines": [
+    {
+     "src": "한겨레",
+     "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289925.html"
+    },
     {
      "src": "세계일보",
      "title": "'제자 성폭행' 남경주 선처 탄원서 냈던 유준상·송승환 사과",
@@ -1298,51 +1338,13 @@
     },
     {
      "src": "SBS",
-     "title": "유준상·송승환, '남경주 탄원서' 논란에 결국 사과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873033&plink=RSSLINK&cooper=RSSREADER"
+     "title": "유준상, 남경주 선처 탄원서 논란에 결국 사과…\"신중하지 못한 판단\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871477&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "제자 성폭행 남경주 선처 탄원 후폭풍…\"유준상·송승환 외 30명 명단 공개하라\"",
-     "link": "https://www.newsis.com/view/NISX20261201_0003891504"
-    },
-    {
-     "src": "조선일보",
-     "title": "유준상·송승환, ‘제자 성폭행’ 남경주 탄원서 논란에 화들짝..“철회하겠다” 재차 사과 [Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/02/MEZDKNLFMUYWEOBYHEYTGZRTGU/"
-    }
-   ]
-  },
-  {
-   "kw": "정보",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박보검, 항공권·호텔 정보 불법 거래에 직접 경고…\"즉시 중단\"",
-     "link": "https://www.yna.co.kr/view/AKR20261202134600005"
-    },
-    {
-     "src": "SBS",
-     "title": "박보검, 항공권·숙소 정보 불법 거래에 직접 경고…\"형사처벌 대상, 즉시 중단하라\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874544&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "박보검, 항공편·숙소 정보 '불법 거래'에 직접 경고…\"형사처벌 대상\"",
-     "link": "https://www.newsis.com/view/NISX20261202_0003892804"
-    },
-    {
-     "src": "조선일보",
-     "title": "박보검, 항공권 정보 거래 경고했는데..과거 공항 신체 접촉 피해까지 재조명 [Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/02/GU4DCN3BGMZDIMDEME2DGOJZME/"
+     "title": "송승환, 유준상 이어 '제자 성폭행' 남경주 선처 탄원 철회…\"피해자께 재차 사과\"",
+     "link": "https://www.newsis.com/view/NISX20261203_0003893369"
     }
    ]
   }
