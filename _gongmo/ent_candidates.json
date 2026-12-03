@@ -1,43 +1,7 @@
 {
- "at": "2026-12-03 11:30",
- "nitems": 520,
+ "at": "2026-12-03 12:30",
+ "nitems": 521,
  "cands": [
-  {
-   "kw": "가능한",
-   "nsrc": 7,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 전미비평가위원회 올해 톱5 국제영화 선정",
-     "link": "https://www.yna.co.kr/view/AKR20261203048200075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 뉴욕비평가협회賞 2관왕…전도연 여우주연상",
-     "link": "https://www.yna.co.kr/view/AKR20261202014600075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "올해의 여성영화인상에 '가능한 사랑' 전도연",
-     "link": "https://www.yna.co.kr/view/AKR20261201116300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 美 고담어워즈 2관왕…국제장편영화상·각본상(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261201061151005"
-    }
-   ]
-  },
   {
    "kw": "사랑",
    "nsrc": 7,
@@ -50,8 +14,13 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 12,
+   "n": 14,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'오스카 레이스' 시작과 함께 달리는 '가능한 사랑'…연일 수상(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261203048251075"
+    },
     {
      "src": "연합뉴스",
      "title": "'가능한 사랑', 전미비평가위원회 올해 톱5 국제영화 선정",
@@ -66,11 +35,42 @@
      "src": "연합뉴스",
      "title": "올해의 여성영화인상에 '가능한 사랑' 전도연",
      "link": "https://www.yna.co.kr/view/AKR20261201116300005"
+    }
+   ]
+  },
+  {
+   "kw": "가능한",
+   "nsrc": 7,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 13,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'오스카 레이스' 시작과 함께 달리는 '가능한 사랑'…연일 수상(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261203048251075"
     },
     {
      "src": "연합뉴스",
-     "title": "'가능한 사랑', 美 고담어워즈 2관왕…국제장편영화상·각본상(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261201061151005"
+     "title": "'가능한 사랑', 전미비평가위원회 올해 톱5 국제영화 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261203048200075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 뉴욕비평가협회賞 2관왕…전도연 여우주연상",
+     "link": "https://www.yna.co.kr/view/AKR20261202014600075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "올해의 여성영화인상에 '가능한 사랑' 전도연",
+     "link": "https://www.yna.co.kr/view/AKR20261201116300005"
     }
    ]
   },
@@ -86,7 +86,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -104,9 +104,9 @@
      "link": "https://sports.donga.com/ent/article/all/20261203/135134608/1"
     },
     {
-     "src": "동아일보",
-     "title": "채연, 12cm 하이힐 신고 아이돌 댄스 도전…결국 비명",
-     "link": "https://sports.donga.com/ent/article/all/20261202/135134038/1"
+     "src": "한겨레",
+     "title": "‘이야기와 응답도 결국 사람의 몫’…AI 노래 ‘음방 1위’ 머무르 제작자",
+     "link": "https://www.hani.co.kr/arti/culture/music/1290180.html"
     }
    ]
   },
@@ -122,7 +122,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 11,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -148,17 +148,16 @@
   },
   {
    "kw": "이창동",
-   "nsrc": 7,
+   "nsrc": 6,
    "srcs": [
     "SBS",
     "뉴시스",
-    "세계일보",
     "연합뉴스",
     "한겨레",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -176,79 +175,9 @@
      "link": "https://www.hankyung.com/article/2026120360937"
     },
     {
-     "src": "세계일보",
-     "title": "\"제발 도와주세요\"…아요 에데비리가 이창동 감독 애타게 부른 이유",
-     "link": "https://www.segye.com/newsView/20261202505319"
-    }
-   ]
-  },
-  {
-   "kw": "고백",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183㎐' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261203056200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 황인엽 억대 연봉 직장인…남지현과 ‘찐한 고백’ 출연확정",
-     "link": "https://sports.donga.com/ent/article/all/20261203/135135632/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "황인엽·남지현, ENA ‘찐한 고백: 183Hz’ 주연 확정…2027년 하반기 방송",
-     "link": "https://sports.donga.com/ent/article/all/20261203/135134860/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "강훈, 이이담에 고백 직전 오의식 쓰러졌다 (뜨거운 안녕)",
-     "link": "https://sports.donga.com/ent/article/all/20261203/135134522/1"
-    }
-   ]
-  },
-  {
-   "kw": "많이",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "홍인규, 이대호와 이 정도 사이였어?…“신세 많이 진 동생”",
-     "link": "https://sports.donga.com/ent/article/all/20261203/135134748/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘42세’ 아유미, 日 파격 노출 화보의 반전…“많이 벗었는데 안 팔려”",
-     "link": "https://sports.donga.com/ent/article/all/20261203/135134212/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'그사친' 이서진 \"짐꾼 할 나이 지나\"…김용건 \"팔짱 많이 끼더라\"",
-     "link": "https://www.hankyung.com/article/202611262194H"
-    },
-    {
-     "src": "세계일보",
-     "title": "아유미, 일본서 파격 노출 화보 찍었는데…“많이 안 팔려 허무”",
-     "link": "https://www.segye.com/newsView/20261203503274"
+     "src": "헤럴드경제",
+     "title": "이창동 ‘가능한 사랑’, 美 비평가위원회 국제영화 톱5 들었다",
+     "link": "https://biz.heraldcorp.com/article/10957703"
     }
    ]
   },
@@ -262,7 +191,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 14,
+   "n": 15,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -287,36 +216,36 @@
    ]
   },
   {
-   "kw": "박정수",
+   "kw": "고백",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "세계일보",
+    "연합뉴스",
     "조선일보",
     "한국경제"
    ],
-   "n": 11,
+   "n": 8,
    "headlines": [
     {
+     "src": "연합뉴스",
+     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183㎐' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261203056200005"
+    },
+    {
      "src": "동아일보",
-     "title": "박정수, ‘정경호父’ ♥정을영과 25년째 사실혼…압구정 건물도 공개 (유퀴즈)",
-     "link": "https://sports.donga.com/ent/article/all/20261203/135136015/1"
+     "title": "[공식] 황인엽 억대 연봉 직장인…남지현과 ‘찐한 고백’ 출연확정",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135135632/1"
     },
     {
-     "src": "한국경제",
-     "title": "\"팬티만 빼고 벗어야\" 박정수 각오에…한지민 '당황'",
-     "link": "https://www.hankyung.com/article/2026112860817"
+     "src": "동아일보",
+     "title": "황인엽·남지현, ENA ‘찐한 고백: 183Hz’ 주연 확정…2027년 하반기 방송",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135134860/1"
     },
     {
-     "src": "한국경제",
-     "title": "'그사친' 박정수 \"이서진·한지민 어찌나 싸우던지\"",
-     "link": "https://www.hankyung.com/article/202611262435H"
-    },
-    {
-     "src": "세계일보",
-     "title": "박정수, ‘정경호 父’ 정을영에 230억 건물 증여 약속…“증여세 내면 해줄게”",
-     "link": "https://www.segye.com/newsView/20261203502775"
+     "src": "동아일보",
+     "title": "강훈, 이이담에 고백 직전 오의식 쓰러졌다 (뜨거운 안녕)",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135134522/1"
     }
    ]
   },
@@ -355,74 +284,6 @@
    ]
   },
   {
-   "kw": "예능",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이혼 부부들의 연애 예능…디즈니+ '내 X가 결혼한다' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261201073500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "고현정, 15년 만에 예능 MC…토크쇼 '최애의 최애' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261201042600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘돌싱’ 클라라, 10년 만에 韓 예능 복귀…“신동엽이 부르면 어디든”",
-     "link": "https://sports.donga.com/ent/article/all/20261203/135134726/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "이서진·한지민 싸우고, 주헌·정연 '새 짐꾼'…나영석 예능 또 터질까 [종합]",
-     "link": "https://www.hankyung.com/article/202611262495H"
-    }
-   ]
-  },
-  {
-   "kw": "발매",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 트와이스, 日 도쿄 국립경기장 공연 DVD·블루레이 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261203067400005"
-    },
-    {
-     "src": "세계일보",
-     "title": "이무진, 12월 8일 디지털 싱글 ‘파스텔’ 발매… 첫 정규 앨범 발매 앞두고 선공개",
-     "link": "https://www.segye.com/newsView/20261202510427"
-    },
-    {
-     "src": "SBS",
-     "title": "온앤오프, 오늘(2일) 핑클 '화이트' 리메이크 발매…겨울 감성 저격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873631&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "음원 강자 '악뮤' 첫 캐럴 발매…크리스마스 싱글 '손님'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873034&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "유퀴즈",
    "nsrc": 5,
    "srcs": [
@@ -457,11 +318,45 @@
    ]
   },
   {
-   "kw": "직접",
+   "kw": "많이",
    "nsrc": 5,
    "srcs": [
     "SBS",
     "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘천천히 강렬하게’ 송혜교 “공유와 첫 작품, 1년동안 든든…많이 의지”",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135136189/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘천천히 강렬하게’ 송혜교·공유, 첫 호흡…“서로에게 많이 의지했다”",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135136062/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "홍인규, 이대호와 이 정도 사이였어?…“신세 많이 진 동생”",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135134748/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'그사친' 이서진 \"짐꾼 할 나이 지나\"…김용건 \"팔짱 많이 끼더라\"",
+     "link": "https://www.hankyung.com/article/202611262194H"
+    }
+   ]
+  },
+  {
+   "kw": "예능",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
     "연합뉴스",
     "조선일보",
     "한국경제"
@@ -470,23 +365,23 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "박보검, 항공권·호텔 정보 불법 거래에 직접 경고…\"즉시 중단\"",
-     "link": "https://www.yna.co.kr/view/AKR20261202134600005"
+     "title": "이혼 부부들의 연애 예능…디즈니+ '내 X가 결혼한다' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261201073500005"
     },
     {
      "src": "연합뉴스",
-     "title": "전남광주 '작은학교 영화제' 3∼8일 개최…학생들이 직접 제작",
-     "link": "https://www.yna.co.kr/view/AKR20261201052800054"
+     "title": "고현정, 15년 만에 예능 MC…토크쇼 '최애의 최애' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261201042600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘돌싱’ 클라라, 10년 만에 韓 예능 복귀…“신동엽이 부르면 어디든”",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135134726/1"
     },
     {
      "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
-    },
-    {
-     "src": "SBS",
-     "title": "박보검, 항공권·숙소 정보 불법 거래에 직접 경고…\"형사처벌 대상, 즉시 중단하라\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874544&plink=RSSLINK&cooper=RSSREADER"
+     "title": "이서진·한지민 싸우고, 주헌·정연 '새 짐꾼'…나영석 예능 또 터질까 [종합]",
+     "link": "https://www.hankyung.com/article/202611262495H"
     }
    ]
   },
@@ -525,40 +420,6 @@
    ]
   },
   {
-   "kw": "싱글",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 효린, 오늘 디지털 싱글 '마이 산타' 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261130151100005"
-    },
-    {
-     "src": "세계일보",
-     "title": "이무진, 12월 8일 디지털 싱글 ‘파스텔’ 발매… 첫 정규 앨범 발매 앞두고 선공개",
-     "link": "https://www.segye.com/newsView/20261202510427"
-    },
-    {
-     "src": "SBS",
-     "title": "음원 강자 '악뮤' 첫 캐럴 발매…크리스마스 싱글 '손님'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873034&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "英 라이징 팝스타 시에나 스파이로, '어벤져스: 둠스데이' OST 가창…4일 싱글 발매",
-     "link": "https://www.newsis.com/view/NISX20261202_0003892718"
-    }
-   ]
-  },
-  {
    "kw": "등장",
    "nsrc": 4,
    "srcs": [
@@ -567,7 +428,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 12,
+   "n": 14,
    "headlines": [
     {
      "src": "동아일보",
@@ -588,6 +449,72 @@
      "src": "한국경제",
      "title": "HK직캠|서현우, '그윽한 눈빛으로 등장'",
      "link": "https://www.hankyung.com/article/202611297558H"
+    }
+   ]
+  },
+  {
+   "kw": "넷플릭스",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 12,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "넷플릭스 \"광고형 요금제 확대…K-브랜드 해외 접점 넓힌다\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261202033551017"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "넷플릭스 \"광고형 요금제 확대…K-브랜드 해외 접점 넓힌다\"",
+     "link": "https://www.yna.co.kr/view/AKR20261202033500017"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'푸른길', 넷플릭스 비영어권 쇼 1위…공개 2주 만에 정상",
+     "link": "https://www.yna.co.kr/view/AKR20261202034800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 넷플릭스, 마약 실태 다큐 '약한 사람들' 29일 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261201066600005"
+    }
+   ]
+  },
+  {
+   "kw": "박정수",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "박정수, ‘정경호父’ ♥정을영과 25년째 사실혼…압구정 건물도 공개 (유퀴즈)",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135136015/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"팬티만 빼고 벗어야\" 박정수 각오에…한지민 '당황'",
+     "link": "https://www.hankyung.com/article/2026112860817"
+    },
+    {
+     "src": "한국경제",
+     "title": "'그사친' 박정수 \"이서진·한지민 어찌나 싸우던지\"",
+     "link": "https://www.hankyung.com/article/202611262435H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "15년만에 은퇴 번복 박정수 \"비참했지만 엄마는 두려움 없어\"",
+     "link": "https://www.newsis.com/view/NISX20261203_0003893410"
     }
    ]
   },
@@ -625,35 +552,35 @@
    ]
   },
   {
-   "kw": "남경주",
+   "kw": "원이",
    "nsrc": 4,
    "srcs": [
-    "SBS",
-    "뉴시스",
+    "연합뉴스",
     "조선일보",
-    "한겨레"
+    "한겨레",
+    "헤럴드경제"
    ],
    "n": 9,
    "headlines": [
     {
+     "src": "연합뉴스",
+     "title": "유튜브 올해 인기 크리에이터 1위 '원이 채널'…상위 9곡 女가수",
+     "link": "https://www.yna.co.kr/view/AKR20261202054500017"
+    },
+    {
      "src": "한겨레",
-     "title": "유준상, 제자 성폭력 ‘남경주 선처’ 탄원서 사과…“피해자께 또다른 고통”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289925.html"
+     "title": "리센느 원이, ‘충주맨’ 김선태 제치고 올해 최고 인기 유튜버",
+     "link": "https://www.hani.co.kr/arti/culture/music/1290197.html"
     },
     {
-     "src": "SBS",
-     "title": "유준상, '성폭행 혐의' 남경주 탄원서 공식 철회…\"친분에 치우쳐 경솔했다\" 자필 사과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874760&plink=RSSLINK&cooper=RSSREADER"
+     "src": "헤럴드경제",
+     "title": "한국서 딸 낳은 이다해 “中 산후조리원이 훨씬 더 좋아” 극찬한 이유",
+     "link": "https://biz.heraldcorp.com/article/10958071"
     },
     {
-     "src": "SBS",
-     "title": "유준상·송승환, '남경주 탄원서' 논란에 결국 사과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873033&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "유준상, 남경주 선처 탄원서 논란에 결국 사과…\"신중하지 못한 판단\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871477&plink=RSSLINK&cooper=RSSREADER"
+     "src": "조선일보",
+     "title": "[사진]리센느 원이-미나미, 색다른 매력의 공항패션",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/03/GVSTQMZXGQYDAYLBGMZGKMRTMI/"
     }
    ]
   },
@@ -691,6 +618,39 @@
    ]
   },
   {
+   "kw": "작가",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 이창동 감독·오정미 작가, 美고담어워즈 각본상",
+     "link": "https://www.yna.co.kr/view/AKR20261201061100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘천천히 강렬하게’ 노희경 작가 “긴 호흡? 고민 없었다…마음 가는대로 써”",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135136212/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘천천히 강렬하게’ 노희경 작가 “야만과 폭력 아닌 가장 가능성 있던 시대 그린 이야기”",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135136116/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] '천천히 강렬하게' 노희경 작가",
+     "link": "https://www.segye.com/newsView/20261203509156"
+    }
+   ]
+  },
+  {
    "kw": "선정",
    "nsrc": 4,
    "srcs": [
@@ -724,35 +684,35 @@
    ]
   },
   {
-   "kw": "양홍원",
+   "kw": "로맨스",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "연합뉴스",
     "조선일보",
-    "헤럴드경제"
+    "한겨레"
    ],
    "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "래퍼 양홍원, 마포 길거리서 프로듀서와 몸싸움…경찰 출동",
-     "link": "https://www.yna.co.kr/view/AKR20261202122400004"
+     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183㎐' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261203056200005"
     },
     {
-     "src": "헤럴드경제",
-     "title": "래퍼 양홍원, 이혼의 끝은…상의 벗고 거리서 난투극",
-     "link": "https://biz.heraldcorp.com/article/10956706"
-    },
-    {
-     "src": "뉴시스",
-     "title": "양홍원, 길거리 난투극 벌인 류하이프와 초고속 화해",
-     "link": "https://www.newsis.com/view/NISX20261203_0003893632"
+     "src": "한겨레",
+     "title": "K-로맨스 판타지 ‘재혼황후’ 흥행 질주…‘밈’ 공식 또 통했다",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289771.html"
     },
     {
      "src": "뉴시스",
-     "title": "'상의 탈의' 양홍원, 길거리서 프로듀서와 난투극…경찰 출동(종합)",
-     "link": "https://www.newsis.com/view/NISX20261202_0003892640"
+     "title": "우도환·채수빈의 동거 로맨스…'꽃은 미끼야' 내년 방송",
+     "link": "https://www.newsis.com/view/NISX20261203_0003894083"
+    },
+    {
+     "src": "뉴시스",
+     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183Hz' 내년 방송",
+     "link": "https://www.newsis.com/view/NISX20261203_0003893652"
     }
    ]
   },
@@ -856,68 +816,35 @@
    ]
   },
   {
-   "kw": "올해의",
+   "kw": "발매",
    "nsrc": 4,
    "srcs": [
     "SBS",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "멜론 선정 올해의 인디 아티스트에 수민·림킴 등 8팀",
-     "link": "https://www.yna.co.kr/view/AKR20261203063000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "올해의 여성영화인상에 '가능한 사랑' 전도연",
-     "link": "https://www.yna.co.kr/view/AKR20261201116300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 美빌보드 '올해의 아티스트' 그룹 부문 정상…전체 18위",
-     "link": "https://www.yna.co.kr/view/AKR20261201008200075"
-    },
-    {
-     "src": "한겨레",
-     "title": "올해의 여성영화인상 ‘가능한 사랑’ 전도연 선정",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290012.html"
-    }
-   ]
-  },
-  {
-   "kw": "로맨스",
-   "nsrc": 4,
-   "srcs": [
     "뉴시스",
     "연합뉴스",
-    "조선일보",
-    "한겨레"
+    "조선일보"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183㎐' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261203056200005"
+     "title": "[가요소식] 트와이스, 日 도쿄 국립경기장 공연 DVD·블루레이 발매",
+     "link": "https://www.yna.co.kr/view/AKR20261203067400005"
     },
     {
-     "src": "한겨레",
-     "title": "K-로맨스 판타지 ‘재혼황후’ 흥행 질주…‘밈’ 공식 또 통했다",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1289771.html"
+     "src": "SBS",
+     "title": "온앤오프, 오늘(2일) 핑클 '화이트' 리메이크 발매…겨울 감성 저격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873631&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "뉴시스",
-     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183Hz' 내년 방송",
-     "link": "https://www.newsis.com/view/NISX20261203_0003893652"
+     "src": "SBS",
+     "title": "음원 강자 '악뮤' 첫 캐럴 발매…크리스마스 싱글 '손님'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873034&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "뉴시스",
-     "title": "\"째려보고 시비 걸며 시작\"…박정수, '정경호 父' 정을영과 25년 '혐관 로맨스'",
-     "link": "https://www.newsis.com/view/NISX20261202_0003892426"
+     "src": "SBS",
+     "title": "태연, 4집 '언스페셜' 발매…\"지금의 정서 담아\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870937&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -955,68 +882,68 @@
    ]
   },
   {
-   "kw": "아유미",
+   "kw": "찐한",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘42세’ 아유미, 日 파격 노출 화보의 반전…“많이 벗었는데 안 팔려”",
-     "link": "https://sports.donga.com/ent/article/all/20261203/135134212/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "아유미, 일본서 파격 노출 화보 찍었는데…“많이 안 팔려 허무”",
-     "link": "https://www.segye.com/newsView/20261203503274"
-    },
-    {
-     "src": "세계일보",
-     "title": "아유미, 중학생 시절 성인전화에 300만원 썼다…“호기심에 다시 전화”",
-     "link": "https://www.segye.com/newsView/20261203502681"
-    },
-    {
-     "src": "뉴시스",
-     "title": "아유미 \"큰 용기 내 성인 화보 촬영…안 팔려 허무\"",
-     "link": "https://www.newsis.com/view/NISX20261203_0003893398"
-    }
-   ]
-  },
-  {
-   "kw": "공연",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
     "연합뉴스",
-    "조선일보",
-    "한겨레"
+    "조선일보"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[가요소식] 트와이스, 日 도쿄 국립경기장 공연 DVD·블루레이 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261203067400005"
+     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183㎐' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261203056200005"
     },
     {
-     "src": "한겨레",
-     "title": "“라이브클럽서 춤추면 안 돼?”…홍대 공연 관객 3천여명, 마포구청에 민원",
-     "link": "https://www.hani.co.kr/arti/culture/music/1290271.html"
+     "src": "동아일보",
+     "title": "[공식] 황인엽 억대 연봉 직장인…남지현과 ‘찐한 고백’ 출연확정",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135135632/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "황인엽·남지현, ENA ‘찐한 고백: 183Hz’ 주연 확정…2027년 하반기 방송",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135134860/1"
     },
     {
      "src": "뉴시스",
-     "title": "화사, 대만 공연 중 마이크 객석으로 '휙'…놀라 달려갔다",
-     "link": "https://www.newsis.com/view/NISX20261202_0003892165"
+     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183Hz' 내년 방송",
+     "link": "https://www.newsis.com/view/NISX20261203_0003893652"
+    }
+   ]
+  },
+  {
+   "kw": "직접",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박보검, 항공권·호텔 정보 불법 거래에 직접 경고…\"즉시 중단\"",
+     "link": "https://www.yna.co.kr/view/AKR20261202134600005"
     },
     {
-     "src": "조선일보",
-     "title": "\"집안 꼴 잘 돌아간다\" 김윤주, ♥권정열 아내 공연 쏙 빼놓자 제대로 긁혔다",
-     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/03/GM3GIMZYHA4GCMBYGA2TMNBZGY/"
+     "src": "연합뉴스",
+     "title": "전남광주 '작은학교 영화제' 3∼8일 개최…학생들이 직접 제작",
+     "link": "https://www.yna.co.kr/view/AKR20261201052800054"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
+     "link": "https://www.hankyung.com/article/2026120360727"
+    },
+    {
+     "src": "SBS",
+     "title": "박보검, 항공권·숙소 정보 불법 거래에 직접 경고…\"형사처벌 대상, 즉시 중단하라\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874544&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -1120,39 +1047,6 @@
    ]
   },
   {
-   "kw": "까지",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'피의 게임5'부터 '무한상사'까지…웨이브 내년 라인업",
-     "link": "https://www.yna.co.kr/view/AKR20261201048700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘얼짱시대’ 제롬, 레오제이부터 효진초이까지…남다른 인맥",
-     "link": "https://sports.donga.com/ent/article/all/20261202/135134012/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'애정 관계'부터 '오디오 도플갱어'까지…스포티파이 랩드, 신기능 대거 탑재",
-     "link": "https://www.newsis.com/view/NISX20261203_0003893466"
-    },
-    {
-     "src": "뉴시스",
-     "title": "블랙핑크부터 분장놀이까지…국중박, 정부혁신 '은상'",
-     "link": "https://www.newsis.com/view/NISX20261203_0003893762"
-    }
-   ]
-  },
-  {
    "kw": "부터",
    "nsrc": 4,
    "srcs": [
@@ -1186,68 +1080,35 @@
    ]
   },
   {
-   "kw": "이렇게",
+   "kw": "출신",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "세계일보",
+    "연합뉴스",
     "조선일보"
    ],
    "n": 5,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "차승원, 은퇴 후 달라진 현실 “언제 이렇게 늙었냐” (은퇴요원+관리팀)",
-     "link": "https://sports.donga.com/ent/article/all/20261203/135135599/1"
+     "src": "연합뉴스",
+     "title": "미스코리아 출신 방송인 박예빈, 전주시 홍보대사 위촉",
+     "link": "https://www.yna.co.kr/view/AKR20261201066700055"
     },
     {
-     "src": "세계일보",
-     "title": "'프로포폴 자숙' 가인, 4년 공백 깨고 돌아왔다…“세상이 이렇게 돌아가는지 몰랐다”",
-     "link": "https://www.segye.com/newsView/20261203502726"
+     "src": "동아일보",
+     "title": "AOA 출신 지민, 파격 포즈…혀까지 날름 [DA★]",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135135685/1"
     },
     {
      "src": "뉴시스",
-     "title": "추성훈♥야노시호, 이렇게 앳됐나…풋풋한 첫 만남 공개",
-     "link": "https://www.newsis.com/view/NISX20261203_0003893993"
+     "title": "빅뱅 출신 승리 영문 상표권 소멸했다",
+     "link": "https://www.newsis.com/view/NISX20261202_0003893018"
     },
     {
-     "src": "조선일보",
-     "title": "정국, 남의 곡도 6시간 가까이 서서 녹음…코쿤의 감탄, “이렇게 열심히 할 수 있구나\" [핫피플]",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/03/GNTDMZRVMUYTQMZUGFQWENDCGQ/"
-    }
-   ]
-  },
-  {
-   "kw": "아내",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "진성, 혈액암 걸린 자신 위해 산에 오른 아내…곽튜브도 울었다",
-     "link": "https://sports.donga.com/ent/article/all/20261203/135135295/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘박위 아내’ 송지은, 하차설 불식시킨 근황…44일 만에 밝은 미소",
-     "link": "https://sports.donga.com/ent/article/all/20261202/135132852/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "승리 “아내 공항 취재진에 극심한 스트레스, 자궁수축 증세로 응급실行”",
-     "link": "https://biz.heraldcorp.com/article/10956258"
-    },
-    {
-     "src": "SBS",
-     "title": "'틈만나면' 김우빈, 아내 신민아 '유퀴즈' 본방 사수…\"내가 자료화면으로 더 많이 나와\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870494&plink=RSSLINK&cooper=RSSREADER"
+     "src": "뉴시스",
+     "title": "빅뱅 출신 승리, 넷플릭스 마약 다큐 예고편 등장…'버닝썬' 재조명",
+     "link": "https://www.newsis.com/view/NISX20261202_0003892961"
     }
    ]
   },
@@ -1285,39 +1146,6 @@
    ]
   },
   {
-   "kw": "출격",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[공식] 윤나라·박은영·윤남노 ‘아는 형님’ 출격",
-     "link": "https://sports.donga.com/ent/article/all/20261203/135134434/1"
-    },
-    {
-     "src": "SBS",
-     "title": "'나인 투 식스' 고수, 엘리트 본부장으로 본격 출격…박민영X육성재 동공 확장 포착",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873708&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이디오테잎, 내년 '롤라팔루자 베를린' 출격",
-     "link": "https://www.newsis.com/view/NISX20261202_0003893221"
-    },
-    {
-     "src": "조선일보",
-     "title": "'버추얼 아이돌' OWIS 썸머, 위너 강승윤과 'V+ 음악중심' MC 출격..MBC 지상파 입성",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/03/MU3WIZRQGUZGCZRZHBSDONLCMY/"
-    }
-   ]
-  },
-  {
    "kw": "투병",
    "nsrc": 4,
    "srcs": [
@@ -1347,6 +1175,171 @@
      "src": "뉴시스",
      "title": "박정수 갑상샘암 투병…\"면역 무너져 황달·간염까지\"",
      "link": "https://www.newsis.com/view/NISX20261203_0003893406"
+    }
+   ]
+  },
+  {
+   "kw": "공연",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 트와이스, 日 도쿄 국립경기장 공연 DVD·블루레이 발매",
+     "link": "https://www.yna.co.kr/view/AKR20261203067400005"
+    },
+    {
+     "src": "한겨레",
+     "title": "“라이브클럽서 춤추면 안 돼?”…홍대 공연 관객 3천여명, 마포구청에 민원",
+     "link": "https://www.hani.co.kr/arti/culture/music/1290271.html"
+    },
+    {
+     "src": "뉴시스",
+     "title": "화사, 대만 공연 중 마이크 객석으로 '휙'…놀라 달려갔다",
+     "link": "https://www.newsis.com/view/NISX20261202_0003892165"
+    },
+    {
+     "src": "조선일보",
+     "title": "\"집안 꼴 잘 돌아간다\" 김윤주, ♥권정열 아내 공연 쏙 빼놓자 제대로 긁혔다",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/03/GM3GIMZYHA4GCMBYGA2TMNBZGY/"
+    }
+   ]
+  },
+  {
+   "kw": "국제영화",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 전미비평가위원회 올해 톱5 국제영화 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261203048200075"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘가능한 사랑’, 美애틀랜타 비평가협회 국제영화상 수상…연이은 낭보",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135134485/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "이창동 ‘가능한 사랑’, 美 비평가위원회 국제영화 톱5 들었다",
+     "link": "https://biz.heraldcorp.com/article/10957703"
+    },
+    {
+     "src": "조선일보",
+     "title": "‘가능한 사랑’, 전미비평가협회 ‘톱 5 국제영화’ 선정",
+     "link": "https://www.chosun.com/culture-life/culture_general/2026/12/03/XWQOAKEBHRFI5MQAB77DVNBGSI/"
+    }
+   ]
+  },
+  {
+   "kw": "인기",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "유튜브 올해 인기 크리에이터 1위 '원이 채널'…상위 9곡 女가수",
+     "link": "https://www.yna.co.kr/view/AKR20261202054500017"
+    },
+    {
+     "src": "한겨레",
+     "title": "리센느 원이, ‘충주맨’ 김선태 제치고 올해 최고 인기 유튜버",
+     "link": "https://www.hani.co.kr/arti/culture/music/1290197.html"
+    },
+    {
+     "src": "SBS",
+     "title": "'안원잘부' 올해 유튜브 최고 인기 크리에이터 1위",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875079&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "조선일보",
+     "title": "트와이스 나연X에스더 버니, 특별한 만남…‘BABY ANGEL’ 팝업스토어 인기",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/03/GU4WCNRVGJQWKMJQMI2TQYZUGA/"
+    }
+   ]
+  },
+  {
+   "kw": "앞두고",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "세븐틴 호시, 제대 3개월 앞두고 의병전역…'십자인대 완전파열'",
+     "link": "https://www.yna.co.kr/view/AKR20261201081600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘아기상어 크리스마스 스페셜’ 예매 1만 돌파…개봉 앞두고 흥행 청신호",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135134706/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'듄3' 개봉 앞두고 '듄', '듄: 파트 2' 특별관 재개봉",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871684&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "조선일보",
+     "title": "팀 ‘어벤져스’ 내한 앞두고 오늘(3일) 전격 예매 열린다..특별관에 쏠린 눈",
+     "link": "https://www.chosun.com/entertainments/movie/2026/12/03/GQ4GMZLBGBTGMYJQHBQTMYRUME/"
+    }
+   ]
+  },
+  {
+   "kw": "싱글",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 효린, 오늘 디지털 싱글 '마이 산타' 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261130151100005"
+    },
+    {
+     "src": "SBS",
+     "title": "음원 강자 '악뮤' 첫 캐럴 발매…크리스마스 싱글 '손님'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873034&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "英 라이징 팝스타 시에나 스파이로, '어벤져스: 둠스데이' OST 가창…4일 싱글 발매",
+     "link": "https://www.newsis.com/view/NISX20261202_0003892718"
+    },
+    {
+     "src": "조선일보",
+     "title": "트라이댓, 오늘(3일) 일본 싱글 'Rewind' 발매…청량 매력으로 열도 공략",
+     "link": "https://www.chosun.com/entertainments/music/2026/12/03/MI2GGOJXME4TQY3BHEYTQM3EGU/"
     }
    ]
   }
