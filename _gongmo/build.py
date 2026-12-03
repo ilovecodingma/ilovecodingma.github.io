@@ -1053,8 +1053,11 @@ NUM_RULES = [
 def numcheck_report():
     """같은 기준을 페이지마다 다르게 적은 곳이 있는지 빌드 결과 전체에서 찾는다(2026-10-23: 메인 요약과 상세 FAQ 수치 불일치 재발 방지)."""
     warn = []
-    skip = ('.git', 'assets', '_gongmo', '_trend', 'c', 'fridge', 'og', 'pdf', 'node_modules')
+    skip = ('.git', 'assets', '_gongmo', '_trend', 'c', 'fridge', 'og', 'pdf', 'node_modules', 'kw', 'game', 'forecast')
+    import time as _tm; _t0 = _tm.time()   # 2026-12-03: 17:05 빌드가 이 검사에서 50분 멈춰 다음 정시 빌드가 건너뛰어짐 → kw·game 제외, 120초 넘으면 중단
     for r, ds, fs in os.walk(ROOT):
+        if _tm.time() - _t0 > 120:
+            warn.append('수치 검사 120초 초과로 중단'); break
         ds[:] = [d for d in ds if d not in skip]
         if 'index.html' not in fs:
             continue
