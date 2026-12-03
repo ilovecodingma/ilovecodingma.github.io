@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-03 15:00",
+ "updated": "2026-12-03 18:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -15691,7 +15691,7 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "/money/guide/nurse-national-exam-2027-schedule/",
+   "page": "",
    "registered": "2026-11-19",
    "expires": ""
   },
@@ -16134,6 +16134,84 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/shingles-vaccine-eligibility-cost-support-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "2027 표 모음",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/2027-tables-hub/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "1인가구 근로장려금 기준",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "2028학년도 6월 모의평가 날짜",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "2027 논술 일정 대학별",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "2027년 설 연휴",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "2027년 무슨 해·무슨 띠",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
    "registered": "2026-12-03",
    "expires": ""
   },
