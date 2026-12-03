@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04 00:30",
+ "at": "2026-12-04 01:30",
  "nitems": 520,
  "cands": [
   {
@@ -15,7 +15,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 13,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -319,40 +319,6 @@
    ]
   },
   {
-   "kw": "겨울",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 남규리, 9일 겨울 시즌송 '첫눈이 뭐길래'",
-     "link": "https://www.yna.co.kr/view/AKR20261202158400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "원주 단구동 롯데시네마11번가 '겨울 불빛 거리' 조성",
-     "link": "https://www.yna.co.kr/view/AKR20261202045900062"
-    },
-    {
-     "src": "한국경제",
-     "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
-     "link": "https://www.hankyung.com/article/202612023859H"
-    },
-    {
-     "src": "SBS",
-     "title": "온앤오프, 오늘(2일) 핑클 '화이트' 리메이크 발매…겨울 감성 저격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873631&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "직접",
    "nsrc": 5,
    "srcs": [
@@ -496,7 +462,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 12,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -616,39 +582,6 @@
      "src": "동아일보",
      "title": "엔하이픈, 일본 4대 돔 투어 포문…현지 주요 신문 1면 장식",
      "link": "https://sports.donga.com/ent/article/all/20261203/135137479/1"
-    }
-   ]
-  },
-  {
-   "kw": "안보현",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'첫 사극 주연' 안보현 \"피·땀·눈물에 뼈까지 갈아 넣어\"",
-     "link": "https://www.yna.co.kr/view/AKR20261203171400005"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 이성민-안보현 '신의 구슬'",
-     "link": "https://www.segye.com/newsView/20261203512995"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 이성민-수현-안보현 '신의 구슬'",
-     "link": "https://www.segye.com/newsView/20261203512949"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 수현-안보현 '로맨스 기대하세요!'",
-     "link": "https://www.segye.com/newsView/20261203512811"
     }
    ]
   },
@@ -880,6 +813,39 @@
      "src": "뉴시스",
      "title": "장영란도 깜짝, 용산 부잣집 화장실에 수천만원 에르메스가",
      "link": "https://www.newsis.com/view/NISX20261203_0003893669"
+    }
+   ]
+  },
+  {
+   "kw": "겨울",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 남규리, 9일 겨울 시즌송 '첫눈이 뭐길래'",
+     "link": "https://www.yna.co.kr/view/AKR20261202158400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "원주 단구동 롯데시네마11번가 '겨울 불빛 거리' 조성",
+     "link": "https://www.yna.co.kr/view/AKR20261202045900062"
+    },
+    {
+     "src": "한국경제",
+     "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
+     "link": "https://www.hankyung.com/article/202612023859H"
+    },
+    {
+     "src": "SBS",
+     "title": "온앤오프, 오늘(2일) 핑클 '화이트' 리메이크 발매…겨울 감성 저격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873631&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -1339,6 +1305,38 @@
      "src": "SBS",
      "title": "유준상, 남경주 선처 탄원서 논란에 결국 사과…\"신중하지 못한 판단\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871477&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "만원",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "솔비♥이규한, 매니저 시집보내려 1000만원 쐈다…“혼자 남겨두고 가는 게”",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135139825/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "솔비♥이규한, 결혼 앞두고 매니저에 1180만원 선물",
+     "link": "https://www.newsis.com/view/NISX20261203_0003895189"
+    },
+    {
+     "src": "뉴시스",
+     "title": "곽튜브가 입은 옷 얼마길래…롤렉스 시계까지 총 1755만원",
+     "link": "https://www.newsis.com/view/NISX20261203_0003895118"
+    },
+    {
+     "src": "뉴시스",
+     "title": "송은이, 충동적으로 산 오피스텔로 3000만원 벌었다",
+     "link": "https://www.newsis.com/view/NISX20261203_0003893629"
     }
    ]
   }
