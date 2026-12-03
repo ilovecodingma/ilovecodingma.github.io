@@ -1,0 +1,26 @@
+{
+ "page": "/exam/nonsul-2027/",
+ "builder": "C:\\Users\\k\\Desktop\\adsense_sites\\root\\_gongmo\\exam.py table_pages() 186~196줄: nonsul_2026_2027.json 의 행을 (exam_date, university) 순으로 정렬한 뒤, money/guide/<guide_slug>/index.html 이 있는 첫 행의 guide_slug 하나만 「논술 일정 가이드 자세히 보기 →」 링크로 붙인다. exams_2027.json 은 이 페이지에 쓰이지 않는다.",
+ "current": "72행 모두 guide_slug = suneung-2027-after-exam-schedule-nonsul-dates → 페이지 링크는 /money/guide/suneung-2027-after-exam-schedule-nonsul-dates/ 하나뿐",
+ "files": [
+  "C:\\Users\\k\\tools\\marketer\\calendar\\nonsul_2026_2027.json (원본, exam_sync.py 가 이 파일로 exam_data 를 덮어씀)",
+  "C:\\Users\\k\\Desktop\\adsense_sites\\root\\_gongmo\\exam_data\\nonsul_2026_2027.json (사본, 2026-12-04 현재 원본과 바이트 동일)"
+ ],
+ "recommended": {
+  "how": "두 파일 모두에서 72행 전부의 guide_slug 값을 바꾼다. 첫 행만 바꾸면 정렬 순서가 바뀌는 순간 링크가 원래 가이드로 돌아가므로 전체 행을 바꾼다.",
+  "field": "guide_slug",
+  "match": "모든 행 (guide_slug == \"suneung-2027-after-exam-schedule-nonsul-dates\", 72행)",
+  "old": "suneung-2027-after-exam-schedule-nonsul-dates",
+  "new": "essay-exam-2027-university-schedule-guide",
+  "result": "/exam/nonsul-2027/ 하단 「논술 일정 가이드 자세히 보기 →」가 /money/guide/essay-exam-2027-university-schedule-guide/ 로 바뀐다. 수능 이후 일정 가이드로 가는 길은 논술 가이드의 related 두 번째 줄(/money/guide/suneung-2027-after-exam-schedule-nonsul-dates/)로 이어진다.",
+  "check": "money/guide/essay-exam-2027-university-schedule-guide/index.html 존재 확인함(guide_ok 통과)"
+ },
+ "alternative_keep_both": {
+  "how": "두 가이드 링크를 모두 두려면 데이터만으로는 안 되고 exam.py 190·194줄 두 곳을 고쳐야 한다(개발 세션 몫). 데이터 쪽은 일부 행만 essay 가이드로 바꾸고 아래처럼 고유 guide_slug 를 모두 링크한다.",
+  "exam_py_line_190_old": "g = next((r['guide_slug'] for r in ns if guide_ok(r.get('guide_slug'))), '')",
+  "exam_py_line_190_new": "gs = list(dict.fromkeys(r['guide_slug'] for r in ns if guide_ok(r.get('guide_slug'))))",
+  "exam_py_line_194_old": "+ (f'<p><a href=\"/money/guide/{E(g)}/\">논술 일정 가이드 자세히 보기 →</a></p>' if g else '')",
+  "exam_py_line_194_new": "+ ''.join(f'<p><a href=\"/money/guide/{E(g)}/\">논술 일정 가이드 자세히 보기 →</a></p>' for g in gs)"
+ },
+ "reverse_link": "가이드 → 표 페이지 방향은 J_rev.json 의 essay-exam-2027-university-schedule-guide 항목에 넣었다(related 첫 줄 [\"/exam/nonsul-2027/\", \"2027학년도 대학별 논술 시험일 모음 표\"] + 「표를 볼 때 알아둘 점」 마지막 줄에 경로 문장)."
+}
