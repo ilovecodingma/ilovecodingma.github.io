@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>박과장 예측기 — 미래 정보 수요 실험</title>
+<meta name="description" content="AI가 대중이 며칠 뒤 궁금해할 것을 얼마나 미리 맞히는지 실제 검색 데이터로 검증하는 공개 실험 대시보드.">
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--tx:#1d1d1b;--mut:#6b6a63;--bd:#e3e1d8;--ac:#b45309;--ok:#15803d;--no:#b91c1c;--wa:#a16207;--pred:#2563eb}
+@media(prefers-color-scheme:dark){:root{--bg:#161614;--card:#1f1f1c;--tx:#ecebe4;--mut:#a3a29a;--bd:#33332e;--ac:#f59e0b;--ok:#4ade80;--no:#f87171;--wa:#facc15;--pred:#60a5fa}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.6 -apple-system,"Malgun Gothic",sans-serif}
+.w{max-width:1040px;margin:0 auto;padding:16px}
+h1{font-size:22px;margin:6px 0}h2{font-size:17px;margin:22px 0 8px}h3{font-size:15px;margin:14px 0 6px}
+.sub{color:var(--mut);font-size:13px}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:5}
+nav button{border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:7px 12px;border-radius:8px;cursor:pointer;font-size:14px}
+nav button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.k{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px 12px}
+.k b{display:block;font-size:22px}.k span{font-size:12px;color:var(--mut)}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:12px 14px;margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top}
+th{color:var(--mut);font-weight:600}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;border:1px solid var(--bd)}
+.hit{color:var(--ok)}.miss{color:var(--no)}.wait{color:var(--wa)}.unv{color:var(--mut)}
+.flow{display:flex;gap:6px;align-items:stretch;flex-wrap:wrap}.st{flex:1;min-width:130px;background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px}.ar{align-self:center;color:var(--mut)}
+.note{font-size:12px;color:var(--mut)}.warn{background:rgba(180,83,9,.1);border:1px solid var(--ac);border-radius:8px;padding:8px 12px;font-size:13px}
+svg{width:100%;height:auto}details{margin:6px 0}summary{cursor:pointer}
+.bar{height:10px;background:var(--bd);border-radius:5px;overflow:hidden;min-width:60px}.bar i{display:block;height:100%;background:var(--ok)}
+</style></head><body><div class="w">
+<h1>박과장 예측기</h1>
+<div class="sub">AI가 대중이 며칠 뒤 궁금해할 것을 얼마나 미리 맞히는지, 실제 검색 데이터로 검증하는 공개 실험 · <span id="gen"></span></div>
+<div class="warn" style="margin-top:10px">실험 시작 12/3. 적중률은 평가 대상 수가 쌓일수록 의미가 생깁니다. 데이터가 부족한 예측은 실패·성공으로 세지 않고 「검증불가」로 따로 표시합니다. 예측은 한 번 저장하면 수정하지 않습니다.</div>
+<nav id="nav"></nav><div id="view"></div>
+<p class="note">사이트: <a href="/">가난한 박과장</a> · 지표는 Google Trends 상대 관심도(기준 키워드 「<span id="anc"></span>」 대비 비율). 절대 검색량이 아닙니다.</p>
+</div>
+<script>
+var D=null,TAB='main';
+var TABS=[['main','메인'],['flow','데이터 흐름'],['kw','키워드 관측'],['ev','사건 상세'],['perf','연구 성능']];
+function $(s){return document.querySelector(s)}
+function pct(h,n){return n?Math.round(h/n*100)+'%':'-'}
+function esc(s){return String(s==null?'':s).replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function nav(){$('#nav').innerHTML=TABS.map(function(t){return '<button class="'+(t[0]==TAB?'on':'')+'" data-t="'+t[0]+'">'+t[1]+'</button>'}).join('');
+ document.querySelectorAll('#nav button').forEach(function(b){b.onclick=function(){TAB=b.dataset.t;nav();render();location.hash=TAB}})}
+function agg(o,m){var n=0,h=0,u=0,w=0,f=0;[24,72,168].forEach(function(x){var r=o[m+x];n+=r.n;h+=r.hit;u+=r.unv;w+=r.wait;f+=r.miss});return{n:n,h:h,u:u,w:w,f:f}}
+function main(){var c=D.counts,L=D.live;var ev=0,hit=0,unv=0,wait=0;'ABCDE'.split('').forEach(function(m){});
+ var d=agg(L,'D');var ev_n=d.h+d.f;
+ var hz=[24,72,168].map(function(h){var r=L['D'+h];var e=r.hit+r.miss;return '<tr><td>'+h+'시간 후</td><td>'+pct(r.hit,e)+' ('+r.hit+'/'+e+')</td><td>'+r.wait+'</td><td>'+r.unv+'</td></tr>'}).join('');
+ var lead='아직 평가 완료 없음';var okUp=D.events;
+ return '<div class="grid">'+[['오늘 수집',c.raw_today,'누적 '+c.raw_total],['발견한 사건',c.events,'누적'],['미래 질문 후보',c.questions,''],['신규 예측 키워드',c.live_keywords,'실시간 '+c.live_pred+'건'],['평가 완료',ev_n,'D 방식 기준'],['검증 대기',d.w,'검증불가 '+d.u],['과거 재현 예측',c.bf_pred,c.bf_keywords+'개 키워드'],['누적 비용','$'+D.cost.api_usd.toFixed(2),'유료 API 미사용']].map(function(k){return '<div class="k"><span>'+k[0]+'</span><b>'+k[1]+'</b><span>'+k[2]+'</span></div>'}).join('')+'</div>'+
+ '<h2>실시간 예측 적중률 (LLM 사건 분석·방식 D)</h2><div class="card"><table><tr><th>예측 구간</th><th>적중률</th><th>평가 대기</th><th>검증불가</th></tr>'+hz+'</table><p class="note">첫 예측이 12/3에 저장됐으므로 24시간 결과는 12/4, 3일은 12/6, 7일은 12/10 이후 채워집니다. 14일 운영 후 비교 가능.</p></div>'+
+ '<h2>평균 선행 발견 시간</h2><div class="card">'+lead+'</div>'+
+ '<h2>연동 상태</h2><div class="card"><table><tr><th>소스</th><th>상태</th><th>수집</th><th>신규</th></tr>'+D.sources.map(function(s){return '<tr><td>'+s.source+'</td><td class="'+(s.ok?'hit':'miss')+'">'+(s.ok?'성공':'실패 '+esc(s.err))+'</td><td>'+s.n+'</td><td>'+s.new+'</td></tr>'}).join('')+'</table><h3>연동하지 못한 데이터</h3><ul>'+D.unavailable.map(function(u){return '<li>'+esc(u)+'</li>'}).join('')+'</ul></div>'}
+function flow(){var c=D.counts;var st=[['① 수집',c.raw_total+'건','뉴스·트렌드·정부·영상 RSS'],['② 사건 감지',c.events+'건','동일 사건 묶음'],['③ 질문 추론',c.questions+'개','7단계 추론'],['④ 수요 예측',c.live_pred+'건','방식 A~E × 24h·3일·7일'],['⑤ 실제 관측','매일','Google Trends'],['⑥ 성능 평가','자동','적중·실패·검증불가']];
+ return '<div class="flow">'+st.map(function(s,i){return '<div class="st"><b>'+s[0]+'</b><div style="font-size:20px">'+s[1]+'</div><span class="note">'+s[2]+'</span></div>'+(i<5?'<div class="ar">→</div>':'')}).join('')+'</div>'+
+ '<h2>방금 들어온 원본 데이터</h2><div class="card"><table><tr><th>소스</th><th>제목</th><th>게시</th><th>최초 발견</th></tr>'+D.flow_samples.raw.map(function(r){return '<tr><td>'+esc(r.source)+'</td><td>'+esc(r.title)+'</td><td>'+esc(r.published_at)+'</td><td>'+esc(r.first_seen)+'</td></tr>'}).join('')+'</table></div>'+
+ '<h2>단계별 입출력 예</h2>'+D.events.slice(0,3).map(function(e){return '<div class="card"><b>사건:</b> '+esc(e.title)+'<br><span class="note">원본: '+esc(e.sources.join(' / ')||'-')+'</span>'+e.questions.map(function(q){return '<div style="margin-top:6px">→ <b>질문:</b> '+esc(q.question)+'<br>→ <b>예측 키워드:</b> '+q.preds.map(function(p){return esc(p.keyword)+'('+esc((p.m.D&&p.m.D['72']||{}).dir||'-')+')'}).join(', ')+'</div>'}).join('')+'</div>'}).join('')}
+function chart(p){var o=p.obs||[];if(o.length<3)return '<p class="note">관측 데이터 수집 중</p>';
+ var W=640,H=150,P=24;var a=o.map(function(r){return r[2]>0?r[1]/r[2]:0});var mx=Math.max.apply(null,a.concat([0.01]))*1.15;
+ function x(i,n){return P+i*(W-2*P)/(n-1)}function y(v){return H-P-(v/mx)*(H-2*P)}
+ var pts=a.map(function(v,i){return x(i,a.length)+','+y(v)}).join(' ');
+ var last=o[o.length-1][0];var ds=''; // 예측선: 기준(최근3일 평균)에서 예측 구간까지 점선
+ var base=0,bn=0;for(var i=Math.max(0,a.length-4);i<a.length-1;i++){base+=a[i];bn++}base=bn?base/bn:0;
+ var D_=p.m.D||{};var steps={'24':1,'72':3,'168':7};var xs=W-P;var seg='';
+ var predpts=[];['24','72','168'].forEach(function(h){var d=D_[h];if(!d)return;var f=d.dir=='상승'?1.5:d.dir=='하락'?0.6:1;predpts.push([steps[h],base*f,d.dir])});
+ var n=a.length;var ext=n+7;function x2(i){return P+i*(W-2*P)/(ext-1)}
+ var line='';if(predpts.length){line='<polyline fill="none" stroke="var(--pred)" stroke-width="2" stroke-dasharray="5 4" points="'+x2(n-1)+','+y(a[n-1])+' '+predpts.map(function(q){return x2(n-1+q[0])+','+y(q[1])}).join(' ')+'"/>'+predpts.map(function(q){return '<text x="'+x2(n-1+q[0])+'" y="'+(y(q[1])-6)+'" font-size="10" fill="var(--pred)" text-anchor="middle">'+q[2]+'</text>'}).join('')}
+ var real='<polyline fill="none" stroke="var(--ac)" stroke-width="2" points="'+a.map(function(v,i){return x2(i)+','+y(v)}).join(' ')+'"/>';
+ return '<svg viewBox="0 0 '+W+' '+H+'"><line x1="'+P+'" y1="'+(H-P)+'" x2="'+(W-P)+'" y2="'+(H-P)+'" stroke="var(--bd)"/>'+real+line+'<line x1="'+x2(n-1)+'" y1="'+P/2+'" x2="'+x2(n-1)+'" y2="'+(H-P)+'" stroke="var(--mut)" stroke-dasharray="2 3"/><text x="'+x2(n-1)+'" y="10" font-size="10" fill="var(--mut)" text-anchor="middle">관측 끝 '+last+'</text></svg><p class="note">실선=실제 관측(기준 대비 비율), 점선=D 예측 방향(상승 ×1.5·하락 ×0.6로 단순 표시). 관측 끝 이후의 실제값은 채우지 않습니다.</p>'}
+function kw(){var all=[];D.events.forEach(function(e){e.questions.forEach(function(q){q.preds.forEach(function(p){all.push([e,q,p])})})});
+ return all.map(function(t){var p=t[2];var D_=p.m.D||{};return '<div class="card"><b>'+esc(p.keyword)+'</b> <span class="note">예측 생성 '+esc(p.created_at)+(p.already_rising?' · 예측 시점에 이미 상승 중':'')+'</span>'+chart(p)+
+ '<table><tr><th>방식</th><th>24h</th><th>3일</th><th>7일</th></tr>'+'ABCDE'.split('').map(function(m){var r=p.m[m];if(!r)return '';return '<tr><td>'+m+'</td>'+['24','72','168'].map(function(h){var x=r[h];if(!x)return '<td>-</td>';var cl=x.st=='적중'?'hit':x.st=='실패'?'miss':x.st=='검증불가'?'unv':'wait';return '<td>'+x.dir+' <span class="'+cl+'">'+x.st+'</span></td>'}).join('')+'</tr>'}).join('')+'</table></div>'}).join('')||'<p>아직 예측 없음</p>'}
+function ev(){return D.events.map(function(e){return '<div class="card"><h3>'+esc(e.title)+'</h3><p>'+esc(e.summary)+'</p><p class="note">관련: '+esc(e.entities.join(', '))+' · 영향 대중: '+esc(e.audience.join(', '))+' · 후속 일정: '+esc(e.followups.join(', '))+' · 확산 속도: '+esc(e.speed)+'<br>원본 출처(수집된 제목): '+esc(e.sources.join(' / ')||'-')+'</p>'+
+ e.questions.map(function(q){return '<details open><summary><b>질문:</b> '+esc(q.question)+'</summary><div class="note">대중 세분화: '+esc(q.audience.join(', '))+' · 기존 답변: '+esc(q.coverage)+'</div><table><tr><th>추론 단계</th><th>내용</th></tr>'+Object.keys(q.reasoning).map(function(k){return '<tr><td>'+esc(k)+'</td><td>'+esc(q.reasoning[k])+'</td></tr>'}).join('')+'</table>'+
+ q.preds.map(function(p){return '<div style="margin:6px 0">→ <b>'+esc(p.keyword)+'</b> · 근거: '+esc(p.for)+' · 반대 근거: '+esc(p.against)+' · 신뢰도: '+esc(p.conf)+' · 정보 부족: '+esc(p.gap)+' · 생산 우선순위 '+esc(p.prio)+' · 수익화 '+esc(p.money)+'</div>'}).join('')+'</details>'}).join('')+'</div>'}).join('')}
+function perf(){var meth={A:'A 관심도 유지',B:'B 증가율 외삽',C:'C 작년 같은 시기',D:'D LLM 사건·질문 추론',E:'E 복합(B·C·D 다수결)'};
+ function tbl(o,title){return '<h2>'+title+'</h2><div class="card"><table><tr><th>방식</th><th>24h</th><th>3일</th><th>7일</th><th>평가대상/검증불가</th></tr>'+'ABCDE'.split('').map(function(m){var a=agg(o,m);return '<tr><td>'+meth[m]+'</td>'+[24,72,168].map(function(h){var r=o[m+h];var e=r.hit+r.miss;return '<td><div>'+pct(r.hit,e)+' <span class="note">('+r.hit+'/'+e+')</span></div><div class="bar"><i style="width:'+(e?r.hit/e*100:0)+'%"></i></div></td>'}).join('')+'<td>'+(a.h+a.f)+' / '+a.u+'</td></tr>'}).join('')+'</table></div>'}
+ var disc=D.discovery.map(function(r){return '<tr><td>'+(r.ar?'예측 시점에 이미 상승 중':'신규 발견')+'</td><td>'+r.n+'</td><td>'+pct(r.hit,r.n)+'</td></tr>'}).join('')||'<tr><td colspan="3">평가 완료 전</td></tr>';
+ var seg=D.seg.map(function(r){return '<tr><td>'+esc(r.kind=='region'?'지역':'연령·직업 등')+'</td><td>'+esc(r.status)+'</td><td>'+r.n+'</td></tr>'}).join('');
+ var ev=D.by_event.map(function(r){return '<tr><td>'+esc(r.title)+'</td><td>'+r.n+'</td><td>'+(r.hit||0)+'</td><td>'+(r.wait||0)+'</td><td>'+(r.unv||0)+'</td></tr>'}).join('');
+ var bf=D.bf_fail.map(function(r){return '<tr><td>'+esc(r.keyword)+'</td><td>'+r.method+'</td><td>'+r.horizon_h+'h</td><td>'+esc(r.created_at.slice(0,10))+'</td><td>'+r.direction+'</td><td>'+r.actual_dir+'('+(r.actual_ratio||0).toFixed(2)+')</td></tr>'}).join('');
+ return tbl(D.backfill,'과거 재현 실험(참고 지표) — 통계 방식 A·B·C')+'<p class="note">예측 시점 이전 데이터만 사용해 과거 시점별로 재현한 결과. D(LLM)는 과거 뉴스를 시점에 맞게 재현할 수 없어 제외했고, E는 B·C 위주. 기준: 관측비율/기준비율 ≥1.30 상승, ≤0.70 하락, 사이 유지(사전 고정). 적중률에는 검증불가를 넣지 않았습니다.</p>'+
+ tbl(D.live,'실시간 예측 — 모든 방식')+'<h2>신규 발견 vs 이미 상승 중</h2><div class="card"><table><tr><th>구분</th><th>평가 수</th><th>적중률</th></tr>'+disc+'</table></div>'+
+ '<h2>대중 세분화 검증</h2><div class="card"><table><tr><th>구분</th><th>상태</th><th>건수</th></tr>'+(seg||'<tr><td colspan="3">예측 저장 후 표시</td></tr>')+'</table><p class="note">지역 세분화는 Google Trends 지역별 관심도(상위 3곳)로 검증합니다. 연령·성별·직업은 관측 데이터가 없어 「검증불가」로 남깁니다(네이버 데이터랩 키 필요).</p></div>'+
+ '<h2>사건(분야)별</h2><div class="card"><table><tr><th>사건</th><th>예측 수</th><th>적중</th><th>대기</th><th>검증불가</th></tr>'+ev+'</table></div>'+
+ '<h2>실패 사례 표본(과거 재현, 방식 B)</h2><div class="card"><table><tr><th>키워드</th><th>방식</th><th>구간</th><th>예측일</th><th>예측</th><th>실제</th></tr>'+bf+'</table></div>'}
+function render(){var v={main:main,flow:flow,kw:kw,ev:ev,perf:perf}[TAB];$('#view').innerHTML=v()}
+fetch('data.json?'+Date.now()).then(function(r){return r.json()}).then(function(d){D=d;$('#gen').textContent='갱신 '+d.generated_at;$('#anc').textContent=d.anchor;var h=location.hash.slice(1);if(TABS.some(function(t){return t[0]==h}))TAB=h;nav();render()}).catch(function(){$('#view').textContent='데이터를 불러오지 못했습니다.'});
+</script></body></html>
