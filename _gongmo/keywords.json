@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-03 09:00",
+ "updated": "2026-12-03 12:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -15823,6 +15823,318 @@
    "status": "작성",
    "page": "/money/guide/jeongsi-2027-how-to-read-admission-guide/",
    "registered": "2026-11-20",
+   "expires": ""
+  },
+  {
+   "query": "2027 중위소득표 가구원수별",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/median-income-2027-by-household-table/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "2027 기초연금 선정기준액",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/basic-pension-2027-selection-criteria-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "2027 국민연금·건강보험료율표",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/nps-health-insurance-rate-2027-table-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "2027 군인·소방·교정 봉급표",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/military-fire-correction-pay-2027-table-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "2027 최저임금·주휴수당 계산표",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/minimum-wage-2027-weekly-holiday-pay-table-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "근로장려금 소득·재산 기준표",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/eitc-income-asset-criteria-table-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "산재보험료율표",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/industrial-accident-insurance-rate-table-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "2027 군무원 시험일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/military-civilian-2027-exam-schedule-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "2027 임용 1차 일정·인원",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/teacher-exam-2027-first-round-schedule-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "2027 경찰 채용 인원",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/police-recruitment-2027-quota-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "입영 본인선택 3차 결과·4차",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/military-enlistment-2027-third-fourth-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "교사 호봉 계산",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/teacher-salary-step-calculation-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "자동차보험 경력인정 신청",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/car-insurance-career-recognition-how-to-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "채용 전 건강검진 비용",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/pre-employment-health-exam-cost-how-to-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "휴대폰 기기변경 조건",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/phone-device-change-conditions-how-to-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "통장 분실 재발급",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/bankbook-loss-reissue-how-to-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "개인정보 유출 조회·쿠팡 유출 대처",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/personal-data-breach-check-coupang-response-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "2027 정시 원서접수 준비 순서",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/jeongsi-2027-application-schedule-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "2027 정시 가나다군 구조",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/jeongsi-2027-gun-structure-strategy-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "수시 추가합격 발표·확인 방법",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/susi-chunwon-additional-admission-schedule-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "연말정산 준비물 2026년분",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/year-end-tax-settlement-2026-prep-changes-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "정년연장 논의 현황",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/retirement-age-extension-status-pension-wage-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "12월 금통위 기준금리 2026",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/bok-december-rate-meeting-loan-rate-guide/",
+   "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "대상포진 백신 대상·비용·지원",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/shingles-vaccine-eligibility-cost-support-guide/",
+   "registered": "2026-12-03",
    "expires": ""
   },
   {
