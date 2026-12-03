@@ -27,7 +27,9 @@
   "sena": [
    "2_F2_pressC",
    "3_F2_dunk4",
-   "4_L2_ageC"
+   "4_L2_ageC",
+   "F2_dunkR2_1111",
+   "F2_dunkR2_2222"
   ]
  },
  "cook": {
@@ -175,7 +177,11 @@
    "K1_soak",
    "K2_stir",
    "P1_hairdrag",
-   "P3_season"
+   "P3_season",
+   "R2_grill_1111",
+   "R2_grill_2222",
+   "R3_oven_1111",
+   "R3_oven_3333"
   ]
  },
  "extract_h": {
@@ -435,21 +441,142 @@
    "W5_cart"
   ]
  },
+ "satisfy": {
+  "hina": [
+   "M1_slime",
+   "M2_tentacle",
+   "V1_plant_tend",
+   "V2_plant_pollen",
+   "V3_plant_drink"
+  ],
+  "kana": [
+   "M1_slime",
+   "M2_tentacle",
+   "V1_plant_tend",
+   "V2_plant_pollen",
+   "V3_plant_drink"
+  ],
+  "nana": [
+   "M1_slime",
+   "M2_tentacle",
+   "V1_plant_tend",
+   "V2_plant_pollen",
+   "V3_plant_drink"
+  ],
+  "sakura": [
+   "M1_slime",
+   "M2_tentacle",
+   "V1_plant_tend",
+   "V2_plant_pollen",
+   "V3_plant_drink"
+  ],
+  "sena": [
+   "M1_slime",
+   "M2_tentacle",
+   "V1_plant_tend",
+   "V2_plant_pollen",
+   "V3_plant_drink"
+  ]
+ },
  "service": {
   "hina": [
    "R1_barracks_enter",
    "R2_serve_table",
    "R4_morale_up"
   ],
+  "kana": [
+   "R1_barracks_enter",
+   "R2_serve_table",
+   "R4_morale_up"
+  ],
+  "nana": [
+   "R1_barracks_enter",
+   "R2_serve_table",
+   "R4_morale_up"
+  ],
+  "sakura": [
+   "R1_barracks_enter",
+   "R2_serve_table",
+   "R4_morale_up"
+  ],
   "sena": [
    "R1_barracks_enter",
-   "R2_serve_table"
+   "R2_serve_table",
+   "R4_morale_up"
   ]
  },
  "breed": {
   "hina": [
    "goblin_G0_bind",
-   "orc_G0_bind"
+   "orc_G0_bind",
+   "egg_goblin_1111",
+   "egg_goblin_2222",
+   "egg_minotaur_1111",
+   "egg_minotaur_2222",
+   "egg_orc_1111",
+   "egg_orc_2222",
+   "egg_slime_1111",
+   "egg_slime_2222",
+   "egg_tentacle_1111",
+   "egg_tentacle_2222",
+   "mate_goblin_1111",
+   "mate_goblin_2222",
+   "mate_minotaur_1111",
+   "mate_minotaur_2222",
+   "mate_orc_1111",
+   "mate_orc_2222",
+   "mate_slime_1111",
+   "mate_slime_2222",
+   "mate_tentacle_1111",
+   "mate_tentacle_2222"
+  ],
+  "kana": [
+   "egg_goblin_1111",
+   "egg_goblin_2222",
+   "egg_minotaur_1111",
+   "egg_minotaur_2222",
+   "egg_orc_1111",
+   "egg_orc_2222",
+   "egg_slime_1111",
+   "egg_slime_2222",
+   "egg_tentacle_1111",
+   "egg_tentacle_2222"
+  ],
+  "nana": [
+   "egg_goblin_1111",
+   "egg_goblin_2222",
+   "egg_minotaur_1111",
+   "egg_minotaur_2222",
+   "egg_orc_1111",
+   "egg_orc_2222",
+   "egg_slime_1111",
+   "egg_slime_2222",
+   "egg_tentacle_1111",
+   "egg_tentacle_2222"
+  ],
+  "sakura": [
+   "egg_goblin_1111",
+   "egg_goblin_2222",
+   "egg_minotaur_1111",
+   "egg_minotaur_2222",
+   "egg_orc_1111",
+   "egg_orc_2222",
+   "egg_slime_1111",
+   "egg_slime_2222",
+   "egg_tentacle_1111",
+   "egg_tentacle_2222"
+  ],
+  "sena": [
+   "egg_goblin_1111",
+   "egg_goblin_2222",
+   "egg_minotaur_1111",
+   "egg_minotaur_2222",
+   "egg_orc_1111",
+   "egg_orc_2222",
+   "egg_slime_1111",
+   "egg_slime_2222",
+   "egg_tentacle_1111",
+   "egg_tentacle_2222"
   ]
  }
 }
