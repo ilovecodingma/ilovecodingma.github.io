@@ -191,7 +191,7 @@ def table_pages(page):
         body = ('<div class="ex"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험 일정</a> › 논술 시험일</p><h1>2027학년도 대학별 논술 시험일</h1>'
                 '<p>대학별 논술 날짜, 날짜순. 계열마다 날짜 다른 대학은 줄 나눴어. 모집요강으로 다시 확인해.</p>'
                 '<div class="tw"><table><thead><tr><th>대학</th><th>시험일</th><th>대상</th><th>출처</th></tr></thead><tbody>' + tr + '</tbody></table></div>'
-                + (f'<p><a href="/money/guide/{E(g)}/">논술 일정 가이드 자세히 보기 →</a></p>' if g else '') + '<p><a href="/exam/">← 시험 일정 전체</a></p></div>' + CSS)
+                + (f'<p><a href="/money/guide/{E(g)}/">논술 일정 가이드 자세히 보기 →</a></p>' if g else '') + ('<p><a href="/money/guide/essay-exam-2027-university-schedule-guide/">2027 논술 일정 대학별 정리·준비 순서 →</a></p>' if guide_ok('essay-exam-2027-university-schedule-guide') else '') + '<p><a href="/exam/">← 시험 일정 전체</a></p></div>' + CSS)
         page('/exam/nonsul-2027/', '2027학년도 대학별 논술 시험일 모음 — 가난한 박과장', '2027학년도 대학별 논술고사 시험일을 날짜순으로 모아 공식 출처와 함께 정리했어.', body, [('홈', '/'), ('시험 일정', '/exam/'), ('논술 시험일', '/exam/nonsul-2027/')])
         urls.append('/exam/nonsul-2027/')
     return urls
