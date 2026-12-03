@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="rating" content="adult">
+<title>魔装戦姫 ～迷宮飼育～ 体験版（18禁）</title>
+<meta name="description" content="18歳未満閲覧禁止。ダンジョン経営×カードバトルの成人向け基本無料ゲーム「魔装戦姫 ～迷宮飼育～」体験版ページ。">
+<style>
+:root{
+  --bg:#0b0710; --bg2:#150d1f; --panel:#1b1228; --line:#3a2750;
+  --gold:#e0b45a; --gold2:#f7dd9a; --crimson:#b3243f; --text:#ece4f4; --muted:#a898bb;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#2a1240 0%,var(--bg) 60%);color:var(--text);
+  font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;line-height:1.8}
+a{color:var(--gold2)}
+/* 年齢確認ゲート */
+#gate{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:16px;
+  background:rgba(5,3,9,.97)}
+#gate .box{max-width:420px;width:100%;text-align:center;border:1px solid var(--gold);padding:32px 20px;
+  background:linear-gradient(180deg,var(--panel),var(--bg2));box-shadow:0 0 40px #b3243f55}
+#gate .r18{display:inline-block;border:2px solid var(--crimson);color:#ff6b86;font-weight:700;
+  font-family:sans-serif;padding:2px 14px;letter-spacing:.1em;margin-bottom:12px}
+#gate h1{font-size:1.25rem;margin:.2em 0 .6em;color:var(--gold2)}
+#gate p{font-size:.9rem;color:var(--muted);margin:.4em 0 1.2em}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;text-decoration:none;text-align:center;
+  padding:14px 26px;min-width:200px;color:#1a0f00;font-weight:700;letter-spacing:.08em;
+  background:linear-gradient(180deg,var(--gold2),var(--gold));border-radius:3px;
+  box-shadow:0 0 18px #e0b45a66;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.sub{background:transparent;color:var(--muted);border:1px solid var(--line);box-shadow:none;margin-top:10px;min-width:200px}
+.btn.off{opacity:.45;pointer-events:none}
+body.locked main,body.locked header,body.locked footer{display:none}
+body:not(.locked) #gate{display:none}
+/* 本体 */
+header.hero{position:relative;text-align:center;padding:72px 16px 56px;border-bottom:1px solid var(--line);overflow:hidden}
+header.hero::before{content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 50% 30%,#b3243f44,transparent 55%),
+  repeating-linear-gradient(115deg,transparent 0 40px,#ffffff06 40px 41px);pointer-events:none}
+.badge{display:inline-block;font-family:sans-serif;font-size:.78rem;letter-spacing:.2em;color:var(--gold);
+  border:1px solid var(--gold);padding:3px 14px;margin-bottom:18px}
+h1.title{font-size:clamp(1.9rem,7vw,3.4rem);margin:.1em 0;letter-spacing:.08em;color:var(--gold2);
+  text-shadow:0 0 24px #b3243f,0 2px 0 #000}
+.title small{display:block;font-size:.45em;letter-spacing:.3em;color:var(--text);margin-top:.4em}
+.lead{max-width:640px;margin:18px auto 28px;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+main{max-width:880px;margin:0 auto;padding:0 16px 40px}
+section{padding:44px 0 8px}
+h2{font-size:1.3rem;color:var(--gold);letter-spacing:.2em;border-bottom:1px solid var(--line);padding-bottom:8px;margin:0 0 20px}
+h2::before{content:"◆ ";color:var(--crimson)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);padding:16px;border-radius:4px}
+.card b{color:var(--gold2);display:block;margin-bottom:4px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.shot{aspect-ratio:9/16;display:flex;align-items:center;justify-content:center;text-align:center;
+  border:1px dashed var(--line);background:repeating-linear-gradient(45deg,#150d1f,#150d1f 12px,#1b1228 12px 24px);
+  color:var(--muted);font-family:sans-serif;font-size:.85rem;padding:8px}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+ul.plain{padding-left:1.2em;margin:0}
+.note{font-size:.85rem;color:var(--muted)}
+.dl{text-align:center;padding:28px 16px;border:1px solid var(--gold);background:linear-gradient(180deg,var(--panel),var(--bg2));margin-top:8px}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:28px 16px 60px;text-align:center;color:var(--muted);font-size:.8rem}
+</style>
+</head>
+<body class="locked">
+
+<!-- 年齢確認ゲート -->
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <div class="box">
+    <div class="r18">R-18</div>
+    <h1 id="gate-title">年齢確認</h1>
+    <p>このページには成人向けの内容が含まれます。<br>あなたは18歳以上ですか？<br>（高校生を含む18歳未満の方は閲覧できません）</p>
+    <button class="btn" id="yes" type="button">はい（18歳以上）</button><br>
+    <a class="btn sub" id="no" href="https://www.google.co.jp/">いいえ（退出）</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="badge">NEW ・ 基本無料 ・ 体験版公開中</div>
+  <h1 class="title">魔装戦姫<small>～迷宮飼育～</small></h1>
+  <p class="lead">ダンジョンの主となり、攻め込む女ハンターを捕らえ、育て、売り、迷宮を広げる。<br>
+    経営とカードバトルで世界を征服する、成人向けダンジョン経営SLG。</p>
+  <div class="cta">
+    <!-- TODO: 体験版のURLに差し替え -->
+    <a class="btn" id="play-top" href="./play/">体験版をプレイ</a>
+    <a class="btn sub" href="#about">作品紹介へ</a>
+  </div>
+</header>
+
+<main>
+  <section id="about">
+    <h2>作品紹介</h2>
+    <p>パーティーに捨てられたF級の荷物持ちが、ダンジョンコアと契約し「主」になる物語。
+      ハンター協会が送り込む討伐隊を迎え撃ち、捕らえた女性たちを調教・育成して、迷宮を豊かにしていきます。
+      7日ごとに訪れるレイドを耐え抜き、ダンジョン等級F〜SSSの果てにある世界の征服を目指します。</p>
+    <div class="grid">
+      <div class="card"><b>触れると反応するヒロイン</b>調教や状態によって変わる場面。ヒロインごとの場面の解放率を集める楽しみがあります。</div>
+      <div class="card"><b>1人の使い道を選ぶ</b>売る、育てる、部隊に入れる、出撃させる。選んだ使い道で迷宮の姿が変わります。</div>
+      <div class="card"><b>攻めと守りの経営</b>外へ出れば悪名が上がり、レイドは厳しくなる。経営とカードバトルを自動・一括の操作で軽く遊べます。</div>
+      <div class="card"><b>動く・声が出る場面</b>場面は静止画ではなくアニメーションと音声つきで楽しめます。</div>
+    </div>
+  </section>
+
+  <section id="shots">
+    <h2>スクリーンショット</h2>
+    <div class="shots">
+      <!-- TODO: <div class="shot"><img src="shots/01.webp" alt="..."></div> に差し替え。性器は遮蔽済みの画像のみ -->
+      <div class="shot">スクリーンショット 1<br>（ここに画像）</div>
+      <div class="shot">スクリーンショット 2<br>（ここに画像）</div>
+      <div class="shot">スクリーンショット 3<br>（ここに画像）</div>
+      <div class="shot">スクリーンショット 4<br>（ここに画像）</div>
+    </div>
+  </section>
+
+  <section id="demo">
+    <h2>体験版</h2>
+    <div class="dl">
+      <p style="margin-top:0">ラウンド0〜3（約1〜2時間）を無料で遊べます。製品版と同じ表現仕様です。</p>
+      <!-- TODO: 実際のURLに差し替え。差し替えたら class の off を消す -->
+      <a class="btn" id="play" href="./play/">ブラウザでプレイ</a>
+      <a class="btn off" id="download" href="#TODO-demo-download">ダウンロード（Windows）</a>
+      <p class="note" style="margin-bottom:0">※ 準備ができ次第ボタンが有効になります。</p>
+    </div>
+  </section>
+
+  <section id="info">
+    <h2>仕様・表現について</h2>
+    <ul class="plain">
+      <li>ジャンル：ダンジョン経営SLG＋カードバトル（成人向け）</li>
+      <li>価格：基本無料（ゲーム内課金あり）</li>
+      <li>対応：スマホブラウザ（縦画面）／PC</li>
+      <li>登場人物は全員20歳以上の架空の成人です。実写・実在の人物・実在の動物は登場しません。</li>
+      <li>性器は全場面で遮蔽しています。流血・負傷・欠損の描写はありません。</li>
+    </ul>
+  </section>
+
+  <section id="news">
+    <h2>制作の最新情報</h2>
+    <p>制作の進み具合・先行版・追加CGは Ci-en（R-18）で公開しています。</p>
+    <!-- TODO: Ci-en のクリエイターページのURLに差し替え -->
+    <a class="btn off" id="cien" href="#TODO-cien">Ci-en を見る（準備中）</a>
+  </section>
+</main>
+
+<footer>
+  <p>18歳未満の方の閲覧・プレイを禁じます。</p>
+  <p>© 魔装戦姫 製作 ／ 連絡先：sung2011103@naver.com</p>
+</footer>
+
+<script>
+(function(){
+  var KEY="masou_age_ok";
+  function ok(){try{return sessionStorage.getItem(KEY)==="1"}catch(e){return false}}
+  function unlock(){document.body.classList.remove("locked")}
+  if(ok()){unlock()}
+  document.getElementById("yes").addEventListener("click",function(){
+    try{sessionStorage.setItem(KEY,"1")}catch(e){}
+    unlock();window.scrollTo(0,0);
+  });
+})();
+</script>
+</body>
+</html>

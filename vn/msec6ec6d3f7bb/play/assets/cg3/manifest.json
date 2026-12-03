@@ -1,0 +1,383 @@
+{
+ "liquor": {
+  "hina": [
+   "1_L0_pour3",
+   "2_F2_press5",
+   "3_F2_dunk3",
+   "4_L2_barrel"
+  ],
+  "kana": [
+   "1_L0_pour5",
+   "2_F2_press6",
+   "3_F2_dunk4",
+   "4_L2_age5"
+  ],
+  "nana": [
+   "1_L0_pour5",
+   "2_F2_press6",
+   "3_F2_dunk4",
+   "4_L2_age5"
+  ],
+  "sakura": [
+   "1_L0_pour4",
+   "2_F2_press6",
+   "3_F2_dunk4",
+   "4_L2_age5"
+  ],
+  "sena": [
+   "2_F2_pressC",
+   "3_F2_dunk4",
+   "4_L2_ageC"
+  ]
+ },
+ "cook": {
+  "hina": [
+   "B_mill",
+   "B_oven",
+   "B_raw",
+   "B_roast",
+   "B_smoke",
+   "C_grill",
+   "C_hairdrag",
+   "C_mill",
+   "C_raw",
+   "C_roast",
+   "C_smoke",
+   "D_jerky",
+   "D_jerkymill",
+   "D_oven",
+   "D_raw",
+   "D_roast",
+   "D_roastorc",
+   "D_roastorc2",
+   "D_roastrod",
+   "D_roastrod_0b",
+   "D_roastrod_0c",
+   "D_roastsk",
+   "D_roastsk0",
+   "D_roastsk1",
+   "D_smoke",
+   "E_spit",
+   "F0_drag_legs",
+   "F4_carried",
+   "F4_shoulder",
+   "F5_lastface",
+   "F_spit",
+   "F_spit_3_fin3",
+   "F_spit_3_fin4",
+   "F_spit_3_rod",
+   "F_spit_3_rodB",
+   "G_drag",
+   "G_jerky",
+   "G_mill",
+   "G_mortar",
+   "G_mortar2",
+   "G_mortar4",
+   "G_mortar5",
+   "G_spit",
+   "G_usu",
+   "J0_marinate",
+   "J1_in",
+   "J2_mallet",
+   "J2b_pound",
+   "J3_jelly",
+   "K0_slime",
+   "K1_soak",
+   "K2_stir",
+   "K3_jelly",
+   "K4_dessert",
+   "L4_bottle",
+   "P1_hairdrag",
+   "P3_season"
+  ],
+  "kana": [
+   "C_grill",
+   "C_hairdrag",
+   "C_mill",
+   "C_raw",
+   "C_roast",
+   "C_smoke",
+   "D_jerky",
+   "D_jerkymill",
+   "D_oven",
+   "D_raw",
+   "D_roast",
+   "D_roastsk",
+   "D_smoke",
+   "G_drag",
+   "G_spit",
+   "K0_slime",
+   "K1_soak",
+   "K2_stir"
+  ],
+  "nana": [
+   "C_grill",
+   "C_hairdrag",
+   "C_mill",
+   "C_raw",
+   "C_roast",
+   "C_smoke",
+   "D_jerky",
+   "D_jerkymill",
+   "D_oven",
+   "D_raw",
+   "D_roast",
+   "D_roastsk",
+   "D_smoke",
+   "G_drag",
+   "G_spit",
+   "K0_slime",
+   "K1_soak",
+   "K2_stir"
+  ],
+  "sakura": [
+   "C_grill",
+   "C_hairdrag",
+   "C_mill",
+   "C_raw",
+   "C_roast",
+   "C_smoke",
+   "D_jerky",
+   "D_oven",
+   "D_raw",
+   "D_roast",
+   "D_roastsk",
+   "D_smoke",
+   "G_drag",
+   "G_mortar2",
+   "G_spit",
+   "K0_slime",
+   "K1_soak",
+   "K2_stir"
+  ],
+  "sena": [
+   "B_oven",
+   "B_roast",
+   "C_grill",
+   "C_hairdrag",
+   "C_mill",
+   "C_raw",
+   "C_roast",
+   "C_smoke",
+   "D_jerky",
+   "D_jerkymill",
+   "D_oven",
+   "D_raw",
+   "D_roast",
+   "D_roastsk",
+   "D_smoke",
+   "F4_carried",
+   "F5_lastface",
+   "G_drag",
+   "G_mortar2",
+   "G_spit",
+   "K0_slime",
+   "K1_soak",
+   "K2_stir",
+   "P1_hairdrag",
+   "P3_season"
+  ]
+ },
+ "extract_h": {
+  "hina": [
+   "E1_drag",
+   "E2_throw",
+   "E3_clamp",
+   "E4_swallow",
+   "E5_head",
+   "E7_gone",
+   "P1_bottle",
+   "P2_funnel",
+   "P4_tentacle",
+   "S1_rip",
+   "S2_naked",
+   "S3_pinned",
+   "S4_lifted",
+   "T1_rope",
+   "T2_gag",
+   "T3_hang"
+  ]
+ },
+ "state": {
+  "hina": [
+   "S0_captured",
+   "S1_tired",
+   "S2_worn",
+   "S3_sick",
+   "S4_broken",
+   "S5_disposal"
+  ],
+  "kana": [
+   "S0_captured",
+   "S1_tired",
+   "S2_worn",
+   "S3_sick",
+   "S4_broken",
+   "S5_disposal"
+  ],
+  "nana": [
+   "S0_captured",
+   "S1_tired",
+   "S2_worn",
+   "S3_sick",
+   "S4_broken",
+   "S5_disposal"
+  ],
+  "sakura": [
+   "S0_captured",
+   "S1_tired",
+   "S2_worn",
+   "S3_sick",
+   "S4_broken",
+   "S5_disposal"
+  ],
+  "sena": [
+   "S0_captured",
+   "S1_tired",
+   "S2_worn",
+   "S3_sick",
+   "S4_broken",
+   "S5_disposal"
+  ]
+ },
+ "extract_bottle": {
+  "kana": [
+   "D1_digest",
+   "E1_drag",
+   "E2_throw",
+   "E3_clamp",
+   "E4_swallow",
+   "E5_head",
+   "E7_gone",
+   "H1_gas",
+   "H2_dazed",
+   "I1_ahegao",
+   "P1_bottle",
+   "P2_funnel",
+   "P3_enema",
+   "P4_tentacle",
+   "S1_rip",
+   "S2_naked",
+   "S3_pinned",
+   "S4_lifted",
+   "T1_rope",
+   "T2_gag",
+   "T3_hang",
+   "X1_tap",
+   "X3_fill",
+   "X4_shelf",
+   "X5_item"
+  ],
+  "sakura": [
+   "D1_digest",
+   "E1_drag",
+   "E2_throw",
+   "E3_clamp",
+   "E4_swallow",
+   "E5_head",
+   "E7_gone",
+   "H1_gas",
+   "H2_dazed",
+   "I1_ahegao",
+   "I2_fade",
+   "P1_bottle",
+   "P2_funnel",
+   "P4_tentacle",
+   "S1_rip",
+   "S2_naked",
+   "S3_pinned",
+   "S4_lifted",
+   "T1_rope",
+   "T2_gag",
+   "T3_hang",
+   "X1_tap",
+   "X3_fill",
+   "X4_shelf",
+   "X5_item"
+  ],
+  "sena": [
+   "D1_digest",
+   "E1_drag",
+   "E2_throw",
+   "E3_clamp",
+   "E4_swallow",
+   "E5_head",
+   "E7_gone",
+   "H1_gas",
+   "H2_dazed",
+   "I1_ahegao",
+   "I2_fade",
+   "P1_bottle",
+   "P2_funnel",
+   "P3_enema",
+   "P4_tentacle",
+   "S1_rip",
+   "S2_naked",
+   "S3_pinned",
+   "S4_lifted",
+   "T1_rope",
+   "T3_hang",
+   "X1_tap",
+   "X3_fill",
+   "X4_shelf",
+   "X5_item"
+  ]
+ },
+ "ranch": {
+  "hina": [
+   "B1_stud",
+   "B2_preg_pen",
+   "B3_after_birth",
+   "B4_nursery",
+   "P2_feed",
+   "P3_wash",
+   "P4_milk",
+   "P5_inspect",
+   "P7_ship"
+  ],
+  "nana": [
+   "P1_stall",
+   "P2_feed",
+   "P3_wash"
+  ],
+  "sena": [
+   "B1_stud",
+   "B2_preg_pen",
+   "P1_stall",
+   "P2_feed",
+   "P3_wash",
+   "P4_milk",
+   "P5_inspect",
+   "P6_leash",
+   "P7_ship"
+  ]
+ },
+ "farm": {
+  "hina": [
+   "R1_plow",
+   "R2_field"
+  ],
+  "kana": [
+   "R1_plow",
+   "R2_field"
+  ],
+  "nana": [
+   "R1_plow",
+   "R2_field"
+  ],
+  "sakura": [
+   "R1_plow",
+   "R2_field"
+  ],
+  "sena": [
+   "R1_plow",
+   "R2_field"
+  ]
+ },
+ "breed": {
+  "hina": [
+   "goblin_G0_bind",
+   "orc_G0_bind"
+  ]
+ }
+}
