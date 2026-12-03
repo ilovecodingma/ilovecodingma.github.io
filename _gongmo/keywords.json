@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-04 00:00",
+ "updated": "2026-12-04 01:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -16398,8 +16398,8 @@
     "구글트렌드"
    ],
    "score": 7,
-   "status": "작성",
-   "page": "/issue/gov24-disease-documents-online-health-center-1119/",
+   "status": "미작성",
+   "page": "",
    "registered": "2026-11-19",
    "expires": "2026-12-03"
   },
@@ -16435,8 +16435,8 @@
     "구글트렌드"
    ],
    "score": 6,
-   "status": "작성",
-   "page": "/issue/ai-glasses-series-06-leet-case-full-timeline-1119/",
+   "status": "미작성",
+   "page": "",
    "registered": "2026-11-19",
    "expires": "2026-12-03"
   },
@@ -16523,8 +16523,8 @@
     "구글트렌드"
    ],
    "score": 5,
-   "status": "작성",
-   "page": "/issue/dec-1-2-deadlines-suneung-answer-jongbuse-realtor-1127/",
+   "status": "미작성",
+   "page": "",
    "registered": "2026-11-27",
    "expires": "2026-12-03"
   },
