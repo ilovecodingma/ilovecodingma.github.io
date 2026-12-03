@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04 05:30",
+ "at": "2026-12-04 06:30",
  "nitems": 520,
  "cands": [
   {
@@ -15,17 +15,12 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 15,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
      "title": "이다해·세븐 부부, 첫 딸 얻어…결혼 3년 만에 부모 됐다",
      "link": "https://www.yna.co.kr/view/AKR20261201162100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "갓세븐 마크, 팀 내 첫 결혼 발표…\"소중한 사람과 함께하기로\"",
-     "link": "https://www.yna.co.kr/view/AKR20261130064000005"
     },
     {
      "src": "동아일보",
@@ -36,6 +31,11 @@
      "src": "한국경제",
      "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
      "link": "https://www.hankyung.com/article/202611307975H"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘더 시즌즈’ 이창수 PD·유지원 아나운서, 최근 비공개 결혼 ‘KBS 사내 부부 탄생’",
+     "link": "https://www.segye.com/newsView/20261203515444"
     }
    ]
   },
@@ -121,12 +121,17 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 9,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
      "title": "[샷!] \"결국 올 게 왔네요\"…역사의 뒤안길로 가는 음반 매장",
      "link": "https://www.yna.co.kr/view/AKR20261202124700505"
+    },
+    {
+     "src": "동아일보",
+     "title": "김호영, 남들 끌어올리다 결국 번아웃…“위약금 물고 하차하고 싶었다”",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135141004/1"
     },
     {
      "src": "동아일보",
@@ -137,11 +142,6 @@
      "src": "한국경제",
      "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
      "link": "https://www.hankyung.com/article/202611274651H"
-    },
-    {
-     "src": "SBS",
-     "title": "유준상·송승환, '남경주 탄원서' 논란에 결국 사과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873033&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -448,39 +448,6 @@
      "src": "조선일보",
      "title": "[포토] 엔하이픈 성훈, 볼 콕",
      "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/03/GU2TQMZWMY4TMNLCHA4TGMJZME/"
-    }
-   ]
-  },
-  {
-   "kw": "송혜교",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘♥김태술’ 박하나, 2세 얼마나 예쁘려고…송혜교·조인성 보며 태교",
-     "link": "https://sports.donga.com/ent/article/all/20261203/135139279/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "“야만과 폭력 넘어 가능성의 시대로”…‘천천히 강렬하게’ 송혜교·공유, 6080 연예계 생존기(종합)",
-     "link": "https://sports.donga.com/ent/article/all/20261203/135136251/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "노희경이 그린 격동의 연예계…송혜교·공유 첫 호흡 ‘천천히 강렬하게’ (종합)[DA현장]",
-     "link": "https://sports.donga.com/ent/article/all/20261203/135136307/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘천천히 강렬하게’ 송혜교 “공유와 첫 작품, 1년동안 든든…많이 의지”",
-     "link": "https://sports.donga.com/ent/article/all/20261203/135136189/1"
     }
    ]
   },
@@ -1085,7 +1052,7 @@
     "뉴시스",
     "동아일보"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
      "src": "동아일보",
@@ -1117,7 +1084,7 @@
     "뉴시스",
     "동아일보"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
      "src": "동아일보",
@@ -1138,6 +1105,38 @@
      "src": "동아일보",
      "title": "‘천천히 강렬하게’ 공유 “매력적인 캐릭터, 촬영하며 대리만족”",
      "link": "https://sports.donga.com/ent/article/all/20261203/135136197/1"
+    }
+   ]
+  },
+  {
+   "kw": "송혜교",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘♥김태술’ 박하나, 2세 얼마나 예쁘려고…송혜교·조인성 보며 태교",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135139279/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "“야만과 폭력 넘어 가능성의 시대로”…‘천천히 강렬하게’ 송혜교·공유, 6080 연예계 생존기(종합)",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135136251/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "노희경이 그린 격동의 연예계…송혜교·공유 첫 호흡 ‘천천히 강렬하게’ (종합)[DA현장]",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135136307/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘천천히 강렬하게’ 송혜교 “공유와 첫 작품, 1년동안 든든…많이 의지”",
+     "link": "https://sports.donga.com/ent/article/all/20261203/135136189/1"
     }
    ]
   },
@@ -1302,34 +1301,34 @@
    ]
   },
   {
-   "kw": "미소",
+   "kw": "안보현",
    "nsrc": 3,
    "srcs": [
+    "뉴시스",
     "세계일보",
-    "조선일보",
-    "한국경제"
+    "연합뉴스"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "HK직캠|이홍내, '팬들 마음 사로잡는 멋진 미소'",
-     "link": "https://www.hankyung.com/article/202611297562H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 전도연, '여전히 사랑스러운 미소'",
-     "link": "https://www.hankyung.com/article/202611260767H"
+     "src": "연합뉴스",
+     "title": "'첫 사극 주연' 안보현 \"피·땀·눈물에 뼈까지 갈아 넣어\"",
+     "link": "https://www.yna.co.kr/view/AKR20261203171400005"
     },
     {
      "src": "세계일보",
-     "title": "[포토] 하윤경 '행복한 미소'",
-     "link": "https://www.segye.com/newsView/20261203512451"
+     "title": "[포토] 이성민-안보현 '신의 구슬'",
+     "link": "https://www.segye.com/newsView/20261203512995"
     },
     {
      "src": "세계일보",
-     "title": "[포토] 수현 '행복한 미소'",
-     "link": "https://www.segye.com/newsView/20261203512263"
+     "title": "[포토] 이성민-수현-안보현 '신의 구슬'",
+     "link": "https://www.segye.com/newsView/20261203512949"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 수현-안보현 '로맨스 기대하세요!'",
+     "link": "https://www.segye.com/newsView/20261203512811"
     }
    ]
   }
