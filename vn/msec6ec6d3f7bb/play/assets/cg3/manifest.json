@@ -366,7 +366,13 @@
    "B2_preg_pen",
    "B3_after_birth",
    "B4_nursery",
-   "P1_stall"
+   "P1_stall",
+   "P2_feed",
+   "P3_wash",
+   "P4_milk",
+   "P5_inspect",
+   "P6_leash",
+   "P7_ship"
   ],
   "sena": [
    "B1_stud",
@@ -385,23 +391,59 @@
  "farm": {
   "hina": [
    "R1_plow",
-   "R2_field"
+   "R2_field",
+   "W1_plow",
+   "W2_sow",
+   "W3_water",
+   "W4_harvest",
+   "W5_cart"
   ],
   "kana": [
    "R1_plow",
-   "R2_field"
+   "R2_field",
+   "W1_plow",
+   "W2_sow",
+   "W3_water",
+   "W4_harvest",
+   "W5_cart"
   ],
   "nana": [
    "R1_plow",
-   "R2_field"
+   "R2_field",
+   "W1_plow",
+   "W2_sow",
+   "W3_water",
+   "W4_harvest",
+   "W5_cart"
   ],
   "sakura": [
    "R1_plow",
-   "R2_field"
+   "R2_field",
+   "W1_plow",
+   "W2_sow",
+   "W3_water",
+   "W4_harvest",
+   "W5_cart"
   ],
   "sena": [
    "R1_plow",
-   "R2_field"
+   "R2_field",
+   "W1_plow",
+   "W2_sow",
+   "W3_water",
+   "W4_harvest",
+   "W5_cart"
+  ]
+ },
+ "service": {
+  "hina": [
+   "R1_barracks_enter",
+   "R2_serve_table",
+   "R4_morale_up"
+  ],
+  "sena": [
+   "R1_barracks_enter",
+   "R2_serve_table"
   ]
  },
  "breed": {
