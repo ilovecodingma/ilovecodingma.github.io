@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-04 09:00",
+ "updated": "2026-12-04 10:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -16213,6 +16213,110 @@
    "status": "작성",
    "page": "/money/guide/year-2027-zodiac-guide/",
    "registered": "2026-12-03",
+   "expires": ""
+  },
+  {
+   "query": "2026 연말 은행 영업·증시 폐장일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-04",
+   "expires": ""
+  },
+  {
+   "query": "12월 25일·1월 1일 택배 배송",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-04",
+   "expires": ""
+  },
+  {
+   "query": "크리스마스·신정 문 여는 병원·약국 찾기",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-04",
+   "expires": ""
+  },
+  {
+   "query": "수도 계량기 동파 예방·신고 지역별",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-04",
+   "expires": ""
+  },
+  {
+   "query": "에너지바우처 겨울 신청 2026~2027",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-04",
+   "expires": ""
+  },
+  {
+   "query": "유류세 인하 연장 2026년 12월 이후",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-04",
+   "expires": ""
+  },
+  {
+   "query": "2027 신년운세·토정비결 무료로 보는 곳",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-04",
+   "expires": ""
+  },
+  {
+   "query": "어벤져스 둠스데이 개봉일·예매",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-04",
    "expires": ""
   },
   {
