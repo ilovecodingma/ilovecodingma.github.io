@@ -1,20 +1,19 @@
 {
- "at": "2026-12-04 11:30",
- "nitems": 522,
+ "at": "2026-12-04 12:30",
+ "nitems": 524,
  "cands": [
   {
    "kw": "결혼",
-   "nsrc": 7,
+   "nsrc": 6,
    "srcs": [
     "SBS",
     "뉴시스",
-    "세계일보",
     "연합뉴스",
     "조선일보",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 14,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -27,14 +26,14 @@
      "link": "https://www.hankyung.com/article/202611307975H"
     },
     {
-     "src": "세계일보",
-     "title": "‘더 시즌즈’ 이창수 PD·유지원 아나운서, 최근 비공개 결혼 ‘KBS 사내 부부 탄생’",
-     "link": "https://www.segye.com/newsView/20261203515444"
-    },
-    {
      "src": "헤럴드경제",
      "title": "‘90만 유튜버’ 진자림, 깜짝 결혼 발표…26세에 유부녀 된다",
      "link": "https://biz.heraldcorp.com/article/10957845"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "서인영, 예비 신랑 얼굴 공개됐다…‘결혼 D-23’ 웨딩화보 보니",
+     "link": "https://biz.heraldcorp.com/article/10957419"
     }
    ]
   },
@@ -84,7 +83,7 @@
     "연합뉴스",
     "한국경제"
    ],
-   "n": 9,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -102,9 +101,9 @@
      "link": "https://sports.donga.com/ent/article/all/20261204/135141674/1"
     },
     {
-     "src": "동아일보",
-     "title": "에반, 어린 시절 백혈병 투병 고백…결국 눈물 (꼬꼬무)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141446/1"
+     "src": "한국경제",
+     "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
+     "link": "https://www.hankyung.com/article/202611274651H"
     }
    ]
   },
@@ -212,40 +211,6 @@
    ]
   },
   {
-   "kw": "직접",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박보검, 항공권·호텔 정보 불법 거래에 직접 경고…\"즉시 중단\"",
-     "link": "https://www.yna.co.kr/view/AKR20261202134600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "전남광주 '작은학교 영화제' 3∼8일 개최…학생들이 직접 제작",
-     "link": "https://www.yna.co.kr/view/AKR20261201052800054"
-    },
-    {
-     "src": "동아일보",
-     "title": "류승룡, 에르메스 가죽 구해 아내 가방 직접 만들었다",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141473/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
-    }
-   ]
-  },
-  {
    "kw": "이창동",
    "nsrc": 5,
    "srcs": [
@@ -314,107 +279,6 @@
    ]
   },
   {
-   "kw": "이유",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "45세 한가인, 볼살 빠진 이유 있었다…“치아교정으로 밥 잘 못 먹어”",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141442/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "로봇이 “심장에 녹이 스는 것만 같다”고 말한 이유 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1290480.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "한국서 딸 낳은 이다해 “中 산후조리원이 훨씬 더 좋아” 극찬한 이유",
-     "link": "https://biz.heraldcorp.com/article/10958071"
-    }
-   ]
-  },
-  {
-   "kw": "됐다",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이다해·세븐 부부, 첫 딸 얻어…결혼 3년 만에 부모 됐다",
-     "link": "https://www.yna.co.kr/view/AKR20261201162100005"
-    },
-    {
-     "src": "세계일보",
-     "title": "박주호·안나 부부, 네 아이 부모 됐다…\"韓서 태어난 첫 아기\"",
-     "link": "https://www.segye.com/newsView/20261204502627"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "금연 성공한 이선민 “몸무게 101kg…담배 끊으면 살이 찐다는 말 믿게 됐다”",
-     "link": "https://biz.heraldcorp.com/article/10959098"
-    },
-    {
-     "src": "뉴시스",
-     "title": "KBS 이창수 PD·유지원 아나운서, 사내 부부 됐다",
-     "link": "https://www.newsis.com/view/NISX20261203_0003894381"
-    }
-   ]
-  },
-  {
-   "kw": "내년",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "우도환·채수빈의 로맨스…'꽃은 미끼야' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261203163900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "방미통위 내년 예산 3천189억원…올해보다 21.2% 증액",
-     "link": "https://www.yna.co.kr/view/AKR20261203122700017"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183㎐' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261203056200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "남주혁·한소희의 누아르 로코…tvN '하트비트' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261202077100005"
-    }
-   ]
-  },
-  {
    "kw": "빌보드",
    "nsrc": 4,
    "srcs": [
@@ -423,8 +287,13 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 9,
+   "n": 10,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 빌보드 재팬 연간차트 '핫 앨범' 정상…\"상반기 이어 영광\"",
+     "link": "https://www.yna.co.kr/view/AKR20261204080300005"
+    },
     {
      "src": "연합뉴스",
      "title": "캐럴의 계절이 왔다…'라스트 크리스마스' 등 빌보드 '톱 10'",
@@ -439,44 +308,39 @@
      "src": "한국경제",
      "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
      "link": "https://www.hankyung.com/article/202612023787H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "방탄소년단 '아리랑', 빌보드 재팬 연간 '핫 앨범' 1위",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895385"
     }
    ]
   },
   {
-   "kw": "별세",
+   "kw": "미모",
    "nsrc": 4,
    "srcs": [
-    "SBS",
-    "연합뉴스",
-    "한겨레",
+    "뉴시스",
+    "세계일보",
+    "조선일보",
     "한국경제"
    ],
-   "n": 8,
+   "n": 9,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "제임스 브라운부터 힙합까지…'펑크의 영웅' 메이시오 파커 별세",
-     "link": "https://www.yna.co.kr/view/AKR20261204054400009"
+     "src": "한국경제",
+     "title": "HK직캠|장혜진, '세월을 거스르는 눈부신 미모'",
+     "link": "https://www.hankyung.com/article/202611297563H"
     },
     {
-     "src": "연합뉴스",
-     "title": "하일성과 야구, 오관영과 배구…유수호 前 KBS 스포츠캐스터 별세",
-     "link": "https://www.yna.co.kr/view/AKR20261204023800505"
+     "src": "세계일보",
+     "title": "[포토] 걸그룹 A2O LITE 오아 '완벽한 미모'",
+     "link": "https://www.segye.com/newsView/20261204507975"
     },
     {
-     "src": "연합뉴스",
-     "title": "'오스카 2관왕' 영국 배우 마이클 케인 93세로 별세",
-     "link": "https://www.yna.co.kr/view/AKR20261202008600085"
+     "src": "세계일보",
+     "title": "[포토] A2O LITE 보라 '눈부신 미모'",
+     "link": "https://www.segye.com/newsView/20261204507952"
     },
     {
-     "src": "연합뉴스",
-     "title": "'옥경이'·'빈 잔' 노랫말 쓴 작사가 조운파 별세",
-     "link": "https://www.yna.co.kr/view/AKR20261201188200005"
+     "src": "세계일보",
+     "title": "[포토] A2O LITE 오아 '빛나는 미모'",
+     "link": "https://www.segye.com/newsView/20261204507234"
     }
    ]
   },
@@ -514,39 +378,6 @@
    ]
   },
   {
-   "kw": "전현무",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 전현무·장도연·리센느 미나미, 'MBC 방송연예대상' MC",
-     "link": "https://www.yna.co.kr/view/AKR20261203174100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "전현무, 카투사 시절 미군도 이겼다…“150명 중 3등” (사당귀)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141692/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "전현무 꺼드럭, 카투사 시절 어땠길래…“150명 중 3등” (사당귀)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141559/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "전현무 \"나이는 숫자에 불과…제2의 여친 있다\"",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895726"
-    }
-   ]
-  },
-  {
    "kw": "스포티파",
    "nsrc": 4,
    "srcs": [
@@ -576,6 +407,39 @@
      "src": "SBS",
      "title": "BTS, 스포티파이서 '올해 최대 스트리밍 가수' 5위",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877029&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "이유",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "한겨레",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "로봇이 “심장에 녹이 스는 것만 같다”고 말한 이유 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1290480.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
+     "link": "https://www.hankyung.com/article/2026120360727"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "한가인, 볼살 빠진 이유 알고보니…“치아교정으로 밥 잘 못 먹어”",
+     "link": "https://biz.heraldcorp.com/article/10959261"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "한국서 딸 낳은 이다해 “中 산후조리원이 훨씬 더 좋아” 극찬한 이유",
+     "link": "https://biz.heraldcorp.com/article/10958071"
     }
    ]
   },
@@ -618,8 +482,8 @@
    "srcs": [
     "SBS",
     "뉴시스",
-    "연합뉴스",
-    "조선일보"
+    "동아일보",
+    "연합뉴스"
    ],
    "n": 5,
    "headlines": [
@@ -627,6 +491,11 @@
      "src": "연합뉴스",
      "title": "[가요소식] 트와이스, 日 도쿄 국립경기장 공연 DVD·블루레이 발매",
      "link": "https://www.yna.co.kr/view/AKR20261203067400005"
+    },
+    {
+     "src": "동아일보",
+     "title": "“앨범 발매 정말 행복해” …‘NCT 출신’ 마크, 솔로로 새 챕터 (종합)[DA현장]",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135143210/1"
     },
     {
      "src": "SBS",
@@ -637,11 +506,39 @@
      "src": "SBS",
      "title": "음원 강자 '악뮤' 첫 캐럴 발매…크리스마스 싱글 '손님'",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873034&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "고백",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183㎐' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261203056200005"
+    },
+    {
+     "src": "한국경제",
+     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
+     "link": "https://www.hankyung.com/article/202612036358H"
     },
     {
      "src": "뉴시스",
-     "title": "트와이스, 도쿄 국립경기장 입성 실황 DVD·블루레이 발매",
-     "link": "https://www.newsis.com/view/NISX20261203_0003894984"
+     "title": "이지아, 싫은 게 이렇게 많았나…거침없는 고백",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895507"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김호영, 번아웃 고백 \"위약금 내고 공연 하차 고민\"",
+     "link": "https://www.newsis.com/view/NISX20261203_0003895187"
     }
    ]
   },
@@ -675,6 +572,39 @@
      "src": "SBS",
      "title": "김우빈, 파도 파도 미담만…\"드라마 촬영 10개월간 야구부 학생 배우들 밥 샀다\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872581&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "직접",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박보검, 항공권·호텔 정보 불법 거래에 직접 경고…\"즉시 중단\"",
+     "link": "https://www.yna.co.kr/view/AKR20261202134600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전남광주 '작은학교 영화제' 3∼8일 개최…학생들이 직접 제작",
+     "link": "https://www.yna.co.kr/view/AKR20261201052800054"
+    },
+    {
+     "src": "동아일보",
+     "title": "류승룡, 에르메스 가죽 구해 아내 가방 직접 만들었다",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135141473/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
+     "link": "https://www.hankyung.com/article/2026120360727"
     }
    ]
   },
@@ -745,72 +675,6 @@
    ]
   },
   {
-   "kw": "트로트",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "장윤정, 트로트 후배들 향해 작심 발언…“선배 노래가 네 거야?”",
-     "link": "https://www.segye.com/newsView/20261204502745"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "장윤정 “네 노래냐? 선배님 노래라고 얘기해”…트로트 후배들에 작심 발언",
-     "link": "https://biz.heraldcorp.com/article/10958778"
-    },
-    {
-     "src": "뉴시스",
-     "title": "장윤정, 트로트 후배에 작심 발언 \"선배 곡이 네 노래냐?\"",
-     "link": "https://www.newsis.com/view/NISX20261203_0003895186"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'트로트 4대천왕' 준결선 16인 확정…김용빈 1위·이찬원 2위",
-     "link": "https://www.newsis.com/view/NISX20261203_0003893722"
-    }
-   ]
-  },
-  {
-   "kw": "대상",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 전현무·장도연·리센느 미나미, 'MBC 방송연예대상' MC",
-     "link": "https://www.yna.co.kr/view/AKR20261203174100005"
-    },
-    {
-     "src": "한겨레",
-     "title": "홍이현숙 작가·윤원화 평론가 등 월간미술대상 수상",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290515.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "박보검, 항공권·호텔 정보 불법 거래에 직접 경고…“형사처벌 대상”",
-     "link": "https://www.segye.com/newsView/20261203505844"
-    },
-    {
-     "src": "SBS",
-     "title": "박보검, 항공권·숙소 정보 불법 거래에 직접 경고…\"형사처벌 대상, 즉시 중단하라\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874544&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "한국",
    "nsrc": 4,
    "srcs": [
@@ -844,35 +708,68 @@
    ]
   },
   {
-   "kw": "고백",
+   "kw": "상위",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
-    "동아일보",
+    "세계일보",
     "연합뉴스",
-    "한국경제"
+    "헤럴드경제"
    ],
    "n": 4,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183㎐' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261203056200005"
+     "title": "유튜브 올해 인기 크리에이터 1위 '원이 채널'…상위 9곡 女가수",
+     "link": "https://www.yna.co.kr/view/AKR20261202054500017"
     },
     {
-     "src": "동아일보",
-     "title": "에반, 어린 시절 백혈병 투병 고백…결국 눈물 (꼬꼬무)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141446/1"
+     "src": "세계일보",
+     "title": "한가인, 상위 1% 영재 딸 키운 비결 공개…“하루 종일 책 읽어줘”",
+     "link": "https://www.segye.com/newsView/20261204503057"
     },
     {
-     "src": "한국경제",
-     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
-     "link": "https://www.hankyung.com/article/202612036358H"
+     "src": "헤럴드경제",
+     "title": "한가인 “밥 먹고 하루 종일 읽어줬다”…상위 1% 영재 딸 키운 비결은 ‘책’",
+     "link": "https://biz.heraldcorp.com/article/10959301"
     },
     {
      "src": "뉴시스",
-     "title": "김호영, 번아웃 고백 \"위약금 내고 공연 하차 고민\"",
-     "link": "https://www.newsis.com/view/NISX20261203_0003895187"
+     "title": "한가인, 딸 상위 1% 영재로 키운 비결 \"하루 종일 책만 읽어줘\"",
+     "link": "https://www.newsis.com/view/NISX20261203_0003895192"
+    }
+   ]
+  },
+  {
+   "kw": "됐다",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "이다해·세븐 부부, 첫 딸 얻어…결혼 3년 만에 부모 됐다",
+     "link": "https://www.yna.co.kr/view/AKR20261201162100005"
+    },
+    {
+     "src": "세계일보",
+     "title": "박주호·안나 부부, 네 아이 부모 됐다…\"韓서 태어난 첫 아기\"",
+     "link": "https://www.segye.com/newsView/20261204502627"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "금연 성공한 이선민 “몸무게 101kg…담배 끊으면 살이 찐다는 말 믿게 됐다”",
+     "link": "https://biz.heraldcorp.com/article/10959098"
+    },
+    {
+     "src": "뉴시스",
+     "title": "KBS 이창수 PD·유지원 아나운서, 사내 부부 됐다",
+     "link": "https://www.newsis.com/view/NISX20261203_0003894381"
     }
    ]
   },
@@ -976,39 +873,6 @@
    ]
   },
   {
-   "kw": "아이",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "40세 스윙스, 달라진 결혼관…“가정 꾸리고 아이 갖고 싶어”",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141797/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "박주호·안나 부부, 네 아이 부모 됐다…\"韓서 태어난 첫 아기\"",
-     "link": "https://www.segye.com/newsView/20261204502627"
-    },
-    {
-     "src": "뉴시스",
-     "title": "박주호♥안나, 넷째 딸 품에 안았다 \"韓서 태어난 첫 아이\"",
-     "link": "https://www.newsis.com/view/NISX20261203_0003895185"
-    },
-    {
-     "src": "조선일보",
-     "title": "'8살 연하♥' 슬리피, 두 아이 위해 문신 제거..\"10배 더 아파\"('아침마당')[핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/04/ME3TEMTFGE3DGMZTGM2WKNBQGQ/"
-    }
-   ]
-  },
-  {
    "kw": "작심",
    "nsrc": 4,
    "srcs": [
@@ -1075,35 +939,34 @@
    ]
   },
   {
-   "kw": "장윤정",
-   "nsrc": 4,
+   "kw": "내년",
+   "nsrc": 3,
    "srcs": [
     "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
+    "연합뉴스",
+    "한국경제"
    ],
-   "n": 4,
+   "n": 11,
    "headlines": [
     {
-     "src": "세계일보",
-     "title": "장윤정, 트로트 후배들 향해 작심 발언…“선배 노래가 네 거야?”",
-     "link": "https://www.segye.com/newsView/20261204502745"
+     "src": "연합뉴스",
+     "title": "우도환·채수빈의 로맨스…'꽃은 미끼야' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261203163900005"
     },
     {
-     "src": "헤럴드경제",
-     "title": "장윤정 “네 노래냐? 선배님 노래라고 얘기해”…트로트 후배들에 작심 발언",
-     "link": "https://biz.heraldcorp.com/article/10958778"
+     "src": "연합뉴스",
+     "title": "방미통위 내년 예산 3천189억원…올해보다 21.2% 증액",
+     "link": "https://www.yna.co.kr/view/AKR20261203122700017"
     },
     {
-     "src": "뉴시스",
-     "title": "장윤정, 트로트 후배에 작심 발언 \"선배 곡이 네 노래냐?\"",
-     "link": "https://www.newsis.com/view/NISX20261203_0003895186"
+     "src": "연합뉴스",
+     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183㎐' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261203056200005"
     },
     {
-     "src": "조선일보",
-     "title": "장윤정, 트로트 후배들에 “네 노래야?” 일침…커버 무대서 원곡 가수 언급 당부 [Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/04/MZRWCYTBHE3DQODFGFRGINJZHE/"
+     "src": "연합뉴스",
+     "title": "남주혁·한소희의 누아르 로코…tvN '하트비트' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261202077100005"
     }
    ]
   },
@@ -1140,34 +1003,66 @@
    ]
   },
   {
-   "kw": "데뷔",
+   "kw": "얼굴",
    "nsrc": 3,
    "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
+    "뉴시스",
+    "조선일보",
+    "헤럴드경제"
    ],
    "n": 8,
    "headlines": [
     {
+     "src": "헤럴드경제",
+     "title": "문채원, 피부 시술 받고 날벼락 “뼈 때리는 느낌…얼굴 수박처럼 부어”",
+     "link": "https://biz.heraldcorp.com/article/10958726"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "서인영, 예비 신랑 얼굴 공개됐다…‘결혼 D-23’ 웨딩화보 보니",
+     "link": "https://biz.heraldcorp.com/article/10957419"
+    },
+    {
+     "src": "뉴시스",
+     "title": "한가인, 출산 후 치아까지 틀어져 \"얼굴 볼살 쫙 빠져\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895544"
+    },
+    {
+     "src": "뉴시스",
+     "title": "간미연 \"얼굴 옆머리 양면테이프로 붙였다…루머 사실\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895282"
+    }
+   ]
+  },
+  {
+   "kw": "별세",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
      "src": "연합뉴스",
-     "title": "[가요소식] 베이비몬스터, 데뷔 첫 중남미·유럽 투어",
-     "link": "https://www.yna.co.kr/view/AKR20261203059200005"
+     "title": "제임스 브라운부터 힙합까지…'펑크의 영웅' 메이시오 파커 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261204054400009"
     },
     {
      "src": "연합뉴스",
-     "title": "[가요소식] 있지, 일본 데뷔 5주년 기념 디지털 베스트 앨범",
-     "link": "https://www.yna.co.kr/view/AKR20261202161900005"
+     "title": "하일성과 야구, 오관영과 배구…유수호 前 KBS 스포츠캐스터 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261204023800505"
     },
     {
      "src": "연합뉴스",
-     "title": "아이브, 오늘 데뷔 5주년…\"말하지 않아도 통해, 더 단단해졌다\"",
-     "link": "https://www.yna.co.kr/view/AKR20261201099300005"
+     "title": "'오스카 2관왕' 영국 배우 마이클 케인 93세로 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261202008600085"
     },
     {
      "src": "연합뉴스",
-     "title": "엑소 새 유닛 카이세훈 데뷔…\"마성의 춤 보여주겠다\"",
-     "link": "https://www.yna.co.kr/view/AKR20261201041600005"
+     "title": "'옥경이'·'빈 잔' 노랫말 쓴 작사가 조운파 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261201188200005"
     }
    ]
   },
@@ -1204,66 +1099,34 @@
    ]
   },
   {
-   "kw": "미모",
+   "kw": "재팬",
    "nsrc": 3,
    "srcs": [
     "뉴시스",
-    "조선일보",
-    "한국경제"
+    "연합뉴스",
+    "조선일보"
    ],
-   "n": 7,
+   "n": 6,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "HK직캠|장혜진, '세월을 거스르는 눈부신 미모'",
-     "link": "https://www.hankyung.com/article/202611297563H"
+     "src": "연합뉴스",
+     "title": "BTS, 빌보드 재팬 연간차트 '핫 앨범' 정상…\"상반기 이어 영광\"",
+     "link": "https://www.yna.co.kr/view/AKR20261204080300005"
     },
     {
      "src": "뉴시스",
-     "title": "51세 우희진, 어쩜 이렇게 안 늙나…여전한 청순 미모",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895399"
+     "title": "방탄소년단 '아리랑', 빌보드 재팬 연간 '핫 앨범' 1위",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895385"
     },
     {
      "src": "조선일보",
-     "title": "[사진]QWER 시연, 물오른 미모",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/MEZDGMZSHEYTCYTGMU3GMOJSMI/"
+     "title": "코르티스, 日서 해외가수 중 최고 기록 세웠다…빌보드 재팬 연간 차트 ‘히트시커스 송’ 3위",
+     "link": "https://www.chosun.com/entertainments/music/2026/12/04/GFSGMYJRG5STSY3DHA2WKOJXGU/"
     },
     {
      "src": "조선일보",
-     "title": "[사진]미야오 엘라, 깜찍 고양이 미모",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GFSDSYLBMVSDINZTGBTGCOLEME/"
-    }
-   ]
-  },
-  {
-   "kw": "얼굴",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "헤럴드경제",
-     "title": "문채원, 피부 시술 받고 날벼락 “뼈 때리는 느낌…얼굴 수박처럼 부어”",
-     "link": "https://biz.heraldcorp.com/article/10958726"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "서인영, 예비 신랑 얼굴 공개됐다…‘결혼 D-23’ 웨딩화보 보니",
-     "link": "https://biz.heraldcorp.com/article/10957419"
-    },
-    {
-     "src": "뉴시스",
-     "title": "한가인, 출산 후 치아까지 틀어져 \"얼굴 볼살 쫙 빠져\"",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895544"
-    },
-    {
-     "src": "뉴시스",
-     "title": "간미연 \"얼굴 옆머리 양면테이프로 붙였다…루머 사실\"",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895282"
+     "title": "앤팀, 2년 연속 빌보드 재팬 휩쓸었다…연간 음반판매차트 ‘톱10’ 두 작품 포진",
+     "link": "https://www.chosun.com/entertainments/music/2026/12/04/MU3DEMRSMI3DONLEHBQWKODGME/"
     }
    ]
   },
@@ -1328,6 +1191,134 @@
      "src": "SBS",
      "title": "신민아, '할리우드 한인 리더' 여우주연상 수상자 선정",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877030&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "마크",
+   "nsrc": 3,
+   "srcs": [
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "“앨범 발매 정말 행복해” …‘NCT 출신’ 마크, 솔로로 새 챕터 (종합)[DA현장]",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135143210/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "마크 “새 앨범, 부담 많고 막막…일기장처럼 다 표현했다”",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135143184/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘NCT 출신’ 마크, 솔로로 새 출발 “랩·춤 사랑하지만…”",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135143111/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "마크 “질문으로 된 타이틀 곡 제목, 터닝 포인트 같았다”",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135142975/1"
+    }
+   ]
+  },
+  {
+   "kw": "아내",
+   "nsrc": 3,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "태진아, 치매 아내 7년째 간병…노래하다 울컥 (금타는 금요일)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135141988/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "태진아, 7년째 치매 아내 간병…결국 눈물의 열창 (금타는 금요일)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135141674/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "류승룡, 에르메스 가죽 구해 아내 가방 직접 만들었다",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135141473/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘이혼숙려캠프’ 캐나다 남편 “주 4~5회 부부관계 원해”…아내 “미쳤나?”",
+     "link": "https://www.segye.com/newsView/20261204502907"
+    }
+   ]
+  },
+  {
+   "kw": "글로벌",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "신라면세점, 신규 홍보모델에 글로벌 K팝 그룹 '앤팀' 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261204028400030"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 스포티파이 글로벌 연간 스트리밍 5위…'아리랑' 앨범 2위(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261203020051075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "케데헌 '골든', 올해 애플뮤직 글로벌 '톱 100' 4위",
+     "link": "https://www.yna.co.kr/view/AKR20261201047100005"
+    },
+    {
+     "src": "뉴시스",
+     "title": "방탄소년단·캣츠아이, 스포티파이 글로벌 강세…국내선 K-팝 신예 약진(종합)",
+     "link": "https://www.newsis.com/view/NISX20261203_0003894861"
+    }
+   ]
+  },
+  {
+   "kw": "인사",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[인사] YTN",
+     "link": "https://www.yna.co.kr/view/AKR20261202168500005"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[인사] KBS",
+     "link": "https://www.newsis.com/view/NISX20261203_0003894859"
+    },
+    {
+     "src": "조선일보",
+     "title": "[사진]몬스타엑스 셔누, 반가운 인사",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/MVRTCNDBGA2TSMLCGA2DMYRWMM/"
+    },
+    {
+     "src": "조선일보",
+     "title": "김수현, 누명 벗고 활짝 웃었다... ‘손하트+90도 인사’로 당당한 복귀 [Oh!쎈 이슈]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/04/G5SGIMZWHFTDAYZWMFSWIMRRMM/"
     }
    ]
   }
