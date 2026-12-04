@@ -610,22 +610,26 @@
  },
  "punish": {
   "hina": [
+   "J0_drag",
    "J1_jug",
+   "J1_question",
+   "J2_count",
    "J2_push",
+   "J3_hopeless",
    "J3_lid",
    "J3_on",
+   "J4_burn",
    "J4_spin",
-   "J5_mince"
-  ],
-  "nana": [
-   "J0_marinate",
-   "J1_in",
-   "J2_mallet"
-  ],
-  "sena": [
-   "J0_marinate",
-   "J1_in",
-   "J2_mallet"
+   "J5_after",
+   "J5_mince",
+   "Q0_capture",
+   "Q1_cell",
+   "Q2_count",
+   "Q3_water",
+   "Q4_hang",
+   "Q5_pillory",
+   "Q6_confess",
+   "Q7_used"
   ]
  }
 }
