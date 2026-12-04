@@ -1,19 +1,20 @@
 {
- "at": "2026-12-05 06:30",
+ "at": "2026-12-05 07:30",
  "nitems": 524,
  "cands": [
   {
    "kw": "결혼",
-   "nsrc": 6,
+   "nsrc": 7,
    "srcs": [
     "뉴시스",
+    "동아일보",
     "세계일보",
     "연합뉴스",
     "조선일보",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 22,
+   "n": 21,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -26,14 +27,14 @@
      "link": "https://www.yna.co.kr/view/AKR20261201162100005"
     },
     {
+     "src": "동아일보",
+     "title": "주진모♥민혜연, 결혼 7년 만에 딩크족 청산…42세 자연임신",
+     "link": "https://sports.donga.com/ent/article/all/20261205/135147323/1"
+    },
+    {
      "src": "한국경제",
      "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
      "link": "https://www.hankyung.com/article/202611307975H"
-    },
-    {
-     "src": "세계일보",
-     "title": "이시언 “내가 행복하다고 남도 행복할까”…결혼 권하지 않는 이유",
-     "link": "https://www.segye.com/newsView/20261204504410"
     }
    ]
   },
@@ -83,7 +84,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 12,
+   "n": 11,
    "headlines": [
     {
      "src": "동아일보",
@@ -108,41 +109,6 @@
    ]
   },
   {
-   "kw": "어벤져스",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
-     "link": "https://www.yna.co.kr/view/AKR20261204162700005"
-    },
-    {
-     "src": "한겨레",
-     "title": "듄3·어벤져스, 12월16일 한날 개봉…‘듄스 데이’ 승자는 하나일까",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290362.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "‘어벤져스’ 25만, ‘듄’ 17만…침체된 극장가 구원투수 될까",
-     "link": "https://www.segye.com/newsView/20261204504581"
-    },
-    {
-     "src": "SBS",
-     "title": "\"역시 마블민국\"…'어벤져스: 둠스데이', 예매 오픈 하루 만에 25만 장 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877489&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "결국",
    "nsrc": 6,
    "srcs": [
@@ -153,7 +119,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -166,14 +132,14 @@
      "link": "https://sports.donga.com/ent/article/all/20261204/135142805/1"
     },
     {
-     "src": "동아일보",
-     "title": "태진아, 7년째 치매 아내 간병…결국 눈물의 열창 (금타는 금요일)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141674/1"
-    },
-    {
      "src": "한국경제",
      "title": "'분리수거장에 팬레터가?'…뮤지컬 배우 이동연 결국 사과",
      "link": "https://www.hankyung.com/article/202611274651H"
+    },
+    {
+     "src": "SBS",
+     "title": "유준상·송승환, '남경주 탄원서' 논란에 결국 사과",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873033&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -208,6 +174,74 @@
      "src": "뉴시스",
      "title": "이지아, 싫은 게 이렇게 많았나…거침없는 고백",
      "link": "https://www.newsis.com/view/NISX20261204_0003895507"
+    }
+   ]
+  },
+  {
+   "kw": "빌보드",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 빌보드 재팬 연간차트 '핫 앨범' 정상…\"상반기 이어 영광\"",
+     "link": "https://www.yna.co.kr/view/AKR20261204080300005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "캐럴의 계절이 왔다…'라스트 크리스마스' 등 빌보드 '톱 10'",
+     "link": "https://www.yna.co.kr/view/AKR20261202063300005"
+    },
+    {
+     "src": "한국경제",
+     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
+     "link": "https://www.hankyung.com/article/202612023787H"
+    },
+    {
+     "src": "세계일보",
+     "title": "BTS ‘아리랑’, 日에서도 정상…2026 빌보드 재팬 연간 차트 ‘핫 앨범’ 1위",
+     "link": "https://www.segye.com/newsView/20261204509408"
+    }
+   ]
+  },
+  {
+   "kw": "어벤져스",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
+     "link": "https://www.yna.co.kr/view/AKR20261204162700005"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘어벤져스’ 25만, ‘듄’ 17만…침체된 극장가 구원투수 될까",
+     "link": "https://www.segye.com/newsView/20261204504581"
+    },
+    {
+     "src": "SBS",
+     "title": "\"역시 마블민국\"…'어벤져스: 둠스데이', 예매 오픈 하루 만에 25만 장 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877489&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'어벤져스:둠스데이' 예매 하루에 25만명…또 1000만 넘나",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895353"
     }
    ]
   },
@@ -345,39 +379,6 @@
    ]
   },
   {
-   "kw": "전현무",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 전현무·장도연·리센느 미나미, 'MBC 방송연예대상' MC",
-     "link": "https://www.yna.co.kr/view/AKR20261203174100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "전현무, 노래 실력 다 아는데… 진성 가수 데뷔 권유 ‘띠용’ (전현무계획4)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135144166/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "전현무, 카투사 시절 미군도 이겼다…“150명 중 3등” (사당귀)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141692/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "박나래 '주사이모', 또 전현무 저격? \"MBC 작년 그 난리에도…\"",
-     "link": "https://www.newsis.com/view/NISX20261204_0003896139"
-    }
-   ]
-  },
-  {
    "kw": "마크",
    "nsrc": 4,
    "srcs": [
@@ -411,6 +412,105 @@
    ]
   },
   {
+   "kw": "이선민",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "이선민, 이소라에 도전장…“폭발력은 내가 낫다” (놀뭐)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135141708/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "이선민, 금연 후 몸무게 101kg 찍었다…식욕 폭발 (나혼산)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135141722/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "이소라 숨 넘어가네, 이선민 때문에 웃음 터졌다 (놀면 뭐하니?)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135141710/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "금연 성공한 이선민 “몸무게 101kg…담배 끊으면 살이 찐다는 말 믿게 됐다”",
+     "link": "https://biz.heraldcorp.com/article/10959098"
+    }
+   ]
+  },
+  {
+   "kw": "투어",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "보이넥스트도어, 오늘 자카르타서 아시아 투어 포문",
+     "link": "https://www.yna.co.kr/view/AKR20261204045600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 베이비몬스터, 데뷔 첫 중남미·유럽 투어",
+     "link": "https://www.yna.co.kr/view/AKR20261203059200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 엔하이픈, 오늘 일본 4대돔 투어 시작",
+     "link": "https://www.yna.co.kr/view/AKR20261201148700005"
+    },
+    {
+     "src": "한국경제",
+     "title": "이브, 전 세계 30개 도시 물들였다…서울서 투어 피날레",
+     "link": "https://www.hankyung.com/article/202612012830H"
+    }
+   ]
+  },
+  {
+   "kw": "전현무",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 전현무·장도연·리센느 미나미, 'MBC 방송연예대상' MC",
+     "link": "https://www.yna.co.kr/view/AKR20261203174100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "전현무, 노래 실력 다 아는데… 진성 가수 데뷔 권유 ‘띠용’ (전현무계획4)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135144166/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박나래 '주사이모', 또 전현무 저격? \"MBC 작년 그 난리에도…\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896139"
+    },
+    {
+     "src": "뉴시스",
+     "title": "전현무 \"나이는 숫자에 불과…제2의 여친 있다\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895726"
+    }
+   ]
+  },
+  {
    "kw": "발매",
    "nsrc": 4,
    "srcs": [
@@ -440,72 +540,6 @@
      "src": "SBS",
      "title": "음원 강자 '악뮤' 첫 캐럴 발매…크리스마스 싱글 '손님'",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873034&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "이선민",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "이선민, 이소라에 도전장…“폭발력은 내가 낫다” (놀뭐)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141708/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "이선민, 금연 후 몸무게 101kg 찍었다…식욕 폭발 (나혼산)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141722/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "이소라 숨 넘어가네, 이선민 때문에 웃음 터졌다 (놀면 뭐하니?)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141710/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "금연 성공한 이선민 “몸무게 101kg…담배 끊으면 살이 찐다는 말 믿게 됐다”",
-     "link": "https://biz.heraldcorp.com/article/10959098"
-    }
-   ]
-  },
-  {
-   "kw": "빌보드",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 빌보드 재팬 연간차트 '핫 앨범' 정상…\"상반기 이어 영광\"",
-     "link": "https://www.yna.co.kr/view/AKR20261204080300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "캐럴의 계절이 왔다…'라스트 크리스마스' 등 빌보드 '톱 10'",
-     "link": "https://www.yna.co.kr/view/AKR20261202063300005"
-    },
-    {
-     "src": "한국경제",
-     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
-     "link": "https://www.hankyung.com/article/202612023787H"
-    },
-    {
-     "src": "세계일보",
-     "title": "BTS ‘아리랑’, 日에서도 정상…2026 빌보드 재팬 연간 차트 ‘핫 앨범’ 1위",
-     "link": "https://www.segye.com/newsView/20261204509408"
     }
    ]
   },
@@ -572,39 +606,6 @@
      "src": "한국경제",
      "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
      "link": "https://www.hankyung.com/article/202612023859H"
-    }
-   ]
-  },
-  {
-   "kw": "양홍원",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "래퍼 양홍원, 마포 길거리서 프로듀서와 몸싸움…경찰 출동",
-     "link": "https://www.yna.co.kr/view/AKR20261202122400004"
-    },
-    {
-     "src": "세계일보",
-     "title": "\"서로 안 다쳤다면 '공소권 없음'\"…양홍원 싸움, 형사 입건 피한 이유",
-     "link": "https://www.segye.com/newsView/20261204500068"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "래퍼 양홍원 폭로자 구속…스토킹, 공갈 등 혐의",
-     "link": "https://biz.heraldcorp.com/article/10958857"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "경찰까지 출동, 길거리 몸싸움 양홍원-류하이프, 화해 인증샷",
-     "link": "https://biz.heraldcorp.com/article/10958029"
     }
    ]
   },
@@ -937,38 +938,6 @@
    ]
   },
   {
-   "kw": "전도연",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261205003551075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 뉴욕비평가협회賞 여우주연상…\"아시아 최초\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261202014651075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 뉴욕비평가협회賞 2관왕…전도연 여우주연상",
-     "link": "https://www.yna.co.kr/view/AKR20261202014600075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "올해의 여성영화인상에 '가능한 사랑' 전도연",
-     "link": "https://www.yna.co.kr/view/AKR20261201116300005"
-    }
-   ]
-  },
-  {
    "kw": "여우주연",
    "nsrc": 3,
    "srcs": [
@@ -997,6 +966,38 @@
      "src": "한국경제",
      "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
      "link": "https://www.hankyung.com/article/2026120255271"
+    }
+   ]
+  },
+  {
+   "kw": "전도연",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261205003551075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 뉴욕비평가협회賞 여우주연상…\"아시아 최초\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261202014651075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 뉴욕비평가협회賞 2관왕…전도연 여우주연상",
+     "link": "https://www.yna.co.kr/view/AKR20261202014600075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "올해의 여성영화인상에 '가능한 사랑' 전도연",
+     "link": "https://www.yna.co.kr/view/AKR20261201116300005"
     }
    ]
   },
@@ -1097,6 +1098,38 @@
    ]
   },
   {
+   "kw": "개월",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "세븐틴 호시, 제대 3개월 앞두고 의병전역…'십자인대 완전파열'",
+     "link": "https://www.yna.co.kr/view/AKR20261201081600005"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이선영 아나 \"임신 8개월, 가슴에 붕대 감고 뉴스 진행\"",
+     "link": "https://www.newsis.com/view/NISX20261205_0003896874"
+    },
+    {
+     "src": "뉴시스",
+     "title": "KBS 박철규 아나 \"9개월 딸 미스코리아 보낼 것\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896085"
+    },
+    {
+     "src": "조선일보",
+     "title": "이선영 아나 \"임신 8개월, 가슴에 붕대 감고 뉴스 진행\"",
+     "link": "https://www.chosun.com/entertainments/2026/12/05/WDYM5ERBSBA5TDGJZ4ZZCLLKFY/"
+    }
+   ]
+  },
+  {
    "kw": "신민아",
    "nsrc": 3,
    "srcs": [
@@ -1129,38 +1162,6 @@
    ]
   },
   {
-   "kw": "남편",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "한고은, 백수 남편 고급 입맛에 \"궁중김치를 좋아해\"",
-     "link": "https://www.segye.com/newsView/20261204502462"
-    },
-    {
-     "src": "뉴시스",
-     "title": "박유천 전 연인 황하나 남편, 40대 사업가 설",
-     "link": "https://www.newsis.com/view/NISX20261204_0003896652"
-    },
-    {
-     "src": "뉴시스",
-     "title": "한고은, 백수 남편 고급 입맛에 \"궁중김치를 좋아해\"",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895275"
-    },
-    {
-     "src": "뉴시스",
-     "title": "캐나다 남편 '주 4~5회 부부관계' 요구…月 9회로 합의",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895248"
-    }
-   ]
-  },
-  {
    "kw": "얼굴",
    "nsrc": 3,
    "srcs": [
@@ -1189,6 +1190,38 @@
      "src": "뉴시스",
      "title": "간미연 \"얼굴 옆머리 양면테이프로 붙였다…루머 사실\"",
      "link": "https://www.newsis.com/view/NISX20261204_0003895282"
+    }
+   ]
+  },
+  {
+   "kw": "남경주",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "SBS",
+     "title": "유준상, '성폭행 혐의' 남경주 탄원서 공식 철회…\"친분에 치우쳐 경솔했다\" 자필 사과",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874760&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "유준상·송승환, '남경주 탄원서' 논란에 결국 사과",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873033&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "공소청, '제자 성폭행' 남경주 1심 징역 1년 6개월에 불복…항소",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896711"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'제자 성폭행' 남경주, 학창 시절 파묘…\"시한부라 속이고 접근\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895656"
     }
    ]
   },
@@ -1285,38 +1318,6 @@
      "src": "SBS",
      "title": "음원 강자 '악뮤' 첫 캐럴 발매…크리스마스 싱글 '손님'",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873034&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "투어",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "보이넥스트도어, 오늘 자카르타서 아시아 투어 포문",
-     "link": "https://www.yna.co.kr/view/AKR20261204045600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 베이비몬스터, 데뷔 첫 중남미·유럽 투어",
-     "link": "https://www.yna.co.kr/view/AKR20261203059200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 엔하이픈, 오늘 일본 4대돔 투어 시작",
-     "link": "https://www.yna.co.kr/view/AKR20261201148700005"
-    },
-    {
-     "src": "한국경제",
-     "title": "이브, 전 세계 30개 도시 물들였다…서울서 투어 피날레",
-     "link": "https://www.hankyung.com/article/202612012830H"
     }
    ]
   }
