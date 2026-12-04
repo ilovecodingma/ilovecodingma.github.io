@@ -1,6 +1,6 @@
 {
- "at": "2026-12-04 19:30",
- "nitems": 523,
+ "at": "2026-12-04 20:30",
+ "nitems": 524,
  "cands": [
   {
    "kw": "이유",
@@ -108,6 +108,74 @@
    ]
   },
   {
+   "kw": "깜짝",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "효린 깜짝 “씨스타 아닌 보컬 그룹 데뷔 준비했었다” (고막남친)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135144277/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘펜트하우스’ 조수민, 청순함 속 반전 비키니 ‘깜짝’ [DA★]",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135141791/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
+     "link": "https://www.hankyung.com/article/2026120360937"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘90만 유튜버’ 진자림, 깜짝 결혼 발표…26세에 유부녀 된다",
+     "link": "https://biz.heraldcorp.com/article/10957845"
+    }
+   ]
+  },
+  {
+   "kw": "어벤져스",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
+     "link": "https://www.yna.co.kr/view/AKR20261204162700005"
+    },
+    {
+     "src": "한겨레",
+     "title": "듄3·어벤져스, 12월16일 한날 개봉…‘듄스 데이’ 승자는 하나일까",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290362.html"
+    },
+    {
+     "src": "SBS",
+     "title": "\"역시 마블민국\"…'어벤져스: 둠스데이', 예매 오픈 하루 만에 25만 장 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877489&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'어벤져스:둠스데이' 예매 하루에 25만명…또 1000만 넘나",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895353"
+    }
+   ]
+  },
+  {
    "kw": "하이브",
    "nsrc": 5,
    "srcs": [
@@ -210,11 +278,11 @@
    ]
   },
   {
-   "kw": "가능한",
+   "kw": "사랑",
    "nsrc": 4,
    "srcs": [
+    "뉴시스",
     "연합뉴스",
-    "한겨레",
     "한국경제",
     "헤럴드경제"
    ],
@@ -243,11 +311,11 @@
    ]
   },
   {
-   "kw": "사랑",
+   "kw": "가능한",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
     "연합뉴스",
+    "한겨레",
     "한국경제",
     "헤럴드경제"
    ],
@@ -441,6 +509,39 @@
    ]
   },
   {
+   "kw": "전현무",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 전현무·장도연·리센느 미나미, 'MBC 방송연예대상' MC",
+     "link": "https://www.yna.co.kr/view/AKR20261203174100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "전현무, 노래 실력 다 아는데… 진성 가수 데뷔 권유 ‘띠용’ (전현무계획4)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135144166/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "전현무, 카투사 시절 미군도 이겼다…“150명 중 3등” (사당귀)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135141692/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박나래 '주사이모', 또 전현무 저격? \"MBC 작년 그 난리에도…\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896139"
+    }
+   ]
+  },
+  {
    "kw": "발매",
    "nsrc": 4,
    "srcs": [
@@ -470,39 +571,6 @@
      "src": "SBS",
      "title": "음원 강자 '악뮤' 첫 캐럴 발매…크리스마스 싱글 '손님'",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873034&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "깜짝",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "효린 깜짝 “씨스타 아닌 보컬 그룹 데뷔 준비했었다” (고막남친)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135144277/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘펜트하우스’ 조수민, 청순함 속 반전 비키니 ‘깜짝’ [DA★]",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141791/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
-     "link": "https://www.hankyung.com/article/2026120360937"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘90만 유튜버’ 진자림, 깜짝 결혼 발표…26세에 유부녀 된다",
-     "link": "https://biz.heraldcorp.com/article/10957845"
     }
    ]
   },
@@ -672,13 +740,13 @@
    ]
   },
   {
-   "kw": "어벤져스",
+   "kw": "둠스데이",
    "nsrc": 4,
    "srcs": [
     "SBS",
     "뉴시스",
     "연합뉴스",
-    "한겨레"
+    "조선일보"
    ],
    "n": 4,
    "headlines": [
@@ -686,11 +754,6 @@
      "src": "연합뉴스",
      "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
      "link": "https://www.yna.co.kr/view/AKR20261204162700005"
-    },
-    {
-     "src": "한겨레",
-     "title": "듄3·어벤져스, 12월16일 한날 개봉…‘듄스 데이’ 승자는 하나일까",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290362.html"
     },
     {
      "src": "SBS",
@@ -701,6 +764,44 @@
      "src": "뉴시스",
      "title": "'어벤져스:둠스데이' 예매 하루에 25만명…또 1000만 넘나",
      "link": "https://www.newsis.com/view/NISX20261204_0003895353"
+    },
+    {
+     "src": "조선일보",
+     "title": "[공식] '어벤져스: 둠스데이', 사전 예매량 32만장 돌파..12년만에 마블 신기록",
+     "link": "https://www.chosun.com/entertainments/movie/2026/12/04/GIYGKZRTHBSGGNJYMQYWGMRZGE/"
+    }
+   ]
+  },
+  {
+   "kw": "대상",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 전현무·장도연·리센느 미나미, 'MBC 방송연예대상' MC",
+     "link": "https://www.yna.co.kr/view/AKR20261203174100005"
+    },
+    {
+     "src": "한겨레",
+     "title": "홍이현숙 작가·윤원화 평론가 등 월간미술대상 수상",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290515.html"
+    },
+    {
+     "src": "SBS",
+     "title": "박보검, 항공권·숙소 정보 불법 거래에 직접 경고…\"형사처벌 대상, 즉시 중단하라\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874544&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "조선일보",
+     "title": "‘주사이모’ A씨, 7개월만 전현무 또 저격..“MBC는 대상 주더니 언론 카르텔” [핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/04/GQ2GCYLDMU3DGN3GG4ZGEYTEMY/"
     }
    ]
   },
@@ -804,6 +905,72 @@
    ]
   },
   {
+   "kw": "저격",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "이대호, 장동민 인성 극찬…김대희·김준호 동시 저격 (독박투어)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135143388/1"
+    },
+    {
+     "src": "SBS",
+     "title": "온앤오프, 오늘(2일) 핑클 '화이트' 리메이크 발매…겨울 감성 저격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873631&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박나래 '주사이모', 또 전현무 저격? \"MBC 작년 그 난리에도…\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896139"
+    },
+    {
+     "src": "조선일보",
+     "title": "‘주사이모’ A씨, 7개월만 전현무 또 저격..“MBC는 대상 주더니 언론 카르텔” [핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/04/GQ2GCYLDMU3DGN3GG4ZGEYTEMY/"
+    }
+   ]
+  },
+  {
+   "kw": "않는",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "서현진, 유연석 살해 의혹에도 흔들리지 않는 눈빛 (라이어)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135143343/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "이시언 “내가 행복하다고 남도 행복할까”…결혼 권하지 않는 이유",
+     "link": "https://www.segye.com/newsView/20261204504410"
+    },
+    {
+     "src": "뉴시스",
+     "title": "보이지 않는 바람을 가시화하는 법…NCT 출신 마크, 12개의 날개로 돌린 '윈드밀'",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895711"
+    },
+    {
+     "src": "조선일보",
+     "title": "혜리, '제정신 유지 비용'으로 돈 아끼지 않는 '이것'…\"진짜 많이 쓸 수 있어요\"",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/04/ME3DOY3CMJRWMNRXGRRWENTDGM/"
+    }
+   ]
+  },
+  {
    "kw": "응원봉",
    "nsrc": 4,
    "srcs": [
@@ -844,7 +1011,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 12,
+   "n": 11,
    "headlines": [
     {
      "src": "한국경제",
@@ -863,8 +1030,8 @@
     },
     {
      "src": "조선일보",
-     "title": "[사진]정기고, 하트 미소",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/MIZGKNLCGBSGGOLFGBSDIMBRMY/"
+     "title": "[사진]제이비, 따뜻한 미소",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/MYYWINRQME2TIOBSMNRWIMBYMU/"
     }
    ]
   },
@@ -1050,13 +1217,13 @@
     },
     {
      "src": "조선일보",
-     "title": "[사진]트와이스 다현, 귀엽게",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/MFSDKOLEGU3GMZRVMU2WGODFGM/"
+     "title": "[사진]트와이스 다현, 예쁨이 콕~",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GQ3DGZRWHAYTOZBYGJRDIM3GGI/"
     },
     {
      "src": "조선일보",
-     "title": "[사진]트와이스 다현, 예쁨이 콕~",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GQ3DGZRWHAYTOZBYGJRDIM3GGI/"
+     "title": "[사진]트와이스 다현, 귀엽게",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/MFSDKOLEGU3GMZRVMU2WGODFGM/"
     }
    ]
   },
@@ -1153,166 +1320,6 @@
      "src": "SBS",
      "title": "음원 강자 '악뮤' 첫 캐럴 발매…크리스마스 싱글 '손님'",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873034&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "전현무",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 전현무·장도연·리센느 미나미, 'MBC 방송연예대상' MC",
-     "link": "https://www.yna.co.kr/view/AKR20261203174100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "전현무, 노래 실력 다 아는데… 진성 가수 데뷔 권유 ‘띠용’ (전현무계획4)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135144166/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "전현무, 카투사 시절 미군도 이겼다…“150명 중 3등” (사당귀)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141692/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "박나래 '주사이모', 또 전현무 저격? \"MBC 작년 그 난리에도…\"",
-     "link": "https://www.newsis.com/view/NISX20261204_0003896139"
-    }
-   ]
-  },
-  {
-   "kw": "눈빛",
-   "nsrc": 3,
-   "srcs": [
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "에이티즈 우영, 거칠고 자유롭게…눈빛 美쳤다 [화보]",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135143993/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "서현진, 유연석 살해 의혹에도 흔들리지 않는 눈빛 (라이어)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135143343/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] A2O LITE 히메키 '매력적인 눈빛'",
-     "link": "https://www.segye.com/newsView/20261204508007"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] A2O LITE 히메키 '매력적인 눈빛'",
-     "link": "https://www.segye.com/newsView/20261204507929"
-    }
-   ]
-  },
-  {
-   "kw": "출격",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "앤더블, 겨울 동화 속 왕자님들 출격…데뷔 첫 팬콘 [DA투데이]",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135142611/1"
-    },
-    {
-     "src": "SBS",
-     "title": "트와이스 나연X있지 채령X아일릿 원희, '런닝맨' 출격…세대별 걸그룹 댄스 신고식",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878233&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "엑소 찬열, '인기가요' 스페셜 MC 출격…카이·세훈 유닛 지원사격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878249&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "'나인 투 식스' 고수, 엘리트 본부장으로 본격 출격…박민영X육성재 동공 확장 포착",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873708&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "이선민",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "이선민, 이소라에 도전장…“폭발력은 내가 낫다” (놀뭐)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141708/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "이선민, 금연 후 몸무게 101kg 찍었다…식욕 폭발 (나혼산)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141722/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "이소라 숨 넘어가네, 이선민 때문에 웃음 터졌다 (놀면 뭐하니?)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141710/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "금연 성공한 이선민 “몸무게 101kg…담배 끊으면 살이 찐다는 말 믿게 됐다”",
-     "link": "https://biz.heraldcorp.com/article/10959098"
-    }
-   ]
-  },
-  {
-   "kw": "한가인",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "헤럴드경제",
-     "title": "한가인 “밥 먹고 하루 종일 읽어줬다”…상위 1% 영재 딸 키운 비결은 ‘책’",
-     "link": "https://biz.heraldcorp.com/article/10959301"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "한가인, 볼살 빠진 이유 알고보니…“치아교정으로 밥 잘 못 먹어”",
-     "link": "https://biz.heraldcorp.com/article/10959261"
-    },
-    {
-     "src": "뉴시스",
-     "title": "한가인, 출산 후 치아까지 틀어져 \"얼굴 볼살 쫙 빠져\"",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895544"
-    },
-    {
-     "src": "뉴시스",
-     "title": "한가인, 딸 상위 1% 영재로 키운 비결 \"하루 종일 책만 읽어줘\"",
-     "link": "https://www.newsis.com/view/NISX20261203_0003895192"
     }
    ]
   }
