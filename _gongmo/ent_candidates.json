@@ -1,6 +1,6 @@
 {
- "at": "2026-12-05 04:30",
- "nitems": 524,
+ "at": "2026-12-05 05:30",
+ "nitems": 523,
  "cands": [
   {
    "kw": "이유",
@@ -14,7 +14,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 11,
+   "n": 12,
    "headlines": [
     {
      "src": "동아일보",
@@ -49,7 +49,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 20,
+   "n": 21,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -70,6 +70,76 @@
      "src": "세계일보",
      "title": "이시언 “내가 행복하다고 남도 행복할까”…결혼 권하지 않는 이유",
      "link": "https://www.segye.com/newsView/20261204504410"
+    }
+   ]
+  },
+  {
+   "kw": "깜짝",
+   "nsrc": 6,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 13,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "효린 깜짝 “씨스타 아닌 보컬 그룹 데뷔 준비했었다” (고막남친)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135144277/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘펜트하우스’ 조수민, 청순함 속 반전 비키니 ‘깜짝’ [DA★]",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135141791/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
+     "link": "https://www.hankyung.com/article/2026120360937"
+    },
+    {
+     "src": "세계일보",
+     "title": "곽범, 쏙 빠진 살에 윤주모도 깜짝…\"주 7일 운동·절주\"",
+     "link": "https://www.segye.com/newsView/20261204501167"
+    }
+   ]
+  },
+  {
+   "kw": "어벤져스",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
+     "link": "https://www.yna.co.kr/view/AKR20261204162700005"
+    },
+    {
+     "src": "한겨레",
+     "title": "듄3·어벤져스, 12월16일 한날 개봉…‘듄스 데이’ 승자는 하나일까",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290362.html"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘어벤져스’ 25만, ‘듄’ 17만…침체된 극장가 구원투수 될까",
+     "link": "https://www.segye.com/newsView/20261204504581"
+    },
+    {
+     "src": "SBS",
+     "title": "\"역시 마블민국\"…'어벤져스: 둠스데이', 예매 오픈 하루 만에 25만 장 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877489&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -109,40 +179,6 @@
    ]
   },
   {
-   "kw": "깜짝",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "효린 깜짝 “씨스타 아닌 보컬 그룹 데뷔 준비했었다” (고막남친)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135144277/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘펜트하우스’ 조수민, 청순함 속 반전 비키니 ‘깜짝’ [DA★]",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141791/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
-     "link": "https://www.hankyung.com/article/2026120360937"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘90만 유튜버’ 진자림, 깜짝 결혼 발표…26세에 유부녀 된다",
-     "link": "https://biz.heraldcorp.com/article/10957845"
-    }
-   ]
-  },
-  {
    "kw": "고백",
    "nsrc": 5,
    "srcs": [
@@ -177,45 +213,45 @@
    ]
   },
   {
-   "kw": "어벤져스",
+   "kw": "않는",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "연합뉴스",
+    "동아일보",
+    "세계일보",
     "조선일보",
     "한겨레"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
-     "link": "https://www.yna.co.kr/view/AKR20261204162700005"
+     "src": "동아일보",
+     "title": "서현진, 유연석 살해 의혹에도 흔들리지 않는 눈빛 (라이어)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135143343/1"
     },
     {
      "src": "한겨레",
-     "title": "듄3·어벤져스, 12월16일 한날 개봉…‘듄스 데이’ 승자는 하나일까",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290362.html"
+     "title": "소중한 사람에게 쓰레기 남기지 않는 ‘데스 클리닝’ [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1290629.html"
     },
     {
-     "src": "SBS",
-     "title": "\"역시 마블민국\"…'어벤져스: 둠스데이', 예매 오픈 하루 만에 25만 장 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877489&plink=RSSLINK&cooper=RSSREADER"
+     "src": "세계일보",
+     "title": "이시언 “내가 행복하다고 남도 행복할까”…결혼 권하지 않는 이유",
+     "link": "https://www.segye.com/newsView/20261204504410"
     },
     {
      "src": "뉴시스",
-     "title": "'어벤져스:둠스데이' 예매 하루에 25만명…또 1000만 넘나",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895353"
+     "title": "보이지 않는 바람을 가시화하는 법…NCT 출신 마크, 12개의 날개로 돌린 '윈드밀'",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895711"
     }
    ]
   },
   {
-   "kw": "가능한",
+   "kw": "사랑",
    "nsrc": 4,
    "srcs": [
     "연합뉴스",
-    "한겨레",
+    "조선일보",
     "한국경제",
     "헤럴드경제"
    ],
@@ -244,11 +280,11 @@
    ]
   },
   {
-   "kw": "사랑",
+   "kw": "가능한",
    "nsrc": 4,
    "srcs": [
     "연합뉴스",
-    "조선일보",
+    "한겨레",
     "한국경제",
     "헤럴드경제"
    ],
@@ -339,39 +375,6 @@
      "src": "동아일보",
      "title": "마크 “질문으로 된 타이틀 곡 제목, 터닝 포인트 같았다”",
      "link": "https://sports.donga.com/ent/article/all/20261204/135142975/1"
-    }
-   ]
-  },
-  {
-   "kw": "투어",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "보이넥스트도어, 오늘 자카르타서 아시아 투어 포문",
-     "link": "https://www.yna.co.kr/view/AKR20261204045600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 베이비몬스터, 데뷔 첫 중남미·유럽 투어",
-     "link": "https://www.yna.co.kr/view/AKR20261203059200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 엔하이픈, 오늘 일본 4대돔 투어 시작",
-     "link": "https://www.yna.co.kr/view/AKR20261201148700005"
-    },
-    {
-     "src": "한국경제",
-     "title": "이브, 전 세계 30개 도시 물들였다…서울서 투어 피날레",
-     "link": "https://www.hankyung.com/article/202612012830H"
     }
    ]
   },
@@ -574,35 +577,35 @@
    ]
   },
   {
-   "kw": "않는",
+   "kw": "양홍원",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
-    "동아일보",
     "세계일보",
-    "조선일보"
+    "연합뉴스",
+    "헤럴드경제"
    ],
    "n": 5,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "서현진, 유연석 살해 의혹에도 흔들리지 않는 눈빛 (라이어)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135143343/1"
+     "src": "연합뉴스",
+     "title": "래퍼 양홍원, 마포 길거리서 프로듀서와 몸싸움…경찰 출동",
+     "link": "https://www.yna.co.kr/view/AKR20261202122400004"
     },
     {
      "src": "세계일보",
-     "title": "이시언 “내가 행복하다고 남도 행복할까”…결혼 권하지 않는 이유",
-     "link": "https://www.segye.com/newsView/20261204504410"
+     "title": "\"서로 안 다쳤다면 '공소권 없음'\"…양홍원 싸움, 형사 입건 피한 이유",
+     "link": "https://www.segye.com/newsView/20261204500068"
     },
     {
-     "src": "뉴시스",
-     "title": "보이지 않는 바람을 가시화하는 법…NCT 출신 마크, 12개의 날개로 돌린 '윈드밀'",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895711"
+     "src": "헤럴드경제",
+     "title": "래퍼 양홍원 폭로자 구속…스토킹, 공갈 등 혐의",
+     "link": "https://biz.heraldcorp.com/article/10958857"
     },
     {
-     "src": "조선일보",
-     "title": "홍현희♥제이쓴 子, 4살 믿기지 않는 행동..용돈 모아 할아버지 드렸다 '감동'",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/04/MQ4TOZJSGM4DAYJXMU4TAYRYME/"
+     "src": "헤럴드경제",
+     "title": "경찰까지 출동, 길거리 몸싸움 양홍원-류하이프, 화해 인증샷",
+     "link": "https://biz.heraldcorp.com/article/10958029"
     }
    ]
   },
@@ -772,6 +775,39 @@
    ]
   },
   {
+   "kw": "코드쿤스",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "코드쿤스트, 3년 만의 앨범 작업 끝내고 폭식…“홀가분함보다 허탈함” (나혼산)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135143639/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "코드쿤스트, 역대급 초췌함과 예민함 보여준다",
+     "link": "https://www.segye.com/newsView/20261204500066"
+    },
+    {
+     "src": "뉴시스",
+     "title": "코드쿤스트, 역대급 초췌함과 예민함 보여준다",
+     "link": "https://www.newsis.com/view/NISX20261203_0003894899"
+    },
+    {
+     "src": "조선일보",
+     "title": "\"목소리 누구야?\" 스튜디오 발칵…코드쿤스트, BTS 정국과 한국 아티스트 첫 협업 성사 ('나혼산')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/MJRWKZRWGY4TKOJWHE3GIZBTMQ/"
+    }
+   ]
+  },
+  {
    "kw": "저격",
    "nsrc": 4,
    "srcs": [
@@ -935,6 +971,70 @@
    ]
   },
   {
+   "kw": "전도연",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261205003551075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 뉴욕비평가협회賞 여우주연상…\"아시아 최초\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261202014651075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 뉴욕비평가협회賞 2관왕…전도연 여우주연상",
+     "link": "https://www.yna.co.kr/view/AKR20261202014600075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "올해의 여성영화인상에 '가능한 사랑' 전도연",
+     "link": "https://www.yna.co.kr/view/AKR20261201116300005"
+    }
+   ]
+  },
+  {
+   "kw": "여우주연",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261205003551075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 뉴욕비평가협회賞 여우주연상…\"아시아 최초\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261202014651075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 뉴욕비평가협회賞 2관왕…전도연 여우주연상",
+     "link": "https://www.yna.co.kr/view/AKR20261202014600075"
+    },
+    {
+     "src": "한국경제",
+     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
+     "link": "https://www.hankyung.com/article/2026120255271"
+    }
+   ]
+  },
+  {
    "kw": "넷플릭스",
    "nsrc": 3,
    "srcs": [
@@ -1063,70 +1163,6 @@
    ]
   },
   {
-   "kw": "여우주연",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 뉴욕비평가협회賞 여우주연상…\"아시아 최초\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261202014651075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 뉴욕비평가협회賞 2관왕…전도연 여우주연상",
-     "link": "https://www.yna.co.kr/view/AKR20261202014600075"
-    },
-    {
-     "src": "한국경제",
-     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
-     "link": "https://www.hankyung.com/article/2026120255271"
-    },
-    {
-     "src": "SBS",
-     "title": "신민아, '할리우드 한인 리더' 여우주연상 수상자 선정",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877030&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "전도연",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 뉴욕비평가협회賞 여우주연상…\"아시아 최초\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261202014651075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 뉴욕비평가협회賞 2관왕…전도연 여우주연상",
-     "link": "https://www.yna.co.kr/view/AKR20261202014600075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "올해의 여성영화인상에 '가능한 사랑' 전도연",
-     "link": "https://www.yna.co.kr/view/AKR20261201116300005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
-     "link": "https://www.hankyung.com/article/2026120255271"
-    }
-   ]
-  },
-  {
    "kw": "신민아",
    "nsrc": 3,
    "srcs": [
@@ -1159,34 +1195,98 @@
    ]
   },
   {
-   "kw": "성폭행",
+   "kw": "남편",
    "nsrc": 3,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "동아일보"
+    "세계일보",
+    "조선일보"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "유연석, 서현진 성폭행 해놓고 목까지 졸라 섬뜩 (라이어)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141823/1"
-    },
-    {
-     "src": "SBS",
-     "title": "유준상, '성폭행 혐의' 남경주 탄원서 공식 철회…\"친분에 치우쳐 경솔했다\" 자필 사과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874760&plink=RSSLINK&cooper=RSSREADER"
+     "src": "세계일보",
+     "title": "한고은, 백수 남편 고급 입맛에 \"궁중김치를 좋아해\"",
+     "link": "https://www.segye.com/newsView/20261204502462"
     },
     {
      "src": "뉴시스",
-     "title": "공소청, '제자 성폭행' 남경주 1심 징역 1년 6개월에 불복…항소",
-     "link": "https://www.newsis.com/view/NISX20261204_0003896711"
+     "title": "박유천 전 연인 황하나 남편, 40대 사업가 설",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896652"
     },
     {
      "src": "뉴시스",
-     "title": "'제자 성폭행' 남경주, 학창 시절 파묘…\"시한부라 속이고 접근\"",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895656"
+     "title": "한고은, 백수 남편 고급 입맛에 \"궁중김치를 좋아해\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895275"
+    },
+    {
+     "src": "뉴시스",
+     "title": "캐나다 남편 '주 4~5회 부부관계' 요구…月 9회로 합의",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895248"
+    }
+   ]
+  },
+  {
+   "kw": "얼굴",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "헤럴드경제",
+     "title": "문채원, 피부 시술 받고 날벼락 “뼈 때리는 느낌…얼굴 수박처럼 부어”",
+     "link": "https://biz.heraldcorp.com/article/10958726"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "서인영, 예비 신랑 얼굴 공개됐다…‘결혼 D-23’ 웨딩화보 보니",
+     "link": "https://biz.heraldcorp.com/article/10957419"
+    },
+    {
+     "src": "뉴시스",
+     "title": "한가인, 출산 후 치아까지 틀어져 \"얼굴 볼살 쫙 빠져\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895544"
+    },
+    {
+     "src": "뉴시스",
+     "title": "간미연 \"얼굴 옆머리 양면테이프로 붙였다…루머 사실\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895282"
+    }
+   ]
+  },
+  {
+   "kw": "최초",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261205003551075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 뉴욕비평가협회賞 여우주연상…\"아시아 최초\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261202014651075"
+    },
+    {
+     "src": "한국경제",
+     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
+     "link": "https://www.hankyung.com/article/2026120255271"
+    },
+    {
+     "src": "한국경제",
+     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
+     "link": "https://www.hankyung.com/article/202612023787H"
     }
    ]
   },
@@ -1219,102 +1319,6 @@
      "src": "조선일보",
      "title": "\"♥임요환? 귀한 사람..살림 안 시켜\" 김가연, 김장 레시피 공개",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/04/MY3GCNJXGI2TKNJUMU3WCZJTMU/"
-    }
-   ]
-  },
-  {
-   "kw": "크리스마",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "블랙핑크 리사, 새 싱글 '크리스마스 케임 얼리' 공개",
-     "link": "https://www.yna.co.kr/view/AKR20261204106700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "G마켓, 20∼35세 '크리스마스 솔로' 파티…래퍼 스윙스 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261204028300030"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "캐럴의 계절이 왔다…'라스트 크리스마스' 등 빌보드 '톱 10'",
-     "link": "https://www.yna.co.kr/view/AKR20261202063300005"
-    },
-    {
-     "src": "SBS",
-     "title": "음원 강자 '악뮤' 첫 캐럴 발매…크리스마스 싱글 '손님'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873034&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "눈빛",
-   "nsrc": 3,
-   "srcs": [
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "에이티즈 우영, 거칠고 자유롭게…눈빛 美쳤다 [화보]",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135143993/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "서현진, 유연석 살해 의혹에도 흔들리지 않는 눈빛 (라이어)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135143343/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] A2O LITE 히메키 '매력적인 눈빛'",
-     "link": "https://www.segye.com/newsView/20261204508007"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] A2O LITE 히메키 '매력적인 눈빛'",
-     "link": "https://www.segye.com/newsView/20261204507929"
-    }
-   ]
-  },
-  {
-   "kw": "너무",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "조윤희, 이동건 닮은 딸 로아 말솜씨에 “너무 고맙다” (솔로라서2)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135142935/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'마운자로 25㎏ 감량' 신동, 너무 날렵해진 턱선 '깜짝'",
-     "link": "https://www.newsis.com/view/NISX20261204_0003896158"
-    },
-    {
-     "src": "뉴시스",
-     "title": "서인영, 재혼 앞두고 터진 겹경사 \"너무 감사합니다\"",
-     "link": "https://www.newsis.com/view/NISX20261204_0003896460"
-    },
-    {
-     "src": "조선일보",
-     "title": "이상민, 가수 지망생에 날 선 독설…\"가요계 냉혹한데 너무 자신만만, 음악 고집 세다\" ('너의한')",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/04/GFRDONBZGM2TOYJWGU3WKMJSHE/"
     }
    ]
   }
