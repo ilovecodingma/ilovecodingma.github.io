@@ -1,19 +1,20 @@
 {
- "at": "2026-12-04 17:30",
+ "at": "2026-12-04 18:30",
  "nitems": 523,
  "cands": [
   {
    "kw": "이유",
-   "nsrc": 6,
+   "nsrc": 7,
    "srcs": [
     "뉴시스",
     "동아일보",
+    "세계일보",
     "조선일보",
     "한겨레",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 9,
+   "n": 10,
    "headlines": [
     {
      "src": "동아일보",
@@ -38,50 +39,17 @@
    ]
   },
   {
-   "kw": "가능한",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 오스카 향한 여정, '기생충'·'오겜' 닮은 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261204007600075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'오스카 레이스' 시작과 함께 달리는 '가능한 사랑'…연일 수상(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261203048251075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 전미비평가위원회 올해 톱5 국제영화 선정",
-     "link": "https://www.yna.co.kr/view/AKR20261203048200075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 뉴욕비평가협회賞 2관왕…전도연 여우주연상",
-     "link": "https://www.yna.co.kr/view/AKR20261202014600075"
-    }
-   ]
-  },
-  {
    "kw": "결혼",
-   "nsrc": 5,
+   "nsrc": 6,
    "srcs": [
     "뉴시스",
+    "세계일보",
     "연합뉴스",
     "조선일보",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 12,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -94,14 +62,48 @@
      "link": "https://www.hankyung.com/article/202611307975H"
     },
     {
-     "src": "헤럴드경제",
-     "title": "‘90만 유튜버’ 진자림, 깜짝 결혼 발표…26세에 유부녀 된다",
-     "link": "https://biz.heraldcorp.com/article/10957845"
+     "src": "세계일보",
+     "title": "이시언 “내가 행복하다고 남도 행복할까”…결혼 권하지 않는 이유",
+     "link": "https://www.segye.com/newsView/20261204504410"
     },
     {
      "src": "헤럴드경제",
-     "title": "서인영, 예비 신랑 얼굴 공개됐다…‘결혼 D-23’ 웨딩화보 보니",
-     "link": "https://biz.heraldcorp.com/article/10957419"
+     "title": "‘90만 유튜버’ 진자림, 깜짝 결혼 발표…26세에 유부녀 된다",
+     "link": "https://biz.heraldcorp.com/article/10957845"
+    }
+   ]
+  },
+  {
+   "kw": "하이브",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS·세븐틴·뉴진스 응원봉을 한 곳에…하이브 팝업 전시",
+     "link": "https://www.yna.co.kr/view/AKR20261204053900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[게시판] 하이브, 부패방지·규범준수 국제 인증 획득…준법경영 강화",
+     "link": "https://www.yna.co.kr/view/AKR20261202098500005"
+    },
+    {
+     "src": "동아일보",
+     "title": "하이브 아티 응원봉 1200개 모인다…미디어 전시 개최",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135142287/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "BTS부터 뉴진스·코르티스까지…하이브 14팀 응원봉 한자리에 모인다",
+     "link": "https://www.segye.com/newsView/20261204505345"
     }
    ]
   },
@@ -115,7 +117,7 @@
     "연합뉴스",
     "한국경제"
    ],
-   "n": 7,
+   "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -174,6 +176,39 @@
    ]
   },
   {
+   "kw": "가능한",
+   "nsrc": 4,
+   "srcs": [
+    "연합뉴스",
+    "한겨레",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 오스카 향한 여정, '기생충'·'오겜' 닮은 출발",
+     "link": "https://www.yna.co.kr/view/AKR20261204007600075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'오스카 레이스' 시작과 함께 달리는 '가능한 사랑'…연일 수상(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261203048251075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 전미비평가위원회 올해 톱5 국제영화 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261203048200075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 뉴욕비평가협회賞 2관왕…전도연 여우주연상",
+     "link": "https://www.yna.co.kr/view/AKR20261202014600075"
+    }
+   ]
+  },
+  {
    "kw": "사랑",
    "nsrc": 4,
    "srcs": [
@@ -182,7 +217,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -273,39 +308,6 @@
    ]
   },
   {
-   "kw": "전도연",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 뉴욕비평가협회賞 여우주연상…\"아시아 최초\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261202014651075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 뉴욕비평가협회賞 2관왕…전도연 여우주연상",
-     "link": "https://www.yna.co.kr/view/AKR20261202014600075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "올해의 여성영화인상에 '가능한 사랑' 전도연",
-     "link": "https://www.yna.co.kr/view/AKR20261201116300005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
-     "link": "https://www.hankyung.com/article/2026120255271"
-    }
-   ]
-  },
-  {
    "kw": "투어",
    "nsrc": 4,
    "srcs": [
@@ -335,6 +337,72 @@
      "src": "한국경제",
      "title": "이브, 전 세계 30개 도시 물들였다…서울서 투어 피날레",
      "link": "https://www.hankyung.com/article/202612012830H"
+    }
+   ]
+  },
+  {
+   "kw": "트와이스",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 트와이스, 日 도쿄 국립경기장 공연 DVD·블루레이 발매",
+     "link": "https://www.yna.co.kr/view/AKR20261203067400005"
+    },
+    {
+     "src": "SBS",
+     "title": "트와이스 나연X있지 채령X아일릿 원희, '런닝맨' 출격…세대별 걸그룹 댄스 신고식",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878233&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "트와이스, 도쿄 국립경기장 입성 실황 DVD·블루레이 발매",
+     "link": "https://www.newsis.com/view/NISX20261203_0003894984"
+    },
+    {
+     "src": "조선일보",
+     "title": "[사진]트와이스 다현, 귀엽게",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/MFSDKOLEGU3GMZRVMU2WGODFGM/"
+    }
+   ]
+  },
+  {
+   "kw": "전도연",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 뉴욕비평가협회賞 여우주연상…\"아시아 최초\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261202014651075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 뉴욕비평가협회賞 2관왕…전도연 여우주연상",
+     "link": "https://www.yna.co.kr/view/AKR20261202014600075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "올해의 여성영화인상에 '가능한 사랑' 전도연",
+     "link": "https://www.yna.co.kr/view/AKR20261201116300005"
+    },
+    {
+     "src": "한국경제",
+     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
+     "link": "https://www.hankyung.com/article/2026120255271"
     }
    ]
   },
@@ -372,35 +440,35 @@
    ]
   },
   {
-   "kw": "미모",
+   "kw": "성폭행",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "세계일보",
-    "조선일보",
-    "한국경제"
+    "동아일보",
+    "조선일보"
    ],
    "n": 7,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "HK직캠|장혜진, '세월을 거스르는 눈부신 미모'",
-     "link": "https://www.hankyung.com/article/202611297563H"
+     "src": "동아일보",
+     "title": "유연석, 서현진 성폭행 해놓고 목까지 졸라 섬뜩 (라이어)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135141823/1"
     },
     {
-     "src": "세계일보",
-     "title": "[포토] A2O LITE 오아 '완벽한 미모'",
-     "link": "https://www.segye.com/newsView/20261204507975"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] A2O LITE 보라 '눈부신 미모'",
-     "link": "https://www.segye.com/newsView/20261204507952"
+     "src": "SBS",
+     "title": "유준상, '성폭행 혐의' 남경주 탄원서 공식 철회…\"친분에 치우쳐 경솔했다\" 자필 사과",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874760&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "51세 우희진, 어쩜 이렇게 안 늙나…여전한 청순 미모",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895399"
+     "title": "공소청, '제자 성폭행' 남경주 1심 징역 1년 6개월에 불복…항소",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896711"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'제자 성폭행' 남경주, 학창 시절 파묘…\"시한부라 속이고 접근\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895656"
     }
    ]
   },
@@ -467,6 +535,39 @@
      "src": "헤럴드경제",
      "title": "‘90만 유튜버’ 진자림, 깜짝 결혼 발표…26세에 유부녀 된다",
      "link": "https://biz.heraldcorp.com/article/10957845"
+    }
+   ]
+  },
+  {
+   "kw": "미모",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "HK직캠|장혜진, '세월을 거스르는 눈부신 미모'",
+     "link": "https://www.hankyung.com/article/202611297563H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] A2O LITE 오아 '완벽한 미모'",
+     "link": "https://www.segye.com/newsView/20261204507975"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] A2O LITE 보라 '눈부신 미모'",
+     "link": "https://www.segye.com/newsView/20261204507952"
+    },
+    {
+     "src": "뉴시스",
+     "title": "51세 우희진, 어쩜 이렇게 안 늙나…여전한 청순 미모",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895399"
     }
    ]
   },
@@ -570,39 +671,6 @@
    ]
   },
   {
-   "kw": "없는",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "버벌진트 \"음악적 지조 없는 뮤지션 꿈꿔…호기심 죽지 않았다\"",
-     "link": "https://www.yna.co.kr/view/AKR20261201098900005"
-    },
-    {
-     "src": "한국경제",
-     "title": "HK직캠|문가영, '빠져들 수밖에 없는 매력적인 그녀'",
-     "link": "https://www.hankyung.com/article/202611275669H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "문 없는 공원, 박시은 스스로 문을 열다 [선율의 밑줄]",
-     "link": "https://www.newsis.com/view/NISX20261202_0003892776"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]김선호, 마스크로 가릴수 없는 잘생김",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GBSTQNZSMEZTMYJYMNTDSMBRGE/"
-    }
-   ]
-  },
-  {
    "kw": "재팬",
    "nsrc": 4,
    "srcs": [
@@ -632,39 +700,6 @@
      "src": "조선일보",
      "title": "전 AKB4 48 다카하시 미나미, 日 여대생 피살에 “나도 전철 자주 타는데…무섭다”[Oh! 재팬]",
      "link": "https://www.chosun.com/entertainments/enter_general/2026/12/04/G4YTSMRYMM4GGMLEG42DEOBXHE/"
-    }
-   ]
-  },
-  {
-   "kw": "수상",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'오스카 레이스' 시작과 함께 달리는 '가능한 사랑'…연일 수상(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261203048251075"
-    },
-    {
-     "src": "한겨레",
-     "title": "홍이현숙 작가·윤원화 평론가 등 월간미술대상 수상",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290515.html"
-    },
-    {
-     "src": "SBS",
-     "title": "\"매 작품 새로운\"…전도연, 올해의 여성영화인상 수상",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872585&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'올해의 치어리더' 안지현, 수상 소감에 축하 댓글 폭주",
-     "link": "https://www.newsis.com/view/NISX20261203_0003894659"
     }
    ]
   },
@@ -735,35 +770,68 @@
    ]
   },
   {
-   "kw": "좋아",
+   "kw": "없는",
    "nsrc": 4,
    "srcs": [
-    "세계일보",
+    "뉴시스",
+    "연합뉴스",
     "조선일보",
-    "한국경제",
-    "헤럴드경제"
+    "한국경제"
    ],
    "n": 4,
    "headlines": [
     {
+     "src": "연합뉴스",
+     "title": "버벌진트 \"음악적 지조 없는 뮤지션 꿈꿔…호기심 죽지 않았다\"",
+     "link": "https://www.yna.co.kr/view/AKR20261201098900005"
+    },
+    {
      "src": "한국경제",
-     "title": "HK직캠|오정세, 슈트 입은 '니가 좋아~'",
-     "link": "https://www.hankyung.com/article/202611275673H"
+     "title": "HK직캠|문가영, '빠져들 수밖에 없는 매력적인 그녀'",
+     "link": "https://www.hankyung.com/article/202611275669H"
     },
     {
-     "src": "세계일보",
-     "title": "정주리, 다둥이 청약으로 마련한 43평 아파트 공개…“한강뷰가 좋아”",
-     "link": "https://www.segye.com/newsView/20261204510846"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "한국서 딸 낳은 이다해 “中 산후조리원이 훨씬 더 좋아” 극찬한 이유",
-     "link": "https://biz.heraldcorp.com/article/10958071"
+     "src": "뉴시스",
+     "title": "문 없는 공원, 박시은 스스로 문을 열다 [선율의 밑줄]",
+     "link": "https://www.newsis.com/view/NISX20261202_0003892776"
     },
     {
      "src": "조선일보",
-     "title": "‘재혼황후’ 이봉련 “시즌2 하면 너무 좋아..벌써 비행기 탔다” [인터뷰①]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/04/GRSTMNBWGBRWMZRZMIYDANTGGM/"
+     "title": "[사진]김선호, 마스크로 가릴수 없는 잘생김",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GBSTQNZSMEZTMYJYMNTDSMBRGE/"
+    }
+   ]
+  },
+  {
+   "kw": "응원봉",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "하이브 아티 응원봉 1200개 모인다…미디어 전시 개최",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135142287/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "BTS부터 뉴진스·코르티스까지…하이브 14팀 응원봉 한자리에 모인다",
+     "link": "https://www.segye.com/newsView/20261204505345"
+    },
+    {
+     "src": "뉴시스",
+     "title": "하이브 뮤직그룹 응원봉 한자리에…15일 용산 사옥서 팝업",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896621"
+    },
+    {
+     "src": "조선일보",
+     "title": "하이브 14개 아티스트 응원봉 한자리에…용산 사옥 1층서 팝업 개최",
+     "link": "https://www.chosun.com/entertainments/music/2026/12/04/MMZWENZTGY2WMYZSGY3DKMJRMM/"
     }
    ]
   },
@@ -794,8 +862,8 @@
     },
     {
      "src": "조선일보",
-     "title": "[사진]정기고, 하트 미소",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/MIZGKNLCGBSGGOLFGBSDIMBRMY/"
+     "title": "[사진]이민혁, 따뜻한 미소",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/MUYTMNBWMJTGEZJQMZSGIY3FGM/"
     }
    ]
   },
@@ -832,38 +900,6 @@
    ]
   },
   {
-   "kw": "올해의",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "美 롤링스톤, BTS '훌리건' 올해의 음악 19위로 선정",
-     "link": "https://www.yna.co.kr/view/AKR20261204055900075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "멜론 선정 올해의 인디 아티스트에 수민·림킴 등 8팀",
-     "link": "https://www.yna.co.kr/view/AKR20261203063000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "올해의 여성영화인상에 '가능한 사랑' 전도연",
-     "link": "https://www.yna.co.kr/view/AKR20261201116300005"
-    },
-    {
-     "src": "SBS",
-     "title": "\"매 작품 새로운\"…전도연, 올해의 여성영화인상 수상",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872585&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "남경주",
    "nsrc": 3,
    "srcs": [
@@ -871,7 +907,7 @@
     "뉴시스",
     "조선일보"
    ],
-   "n": 7,
+   "n": 9,
    "headlines": [
     {
      "src": "SBS",
@@ -885,13 +921,77 @@
     },
     {
      "src": "뉴시스",
-     "title": "'제자 성폭행' 남경주, 학창 시절 파묘…\"시한부라 속이고 접근\"",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895656"
+     "title": "공소청, '제자 성폭행' 남경주 1심 징역 1년 6개월에 불복…항소",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896711"
     },
     {
      "src": "뉴시스",
-     "title": "남경주 '女제자 성폭행' 탄원 후폭풍…형 남경읍에 \"콩가루 집안\" 비판 쇄도",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895349"
+     "title": "'제자 성폭행' 남경주, 학창 시절 파묘…\"시한부라 속이고 접근\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895656"
+    }
+   ]
+  },
+  {
+   "kw": "팝업",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS·세븐틴·뉴진스 응원봉을 한 곳에…하이브 팝업 전시",
+     "link": "https://www.yna.co.kr/view/AKR20261204053900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "신세계 강남점, 투모로우바이투게더 캐릭터 '뿔바투' 팝업",
+     "link": "https://www.yna.co.kr/view/AKR20261203169800030"
+    },
+    {
+     "src": "뉴시스",
+     "title": "하이브 뮤직그룹 응원봉 한자리에…15일 용산 사옥서 팝업",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896621"
+    },
+    {
+     "src": "뉴시스",
+     "title": "비마이프렌즈, 美 할리우드서 '케이팝 데몬 헌터스' 팝업",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896632"
+    }
+   ]
+  },
+  {
+   "kw": "데뷔",
+   "nsrc": 3,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 베이비몬스터, 데뷔 첫 중남미·유럽 투어",
+     "link": "https://www.yna.co.kr/view/AKR20261203059200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 있지, 일본 데뷔 5주년 기념 디지털 베스트 앨범",
+     "link": "https://www.yna.co.kr/view/AKR20261202161900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "아이브, 오늘 데뷔 5주년…\"말하지 않아도 통해, 더 단단해졌다\"",
+     "link": "https://www.yna.co.kr/view/AKR20261201099300005"
+    },
+    {
+     "src": "동아일보",
+     "title": "효린 깜짝 “씨스타 아닌 보컬 그룹 데뷔 준비했었다” (고막남친)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135144277/1"
     }
    ]
   },
@@ -924,38 +1024,6 @@
      "src": "세계일보",
      "title": "BTS ‘아리랑’, 日에서도 정상…2026 빌보드 재팬 연간 차트 ‘핫 앨범’ 1위",
      "link": "https://www.segye.com/newsView/20261204509408"
-    }
-   ]
-  },
-  {
-   "kw": "트와이스",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 트와이스, 日 도쿄 국립경기장 공연 DVD·블루레이 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261203067400005"
-    },
-    {
-     "src": "뉴시스",
-     "title": "트와이스, 도쿄 국립경기장 입성 실황 DVD·블루레이 발매",
-     "link": "https://www.newsis.com/view/NISX20261203_0003894984"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]트와이스 다현, 예쁨이 콕~",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GQ3DGZRWHAYTOZBYGJRDIM3GGI/"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]트와이스 다현, 귀엽게",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/MFSDKOLEGU3GMZRVMU2WGODFGM/"
     }
    ]
   },
@@ -1056,38 +1124,6 @@
    ]
   },
   {
-   "kw": "스포티파",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 스포티파이 글로벌 연간 스트리밍 5위…'아리랑' 앨범 2위(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261203020051075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 'OMG', 스포티파이 10억 스트리밍…빌리언스 클럽",
-     "link": "https://www.yna.co.kr/view/AKR20261203079000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 올해 스포티파이 스트리밍 차트 5위에…'아리랑' 앨범 2위",
-     "link": "https://www.yna.co.kr/view/AKR20261203020000075"
-    },
-    {
-     "src": "SBS",
-     "title": "BTS, 스포티파이서 '올해 최대 스트리밍 가수' 5위",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877029&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "눈빛",
    "nsrc": 3,
    "srcs": [
@@ -1116,6 +1152,38 @@
      "src": "세계일보",
      "title": "[포토] A2O LITE 히메키 '매력적인 눈빛'",
      "link": "https://www.segye.com/newsView/20261204507929"
+    }
+   ]
+  },
+  {
+   "kw": "출격",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "앤더블, 겨울 동화 속 왕자님들 출격…데뷔 첫 팬콘 [DA투데이]",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135142611/1"
+    },
+    {
+     "src": "SBS",
+     "title": "트와이스 나연X있지 채령X아일릿 원희, '런닝맨' 출격…세대별 걸그룹 댄스 신고식",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878233&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "엑소 찬열, '인기가요' 스페셜 MC 출격…카이·세훈 유닛 지원사격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878249&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "'나인 투 식스' 고수, 엘리트 본부장으로 본격 출격…박민영X육성재 동공 확장 포착",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873708&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -1152,38 +1220,6 @@
    ]
   },
   {
-   "kw": "성폭행",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "유연석, 서현진 성폭행 해놓고 목까지 졸라 섬뜩 (라이어)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135141823/1"
-    },
-    {
-     "src": "SBS",
-     "title": "유준상, '성폭행 혐의' 남경주 탄원서 공식 철회…\"친분에 치우쳐 경솔했다\" 자필 사과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874760&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'제자 성폭행' 남경주, 학창 시절 파묘…\"시한부라 속이고 접근\"",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895656"
-    },
-    {
-     "src": "뉴시스",
-     "title": "남경주 '女제자 성폭행' 탄원 후폭풍…형 남경읍에 \"콩가루 집안\" 비판 쇄도",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895349"
-    }
-   ]
-  },
-  {
    "kw": "한가인",
    "nsrc": 3,
    "srcs": [
@@ -1216,70 +1252,6 @@
    ]
   },
   {
-   "kw": "하이브",
-   "nsrc": 3,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS·세븐틴·뉴진스 응원봉을 한 곳에…하이브 팝업 전시",
-     "link": "https://www.yna.co.kr/view/AKR20261204053900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[게시판] 하이브, 부패방지·규범준수 국제 인증 획득…준법경영 강화",
-     "link": "https://www.yna.co.kr/view/AKR20261202098500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "하이브 아티 응원봉 1200개 모인다…미디어 전시 개최",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135142287/1"
-    },
-    {
-     "src": "조선일보",
-     "title": "하이브 14개 아티스트 응원봉 한자리에…용산 사옥 1층서 팝업 개최",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/04/MMZWENZTGY2WMYZSGY3DKMJRMM/"
-    }
-   ]
-  },
-  {
-   "kw": "팝업",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS·세븐틴·뉴진스 응원봉을 한 곳에…하이브 팝업 전시",
-     "link": "https://www.yna.co.kr/view/AKR20261204053900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "신세계 강남점, 투모로우바이투게더 캐릭터 '뿔바투' 팝업",
-     "link": "https://www.yna.co.kr/view/AKR20261203169800030"
-    },
-    {
-     "src": "뉴시스",
-     "title": "쿠키로 변신한 TXT…신세계百 강남점에 '뿔바투' 팝업",
-     "link": "https://www.newsis.com/view/NISX20261203_0003895031"
-    },
-    {
-     "src": "조선일보",
-     "title": "하이브 14개 아티스트 응원봉 한자리에…용산 사옥 1층서 팝업 개최",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/04/MMZWENZTGY2WMYZSGY3DKMJRMM/"
-    }
-   ]
-  },
-  {
    "kw": "아시아",
    "nsrc": 3,
    "srcs": [
@@ -1308,6 +1280,38 @@
      "src": "조선일보",
      "title": "보이넥스트도어, 북미 투어 전 회차 매진→아시아 투어 출격 “잊지 못할 시간”",
      "link": "https://www.chosun.com/entertainments/music/2026/12/04/MM3GEYRUGFSDKNBXMYZWINZWHE/"
+    }
+   ]
+  },
+  {
+   "kw": "보니",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'야구는 지루해'라던 비틀스, 알고 보니 MLB 역사 속 단골손님",
+     "link": "https://www.yna.co.kr/view/AKR20261204042300007"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "서인영, 예비 신랑 얼굴 공개됐다…‘결혼 D-23’ 웨딩화보 보니",
+     "link": "https://biz.heraldcorp.com/article/10957419"
+    },
+    {
+     "src": "뉴시스",
+     "title": "고소영, 손목에 새긴 타투…알고 보니 딸 이니셜",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895665"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박정수, 이서진과 촬영해 보니…\"나 같은 사람 또 있구나 싶었다\"",
+     "link": "https://www.newsis.com/view/NISX20261203_0003894926"
     }
    ]
   }
