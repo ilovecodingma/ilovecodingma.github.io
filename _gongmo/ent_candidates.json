@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06 06:30",
+ "at": "2026-12-06 07:30",
  "nitems": 492,
  "cands": [
   {
@@ -39,18 +39,52 @@
    ]
   },
   {
+   "kw": "별세",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 14,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261205051000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "제임스 브라운부터 힙합까지…'펑크의 영웅' 메이시오 파커 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261204054400009"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "하일성과 야구, 오관영과 배구…유수호 前 KBS 스포츠캐스터 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261204023800505"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'오스카 2관왕' 영국 배우 마이클 케인 93세로 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261202008600085"
+    }
+   ]
+  },
+  {
    "kw": "이유",
-   "nsrc": 7,
+   "nsrc": 6,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "세계일보",
     "조선일보",
     "한겨레",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 13,
+   "n": 11,
    "headlines": [
     {
      "src": "동아일보",
@@ -71,41 +105,6 @@
      "src": "한겨레",
      "title": "로봇이 “심장에 녹이 스는 것만 같다”고 말한 이유 [.txt]",
      "link": "https://www.hani.co.kr/arti/culture/book/1290480.html"
-    }
-   ]
-  },
-  {
-   "kw": "결혼",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 17,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "러블리즈 진, 비연예인과 결혼 발표…\"평생 함께하고픈 사람\"",
-     "link": "https://www.yna.co.kr/view/AKR20261204174200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "이다해·세븐 부부, 첫 딸 얻어…결혼 3년 만에 부모 됐다",
-     "link": "https://www.yna.co.kr/view/AKR20261201162100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "백지영♥정석원, 공항 한복판서 뽀뽀 삼매경…결혼 13년 차 맞아?",
-     "link": "https://sports.donga.com/ent/article/all/20261205/135148323/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "진성, 49세 결혼 결심한 이유…“아내 별장·아파트·현금 있다고” (전현무계획4)",
-     "link": "https://sports.donga.com/ent/article/all/20261205/135147462/1"
     }
    ]
   },
@@ -145,36 +144,71 @@
    ]
   },
   {
-   "kw": "별세",
-   "nsrc": 5,
+   "kw": "유튜브",
+   "nsrc": 6,
    "srcs": [
     "SBS",
     "뉴시스",
+    "세계일보",
     "연합뉴스",
     "조선일보",
     "한국경제"
    ],
-   "n": 12,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
-     "link": "https://www.yna.co.kr/view/AKR20261205051000005"
+     "title": "유튜브 올해 인기 크리에이터 1위 '원이 채널'…상위 9곡 女가수",
+     "link": "https://www.yna.co.kr/view/AKR20261202054500017"
+    },
+    {
+     "src": "한국경제",
+     "title": "아일릿, 월드컵급 파급력…유튜브 연말결산서 '존재감'",
+     "link": "https://www.hankyung.com/article/202612025592H"
+    },
+    {
+     "src": "세계일보",
+     "title": "'민희진 출연 예고' 유튜브 '무아지경', 본편 공개 취소…\"사업적 관계 고려\"",
+     "link": "https://www.segye.com/newsView/20261205506051"
+    },
+    {
+     "src": "SBS",
+     "title": "'안원잘부' 올해 유튜브 최고 인기 크리에이터 1위",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875079&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "결혼",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 16,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "러블리즈 진, 비연예인과 결혼 발표…\"평생 함께하고픈 사람\"",
+     "link": "https://www.yna.co.kr/view/AKR20261204174200005"
     },
     {
      "src": "연합뉴스",
-     "title": "제임스 브라운부터 힙합까지…'펑크의 영웅' 메이시오 파커 별세",
-     "link": "https://www.yna.co.kr/view/AKR20261204054400009"
+     "title": "이다해·세븐 부부, 첫 딸 얻어…결혼 3년 만에 부모 됐다",
+     "link": "https://www.yna.co.kr/view/AKR20261201162100005"
     },
     {
-     "src": "연합뉴스",
-     "title": "하일성과 야구, 오관영과 배구…유수호 前 KBS 스포츠캐스터 별세",
-     "link": "https://www.yna.co.kr/view/AKR20261204023800505"
+     "src": "동아일보",
+     "title": "백지영♥정석원, 공항 한복판서 뽀뽀 삼매경…결혼 13년 차 맞아?",
+     "link": "https://sports.donga.com/ent/article/all/20261205/135148323/1"
     },
     {
-     "src": "연합뉴스",
-     "title": "'오스카 2관왕' 영국 배우 마이클 케인 93세로 별세",
-     "link": "https://www.yna.co.kr/view/AKR20261202008600085"
+     "src": "동아일보",
+     "title": "진성, 49세 결혼 결심한 이유…“아내 별장·아파트·현금 있다고” (전현무계획4)",
+     "link": "https://sports.donga.com/ent/article/all/20261205/135147462/1"
     }
    ]
   },
@@ -426,7 +460,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -447,40 +481,6 @@
      "src": "뉴시스",
      "title": "YG엔터테인먼트, '한국장애인인권상' 수상…공연 접근성 개선 공로",
      "link": "https://www.newsis.com/view/NISX20261205_0003897104"
-    }
-   ]
-  },
-  {
-   "kw": "유튜브",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "유튜브 올해 인기 크리에이터 1위 '원이 채널'…상위 9곡 女가수",
-     "link": "https://www.yna.co.kr/view/AKR20261202054500017"
-    },
-    {
-     "src": "한국경제",
-     "title": "아일릿, 월드컵급 파급력…유튜브 연말결산서 '존재감'",
-     "link": "https://www.hankyung.com/article/202612025592H"
-    },
-    {
-     "src": "SBS",
-     "title": "'안원잘부' 올해 유튜브 최고 인기 크리에이터 1위",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875079&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "지효, 공식 유튜브 채널 개설…독립 여정 담은 '프롤로그' 7일 공개",
-     "link": "https://www.newsis.com/view/NISX20261205_0003896952"
     }
    ]
   },
@@ -552,6 +552,39 @@
    ]
   },
   {
+   "kw": "눈길",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "HK직캠|서수빈, '사랑스러운 매력에 눈길'",
+     "link": "https://www.hankyung.com/article/202611297556H"
+    },
+    {
+     "src": "한국경제",
+     "title": "HK직캠|박지연, '우아한 자태에 눈길'",
+     "link": "https://www.hankyung.com/article/202611297555H"
+    },
+    {
+     "src": "한국경제",
+     "title": "HK직캠|전미도, '단아한 미모에 눈길'",
+     "link": "https://www.hankyung.com/article/202611275677H"
+    },
+    {
+     "src": "세계일보",
+     "title": "카리나, '산타걸'보다 눈길 끈 올백 헤어…빈틈없는 미모 관리법은",
+     "link": "https://www.segye.com/newsView/20261205505696"
+    }
+   ]
+  },
+  {
    "kw": "돌파",
    "nsrc": 4,
    "srcs": [
@@ -581,39 +614,6 @@
      "src": "뉴시스",
      "title": "김윤석·구교환 '폭설', 100만 돌파",
      "link": "https://www.newsis.com/view/NISX20261205_0003897070"
-    }
-   ]
-  },
-  {
-   "kw": "후보",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 여우주연상 도전(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261205003552075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261205003551075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 크리틱스초이스 작품상 등 3개 부문 후보 올라",
-     "link": "https://www.yna.co.kr/view/AKR20261205003500075"
-    },
-    {
-     "src": "한겨레",
-     "title": "‘가능한 사랑’, 오스카로 성큼…크리틱스 초이스 3개 부문 후보",
-     "link": "https://www.hani.co.kr/arti/culture/movie/1290658.html"
     }
    ]
   },
@@ -651,6 +651,138 @@
    ]
   },
   {
+   "kw": "후보",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 여우주연상 도전(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261205003552075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261205003551075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 크리틱스초이스 작품상 등 3개 부문 후보 올라",
+     "link": "https://www.yna.co.kr/view/AKR20261205003500075"
+    },
+    {
+     "src": "한겨레",
+     "title": "‘가능한 사랑’, 오스카로 성큼…크리틱스 초이스 3개 부문 후보",
+     "link": "https://www.hani.co.kr/arti/culture/movie/1290658.html"
+    }
+   ]
+  },
+  {
+   "kw": "영케이",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "데이식스 영케이, 갓세븐 데뷔조 출신…진영과 뉴욕 연수까지 (전참시)",
+     "link": "https://sports.donga.com/ent/article/all/20261205/135147846/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "영케이, 갓세븐 데뷔조 출신이었다…진영과 뉴욕연수까지 (전참시)",
+     "link": "https://sports.donga.com/ent/article/all/20261205/135147830/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "영케이, 게임 누적 시간만 2414시간…'겜친자' 면모 자랑",
+     "link": "https://www.segye.com/newsView/20261205506313"
+    },
+    {
+     "src": "뉴시스",
+     "title": "영케이, 게임 누적 시간만 2414시간…'겜친자' 면모 자랑",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897058"
+    }
+   ]
+  },
+  {
+   "kw": "오라리오",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261205051000005"
+    },
+    {
+     "src": "세계일보",
+     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세",
+     "link": "https://www.segye.com/newsView/20261205506787"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세(종합)",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897202"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897193"
+    }
+   ]
+  },
+  {
+   "kw": "김훈",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261205051000005"
+    },
+    {
+     "src": "세계일보",
+     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세",
+     "link": "https://www.segye.com/newsView/20261205506787"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세(종합)",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897202"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897193"
+    }
+   ]
+  },
+  {
    "kw": "폭설",
    "nsrc": 4,
    "srcs": [
@@ -684,35 +816,35 @@
    ]
   },
   {
-   "kw": "사람",
+   "kw": "누적",
    "nsrc": 4,
    "srcs": [
+    "뉴시스",
     "세계일보",
     "연합뉴스",
-    "조선일보",
-    "한국경제"
+    "조선일보"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "러블리즈 진, 비연예인과 결혼 발표…\"평생 함께하고픈 사람\"",
-     "link": "https://www.yna.co.kr/view/AKR20261204174200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "국민 OTT 이용률, 2%p 오른 91%…숏폼 매일 보는 사람 급증",
-     "link": "https://www.yna.co.kr/view/AKR20261203040500005"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
+     "title": "BTS 월드투어 '아리랑', 티켓 누적 매출 1조원 눈앞",
+     "link": "https://www.yna.co.kr/view/AKR20261203139800005"
     },
     {
      "src": "세계일보",
-     "title": "박명수, 연예인 부정행위 언급…“커닝해서 대학 간 사람 알아, 말하면 끝나”",
-     "link": "https://www.segye.com/newsView/20261204511410"
+     "title": "영케이, 게임 누적 시간만 2414시간…'겜친자' 면모 자랑",
+     "link": "https://www.segye.com/newsView/20261205506313"
+    },
+    {
+     "src": "뉴시스",
+     "title": "영케이, 게임 누적 시간만 2414시간…'겜친자' 면모 자랑",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897058"
+    },
+    {
+     "src": "조선일보",
+     "title": "엔하이픈, ‘I Want You’로 ‘뮤직뱅크’ 1위…‘THE SIN’ 시리즈 누적 550만 장 돌파",
+     "link": "https://www.chosun.com/entertainments/music/2026/12/05/MFTDCNLDGA4GIOBVG44WCZJRME/"
     }
    ]
   },
@@ -746,6 +878,39 @@
      "src": "SBS",
      "title": "온앤오프, 오늘(2일) 핑클 '화이트' 리메이크 발매…겨울 감성 저격",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873631&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "수밖에",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "HK직캠|문가영, '빠져들 수밖에 없는 매력적인 그녀'",
+     "link": "https://www.hankyung.com/article/202611275669H"
+    },
+    {
+     "src": "세계일보",
+     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세",
+     "link": "https://www.segye.com/newsView/20261205506787"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세(종합)",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897202"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897193"
     }
    ]
   },
@@ -948,6 +1113,39 @@
    ]
   },
   {
+   "kw": "감동",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "이사배 \"메이크업 심사하며 눈물도…K-뷰티 자부심에 감동\"",
+     "link": "https://www.yna.co.kr/view/AKR20261201161600005"
+    },
+    {
+     "src": "세계일보",
+     "title": "빅오션, '음중'서 수어만으로 채운 '촛불하나' 무대…깊은 감동",
+     "link": "https://www.segye.com/newsView/20261205506427"
+    },
+    {
+     "src": "뉴시스",
+     "title": "홍현희, 시아버지에 피아노 선물…\"인생 첫 악기\" 감동",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897165"
+    },
+    {
+     "src": "조선일보",
+     "title": "조수미, ‘문무’ OST 첫 주자 출격…‘다시 봄이 오면’ 웅장한 감동 선사",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/GI4WGNBSMQ3TIOLGGEYDCZRYGI/"
+    }
+   ]
+  },
+  {
    "kw": "없는",
    "nsrc": 4,
    "srcs": [
@@ -981,10 +1179,10 @@
    ]
   },
   {
-   "kw": "내가",
+   "kw": "민희진",
    "nsrc": 4,
    "srcs": [
-    "동아일보",
+    "뉴시스",
     "세계일보",
     "조선일보",
     "한겨레"
@@ -992,24 +1190,24 @@
    "n": 4,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "강소라, 아이오아이 무대 보고 울컥…“내가 낳은 것도 아닌데”",
-     "link": "https://sports.donga.com/ent/article/all/20261205/135147600/1"
-    },
-    {
      "src": "한겨레",
-     "title": "내가 내일 죽는다면…소중한 사람에게 쓰레기 남기지 않는 ‘데스 클리닝’ [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1290629.html"
+     "title": "구독자 92만 ‘머니그라피’, 민희진 출연 방송 통째로 폐지…“사업적 관계 고려”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290653.html"
     },
     {
      "src": "세계일보",
-     "title": "이시언 “내가 행복하다고 남도 행복할까”…결혼 권하지 않는 이유",
-     "link": "https://www.segye.com/newsView/20261204504410"
+     "title": "'민희진 출연 예고' 유튜브 '무아지경', 본편 공개 취소…\"사업적 관계 고려\"",
+     "link": "https://www.segye.com/newsView/20261205506051"
+    },
+    {
+     "src": "뉴시스",
+     "title": "민희진·김간지 함께한 토크쇼 '무아지경' 공개 취소",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897000"
     },
     {
      "src": "조선일보",
-     "title": "황정음 가슴 성형 고백 이어 아유미도 해명..\"내가 오바했다\"",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/HA3TIY3CGEYWCZTDGMYDAYRWGM/"
+     "title": "민희진 못 본다..머니그래피 새 콘텐츠 ‘무아지경’ 올스톱 “사업적 관계 고려” [공식]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/MYZTIYLCGBTDQYZQG4ZGEOJTMY/"
     }
    ]
   },
@@ -1047,35 +1245,35 @@
    ]
   },
   {
-   "kw": "박명수",
+   "kw": "미모",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "세계일보",
     "조선일보",
-    "헤럴드경제"
+    "한국경제"
    ],
    "n": 4,
    "headlines": [
     {
-     "src": "세계일보",
-     "title": "박명수, 연예인 부정행위 언급…“커닝해서 대학 간 사람 알아, 말하면 끝나”",
-     "link": "https://www.segye.com/newsView/20261204511410"
+     "src": "한국경제",
+     "title": "HK직캠|장혜진, '세월을 거스르는 눈부신 미모'",
+     "link": "https://www.hankyung.com/article/202611297563H"
     },
     {
-     "src": "헤럴드경제",
-     "title": "박명수 “커닝해서 대학 간 연예인 안다…말하면 끝나”",
-     "link": "https://biz.heraldcorp.com/article/10959927"
+     "src": "세계일보",
+     "title": "카리나, '산타걸'보다 눈길 끈 올백 헤어…빈틈없는 미모 관리법은",
+     "link": "https://www.segye.com/newsView/20261205505696"
     },
     {
      "src": "뉴시스",
-     "title": "박명수, 고가 안경 구매 고백…\"300~400만원\"",
-     "link": "https://www.newsis.com/view/NISX20261205_0003896977"
+     "title": "카리나, '산타걸'보다 눈길 끈 올백 헤어…빈틈없는 미모 관리법은",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897078"
     },
     {
      "src": "조선일보",
-     "title": "박명수, AI 부정행위에 결국 폭로 “커닝해서 대학간 연예인들 알아…얘기하면 끝나”[종합]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/MJSTANZWMFQTCNRYGZSDCN3DHE/"
+     "title": "카리나, '산타걸'은 잊어라..올백 머리에도 굴욕 없는 완성형 미모[핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/HEYDCMRSHBSWINRWMNQWKOLBME/"
     }
    ]
   },
@@ -1140,198 +1338,6 @@
      "src": "조선일보",
      "title": "\"신혼여행 후 사진 아냐\" 김남일♥김보민, '전설의 입국사진' 해명",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/06/MJTDIN3DMU4TIYLCMRSGKYRWHA/"
-    }
-   ]
-  },
-  {
-   "kw": "김보민",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "김남일, 아내 몰래 축구 기념품 정리…김보민 “오빠 미친 거야?” (살림남)",
-     "link": "https://sports.donga.com/ent/article/all/20261205/135147744/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "김남일, 아내 몰래 월드컵 기념품 버렸다…김보민 극대노 (살림남)",
-     "link": "https://sports.donga.com/ent/article/all/20261205/135147440/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김남일♥김보민, 샹들리에·벽난로 갖춘 저택 공개",
-     "link": "https://www.newsis.com/view/NISX20261205_0003896967"
-    },
-    {
-     "src": "조선일보",
-     "title": "\"신혼여행 후 사진 아냐\" 김남일♥김보민, '전설의 입국사진' 해명",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/06/MJTDIN3DMU4TIYLCMRSGKYRWHA/"
-    }
-   ]
-  },
-  {
-   "kw": "눈길",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "HK직캠|서수빈, '사랑스러운 매력에 눈길'",
-     "link": "https://www.hankyung.com/article/202611297556H"
-    },
-    {
-     "src": "한국경제",
-     "title": "HK직캠|박지연, '우아한 자태에 눈길'",
-     "link": "https://www.hankyung.com/article/202611297555H"
-    },
-    {
-     "src": "한국경제",
-     "title": "HK직캠|전미도, '단아한 미모에 눈길'",
-     "link": "https://www.hankyung.com/article/202611275677H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "정시아, 183㎝ 농구선수 아들 공개…훤칠한 이목구비 눈길",
-     "link": "https://www.newsis.com/view/NISX20261205_0003897159"
-    }
-   ]
-  },
-  {
-   "kw": "비결은",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "한지혜, 선명한 복근 비결은 \"하기 싫어도 해내야\"",
-     "link": "https://www.segye.com/newsView/20261204500091"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "한가인 “밥 먹고 하루 종일 읽어줬다”…상위 1% 영재 딸 키운 비결은 ‘책’",
-     "link": "https://biz.heraldcorp.com/article/10959301"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"민혁이에 비하면 갓난아기\"…서은광, 탄탄한 복근 비결은?",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895480"
-    },
-    {
-     "src": "뉴시스",
-     "title": "빨간 란제리 입고 드러낸 몸매…리사, 늘씬한 몸매 비결은",
-     "link": "https://www.newsis.com/view/NISX20261205_0003897080"
-    }
-   ]
-  },
-  {
-   "kw": "주년",
-   "nsrc": 3,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "40주년 이승철 \"끝 아닌 시작…제 노래가 작은 쉼터·위로 되길\"",
-     "link": "https://www.yna.co.kr/view/AKR20261204174700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 있지, 일본 데뷔 5주년 기념 디지털 베스트 앨범",
-     "link": "https://www.yna.co.kr/view/AKR20261202161900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[게시판] CJ문화재단, 설립 20주년 단편영화 특별전",
-     "link": "https://www.yna.co.kr/view/AKR20261202029300030"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "아이브, 오늘 데뷔 5주년…\"말하지 않아도 통해, 더 단단해졌다\"",
-     "link": "https://www.yna.co.kr/view/AKR20261201099300005"
-    }
-   ]
-  },
-  {
-   "kw": "글로벌",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "신라면세점, 신규 홍보모델에 글로벌 K팝 그룹 '앤팀' 선정",
-     "link": "https://www.yna.co.kr/view/AKR20261204028400030"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 스포티파이 글로벌 연간 스트리밍 5위…'아리랑' 앨범 2위(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261203020051075"
-    },
-    {
-     "src": "뉴시스",
-     "title": "코르티스, 틱톡 연말 결산 '톱 글로벌 아티스트' 1위",
-     "link": "https://www.newsis.com/view/NISX20261205_0003897049"
-    },
-    {
-     "src": "조선일보",
-     "title": "코르티스, 대세 행보…틱톡 연말결산 ‘톱 글로벌 아티스트’ 1위",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/05/GI4GINBUGNSTGM3BGMZTEOJRMI/"
-    }
-   ]
-  },
-  {
-   "kw": "내년",
-   "nsrc": 3,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "우도환·채수빈의 로맨스…'꽃은 미끼야' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261203163900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "방미통위 내년 예산 3천189억원…올해보다 21.2% 증액",
-     "link": "https://www.yna.co.kr/view/AKR20261203122700017"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183㎐' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261203056200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "남주혁·한소희의 누아르 로코…tvN '하트비트' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261202077100005"
     }
    ]
   }
