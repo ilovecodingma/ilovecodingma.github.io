@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05 18:30",
+ "at": "2026-12-05 19:30",
  "nitems": 514,
  "cands": [
   {
@@ -49,7 +49,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 20,
+   "n": 16,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -214,40 +214,6 @@
    ]
   },
   {
-   "kw": "사랑",
-   "nsrc": 5,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 크리틱스초이스 작품상 등 3개 부문 후보 올라",
-     "link": "https://www.yna.co.kr/view/AKR20261205003500075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 오스카 향한 여정, '기생충'·'오겜' 닮은 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261204007600075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'오스카 레이스' 시작과 함께 달리는 '가능한 사랑'…연일 수상(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261203048251075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 전미비평가위원회 올해 톱5 국제영화 선정",
-     "link": "https://www.yna.co.kr/view/AKR20261203048200075"
-    }
-   ]
-  },
-  {
    "kw": "투어",
    "nsrc": 5,
    "srcs": [
@@ -393,7 +359,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -418,36 +384,36 @@
    ]
   },
   {
-   "kw": "깜짝",
+   "kw": "직접",
    "nsrc": 5,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "동아일보",
-    "세계일보",
+    "연합뉴스",
     "조선일보",
     "한국경제"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "효린 깜짝 “씨스타 아닌 보컬 그룹 데뷔 준비했었다” (고막남친)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135144277/1"
+     "src": "연합뉴스",
+     "title": "박보검, 항공권·호텔 정보 불법 거래에 직접 경고…\"즉시 중단\"",
+     "link": "https://www.yna.co.kr/view/AKR20261202134600005"
     },
     {
      "src": "한국경제",
-     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
-     "link": "https://www.hankyung.com/article/2026120360937"
+     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
+     "link": "https://www.hankyung.com/article/2026120360727"
     },
     {
-     "src": "세계일보",
-     "title": "곽범, 쏙 빠진 살에 윤주모도 깜짝…\"주 7일 운동·절주\"",
-     "link": "https://www.segye.com/newsView/20261204501167"
+     "src": "SBS",
+     "title": "박보검, 항공권·숙소 정보 불법 거래에 직접 경고…\"형사처벌 대상, 즉시 중단하라\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874544&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "러블리즈 진, 깜짝 결혼 발표…\"예쁘게 살아가겠다\"",
-     "link": "https://www.newsis.com/view/NISX20261204_0003896769"
+     "title": "김대범, 사망 오보에 직접 생존신고…\"저 살아있어요\"",
+     "link": "https://www.newsis.com/view/NISX20261205_0003896991"
     }
    ]
   },
@@ -486,6 +452,39 @@
    ]
   },
   {
+   "kw": "사랑",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 크리틱스초이스 작품상 등 3개 부문 후보 올라",
+     "link": "https://www.yna.co.kr/view/AKR20261205003500075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 오스카 향한 여정, '기생충'·'오겜' 닮은 출발",
+     "link": "https://www.yna.co.kr/view/AKR20261204007600075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'오스카 레이스' 시작과 함께 달리는 '가능한 사랑'…연일 수상(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261203048251075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 전미비평가위원회 올해 톱5 국제영화 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261203048200075"
+    }
+   ]
+  },
+  {
    "kw": "가능한",
    "nsrc": 4,
    "srcs": [
@@ -494,7 +493,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -585,39 +584,6 @@
    ]
   },
   {
-   "kw": "후보",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 여우주연상 도전(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261205003552075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261205003551075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 크리틱스초이스 작품상 등 3개 부문 후보 올라",
-     "link": "https://www.yna.co.kr/view/AKR20261205003500075"
-    },
-    {
-     "src": "한겨레",
-     "title": "영화 '가능한사랑', 북미 크리틱스 초이스 3개 부문 후보…‘오스카 가늠자’",
-     "link": "https://www.hani.co.kr/arti/culture/movie/1290658.html"
-    }
-   ]
-  },
-  {
    "kw": "크리틱스",
    "nsrc": 4,
    "srcs": [
@@ -645,7 +611,40 @@
     },
     {
      "src": "한겨레",
-     "title": "영화 '가능한사랑', 북미 크리틱스 초이스 3개 부문 후보…‘오스카 가늠자’",
+     "title": "‘가능한 사랑’, 오스카로 성큼…크리틱스 초이스 3개 부문 후보",
+     "link": "https://www.hani.co.kr/arti/culture/movie/1290658.html"
+    }
+   ]
+  },
+  {
+   "kw": "후보",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 여우주연상 도전(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261205003552075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261205003551075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 크리틱스초이스 작품상 등 3개 부문 후보 올라",
+     "link": "https://www.yna.co.kr/view/AKR20261205003500075"
+    },
+    {
+     "src": "한겨레",
+     "title": "‘가능한 사랑’, 오스카로 성큼…크리틱스 초이스 3개 부문 후보",
      "link": "https://www.hani.co.kr/arti/culture/movie/1290658.html"
     }
    ]
@@ -713,39 +712,6 @@
      "src": "연합뉴스",
      "title": "남주혁·한소희의 누아르 로코…tvN '하트비트' 내년 방송",
      "link": "https://www.yna.co.kr/view/AKR20261202077100005"
-    }
-   ]
-  },
-  {
-   "kw": "이서진",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "화사, 이서진 다정함에 감탄 “이래서 줄을 서나 봐요” (비서진)",
-     "link": "https://sports.donga.com/ent/article/all/20261204/135143475/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "이서진·한지민 싸우고, 주헌·정연 '새 짐꾼'…나영석 예능 또 터질까 [종합]",
-     "link": "https://www.hankyung.com/article/202611262495H"
-    },
-    {
-     "src": "한국경제",
-     "title": "'그사친' 박정수 \"이서진·한지민 어찌나 싸우던지\"",
-     "link": "https://www.hankyung.com/article/202611262435H"
-    },
-    {
-     "src": "한국경제",
-     "title": "'그사친' 이서진 \"짐꾼 할 나이 지나\"…김용건 \"팔짱 많이 끼더라\"",
-     "link": "https://www.hankyung.com/article/202611262194H"
     }
    ]
   },
@@ -833,7 +799,7 @@
     },
     {
      "src": "한겨레",
-     "title": "영화 '가능한사랑', 북미 크리틱스 초이스 3개 부문 후보…‘오스카 가늠자’",
+     "title": "‘가능한 사랑’, 오스카로 성큼…크리틱스 초이스 3개 부문 후보",
      "link": "https://www.hani.co.kr/arti/culture/movie/1290658.html"
     },
     {
@@ -1014,6 +980,39 @@
    ]
   },
   {
+   "kw": "깜짝",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "효린 깜짝 “씨스타 아닌 보컬 그룹 데뷔 준비했었다” (고막남친)",
+     "link": "https://sports.donga.com/ent/article/all/20261204/135144277/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
+     "link": "https://www.hankyung.com/article/2026120360937"
+    },
+    {
+     "src": "세계일보",
+     "title": "곽범, 쏙 빠진 살에 윤주모도 깜짝…\"주 7일 운동·절주\"",
+     "link": "https://www.segye.com/newsView/20261204501167"
+    },
+    {
+     "src": "뉴시스",
+     "title": "러블리즈 진, 깜짝 결혼 발표…\"예쁘게 살아가겠다\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896769"
+    }
+   ]
+  },
+  {
    "kw": "박명수",
    "nsrc": 4,
    "srcs": [
@@ -1076,105 +1075,6 @@
      "src": "조선일보",
      "title": "'90세' 백수련, 100억대 빚 여전 \"평생 이러고 끝나니…\"",
      "link": "https://www.chosun.com/entertainments/celebrity/2026/12/05/VCORPTJGTFCZPBSPRW7SGYJU5A/"
-    }
-   ]
-  },
-  {
-   "kw": "러블리즈",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "러블리즈 진, 비연예인과 결혼 발표…\"평생 함께하고픈 사람\"",
-     "link": "https://www.yna.co.kr/view/AKR20261204174200005"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
-    },
-    {
-     "src": "뉴시스",
-     "title": "러블리즈 진, 깜짝 결혼 발표…\"예쁘게 살아가겠다\"",
-     "link": "https://www.newsis.com/view/NISX20261204_0003896769"
-    },
-    {
-     "src": "조선일보",
-     "title": "곽시양♥유지애 '결혼 5일' 만에..러블리즈 멤버 또 품절녀 된다 [핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/04/MUYWMMJYMY4TMMTGGYYDKYZYGI/"
-    }
-   ]
-  },
-  {
-   "kw": "한국",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "한국 포장마차, 싱가포르에 뜬다…'포차 랩소디'에 최강록 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261203064200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘듄’ 각본가 손잡은 한국 장르 문학, 내년 ‘더 홀’이 첫 시험대",
-     "link": "https://sports.donga.com/ent/article/all/20261205/135136253/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "이민진 작가 주목한 한국 ‘압축적 근대’…중국서도 “완전 우리 얘기네” [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1290488.html"
-    },
-    {
-     "src": "조선일보",
-     "title": "\"목소리 누구야?\" 스튜디오 발칵…코드쿤스트, BTS 정국과 한국 아티스트 첫 협업 성사 ('나혼산')",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/MJRWKZRWGY4TKOJWHE3GIZBTMQ/"
-    }
-   ]
-  },
-  {
-   "kw": "직접",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박보검, 항공권·호텔 정보 불법 거래에 직접 경고…\"즉시 중단\"",
-     "link": "https://www.yna.co.kr/view/AKR20261202134600005"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
-    },
-    {
-     "src": "SBS",
-     "title": "박보검, 항공권·숙소 정보 불법 거래에 직접 경고…\"형사처벌 대상, 즉시 중단하라\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008874544&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김대범, 사망 오보에 직접 생존신고…\"저 살아있어요\"",
-     "link": "https://www.newsis.com/view/NISX20261205_0003896991"
     }
    ]
   },
@@ -1340,6 +1240,105 @@
      "src": "조선일보",
      "title": "진성, 아내 돈 보고 결혼했나? “주선자가 별장·아파트·현금 있다고 귀띔해줘”(‘전현무계획4’)",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/GI3GEMDDMI2DKYRYMRQWGMTEHE/"
+    }
+   ]
+  },
+  {
+   "kw": "않는",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "내가 내일 죽는다면…소중한 사람에게 쓰레기 남기지 않는 ‘데스 클리닝’ [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1290629.html"
+    },
+    {
+     "src": "세계일보",
+     "title": "이시언 “내가 행복하다고 남도 행복할까”…결혼 권하지 않는 이유",
+     "link": "https://www.segye.com/newsView/20261204504410"
+    },
+    {
+     "src": "뉴시스",
+     "title": "보이지 않는 바람을 가시화하는 법…NCT 출신 마크, 12개의 날개로 돌린 '윈드밀'",
+     "link": "https://www.newsis.com/view/NISX20261204_0003895711"
+    },
+    {
+     "src": "조선일보",
+     "title": "\"확실히 잘생겨짐\"..박지성, 원하지 않는 과거 폭로당했다[핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/GE3DKNBXMUZTKOBXGBSWEMTDG4/"
+    }
+   ]
+  },
+  {
+   "kw": "커닝해서",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "박명수, 연예인 부정행위 언급…“커닝해서 대학 간 사람 알아, 말하면 끝나”",
+     "link": "https://www.segye.com/newsView/20261204511410"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "박명수 “커닝해서 대학 간 연예인 안다…말하면 끝나”",
+     "link": "https://biz.heraldcorp.com/article/10959927"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박명수 \"커닝해서 대학 간 연예인 몇 명 안다…말하면 끝나\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896050"
+    },
+    {
+     "src": "조선일보",
+     "title": "박명수, AI 부정행위에 결국 폭로 “커닝해서 대학간 연예인들 알아…얘기하면 끝나”[종합]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/MJSTANZWMFQTCNRYGZSDCN3DHE/"
+    }
+   ]
+  },
+  {
+   "kw": "끝나",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "박명수, 연예인 부정행위 언급…“커닝해서 대학 간 사람 알아, 말하면 끝나”",
+     "link": "https://www.segye.com/newsView/20261204511410"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "박명수 “커닝해서 대학 간 연예인 안다…말하면 끝나”",
+     "link": "https://biz.heraldcorp.com/article/10959927"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박명수 \"커닝해서 대학 간 연예인 몇 명 안다…말하면 끝나\"",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896050"
+    },
+    {
+     "src": "조선일보",
+     "title": "박명수, AI 부정행위에 결국 폭로 “커닝해서 대학간 연예인들 알아…얘기하면 끝나”[종합]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/05/MJSTANZWMFQTCNRYGZSDCN3DHE/"
     }
    ]
   }
