@@ -1,10 +1,10 @@
 {
- "at": "2026-12-06 11:30",
- "nitems": 503,
+ "at": "2026-12-06 12:30",
+ "nitems": 506,
  "cands": [
   {
    "kw": "별세",
-   "nsrc": 7,
+   "nsrc": 8,
    "srcs": [
     "SBS",
     "뉴시스",
@@ -12,9 +12,10 @@
     "세계일보",
     "연합뉴스",
     "조선일보",
+    "한겨레",
     "한국경제"
    ],
-   "n": 17,
+   "n": 18,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -39,37 +40,37 @@
    ]
   },
   {
-   "kw": "전도연",
+   "kw": "이호재",
    "nsrc": 6,
    "srcs": [
-    "SBS",
     "뉴시스",
+    "동아일보",
     "세계일보",
     "연합뉴스",
     "조선일보",
-    "한국경제"
+    "한겨레"
    ],
-   "n": 12,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 여우주연상 도전(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261205003552075"
+     "title": "\"쩌렁쩌렁한 목소리 그리워\"…전날까지 무대 선 이호재 별세에 추모",
+     "link": "https://www.yna.co.kr/view/AKR20261206021800005"
     },
     {
-     "src": "연합뉴스",
-     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261205003551075"
+     "src": "동아일보",
+     "title": "‘미스터 션샤인’ 이호재 별세…하루 전까지 무대 올랐다",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148644/1"
     },
     {
-     "src": "연합뉴스",
-     "title": "전도연, 뉴욕비평가협회賞 여우주연상…\"아시아 최초\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261202014651075"
+     "src": "한겨레",
+     "title": "‘미스터 션샤인’ 원로배우 이호재 별세…전날까지 무대 투혼",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290696.html"
     },
     {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 뉴욕비평가협회賞 2관왕…전도연 여우주연상",
-     "link": "https://www.yna.co.kr/view/AKR20261202014600075"
+     "src": "세계일보",
+     "title": "원로 배우 이호재 별세…향년 85세",
+     "link": "https://www.segye.com/newsView/20261206504583"
     }
    ]
   },
@@ -84,7 +85,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 9,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -154,7 +155,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -222,7 +223,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 14,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -247,40 +248,6 @@
    ]
   },
   {
-   "kw": "이호재",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "\"쩌렁쩌렁한 목소리 그리워\"…전날까지 무대 선 이호재 별세에 추모",
-     "link": "https://www.yna.co.kr/view/AKR20261206021800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘미스터 션샤인’ 이호재 별세…하루 전까지 무대 올랐다",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148644/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "문희경, 故 이호재 추모 \"쩌렁쩌렁한 목소리 그리워\"",
-     "link": "https://www.segye.com/newsView/20261206501595"
-    },
-    {
-     "src": "뉴시스",
-     "title": "63년 연기 인생, 마지막까지 무대에…배우 이호재 별세",
-     "link": "https://www.newsis.com/view/NISX20261206_0003897420"
-    }
-   ]
-  },
-  {
    "kw": "수상",
    "nsrc": 5,
    "srcs": [
@@ -290,8 +257,13 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 9,
+   "n": 10,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 캣츠아이, 美 버라이어티 '올해의 그룹' 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261206025900005"
+    },
     {
      "src": "연합뉴스",
      "title": "'오스카 레이스' 시작과 함께 달리는 '가능한 사랑'…연일 수상(종합)",
@@ -306,11 +278,74 @@
      "src": "동아일보",
      "title": "안효섭, ‘AAA 2026’ 베스트 아티스트상 수상…드라마·음악·애니메이션 종횡무진",
      "link": "https://sports.donga.com/ent/article/all/20261206/135148747/1"
+    }
+   ]
+  },
+  {
+   "kw": "전도연",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 여우주연상 도전(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261205003552075"
     },
     {
-     "src": "한겨레",
-     "title": "홍이현숙 작가·윤원화 평론가 등 월간미술대상 수상",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290515.html"
+     "src": "연합뉴스",
+     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261205003551075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 뉴욕비평가협회賞 여우주연상…\"아시아 최초\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261202014651075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 뉴욕비평가협회賞 2관왕…전도연 여우주연상",
+     "link": "https://www.yna.co.kr/view/AKR20261202014600075"
+    }
+   ]
+  },
+  {
+   "kw": "스포티파",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 스포티파이 글로벌 연간 스트리밍 5위…'아리랑' 앨범 2위(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261203020051075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스 'OMG', 스포티파이 10억 스트리밍…빌리언스 클럽",
+     "link": "https://www.yna.co.kr/view/AKR20261203079000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 올해 스포티파이 스트리밍 차트 5위에…'아리랑' 앨범 2위",
+     "link": "https://www.yna.co.kr/view/AKR20261203020000075"
+    },
+    {
+     "src": "동아일보",
+     "title": "코르티스 ‘REDRED’, 스포티파이 재생 수 3억 돌파",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148705/1"
     }
    ]
   },
@@ -349,6 +384,40 @@
    ]
   },
   {
+   "kw": "김우빈",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "사고 후 야구 재능 보게 된 김우빈…'기프트' 3.8% 출발",
+     "link": "https://www.yna.co.kr/view/AKR20261206020500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "김우빈 \"야구 몰라도 좋아할 드라마, 선수들 존경하게 됐죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261202160200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "김우빈, 사고 후 완전히 달라졌다…첫 회부터 파격 변신 (기프트)",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148874/1"
+    },
+    {
+     "src": "SBS",
+     "title": "신민아 향한 사랑꾼 면모부터 허당미까지…김우빈 활약 '틈만나면', 시즌 자체 최고 시청률 경신",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873542&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "아티스트",
    "nsrc": 5,
    "srcs": [
@@ -379,108 +448,6 @@
      "src": "동아일보",
      "title": "테일러 스위프트·배드 버니 제쳤다…코르티스, 틱톡 ‘톱 글로벌 아티스트’ 1위",
      "link": "https://sports.donga.com/ent/article/all/20261206/135148464/1"
-    }
-   ]
-  },
-  {
-   "kw": "이유",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "로봇이 “심장에 녹이 스는 것만 같다”고 말한 이유 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1290480.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "한가인, 볼살 빠진 이유 알고보니…“치아교정으로 밥 잘 못 먹어”",
-     "link": "https://biz.heraldcorp.com/article/10959261"
-    },
-    {
-     "src": "뉴시스",
-     "title": "주진모♥민혜연, 결혼 7년 만에 부모 된다…딩크족 끝낸 이유",
-     "link": "https://www.newsis.com/view/NISX20261205_0003896931"
-    }
-   ]
-  },
-  {
-   "kw": "폭설",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김윤석·구교환 '폭설' 100만명 돌파…개봉 18일차 기록",
-     "link": "https://www.yna.co.kr/view/AKR20261205037700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[주말극장가] 김윤석·구교환 '폭설' 독주…100만명 눈앞",
-     "link": "https://www.yna.co.kr/view/AKR20261204043600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘폭설’, 100만 관객 돌파…18일 연속 박스오피스 1위",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148432/1"
-    },
-    {
-     "src": "SBS",
-     "title": "'폭설', 소리도 없이 100만 간다…16일 연속 박스오피스 1위",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877388&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "김우빈",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김우빈 \"야구 몰라도 좋아할 드라마, 선수들 존경하게 됐죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261202160200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "김우빈, 사고 후 완전히 달라졌다…첫 회부터 파격 변신 (기프트)",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148874/1"
-    },
-    {
-     "src": "SBS",
-     "title": "신민아 향한 사랑꾼 면모부터 허당미까지…김우빈 활약 '틈만나면', 시즌 자체 최고 시청률 경신",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873542&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김우빈 '기프트', 시청률 3%대로 출발",
-     "link": "https://www.newsis.com/view/NISX20261206_0003897343"
     }
    ]
   },
@@ -519,74 +486,6 @@
    ]
   },
   {
-   "kw": "있지",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 있지, 일본 데뷔 5주년 기념 디지털 베스트 앨범",
-     "link": "https://www.yna.co.kr/view/AKR20261202161900005"
-    },
-    {
-     "src": "세계일보",
-     "title": "라이즈·에이티즈·있지·김선호·고윤정, 'AAA 2026' 첫날 대상",
-     "link": "https://www.segye.com/newsView/20261206502672"
-    },
-    {
-     "src": "SBS",
-     "title": "트와이스 나연X있지 채령X아일릿 원희, '런닝맨' 출격…세대별 걸그룹 댄스 신고식",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878233&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "라이즈·에이티즈·있지·김선호·고윤정, 'AAA 2026' 첫날 대상",
-     "link": "https://www.newsis.com/view/NISX20261206_0003897275"
-    }
-   ]
-  },
-  {
-   "kw": "하루",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘미스터 션샤인’ 이호재 별세…하루 전까지 무대 올랐다",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148644/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "한가인 “밥 먹고 하루 종일 읽어줬다”…상위 1% 영재 딸 키운 비결은 ‘책’",
-     "link": "https://biz.heraldcorp.com/article/10959301"
-    },
-    {
-     "src": "SBS",
-     "title": "\"역시 마블민국\"…'어벤져스: 둠스데이', 예매 오픈 하루 만에 25만 장 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877489&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "서인영, 드레스 지퍼 터져 하루 만에 '5㎏' 감량…다이어트 비결은",
-     "link": "https://www.newsis.com/view/NISX20261205_0003896926"
-    }
-   ]
-  },
-  {
    "kw": "등장",
    "nsrc": 4,
    "srcs": [
@@ -595,7 +494,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 12,
+   "n": 11,
    "headlines": [
     {
      "src": "동아일보",
@@ -616,72 +515,6 @@
      "src": "한국경제",
      "title": "HK직캠|서현우, '그윽한 눈빛으로 등장'",
      "link": "https://www.hankyung.com/article/202611297558H"
-    }
-   ]
-  },
-  {
-   "kw": "사랑",
-   "nsrc": 4,
-   "srcs": [
-    "세계일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 크리틱스초이스 작품상 등 3개 부문 후보 올라",
-     "link": "https://www.yna.co.kr/view/AKR20261205003500075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 오스카 향한 여정, '기생충'·'오겜' 닮은 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261204007600075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'오스카 레이스' 시작과 함께 달리는 '가능한 사랑'…연일 수상(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261203048251075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 전미비평가위원회 올해 톱5 국제영화 선정",
-     "link": "https://www.yna.co.kr/view/AKR20261203048200075"
-    }
-   ]
-  },
-  {
-   "kw": "가능한",
-   "nsrc": 4,
-   "srcs": [
-    "세계일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 크리틱스초이스 작품상 등 3개 부문 후보 올라",
-     "link": "https://www.yna.co.kr/view/AKR20261205003500075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 오스카 향한 여정, '기생충'·'오겜' 닮은 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261204007600075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'오스카 레이스' 시작과 함께 달리는 '가능한 사랑'…연일 수상(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261203048251075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 전미비평가위원회 올해 톱5 국제영화 선정",
-     "link": "https://www.yna.co.kr/view/AKR20261203048200075"
     }
    ]
   },
@@ -752,35 +585,68 @@
    ]
   },
   {
-   "kw": "비결은",
+   "kw": "사랑",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
-    "동아일보",
     "세계일보",
-    "헤럴드경제"
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
    ],
-   "n": 8,
+   "n": 9,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "김남일♥김보민, 부부싸움 5초 만에 끝…비결은 뽀뽀 (살림남)",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148691/1"
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 크리틱스초이스 작품상 등 3개 부문 후보 올라",
+     "link": "https://www.yna.co.kr/view/AKR20261205003500075"
     },
     {
-     "src": "세계일보",
-     "title": "\"민혁이에 비하면 갓난아기\"…서은광, 탄탄한 복근 비결은?",
-     "link": "https://www.segye.com/newsView/20261206500078"
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 오스카 향한 여정, '기생충'·'오겜' 닮은 출발",
+     "link": "https://www.yna.co.kr/view/AKR20261204007600075"
     },
     {
-     "src": "헤럴드경제",
-     "title": "한가인 “밥 먹고 하루 종일 읽어줬다”…상위 1% 영재 딸 키운 비결은 ‘책’",
-     "link": "https://biz.heraldcorp.com/article/10959301"
+     "src": "연합뉴스",
+     "title": "'오스카 레이스' 시작과 함께 달리는 '가능한 사랑'…연일 수상(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261203048251075"
     },
     {
-     "src": "뉴시스",
-     "title": "\"민혁이에 비하면 갓난아기\"…서은광, 탄탄한 복근 비결은?",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895480"
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 전미비평가위원회 올해 톱5 국제영화 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261203048200075"
+    }
+   ]
+  },
+  {
+   "kw": "가능한",
+   "nsrc": 4,
+   "srcs": [
+    "세계일보",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 크리틱스초이스 작품상 등 3개 부문 후보 올라",
+     "link": "https://www.yna.co.kr/view/AKR20261205003500075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 오스카 향한 여정, '기생충'·'오겜' 닮은 출발",
+     "link": "https://www.yna.co.kr/view/AKR20261204007600075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'오스카 레이스' 시작과 함께 달리는 '가능한 사랑'…연일 수상(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261203048251075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 전미비평가위원회 올해 톱5 국제영화 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261203048200075"
     }
    ]
   },
@@ -818,6 +684,72 @@
    ]
   },
   {
+   "kw": "스트리밍",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 스포티파이 글로벌 연간 스트리밍 5위…'아리랑' 앨범 2위(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261203020051075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스 'OMG', 스포티파이 10억 스트리밍…빌리언스 클럽",
+     "link": "https://www.yna.co.kr/view/AKR20261203079000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 올해 스포티파이 스트리밍 차트 5위에…'아리랑' 앨범 2위",
+     "link": "https://www.yna.co.kr/view/AKR20261203020000075"
+    },
+    {
+     "src": "동아일보",
+     "title": "4년 지나도 식지 않는 인기…엔하이픈 ‘패러독스 인베이전’ 1억 스트리밍",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148549/1"
+    }
+   ]
+  },
+  {
+   "kw": "고백",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183㎐' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261203056200005"
+    },
+    {
+     "src": "한국경제",
+     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
+     "link": "https://www.hankyung.com/article/202612036358H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "홍진경, 주식 투자 손실 고백 \"-97% 종목 10년째 보유\"",
+     "link": "https://www.newsis.com/view/NISX20261206_0003897363"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박명수, 고가 안경 구매 고백…\"300~400만원\"",
+     "link": "https://www.newsis.com/view/NISX20261205_0003896977"
+    }
+   ]
+  },
+  {
    "kw": "서현진",
    "nsrc": 4,
    "srcs": [
@@ -851,73 +783,7 @@
    ]
   },
   {
-   "kw": "스포티파",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 스포티파이 글로벌 연간 스트리밍 5위…'아리랑' 앨범 2위(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261203020051075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 'OMG', 스포티파이 10억 스트리밍…빌리언스 클럽",
-     "link": "https://www.yna.co.kr/view/AKR20261203079000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 올해 스포티파이 스트리밍 차트 5위에…'아리랑' 앨범 2위",
-     "link": "https://www.yna.co.kr/view/AKR20261203020000075"
-    },
-    {
-     "src": "동아일보",
-     "title": "코르티스 ‘REDRED’, 스포티파이 재생 수 3억 돌파",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148705/1"
-    }
-   ]
-  },
-  {
-   "kw": "스트리밍",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 스포티파이 글로벌 연간 스트리밍 5위…'아리랑' 앨범 2위(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261203020051075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 'OMG', 스포티파이 10억 스트리밍…빌리언스 클럽",
-     "link": "https://www.yna.co.kr/view/AKR20261203079000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 올해 스포티파이 스트리밍 차트 5위에…'아리랑' 앨범 2위",
-     "link": "https://www.yna.co.kr/view/AKR20261203020000075"
-    },
-    {
-     "src": "동아일보",
-     "title": "4년 지나도 식지 않는 인기…엔하이픈 ‘패러독스 인베이전’ 1억 스트리밍",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148549/1"
-    }
-   ]
-  },
-  {
-   "kw": "고백",
+   "kw": "없는",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -929,23 +795,89 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183㎐' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261203056200005"
+     "title": "버벌진트 \"음악적 지조 없는 뮤지션 꿈꿔…호기심 죽지 않았다\"",
+     "link": "https://www.yna.co.kr/view/AKR20261201098900005"
     },
     {
      "src": "한국경제",
-     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
-     "link": "https://www.hankyung.com/article/202612036358H"
+     "title": "HK직캠|문가영, '빠져들 수밖에 없는 매력적인 그녀'",
+     "link": "https://www.hankyung.com/article/202611275669H"
     },
     {
      "src": "뉴시스",
-     "title": "박명수, 고가 안경 구매 고백…\"300~400만원\"",
-     "link": "https://www.newsis.com/view/NISX20261205_0003896977"
+     "title": "[주말의OTT]눈으로 볼 수 없는 것들",
+     "link": "https://www.newsis.com/view/NISX20261206_0003897449"
     },
     {
      "src": "뉴시스",
-     "title": "전현무, 투자 실패 고백 \"에너지 ETF 투자했다 어마어마한 손실\"",
-     "link": "https://www.newsis.com/view/NISX20261205_0003896987"
+     "title": "\"매장서 AI캐럴 틀어볼까\"…'저작권 부담 없는' 연말 배경음악 확산",
+     "link": "https://www.newsis.com/view/NISX20261204_0003896389"
+    }
+   ]
+  },
+  {
+   "kw": "이유",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "로봇이 “심장에 녹이 스는 것만 같다”고 말한 이유 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1290480.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
+     "link": "https://www.hankyung.com/article/2026120360727"
+    },
+    {
+     "src": "뉴시스",
+     "title": "주진모♥민혜연, 결혼 7년 만에 부모 된다…딩크족 끝낸 이유",
+     "link": "https://www.newsis.com/view/NISX20261205_0003896931"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[인터뷰]정영주 \"로판에 K 붙으면 안 될 이유 있나요\"",
+     "link": "https://www.newsis.com/view/NISX20261202_0003892482"
+    }
+   ]
+  },
+  {
+   "kw": "그룹",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 캣츠아이, 美 버라이어티 '올해의 그룹' 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261206025900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "신라면세점, 신규 홍보모델에 글로벌 K팝 그룹 '앤팀' 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261204028400030"
+    },
+    {
+     "src": "동아일보",
+     "title": "캣츠아이 “다름을 더 큰 힘으로”…美 버라이어티 ‘올해의 그룹’ 수상 소감",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148869/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "롱샷, '주목해야 할 그룹' 1위 \"샷티 덕분…더 성장하겠다\"",
+     "link": "https://www.hankyung.com/article/202611309957H"
     }
    ]
   },
@@ -1049,6 +981,39 @@
    ]
   },
   {
+   "kw": "폭설",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김윤석·구교환 '폭설' 100만명 돌파…개봉 18일차 기록",
+     "link": "https://www.yna.co.kr/view/AKR20261205037700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[주말극장가] 김윤석·구교환 '폭설' 독주…100만명 눈앞",
+     "link": "https://www.yna.co.kr/view/AKR20261204043600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘폭설’, 100만 관객 돌파…18일 연속 박스오피스 1위",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148432/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'폭설', 소리도 없이 100만 간다…16일 연속 박스오피스 1위",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877388&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "전현무",
    "nsrc": 4,
    "srcs": [
@@ -1148,6 +1113,39 @@
    ]
   },
   {
+   "kw": "년째",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'이웃집 토토로 배경 숲을 지키자'…35년째 내셔널트러스트 운동",
+     "link": "https://www.yna.co.kr/view/AKR20261202173900009"
+    },
+    {
+     "src": "동아일보",
+     "title": "홍진경, 연매출 180억인데 주식은 -97%…10년째 물려 스님에 하소연",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148950/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "홍진경, 충격 투자 근황 “주식 -97%…10년째 팔지 못해” (옥문아)",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148827/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "홍진경, 주식 투자 손실 고백 \"-97% 종목 10년째 보유\"",
+     "link": "https://www.newsis.com/view/NISX20261206_0003897363"
+    }
+   ]
+  },
+  {
    "kw": "겨울",
    "nsrc": 4,
    "srcs": [
@@ -1181,7 +1179,7 @@
    ]
   },
   {
-   "kw": "없는",
+   "kw": "음원",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1193,23 +1191,23 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "버벌진트 \"음악적 지조 없는 뮤지션 꿈꿔…호기심 죽지 않았다\"",
-     "link": "https://www.yna.co.kr/view/AKR20261201098900005"
+     "title": "'인기가요' 측, AI 활용 머무르 1위에 \"특정 음원 제외 못해\"",
+     "link": "https://www.yna.co.kr/view/AKR20261201179400005"
     },
     {
      "src": "한국경제",
-     "title": "HK직캠|문가영, '빠져들 수밖에 없는 매력적인 그녀'",
-     "link": "https://www.hankyung.com/article/202611275669H"
+     "title": "\"재주는 존박이 넘고 돈은 투컷이\"…신종 음원 가로채기?",
+     "link": "https://www.hankyung.com/article/202611309142H"
     },
     {
      "src": "뉴시스",
-     "title": "\"매장서 AI캐럴 틀어볼까\"…'저작권 부담 없는' 연말 배경음악 확산",
-     "link": "https://www.newsis.com/view/NISX20261204_0003896389"
+     "title": "유튜브, 100% AI 음원 구독 수익 정산 제외…보컬 모방 탐지 도입 [AI & 음악]",
+     "link": "https://www.newsis.com/view/NISX20261206_0003897386"
     },
     {
      "src": "뉴시스",
-     "title": "채령, 군살 없는 허리라인…'다이어트 식단·운동'으로 꾸준한 관리",
-     "link": "https://www.newsis.com/view/NISX20261204_0003895383"
+     "title": "다날엔터 음원 플랫폼 '오로라', 회원 2625명 개인정보 유출",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897096"
     }
    ]
   },
@@ -1247,35 +1245,68 @@
    ]
   },
   {
-   "kw": "유재석",
+   "kw": "션샤인",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "세계일보",
-    "조선일보"
+    "조선일보",
+    "한겨레"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "유노윤호, 5세대 아이돌 도훈에 당황…유재석 “요즘 친구야”",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148624/1"
+     "title": "‘미스터 션샤인’ 이호재 별세…하루 전까지 무대 올랐다",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148644/1"
     },
     {
-     "src": "세계일보",
-     "title": "\"애 우는 소리도 나야지\"…유재석, 운동회 민원 현실에 씁쓸",
-     "link": "https://www.segye.com/newsView/20261206500014"
+     "src": "한겨레",
+     "title": "‘미스터 션샤인’ 원로배우 이호재 별세…전날까지 무대 투혼",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290696.html"
     },
     {
      "src": "뉴시스",
-     "title": "\"애 우는 소리도 나야지\"…유재석, 운동회 민원 현실에 씁쓸",
-     "link": "https://www.newsis.com/view/NISX20261205_0003897170"
+     "title": "연극 거목 이호재, '미스터 션샤인'으로 MZ도 알아본 '조선의 어른'",
+     "link": "https://www.newsis.com/view/NISX20261206_0003897218"
     },
     {
      "src": "조선일보",
-     "title": "“애 우는 소리도 나야지”…유재석, 운동회 민원 현실에 씁쓸",
-     "link": "https://www.chosun.com/entertainments/2026/12/06/RBFPX2BYLJHWJNXSRTURWH4VKI/"
+     "title": "'미스터 션샤인' 이정현, 27일 결혼…'1년 넘게 교제' 비연예인과 웨딩마치",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/06/GRQWMNJQMQ4GMYRRGUYWGY3GGA/"
+    }
+   ]
+  },
+  {
+   "kw": "미스터",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘미스터 션샤인’ 이호재 별세…하루 전까지 무대 올랐다",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148644/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "‘미스터 션샤인’ 원로배우 이호재 별세…전날까지 무대 투혼",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290696.html"
+    },
+    {
+     "src": "뉴시스",
+     "title": "연극 거목 이호재, '미스터 션샤인'으로 MZ도 알아본 '조선의 어른'",
+     "link": "https://www.newsis.com/view/NISX20261206_0003897218"
+    },
+    {
+     "src": "조선일보",
+     "title": "'미스터 션샤인' 이정현, 27일 결혼…'1년 넘게 교제' 비연예인과 웨딩마치",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/06/GRQWMNJQMQ4GMYRRGUYWGY3GGA/"
     }
    ]
   },
@@ -1309,39 +1340,6 @@
      "src": "뉴시스",
      "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세",
      "link": "https://www.newsis.com/view/NISX20261205_0003897193"
-    }
-   ]
-  },
-  {
-   "kw": "소리도",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "\"애 우는 소리도 나야지\"…유재석, 운동회 민원 현실에 씁쓸",
-     "link": "https://www.segye.com/newsView/20261206500014"
-    },
-    {
-     "src": "SBS",
-     "title": "'폭설', 소리도 없이 100만 간다…16일 연속 박스오피스 1위",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877388&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"애 우는 소리도 나야지\"…유재석, 운동회 민원 현실에 씁쓸",
-     "link": "https://www.newsis.com/view/NISX20261205_0003897170"
-    },
-    {
-     "src": "조선일보",
-     "title": "“애 우는 소리도 나야지”…유재석, 운동회 민원 현실에 씁쓸",
-     "link": "https://www.chosun.com/entertainments/2026/12/06/RBFPX2BYLJHWJNXSRTURWH4VKI/"
     }
    ]
   }
