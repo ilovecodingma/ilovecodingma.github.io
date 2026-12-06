@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07 03:30",
+ "at": "2026-12-07 04:30",
  "nitems": 481,
  "cands": [
   {
@@ -521,7 +521,7 @@
    ]
   },
   {
-   "kw": "신의",
+   "kw": "구슬",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -555,7 +555,7 @@
    ]
   },
   {
-   "kw": "구슬",
+   "kw": "신의",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -1054,39 +1054,6 @@
    ]
   },
   {
-   "kw": "티파니",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
-     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "개최 3주 앞두고 날벼락…티파니 영, 연말 서울 콘서트 전격 취소",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135149669/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "티파니 영, 27일 '엣지 오브 캄' 서울 피날레 콘서트 취소",
-     "link": "https://www.newsis.com/view/NISX20261206_0003897509"
-    },
-    {
-     "src": "조선일보",
-     "title": "'변요한♥' 티파니 영, 공연 3주 앞두고 돌연 취소..\"부득이한 사정\" [공식]",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/06/G42WGNBVGU4WGY3BMRQTKMJWHA/"
-    }
-   ]
-  },
-  {
    "kw": "서울",
    "nsrc": 4,
    "srcs": [
@@ -1116,6 +1083,39 @@
      "src": "뉴시스",
      "title": "티파니 영, 27일 '엣지 오브 캄' 서울 피날레 콘서트 취소",
      "link": "https://www.newsis.com/view/NISX20261206_0003897509"
+    }
+   ]
+  },
+  {
+   "kw": "티파니",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
+     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
+    },
+    {
+     "src": "동아일보",
+     "title": "개최 3주 앞두고 날벼락…티파니 영, 연말 서울 콘서트 전격 취소",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135149669/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "티파니 영, 27일 '엣지 오브 캄' 서울 피날레 콘서트 취소",
+     "link": "https://www.newsis.com/view/NISX20261206_0003897509"
+    },
+    {
+     "src": "조선일보",
+     "title": "'변요한♥' 티파니 영, 공연 3주 앞두고 돌연 취소..\"부득이한 사정\" [공식]",
+     "link": "https://www.chosun.com/entertainments/music/2026/12/06/G42WGNBVGU4WGY3BMRQTKMJWHA/"
     }
    ]
   },
