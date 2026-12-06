@@ -49,7 +49,8 @@ const stepsOf=h=>STEPS;
 // ---------- CG ----------
 function rc(h,c){if(!h||h.mob||!CG[h.key])return null;if(CG[h.key].includes(c))return c;const m=/^kd(\d+)$/.exec(c);if(m){const n=+m[1],fb=n<=2?['arrive']:n<=5?['casual']:n<=7?['under','casual']:['nude'];for(const f of fb.concat(['nude','cell']))if(CG[h.key].includes(f))return f}return null}
 const hasCg=(h,k)=>h&&!h.mob&&h.key&&CG[h.key]&&CG[h.key].includes(k);
-function artOf(h){ // 감옥 안은 항상 전라 (설정159). 입하 직후(검품 전)만 끌려온 모습
+function artOf(h){
+ if(h.onahole)return hasCg(h,'doll')?'doll':'nude'; // 감옥 안은 항상 전라 (설정159). 입하 직후(검품 전)만 끌려온 모습
  if(h.mob)return null;
  if(h.mind<20&&hasCg(h,'confess'))return 'confess';
  if(h.tort===S.day&&hasCg(h,'pillory'))return 'pillory';
@@ -137,7 +138,9 @@ const RENT=[
   l:['약물을 투여받고 감도 개조를 받는다.','돌아온 몸이 작은 자극에도 떨린다.']}
 ];
 const inRentCount=()=>S.hs.filter(h=>h.state==='rent').length;
-const feeOf=(h,r)=>Math.round(r.fee*(1+grade(h)*.12)*mult(r.p)*Math.pow(.95,h.rentN)*(h.hp/100*.5+.5));
+const LABOR=['logi','rubble','factory','servant'];
+const SEXV=['brothel','latrine','party','club'];
+const feeOf=(h,r)=>Math.round((h.onahole?(r.id==='hunterden'?3:SEXV.includes(r.id)?1.5:1):(r.id==='hunterden'?.5:1))*r.fee*(1+grade(h)*.12)*mult(r.p)*Math.pow(.95,h.rentN)*(h.hp/100*.5+.5));
 async function doRent(h,r){
  if(inRentCount()>=S.lv+1){await msg('대여 불가',['동시 대여 수 한도입니다. (감옥 등급 Lv'+S.lv+' → '+(S.lv+1)+'건)']);return}
  if(r.p==='orc'&&S.rel.orc<25&&P(.5)){S.rel.orc=cl(S.rel.orc-3);h.hp=cl(h.hp-10);await msg('오크의 방해',['오크들이 "싫은데?" 하며 받아주지 않고, 돌려보내면서 한 대 쳤다.',`${h.name} 건강 -10 (오크 관계가 나쁘다)`]);go();return}
@@ -158,6 +161,7 @@ function rentBack(h){
   if(r.fx==='fracture'){h.rest=3;h.tags.push('골절');out.push('골절! 3일간 휴양이 필요하다.')}
   if(r.fx==='bait'){h.reb=cl(h.reb+10);if(P(.6)){S.inv.hgear++;out.push('헌터 장비를 노획했다. (상점에서 매각 또는 숨김 선택)')}if(P(.12)){out.push(`${h.name}은(는) 구출되어 도주했다……`);h.state='gone'}}
   if(r.fx==='pet'){h.reb=cl(h.reb-15);h.pet=true;out.push('귀족 마족이 인수를 제의했다. (처분의 "노예 매각" +50%)')}
+  if(r.id==='hunterden'&&!h.onahole&&P(.25)){S.rel.hunter=cl(S.rel.hunter-10);S.fails++;out.push(`${h.name}이(가) 협회 시설에서 탈주 소동·신고를 일으켰다. 협회 호감 -10 · 기한 초과 +1`)}
   if(r.fx==='lord'&&P(.3)){h.train+=6;out.push('조교치가 올랐다.')}
  }
  delete h.rent;return out}
@@ -168,7 +172,7 @@ const pickOrder=r=>{const m=S.orders.filter(o=>orderMatch(o,r)&&!(o.top&&curH&&(
 async function dispose(h){
  curH=h;
  const e=entryVal(h),K=kg(h),mq=meatQ(h);
- const opts=[
+ const opts=h.onahole?[]:[
   {t:'엔트리 납품',s:`최고가 · 의뢰 일치 시 의뢰 보수, 아니면 약 ${Math.round(e*.5)}G`,v:'entry',c:'bGold'},
   {t:'술 담금 (항문·입으로 주입 → 항아리 봉인)',s:'마나 등급 × 술 종류 × 약재',v:'liquor',c:'bViolet'},
   {t:'훈제',s:`가공품 · ${K}kg · 입(과일·허브)과 항문(채움)의 등급으로 품질`,v:'smoke',c:'bViolet'},
@@ -184,6 +188,7 @@ async function dispose(h){
   {t:'묘상원 (생체 비료)',s:'금액 적음 · 던전 강화(유지비↓) · 구출 불가 · 지능 0의 빈 껍데기',v:'nursery',c:'bDark'},
   {t:'엑기스 · 분쇄기의 비료',s:'소재로 변환 (조교 재료 +3, 40G)',v:'grind',c:'bDark'},
   {t:'오크에게 던져 준다',s:'수입 없음 · 오크 관계 +25',v:'orc',c:'bDark'}];
+ if(h.onahole)opts.unshift({t:'암시장 — 오나홀 매입상',s:`오나홀 전용 · 고가 (약 ${Math.round(Math.max(450,e)*1.8*mult('organ')*((h.wear||0)>=50?.7:1))}G)`,v:'bm_onahole',c:'bGold'});
  const v=await choose(`${h.name}을(를) 처분 (회수 불가 · 즉시 정원이 빈다)`,opts);if(!v)return;
  const sure=await choose('정말 처분합니까?',[{t:'처분한다',v:1,c:'bRed'}],'되돌릴 수 없습니다.');if(!sure)return;
  let gold=0,lines=[],cuts=[],note='',party=null,pd=0,res=null;const done=o=>{S.orders=S.orders.filter(x=>x!==o);S.fails=0};
@@ -199,6 +204,7 @@ async function dispose(h){
   res=procResult(h,v,f);const pr={smoke:20,roast:16,dismantle:18,top:24+h.mana/6}[v];gold=Math.round(res.kg*pr*res.q*(h.hp<40?.4:1)*(1+.15*f));const o=pickOrder(res);
   if(o){gold=o.rw;note=`의뢰 달성! +${o.rw}G`;done(o)}else note=`품질 ${res.q.toFixed(2)} · ${res.kg}kg${h.hp<40?' (낮은 건강으로 감액)':''}`;
   const cm={smoke:[['hang','smoke','dish'],['고기걸이에 매단다.','연기가 천천히 몸을 감싼다.','훈제 완성.']],roast:[['hang','roast','meat'],['꼬챙이에 꿰어 불 위로.','통째로 노릇하게 굽는다.','도마에 올려 완성.']],dismantle:[['raw','jerky','meat'],['작업대에 눕힌다.','부위별로 해체한다.','부위별로 포장해 납품.']],top:[['oven','dish','meat'],['오븐에 넣고 허브로 맛을 낸다.','최상급 소재로 완성.','고급 식재로 납품한다.']]}[v];cuts=cm[0];lines=cm[1];party='lord';pd=4}
+ else if(v==='bm_onahole'){gold=Math.round(Math.max(450,e)*1.8*mult('organ'));party='organ';pd=10;cuts=['doll'];lines=['오나홀 매입상이 상태를 확인한다.','고가에 인수된다.'];note='가공품 전용 시장.'}
  else if(v.startsWith('bm_')){
   const pk={bm_hunter:'hunter',bm_organ:'organ',bm_dun:'dun'}[v],mm={hunter:.7,organ:.9,dun:.8}[pk];let g=e*mm*mult(pk);if(pk==='organ'&&h.hp<70)g*=h.hp/100;gold=Math.round(g);
   if(P(Math.max(.05,.3-S.rel[pk]/300))){gold=Math.round(gold*.5);S.fails++;note='발각! 거래가 소문나 평가가 떨어졌다. (기한 초과 +1)'}else note='은밀히 거래 성립.';party=pk;pd=8;cuts=['market','sold'];lines=['어두운 거래소로 옮겨진다.','거래 성립. 대금을 받는다.']}
@@ -208,6 +214,7 @@ async function dispose(h){
  else if(v==='nursery'){gold=70;S.nursery++;cuts=['nur1','nur2','nur3','nur4','nur5'];lines=['묘상원으로 옮겨진다.','양분을 주입받는다.','뿌리가 박힌다.','뿌리가 몸 깊이 뻗는다.','지능이 사라진 채, 던전의 양분이 된다. (묘상원 Lv'+S.nursery+')'];note='던전이 강화되었다. 유지비 -4G/일.'}
  else if(v==='grind'){gold=40;S.inv.drug+=3;cuts=['grind'];lines=['분쇄기에 넣어 엑기스와 비료로 만든다.'];note='조교 재료 +3'}
  else if(v==='orc'){gold=0;S.rel.orc=cl(S.rel.orc+25);cuts=['mop'];lines=['"자, 먹이다." 오크들 앞에 고기처럼 던져 준다.'];note='오크 관계 +25'}
+ if(h.onahole&&v!=='bm_onahole'&&gold>0){gold=Math.round(gold*.5);note+=' (오나홀 가공품은 전용 매입상 외에는 반값)'}
  if((h.wear||0)>=50&&gold>0&&!['nursery','grind','orc'].includes(v)&&!/의뢰 달성/.test(note)){gold=Math.round(gold*.7);note+=' (마모로 판매가 -30%)'}
  await scene({h,title:'처분',cuts,lines});
  if(party)S.rel[party]=cl(S.rel[party]+pd);S.gold+=gold;h.state='gone';S.hs=S.hs.filter(x=>x!==h);
@@ -220,9 +227,10 @@ const hpLoss=h=>eqOn(h).reduce((a,e)=>a+e[3],0), trGain=h=>eqOn(h).reduce((a,e)=
 const tmul=h=>1+h.train/150; // 조교치 보너스 배율
 async function trainAct(h){
  const unl=S.lv>=2&&S.gearEver>0;
+ if(h.onahole){await msg('육성 불가',['오나홀로 가공된 히로인은 조교·훈련을 할 수 없다. (급여만 가능)'])}
  const k=await choose(`${h.name} 육성`,[
-  {t:'조교',s:`조교 재료 1개 소모 (보유 ${S.inv.drug}) · 구속이 무거울수록 효율↑ · 반항이 높으면 안 오름`,v:'t',dis:S.inv.drug<1},
-  {t:'훈련',s:unl?'체력·마나↑ (건강↓) · 복장 선택':'해금 조건: 장비 노획 + 감옥 등급 Lv2(C) 이상',v:'w',dis:!unl},
+  {t:'조교',s:`조교 재료 1개 소모 (보유 ${S.inv.drug}) · 구속이 무거울수록 효율↑ · 반항이 높으면 안 오름`,v:'t',dis:S.inv.drug<1||h.onahole},
+  {t:'훈련',s:unl?'체력·마나↑ (건강↓) · 복장 선택':'해금 조건: 장비 노획 + 감옥 등급 Lv2(C) 이상',v:'w',dis:!unl||h.onahole},
   {t:'급여 (회복식·약)',s:`건강은 급여로만 회복 · 회복식 +25 (보유 ${S.inv.heal}) / 고급 회복약 +60 (보유 ${S.inv.med||0})`,v:'h',dis:S.inv.heal<1&&!(S.inv.med>0)},
   {t:'고문실',s:'반항↓↓ 건강↓ 정신↓ (벌의 방, 돈벌이가 아님)',v:'x',c:'bRed'}]);if(!k)return;
  if(k==='t'){S.inv.drug--;const eff=(0.6+0.3*eqOn(h).length)*tmul(h)*(h.reb>70?.4:1);const g=Math.round((6+R(0,6))*eff);h.train+=g;h.hp=cl(h.hp-4-hpLoss(h));
@@ -257,14 +265,20 @@ async function restrAct(h){S.own=S.own||{rope:1};h.eq=h.eq||{};
   if(v==='hook'&&!h.hookSeen&&!h.mob){h.hookSeen=true;await scene({h,title:'항문 갈고리 첫 장착',cuts:['kd14'],lines:[`간수 「${jl(14)}」`,`${h.name} 「${hl(h,14)}」`]})}
   if(v==='gag'&&!h.mob)await scene({h,title:'볼개그',cuts:['kd14'],lines:['간수 「입은 쓸 때만 열어 준다.」',`${h.name} 「으읍……！ 으, 으으읍……」`]})}
  save();go()}
+async function onaholeAct(h){
+ if(h.onahole||h.mob)return;
+ const ok=await choose(`${h.name} — 오나홀 가공`,[{t:'혀와 사지를 모두 절단한다 (되돌릴 수 없다)',s:'말도 도망도 불가 · 조교/훈련/엔트리/노동 대여/전투 불가 · 대사 이벤트 없음 · 반항 영구 0 · 헌터 협회 지하 위안 시설 ×3, 불법 업소·공중화장실·비밀 파티·클럽 ×1.5 · 전용 매입상에서만 고가 처분 · 마모는 계속 쌓임',v:1,c:'bRed'}],'비가역 가공입니다. 건강 -20, 이후 사망하지 않는 대여는 계속 가능합니다.');if(!ok)return;
+ const ok2=await choose('정말 가공합니까?',[{t:'가공한다',v:1,c:'bRed'}]);if(!ok2)return;
+ await scene({h,title:'오나홀 가공',cuts:['doll'],lines:['혀를 뽑고 사지를 모두 자른다. 지혈과 붕대 처리까지 끝낸다.',`${h.name} 「……」 (말이 되지 않는 소리만 새어 나온다)`,'이제 말도, 도망도 못 한다. 상품 분류가 바뀌었다.']});
+ h.onahole=true;h.hp=cl(h.hp-20);h.reb=0;h.eq={};if(!h.tags.includes('오나홀'))h.tags.push('오나홀');save();go()}
 async function rentMenu(h){if(h.rest>0){await msg('대여 불가',['골절 휴양 중입니다.']);return}const w=h.wear||0;if(w>=100){await msg('대여 불가',['마모도 100 — 대여할 수 없습니다. 처분만 가능합니다.']);return}
- const v=await choose(`${h.name} 대여처`,RENT.map(r=>({t:`${r.n} (${r.d}일)`,s:`${w>=80&&!r.light?'마모 80 이상: 이 대여처는 받아주지 않는다 · ':''}${r.note} · 마모 +${r.wear||0} · 약 ${feeOf(h,r)}G`,v:r,dis:w>=80&&!r.light,c:r.death?'bDark':'bTeal'})),`동시 대여 ${inRentCount()}/${S.lv+1} · 마모도 ${Math.round(w)} (50 사용감·80 위태·100 대여불가, 회복 아이템으로 안 돌아감)`);if(v)await doRent(h,v)}
+ const v=await choose(`${h.name} 대여처`,RENT.map(r=>({t:`${r.n} (${r.d}일)`,s:`${w>=80&&!r.light?'마모 80 이상: 이 대여처는 받아주지 않는다 · ':''}${h.onahole?(r.id==='hunterden'?'오나홀 가공: 대여료 ×3 · ':SEXV.includes(r.id)?'오나홀 가공: 대여료 ×1.5 · ':''):(r.id==='hunterden'?'미가공: 대여료 ×0.5 · 탈주·신고 위험 · ':'')}${r.note} · 마모 +${r.wear||0} · 약 ${feeOf(h,r)}G`,v:r,dis:(w>=80&&!r.light)||(h.onahole&&(LABOR.includes(r.id)||['barracks','tool','arena','bait','lord','pet'].includes(r.id))),c:r.death?'bDark':'bTeal'})),`동시 대여 ${inRentCount()}/${S.lv+1} · 마모도 ${Math.round(w)} (50 사용감·80 위태·100 대여불가, 회복 아이템으로 안 돌아감)`);if(v)await doRent(h,v)}
 // ---------- 하루 진행 ----------
 const SCHED={3:['nana'],5:['kana'],7:['sakura']};
 async function nextDay(){
  const out=[];S.day++;
  const cell=inCell();if(cell.length>S.cap){cell.forEach(h=>h.hp=cl(h.hp-8));out.push(`정원 초과(${cell.length}/${S.cap}) — 전원 건강 -8`)}
- for(const h of cell){h.eq=h.eq||{};const n=eqOn(h).length;
+ for(const h of cell){h.eq=h.eq||{};const n=eqOn(h).length;if(h.onahole){h.reb=0;h.hp=cl(h.hp-.3);continue}
   if(n===0){h.hp=cl(h.hp-.3);h.train+=.5;h.reb=cl(h.reb+(h.key==='sakura'?.8:3))}else{h.hp=cl(h.hp-hpLoss(h));h.train+=trGain(h);h.reb=cl(h.reb-n*(h.key==='sakura'?.3:1))}
   if(h.reb>=85){if(h.reb>=100&&P(.3)){h.state='gone';out.push(`${h.name}이(가) 반항 끝에 탈주했다……`)}else{h.hp=cl(h.hp-8);out.push(`반항 사건 — ${h.name}이(가) 날뛰어 건강 -8. 고문실이나 구속 장비로 반항을 낮추세요. (반항 ${Math.round(h.reb)})`)}}
   if(h.rest>0){h.rest--;if(!h.rest)h.tags=h.tags.filter(t=>t!=='골절')}}
@@ -296,7 +310,7 @@ async function ending(k){
  if(k==='lose')await scene({h:h0,title:'결전 패배',cuts:['pillory','confess'],lines:['마왕에게 패배한 히로인들. 출격한 이들은 사지가 모두 잘려 나간다.','마왕의 옥좌 곁에 "살아 있는 조각상"으로 장식된다.','간수는 게임 오버. ——결전 패배']});
  app.innerHTML=`<div class="title"><h1><small>END</small>${{fired:'파면',win:'트루 엔딩',lose:'결전 패배'}[k]}</h1><div class="btn bGold" onclick="location.reload()">타이틀로</div></div>`}
 async function finalBattle(){
- const pool=inCell().filter(h=>!h.mob&&grade(h)>=3),ss=pool.filter(h=>grade(h)>=6);
+ const pool=inCell().filter(h=>!h.mob&&!h.onahole&&grade(h)>=3),ss=pool.filter(h=>grade(h)>=6);
  const v=await choose('마왕에게 도전',[{t:`출격 (SS급 ${ss.length}명 / B급 이상 ${pool.length}명)`,s:'숨겨 둔 헌터 장비가 출격 인원만큼 필요 · SS급 2명 이상 권장',v:1,c:'bRed'}],'승리하면 간수가 새 던전의 주인(트루 엔딩). 패배하면 출격 히로인은 살아 있는 조각상, 게임 오버.');if(!v)return;
  if(!pool.length){await msg('출격 불가',['B급 이상의 히로인이 없습니다.']);return}
  let pw=0;pool.forEach(h=>pw+=(h.train+h.sta+h.mana+(100-h.reb)/2)*(grade(h)>=6?1:.5));
@@ -316,12 +330,12 @@ function viewCell(){
  return h}
 function viewDetail(h){
  const u=artUrl(h,h.state==='rent'?'cell':artOf(h));const st=stepsOf(h),done=h.strip>=st.length;
- const q=h.mob?'':(h.mind<20?'……(반응이 없다)':(h.eq&&h.eq.gag)?['으읍……','으, 으으읍……！','읍…… 읍……'][(h.id+S.day)%3]+' (볼개그)':h.reb<25?'……네…… 시키시는 대로…….':HD[h.key].first);
+ const q=h.mob?'':h.onahole?'……(혀도 팔다리도 없다. 말은 새어 나오지 않는다)':(h.mind<20?'……(반응이 없다)':(h.eq&&h.eq.gag)?['으읍……','으, 으으읍……！','읍…… 읍……'][(h.id+S.day)%3]+' (볼개그)':h.reb<25?'……네…… 시키시는 대로…….':HD[h.key].first);
  let t=`<div class="btn bDark" data-act="back" style="margin-bottom:8px">‹ 감옥으로</div><div class="cg" style="${u?`background-image:url('${u}')`:''}">${u?'':'👤'}<div class="np"><b>${h.name}</b><div>${G[h.born]}출신 → 현재 ${gtag(h)} · ${h.mob?'일반인':HD[h.key].body}</div></div>${h.mob?'':`<div class="qt">${q}</div>`}</div>`;
  t+=`<div class="card" style="margin-top:8px"><b>구속 장비 슬롯</b> (장착 ${eqOn(h).length}/${EQ.length}) — 하루 조교치 +${trGain(h)} · 건강 -${hpLoss(h)}<br>${EQ.map(e=>`<span class="chip${h.eq&&h.eq[e[0]]?' warn':''}">${e[1]}${h.eq&&h.eq[e[0]]?' ✔':(S.own&&S.own[e[0]]?'':' 🔒')}</span>`).join('')}<br><span class="small">장비 없음: 조교치 +0.5/일·건강 -0.3/일·반항 +3/일(85 이상이면 반항 사건, 100이면 탈주 위험). 장비를 끼우면 반항이 내려가는 대신 건강이 깎입니다. 건강=수명, 0이 되면 죽음(회복 불가). 회복은 급여 아이템뿐이고 판매가는 건강에 비례합니다.</span></div><div class="gauges"><div class="row"><span>건강</span>${bar(h.hp,'hp'+(h.hp<45?' low':''))}</div><div class="row"><span>정신</span>${bar(h.mind,'mp')}</div><div class="row"><span>지능</span>${bar(h.int,'iq')}</div><div class="row"><span>반항심</span>${bar(h.reb,'rb')}</div><div class="row"><span>조교치</span>${bar(h.train,'tr',150)}</div><div class="row"><span>체력</span>${bar(h.sta,'orc')}</div><div class="row"><span>마나</span>${bar(h.mana,'mp')}</div><div class="row"><span>육질</span>${bar(h.flesh,'hp')}</div><div class="row"><span>마모도</span>${bar(h.wear||0,'rb')}</div></div><div class="small" style="margin-bottom:8px">체중 ${h.weight}kg (식육 ${kg(h)}kg) · 대여 ${h.rentN}회 · 복장 전라(항상) · 엔트리 시세 ${entryVal(h)}G · 조교치 배율 ×${tmul(h).toFixed(2)}${h.virgin?' · 처녀':''}</div>`;
  if(h.state==='rent')return t+`<div class="card">대여 중입니다. ${h.rent.back-S.day}일 뒤 돌아옵니다.</div>`;
  if(!h.mob)t+=`<div class="grid2" style="margin-bottom:8px"><div class="btn bTeal ${done?'dis':''}" data-act="strip">${done?'모두 벗김':`한 장씩 벗긴다 (${h.strip}/${st.length})`}<small>${done?'':st[h.strip][0]+' · +'+st[h.strip][1]+'G'}</small></div><div class="btn bViolet ${(!done||h.exam)?'dis':''}" data-act="exam">${h.exam?'검사 완료':'건강 진단·검사'}<small>계측·입·항문·처녀 확인</small></div></div>`;
- t+=`<div class="grid3" style="margin-bottom:8px"><div class="btn bGold" data-act="train">육성<small>조교·훈련·건강·고문</small></div><div class="btn bTeal" data-act="rent">대여<small>회수 가능</small></div><div class="btn bRed" data-act="disp">처분<small>회수 불가</small></div></div><div class="btn bDark" data-act="restr">구속·장비 장착<small>${eqOn(h).length}개 장착</small></div>`;
+ t+=`<div class="grid3" style="margin-bottom:8px"><div class="btn bGold" data-act="train">육성<small>조교·훈련·건강·고문</small></div><div class="btn bTeal" data-act="rent">대여<small>회수 가능</small></div><div class="btn bRed" data-act="disp">처분<small>회수 불가</small></div></div><div class="btn bDark ${h.onahole||h.mob?'dis':''}" data-act="onahole" style="margin-bottom:8px">${h.onahole?'오나홀 가공 완료':'가공: 오나홀 (혀·사지 절단, 비가역)'}<small>전용 용도 · 확인 후 실행</small></div><div class="btn bDark" data-act="restr">구속·장비 장착<small>${eqOn(h).length}개 장착</small></div>`;
  return t}
 function viewOrders(){let h=`<h2>의뢰 (조건만 제시 · 히로인을 지명하지 않음)</h2><div class="small" style="margin-bottom:6px">의뢰 단계 ${tier()} · 호감이 높을수록 고위 의뢰</div>`;
  if(!S.orders.length)h+='<div class="card">의뢰가 없습니다.</div>';
@@ -367,7 +381,7 @@ app.addEventListener('click',async e=>{
  if(d.gear){if(d.gear==='sell'&&S.inv.hgear){S.inv.hgear--;S.gold+=400;S.gearEver++}if(d.gear==='hide'&&S.inv.hgear){S.inv.hgear--;S.gear++;S.gearEver++}if(d.gear==='sellh'&&S.gear){S.gear--;S.gold+=400}save();go();return}
  const a=d.act;
  if(a==='back'){cur=null;go()}else if(a==='next')await nextDay();else if(a==='final')await finalBattle();
- else if(h){if(a==='strip')await stripAct(h);if(a==='exam')await examAct(h);if(a==='train')await trainAct(h);if(a==='rent')await rentMenu(h);if(a==='disp')await dispose(h);if(a==='restr')await restrAct(h);}
+ else if(h){if(a==='strip')await stripAct(h);if(a==='exam')await examAct(h);if(a==='train')await trainAct(h);if(a==='rent')await rentMenu(h);if(a==='disp')await dispose(h);if(a==='restr')await restrAct(h);if(a==='onahole')await onaholeAct(h);}
  }finally{busy=false}
 });
 async function intro(){await msg('고블린 간수의 납품 장부',['당신은 마왕군 던전의 감옥을 맡은 간수 고블린. 싸우지 않는다.','약탈로 끌려온 히로인의 옷을 한 장씩 벗겨 팔고, 육성·대여·처분으로 돈을 만들어 의뢰를 기한 안에 납품하라.','기한 초과가 3번 쌓이면 파면. 이 게임은 19세 이상 이용가의 픽션입니다.']);
