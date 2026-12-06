@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06 15:30",
+ "at": "2026-12-06 16:30",
  "nitems": 510,
  "cands": [
   {
@@ -50,8 +50,13 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 17,
+   "n": 18,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "전무송·김태리, 故이호재 빈소 조문…연극·방송계 추모 물결(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261206021851005"
+    },
     {
      "src": "연합뉴스",
      "title": "\"쩌렁쩌렁한 목소리 그리워\"…전날까지 무대 선 이호재 별세에 추모",
@@ -66,11 +71,6 @@
      "src": "동아일보",
      "title": "‘미스터 션샤인’ 이호재 별세…하루 전까지 무대 올랐다",
      "link": "https://sports.donga.com/ent/article/all/20261206/135148644/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "‘미스터 션샤인’ 원로배우 이호재 별세…전날까지 무대 투혼",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290696.html"
     }
    ]
   },
@@ -145,6 +145,41 @@
    ]
   },
   {
+   "kw": "유튜브",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "유튜브 올해 인기 크리에이터 1위 '원이 채널'…상위 9곡 女가수",
+     "link": "https://www.yna.co.kr/view/AKR20261202054500017"
+    },
+    {
+     "src": "동아일보",
+     "title": "베스티 차트 정상 문턱 앞 AI 장벽…유튜브·스포티파이는 규제 칼날",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135150454/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "아일릿, 월드컵급 파급력…유튜브 연말결산서 '존재감'",
+     "link": "https://www.hankyung.com/article/202612025592H"
+    },
+    {
+     "src": "세계일보",
+     "title": "'민희진 출연 예고' 유튜브 '무아지경', 본편 공개 취소…\"사업적 관계 고려\"",
+     "link": "https://www.segye.com/newsView/20261205506051"
+    }
+   ]
+  },
+  {
    "kw": "결혼",
    "nsrc": 5,
    "srcs": [
@@ -154,7 +189,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 24,
+   "n": 23,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -324,7 +359,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 8,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -343,8 +378,8 @@
     },
     {
      "src": "동아일보",
-     "title": "코르티스 ‘REDRED’, 스포티파이 재생 수 3억 돌파",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148705/1"
+     "title": "베스티 차트 정상 문턱 앞 AI 장벽…유튜브·스포티파이는 규제 칼날",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135150454/1"
     }
    ]
   },
@@ -485,41 +520,75 @@
    ]
   },
   {
-   "kw": "유튜브",
+   "kw": "그룹",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "세계일보",
+    "동아일보",
     "연합뉴스",
+    "조선일보",
     "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "유튜브 올해 인기 크리에이터 1위 '원이 채널'…상위 9곡 女가수",
-     "link": "https://www.yna.co.kr/view/AKR20261202054500017"
+     "title": "[가요소식] 캣츠아이, 美 버라이어티 '올해의 그룹' 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261206025900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "신라면세점, 신규 홍보모델에 글로벌 K팝 그룹 '앤팀' 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261204028400030"
+    },
+    {
+     "src": "동아일보",
+     "title": "캣츠아이 “다름을 더 큰 힘으로”…美 버라이어티 ‘올해의 그룹’ 수상 소감",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148869/1"
     },
     {
      "src": "한국경제",
-     "title": "아일릿, 월드컵급 파급력…유튜브 연말결산서 '존재감'",
-     "link": "https://www.hankyung.com/article/202612025592H"
-    },
-    {
-     "src": "세계일보",
-     "title": "'민희진 출연 예고' 유튜브 '무아지경', 본편 공개 취소…\"사업적 관계 고려\"",
-     "link": "https://www.segye.com/newsView/20261205506051"
-    },
-    {
-     "src": "SBS",
-     "title": "'안원잘부' 올해 유튜브 최고 인기 크리에이터 1위",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008875079&plink=RSSLINK&cooper=RSSREADER"
+     "title": "롱샷, '주목해야 할 그룹' 1위 \"샷티 덕분…더 성장하겠다\"",
+     "link": "https://www.hankyung.com/article/202611309957H"
     }
    ]
   },
   {
-   "kw": "신의",
+   "kw": "구교환",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김윤석·구교환 '폭설' 100만명 돌파…개봉 18일차 기록",
+     "link": "https://www.yna.co.kr/view/AKR20261205037700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[주말극장가] 김윤석·구교환 '폭설' 독주…100만명 눈앞",
+     "link": "https://www.yna.co.kr/view/AKR20261204043600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "도경수, 크리스마스 캐럴 ‘마이 위시’ 가창…구교환 출연 현대차 캠페인 참여",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148564/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "HK직캠|구교환, '레드카펫을 즐길 줄 아는 남자'",
+     "link": "https://www.hankyung.com/article/202611275667H"
+    }
+   ]
+  },
+  {
+   "kw": "구슬",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -553,7 +622,7 @@
    ]
   },
   {
-   "kw": "구슬",
+   "kw": "신의",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -721,6 +790,72 @@
    ]
   },
   {
+   "kw": "추모",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "전무송·김태리, 故이호재 빈소 조문…연극·방송계 추모 물결(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261206021851005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "\"쩌렁쩌렁한 목소리 그리워\"…전날까지 무대 선 이호재 별세에 추모",
+     "link": "https://www.yna.co.kr/view/AKR20261206021800005"
+    },
+    {
+     "src": "세계일보",
+     "title": "문희경, 故 이호재 추모 \"쩌렁쩌렁한 목소리 그리워\"",
+     "link": "https://www.segye.com/newsView/20261206501595"
+    },
+    {
+     "src": "뉴시스",
+     "title": "\"마지막 작품 끝까지\"…국립극단, 故 이호재 추모 속 공연 재개 검토(종합)",
+     "link": "https://www.newsis.com/view/NISX20261206_0003897518"
+    }
+   ]
+  },
+  {
+   "kw": "하루",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "정성호, ♥경맑음 만두 40개에 5남매 하루 6끼…“생일마다 식비 걱정”",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135149434/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "이경규, 못다 이룬 면 사랑…하루 여섯 그릇 도전 (어른왕자)",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135149367/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘미스터 션샤인’ 이호재 별세…하루 전까지 무대 올랐다",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148644/1"
+    },
+    {
+     "src": "SBS",
+     "title": "\"역시 마블민국\"…'어벤져스: 둠스데이', 예매 오픈 하루 만에 25만 장 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877489&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "깜짝",
    "nsrc": 4,
    "srcs": [
@@ -729,7 +864,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 9,
+   "n": 8,
    "headlines": [
     {
      "src": "동아일보",
@@ -750,39 +885,6 @@
      "src": "한국경제",
      "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
      "link": "https://www.hankyung.com/article/2026120360937"
-    }
-   ]
-  },
-  {
-   "kw": "추모",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "\"쩌렁쩌렁한 목소리 그리워\"…전날까지 무대 선 이호재 별세에 추모",
-     "link": "https://www.yna.co.kr/view/AKR20261206021800005"
-    },
-    {
-     "src": "세계일보",
-     "title": "문희경, 故 이호재 추모 \"쩌렁쩌렁한 목소리 그리워\"",
-     "link": "https://www.segye.com/newsView/20261206501595"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"마지막 작품 끝까지\"…국립극단, 故 이호재 추모 속 공연 재개 검토(종합)",
-     "link": "https://www.newsis.com/view/NISX20261206_0003897518"
-    },
-    {
-     "src": "뉴시스",
-     "title": "남명렬, 故 이호재 추모…\"연기 마음에 담고 살아\"",
-     "link": "https://www.newsis.com/view/NISX20261206_0003897466"
     }
    ]
   },
@@ -820,6 +922,39 @@
    ]
   },
   {
+   "kw": "전현무",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 전현무·장도연·리센느 미나미, 'MBC 방송연예대상' MC",
+     "link": "https://www.yna.co.kr/view/AKR20261203174100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "양치승, 500억 김치 명인에 거침없는 플러팅…전현무 질색 (사당귀)",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135149455/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "임수향, 전갈·메뚜기 튀김 먹방…전현무 경악 (현무로드)",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135149028/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "전현무, 이영표와 노부부 케미? “오래된 와이프 같아” (사당귀)",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148672/1"
+    }
+   ]
+  },
+  {
    "kw": "스트리밍",
    "nsrc": 4,
    "srcs": [
@@ -853,77 +988,11 @@
    ]
   },
   {
-   "kw": "고백",
+   "kw": "올해의",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183㎐' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261203056200005"
-    },
-    {
-     "src": "한국경제",
-     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
-     "link": "https://www.hankyung.com/article/202612036358H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "홍진경, 주식 투자 손실 고백 \"-97% 종목 10년째 보유\"",
-     "link": "https://www.newsis.com/view/NISX20261206_0003897363"
-    },
-    {
-     "src": "뉴시스",
-     "title": "박명수, 고가 안경 구매 고백…\"300~400만원\"",
-     "link": "https://www.newsis.com/view/NISX20261205_0003896977"
-    }
-   ]
-  },
-  {
-   "kw": "하루",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "정성호, ♥경맑음 만두 40개에 5남매 하루 6끼…“생일마다 식비 걱정”",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135149434/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "이경규, 못다 이룬 면 사랑…하루 여섯 그릇 도전 (어른왕자)",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135149367/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘미스터 션샤인’ 이호재 별세…하루 전까지 무대 올랐다",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148644/1"
-    },
-    {
-     "src": "SBS",
-     "title": "\"역시 마블민국\"…'어벤져스: 둠스데이', 예매 오픈 하루 만에 25만 장 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877489&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "오라리오",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
     "연합뉴스",
     "조선일보"
    ],
@@ -931,23 +1000,23 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
-     "link": "https://www.yna.co.kr/view/AKR20261205051000005"
+     "title": "[가요소식] 캣츠아이, 美 버라이어티 '올해의 그룹' 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261206025900005"
     },
     {
-     "src": "세계일보",
-     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세",
-     "link": "https://www.segye.com/newsView/20261205506787"
+     "src": "연합뉴스",
+     "title": "美 롤링스톤, BTS '훌리건' 올해의 음악 19위로 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261204055900075"
     },
     {
-     "src": "뉴시스",
-     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세(종합)",
-     "link": "https://www.newsis.com/view/NISX20261205_0003897202"
+     "src": "연합뉴스",
+     "title": "멜론 선정 올해의 인디 아티스트에 수민·림킴 등 8팀",
+     "link": "https://www.yna.co.kr/view/AKR20261203063000005"
     },
     {
-     "src": "뉴시스",
-     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세",
-     "link": "https://www.newsis.com/view/NISX20261205_0003897193"
+     "src": "동아일보",
+     "title": "캣츠아이 “다름을 더 큰 힘으로”…美 버라이어티 ‘올해의 그룹’ 수상 소감",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148869/1"
     }
    ]
   },
@@ -985,11 +1054,11 @@
    ]
   },
   {
-   "kw": "전현무",
+   "kw": "오라리오",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
-    "동아일보",
+    "세계일보",
     "연합뉴스",
     "조선일보"
    ],
@@ -997,56 +1066,56 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[방송소식] 전현무·장도연·리센느 미나미, 'MBC 방송연예대상' MC",
-     "link": "https://www.yna.co.kr/view/AKR20261203174100005"
+     "title": "1980년대 히트곡 '오라리오' 부른 가수 김훈 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261205051000005"
     },
     {
-     "src": "동아일보",
-     "title": "양치승, 500억 김치 명인에 거침없는 플러팅…전현무 질색 (사당귀)",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135149455/1"
+     "src": "세계일보",
+     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세",
+     "link": "https://www.segye.com/newsView/20261205506787"
     },
     {
-     "src": "동아일보",
-     "title": "임수향, 전갈·메뚜기 튀김 먹방…전현무 경악 (현무로드)",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135149028/1"
+     "src": "뉴시스",
+     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세(종합)",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897202"
     },
     {
-     "src": "동아일보",
-     "title": "전현무, 이영표와 노부부 케미? “오래된 와이프 같아” (사당귀)",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148672/1"
+     "src": "뉴시스",
+     "title": "'오라리오'·'보낼 수밖에' 가수 김훈 별세",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897193"
     }
    ]
   },
   {
-   "kw": "발매",
+   "kw": "고백",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "동아일보",
-    "연합뉴스"
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[가요소식] 트와이스, 日 도쿄 국립경기장 공연 DVD·블루레이 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261203067400005"
+     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183㎐' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261203056200005"
     },
     {
-     "src": "동아일보",
-     "title": "이홍기, ‘신의 구슬’ OST 첫 주자…오늘(6일) ‘타올라’ 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135149709/1"
+     "src": "한국경제",
+     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
+     "link": "https://www.hankyung.com/article/202612036358H"
     },
     {
-     "src": "동아일보",
-     "title": "냥아치, 오늘(6일) ‘엄마가 미쳤어요’ OST ‘좋아해 정말 많이 좋아해’ 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148522/1"
+     "src": "뉴시스",
+     "title": "홍진경, 주식 투자 손실 고백 \"-97% 종목 10년째 보유\"",
+     "link": "https://www.newsis.com/view/NISX20261206_0003897363"
     },
     {
-     "src": "SBS",
-     "title": "온앤오프, 오늘(2일) 핑클 '화이트' 리메이크 발매…겨울 감성 저격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873631&plink=RSSLINK&cooper=RSSREADER"
+     "src": "뉴시스",
+     "title": "박명수, 고가 안경 구매 고백…\"300~400만원\"",
+     "link": "https://www.newsis.com/view/NISX20261205_0003896977"
     }
    ]
   },
@@ -1150,68 +1219,35 @@
    ]
   },
   {
-   "kw": "이유",
+   "kw": "라이어",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "로봇이 “심장에 녹이 스는 것만 같다”고 말한 이유 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1290480.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
-    },
-    {
-     "src": "뉴시스",
-     "title": "주진모♥민혜연, 결혼 7년 만에 부모 된다…딩크족 끝낸 이유",
-     "link": "https://www.newsis.com/view/NISX20261205_0003896931"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[인터뷰]정영주 \"로판에 K 붙으면 안 될 이유 있나요\"",
-     "link": "https://www.newsis.com/view/NISX20261202_0003892482"
-    }
-   ]
-  },
-  {
-   "kw": "그룹",
-   "nsrc": 4,
-   "srcs": [
     "동아일보",
     "연합뉴스",
-    "조선일보",
-    "한국경제"
+    "조선일보"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[가요소식] 캣츠아이, 美 버라이어티 '올해의 그룹' 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261206025900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "신라면세점, 신규 홍보모델에 글로벌 K팝 그룹 '앤팀' 선정",
-     "link": "https://www.yna.co.kr/view/AKR20261204028400030"
+     "title": "가해자 유연석 벗어나 살아남은 서현진…'라이어' 5.2% 종영",
+     "link": "https://www.yna.co.kr/view/AKR20261206016800005"
     },
     {
      "src": "동아일보",
-     "title": "캣츠아이 “다름을 더 큰 힘으로”…美 버라이어티 ‘올해의 그룹’ 수상 소감",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148869/1"
+     "title": "‘라이어’ 자체 최고 5.4%로 유종의 미…유연석·서현진 열연 빛났다",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148560/1"
     },
     {
-     "src": "한국경제",
-     "title": "롱샷, '주목해야 할 그룹' 1위 \"샷티 덕분…더 성장하겠다\"",
-     "link": "https://www.hankyung.com/article/202611309957H"
+     "src": "뉴시스",
+     "title": "유연석 죽고 서현진 살았다…'라이어' 5.2% 종영",
+     "link": "https://www.newsis.com/view/NISX20261206_0003897344"
+    },
+    {
+     "src": "조선일보",
+     "title": "김국희, 기자들 무례한 질문에 서현진 '보호'..의뢰인 끝까지 지키는 ‘강한 책임감’ 열연 ('라이어')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/06/GRRGKZRQHE3DMYRSMRQWKYZUHE/"
     }
    ]
   },
@@ -1249,46 +1285,13 @@
    ]
   },
   {
-   "kw": "라이어",
+   "kw": "폭설",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "동아일보",
     "연합뉴스",
     "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "가해자 유연석 벗어나 살아남은 서현진…'라이어' 5.2% 종영",
-     "link": "https://www.yna.co.kr/view/AKR20261206016800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘라이어’ 자체 최고 5.4%로 유종의 미…유연석·서현진 열연 빛났다",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148560/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "유연석 죽고 서현진 살았다…'라이어' 5.2% 종영",
-     "link": "https://www.newsis.com/view/NISX20261206_0003897344"
-    },
-    {
-     "src": "조선일보",
-     "title": "김국희, 기자들 무례한 질문에 서현진 '보호'..의뢰인 끝까지 지키는 ‘강한 책임감’ 열연 ('라이어')",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/06/GRRGKZRQHE3DMYRSMRQWKYZUHE/"
-    }
-   ]
-  },
-  {
-   "kw": "구교환",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
    ],
    "n": 5,
    "headlines": [
@@ -1303,47 +1306,47 @@
      "link": "https://www.yna.co.kr/view/AKR20261204043600005"
     },
     {
-     "src": "동아일보",
-     "title": "도경수, 크리스마스 캐럴 ‘마이 위시’ 가창…구교환 출연 현대차 캠페인 참여",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148564/1"
+     "src": "SBS",
+     "title": "'폭설', 소리도 없이 100만 간다…16일 연속 박스오피스 1위",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877388&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "한국경제",
-     "title": "HK직캠|구교환, '레드카펫을 즐길 줄 아는 남자'",
-     "link": "https://www.hankyung.com/article/202611275667H"
+     "src": "뉴시스",
+     "title": "김윤석·구교환 '폭설', 100만 돌파",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897070"
     }
    ]
   },
   {
-   "kw": "투자",
+   "kw": "발매",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
     "동아일보",
-    "연합뉴스",
-    "조선일보"
+    "연합뉴스"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "방미통위, 싱가포르서 AI 방송콘텐츠 투자 유치 나서",
-     "link": "https://www.yna.co.kr/view/AKR20261202090700017"
+     "title": "[가요소식] 트와이스, 日 도쿄 국립경기장 공연 DVD·블루레이 발매",
+     "link": "https://www.yna.co.kr/view/AKR20261203067400005"
     },
     {
      "src": "동아일보",
-     "title": "홍진경, 충격 투자 근황 “주식 -97%…10년째 팔지 못해” (옥문아)",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148827/1"
+     "title": "이홍기, ‘신의 구슬’ OST 첫 주자…오늘(6일) ‘타올라’ 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135149709/1"
+    },
+    {
+     "src": "SBS",
+     "title": "온앤오프, 오늘(2일) 핑클 '화이트' 리메이크 발매…겨울 감성 저격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873631&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "홍진경, 주식 투자 손실 고백 \"-97% 종목 10년째 보유\"",
-     "link": "https://www.newsis.com/view/NISX20261206_0003897363"
-    },
-    {
-     "src": "뉴시스",
-     "title": "전현무, 투자 실패 고백 \"에너지 ETF 투자했다 어마어마한 손실\"",
-     "link": "https://www.newsis.com/view/NISX20261205_0003896987"
+     "title": "돈 톨리버, 정규 6집 '나이트러스' 발매…올해 두 번째 '빌보드 200' 1위 도전",
+     "link": "https://www.newsis.com/view/NISX20261205_0003897115"
     }
    ]
   }
