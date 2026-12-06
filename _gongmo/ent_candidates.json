@@ -1,5 +1,5 @@
 {
- "at": "2026-12-07 00:30",
+ "at": "2026-12-07 01:30",
  "nitems": 480,
  "cands": [
   {
@@ -486,7 +486,7 @@
    ]
   },
   {
-   "kw": "신의",
+   "kw": "구슬",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -520,7 +520,7 @@
    ]
   },
   {
-   "kw": "구슬",
+   "kw": "신의",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -656,6 +656,40 @@
    ]
   },
   {
+   "kw": "예고",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "윤경호·김혜윤 ‘고딩형사’, ‘청년경찰’·‘극한직업’ 잇는 코믹 수사극 예고",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135148651/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
+     "link": "https://www.hankyung.com/article/202612023859H"
+    },
+    {
+     "src": "세계일보",
+     "title": "'민희진 출연 예고' 유튜브 '무아지경', 본편 공개 취소…\"사업적 관계 고려\"",
+     "link": "https://www.segye.com/newsView/20261205506051"
+    },
+    {
+     "src": "SBS",
+     "title": "'굿파트너2' 장나라, 김혜윤에 \"누군가를 지키는 이혼, 제대로 같이 해보자\"···지승현의 이혼 소송 수임 예고",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878761&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "깜짝",
    "nsrc": 4,
    "srcs": [
@@ -784,6 +818,39 @@
      "src": "뉴시스",
      "title": "홍진경, 주식 투자 손실 고백 \"-97% 종목 10년째 보유\"",
      "link": "https://www.newsis.com/view/NISX20261206_0003897363"
+    }
+   ]
+  },
+  {
+   "kw": "눈길",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "HK직캠|서수빈, '사랑스러운 매력에 눈길'",
+     "link": "https://www.hankyung.com/article/202611297556H"
+    },
+    {
+     "src": "한국경제",
+     "title": "HK직캠|박지연, '우아한 자태에 눈길'",
+     "link": "https://www.hankyung.com/article/202611297555H"
+    },
+    {
+     "src": "한국경제",
+     "title": "HK직캠|전미도, '단아한 미모에 눈길'",
+     "link": "https://www.hankyung.com/article/202611275677H"
+    },
+    {
+     "src": "세계일보",
+     "title": "카리나, '산타걸'보다 눈길 끈 올백 헤어…빈틈없는 미모 관리법은",
+     "link": "https://www.segye.com/newsView/20261205505696"
     }
    ]
   },
@@ -1118,39 +1185,6 @@
    ]
   },
   {
-   "kw": "티파니",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
-     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "개최 3주 앞두고 날벼락…티파니 영, 연말 서울 콘서트 전격 취소",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135149669/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "티파니 영, 27일 '엣지 오브 캄' 서울 피날레 콘서트 취소",
-     "link": "https://www.newsis.com/view/NISX20261206_0003897509"
-    },
-    {
-     "src": "조선일보",
-     "title": "'변요한♥' 티파니 영, 공연 3주 앞두고 돌연 취소..\"부득이한 사정\" [공식]",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/06/G42WGNBVGU4WGY3BMRQTKMJWHA/"
-    }
-   ]
-  },
-  {
    "kw": "서울",
    "nsrc": 4,
    "srcs": [
@@ -1180,6 +1214,39 @@
      "src": "뉴시스",
      "title": "티파니 영, 27일 '엣지 오브 캄' 서울 피날레 콘서트 취소",
      "link": "https://www.newsis.com/view/NISX20261206_0003897509"
+    }
+   ]
+  },
+  {
+   "kw": "티파니",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
+     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
+    },
+    {
+     "src": "동아일보",
+     "title": "개최 3주 앞두고 날벼락…티파니 영, 연말 서울 콘서트 전격 취소",
+     "link": "https://sports.donga.com/ent/article/all/20261206/135149669/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "티파니 영, 27일 '엣지 오브 캄' 서울 피날레 콘서트 취소",
+     "link": "https://www.newsis.com/view/NISX20261206_0003897509"
+    },
+    {
+     "src": "조선일보",
+     "title": "'변요한♥' 티파니 영, 공연 3주 앞두고 돌연 취소..\"부득이한 사정\" [공식]",
+     "link": "https://www.chosun.com/entertainments/music/2026/12/06/G42WGNBVGU4WGY3BMRQTKMJWHA/"
     }
    ]
   },
@@ -1279,72 +1346,6 @@
      "src": "뉴시스",
      "title": "도경완, 한정판 시계 공개…\"직접 발품 팔아 샀다\"",
      "link": "https://www.newsis.com/view/NISX20261205_0003897171"
-    }
-   ]
-  },
-  {
-   "kw": "투자",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "방미통위, 싱가포르서 AI 방송콘텐츠 투자 유치 나서",
-     "link": "https://www.yna.co.kr/view/AKR20261202090700017"
-    },
-    {
-     "src": "동아일보",
-     "title": "홍진경, 충격 투자 근황 “주식 -97%…10년째 팔지 못해” (옥문아)",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135148827/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "홍진경, 주식 투자 손실 고백 \"-97% 종목 10년째 보유\"",
-     "link": "https://www.newsis.com/view/NISX20261206_0003897363"
-    },
-    {
-     "src": "조선일보",
-     "title": "홍진경, 주식 투자 손실 고백 \"-97% 종목 10년째 보유\"",
-     "link": "https://www.chosun.com/entertainments/2026/12/06/LTEYWD2BOJHB5GIPBGC7WOP7RY/"
-    }
-   ]
-  },
-  {
-   "kw": "대신",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "21년 JYP 떠난 지효·25년 SM 떠난 보아…이적 대신 ‘내 회사’로 2막 여나",
-     "link": "https://sports.donga.com/ent/article/all/20261206/135150477/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "가해자 대신 피해자 지운 ‘홀로코스트 문학’…지옥으로 하강하다 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1290490.html"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"커피 대신 녹차?\"…한층 슬림해진 사나의 비법은",
-     "link": "https://www.newsis.com/view/NISX20261202_0003892780"
-    },
-    {
-     "src": "조선일보",
-     "title": "\"6개에 만 원이라잖아\"…'마이큐♥' 김나영, 명품 대신 '남대문 스카프 아저씨' 찾은 반전 사연 ('노필터티비')",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/06/GY4DEMTGGU3TIMZWGUYGGNJTMY/"
     }
    ]
   }
