@@ -73,7 +73,7 @@ function choose(title,opts,note){
 const msg=(title,lines)=>new Promise(res=>{ov.className='on';ov.onclick=null;ov.innerHTML=`<div class="dlg"><h3>${title}</h3><div style="font-size:14px;line-height:1.7;margin-bottom:10px">${[].concat(lines).join('<br>')}</div><div class="btn bGold" id="okb">확인</div></div>`;$('#okb').onclick=()=>{ov.className='';ov.innerHTML='';res()}});
 // ---------- 가격/품질 ----------
 const entryVal=h=>Math.round(300*Math.pow(grade(h)+1,1.5)*(.4+h.hp/166)*(.4+h.int/166)*(1+h.train/200));
-const kg=h=>Math.round(h.weight*.55*10)/10;
+const kg=h=>Math.round(h.weight*.55*(h.onahole?.55:1)*10)/10;
 const meatQ=h=>(h.flesh/50)*(h.hp/100);
 const orderMatch=(o,r)=>{
  if(o.type==='entry')return r.kind==='entry'&&r.grade>=o.g&&(!o.virgin||r.virgin)&&r.train>=(o.tr||0);
@@ -227,11 +227,11 @@ const hpLoss=h=>eqOn(h).reduce((a,e)=>a+e[3],0), trGain=h=>eqOn(h).reduce((a,e)=
 const tmul=h=>1+h.train/150; // 조교치 보너스 배율
 async function trainAct(h){
  const unl=S.lv>=2&&S.gearEver>0;
- if(h.onahole){await msg('육성 불가',['오나홀로 가공된 히로인은 조교·훈련을 할 수 없다. (급여만 가능)'])}
+ if(h.onahole){await msg('육성 불가',['오나홀로 가공된 히로인은 조교·훈련을 할 수 없다. 혀가 없어 음식 섭취 불가 — 건강 회복 불가.'])}
  const k=await choose(`${h.name} 육성`,[
   {t:'조교',s:`조교 재료 1개 소모 (보유 ${S.inv.drug}) · 구속이 무거울수록 효율↑ · 반항이 높으면 안 오름`,v:'t',dis:S.inv.drug<1||h.onahole},
   {t:'훈련',s:unl?'체력·마나↑ (건강↓) · 복장 선택':'해금 조건: 장비 노획 + 감옥 등급 Lv2(C) 이상',v:'w',dis:!unl||h.onahole},
-  {t:'급여 (회복식·약)',s:`건강은 급여로만 회복 · 회복식 +25 (보유 ${S.inv.heal}) / 고급 회복약 +60 (보유 ${S.inv.med||0})`,v:'h',dis:S.inv.heal<1&&!(S.inv.med>0)},
+  {t:'급여 (회복식·약)',s:`건강은 급여로만 회복 · 회복식 +25 (보유 ${S.inv.heal}) / 고급 회복약 +60 (보유 ${S.inv.med||0})`,v:'h',dis:h.onahole||(S.inv.heal<1&&!(S.inv.med>0))},
   {t:'고문실',s:'반항↓↓ 건강↓ 정신↓ (벌의 방, 돈벌이가 아님)',v:'x',c:'bRed'}]);if(!k)return;
  if(k==='t'){S.inv.drug--;const eff=(0.6+0.3*eqOn(h).length)*tmul(h)*(h.reb>70?.4:1);const g=Math.round((6+R(0,6))*eff);h.train+=g;h.hp=cl(h.hp-4-hpLoss(h));
   await scene({h,title:'조교',cuts:['drag','cell'],lines:[`조교를 진행한다. (장비 ${eqOn(h).length}개 · 조교치 배율 ×${tmul(h).toFixed(2)})`,`조교치 +${g}${h.reb>70?' (반항이 높아 효율 저하)':''}`]})}
@@ -267,7 +267,7 @@ async function restrAct(h){S.own=S.own||{rope:1};h.eq=h.eq||{};
  save();go()}
 async function onaholeAct(h){
  if(h.onahole||h.mob)return;
- const ok=await choose(`${h.name} — 오나홀 가공`,[{t:'혀와 사지를 모두 절단한다 (되돌릴 수 없다)',s:'말도 도망도 불가 · 조교/훈련/엔트리/노동 대여/전투 불가 · 대사 이벤트 없음 · 반항 영구 0 · 헌터 협회 지하 위안 시설 ×3, 불법 업소·공중화장실·비밀 파티·클럽 ×1.5 · 전용 매입상에서만 고가 처분 · 마모는 계속 쌓임',v:1,c:'bRed'}],'비가역 가공입니다. 건강 -20, 이후 사망하지 않는 대여는 계속 가능합니다.');if(!ok)return;
+ const ok=await choose(`${h.name} — 오나홀 가공`,[{t:'혀와 사지를 모두 절단한다 (되돌릴 수 없다)',s:'말도 도망도 불가 · 조교/훈련/엔트리/노동 대여/전투 불가 · 대사 이벤트 없음 · 반항 영구 0 · 헌터 협회 지하 위안 시설 ×3, 불법 업소·공중화장실·비밀 파티·클럽 ×1.5 · 전용 매입상에서만 고가 처분 · 마모는 계속 쌓임',v:1,c:'bRed'}],'비가역 가공입니다. 건강 -20. ⚠ 혀가 없어 음식을 먹을 수 없으므로 급여·회복 아이템으로 건강이 회복되지 않고, 방치하면 하루 -1.5씩 줄어 죽습니다(죽으면 가치 0). 식육으로 만들면 무게는 약 55%. 빨리 대여·처분으로 쓰세요.');if(!ok)return;
  const ok2=await choose('정말 가공합니까?',[{t:'가공한다',v:1,c:'bRed'}]);if(!ok2)return;
  await scene({h,title:'오나홀 가공',cuts:['doll'],lines:['혀를 뽑고 사지를 모두 자른다. 지혈과 붕대 처리까지 끝낸다.',`${h.name} 「……」 (말이 되지 않는 소리만 새어 나온다)`,'이제 말도, 도망도 못 한다. 상품 분류가 바뀌었다.']});
  h.onahole=true;h.hp=cl(h.hp-20);h.reb=0;h.eq={};if(!h.tags.includes('오나홀'))h.tags.push('오나홀');save();go()}
@@ -278,7 +278,7 @@ const SCHED={3:['nana'],5:['kana'],7:['sakura']};
 async function nextDay(){
  const out=[];S.day++;
  const cell=inCell();if(cell.length>S.cap){cell.forEach(h=>h.hp=cl(h.hp-8));out.push(`정원 초과(${cell.length}/${S.cap}) — 전원 건강 -8`)}
- for(const h of cell){h.eq=h.eq||{};const n=eqOn(h).length;if(h.onahole){h.reb=0;h.hp=cl(h.hp-.3);continue}
+ for(const h of cell){h.eq=h.eq||{};const n=eqOn(h).length;if(h.onahole){h.reb=0;h.hp=cl(h.hp-1.5);continue}
   if(n===0){h.hp=cl(h.hp-.3);h.train+=.5;h.reb=cl(h.reb+(h.key==='sakura'?.8:3))}else{h.hp=cl(h.hp-hpLoss(h));h.train+=trGain(h);h.reb=cl(h.reb-n*(h.key==='sakura'?.3:1))}
   if(h.reb>=85){if(h.reb>=100&&P(.3)){h.state='gone';out.push(`${h.name}이(가) 반항 끝에 탈주했다……`)}else{h.hp=cl(h.hp-8);out.push(`반항 사건 — ${h.name}이(가) 날뛰어 건강 -8. 고문실이나 구속 장비로 반항을 낮추세요. (반항 ${Math.round(h.reb)})`)}}
   if(h.rest>0){h.rest--;if(!h.rest)h.tags=h.tags.filter(t=>t!=='골절')}}
@@ -332,7 +332,7 @@ function viewDetail(h){
  const u=artUrl(h,h.state==='rent'?'cell':artOf(h));const st=stepsOf(h),done=h.strip>=st.length;
  const q=h.mob?'':h.onahole?'……(혀도 팔다리도 없다. 말은 새어 나오지 않는다)':(h.mind<20?'……(반응이 없다)':(h.eq&&h.eq.gag)?['으읍……','으, 으으읍……！','읍…… 읍……'][(h.id+S.day)%3]+' (볼개그)':h.reb<25?'……네…… 시키시는 대로…….':HD[h.key].first);
  let t=`<div class="btn bDark" data-act="back" style="margin-bottom:8px">‹ 감옥으로</div><div class="cg" style="${u?`background-image:url('${u}')`:''}">${u?'':'👤'}<div class="np"><b>${h.name}</b><div>${G[h.born]}출신 → 현재 ${gtag(h)} · ${h.mob?'일반인':HD[h.key].body}</div></div>${h.mob?'':`<div class="qt">${q}</div>`}</div>`;
- t+=`<div class="card" style="margin-top:8px"><b>구속 장비 슬롯</b> (장착 ${eqOn(h).length}/${EQ.length}) — 하루 조교치 +${trGain(h)} · 건강 -${hpLoss(h)}<br>${EQ.map(e=>`<span class="chip${h.eq&&h.eq[e[0]]?' warn':''}">${e[1]}${h.eq&&h.eq[e[0]]?' ✔':(S.own&&S.own[e[0]]?'':' 🔒')}</span>`).join('')}<br><span class="small">장비 없음: 조교치 +0.5/일·건강 -0.3/일·반항 +3/일(85 이상이면 반항 사건, 100이면 탈주 위험). 장비를 끼우면 반항이 내려가는 대신 건강이 깎입니다. 건강=수명, 0이 되면 죽음(회복 불가). 회복은 급여 아이템뿐이고 판매가는 건강에 비례합니다.</span></div><div class="gauges"><div class="row"><span>건강</span>${bar(h.hp,'hp'+(h.hp<45?' low':''))}</div><div class="row"><span>정신</span>${bar(h.mind,'mp')}</div><div class="row"><span>지능</span>${bar(h.int,'iq')}</div><div class="row"><span>반항심</span>${bar(h.reb,'rb')}</div><div class="row"><span>조교치</span>${bar(h.train,'tr',150)}</div><div class="row"><span>체력</span>${bar(h.sta,'orc')}</div><div class="row"><span>마나</span>${bar(h.mana,'mp')}</div><div class="row"><span>육질</span>${bar(h.flesh,'hp')}</div><div class="row"><span>마모도</span>${bar(h.wear||0,'rb')}</div></div><div class="small" style="margin-bottom:8px">체중 ${h.weight}kg (식육 ${kg(h)}kg) · 대여 ${h.rentN}회 · 복장 전라(항상) · 엔트리 시세 ${entryVal(h)}G · 조교치 배율 ×${tmul(h).toFixed(2)}${h.virgin?' · 처녀':''}</div>`;
+ t+=`${h.onahole?'<div class="card hot" style="margin-top:8px"><b>⚠ 음식 섭취 불가 — 건강 회복 불가</b><br>혀가 없어 급여가 통하지 않습니다. 건강이 하루 -1.5씩 줄어 0이 되면 죽고 가치도 0입니다. 빨리 쓰고 처분하세요. (식육 무게 약 55%)</div>':''}<div class="card" style="margin-top:8px"><b>구속 장비 슬롯</b> (장착 ${eqOn(h).length}/${EQ.length}) — 하루 조교치 +${trGain(h)} · 건강 -${hpLoss(h)}<br>${EQ.map(e=>`<span class="chip${h.eq&&h.eq[e[0]]?' warn':''}">${e[1]}${h.eq&&h.eq[e[0]]?' ✔':(S.own&&S.own[e[0]]?'':' 🔒')}</span>`).join('')}<br><span class="small">장비 없음: 조교치 +0.5/일·건강 -0.3/일·반항 +3/일(85 이상이면 반항 사건, 100이면 탈주 위험). 장비를 끼우면 반항이 내려가는 대신 건강이 깎입니다. 건강=수명, 0이 되면 죽음(회복 불가). 회복은 급여 아이템뿐이고 판매가는 건강에 비례합니다.</span></div><div class="gauges"><div class="row"><span>건강</span>${bar(h.hp,'hp'+(h.hp<45?' low':''))}</div><div class="row"><span>정신</span>${bar(h.mind,'mp')}</div><div class="row"><span>지능</span>${bar(h.int,'iq')}</div><div class="row"><span>반항심</span>${bar(h.reb,'rb')}</div><div class="row"><span>조교치</span>${bar(h.train,'tr',150)}</div><div class="row"><span>체력</span>${bar(h.sta,'orc')}</div><div class="row"><span>마나</span>${bar(h.mana,'mp')}</div><div class="row"><span>육질</span>${bar(h.flesh,'hp')}</div><div class="row"><span>마모도</span>${bar(h.wear||0,'rb')}</div></div><div class="small" style="margin-bottom:8px">체중 ${h.weight}kg (식육 ${kg(h)}kg) · 대여 ${h.rentN}회 · 복장 전라(항상) · 엔트리 시세 ${entryVal(h)}G · 조교치 배율 ×${tmul(h).toFixed(2)}${h.virgin?' · 처녀':''}</div>`;
  if(h.state==='rent')return t+`<div class="card">대여 중입니다. ${h.rent.back-S.day}일 뒤 돌아옵니다.</div>`;
  if(!h.mob)t+=`<div class="grid2" style="margin-bottom:8px"><div class="btn bTeal ${done?'dis':''}" data-act="strip">${done?'모두 벗김':`한 장씩 벗긴다 (${h.strip}/${st.length})`}<small>${done?'':st[h.strip][0]+' · +'+st[h.strip][1]+'G'}</small></div><div class="btn bViolet ${(!done||h.exam)?'dis':''}" data-act="exam">${h.exam?'검사 완료':'건강 진단·검사'}<small>계측·입·항문·처녀 확인</small></div></div>`;
  t+=`<div class="grid3" style="margin-bottom:8px"><div class="btn bGold" data-act="train">육성<small>조교·훈련·건강·고문</small></div><div class="btn bTeal" data-act="rent">대여<small>회수 가능</small></div><div class="btn bRed" data-act="disp">처분<small>회수 불가</small></div></div><div class="btn bDark ${h.onahole||h.mob?'dis':''}" data-act="onahole" style="margin-bottom:8px">${h.onahole?'오나홀 가공 완료':'가공: 오나홀 (혀·사지 절단, 비가역)'}<small>전용 용도 · 확인 후 실행</small></div><div class="btn bDark" data-act="restr">구속·장비 장착<small>${eqOn(h).length}개 장착</small></div>`;
