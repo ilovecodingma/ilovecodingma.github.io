@@ -1,118 +1,17 @@
 <!doctype html>
-<html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<meta name="rating" content="adult">
-<title>마장전희 ～미궁 사육～ 체험판 (19금)</title>
-<meta name="description" content="미성년자 열람 금지. 던전 경영×카드 배틀 성인용 게임 「마장전희 ～미궁 사육～」 체험판 페이지(한국어판).">
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="rating" content="adult">
+<title>고블린 간수의 납품 장부 (19금)</title>
 <style>
-:root{
-  --bg:#0b0710; --bg2:#150d1f; --panel:#1b1228; --line:#3a2750;
-  --gold:#e0b45a; --gold2:#f7dd9a; --crimson:#b3243f; --text:#ece4f4; --muted:#a898bb;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#2a1240 0%,var(--bg) 60%);color:var(--text);
-  font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.8}
-a{color:var(--gold2)}
-/* 年齢確認ゲート */
-#gate{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:16px;
-  background:rgba(5,3,9,.97)}
-#gate .box{max-width:420px;width:100%;text-align:center;border:1px solid var(--gold);padding:32px 20px;
-  background:linear-gradient(180deg,var(--panel),var(--bg2));box-shadow:0 0 40px #b3243f55}
-#gate .r18{display:inline-block;border:2px solid var(--crimson);color:#ff6b86;font-weight:700;
-  font-family:sans-serif;padding:2px 14px;letter-spacing:.1em;margin-bottom:12px}
-#gate h1{font-size:1.25rem;margin:.2em 0 .6em;color:var(--gold2)}
-#gate p{font-size:.9rem;color:var(--muted);margin:.4em 0 1.2em}
-.btn{display:inline-block;border:0;cursor:pointer;font:inherit;text-decoration:none;text-align:center;
-  padding:14px 26px;min-width:200px;color:#1a0f00;font-weight:700;letter-spacing:.08em;
-  background:linear-gradient(180deg,var(--gold2),var(--gold));border-radius:3px;
-  box-shadow:0 0 18px #e0b45a66;transition:transform .15s}
-.btn:hover{transform:translateY(-1px)}
-.btn.sub{background:transparent;color:var(--muted);border:1px solid var(--line);box-shadow:none;margin-top:10px;min-width:200px}
-.btn.off{opacity:.45;pointer-events:none}
-body.locked main,body.locked header,body.locked footer{display:none}
-body:not(.locked) #gate{display:none}
-/* 本体 */
-header.hero{position:relative;text-align:center;padding:72px 16px 56px;border-bottom:1px solid var(--line);overflow:hidden}
-header.hero::before{content:"";position:absolute;inset:0;
-  background:radial-gradient(circle at 50% 30%,#b3243f44,transparent 55%),
-  repeating-linear-gradient(115deg,transparent 0 40px,#ffffff06 40px 41px);pointer-events:none}
-.badge{display:inline-block;font-family:sans-serif;font-size:.78rem;letter-spacing:.2em;color:var(--gold);
-  border:1px solid var(--gold);padding:3px 14px;margin-bottom:18px}
-h1.title{font-size:clamp(1.9rem,7vw,3.4rem);margin:.1em 0;letter-spacing:.08em;color:var(--gold2);
-  text-shadow:0 0 24px #b3243f,0 2px 0 #000}
-.title small{display:block;font-size:.45em;letter-spacing:.3em;color:var(--text);margin-top:.4em}
-.lead{max-width:640px;margin:18px auto 28px;color:var(--muted)}
-.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-main{max-width:880px;margin:0 auto;padding:0 16px 40px}
-section{padding:44px 0 8px}
-h2{font-size:1.3rem;color:var(--gold);letter-spacing:.2em;border-bottom:1px solid var(--line);padding-bottom:8px;margin:0 0 20px}
-h2::before{content:"◆ ";color:var(--crimson)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
-.card{background:var(--panel);border:1px solid var(--line);padding:16px;border-radius:4px}
-.card b{color:var(--gold2);display:block;margin-bottom:4px}
-.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
-.shot{aspect-ratio:9/16;display:flex;align-items:center;justify-content:center;text-align:center;
-  border:1px dashed var(--line);background:repeating-linear-gradient(45deg,#150d1f,#150d1f 12px,#1b1228 12px 24px);
-  color:var(--muted);font-family:sans-serif;font-size:.85rem;padding:8px}
-.shot img{width:100%;height:100%;object-fit:cover;display:block}
-ul.plain{padding-left:1.2em;margin:0}
-.note{font-size:.85rem;color:var(--muted)}
-.dl{text-align:center;padding:28px 16px;border:1px solid var(--gold);background:linear-gradient(180deg,var(--panel),var(--bg2));margin-top:8px}
-footer{border-top:1px solid var(--line);margin-top:48px;padding:28px 16px 60px;text-align:center;color:var(--muted);font-size:.8rem}
-</style>
-</head>
-<body class="locked">
-<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
-  <div class="box">
-    <div class="r18">R-18</div>
-    <h1 id="gate-title">연령 확인</h1>
-    <p>이 페이지에는 성인용 내용이 포함되어 있습니다.<br>만 19세 이상이십니까?<br>(미성년자는 열람할 수 없습니다)</p>
-    <button class="btn" id="yes" type="button">예 (19세 이상)</button><br>
-    <a class="btn sub" id="no" href="https://www.google.co.kr/">아니오 (나가기)</a>
-  </div>
-</div>
-<header class="hero">
-  <div class="badge">한국어판 ・ 체험판</div>
-  <h1 class="title">마장전희<small>～미궁 사육～</small></h1>
-  <p class="lead">던전의 주인이 되어 쳐들어온 여자 헌터를 붙잡아 기르고, 팔고, 미궁을 넓혀 간다.<br>경영과 카드 배틀로 세계를 정복하는 성인용 던전 경영 SLG.</p>
-  <div class="cta">
-    <a class="btn" id="play-top" href="./play/">체험판 플레이</a>
-  </div>
-</header>
-<main>
-  <section id="demo">
-    <h2>체험판</h2>
-    <div class="dl">
-      <p style="margin-top:0">라운드 0~3(약 1~2시간)을 무료로 즐길 수 있습니다. 한국어판은 비공개 시험판입니다.</p>
-      <a class="btn" id="play" href="./play/">브라우저에서 플레이</a>
-    </div>
-  </section>
-  <section id="info">
-    <h2>사양</h2>
-    <ul class="plain">
-      <li>장르: 던전 경영 SLG + 카드 배틀(성인용)</li>
-      <li>대응: 스마트폰 브라우저(세로 화면) / PC</li>
-      <li>등장인물은 전원 20세 이상의 가상 성인입니다.</li>
-      <li>성기는 모든 장면에서 가려져 있습니다.</li>
-    </ul>
-  </section>
-</main>
-<footer><p>미성년자의 열람·플레이를 금지합니다.</p></footer>
-<script>
-(function(){
-  var KEY="masou_age_ok";
-  function ok(){try{return sessionStorage.getItem(KEY)==="1"}catch(e){return false}}
-  function unlock(){document.body.classList.remove("locked")}
-  if(ok()){unlock()}
-  document.getElementById("yes").addEventListener("click",function(){
-    try{sessionStorage.setItem(KEY,"1")}catch(e){}
-    unlock();window.scrollTo(0,0);
-  });
-})();
-</script>
-</body>
-</html>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(900px 500px at 50% 0,#2a1240,#0b0710 65%);color:#ece4f4;font-family:"Malgun Gothic","Noto Sans KR",sans-serif;padding:16px}
+.box{max-width:420px;width:100%;text-align:center;border:1px solid #e0b45a;padding:30px 20px;background:linear-gradient(#1b1228,#150d1f);box-shadow:0 0 40px #b3243f55}
+.r{display:inline-block;border:2px solid #b3243f;color:#ff6b86;font-weight:700;padding:2px 14px;letter-spacing:.1em;margin-bottom:12px}
+h1{font-size:1.3rem;color:#f7dd9a;margin:.2em 0 .6em}p{font-size:.9rem;color:#a898bb;margin:.4em 0 1.2em;line-height:1.7}
+a,button{display:inline-block;border:0;cursor:pointer;font:inherit;text-decoration:none;padding:13px 26px;min-width:200px;color:#1a0f00;font-weight:700;background:linear-gradient(#f7dd9a,#e0b45a);border-radius:3px}
+.s{background:transparent;color:#a898bb;border:1px solid #3a2750;margin-top:10px}
+</style></head><body>
+<div class="box"><div class="r">19+</div><h1>고블린 간수의 납품 장부</h1>
+<p>성인용 허구의 게임입니다.<br>만 19세 미만은 열람할 수 없습니다.<br>(성기는 모자이크 처리되어 있습니다.)</p>
+<a href="play/" onclick="try{sessionStorage.setItem('adult','1')}catch(e){}">만 19세 이상입니다 — 입장</a><br>
+<a class="s" href="https://www.google.com/">나가기</a></div>
+</body></html>
