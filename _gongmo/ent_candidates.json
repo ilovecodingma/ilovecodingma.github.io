@@ -1,9 +1,9 @@
 {
- "at": "2026-12-07 20:30",
+ "at": "2026-12-07 21:30",
  "nitems": 514,
  "cands": [
   {
-   "kw": "어벤져스",
+   "kw": "둠스데이",
    "nsrc": 6,
    "srcs": [
     "SBS",
@@ -11,9 +11,9 @@
     "세계일보",
     "연합뉴스",
     "조선일보",
-    "한겨레"
+    "한국경제"
    ],
-   "n": 25,
+   "n": 18,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -38,7 +38,7 @@
    ]
   },
   {
-   "kw": "둠스데이",
+   "kw": "어벤져스",
    "nsrc": 6,
    "srcs": [
     "SBS",
@@ -46,9 +46,9 @@
     "세계일보",
     "연합뉴스",
     "조선일보",
-    "한국경제"
+    "한겨레"
    ],
-   "n": 22,
+   "n": 17,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -178,6 +178,41 @@
    ]
   },
   {
+   "kw": "눈물",
+   "nsrc": 6,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "리센느 원이, 안무 실수에 결국 눈물…“틀린 건 틀린 것, 아직 갈 길 멀어”",
+     "link": "https://sports.donga.com/ent/article/all/20261207/135155568/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
+     "link": "https://www.hankyung.com/article/2026112860637"
+    },
+    {
+     "src": "세계일보",
+     "title": "리센느 원이, 안무 실수에 결국 눈물…“틀린 건 틀린 것, 더 노력하겠다”",
+     "link": "https://www.segye.com/newsView/20261207509020"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“내가 틀린 건 맞으니까”…리센느 원이, 안무 실수 논란에 결국 눈물",
+     "link": "https://biz.heraldcorp.com/article/10960941"
+    }
+   ]
+  },
+  {
    "kw": "크리스",
    "nsrc": 5,
    "srcs": [
@@ -187,7 +222,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 21,
+   "n": 18,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -221,7 +256,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 15,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -314,40 +349,6 @@
    ]
   },
   {
-   "kw": "토르",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "크리스 헴스워스 \"아버지 된 토르, 성숙하고 어른스러워졌죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261207082700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "방패 내려놓은 스티브, 리더 된 토르…크리스 에반스·헴스워스가 귀띔한 ‘어벤져스: 둠스데이’(종합)",
-     "link": "https://sports.donga.com/ent/article/all/20261207/135154481/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘둠스데이’ 크리스 헴스워스 “실제 내 딸, 토르 딸로 출연…내 삶도 캐릭터에 녹여”",
-     "link": "https://sports.donga.com/ent/article/all/20261207/135154232/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] '어벤져스: 둠스데이'로 돌아온 캡틴 아메리카와 토르",
-     "link": "https://www.segye.com/newsView/20261207507623"
-    }
-   ]
-  },
-  {
    "kw": "리센느",
    "nsrc": 5,
    "srcs": [
@@ -378,6 +379,108 @@
      "src": "동아일보",
      "title": "리센느 원이, 눈물로 털어놓은 안무 논란…“내가 틀린 건 맞으니까”",
      "link": "https://sports.donga.com/ent/article/all/20261207/135154718/1"
+    }
+   ]
+  },
+  {
+   "kw": "이유",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘둠스데이’ 마블 사장 “로다주 닥터둠 섭외 이유? 최고 히어로·최고 빌런 연기할 유일한 사람”",
+     "link": "https://sports.donga.com/ent/article/all/20261207/135154304/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "아이언맨 로다주, 빌런 둠으로 돌아온 이유 “완전히 새로워” (어벤져스: 둠스데이)",
+     "link": "https://sports.donga.com/ent/article/all/20261207/135154313/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
+     "link": "https://www.hankyung.com/article/2026120360727"
+    },
+    {
+     "src": "세계일보",
+     "title": "이영자, 연말 시상식 불참 이유 밝혔다…“후배들을 위해 좀 빠져줘야”",
+     "link": "https://www.segye.com/newsView/20261207512095"
+    }
+   ]
+  },
+  {
+   "kw": "토르",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "크리스 헴스워스 \"아버지 된 토르, 성숙하고 어른스러워졌죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261207082700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "방패 내려놓은 스티브, 리더 된 토르…크리스 에반스·헴스워스가 귀띔한 ‘어벤져스: 둠스데이’(종합)",
+     "link": "https://sports.donga.com/ent/article/all/20261207/135154481/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘둠스데이’ 크리스 헴스워스 “실제 내 딸, 토르 딸로 출연…내 삶도 캐릭터에 녹여”",
+     "link": "https://sports.donga.com/ent/article/all/20261207/135154232/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] '어벤져스: 둠스데이'로 돌아온 캡틴 아메리카와 토르",
+     "link": "https://www.segye.com/newsView/20261207507623"
+    }
+   ]
+  },
+  {
+   "kw": "비평가협",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 美 LA비평가협회 작품상 등 3관왕…전도연 주연상(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261207017551005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 美 LA비평가협회 주연상…'가능한 사랑' 또 2관왕",
+     "link": "https://www.yna.co.kr/view/AKR20261207017500005"
+    },
+    {
+     "src": "한겨레",
+     "title": "전도연, 뉴욕 이어 LA비평가협회 주연상…‘가능한 사랑’ 3관왕",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290799.html"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘가능한 사랑’ 美 LA비평가협회 작품상 등 3관왕 영예",
+     "link": "https://www.segye.com/newsView/20261207507078"
     }
    ]
   },
@@ -450,74 +553,6 @@
    ]
   },
   {
-   "kw": "비평가협",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 美 LA비평가협회 작품상 등 3관왕…전도연 주연상(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261207017551005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 美 LA비평가협회 주연상…'가능한 사랑' 또 2관왕",
-     "link": "https://www.yna.co.kr/view/AKR20261207017500005"
-    },
-    {
-     "src": "한겨레",
-     "title": "전도연, 뉴욕 이어 LA비평가협회 주연상…‘가능한 사랑’ 3관왕",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290799.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "‘가능한 사랑’ 美 LA비평가협회 작품상 등 3관왕 영예",
-     "link": "https://www.segye.com/newsView/20261207507078"
-    }
-   ]
-  },
-  {
-   "kw": "이유",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘둠스데이’ 마블 사장 “로다주 닥터둠 섭외 이유? 최고 히어로·최고 빌런 연기할 유일한 사람”",
-     "link": "https://sports.donga.com/ent/article/all/20261207/135154304/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "아이언맨 로다주, 빌런 둠으로 돌아온 이유 “완전히 새로워” (어벤져스: 둠스데이)",
-     "link": "https://sports.donga.com/ent/article/all/20261207/135154313/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
-    },
-    {
-     "src": "세계일보",
-     "title": "이영자, 연말 시상식 불참 이유 밝혔다…“후배들을 위해 좀 빠져줘야”",
-     "link": "https://www.segye.com/newsView/20261207512095"
-    }
-   ]
-  },
-  {
    "kw": "시그널",
    "nsrc": 5,
    "srcs": [
@@ -548,6 +583,40 @@
      "src": "뉴시스",
      "title": "안재홍, '두번째 시그널' 합류…새로운 무전 파트너로 등장",
      "link": "https://www.newsis.com/view/NISX20261207_0003898076"
+    }
+   ]
+  },
+  {
+   "kw": "수상",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 캣츠아이, 美 버라이어티 '올해의 그룹' 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261206025900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'오스카 레이스' 시작과 함께 달리는 '가능한 사랑'…연일 수상(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261203048251075"
+    },
+    {
+     "src": "동아일보",
+     "title": "배종옥, ‘AAA 2026’ 그랜드 레전드 수상…42년 차 배우의 내공이란",
+     "link": "https://sports.donga.com/ent/article/all/20261207/135157343/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "홍이현숙 작가·윤원화 평론가 등 월간미술대상 수상",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290515.html"
     }
    ]
   },
@@ -620,40 +689,6 @@
    ]
   },
   {
-   "kw": "눈물",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "리센느 원이, 안무 실수에 결국 눈물…“틀린 건 틀린 것, 아직 갈 길 멀어”",
-     "link": "https://sports.donga.com/ent/article/all/20261207/135155568/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
-     "link": "https://www.hankyung.com/article/2026112860637"
-    },
-    {
-     "src": "세계일보",
-     "title": "리센느 원이, 안무 실수에 결국 눈물…“틀린 건 틀린 것, 더 노력하겠다”",
-     "link": "https://www.segye.com/newsView/20261207509020"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“내가 틀린 건 맞으니까”…리센느 원이, 안무 실수 논란에 결국 눈물",
-     "link": "https://biz.heraldcorp.com/article/10960941"
-    }
-   ]
-  },
-  {
    "kw": "내가",
    "nsrc": 5,
    "srcs": [
@@ -688,6 +723,39 @@
    ]
   },
   {
+   "kw": "데뷔",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
+     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 베이비몬스터, 데뷔 첫 중남미·유럽 투어",
+     "link": "https://www.yna.co.kr/view/AKR20261203059200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 있지, 일본 데뷔 5주년 기념 디지털 베스트 앨범",
+     "link": "https://www.yna.co.kr/view/AKR20261202161900005"
+    },
+    {
+     "src": "동아일보",
+     "title": "윤도현, 데뷔 31년 스토리 담은 첫 팬미팅…‘Lobby 55’ 팬들과 호흡",
+     "link": "https://sports.donga.com/ent/article/all/20261207/135157029/1"
+    }
+   ]
+  },
+  {
    "kw": "합류",
    "nsrc": 4,
    "srcs": [
@@ -717,72 +785,6 @@
      "src": "뉴시스",
      "title": "안재홍, '두번째 시그널' 합류…새로운 무전 파트너로 등장",
      "link": "https://www.newsis.com/view/NISX20261207_0003898076"
-    }
-   ]
-  },
-  {
-   "kw": "데뷔",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
-     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 베이비몬스터, 데뷔 첫 중남미·유럽 투어",
-     "link": "https://www.yna.co.kr/view/AKR20261203059200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 있지, 일본 데뷔 5주년 기념 디지털 베스트 앨범",
-     "link": "https://www.yna.co.kr/view/AKR20261202161900005"
-    },
-    {
-     "src": "동아일보",
-     "title": "윤도현, 데뷔 31년 스토리 담은 첫 팬미팅…‘Lobby 55’ 팬들과 호흡",
-     "link": "https://sports.donga.com/ent/article/all/20261207/135157029/1"
-    }
-   ]
-  },
-  {
-   "kw": "에반스",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "방패 내려놓은 스티브, 리더 된 토르…크리스 에반스·헴스워스가 귀띔한 ‘어벤져스: 둠스데이’(종합)",
-     "link": "https://sports.donga.com/ent/article/all/20261207/135154481/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘둠스데이’ 크리스 에반스 “스티브 로저스로 복귀, 오랜 시간 망설였다”",
-     "link": "https://sports.donga.com/ent/article/all/20261207/135154256/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 크리스 에반스 '따뜻한 미소'",
-     "link": "https://www.segye.com/newsView/20261207508704"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 크리스 에반스 '어벤져스 둠스데이 기대하세요!'",
-     "link": "https://www.segye.com/newsView/20261207507985"
     }
    ]
   },
@@ -853,39 +855,6 @@
    ]
   },
   {
-   "kw": "돌파",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김윤석·구교환 '폭설' 100만명 돌파…개봉 18일차 기록",
-     "link": "https://www.yna.co.kr/view/AKR20261205037700005"
-    },
-    {
-     "src": "SBS",
-     "title": "클라스는 여전하다…'어벤져스: 둠스데이', 예매량 59만 장 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881618&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "\"역시 마블민국\"…'어벤져스: 둠스데이', 예매 오픈 하루 만에 25만 장 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877489&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "임영웅 공연 실황 영화 10만 돌파…SCREENX LED관 상영",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877398&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "별세",
    "nsrc": 4,
    "srcs": [
@@ -919,68 +888,68 @@
    ]
   },
   {
-   "kw": "한국",
+   "kw": "돌파",
    "nsrc": 4,
    "srcs": [
+    "SBS",
+    "뉴시스",
     "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
+    "조선일보"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "한국 포장마차, 싱가포르에 뜬다…'포차 랩소디'에 최강록 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261203064200005"
+     "title": "김윤석·구교환 '폭설' 100만명 돌파…개봉 18일차 기록",
+     "link": "https://www.yna.co.kr/view/AKR20261205037700005"
     },
     {
-     "src": "한겨레",
-     "title": "이민진 작가 주목한 한국 ‘압축적 근대’…중국서도 “완전 우리 얘기네” [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1290488.html"
+     "src": "SBS",
+     "title": "클라스는 여전하다…'어벤져스: 둠스데이', 예매량 59만 장 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881618&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "한국경제",
-     "title": "\"한국 팬덤 매우 중요\"…마블민국 심장 '둠스데이'에 또 뛸까 [종합]",
-     "link": "https://www.hankyung.com/article/202612073559H"
+     "src": "SBS",
+     "title": "\"역시 마블민국\"…'어벤져스: 둠스데이', 예매 오픈 하루 만에 25만 장 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877489&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "조선일보",
-     "title": "[포토] 한국 전통 문양으로 수놓은 어벤져스",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/07/MRRGEOLEGNSDEMRVME3DAY3DME/"
+     "src": "SBS",
+     "title": "임영웅 공연 실황 영화 10만 돌파…SCREENX LED관 상영",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877398&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
   {
-   "kw": "내한",
+   "kw": "복귀",
    "nsrc": 4,
    "srcs": [
     "SBS",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
+    "뉴시스",
+    "동아일보",
+    "조선일보"
    ],
-   "n": 5,
+   "n": 6,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "오스트리아 일렉트로닉 듀오 HVOB, 내달 내한 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261207152100005"
+     "src": "동아일보",
+     "title": "크리스X크리스 韓 상륙…‘어벤져스: 둠스데이’ 로다주 복귀 비화까지 (종합)[DA현장]",
+     "link": "https://sports.donga.com/ent/article/all/20261207/135156164/1"
     },
     {
-     "src": "한겨레",
-     "title": "‘완전체’ 어벤져스 내한…“사반세기 마블 캐릭터들 한자리에 기뻐”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290857.html"
+     "src": "동아일보",
+     "title": "‘둠스데이’ 크리스 에반스 “스티브 로저스로 복귀, 오랜 시간 망설였다”",
+     "link": "https://sports.donga.com/ent/article/all/20261207/135154256/1"
     },
     {
      "src": "SBS",
-     "title": "'어벤져스5' 크리스 헴스워스 \"첫 내한 행복, 과거의 우리가 현재를 부러워 할 것\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880782&plink=RSSLINK&cooper=RSSREADER"
+     "title": "'어벤져스5' 크리스 에반스 \"팬들의 높은 기대치 때문에 복귀 결정 힘들었다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880885&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "조선일보",
-     "title": "[포토] 어벤져스 내한 기자회견",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/07/GI2DSMTFHA3WMYJVGIYTMYRTGM/"
+     "src": "뉴시스",
+     "title": "\"우리 옛날 어린이들, 잊지 않았죠?\"…'깔깔마녀' 김성은, 'TV유치원' 복귀",
+     "link": "https://www.newsis.com/view/NISX20261207_0003899361"
     }
    ]
   },
@@ -1047,39 +1016,6 @@
      "src": "뉴시스",
      "title": "제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
      "link": "https://www.newsis.com/view/NISX20261207_0003897803"
-    }
-   ]
-  },
-  {
-   "kw": "수상",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 캣츠아이, 美 버라이어티 '올해의 그룹' 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261206025900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'오스카 레이스' 시작과 함께 달리는 '가능한 사랑'…연일 수상(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261203048251075"
-    },
-    {
-     "src": "동아일보",
-     "title": "배종옥, ‘AAA 2026’ 그랜드 레전드 수상…42년 차 배우의 내공이란",
-     "link": "https://sports.donga.com/ent/article/all/20261207/135157343/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "홍이현숙 작가·윤원화 평론가 등 월간미술대상 수상",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290515.html"
     }
    ]
   },
@@ -1344,6 +1280,72 @@
      "src": "뉴시스",
      "title": "SM \"아티스트 숙소 침입·GPS 부착 사생 체포…무관용 대응\"",
      "link": "https://www.newsis.com/view/NISX20261207_0003899307"
+    }
+   ]
+  },
+  {
+   "kw": "박은빈",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박은빈·김재원의 궁중 로맨스…'궁에는 개꽃이 산다' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261207032100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "박은빈, ‘연모’ 이후 6년 만에 사극 컴백…김재원과 ‘궁개꽃’ 호흡",
+     "link": "https://sports.donga.com/ent/article/all/20261207/135154900/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박은빈·김재원의 궁중로맨스…'궁에는 개꽃이 산다' 내년 방송",
+     "link": "https://www.newsis.com/view/NISX20261207_0003898001"
+    },
+    {
+     "src": "조선일보",
+     "title": "박은빈, 오랜 꿈 이뤘다! 사극 '궁개꽃' 주연 확정..김재원과 호흡 [공식]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/07/MMYTGMTCHFQWKMDBMJSDOZBRG4/"
+    }
+   ]
+  },
+  {
+   "kw": "두번째",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 안재홍, tvN 드라마 '두번째 시그널' 합류",
+     "link": "https://www.yna.co.kr/view/AKR20261207019300005"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘소년범 논란’ 조진웅 오늘 TV 복귀하나…‘두번째 시그널’ 첫 방송",
+     "link": "https://biz.heraldcorp.com/article/10961291"
+    },
+    {
+     "src": "뉴시스",
+     "title": "안재홍, '두번째 시그널' 합류…새로운 무전 파트너로 등장",
+     "link": "https://www.newsis.com/view/NISX20261207_0003898076"
+    },
+    {
+     "src": "조선일보",
+     "title": "안재홍, '두번째 시그널' 합류…새로운 무전 파트너로 등장",
+     "link": "https://www.chosun.com/entertainments/2026/12/07/B4M2X6AF5NGGHOG6VUC4NFZCPI/"
     }
    ]
   }
