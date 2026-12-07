@@ -1590,10 +1590,10 @@
   "at": "2026-11-09 16:12"
  },
  "/money/guide/crime-victim-restitution-order-apply/": {
-  "state": "Discovered - currently not indexed",
-  "indexed": false,
-  "crawl": "",
-  "at": "2026-11-02 16:06"
+  "state": "Submitted and indexed",
+  "indexed": true,
+  "crawl": "2026-11-14T23:44:47Z",
+  "at": "2026-12-08 06:11"
  },
  "/money/guide/car-insurance-driving-record-recognition-apply/": {
   "state": "Submitted and indexed",
@@ -1689,7 +1689,7 @@
   "state": "Submitted and indexed",
   "indexed": true,
   "crawl": "2026-10-31T00:34:12Z",
-  "at": "2026-11-02 16:08"
+  "at": "2026-12-08 06:11"
  },
  "/money/guide/livelihood-benefit-2027-median-income-35-percent/": {
   "state": "URL is unknown to Google",
@@ -2352,10 +2352,10 @@
   "at": "2026-11-16 06:14"
  },
  "/guide/unknown-app-card-charge-refund-dispute/": {
-  "state": "URL is unknown to Google",
+  "state": "Discovered - currently not indexed",
   "indexed": false,
   "crawl": "",
-  "at": "2026-12-02 06:11"
+  "at": "2026-12-08 06:11"
  },
  "/issue/tesla-fsd-korea-approval/": {
   "state": "Discovered - currently not indexed",
@@ -2770,5 +2770,23 @@
   "indexed": true,
   "crawl": "2026-11-10T06:46:36Z",
   "at": "2026-12-06 06:11"
+ },
+ "/money/guide/2027-tables-hub/": {
+  "state": "Submitted and indexed",
+  "indexed": true,
+  "crawl": "2026-12-07T02:24:14Z",
+  "at": "2026-12-08 06:11"
+ },
+ "/money/guide/social-worker-1st-grade-2027-exam-schedule/": {
+  "state": "URL is unknown to Google",
+  "indexed": false,
+  "crawl": "",
+  "at": "2026-12-08 06:11"
+ },
+ "/money/guide/salary-take-home-2027-table/": {
+  "state": "Discovered - currently not indexed",
+  "indexed": false,
+  "crawl": "",
+  "at": "2026-12-08 06:11"
  }
 }
