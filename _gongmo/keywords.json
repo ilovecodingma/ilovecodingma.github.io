@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-07 14:00",
+ "updated": "2026-12-07 15:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -16421,6 +16421,45 @@
    "status": "작성",
    "page": "/money/guide/k-league-promotion-relegation-playoff-2026-guide/",
    "registered": "2026-12-06",
+   "expires": ""
+  },
+  {
+   "query": "연금저축·IRP 12월 31일 납입",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/pension-irp-tax-credit-limit-dec31-deposit-deadline-guide/",
+   "registered": "2026-12-07",
+   "expires": ""
+  },
+  {
+   "query": "K-패스 환급과 대중교통 소득공제",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/k-pass-refund-vs-year-end-transit-deduction-overlap-guide/",
+   "registered": "2026-12-07",
+   "expires": ""
+  },
+  {
+   "query": "12월 31일 전 연차·카드·청약",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/year-end-dec31-deadline-checklist-leave-card-subscription-guide/",
+   "registered": "2026-12-07",
    "expires": ""
   },
   {
