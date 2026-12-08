@@ -1,7 +1,43 @@
 {
- "at": "2026-12-08 12:30",
- "nitems": 518,
+ "at": "2026-12-08 13:30",
+ "nitems": 517,
  "cands": [
+  {
+   "kw": "내년",
+   "nsrc": 7,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 17,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 이준혁 주연 SBS '각성' 내년 1월 첫 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261208072300005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "넷플릭스 '흑백요리사' 시즌3, 내년 1월 5일 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261208070900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'이섭의 연애'에 황민현·김혜윤 출연…내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261207054700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "김남길·이주빈, ENA '사짜변호사' 주연…내년 하반기 첫선",
+     "link": "https://www.yna.co.kr/view/AKR20261207039200005"
+    }
+   ]
+  },
   {
    "kw": "시그널",
    "nsrc": 7,
@@ -39,41 +75,6 @@
    ]
   },
   {
-   "kw": "내년",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 18,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 이준혁 주연 SBS '각성' 내년 1월 첫 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261208072300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "넷플릭스 '흑백요리사' 시즌3, 내년 1월 5일 공개",
-     "link": "https://www.yna.co.kr/view/AKR20261208070900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'이섭의 연애'에 황민현·김혜윤 출연…내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261207054700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "김남길·이주빈, ENA '사짜변호사' 주연…내년 하반기 첫선",
-     "link": "https://www.yna.co.kr/view/AKR20261207039200005"
-    }
-   ]
-  },
-  {
    "kw": "조진웅",
    "nsrc": 6,
    "srcs": [
@@ -105,41 +106,6 @@
      "src": "헤럴드경제",
      "title": "“조진웅 편집 없이 TV 나왔다”…‘시그널2’ 첫방 시청률은 4.8%",
      "link": "https://biz.heraldcorp.com/article/10962076"
-    }
-   ]
-  },
-  {
-   "kw": "눈물",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "강훈, 애써 웃다가 이이담 품에서 결국 눈물 (뜨거운 안녕)",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135159712/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
-     "link": "https://www.hankyung.com/article/2026112860637"
-    },
-    {
-     "src": "세계일보",
-     "title": "이혜영, 전남편 이상민에 “미안해 한마디면 친구 될 수 있어” 눈물",
-     "link": "https://www.segye.com/newsView/20261208502415"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“내가 틀린 건 맞으니까”…리센느 원이, 안무 실수 논란에 결국 눈물",
-     "link": "https://biz.heraldcorp.com/article/10960941"
     }
    ]
   },
@@ -181,9 +147,9 @@
    "kw": "전도연",
    "nsrc": 5,
    "srcs": [
+    "SBS",
     "뉴시스",
     "연합뉴스",
-    "조선일보",
     "한겨레",
     "한국경제"
    ],
@@ -249,9 +215,9 @@
    "kw": "최초",
    "nsrc": 5,
    "srcs": [
+    "SBS",
     "뉴시스",
     "연합뉴스",
-    "조선일보",
     "한겨레",
     "한국경제"
    ],
@@ -280,22 +246,51 @@
    ]
   },
   {
-   "kw": "고백",
+   "kw": "흑백요리",
    "nsrc": 5,
    "srcs": [
-    "뉴시스",
+    "SBS",
     "동아일보",
-    "세계일보",
     "연합뉴스",
+    "조선일보",
     "한국경제"
    ],
    "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "황인엽·남지현의 오피스 로맨스…'찐한 고백: 183㎐' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261203056200005"
+     "title": "넷플릭스 '흑백요리사' 시즌3, 내년 1월 5일 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261208070900005"
     },
+    {
+     "src": "동아일보",
+     "title": "‘흑백요리사3’, 내년 1월 5일 공개…이연복 ‘목란’·이준 ‘스와니예’ 출격",
+     "link": "https://sports.donga.com/ent/article/all/20261208/135159942/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "식당 대결이다…‘흑백요리사: 요리 계급 전쟁’ 시즌3 1월 5일 공개 확정 [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261208/135159965/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'흑백요리사3' 내년 1월 5일 공개",
+     "link": "https://www.hankyung.com/article/202612086332H"
+    }
+   ]
+  },
+  {
+   "kw": "고백",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 9,
+   "headlines": [
     {
      "src": "동아일보",
      "title": "‘사고 쳤다’ 트와이스 지효, JYP 결별 앞두고 고백 후회 “생각 짧았다”",
@@ -310,6 +305,11 @@
      "src": "한국경제",
      "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
      "link": "https://www.hankyung.com/article/202612036358H"
+    },
+    {
+     "src": "세계일보",
+     "title": "배두나, 과거 강도 사건 고백…범인들 “다이아몬드 하나 없냐” 투정",
+     "link": "https://www.segye.com/newsView/20261208502203"
     }
    ]
   },
@@ -416,36 +416,36 @@
    ]
   },
   {
-   "kw": "만원",
+   "kw": "이준혁",
    "nsrc": 5,
    "srcs": [
+    "SBS",
     "뉴시스",
     "동아일보",
     "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
+    "조선일보"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "'생일 기념' 가수 박지현 팬클럽, 사랑의열매에 2천200만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261204103000371"
+     "title": "[방송소식] 이준혁 주연 SBS '각성' 내년 1월 첫 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261208072300005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 황민현, 이준혁 소속사와 전속계약",
+     "link": "https://www.yna.co.kr/view/AKR20261207059800005"
     },
     {
      "src": "동아일보",
-     "title": "오종혁, 주식 상장폐지로 4200만원 날렸다…대출금 60% 남아",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135160595/1"
+     "title": "사제복 입은 이준혁 온다…SBS ‘각성’ 1월 15일 첫 방송 [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261208/135160614/1"
     },
     {
-     "src": "헤럴드경제",
-     "title": "‘174만 유튜버’ 히밥이 5000만원 광고 영업했다?…소속사 측 “사칭이다. 절대 먼저 연락드리지 않아”",
-     "link": "https://biz.heraldcorp.com/article/10962514"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "마운자로 300만원 투자한 윤남노 “1kg 빠져”…최강록 “얼굴이 좋아졌다” 격려",
-     "link": "https://biz.heraldcorp.com/article/10960360"
+     "src": "SBS",
+     "title": "'구마 사제 변신' 이준혁, 라틴어 기도문부터 악령에 맞선 열연까지…'각성' 대본리딩 현장",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882627&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -484,12 +484,114 @@
    ]
   },
   {
+   "kw": "눈물",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
+     "link": "https://www.hankyung.com/article/2026112860637"
+    },
+    {
+     "src": "세계일보",
+     "title": "이혜영, 전남편 이상민에 “미안해 한마디면 친구 될 수 있어” 눈물",
+     "link": "https://www.segye.com/newsView/20261208502415"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“내가 틀린 건 맞으니까”…리센느 원이, 안무 실수 논란에 결국 눈물",
+     "link": "https://biz.heraldcorp.com/article/10960941"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이혜영, 전남편 이상민에 영상편지 '눈물' \"'미안하다' 한마디면…\"",
+     "link": "https://www.newsis.com/view/NISX20261208_0003899557"
+    }
+   ]
+  },
+  {
+   "kw": "각성",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 이준혁 주연 SBS '각성' 내년 1월 첫 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261208072300005"
+    },
+    {
+     "src": "동아일보",
+     "title": "사제복 입은 이준혁 온다…SBS ‘각성’ 1월 15일 첫 방송 [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261208/135160614/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'구마 사제 변신' 이준혁, 라틴어 기도문부터 악령에 맞선 열연까지…'각성' 대본리딩 현장",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882627&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이준혁, 구마 사제로 변신…'각성' 내년 1월 첫 방송",
+     "link": "https://www.newsis.com/view/NISX20261208_0003899997"
+    }
+   ]
+  },
+  {
+   "kw": "만원",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'생일 기념' 가수 박지현 팬클럽, 사랑의열매에 2천200만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261204103000371"
+    },
+    {
+     "src": "동아일보",
+     "title": "오종혁, 주식 상장폐지로 4200만원 날렸다…대출금 60% 남아",
+     "link": "https://sports.donga.com/ent/article/all/20261208/135160595/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘174만 유튜버’ 히밥이 5000만원 광고 영업했다?…소속사 측 “사칭이다. 절대 먼저 연락드리지 않아”",
+     "link": "https://biz.heraldcorp.com/article/10962514"
+    },
+    {
+     "src": "뉴시스",
+     "title": "오종혁 \"투자 종목 상장폐지에 4200만원 손해\" 고백",
+     "link": "https://www.newsis.com/view/NISX20261208_0003899872"
+    }
+   ]
+  },
+  {
    "kw": "후보",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
     "연합뉴스",
-    "조선일보",
     "한겨레"
    ],
    "n": 19,
@@ -550,6 +652,39 @@
    ]
   },
   {
+   "kw": "골든글로",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 18,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 골든글로브 후보에 \"특별한 순간…최초 수식어 부담도\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208003400075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
+     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
+    }
+   ]
+  },
+  {
    "kw": "등장",
    "nsrc": 4,
    "srcs": [
@@ -558,7 +693,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 15,
+   "n": 13,
    "headlines": [
     {
      "src": "한국경제",
@@ -583,6 +718,39 @@
    ]
   },
   {
+   "kw": "연기",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘대리수능’ 배현성이 증명한 폭넓은 연기 스펙트럼",
+     "link": "https://sports.donga.com/ent/article/all/20261208/135161360/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘정가네’ 옹성우 “첫 사투리 연기 어려워…녹음하며 연습”",
+     "link": "https://sports.donga.com/ent/article/all/20261208/135161221/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘정가네’ 옹성우 “생애 첫 사투리 연기 도전…솔직히 정말 어려웠다”",
+     "link": "https://sports.donga.com/ent/article/all/20261208/135161139/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 류승룡 '코믹 연기 기대하세요!'",
+     "link": "https://www.segye.com/newsView/20261208507478"
+    }
+   ]
+  },
+  {
    "kw": "남편",
    "nsrc": 4,
    "srcs": [
@@ -591,7 +759,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 9,
+   "n": 8,
    "headlines": [
     {
      "src": "동아일보",
@@ -612,72 +780,6 @@
      "src": "뉴시스",
      "title": "첫 악역 뮤지컬 배우 김소현 흑화…남편 속옷 찢었다",
      "link": "https://www.newsis.com/view/NISX20261208_0003899747"
-    }
-   ]
-  },
-  {
-   "kw": "흑백요리",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "넷플릭스 '흑백요리사' 시즌3, 내년 1월 5일 공개",
-     "link": "https://www.yna.co.kr/view/AKR20261208070900005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘흑백요리사3’, 내년 1월 5일 공개…이연복 ‘목란’·이준 ‘스와니예’ 출격",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135159942/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "식당 대결이다…‘흑백요리사: 요리 계급 전쟁’ 시즌3 1월 5일 공개 확정 [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135159965/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'흑백요리사3' 내년 1월 5일 공개",
-     "link": "https://www.hankyung.com/article/202612086332H"
-    }
-   ]
-  },
-  {
-   "kw": "어벤져스",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[박스오피스] '폭설' 3주 연속 정상…'어벤져스: 둠스데이' 예매율 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261207019200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
-     "link": "https://www.yna.co.kr/view/AKR20261204162700005"
-    },
-    {
-     "src": "한겨레",
-     "title": "‘완전체’ 어벤져스 내한…“사반세기 마블 캐릭터들 한자리에 기뻐”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290857.html"
-    },
-    {
-     "src": "SBS",
-     "title": "클라스는 여전하다…'어벤져스: 둠스데이', 예매량 59만 장 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881618&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -711,72 +813,6 @@
      "src": "동아일보",
      "title": "‘정가네’ 옹성우 “생애 첫 사투리 연기 도전…솔직히 정말 어려웠다”",
      "link": "https://sports.donga.com/ent/article/all/20261208/135161139/1"
-    }
-   ]
-  },
-  {
-   "kw": "크리스",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] '천둥의 신' 크리스 헴스워스, '뉴스9'서 날씨 전한다",
-     "link": "https://www.yna.co.kr/view/AKR20261207136200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "크리스 헴스워스 \"아버지 된 토르, 성숙하고 어른스러워졌죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261207082700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "“제가 비구름을 몰고 온 걸까요?”…‘토르’ 크리스 헴스워스, KBS ‘뉴스9’ 기상캐스터 활약",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135159768/1"
-    },
-    {
-     "src": "SBS",
-     "title": "'어벤져스5' 크리스 에반스 \"팬들의 높은 기대치 때문에 복귀 결정 힘들었다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880885&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "둠스데이",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[박스오피스] '폭설' 3주 연속 정상…'어벤져스: 둠스데이' 예매율 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261207019200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
-     "link": "https://www.yna.co.kr/view/AKR20261204162700005"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"한국 팬덤 매우 중요\"…마블민국 심장 '둠스데이'에 또 뛸까 [종합]",
-     "link": "https://www.hankyung.com/article/202612073559H"
-    },
-    {
-     "src": "SBS",
-     "title": "클라스는 여전하다…'어벤져스: 둠스데이', 예매량 59만 장 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881618&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -880,39 +916,6 @@
    ]
   },
   {
-   "kw": "연기",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘정가네’ 옹성우 “첫 사투리 연기 어려워…녹음하며 연습”",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161221/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘정가네’ 옹성우 “생애 첫 사투리 연기 도전…솔직히 정말 어려웠다”",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161139/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 류승룡 '코믹 연기 기대하세요!'",
-     "link": "https://www.segye.com/newsView/20261208507478"
-    },
-    {
-     "src": "뉴시스",
-     "title": "율희, 전남편 사생활 논란 딛고 연기 도전한 근황",
-     "link": "https://www.newsis.com/view/NISX20261207_0003899167"
-    }
-   ]
-  },
-  {
    "kw": "직접",
    "nsrc": 4,
    "srcs": [
@@ -946,68 +949,35 @@
    ]
   },
   {
-   "kw": "이준혁",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 이준혁 주연 SBS '각성' 내년 1월 첫 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261208072300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 황민현, 이준혁 소속사와 전속계약",
-     "link": "https://www.yna.co.kr/view/AKR20261207059800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "사제복 입은 이준혁 온다…SBS ‘각성’ 1월 15일 첫 방송 [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135160614/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이준혁, 구마 사제로 변신…'각성' 내년 1월 첫 방송",
-     "link": "https://www.newsis.com/view/NISX20261208_0003899997"
-    }
-   ]
-  },
-  {
-   "kw": "헴스워스",
+   "kw": "엑소",
    "nsrc": 4,
    "srcs": [
     "SBS",
-    "동아일보",
+    "뉴시스",
     "연합뉴스",
-    "조선일보"
+    "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[방송소식] '천둥의 신' 크리스 헴스워스, '뉴스9'서 날씨 전한다",
-     "link": "https://www.yna.co.kr/view/AKR20261207136200005"
+     "title": "겨울 최고인기곡은 머라이어 캐리…청취자수 1위는 엑소 '첫 눈'",
+     "link": "https://www.yna.co.kr/view/AKR20261208094700005"
     },
     {
-     "src": "연합뉴스",
-     "title": "크리스 헴스워스 \"아버지 된 토르, 성숙하고 어른스러워졌죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261207082700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "“제가 비구름을 몰고 온 걸까요?”…‘토르’ 크리스 헴스워스, KBS ‘뉴스9’ 기상캐스터 활약",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135159768/1"
+     "src": "한국경제",
+     "title": "비주얼·피지컬 합 미쳤다…엑소-카이세훈, 완성형 유닛의 정석 [신곡in가요]",
+     "link": "https://www.hankyung.com/article/202612012436H"
     },
     {
      "src": "SBS",
-     "title": "'어벤져스5' 크리스 헴스워스 \"첫 내한 행복, 과거의 우리가 현재를 부러워 할 것\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880782&plink=RSSLINK&cooper=RSSREADER"
+     "title": "'틈만나면' 유재석, 엑소 카이·세훈과 10년 만 재회…\"재석이 형은 언제나 우리 마지막 멤버\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880910&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "엑소 찬열, '인기가요' 스페셜 MC 출격…카이·세훈 유닛 지원사격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878249&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -1045,72 +1015,6 @@
    ]
   },
   {
-   "kw": "결혼",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "러블리즈 진, 비연예인과 결혼 발표…\"평생 함께하고픈 사람\"",
-     "link": "https://www.yna.co.kr/view/AKR20261204174200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "구사일생 남편, 시한부 극복 아내에 “환자 코스프레” (결혼 지옥)",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135159874/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
-    },
-    {
-     "src": "한국경제",
-     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
-     "link": "https://www.hankyung.com/article/202611307975H"
-    }
-   ]
-  },
-  {
-   "kw": "사람",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "러블리즈 진, 비연예인과 결혼 발표…\"평생 함께하고픈 사람\"",
-     "link": "https://www.yna.co.kr/view/AKR20261204174200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘정가네’ 감독 “박해준은 ‘반쯤 미친 사람’…젠틀함과 ‘똘끼’ 공존”",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161084/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "김현주, 다큐 녹음 중 깜짝…“무서워, 사람 안 같아요” (아메리카 쇼크)",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135159855/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
-    }
-   ]
-  },
-  {
    "kw": "깜짝",
    "nsrc": 4,
    "srcs": [
@@ -1138,41 +1042,8 @@
     },
     {
      "src": "조선일보",
-     "title": "'정가네' 류승룡 \"옹성우 내가 강력하게 추천..너무 잘해서 깜짝 놀라\"",
-     "link": "https://www.chosun.com/entertainments/movie/2026/12/08/HA2DSZTGMM3GMYZSMZSTGNRWGQ/"
-    }
-   ]
-  },
-  {
-   "kw": "각성",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 이준혁 주연 SBS '각성' 내년 1월 첫 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261208072300005"
-    },
-    {
-     "src": "동아일보",
-     "title": "사제복 입은 이준혁 온다…SBS ‘각성’ 1월 15일 첫 방송 [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135160614/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이준혁, 구마 사제로 변신…'각성' 내년 1월 첫 방송",
-     "link": "https://www.newsis.com/view/NISX20261208_0003899997"
-    },
-    {
-     "src": "조선일보",
-     "title": "[공식]SBS '각성' 내년 1월 15일 첫방…이준혁, 이번엔 악령과 맞붙는다",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/08/HFQTANLFGNRDCYJRGFQTSMJSME/"
+     "title": "'정가네' 박해준 \"'폭싹' 관식이? 나한테 맞지 않은 옷이었다\" 깜짝 고백",
+     "link": "https://www.chosun.com/entertainments/movie/2026/12/08/MU3TAMLFGQ2GCYJRMU3WMOJSGY/"
     }
    ]
   },
@@ -1283,7 +1154,7 @@
     "세계일보",
     "조선일보"
    ],
-   "n": 26,
+   "n": 34,
    "headlines": [
     {
      "src": "동아일보",
@@ -1315,7 +1186,7 @@
     "세계일보",
     "조선일보"
    ],
-   "n": 18,
+   "n": 21,
    "headlines": [
     {
      "src": "동아일보",
@@ -1336,6 +1207,134 @@
      "src": "세계일보",
      "title": "[포토] 옹성우 '매력적인 미소'",
      "link": "https://www.segye.com/newsView/20261208507136"
+    }
+   ]
+  },
+  {
+   "kw": "류승룡",
+   "nsrc": 3,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 21,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘정가네’ 류승룡 “축산업자 만나 공부…소 출산 현장서 손도 넣어봐”",
+     "link": "https://sports.donga.com/ent/article/all/20261208/135161181/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 류승룡 '코믹 연기 기대하세요!'",
+     "link": "https://www.segye.com/newsView/20261208507478"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 류승룡-박해준 '정가네' 형제",
+     "link": "https://www.segye.com/newsView/20261208507410"
+    },
+    {
+     "src": "조선일보",
+     "title": "'정가네' 류승룡 \"축산 전문업자 만나 출산 경험, 소와 가까워지기 위해 노력\"",
+     "link": "https://www.chosun.com/entertainments/movie/2026/12/08/MNRDEMBSMYZGMZLFGZQWIYJVMU/"
+    }
+   ]
+  },
+  {
+   "kw": "어벤져스",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[박스오피스] '폭설' 3주 연속 정상…'어벤져스: 둠스데이' 예매율 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261207019200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
+     "link": "https://www.yna.co.kr/view/AKR20261204162700005"
+    },
+    {
+     "src": "한겨레",
+     "title": "‘완전체’ 어벤져스 내한…“사반세기 마블 캐릭터들 한자리에 기뻐”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290857.html"
+    },
+    {
+     "src": "SBS",
+     "title": "클라스는 여전하다…'어벤져스: 둠스데이', 예매량 59만 장 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881618&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "투어",
+   "nsrc": 3,
+   "srcs": [
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "제2의 빅뱅·블핑 찾는다…YG, 2년 만에 전국 투어 오디션",
+     "link": "https://www.yna.co.kr/view/AKR20261208052400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "보이넥스트도어, 오늘 자카르타서 아시아 투어 포문",
+     "link": "https://www.yna.co.kr/view/AKR20261204045600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 베이비몬스터, 데뷔 첫 중남미·유럽 투어",
+     "link": "https://www.yna.co.kr/view/AKR20261203059200005"
+    },
+    {
+     "src": "한국경제",
+     "title": "이브, 전 세계 30개 도시 물들였다…서울서 투어 피날레",
+     "link": "https://www.hankyung.com/article/202612012830H"
+    }
+   ]
+  },
+  {
+   "kw": "부문",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[속보] '가능한 사랑', 골든글로브 작품상 후보까지 올라…총 4개 부문",
+     "link": "https://www.yna.co.kr/view/AKR20261207166000075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 크리틱스초이스 작품상 등 3개 부문 후보 올라",
+     "link": "https://www.yna.co.kr/view/AKR20261205003500075"
+    },
+    {
+     "src": "한겨레",
+     "title": "전도연, 한국 첫 골든글로브 여우주연상 후보…‘가능한 사랑’ 4개 부문 후보로",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290956.html"
+    },
+    {
+     "src": "한겨레",
+     "title": "‘가능한 사랑’, 오스카로 성큼…크리틱스 초이스 3개 부문 후보",
+     "link": "https://www.hani.co.kr/arti/culture/movie/1290658.html"
     }
    ]
   }
