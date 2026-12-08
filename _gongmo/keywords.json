@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-08 10:00",
+ "updated": "2026-12-08 11:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -16460,6 +16460,19 @@
    "status": "작성",
    "page": "/money/guide/year-end-dec31-deadline-checklist-leave-card-subscription-guide/",
    "registered": "2026-12-07",
+   "expires": ""
+  },
+  {
+   "query": "2027 정시 반영비율·환산 읽는 법",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-08",
    "expires": ""
   },
   {
