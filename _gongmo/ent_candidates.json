@@ -1,20 +1,21 @@
 {
- "at": "2026-12-09 00:30",
+ "at": "2026-12-09 01:30",
  "nitems": 520,
  "cands": [
   {
    "kw": "뉴진스",
-   "nsrc": 7,
+   "nsrc": 8,
    "srcs": [
     "SBS",
     "뉴시스",
     "동아일보",
     "세계일보",
     "연합뉴스",
+    "조선일보",
     "한겨레",
     "한국경제"
    ],
-   "n": 13,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -39,6 +40,42 @@
    ]
   },
   {
+   "kw": "내년",
+   "nsrc": 7,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 23,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 이준혁 주연 SBS '각성' 내년 1월 첫 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261208072300005"
+    }
+   ]
+  },
+  {
    "kw": "시그널",
    "nsrc": 7,
    "srcs": [
@@ -50,7 +87,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -75,37 +112,38 @@
    ]
   },
   {
-   "kw": "내년",
-   "nsrc": 6,
+   "kw": "조진웅",
+   "nsrc": 7,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "동아일보",
+    "세계일보",
     "연합뉴스",
+    "조선일보",
+    "한겨레",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 22,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
+     "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
+     "link": "https://www.yna.co.kr/view/AKR20261208046700005"
     },
     {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
+     "src": "한겨레",
+     "title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html"
     },
     {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
+     "src": "한국경제",
+     "title": "'은퇴' 조진웅, 10년만의 '시그널' 어땠나",
+     "link": "https://www.hankyung.com/article/202612086304H"
     },
     {
-     "src": "연합뉴스",
-     "title": "[방송소식] 이준혁 주연 SBS '각성' 내년 1월 첫 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261208072300005"
+     "src": "세계일보",
+     "title": "더 강렬해진 타임슬립 서사… ‘조진웅 리스크’ 뚫을까",
+     "link": "https://www.segye.com/newsView/20261208513923"
     }
    ]
   },
@@ -215,37 +253,72 @@
    ]
   },
   {
-   "kw": "조진웅",
+   "kw": "해린",
    "nsrc": 6,
    "srcs": [
-    "뉴시스",
-    "세계일보",
+    "SBS",
+    "동아일보",
     "연합뉴스",
+    "조선일보",
     "한겨레",
-    "한국경제",
-    "헤럴드경제"
+    "한국경제"
    ],
    "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261208046700005"
+     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
     },
     {
-     "src": "한겨레",
-     "title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html"
+     "src": "연합뉴스",
+     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
     },
     {
-     "src": "한국경제",
-     "title": "'은퇴' 조진웅, 10년만의 '시그널' 어땠나",
-     "link": "https://www.hankyung.com/article/202612086304H"
+     "src": "연합뉴스",
+     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
     },
     {
-     "src": "세계일보",
-     "title": "더 강렬해진 타임슬립 서사… ‘조진웅 리스크’ 뚫을까",
-     "link": "https://www.segye.com/newsView/20261208513923"
+     "src": "동아일보",
+     "title": "[공식] 뉴진스 새 출발…해린·혜인, 내년 상반기 컴백→민지 배우 도전",
+     "link": "https://sports.donga.com/ent/article/all/20261208/135161847/1"
+    }
+   ]
+  },
+  {
+   "kw": "상반기",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 빌보드 재팬 연간차트 '핫 앨범' 정상…\"상반기 이어 영광\"",
+     "link": "https://www.yna.co.kr/view/AKR20261204080300005"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 뉴진스 새 출발…해린·혜인, 내년 상반기 컴백→민지 배우 도전",
+     "link": "https://sports.donga.com/ent/article/all/20261208/135161847/1"
     }
    ]
   },
@@ -294,7 +367,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 24,
+   "n": 22,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -455,70 +528,36 @@
    ]
   },
   {
-   "kw": "해린",
+   "kw": "눈물",
    "nsrc": 5,
    "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 뉴진스 새 출발…해린·혜인, 내년 상반기 컴백→민지 배우 도전",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161847/1"
-    }
-   ]
-  },
-  {
-   "kw": "상반기",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
     "뉴시스",
-    "동아일보",
     "세계일보",
-    "연합뉴스"
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
+     "src": "한국경제",
+     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
+     "link": "https://www.hankyung.com/article/2026112860637"
     },
     {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
+     "src": "세계일보",
+     "title": "클라라, 이혼 후 중국 생활 고백…“늘 외롭다” 눈물",
+     "link": "https://www.segye.com/newsView/20261208511314"
     },
     {
-     "src": "연합뉴스",
-     "title": "BTS, 빌보드 재팬 연간차트 '핫 앨범' 정상…\"상반기 이어 영광\"",
-     "link": "https://www.yna.co.kr/view/AKR20261204080300005"
+     "src": "세계일보",
+     "title": "이혜영, 전남편 이상민에 “미안해 한마디면 친구 될 수 있어” 눈물",
+     "link": "https://www.segye.com/newsView/20261208502415"
     },
     {
-     "src": "동아일보",
-     "title": "[공식] 뉴진스 새 출발…해린·혜인, 내년 상반기 컴백→민지 배우 도전",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161847/1"
+     "src": "헤럴드경제",
+     "title": "“내가 틀린 건 맞으니까”…리센느 원이, 안무 실수 논란에 결국 눈물",
+     "link": "https://biz.heraldcorp.com/article/10960941"
     }
    ]
   },
@@ -553,6 +592,40 @@
      "src": "한겨레",
      "title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
      "link": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html"
+    }
+   ]
+  },
+  {
+   "kw": "혜인",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 뉴진스 새 출발…해린·혜인, 내년 상반기 컴백→민지 배우 도전",
+     "link": "https://sports.donga.com/ent/article/all/20261208/135161847/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "뉴진스, 내년 해린·혜인 2인 컴백…민지 배우·하니 솔로로",
+     "link": "https://www.hankyung.com/article/202612086618H"
     }
    ]
   },
@@ -633,7 +706,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 56,
+   "n": 51,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -666,7 +739,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 41,
+   "n": 37,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -831,7 +904,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 10,
+   "n": 9,
    "headlines": [
     {
      "src": "한겨레",
@@ -1054,39 +1127,6 @@
    ]
   },
   {
-   "kw": "눈물",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
-     "link": "https://www.hankyung.com/article/2026112860637"
-    },
-    {
-     "src": "세계일보",
-     "title": "클라라, 이혼 후 중국 생활 고백…“늘 외롭다” 눈물",
-     "link": "https://www.segye.com/newsView/20261208511314"
-    },
-    {
-     "src": "세계일보",
-     "title": "이혜영, 전남편 이상민에 “미안해 한마디면 친구 될 수 있어” 눈물",
-     "link": "https://www.segye.com/newsView/20261208502415"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“내가 틀린 건 맞으니까”…리센느 원이, 안무 실수 논란에 결국 눈물",
-     "link": "https://biz.heraldcorp.com/article/10960941"
-    }
-   ]
-  },
-  {
    "kw": "연기",
    "nsrc": 4,
    "srcs": [
@@ -1149,72 +1189,6 @@
      "src": "한국경제",
      "title": "나홍진 '호프', 넷플릭스서 본다…9일 공개",
      "link": "https://www.hankyung.com/article/202612023694H"
-    }
-   ]
-  },
-  {
-   "kw": "깜짝",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "이은지, 깜짝 웨딩드레스 자태…설렘 가득한 미소 [DA★]",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135165102/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
-     "link": "https://www.hankyung.com/article/2026120360937"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이시언, 아내 서지승에 통 큰 선물…외제차 깜짝 공개",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900262"
-    },
-    {
-     "src": "조선일보",
-     "title": "'두 자녀 父' 송중기가 도시락 서포트를? 깜짝 선물에 김도현 “츤데레 송배우”",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/08/MFQTKZRYG42DONLDHFTDMZJZG4/"
-    }
-   ]
-  },
-  {
-   "kw": "혜인",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 뉴진스 새 출발…해린·혜인, 내년 상반기 컴백→민지 배우 도전",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161847/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "뉴진스, 내년 해린·혜인 2인 컴백…민지 배우·하니 솔로로",
-     "link": "https://www.hankyung.com/article/202612086618H"
     }
    ]
   },
@@ -1314,6 +1288,39 @@
      "src": "SBS",
      "title": "\"역시 마블민국\"…'어벤져스: 둠스데이', 예매 오픈 하루 만에 25만 장 돌파",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877489&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "깜짝",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "이은지, 깜짝 웨딩드레스 자태…설렘 가득한 미소 [DA★]",
+     "link": "https://sports.donga.com/ent/article/all/20261208/135165102/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
+     "link": "https://www.hankyung.com/article/2026120360937"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이시언, 아내 서지승에 통 큰 선물…외제차 깜짝 공개",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900262"
+    },
+    {
+     "src": "조선일보",
+     "title": "'두 자녀 父' 송중기가 도시락 서포트를? 깜짝 선물에 김도현 “츤데레 송배우”",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/08/MFQTKZRYG42DONLDHFTDMZJZG4/"
     }
    ]
   },
