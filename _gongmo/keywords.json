@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-09 00:00",
+ "updated": "2026-12-09 01:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -17666,8 +17666,8 @@
     "구글트렌드"
    ],
    "score": 3,
-   "status": "작성",
-   "page": "/issue/crash-market-basics-30-1108/",
+   "status": "미작성",
+   "page": "",
    "registered": "2026-11-08",
    "expires": "2026-12-08"
   },
@@ -18264,8 +18264,8 @@
     "구글트렌드"
    ],
    "score": 3,
-   "status": "작성",
-   "page": "/issue/sidecar-vs-circuit-breaker-1108/",
+   "status": "미작성",
+   "page": "",
    "registered": "2026-11-08",
    "expires": "2026-12-08"
   },
