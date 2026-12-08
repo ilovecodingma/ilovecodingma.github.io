@@ -1,7 +1,363 @@
 {
- "at": "2026-12-08 00:09",
+ "at": "2026-12-09 00:10",
  "note": "그날 처음 들어온 방문자 기준(관리자·자동 점검 제외). 채널 → 첫 페이지별 방문자 수.",
  "days": [
+  {
+   "day": "2026-12-09",
+   "visitors": 3,
+   "channels": [
+    [
+     "🔗 직접 접속(주소 입력·즐겨찾기·앱 안 링크)",
+     2
+    ],
+    [
+     "🔍 구글 검색",
+     1
+    ]
+   ],
+   "landing": [
+    [
+     "/money/guide/police-recruitment-2027-quota-guide/",
+     1
+    ],
+    [
+     "/money/guide/military-civilian-2027-exam-schedule-guide/",
+     1
+    ],
+    [
+     "/money/guide/mock-exam-june-2028-date-guide/",
+     1
+    ]
+   ],
+   "by_channel": {
+    "🔗 직접 접속(주소 입력·즐겨찾기·앱 안 링크)": [
+     [
+      "/money/guide/police-recruitment-2027-quota-guide/",
+      1
+     ],
+     [
+      "/money/guide/military-civilian-2027-exam-schedule-guide/",
+      1
+     ]
+    ],
+    "🔍 구글 검색": [
+     [
+      "/money/guide/mock-exam-june-2028-date-guide/",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "day": "2026-12-08",
+   "visitors": 481,
+   "channels": [
+    [
+     "🔍 다음·빙 검색",
+     241
+    ],
+    [
+     "🔍 네이버 검색",
+     73
+    ],
+    [
+     "🔗 직접 접속(주소 입력·즐겨찾기·앱 안 링크)",
+     63
+    ],
+    [
+     "🔍 구글 검색",
+     50
+    ],
+    [
+     "🏷️ 기타 홍보 링크(youtube)",
+     36
+    ],
+    [
+     "🏷️ 기타 홍보 링크(chatgptcom)",
+     9
+    ],
+    [
+     "🏷️ 기타 홍보 링크(naver_blog)",
+     2
+    ],
+    [
+     "🧩 위젯 클릭",
+     1
+    ],
+    [
+     "💬 네이버 지식인",
+     1
+    ],
+    [
+     "🏷️ 기타 홍보 링크(ph)",
+     1
+    ],
+    [
+     "🏷️ 기타 홍보 링크(naver_kin)",
+     1
+    ],
+    [
+     "🌐 기타 사이트(search.yahoo.com)",
+     1
+    ],
+    [
+     "🌐 기타 사이트(kap-instance.onkakao.net)",
+     1
+    ],
+    [
+     "🌐 기타 사이트(example.com)",
+     1
+    ]
+   ],
+   "landing": [
+    [
+     "/money/guide/insurance-rates-2027-table/",
+     39
+    ],
+    [
+     "/money/guide/zodiac-2027-year-of-sheep-samjae/",
+     30
+    ],
+    [
+     "/money/guide/teacher-exam-2027-first-round-result-second-round-schedule/",
+     28
+    ],
+    [
+     "/money/guide/year-2027-zodiac-guide/",
+     11
+    ],
+    [
+     "/money/guide/teacher-pay-2027-salary-table/",
+     9
+    ],
+    [
+     "/money/guide/industrial-accident-insurance-rate-table-guide/",
+     9
+    ],
+    [
+     "/contest/photo/",
+     8
+    ],
+    [
+     "/money/guide/civil-servant-pay-2027-salary-table-all-occupations/",
+     8
+    ],
+    [
+     "/money/guide/car-insurance-driving-record-recognition-apply/",
+     7
+    ],
+    [
+     "/money/guide/police-officer-2027-recruitment-exam-schedule/",
+     7
+    ],
+    [
+     "/money/guide/police-recruitment-2027-quota-guide/",
+     7
+    ],
+    [
+     "/money/guide/military-civilian-2027-exam-schedule-guide/",
+     7
+    ],
+    [
+     "/contest/slogan/",
+     6
+    ],
+    [
+     "/money/guide/2027-tables-hub/",
+     6
+    ],
+    [
+     "/money/guide/lease-contract-change-report-rent-renewal/",
+     6
+    ]
+   ],
+   "by_channel": {
+    "🔍 다음·빙 검색": [
+     [
+      "/money/guide/insurance-rates-2027-table/",
+      39
+     ],
+     [
+      "/money/guide/zodiac-2027-year-of-sheep-samjae/",
+      30
+     ],
+     [
+      "/money/guide/teacher-exam-2027-first-round-result-second-round-schedule/",
+      22
+     ],
+     [
+      "/money/guide/year-2027-zodiac-guide/",
+      11
+     ],
+     [
+      "/money/guide/teacher-pay-2027-salary-table/",
+      9
+     ]
+    ],
+    "🔗 직접 접속(주소 입력·즐겨찾기·앱 안 링크)": [
+     [
+      "/contest/photo/",
+      7
+     ],
+     [
+      "/contest/slogan/",
+      6
+     ],
+     [
+      "/event/",
+      4
+     ],
+     [
+      "/contest/ai-video/",
+      4
+     ],
+     [
+      "/contest/video/",
+      3
+     ]
+    ],
+    "🔍 네이버 검색": [
+     [
+      "/money/guide/car-insurance-driving-record-recognition-apply/",
+      7
+     ],
+     [
+      "/money/guide/lease-contract-change-report-rent-renewal/",
+      6
+     ],
+     [
+      "/money/guide/housing-bond-purchase-cost-registration/",
+      6
+     ],
+     [
+      "/money/guide/car-inspection/",
+      4
+     ],
+     [
+      "/guide/phone-device-change-condition-method/",
+      4
+     ]
+    ],
+    "🔍 구글 검색": [
+     [
+      "/money/guide/police-officer-2027-recruitment-exam-schedule/",
+      6
+     ],
+     [
+      "/money/guide/police-recruitment-2027-quota-guide/",
+      4
+     ],
+     [
+      "/money/guide/military-enlistment-2027-date-selection-schedule/",
+      4
+     ],
+     [
+      "/money/guide/military-civilian-2027-exam-schedule-guide/",
+      4
+     ],
+     [
+      "/money/guide/korean-history-test-81-result-certificate-print-guide/",
+      4
+     ]
+    ],
+    "🏷️ 기타 홍보 링크(youtube)": [
+     [
+      "/money/guide/year-end-tax-simplified-data-supply-schedule/",
+      2
+     ],
+     [
+      "/money/guide/year-end-tax-2027-changes/",
+      2
+     ],
+     [
+      "/money/guide/year-end-tax-2026-company-submission-calendar/",
+      2
+     ],
+     [
+      "/money/guide/voucher-2026-year-end-expiry-dates-table/",
+      2
+     ],
+     [
+      "/money/guide/teacher-exam-2027-first-round-result-second-round-schedule/",
+      2
+     ]
+    ],
+    "🏷️ 기타 홍보 링크(chatgptcom)": [
+     [
+      "/cat/literature/",
+      2
+     ],
+     [
+      "/money/guide/youth-leap-account-early-cancel-penalty/",
+      1
+     ],
+     [
+      "/money/guide/teacher-exam-2027-first-round-result-second-round-schedule/",
+      1
+     ],
+     [
+      "/money/guide/military-enlistment-2027-date-selection-schedule/",
+      1
+     ],
+     [
+      "/money/guide/military-civilian-2027-exam-schedule-guide/",
+      1
+     ]
+    ],
+    "🧩 위젯 클릭": [
+     [
+      "/",
+      1
+     ]
+    ],
+    "💬 네이버 지식인": [
+     [
+      "/game/steam-sale/",
+      1
+     ]
+    ],
+    "🏷️ 기타 홍보 링크(ph)": [
+     [
+      "/",
+      1
+     ]
+    ],
+    "🏷️ 기타 홍보 링크(naver_kin)": [
+     [
+      "/guide/unknown-app-card-charge-refund-dispute/",
+      1
+     ]
+    ],
+    "🏷️ 기타 홍보 링크(naver_blog)": [
+     [
+      "/money/guide/other-income-necessary-expense-report/",
+      1
+     ],
+     [
+      "/money/guide/nps-payment-exception-apply-consequence/",
+      1
+     ]
+    ],
+    "🌐 기타 사이트(search.yahoo.com)": [
+     [
+      "/money/guide/jeongsi-2027-result-announcement-dates-by-university/",
+      1
+     ]
+    ],
+    "🌐 기타 사이트(kap-instance.onkakao.net)": [
+     [
+      "/money/guide/electricity-bill-calculation/",
+      1
+     ]
+    ],
+    "🌐 기타 사이트(example.com)": [
+     [
+      "/money/guide/lh-youth-jeonse-lease-housing-apply/",
+      1
+     ]
+    ]
+   }
+  },
   {
    "day": "2026-12-07",
    "visitors": 419,
@@ -519,224 +875,6 @@
     "🌐 기타 사이트(example.com)": [
      [
       "/money/guide/lh-youth-jeonse-lease-housing-apply/",
-      1
-     ]
-    ]
-   }
-  },
-  {
-   "day": "2026-12-05",
-   "visitors": 193,
-   "channels": [
-    [
-     "🔍 다음·빙 검색",
-     81
-    ],
-    [
-     "🔍 네이버 검색",
-     41
-    ],
-    [
-     "🔗 직접 접속(주소 입력·즐겨찾기·앱 안 링크)",
-     37
-    ],
-    [
-     "🔍 구글 검색",
-     22
-    ],
-    [
-     "🏷️ 기타 홍보 링크(youtube)",
-     6
-    ],
-    [
-     "🏷️ 기타 홍보 링크(chatgptcom)",
-     6
-    ]
-   ],
-   "landing": [
-    [
-     "/contest/slogan/",
-     8
-    ],
-    [
-     "/issue/suneung-score-report-1105/",
-     8
-    ],
-    [
-     "/money/guide/teacher-pay-2027-salary-table/",
-     7
-    ],
-    [
-     "/money/guide/susi-2027-result-registration-schedule/",
-     5
-    ],
-    [
-     "/money/guide/insurance-rates-2027-table/",
-     5
-    ],
-    [
-     "/money/guide/zodiac-2027-year-of-sheep-samjae/",
-     4
-    ],
-    [
-     "/money/guide/veterans-benefit-increase-2027/",
-     4
-    ],
-    [
-     "/money/guide/teacher-exam-2027-first-round-result-second-round-schedule/",
-     4
-    ],
-    [
-     "/money/guide/military-enlistment-2027-date-selection-schedule/",
-     4
-    ],
-    [
-     "/money/guide/teacher-exam-2027-schedule/",
-     3
-    ],
-    [
-     "/guide/phone-device-change-condition-method/",
-     3
-    ],
-    [
-     "/guide/employment-support-target-veterans-apply/",
-     3
-    ],
-    [
-     "/money/guide/public-security-pay-2027-salary-table/",
-     3
-    ],
-    [
-     "/money/guide/police-officer-2027-recruitment-exam-schedule/",
-     3
-    ],
-    [
-     "/money/guide/essay-exam-2027-university-schedule-guide/",
-     3
-    ]
-   ],
-   "by_channel": {
-    "🔗 직접 접속(주소 입력·즐겨찾기·앱 안 링크)": [
-     [
-      "/contest/slogan/",
-      7
-     ],
-     [
-      "/money/guide/military-enlistment-2027-date-selection-schedule/",
-      2
-     ],
-     [
-      "/money/guide/military-civilian-2027-exam-schedule-guide/",
-      2
-     ],
-     [
-      "/event/",
-      2
-     ],
-     [
-      "/contest/week/",
-      2
-     ]
-    ],
-    "🔍 다음·빙 검색": [
-     [
-      "/issue/suneung-score-report-1105/",
-      6
-     ],
-     [
-      "/money/guide/teacher-pay-2027-salary-table/",
-      5
-     ],
-     [
-      "/money/guide/susi-2027-result-registration-schedule/",
-      5
-     ],
-     [
-      "/money/guide/insurance-rates-2027-table/",
-      5
-     ],
-     [
-      "/money/guide/zodiac-2027-year-of-sheep-samjae/",
-      4
-     ]
-    ],
-    "🔍 네이버 검색": [
-     [
-      "/guide/phone-device-change-condition-method/",
-      3
-     ],
-     [
-      "/guide/employment-support-target-veterans-apply/",
-      3
-     ],
-     [
-      "/money/guide/infertility-support/",
-      2
-     ],
-     [
-      "/money/guide/housing-bond-purchase-cost-registration/",
-      2
-     ],
-     [
-      "/money/guide/crime-victim-restitution-order-apply/",
-      2
-     ]
-    ],
-    "🔍 구글 검색": [
-     [
-      "/money/guide/public-security-pay-2027-salary-table/",
-      3
-     ],
-     [
-      "/money/guide/police-officer-2027-recruitment-exam-schedule/",
-      3
-     ],
-     [
-      "/money/guide/essay-exam-2027-university-schedule-guide/",
-      3
-     ],
-     [
-      "/money/guide/military-enlistment-2027-date-selection-schedule/",
-      2
-     ],
-     [
-      "/money/guide/national-scholarship-income-bracket-lookup-payment-date/",
-      1
-     ]
-    ],
-    "🏷️ 기타 홍보 링크(youtube)": [
-     [
-      "/money/guide/water-meter-freeze-prevention-report-guide/",
-      2
-     ],
-     [
-      "/money/guide/parcel-delivery-christmas-newyear-2026-guide/",
-      2
-     ],
-     [
-      "/money/guide/bank-stock-year-end-closing-2026-guide/",
-      2
-     ]
-    ],
-    "🏷️ 기타 홍보 링크(chatgptcom)": [
-     [
-      "/money/guide/teacher-pay-2027-salary-table/",
-      1
-     ],
-     [
-      "/money/guide/police-recruitment-2027-quota-guide/",
-      1
-     ],
-     [
-      "/en/guide/korea-contests-open-to-foreigners/",
-      1
-     ],
-     [
-      "/contest/youth/",
-      1
-     ],
-     [
-      "/contest/slogan/",
       1
      ]
     ]
