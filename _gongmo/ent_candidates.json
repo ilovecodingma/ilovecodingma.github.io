@@ -1,21 +1,20 @@
 {
- "at": "2026-12-08 18:30",
- "nitems": 519,
+ "at": "2026-12-08 19:32",
+ "nitems": 470,
  "cands": [
   {
    "kw": "뉴진스",
-   "nsrc": 8,
+   "nsrc": 7,
    "srcs": [
     "SBS",
     "뉴시스",
-    "동아일보",
     "세계일보",
     "연합뉴스",
     "조선일보",
     "한겨레",
     "한국경제"
    ],
-   "n": 16,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -40,54 +39,17 @@
    ]
   },
   {
-   "kw": "내년",
-   "nsrc": 7,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 25,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 이준혁 주연 SBS '각성' 내년 1월 첫 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261208072300005"
-    }
-   ]
-  },
-  {
    "kw": "사랑",
-   "nsrc": 7,
+   "nsrc": 6,
    "srcs": [
     "뉴시스",
-    "동아일보",
     "세계일보",
     "연합뉴스",
     "조선일보",
     "한겨레",
     "한국경제"
    ],
-   "n": 25,
+   "n": 24,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -108,6 +70,41 @@
      "src": "연합뉴스",
      "title": "[속보] '가능한 사랑' 전도연, 골든글로브 여우주연상 후보 지명",
      "link": "https://www.yna.co.kr/view/AKR20261207165800075"
+    }
+   ]
+  },
+  {
+   "kw": "내년",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 20,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 이준혁 주연 SBS '각성' 내년 1월 첫 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261208072300005"
     }
    ]
   },
@@ -157,7 +154,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 13,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -213,111 +210,6 @@
      "src": "연합뉴스",
      "title": "[속보] '가능한 사랑' 전도연, 골든글로브 여우주연상 후보 지명",
      "link": "https://www.yna.co.kr/view/AKR20261207165800075"
-    }
-   ]
-  },
-  {
-   "kw": "연기",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘대리수능’ 배현성이 증명한 폭넓은 연기 스펙트럼",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161360/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "뉴진스 3년 만에 컴백인데 ‘2인 체제’… 민지는 연기, 하니는 솔로",
-     "link": "https://www.segye.com/newsView/20261208510870"
-    }
-   ]
-  },
-  {
-   "kw": "해린",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 뉴진스 새 출발…해린·혜인, 내년 상반기 컴백→민지 배우 도전",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161847/1"
-    }
-   ]
-  },
-  {
-   "kw": "시그널",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261208046700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 안재홍, tvN 드라마 '두번째 시그널' 합류",
-     "link": "https://www.yna.co.kr/view/AKR20261207019300005"
-    },
-    {
-     "src": "동아일보",
-     "title": "안재홍, ‘두번째 시그널’ 파격 서사의 중심에 서다",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161420/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html"
     }
    ]
   },
@@ -459,50 +351,16 @@
    ]
   },
   {
-   "kw": "이혼",
+   "kw": "해린",
    "nsrc": 5,
    "srcs": [
     "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "헤럴드경제"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "에릭남, 전처와 화끈한 이혼 토크…10년 전 추억 회상",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135163285/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "조윤희, 이혼 후 솔로 6년 차…“원래 꿈은 남편 내조하는 현모양처”",
-     "link": "https://www.segye.com/newsView/20261208513155"
-    },
-    {
-     "src": "세계일보",
-     "title": "클라라, 이혼 후 중국 생활 고백…“늘 외롭다” 눈물",
-     "link": "https://www.segye.com/newsView/20261208511314"
-    },
-    {
-     "src": "세계일보",
-     "title": "조윤희, 이동건과 이혼 후 연애관 고백…“감정적인 남자는 쉽게 화내고 실수해”",
-     "link": "https://www.segye.com/newsView/20261208510238"
-    }
-   ]
-  },
-  {
-   "kw": "솔로",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "세계일보",
     "연합뉴스",
-    "조선일보"
+    "조선일보",
+    "한겨레",
+    "한국경제"
    ],
-   "n": 9,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -516,47 +374,81 @@
     },
     {
      "src": "연합뉴스",
-     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
-     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
+     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
     },
     {
-     "src": "연합뉴스",
-     "title": "G마켓, 20∼35세 '크리스마스 솔로' 파티…래퍼 스윙스 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261204028300030"
+     "src": "한겨레",
+     "title": "뉴진스, 결국 2인조로 복귀…해린·혜인만 남아 정체성 ‘흔들’",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291050.html"
     }
    ]
   },
   {
-   "kw": "도전",
+   "kw": "연기",
    "nsrc": 5,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "동아일보",
+    "세계일보",
     "연합뉴스",
-    "조선일보",
-    "한겨레"
+    "조선일보"
    ],
    "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
-     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
+     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
     },
     {
      "src": "연합뉴스",
-     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 여우주연상 도전(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261205003552075"
+     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
+    },
+    {
+     "src": "세계일보",
+     "title": "뉴진스 3년 만에 컴백인데 ‘2인 체제’… 민지는 연기, 하니는 솔로",
+     "link": "https://www.segye.com/newsView/20261208510870"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 류승룡 '코믹 연기 기대하세요!'",
+     "link": "https://www.segye.com/newsView/20261208507478"
+    }
+   ]
+  },
+  {
+   "kw": "시그널",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "한겨레",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
+     "link": "https://www.yna.co.kr/view/AKR20261208046700005"
     },
     {
      "src": "연합뉴스",
-     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261205003551075"
+     "title": "[방송소식] 안재홍, tvN 드라마 '두번째 시그널' 합류",
+     "link": "https://www.yna.co.kr/view/AKR20261207019300005"
     },
     {
-     "src": "동아일보",
-     "title": "홍종현, 첫 연극 도전 마침표 “걱정도 많았지만…”",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135163555/1"
+     "src": "한겨레",
+     "title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "'은퇴' 조진웅, 10년만의 '시그널' 어땠나",
+     "link": "https://www.hankyung.com/article/202612086304H"
     }
    ]
   },
@@ -595,210 +487,6 @@
    ]
   },
   {
-   "kw": "혜인",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 뉴진스 새 출발…해린·혜인, 내년 상반기 컴백→민지 배우 도전",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161847/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "뉴진스, 내년 해린·혜인 2인 컴백…민지 배우·하니 솔로로",
-     "link": "https://www.hankyung.com/article/202612086618H"
-    }
-   ]
-  },
-  {
-   "kw": "상반기",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 빌보드 재팬 연간차트 '핫 앨범' 정상…\"상반기 이어 영광\"",
-     "link": "https://www.yna.co.kr/view/AKR20261204080300005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 뉴진스 새 출발…해린·혜인, 내년 상반기 컴백→민지 배우 도전",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161847/1"
-    }
-   ]
-  },
-  {
-   "kw": "두번째",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한겨레",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261208046700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 안재홍, tvN 드라마 '두번째 시그널' 합류",
-     "link": "https://www.yna.co.kr/view/AKR20261207019300005"
-    },
-    {
-     "src": "동아일보",
-     "title": "안재홍, ‘두번째 시그널’ 파격 서사의 중심에 서다",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161420/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html"
-    }
-   ]
-  },
-  {
-   "kw": "타투",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한겨레",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "김유정, 뒤돌자 드러난 등 타투…청순 아역 출신의 반전",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135162161/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "의사 말곤 할 수 없던 타투 노동…‘노동자의 벗’ 의사 덕에 인정받다 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1290634.html"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "김유정, 우아한 드레스 뒤 ‘타투’ 포착…“매력적” vs “왜 굳이” 엇갈린 반응",
-     "link": "https://biz.heraldcorp.com/article/10963067"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김유정, 시상식서 포착된 타투…엇갈린 반응",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900417"
-    }
-   ]
-  },
-  {
-   "kw": "민지",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 뉴진스 새 출발…해린·혜인, 내년 상반기 컴백→민지 배우 도전",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161847/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "뉴진스, 내년 해린·혜인 2인 컴백…민지 배우·하니 솔로로",
-     "link": "https://www.hankyung.com/article/202612086618H"
-    }
-   ]
-  },
-  {
-   "kw": "발매",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "어반자카파 조현아, ‘혼자하는 사랑’ 리메이크 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135164274/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "새해 벽두부터 쾌속 질주…제로베이스원, 내년 1월 음반 발매+2월 월드투어",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161476/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "라이브 감성 제대로 살렸다… ‘어반자카파’ 조현아, 혼자하는 사랑 리메이크 발매",
-     "link": "https://www.segye.com/newsView/20261208511140"
-    },
-    {
-     "src": "SBS",
-     "title": "빌보드도 집중 조명한 '베스티'…\"새 앨범 발매 준비 중\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880127&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "흑백요리",
    "nsrc": 5,
    "srcs": [
@@ -829,39 +517,6 @@
      "src": "뉴시스",
      "title": "넷플릭스, '흑백요리사3' 1월5일 공개…\"식당 계급 전쟁\"",
      "link": "https://www.newsis.com/view/NISX20261208_0003900592"
-    }
-   ]
-  },
-  {
-   "kw": "류승룡",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 18,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "목장주 된 류승룡 \"소처럼 우직하게 임해…몸에 우유도 뿌렸죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208116500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "류승룡→옹성우, 송아지로 뭉쳤다…‘정가네’, 새해 극장가 출격 (종합)[DA현장]",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161252/2"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘과묵한 소’ 류승룡 vs ‘반항아’ 박해준…‘정가네’ 유쾌한 형제 케미(종합)",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161217/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 류승룡 '코믹 연기 기대하세요!'",
-     "link": "https://www.segye.com/newsView/20261208507478"
     }
    ]
   },
@@ -899,68 +554,68 @@
    ]
   },
   {
-   "kw": "컴백",
+   "kw": "이혼",
    "nsrc": 4,
    "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "헤럴드경제"
    ],
-   "n": 8,
+   "n": 10,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
+     "src": "세계일보",
+     "title": "조윤희, 이혼 후 솔로 6년 차…“원래 꿈은 남편 내조하는 현모양처”",
+     "link": "https://www.segye.com/newsView/20261208513155"
     },
     {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
+     "src": "세계일보",
+     "title": "클라라, 이혼 후 중국 생활 고백…“늘 외롭다” 눈물",
+     "link": "https://www.segye.com/newsView/20261208511314"
     },
     {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
+     "src": "세계일보",
+     "title": "조윤희, 이동건과 이혼 후 연애관 고백…“감정적인 남자는 쉽게 화내고 실수해”",
+     "link": "https://www.segye.com/newsView/20261208510238"
     },
     {
-     "src": "연합뉴스",
-     "title": "밴드 라쿠나 \"전원 군 제대 후 첫 컴백, 무대 가장 그리웠죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261207085500005"
+     "src": "헤럴드경제",
+     "title": "클라라, 이혼 사유 공개...“서로 가는 방향 달랐다”",
+     "link": "https://biz.heraldcorp.com/article/10962255"
     }
    ]
   },
   {
-   "kw": "김유정",
+   "kw": "어벤져스",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
-    "동아일보",
+    "SBS",
+    "연합뉴스",
     "조선일보",
-    "헤럴드경제"
+    "한겨레"
    ],
-   "n": 8,
+   "n": 9,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "김유정, 뒤돌자 드러난 등 타투…청순 아역 출신의 반전",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135162161/1"
+     "src": "연합뉴스",
+     "title": "[박스오피스] '폭설' 3주 연속 정상…'어벤져스: 둠스데이' 예매율 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261207019200005"
     },
     {
-     "src": "헤럴드경제",
-     "title": "김유정, 우아한 드레스 뒤 ‘타투’ 포착…“매력적” vs “왜 굳이” 엇갈린 반응",
-     "link": "https://biz.heraldcorp.com/article/10963067"
+     "src": "연합뉴스",
+     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
+     "link": "https://www.yna.co.kr/view/AKR20261204162700005"
     },
     {
-     "src": "뉴시스",
-     "title": "김유정, '백거짓' 종영 직후 일본행? \"타이밍이…\"",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900714"
+     "src": "한겨레",
+     "title": "‘완전체’ 어벤져스 내한…“사반세기 마블 캐릭터들 한자리에 기뻐”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290857.html"
     },
     {
-     "src": "뉴시스",
-     "title": "김유정, 시상식서 포착된 타투…엇갈린 반응",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900417"
+     "src": "SBS",
+     "title": "'어벤져스5' 크리스 헴스워스, '9시 뉴스' 일기예보에 등장…'토르'가 전한 한국 날씨",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883049&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -973,7 +628,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 8,
+   "n": 9,
    "headlines": [
     {
      "src": "세계일보",
@@ -998,101 +653,35 @@
    ]
   },
   {
-   "kw": "출발",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261208046700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "사고 후 야구 재능 보게 된 김우빈…'기프트' 3.8% 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261206020500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "대몽 항쟁 속 안보현의 호송 작전…'신의 구슬' 3.1% 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261206014900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 오스카 향한 여정, '기생충'·'오겜' 닮은 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261204007600075"
-    }
-   ]
-  },
-  {
-   "kw": "아이돌",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "K팝 아이돌 그룹 작명 공식은…\"3∼4음절에 예술적 지향 담아\"",
-     "link": "https://www.yna.co.kr/view/AKR20261207129700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "K팝 시장 'AI 아이돌' 우후죽순…버추얼 이어 새 성공모델 될까",
-     "link": "https://www.yna.co.kr/view/AKR20261204174300005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘예쁜 잡동사니’는 옛말…아이돌 캐릭터, 팬덤 넘어 대중 소비재 시장 공략",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135163522/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "톱 아이돌 여친 여럿 지나간다…강유미 또 레전드",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135162662/1"
-    }
-   ]
-  },
-  {
-   "kw": "크리스",
+   "kw": "솔로",
    "nsrc": 4,
    "srcs": [
     "SBS",
-    "동아일보",
+    "세계일보",
     "연합뉴스",
     "조선일보"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[방송소식] '천둥의 신' 크리스 헴스워스, '뉴스9'서 날씨 전한다",
-     "link": "https://www.yna.co.kr/view/AKR20261207136200005"
+     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
     },
     {
      "src": "연합뉴스",
-     "title": "크리스 헴스워스 \"아버지 된 토르, 성숙하고 어른스러워졌죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261207082700005"
+     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
     },
     {
-     "src": "동아일보",
-     "title": "크리스 에반스·헴스워스, 한옥에 깃든 마블 히어로…내한 기념 화보 공개",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161768/1"
+     "src": "연합뉴스",
+     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
+     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
     },
     {
-     "src": "SBS",
-     "title": "'어벤져스5' 크리스 헴스워스, '9시 뉴스' 일기예보에 등장…'토르'가 전한 한국 날씨",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883049&plink=RSSLINK&cooper=RSSREADER"
+     "src": "연합뉴스",
+     "title": "G마켓, 20∼35세 '크리스마스 솔로' 파티…래퍼 스윙스 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261204028300030"
     }
    ]
   },
@@ -1105,7 +694,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -1163,44 +752,44 @@
    ]
   },
   {
-   "kw": "넷플릭스",
+   "kw": "혜인",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
-    "동아일보",
+    "SBS",
     "연합뉴스",
+    "조선일보",
     "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "넷플릭스 '흑백요리사' 시즌3, 내년 1월 5일 공개",
-     "link": "https://www.yna.co.kr/view/AKR20261208070900005"
+     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
     },
     {
      "src": "연합뉴스",
-     "title": "찰스 英국왕, '소외 청년층 지원' 넷플릭스 특별 영화 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261204126900009"
-    },
-    {
-     "src": "동아일보",
-     "title": "[단독] 임성균 넷플릭스 ‘아웃백’ 출연, 류준열·홍경과 호흡",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135162538/2"
+     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
     },
     {
      "src": "한국경제",
-     "title": "나홍진 '호프', 넷플릭스서 본다…9일 공개",
-     "link": "https://www.hankyung.com/article/202612023694H"
+     "title": "뉴진스, 내년 해린·혜인 2인 컴백…민지 배우·하니 솔로로",
+     "link": "https://www.hankyung.com/article/202612086618H"
+    },
+    {
+     "src": "SBS",
+     "title": "뉴진스, 드디어 활동 재개…해린·혜인 내년 상반기 새 앨범→민지 연기·하니 솔로 출격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883046&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
   {
-   "kw": "헴스워스",
+   "kw": "상반기",
    "nsrc": 4,
    "srcs": [
     "SBS",
-    "동아일보",
+    "뉴시스",
     "연합뉴스",
     "조선일보"
    ],
@@ -1208,23 +797,188 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[방송소식] '천둥의 신' 크리스 헴스워스, '뉴스9'서 날씨 전한다",
-     "link": "https://www.yna.co.kr/view/AKR20261207136200005"
+     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
     },
     {
      "src": "연합뉴스",
-     "title": "크리스 헴스워스 \"아버지 된 토르, 성숙하고 어른스러워졌죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261207082700005"
+     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
     },
     {
-     "src": "동아일보",
-     "title": "크리스 에반스·헴스워스, 한옥에 깃든 마블 히어로…내한 기념 화보 공개",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161768/1"
+     "src": "연합뉴스",
+     "title": "BTS, 빌보드 재팬 연간차트 '핫 앨범' 정상…\"상반기 이어 영광\"",
+     "link": "https://www.yna.co.kr/view/AKR20261204080300005"
     },
     {
      "src": "SBS",
-     "title": "'어벤져스5' 크리스 헴스워스, '9시 뉴스' 일기예보에 등장…'토르'가 전한 한국 날씨",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883049&plink=RSSLINK&cooper=RSSREADER"
+     "title": "뉴진스, 드디어 활동 재개…해린·혜인 내년 상반기 새 앨범→민지 연기·하니 솔로 출격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883046&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "두번째",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "한겨레",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
+     "link": "https://www.yna.co.kr/view/AKR20261208046700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 안재홍, tvN 드라마 '두번째 시그널' 합류",
+     "link": "https://www.yna.co.kr/view/AKR20261207019300005"
+    },
+    {
+     "src": "한겨레",
+     "title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘소년범 논란’ 조진웅 오늘 TV 복귀하나…‘두번째 시그널’ 첫 방송",
+     "link": "https://biz.heraldcorp.com/article/10961291"
+    }
+   ]
+  },
+  {
+   "kw": "도전",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
+     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 여우주연상 도전(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261205003552075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한사랑', 크리틱스 3개부문 후보…전도연, 韓최초 여우주연상 도전(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261205003551075"
+    },
+    {
+     "src": "한겨레",
+     "title": "육아하며 성우 시험에 도전…게임 업계서 찾은 뜻밖의 쓰임 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290675.html"
+    }
+   ]
+  },
+  {
+   "kw": "공연",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "오스트리아 일렉트로닉 듀오 HVOB, 내달 내한 공연",
+     "link": "https://www.yna.co.kr/view/AKR20261207152100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "영화·공연 예매 때 '시야 제한석' 미리 알려준다",
+     "link": "https://www.yna.co.kr/view/AKR20261207040700002"
+    },
+    {
+     "src": "한겨레",
+     "title": "조승우, 감기로 뮤지컬 ‘스위니토드’ 일부 공연 불참…11일 공연 취소",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291059.html"
+    },
+    {
+     "src": "SBS",
+     "title": "임영웅 공연 실황 영화 10만 돌파…SCREENX LED관 상영",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877398&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "둠스데이",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[박스오피스] '폭설' 3주 연속 정상…'어벤져스: 둠스데이' 예매율 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261207019200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
+     "link": "https://www.yna.co.kr/view/AKR20261204162700005"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"한국 팬덤 매우 중요\"…마블민국 심장 '둠스데이'에 또 뛸까 [종합]",
+     "link": "https://www.hankyung.com/article/202612073559H"
+    },
+    {
+     "src": "SBS",
+     "title": "클라스는 여전하다…'어벤져스: 둠스데이', 예매량 59만 장 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881618&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "돌파",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김윤석·구교환 '폭설' 100만명 돌파…개봉 18일차 기록",
+     "link": "https://www.yna.co.kr/view/AKR20261205037700005"
+    },
+    {
+     "src": "SBS",
+     "title": "클라스는 여전하다…'어벤져스: 둠스데이', 예매량 59만 장 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881618&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "\"역시 마블민국\"…'어벤져스: 둠스데이', 예매 오픈 하루 만에 25만 장 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877489&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "임영웅 공연 실황 영화 10만 돌파…SCREENX LED관 상영",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877398&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -1262,6 +1016,72 @@
    ]
   },
   {
+   "kw": "처음",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html"
+    },
+    {
+     "src": "SBS",
+     "title": "처음 본 10대 소녀 살해 후 33살 연하 연인에 \"충성할게\"…'그알', 성북구 살인 사건의 전말",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877481&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "피스트레인, 12일 합정 무대륙서 송년회…내년 일정 처음 공개",
+     "link": "https://www.newsis.com/view/NISX20261207_0003898950"
+    },
+    {
+     "src": "조선일보",
+     "title": "조승우 '건강상 공연 취소' 처음 아니다..7년만에 또 무대불참 팬들 '걱정'",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/08/HE3TKZRXGU2WMYZYHFQTMMBQMQ/"
+    }
+   ]
+  },
+  {
+   "kw": "타투",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한겨레",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "의사 말곤 할 수 없던 타투 노동…‘노동자의 벗’ 의사 덕에 인정받다 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1290634.html"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "김유정, 우아한 드레스 뒤 ‘타투’ 포착…“매력적” vs “왜 굳이” 엇갈린 반응",
+     "link": "https://biz.heraldcorp.com/article/10963067"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김유정, 시상식서 포착된 타투…엇갈린 반응",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900417"
+    },
+    {
+     "src": "조선일보",
+     "title": "김유정, 시상식서 포착된 타투…엇갈린 반응",
+     "link": "https://www.chosun.com/entertainments/celebrity/2026/12/08/MFRHXYWTIRHIFELMRPNOQ4DACE/"
+    }
+   ]
+  },
+  {
    "kw": "조윤희",
    "nsrc": 4,
    "srcs": [
@@ -1291,6 +1111,39 @@
      "src": "뉴시스",
      "title": "'이혼' 조윤희, 의미심장 발언 \"감정적인 남자 쉽게 화내고 실수해\"",
      "link": "https://www.newsis.com/view/NISX20261207_0003899414"
+    }
+   ]
+  },
+  {
+   "kw": "민지",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
+    },
+    {
+     "src": "한국경제",
+     "title": "뉴진스, 내년 해린·혜인 2인 컴백…민지 배우·하니 솔로로",
+     "link": "https://www.hankyung.com/article/202612086618H"
+    },
+    {
+     "src": "SBS",
+     "title": "뉴진스, 드디어 활동 재개…해린·혜인 내년 상반기 새 앨범→민지 연기·하니 솔로 출격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883046&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -1328,35 +1181,166 @@
    ]
   },
   {
-   "kw": "이준혁",
+   "kw": "만난",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'신병' 제작진·배우 만난 강신철 \"軍 전사공동체 가치와 맞닿아\"",
+     "link": "https://www.yna.co.kr/view/AKR20261204056900504"
+    },
+    {
+     "src": "한국경제",
+     "title": "조덕배 \"내 곡 완전히 뺏어가길\"…40년 뛰어넘어 정서주 만난 '꿈에' [종합]",
+     "link": "https://www.hankyung.com/article/202612024851H"
+    },
+    {
+     "src": "SBS",
+     "title": "[스브스夜] '비서진' 이서진, \"화사, 지금까지 만난 스타 중 매력 1등\"···다음 my스타는 '코리안 몬스터 류현진'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878772&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "조선일보",
+     "title": "김혜수 만난 무명배우, 감격해 눈물까지 쏟았나..\"제일 사랑하는 선배님\"",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/08/MQZGIZLBMQ2GENTCGYYWKMZRGM/"
+    }
+   ]
+  },
+  {
+   "kw": "엇갈린",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한겨레",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "김유정, 우아한 드레스 뒤 ‘타투’ 포착…“매력적” vs “왜 굳이” 엇갈린 반응",
+     "link": "https://biz.heraldcorp.com/article/10963067"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김유정, 시상식서 포착된 타투…엇갈린 반응",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900417"
+    },
+    {
+     "src": "조선일보",
+     "title": "김유정, 시상식서 포착된 타투…엇갈린 반응",
+     "link": "https://www.chosun.com/entertainments/celebrity/2026/12/08/MFRHXYWTIRHIFELMRPNOQ4DACE/"
+    }
+   ]
+  },
+  {
+   "kw": "반응",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한겨레",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "김유정, 우아한 드레스 뒤 ‘타투’ 포착…“매력적” vs “왜 굳이” 엇갈린 반응",
+     "link": "https://biz.heraldcorp.com/article/10963067"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김유정, 시상식서 포착된 타투…엇갈린 반응",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900417"
+    },
+    {
+     "src": "조선일보",
+     "title": "김유정, 시상식서 포착된 타투…엇갈린 반응",
+     "link": "https://www.chosun.com/entertainments/celebrity/2026/12/08/MFRHXYWTIRHIFELMRPNOQ4DACE/"
+    }
+   ]
+  },
+  {
+   "kw": "발매",
    "nsrc": 4,
    "srcs": [
     "SBS",
     "뉴시스",
-    "동아일보",
-    "연합뉴스"
+    "세계일보",
+    "조선일보"
    ],
-   "n": 5,
+   "n": 4,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "[방송소식] 이준혁 주연 SBS '각성' 내년 1월 첫 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261208072300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 황민현, 이준혁 소속사와 전속계약",
-     "link": "https://www.yna.co.kr/view/AKR20261207059800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘구마 사제’ 된 이준혁 온다, SBS ‘각성’ 내년 1월 첫 방송",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135161527/1"
+     "src": "세계일보",
+     "title": "라이브 감성 제대로 살렸다… ‘어반자카파’ 조현아, 혼자하는 사랑 리메이크 발매",
+     "link": "https://www.segye.com/newsView/20261208511140"
     },
     {
      "src": "SBS",
-     "title": "'구마 사제 변신' 이준혁, 라틴어 기도문부터 악령에 맞선 열연까지…'각성' 대본리딩 현장",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882627&plink=RSSLINK&cooper=RSSREADER"
+     "title": "빌보드도 집중 조명한 '베스티'…\"새 앨범 발매 준비 중\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880127&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "임현정 정규 6집 '엑스트라오디너리' LP·CD 발매…대중·평단 호평작",
+     "link": "https://www.newsis.com/view/NISX20261208_0003899952"
+    },
+    {
+     "src": "조선일보",
+     "title": "위아더나잇, '벙커의 낮' OST 대미 장식..오늘(8일) '숨숨숨' 발매",
+     "link": "https://www.chosun.com/entertainments/music/2026/12/08/MI2DKMJWGVQWKNLCGIZDKY3BG4/"
+    }
+   ]
+  },
+  {
+   "kw": "류승룡",
+   "nsrc": 3,
+   "srcs": [
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "목장주 된 류승룡 \"소처럼 우직하게 임해…몸에 우유도 뿌렸죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208116500005"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 류승룡 '코믹 연기 기대하세요!'",
+     "link": "https://www.segye.com/newsView/20261208507478"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 류승룡-박해준 '정가네' 형제",
+     "link": "https://www.segye.com/newsView/20261208507410"
+    },
+    {
+     "src": "조선일보",
+     "title": "[SC현장] \"소가 신스틸러\"…류승룡·박해준·옹성우·이상희 '정가네', 만점 케미로 흥행 정조준(종합)",
+     "link": "https://www.chosun.com/entertainments/movie/2026/12/08/GI2WKNTBGUYWMM3GHEYTKYRRGY/"
     }
    ]
   }
