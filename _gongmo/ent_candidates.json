@@ -1,10 +1,10 @@
 {
- "at": "2026-12-09 10:30",
- "nitems": 521,
+ "at": "2026-12-09 11:30",
+ "nitems": 523,
  "cands": [
   {
    "kw": "뉴진스",
-   "nsrc": 7,
+   "nsrc": 8,
    "srcs": [
     "SBS",
     "뉴시스",
@@ -12,9 +12,10 @@
     "연합뉴스",
     "조선일보",
     "한겨레",
-    "한국경제"
+    "한국경제",
+    "헤럴드경제"
    ],
-   "n": 18,
+   "n": 19,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -50,7 +51,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 13,
+   "n": 15,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -86,7 +87,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 12,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -107,6 +108,42 @@
      "src": "한국경제",
      "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
      "link": "https://www.hankyung.com/article/2026120510567"
+    }
+   ]
+  },
+  {
+   "kw": "민지",
+   "nsrc": 7,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
+    },
+    {
+     "src": "한국경제",
+     "title": "뉴진스, 내년 해린·혜인 2인 컴백…민지 배우·하니 솔로로",
+     "link": "https://www.hankyung.com/article/202612086618H"
+    },
+    {
+     "src": "세계일보",
+     "title": "뉴진스 민지, 배우 데뷔작부터 주연 맡는다…‘응답하라’ 작가와 호흡",
+     "link": "https://www.segye.com/newsView/20261209502954"
     }
    ]
   },
@@ -254,41 +291,6 @@
    ]
   },
   {
-   "kw": "어벤져스",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 13,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[박스오피스] '폭설' 3주 연속 정상…'어벤져스: 둠스데이' 예매율 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261207019200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
-     "link": "https://www.yna.co.kr/view/AKR20261204162700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "개봉 D-8 ‘어벤져스: 둠스데이’, 예매 70만 장 돌파",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135165189/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "‘완전체’ 어벤져스 내한…“사반세기 마블 캐릭터들 한자리에 기뻐”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290857.html"
-    }
-   ]
-  },
-  {
    "kw": "컴백",
    "nsrc": 6,
    "srcs": [
@@ -320,41 +322,6 @@
      "src": "연합뉴스",
      "title": "밴드 라쿠나 \"전원 군 제대 후 첫 컴백, 무대 가장 그리웠죠\"",
      "link": "https://www.yna.co.kr/view/AKR20261207085500005"
-    }
-   ]
-  },
-  {
-   "kw": "민지",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
-    },
-    {
-     "src": "한국경제",
-     "title": "뉴진스, 내년 해린·혜인 2인 컴백…민지 배우·하니 솔로로",
-     "link": "https://www.hankyung.com/article/202612086618H"
-    },
-    {
-     "src": "세계일보",
-     "title": "뉴진스 민지, 배우 데뷔작부터 주연 맡는다…‘응답하라’ 작가와 호흡",
-     "link": "https://www.segye.com/newsView/20261209502954"
     }
    ]
   },
@@ -404,7 +371,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -429,36 +396,37 @@
    ]
   },
   {
-   "kw": "사랑",
-   "nsrc": 5,
+   "kw": "예고",
+   "nsrc": 6,
    "srcs": [
-    "세계일보",
-    "연합뉴스",
+    "SBS",
+    "뉴시스",
+    "동아일보",
     "조선일보",
-    "한겨레",
-    "한국경제"
+    "한국경제",
+    "헤럴드경제"
    ],
-   "n": 17,
+   "n": 6,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
+     "src": "동아일보",
+     "title": "성동일 딸 성빈, 아빠도 말렸던 예고 편입…결국 성균관대 합격",
+     "link": "https://sports.donga.com/ent/article/all/20261209/135167695/1"
     },
     {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
-     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
+     "src": "한국경제",
+     "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
+     "link": "https://www.hankyung.com/article/202612023859H"
     },
     {
-     "src": "연합뉴스",
-     "title": "[속보] '가능한 사랑', 골든글로브 작품상 후보까지 올라…총 4개 부문",
-     "link": "https://www.yna.co.kr/view/AKR20261207166000075"
+     "src": "헤럴드경제",
+     "title": "최준희 “왼쪽 다리 50% 이상 못 써”…수술 예고, 무슨 일?",
+     "link": "https://biz.heraldcorp.com/article/10963143"
     },
     {
-     "src": "연합뉴스",
-     "title": "[속보] '가능한 사랑' 전도연, 골든글로브 여우주연상 후보 지명",
-     "link": "https://www.yna.co.kr/view/AKR20261207165800075"
+     "src": "SBS",
+     "title": "'굿파트너2' 장나라, 김혜윤에 \"누군가를 지키는 이혼, 제대로 같이 해보자\"···지승현의 이혼 소송 수임 예고",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878761&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -497,70 +465,36 @@
    ]
   },
   {
-   "kw": "골든글로",
+   "kw": "이유",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 골든글로브 후보에 \"특별한 순간…최초 수식어 부담도\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208003400075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
-     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
-    }
-   ]
-  },
-  {
-   "kw": "등장",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
+    "세계일보",
     "조선일보",
     "한국경제"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "‘김용건 며느리’ 황보라, 대가족 여행에 인덕션까지 등장…“식당 갈 필요 있나”",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135165796/1"
+     "title": "장혁, 할리우드 대신 ‘추노’ 택한 이유 ‘얼마나 좋아’ (유퀴즈)",
+     "link": "https://sports.donga.com/ent/article/all/20261209/135167660/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "장혁, 할리우드 작품까지 포기하고 ‘추노’ 택한 이유 (유퀴즈)",
+     "link": "https://sports.donga.com/ent/article/all/20261209/135167456/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "김혜수, 촬영 없어도 두 달간 매일 현장 찾은 이유 (두번째 시그널)",
+     "link": "https://sports.donga.com/ent/article/all/20261209/135167408/1"
     },
     {
      "src": "한국경제",
-     "title": "HK직캠|주민형, '조금 긴장한 모습으로 등장'",
-     "link": "https://www.hankyung.com/article/202611297564H"
-    },
-    {
-     "src": "한국경제",
-     "title": "HK직캠|이정은, '멋지게 슈트 입고 등장'",
-     "link": "https://www.hankyung.com/article/202611297559H"
-    },
-    {
-     "src": "한국경제",
-     "title": "HK직캠|서현우, '그윽한 눈빛으로 등장'",
-     "link": "https://www.hankyung.com/article/202611297558H"
+     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
+     "link": "https://www.hankyung.com/article/2026120360727"
     }
    ]
   },
@@ -574,7 +508,7 @@
     "세계일보",
     "연합뉴스"
    ],
-   "n": 10,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -592,77 +526,9 @@
      "link": "https://www.yna.co.kr/view/AKR20261206041500005"
     },
     {
-     "src": "연합뉴스",
-     "title": "G마켓, 20∼35세 '크리스마스 솔로' 파티…래퍼 스윙스 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261204028300030"
-    }
-   ]
-  },
-  {
-   "kw": "이유",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
      "src": "동아일보",
-     "title": "김혜수, 촬영 없어도 두 달간 매일 현장 찾은 이유 (두번째 시그널)",
-     "link": "https://sports.donga.com/ent/article/all/20261209/135167408/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "할리우드 스타부터 아이돌까지…‘일일 기상캐스터’가 새 홍보 공식 된 이유",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135162350/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
-    },
-    {
-     "src": "세계일보",
-     "title": "김광규, 모발이식 못 하는 이유 있었다…“심을 뒷머리도 부족해”",
-     "link": "https://www.segye.com/newsView/20261209502348"
-    }
-   ]
-  },
-  {
-   "kw": "한국",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[우리품의 아프리카인](64) 15세에 홀로 한국 온 이집트 소녀 자나",
-     "link": "https://www.yna.co.kr/view/AKR20261204099600898"
-    },
-    {
-     "src": "한겨레",
-     "title": "전도연, 한국 첫 골든글로브 여우주연상 후보…‘가능한 사랑’ 4개 부문 후보로",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290956.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"한국 팬덤 매우 중요\"…마블민국 심장 '둠스데이'에 또 뛸까 [종합]",
-     "link": "https://www.hankyung.com/article/202612073559H"
-    },
-    {
-     "src": "SBS",
-     "title": "'어벤져스5' 크리스 헴스워스, '9시 뉴스' 일기예보에 등장…'토르'가 전한 한국 날씨",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883049&plink=RSSLINK&cooper=RSSREADER"
+     "title": "34기 영철, 직진한 영자에 “2~3주 동안 연락하지 마” (나는 솔로)",
+     "link": "https://sports.donga.com/ent/article/all/20261209/135167134/1"
     }
    ]
   },
@@ -697,6 +563,40 @@
      "src": "한겨레",
      "title": "뉴진스, 결국 2인조로 복귀…해린·혜인만 남아 정체성 ‘흔들’",
      "link": "https://www.hani.co.kr/arti/culture/music/1291050.html"
+    }
+   ]
+  },
+  {
+   "kw": "만원",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'생일 기념' 가수 박지현 팬클럽, 사랑의열매에 2천200만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261204103000371"
+    },
+    {
+     "src": "세계일보",
+     "title": "김장훈, 관객에 손편지·10만원 건네고도 사과…“자신한테 화가 나”",
+     "link": "https://www.segye.com/newsView/20261209504187"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "김장훈 돈도 안 받고 공연하면서…되레 관객에 ‘10만원’ 줬다. 무슨 일?",
+     "link": "https://biz.heraldcorp.com/article/10962846"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘174만 유튜버’ 히밥이 5000만원 광고 영업했다?…소속사 측 “사칭이다. 절대 먼저 연락드리지 않아”",
+     "link": "https://biz.heraldcorp.com/article/10962514"
     }
    ]
   },
@@ -769,40 +669,6 @@
    ]
   },
   {
-   "kw": "둠스데이",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[박스오피스] '폭설' 3주 연속 정상…'어벤져스: 둠스데이' 예매율 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261207019200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
-     "link": "https://www.yna.co.kr/view/AKR20261204162700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "개봉 D-8 ‘어벤져스: 둠스데이’, 예매 70만 장 돌파",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135165189/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"한국 팬덤 매우 중요\"…마블민국 심장 '둠스데이'에 또 뛸까 [종합]",
-     "link": "https://www.hankyung.com/article/202612073559H"
-    }
-   ]
-  },
-  {
    "kw": "허깨비",
    "nsrc": 5,
    "srcs": [
@@ -837,36 +703,104 @@
    ]
   },
   {
-   "kw": "예고",
+   "kw": "이준혁",
    "nsrc": 5,
    "srcs": [
     "SBS",
     "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 이준혁 주연 SBS '각성' 내년 1월 첫 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261208072300005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 황민현, 이준혁 소속사와 전속계약",
+     "link": "https://www.yna.co.kr/view/AKR20261207059800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "이준혁, 입시지옥 구할 사제 된다…‘각성’ 첫 티저 포스터 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261209/135166797/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'구마 사제 변신' 이준혁, 라틴어 기도문부터 악령에 맞선 열연까지…'각성' 대본리딩 현장",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882627&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "한국",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
     "조선일보",
-    "한국경제",
-    "헤럴드경제"
+    "한겨레",
+    "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
-     "link": "https://www.hankyung.com/article/202612023859H"
+     "src": "연합뉴스",
+     "title": "[우리품의 아프리카인](64) 15세에 홀로 한국 온 이집트 소녀 자나",
+     "link": "https://www.yna.co.kr/view/AKR20261204099600898"
     },
     {
-     "src": "헤럴드경제",
-     "title": "최준희 “왼쪽 다리 50% 이상 못 써”…수술 예고, 무슨 일?",
-     "link": "https://biz.heraldcorp.com/article/10963143"
+     "src": "한겨레",
+     "title": "전도연, 한국 첫 골든글로브 여우주연상 후보…‘가능한 사랑’ 4개 부문 후보로",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290956.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"한국 팬덤 매우 중요\"…마블민국 심장 '둠스데이'에 또 뛸까 [종합]",
+     "link": "https://www.hankyung.com/article/202612073559H"
     },
     {
      "src": "SBS",
-     "title": "'굿파트너2' 장나라, 김혜윤에 \"누군가를 지키는 이혼, 제대로 같이 해보자\"···지승현의 이혼 소송 수임 예고",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878761&plink=RSSLINK&cooper=RSSREADER"
+     "title": "'어벤져스5' 크리스 헴스워스, '9시 뉴스' 일기예보에 등장…'토르'가 전한 한국 날씨",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883049&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "각성",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 이준혁 주연 SBS '각성' 내년 1월 첫 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261208072300005"
+    },
+    {
+     "src": "동아일보",
+     "title": "이준혁, 입시지옥 구할 사제 된다…‘각성’ 첫 티저 포스터 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261209/135166797/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'구마 사제 변신' 이준혁, 라틴어 기도문부터 악령에 맞선 열연까지…'각성' 대본리딩 현장",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008882627&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "뉴진스 민지, 배우 행보 예고 하루 만에 캐스팅설",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901363"
+     "title": "이준혁, 구마 사제로 변신…'각성' 내년 1월 첫 방송",
+     "link": "https://www.newsis.com/view/NISX20261208_0003899997"
     }
    ]
   },
@@ -905,7 +839,7 @@
    ]
   },
   {
-   "kw": "가능한",
+   "kw": "사랑",
    "nsrc": 4,
    "srcs": [
     "연합뉴스",
@@ -913,8 +847,13 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 14,
+   "n": 17,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "오바마가 꼽은 올해의 영화 '가능한 사랑'…총 17편 추천",
+     "link": "https://www.yna.co.kr/view/AKR20261209078300075"
+    },
     {
      "src": "연합뉴스",
      "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
@@ -929,11 +868,39 @@
      "src": "연합뉴스",
      "title": "[속보] '가능한 사랑', 골든글로브 작품상 후보까지 올라…총 4개 부문",
      "link": "https://www.yna.co.kr/view/AKR20261207166000075"
+    }
+   ]
+  },
+  {
+   "kw": "가능한",
+   "nsrc": 4,
+   "srcs": [
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 15,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "오바마가 꼽은 올해의 영화 '가능한 사랑'…총 17편 추천",
+     "link": "https://www.yna.co.kr/view/AKR20261209078300075"
     },
     {
      "src": "연합뉴스",
-     "title": "[속보] '가능한 사랑' 전도연, 골든글로브 여우주연상 후보 지명",
-     "link": "https://www.yna.co.kr/view/AKR20261207165800075"
+     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
+     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[속보] '가능한 사랑', 골든글로브 작품상 후보까지 올라…총 4개 부문",
+     "link": "https://www.yna.co.kr/view/AKR20261207166000075"
     }
    ]
   },
@@ -971,35 +938,68 @@
    ]
   },
   {
-   "kw": "고백",
+   "kw": "골든글로",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 골든글로브 후보에 \"특별한 순간…최초 수식어 부담도\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208003400075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
+     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
+    }
+   ]
+  },
+  {
+   "kw": "빌보드",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
-    "세계일보",
+    "연합뉴스",
     "조선일보",
     "한국경제"
    ],
-   "n": 12,
+   "n": 9,
    "headlines": [
     {
+     "src": "연합뉴스",
+     "title": "머라이어 캐리 캐럴 '올 아이 원트 포…', 빌보드 싱글 차트 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261209062800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 연간 투어 매출 7천761억원 세계 1위…빌보드 사상 최대",
+     "link": "https://www.yna.co.kr/view/AKR20261209060400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 빌보드 재팬 연간차트 '핫 앨범' 정상…\"상반기 이어 영광\"",
+     "link": "https://www.yna.co.kr/view/AKR20261204080300005"
+    },
+    {
      "src": "한국경제",
-     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
-     "link": "https://www.hankyung.com/article/202612036358H"
-    },
-    {
-     "src": "세계일보",
-     "title": "한그루, 연기 공백에 우울감 고백…“갑자기 모든 게 버거워져”",
-     "link": "https://www.segye.com/newsView/20261209502451"
-    },
-    {
-     "src": "세계일보",
-     "title": "싱글맘 한그루 우울증 고백 \"갑자기 모든 게 버거워\"",
-     "link": "https://www.segye.com/newsView/20261209500036"
-    },
-    {
-     "src": "세계일보",
-     "title": "양세찬, 주식 손실률 -90% 고백…“더 이상 탈 물도 없다”",
-     "link": "https://www.segye.com/newsView/20261208512124"
+     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
+     "link": "https://www.hankyung.com/article/202612023787H"
     }
    ]
   },
@@ -1037,6 +1037,72 @@
    ]
   },
   {
+   "kw": "어벤져스",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[박스오피스] '폭설' 3주 연속 정상…'어벤져스: 둠스데이' 예매율 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261207019200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
+     "link": "https://www.yna.co.kr/view/AKR20261204162700005"
+    },
+    {
+     "src": "한겨레",
+     "title": "‘완전체’ 어벤져스 내한…“사반세기 마블 캐릭터들 한자리에 기뻐”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290857.html"
+    },
+    {
+     "src": "SBS",
+     "title": "개봉 D-7 '어벤져스: 둠스데이', 예매량 75만 장 돌파…'인피니티 워' 2배 속도",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884301&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "남편",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "조윤희, 이혼 후 솔로 6년 차…“원래 꿈은 남편 내조하는 현모양처”",
+     "link": "https://www.segye.com/newsView/20261208513155"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘나솔 31기’ 변호사 상철, 배슬기 남편 고소…무슨 일?",
+     "link": "https://biz.heraldcorp.com/article/10962725"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "조윤희 “야망도 욕심도 없어... 남편 내조하며 사는 게 꿈이었다”",
+     "link": "https://biz.heraldcorp.com/article/10962062"
+    },
+    {
+     "src": "뉴시스",
+     "title": "케데헌 이재, 트리 앞 키스…남편 샘김과 영화 같은 신혼",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901564"
+    }
+   ]
+  },
+  {
    "kw": "넷플릭스",
    "nsrc": 4,
    "srcs": [
@@ -1070,138 +1136,6 @@
    ]
   },
   {
-   "kw": "돌파",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김윤석·구교환 '폭설' 100만명 돌파…개봉 18일차 기록",
-     "link": "https://www.yna.co.kr/view/AKR20261205037700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘듄: 파트 3’, 예매량 26만장 돌파…황제 된 티모시 샬라메와 맞서는 젠데이아",
-     "link": "https://sports.donga.com/ent/article/all/20261209/135166490/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "개봉 D-8 ‘어벤져스: 둠스데이’, 예매 70만 장 돌파",
-     "link": "https://sports.donga.com/ent/article/all/20261208/135165189/1"
-    },
-    {
-     "src": "SBS",
-     "title": "개봉 D-7 '어벤져스: 둠스데이', 예매량 75만 장 돌파…'인피니티 워' 2배 속도",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884301&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "만원",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'생일 기념' 가수 박지현 팬클럽, 사랑의열매에 2천200만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261204103000371"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "김장훈 돈도 안 받고 공연하면서…되레 관객에 ‘10만원’ 줬다. 무슨 일?",
-     "link": "https://biz.heraldcorp.com/article/10962846"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘174만 유튜버’ 히밥이 5000만원 광고 영업했다?…소속사 측 “사칭이다. 절대 먼저 연락드리지 않아”",
-     "link": "https://biz.heraldcorp.com/article/10962514"
-    },
-    {
-     "src": "뉴시스",
-     "title": "히밥 측, 5000만원 광고비 요구 논란 해명 \"터무니 없는 단가\"",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900731"
-    }
-   ]
-  },
-  {
-   "kw": "빌보드",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 빌보드 재팬 연간차트 '핫 앨범' 정상…\"상반기 이어 영광\"",
-     "link": "https://www.yna.co.kr/view/AKR20261204080300005"
-    },
-    {
-     "src": "한국경제",
-     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
-     "link": "https://www.hankyung.com/article/202612023787H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "하이브 산하 아티스트, 美 '빌보드 200' 8개 음반 동시 진입",
-     "link": "https://www.newsis.com/view/NISX20261208_0003901051"
-    },
-    {
-     "src": "뉴시스",
-     "title": "핑크 플로이드 '더 다크 사이드 오브 더 문', 美 빌보드 200 최초 1000주 진입",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900151"
-    }
-   ]
-  },
-  {
-   "kw": "남편",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "조윤희, 이혼 후 솔로 6년 차…“원래 꿈은 남편 내조하는 현모양처”",
-     "link": "https://www.segye.com/newsView/20261208513155"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘나솔 31기’ 변호사 상철, 배슬기 남편 고소…무슨 일?",
-     "link": "https://biz.heraldcorp.com/article/10962725"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "조윤희 “야망도 욕심도 없어... 남편 내조하며 사는 게 꿈이었다”",
-     "link": "https://biz.heraldcorp.com/article/10962062"
-    },
-    {
-     "src": "뉴시스",
-     "title": "장현성 아내 양희정, 의부증 고백 \"남편 공연 20번 봐\"",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901073"
-    }
-   ]
-  },
-  {
    "kw": "이도현",
    "nsrc": 4,
    "srcs": [
@@ -1210,7 +1144,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -1363,6 +1297,72 @@
      "src": "한겨레",
      "title": "육아하며 성우 시험에 도전…게임 업계서 찾은 뜻밖의 쓰임 [.txt]",
      "link": "https://www.hani.co.kr/arti/culture/culture_general/1290675.html"
+    }
+   ]
+  },
+  {
+   "kw": "둠스데이",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[박스오피스] '폭설' 3주 연속 정상…'어벤져스: 둠스데이' 예매율 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261207019200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "닥터 둠 \"원대한 계획 있다\"…20분 공개된 '어벤져스: 둠스데이'",
+     "link": "https://www.yna.co.kr/view/AKR20261204162700005"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"한국 팬덤 매우 중요\"…마블민국 심장 '둠스데이'에 또 뛸까 [종합]",
+     "link": "https://www.hankyung.com/article/202612073559H"
+    },
+    {
+     "src": "SBS",
+     "title": "개봉 D-7 '어벤져스: 둠스데이', 예매량 75만 장 돌파…'인피니티 워' 2배 속도",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884301&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "돌파",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김윤석·구교환 '폭설' 100만명 돌파…개봉 18일차 기록",
+     "link": "https://www.yna.co.kr/view/AKR20261205037700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘듄: 파트 3’, 예매량 26만장 돌파…황제 된 티모시 샬라메와 맞서는 젠데이아",
+     "link": "https://sports.donga.com/ent/article/all/20261209/135166490/1"
+    },
+    {
+     "src": "SBS",
+     "title": "개봉 D-7 '어벤져스: 둠스데이', 예매량 75만 장 돌파…'인피니티 워' 2배 속도",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884301&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "클라스는 여전하다…'어벤져스: 둠스데이', 예매량 59만 장 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881618&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   }
