@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10 04:30",
+ "at": "2026-12-10 05:30",
  "nitems": 526,
  "cands": [
   {
@@ -534,7 +534,7 @@
     "연합뉴스",
     "헤럴드경제"
    ],
-   "n": 7,
+   "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -552,9 +552,9 @@
      "link": "https://sports.donga.com/ent/article/all/20261209/135169011/1"
     },
     {
-     "src": "동아일보",
-     "title": "고현정 새 예능 어쩌나…표절 의혹에 JTBC “가제부터 사실 아냐”",
-     "link": "https://sports.donga.com/ent/article/all/20261209/135168413/1"
+     "src": "헤럴드경제",
+     "title": "고현정 예능 복귀작 ‘표절 논란’…“제목까지 똑같아” vs “그 제목 아니야”",
+     "link": "https://biz.heraldcorp.com/article/10963959"
     }
    ]
   },
@@ -1125,7 +1125,7 @@
    ]
   },
   {
-   "kw": "창단",
+   "kw": "노브레인",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1158,7 +1158,7 @@
    ]
   },
   {
-   "kw": "노브레인",
+   "kw": "창단",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1257,6 +1257,39 @@
    ]
   },
   {
+   "kw": "년째",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[게시판] JYP, 3년째 아마추어 자선 농구대회…누적 기부금 1억원",
+     "link": "https://www.yna.co.kr/view/AKR20261207101400005"
+    },
+    {
+     "src": "동아일보",
+     "title": "브아걸 가인, 20년째 43kg으로 등록된 프로필…“고객센터 전화하면 되나”",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135173436/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "쩌렁쩌렁 30곡 라이브…이승철, '라이브 황제'는 40년째 현재진행형 [리뷰]",
+     "link": "https://www.hankyung.com/article/202612062207H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "장현성·양희정 부부, 8년째 각방 생활…\"남의 집 아저씨 같아\"",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901399"
+    }
+   ]
+  },
+  {
    "kw": "깜짝",
    "nsrc": 4,
    "srcs": [
@@ -1290,39 +1323,6 @@
    ]
   },
   {
-   "kw": "고현정",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "고현정 새 예능 어쩌나…표절 의혹에 JTBC “가제부터 사실 아냐”",
-     "link": "https://sports.donga.com/ent/article/all/20261209/135168413/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "고현정 예능 복귀작 ‘표절 논란’…“제목까지 똑같아” vs “그 제목 아니야”",
-     "link": "https://biz.heraldcorp.com/article/10963959"
-    },
-    {
-     "src": "SBS",
-     "title": "JTBC, 고현정 예능 복귀작 표절 의혹 해명…\"가제 보도 오보, 공식명은 '최애로그'\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884876&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "JTBC, 새 예능 '고현정X김원훈의 최애로그' 내년 선봬",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901932"
-    }
-   ]
-  },
-  {
    "kw": "여성영화",
    "nsrc": 3,
    "srcs": [
@@ -1344,13 +1344,13 @@
     },
     {
      "src": "조선일보",
-     "title": "[사진]'올해의 여성영화인상' 전도연, '왜 눈물이 나는걸까요'",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/09/GNRWKZBUGA3DEODEMYYTEMRUGE/"
+     "title": "[사진]2026 올해의 여성영화인상, 영광의 수상자",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/09/GEYTEMZZMZRTINTBMNSDMNZUGI/"
     },
     {
      "src": "조선일보",
-     "title": "[사진]2026 올해의 여성영화인상, 영광의 수상자",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/09/GEYTEMZZMZRTINTBMNSDMNZUGI/"
+     "title": "[사진]전도연, '올해의 여성영화인상' 수상 소감",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/09/GFSWGMRYG4YDENBYMEZGCYRTMQ/"
     }
    ]
   }
