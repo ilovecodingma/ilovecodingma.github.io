@@ -1,0 +1,10 @@
+from _l22 import *
+x=get('residence-unknown-registration-reregister-move-in-guide')
+x['faq'].append(['재등록할 때 세대주가 다르면 어떻게 하나요?','전입지 세대주와 전 거주지 세대주가 다르면 일반 전입신고처럼 전입자 확인을 받고 전입자의 신분증명서를 제시합니다. 전입자가 신고인의 배우자나 직계혈족이면 신분증명서 제시를 생략할 수 있습니다.'])
+done(x)
+x=get('mail-forwarding-moving-post-office-fee-guide')
+x['faq'].append(['연장은 언제까지 신청하나요?','서비스 종료 3일 전까지 연장 신청을 해야 합니다. 그때까지 연장하지 않으면 이후 우편물은 보낸 사람에게 반송됩니다.'])
+done(x)
+x=get('foreigner-residence-change-report-15days-guide')
+x['faq'].append(['신고할 때 외국인등록증은 꼭 가져가야 하나요?','신고할 때 외국인등록증을 제출하면 변경사항을 적어 돌려줍니다. 모바일외국인등록증으로 전자민원을 이용하면 모바일 등록증에 수록하는 것으로 갈음합니다.'])
+done(x)

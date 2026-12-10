@@ -965,7 +965,8 @@ FRIDGE_KEEP = int(os.environ.get('FRIDGE_KEEP', '100'))   # 2026-11-03 100000→
 _FRIDGE_OLD = 100000; _x = int(os.environ.get('FRIDGE_KEEP_UNUSED', '0'))   # 사용자 승인으로 100→전체: 레시피는 재료 체크·인분 계산 같은 실제 도구가 있는 페이지라 noindex 로 가리지 않는다
 RICH_MIN = int(os.environ.get('RICH_MIN', '6'))   # 사용자 승인으로 6→4: 자격·상금·제출물이 거의 비어 미완성인 상세(2~3점)만 noindex, 값이 채워지면 자동 색인
 THIN_FORCE_NOINDEX = {'/community/', '/me/', '/plaza/', '/ssul/', '/dev/tag/windows/', '/satire/2026-10-18/',
-                      '/vn/pool/', '/play/', '/dev/tag/seo/', '/dev/tag/data/', '/dev/tag/analytics/', '/dev/tag/cloudflare/', '/satire/2026-10-19/'}   # 2026-11-04 사용자 「애드센스 통과·구글 유입」: 본문 120~530자인 빈 화면·태그·풍자 1건을 검색에서 뺌
+                      '/vn/pool/', '/play/', '/dev/tag/seo/', '/dev/tag/data/', '/dev/tag/analytics/', '/dev/tag/cloudflare/', '/satire/2026-10-19/',
+                      '/fridge/solo/', '/fridge/weather/', '/fridge/c/myeon/', '/fridge/c/bokkeum/', '/fridge/c/jeon/', '/fridge/c/guk/', '/fridge/c/jorim/', '/fridge/c/bap/', '/fridge/c/banchan/', '/fridge/h/full/', '/fridge/h/light/', '/fridge/h/veggie/', '/fridge/h/lowoil/', '/fridge/h/night/', '/fridge/h/protein/'}   # 2026-12-10 사용자 「전략대로」: 고유 본문 140~240자인 냉장고 분류 목록(레시피 상세 /fridge/r/ 는 그대로)   # 2026-11-04 사용자 「애드센스 통과·구글 유입」: 본문 120~530자인 빈 화면·태그·풍자 1건을 검색에서 뺌
 
 
 def prune_1116(urls):
@@ -1112,6 +1113,22 @@ def surface_report():
     return warn
 
 
+def _guide_corr_html():
+    """2026-12-10 작가: 생활 가이드를 공식 원문과 다시 맞춰 보며 고친 곳(guide_corrections.json)."""
+    try:
+        d = json.load(open(os.path.join(HERE, 'guide_corrections.json'), encoding='utf-8'))
+        gk = {g_['slug']: g_ for g_ in json.load(open(os.path.join(HERE, 'kin_guides.json'), encoding='utf-8'))['guides']}
+    except Exception:
+        return ''
+    it = sorted([x for x in d.get('items', []) if x.get('slug') in gk and x.get('fixes')], key=lambda x: (x.get('date', ''), x['slug']), reverse=True)
+    if not it:
+        return ''
+    n = sum(len(x['fixes']) for x in it)
+    li = ''.join(f'<li><a href="/money/guide/{E(x["slug"])}/"><b>{E(gk[x["slug"]]["name"])}</b></a> <small>{E(x.get("date", ""))}</small><ul>' + ''.join(f'<li>{E(c_)}</li>' for c_ in x['fixes']) + '</ul></li>' for x in it)
+    return (f'<h2>생활 가이드 검수 기록 <small>{len(it)}편 · {n}곳</small></h2><p class="note">글을 쓰고 난 뒤 별도 검수 단계에서 공식 원문과 다시 맞춰 보며 고친 곳이야. 날짜는 고친 날.</p>'
+            f'<ul class="chk corr">{li}</ul>')
+
+
 def corrections_page(live):
     """/corrections/ — 수집 데이터와 공식 원문이 달랐던 점의 공개 기록(VER 의 corrections 에서 자동 생성). 오류 신고 처리 결과도 같은 형식으로 이어서 적는다."""
     items = []
@@ -1126,7 +1143,8 @@ def corrections_page(live):
             f'<p class="lead" style="display:block">공식 원문이랑 달랐던 곳 기록. 진행 중인 공모전 {len(items)}건에서 {n_fix}곳 고쳤어.</p>'
             '<p class="note">AI가 원문 열어 대조한 결과야. 운영자가 직접 본 건 아니야. '
             f'틀린 거 보이면 <a href="/contact/">문의</a>. 처리한 신고 수: {len(CORR_REPORTS)}건).</p>'
-            + (f'<ul class="chk corr">{li}</ul>' if li else '<p class="note">기록 없어.</p>')
+            + (f'<ul class="chk corr">{li}</ul>' if li else '<p class="note">공모전 쪽 기록 없어.</p>')
+            + _guide_corr_html()
             + '<style>.corr>li{margin:12px 0}.corr small{color:var(--mu,#6b7280)}.corr ul{margin:4px 0 0 18px}</style>')
     page('/corrections/', f'공모전 정보 정정 기록 — {len(items)}건에서 {n_fix}곳 고친 내역', f'진행 중 공모전 {len(items)}건에서 공식 원문과 달랐던 {n_fix}곳을 고친 기록이야. AI 대조와 운영자 직접 확인을 나눠 표시해. 틀린 정보는 문의로 받아.',
          body, [('루리 줍줍', '/'), ('정정 기록', '/corrections/')])
@@ -4082,7 +4100,7 @@ def kin_guides():
                 + join_cta('apply')
                 + _cite_box(g, f'/money/guide/{g["slug"]}/')
                 + f'<section class="g-src" id="src"><h2>📎 공식 출처</h2><ul class="gm-l">{src}</ul>'
-                + f'<p class="note">AI가 위 공식 출처를 바탕으로 확인일 기준으로 정리한 내용이야. 운영자가 한 건씩 직접 검토한 건 아니야. 기준 금액과 신청 기간은 해마다 바뀔 수 있어. 신청 전에 위 공식 출처를 꼭 확인하고, 개별 사정은 {E(g["contact"])}에 문의해. 법률·세무 상담이 아니에요.</p></section>'
+                + f'<p class="note">편집 방식: AI 에디터가 위 공식 출처 원문을 열어 숫자·날짜를 대조해 정리하고, 별도 검수 단계에서 원문과 다시 맞춰 봤어. 확인일 이후 바뀐 값은 다음 갱신 때 고쳐. 기준 금액과 신청 기간은 해마다 바뀔 수 있으니 신청 전에 공식 출처를 확인하고, 개별 사정은 {E(g["contact"])}에 문의해. 틀린 곳은 <a href="/contact/">문의</a>로 알려 주면 <a href="/corrections/">정정 기록</a>에 남겨. 법률·세무 상담이 아니에요.</p></section>'
                 + _g_appendix(g)
                 + selfdev_block(g['slug'], g.get('title',''))
                 + (f'<aside class="say"><img src="/assets/ruri/o_det_think_s.webp" width="56" height="77" alt="루리" loading="lazy"><div class="bub"><b>루리의 한마디</b><div>{E(g["lury_note"])}</div></div></aside>' if g.get('lury_note') else '')
