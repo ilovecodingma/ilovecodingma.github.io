@@ -50,6 +50,7 @@ def pages(page, banks):
                 '<div class="bar"><button id="cd-m-all">전체</button><button id="cd-m-todo">안 외운 것만</button><button id="cd-m-hard">헷갈린 것만</button><button id="cd-shuf">섞기</button></div>'
                 '<p class="nt" id="cd-st"></p><div id="cd-box"></div>'
                 f'<p><a href="/exam/bank/{E(d["id"])}/">같은 문제를 시험처럼 풀기 →</a> · <a href="/me/">내 목표 정하기</a></p>'
+                '<section class="cd-all"><h2>정답 한눈에 보기 <small>' + str(len(cs)) + '장</small></h2><p class="nt">카드 앞면 질문과 정답만 줄로 모았어. 시험 직전에 훑어보는 용도야.</p><ol class="cd-l">' + ''.join(f'<li><p>{E(c["q"])}</p><p><b>정답</b> {E(c["c"][c["a"]]) if isinstance(c["a"], int) and 0 <= c["a"] < len(c["c"]) else ""}</p></li>' for c in cs) + '</ol></section>'
                 f'<script type="application/json" id="cd-data">{data}</script></div>' + CSS + JS)
         page(f'/exam/cards/{d["id"]}/', f'{d["name"]} 암기 카드집 — 무료 카드 {len(cs)}장 — 가난한 박과장',
              f'{d["name"]} 문제를 카드로 넘기며 외운다. 외운 카드와 헷갈린 카드를 따로 모아 다시 본다.', body,

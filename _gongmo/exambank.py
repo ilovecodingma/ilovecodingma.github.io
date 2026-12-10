@@ -221,7 +221,7 @@ def pages(page):
                 + '<div class="play" id="bk-play">' + _setup
                 + '<div id="bk-res"></div><p class="clk" id="bk-clock" hidden></p><form id="bk-sheet" onsubmit="return false" hidden></form>'
                 '<div class="bar" id="bk-gbar" hidden><button id="bk-grade">채점하기</button></div><div class="bar"><button class="g" id="bk-reset" hidden>설정으로 돌아가기</button></div></div>'
-                f'<noscript>{lst}</noscript><script type="application/json" id="bk-data">{data}</script>' + _relh + '</div>' + CSS + CSS2 + JS)
+                f'<section class="bk-all" id="bk-all"><h2>문제와 풀이 전체 보기 <small>{_n}문제</small></h2><p class="nt">위에서 시험처럼 풀어도 되고, 여기서 한 문제씩 읽으며 풀이를 펼쳐 봐도 돼.</p>{lst}</section><script type="application/json" id="bk-data">{data}</script>' + _relh + '</div>' + CSS + CSS2 + JS)
         page(f'/exam/bank/{d["id"]}/', f'{d["name"]} 문제은행 — 무료 연습문제 {len(d["questions"])}개 — 가난한 박과장', f'{d["name"]} 연습문제 {len(d["questions"])}개를 한 문제씩 풀고 정답·해설과 근거를 확인해. 틀린 문제만 다시 풀 수 있어.', body,
              [('홈', '/'), ('시험', '/exam/'), ('문제은행', '/exam/bank/'), (d['name'], f'/exam/bank/{d["id"]}/')])
         urls.append(f'/exam/bank/{d["id"]}/')

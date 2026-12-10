@@ -88,6 +88,8 @@ def _prep_html(eid, ename=''):
     except Exception:
         return ('', None)
     h = ''
+    if d.get('point'):   # 2026-12-10 애드센스: 회차마다 다른 「이 회차에서 볼 것」(작가)
+        h += f'<h2>{E(ename)} 이 회차에서 볼 것</h2>' + ''.join(f'<p>{E(x)}</p>' for x in d['point'])
     if d.get('prep'):
         h += '<h2>준비 순서</h2><ol>' + ''.join(f'<li>{E(x)}</li>' for x in d['prep']) + '</ol>'
     fq = [f for f in d.get('faq', []) if f.get('q') and f.get('a')]

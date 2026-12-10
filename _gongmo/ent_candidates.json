@@ -1,42 +1,7 @@
 {
- "at": "2026-12-10 13:30",
+ "at": "2026-12-10 14:30",
  "nitems": 525,
  "cands": [
-  {
-   "kw": "주년",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "노브레인, 30주년 앨범 '파트.0'…창단 멤버 차승우 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261209079500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "투모로우바이투게더, 유엔본부 연설…\"유니세프 80주년 기념\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208025200371"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
-     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
-    }
-   ]
-  },
   {
    "kw": "최초",
    "nsrc": 6,
@@ -313,6 +278,40 @@
    ]
   },
   {
+   "kw": "어벤져스",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[박스오피스] '폭설' 3주 연속 정상…'어벤져스: 둠스데이' 예매율 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261207019200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "에픽하이, 어벤져스까지 접수…크리스 에반스·헴스워스에 힙합곡 제안",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135176469/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘어벤져스: 둠스데이’ 개봉 D-6, 사전 예매량 84만 장 돌파…압도적 화력",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135173880/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "‘완전체’ 어벤져스 내한…“사반세기 마블 캐릭터들 한자리에 기뻐”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290857.html"
+    }
+   ]
+  },
+  {
    "kw": "뉴진스",
    "nsrc": 5,
    "srcs": [
@@ -343,40 +342,6 @@
      "src": "연합뉴스",
      "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
      "link": "https://www.yna.co.kr/view/AKR20261208113500005"
-    }
-   ]
-  },
-  {
-   "kw": "어벤져스",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[박스오피스] '폭설' 3주 연속 정상…'어벤져스: 둠스데이' 예매율 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261207019200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘어벤져스: 둠스데이’ 개봉 D-6, 사전 예매량 84만 장 돌파…압도적 화력",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135173880/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "‘완전체’ 어벤져스 내한…“사반세기 마블 캐릭터들 한자리에 기뻐”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290857.html"
-    },
-    {
-     "src": "SBS",
-     "title": "\"한국의 에너지에 감탄\"…'어벤져스5' 두 명의 크리스, 그린카펫 달궜다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885346&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -415,6 +380,40 @@
    ]
   },
   {
+   "kw": "결혼",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "정이랑, ♥남편과 23세에 만나 32세에 결혼…“한 번도 안 헤어져” (전현무계획4)",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135174239/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
+     "link": "https://www.hankyung.com/article/2026120510567"
+    },
+    {
+     "src": "한국경제",
+     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
+     "link": "https://www.hankyung.com/article/202611307975H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "전현무, 아빠 된 곽튜브 근황에 ‘진저리’…“저렇게 될까 봐 결혼 못 해”",
+     "link": "https://biz.heraldcorp.com/article/10964432"
+    }
+   ]
+  },
+  {
    "kw": "투어",
    "nsrc": 5,
    "srcs": [
@@ -449,6 +448,40 @@
    ]
   },
   {
+   "kw": "주년",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "노브레인, 30주년 앨범 '파트.0'…창단 멤버 차승우 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261209079500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "투모로우바이투게더, 유엔본부 연설…\"유니세프 80주년 기념\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208025200371"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
+     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
+    }
+   ]
+  },
+  {
    "kw": "둠스데이",
    "nsrc": 5,
    "srcs": [
@@ -479,40 +512,6 @@
      "src": "한국경제",
      "title": "\"한국 팬덤 매우 중요\"…마블민국 심장 '둠스데이'에 또 뛸까 [종합]",
      "link": "https://www.hankyung.com/article/202612073559H"
-    }
-   ]
-  },
-  {
-   "kw": "결혼",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "정이랑, ♥남편과 23세에 만나 32세에 결혼…“한 번도 안 헤어져” (전현무계획4)",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135174239/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
-    },
-    {
-     "src": "한국경제",
-     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
-     "link": "https://www.hankyung.com/article/202611307975H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "전현무, 아빠 된 곽튜브 근황에 ‘진저리’…“저렇게 될까 봐 결혼 못 해”",
-     "link": "https://biz.heraldcorp.com/article/10964432"
     }
    ]
   },
@@ -594,17 +593,12 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 7,
+   "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
      "title": "정기고 \"유행 타지 않는 재즈의 매력…AI시대, 공연 가치 커질 것\"",
      "link": "https://www.yna.co.kr/view/AKR20261208143400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'텍스트 힙'의 시대…독서 예능의 부활과 진화",
-     "link": "https://www.yna.co.kr/view/AKR20261205003200005"
     },
     {
      "src": "동아일보",
@@ -615,6 +609,11 @@
      "src": "한겨레",
      "title": "체크인 없이 아트인…미술감상하러 호텔 가는 시대",
      "link": "https://www.hani.co.kr/arti/culture/travel/1290679.html"
+    },
+    {
+     "src": "뉴시스",
+     "title": "유연석·차주영의 시대 충돌 로맨스…'나의 트로이카' 내년 하반기 첫 선",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903560"
     }
    ]
   },
@@ -628,7 +627,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 7,
+   "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -786,39 +785,6 @@
    ]
   },
   {
-   "kw": "미모",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘49kg’ 홍현희, 이 정도로 달라졌다고? 물오른 미모 [DA★]",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135175024/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "HK직캠|장혜진, '세월을 거스르는 눈부신 미모'",
-     "link": "https://www.hankyung.com/article/202611297563H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'49㎏' 홍현희, 몸무게 앞자리 바꾸더니 반전 미모",
-     "link": "https://www.newsis.com/view/NISX20261210_0003902965"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"디즈니 공주 등장\" 카리나, 핑크 원피스 입고 뽐낸 요정 미모",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901402"
-    }
-   ]
-  },
-  {
    "kw": "여우주연",
    "nsrc": 4,
    "srcs": [
@@ -918,6 +884,72 @@
    ]
   },
   {
+   "kw": "크리스",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] '천둥의 신' 크리스 헴스워스, '뉴스9'서 날씨 전한다",
+     "link": "https://www.yna.co.kr/view/AKR20261207136200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "크리스 헴스워스 \"아버지 된 토르, 성숙하고 어른스러워졌죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261207082700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "에픽하이, 어벤져스까지 접수…크리스 에반스·헴스워스에 힙합곡 제안",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135176469/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "에픽하이, 크리스 에반스·헴스워스에 힙합곡 제안",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135176407/1"
+    }
+   ]
+  },
+  {
+   "kw": "미모",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘49kg’ 홍현희, 이 정도로 달라졌다고? 물오른 미모 [DA★]",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135175024/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "HK직캠|장혜진, '세월을 거스르는 눈부신 미모'",
+     "link": "https://www.hankyung.com/article/202611297563H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'49㎏' 홍현희, 몸무게 앞자리 바꾸더니 반전 미모",
+     "link": "https://www.newsis.com/view/NISX20261210_0003902965"
+    },
+    {
+     "src": "뉴시스",
+     "title": "\"디즈니 공주 등장\" 카리나, 핑크 원피스 입고 뽐낸 요정 미모",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901402"
+    }
+   ]
+  },
+  {
    "kw": "뉴욕",
    "nsrc": 4,
    "srcs": [
@@ -947,6 +979,39 @@
      "src": "뉴시스",
      "title": "RM·닝닝·잭슨·마크, 뉴욕 지하철 폭행 사망 중국계 셰프 추모(종합)",
      "link": "https://www.newsis.com/view/NISX20261209_0003902769"
+    }
+   ]
+  },
+  {
+   "kw": "기부",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "JYP 박진영 프로듀서, 단국대병원에 아동 치료비 2억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261208039100063"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
+     "link": "https://biz.heraldcorp.com/article/10965493"
     }
    ]
   },
@@ -1017,39 +1082,6 @@
    ]
   },
   {
-   "kw": "매력",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "정기고 \"유행 타지 않는 재즈의 매력…AI시대, 공연 가치 커질 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208143400005"
-    },
-    {
-     "src": "세계일보",
-     "title": "트와이스 쯔위, 허리 드러낸 파격 드레스부터 인어공주 자태까지…반전 매력",
-     "link": "https://www.segye.com/newsView/20261210503507"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 이수현 '시크한 매력'",
-     "link": "https://www.segye.com/newsView/20261209510981"
-    },
-    {
-     "src": "뉴시스",
-     "title": "거제 바다 낚시의 매력, ‘용왕의 아들’ 거제편 조회 54만 회",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901641"
-    }
-   ]
-  },
-  {
    "kw": "공연",
    "nsrc": 4,
    "srcs": [
@@ -1079,6 +1111,39 @@
      "src": "동아일보",
      "title": "성시경→리센느…‘2026 KBS 연예대상’ 축하 공연 라인업 공개",
      "link": "https://sports.donga.com/ent/article/all/20261210/135173947/1"
+    }
+   ]
+  },
+  {
+   "kw": "헴스워스",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] '천둥의 신' 크리스 헴스워스, '뉴스9'서 날씨 전한다",
+     "link": "https://www.yna.co.kr/view/AKR20261207136200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "크리스 헴스워스 \"아버지 된 토르, 성숙하고 어른스러워졌죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261207082700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "에픽하이, 어벤져스까지 접수…크리스 에반스·헴스워스에 힙합곡 제안",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135176469/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "에픽하이, 크리스 에반스·헴스워스에 힙합곡 제안",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135176407/1"
     }
    ]
   },
@@ -1248,101 +1313,35 @@
    ]
   },
   {
-   "kw": "민지",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
-    },
-    {
-     "src": "한국경제",
-     "title": "뉴진스, 내년 해린·혜인 2인 컴백…민지 배우·하니 솔로로",
-     "link": "https://www.hankyung.com/article/202612086618H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "뉴진스 민지, 새 앨범 대신 ‘배우 준비’…첫 작품은 드라마 ‘서울예전’?",
-     "link": "https://biz.heraldcorp.com/article/10963684"
-    }
-   ]
-  },
-  {
-   "kw": "드레스",
+   "kw": "매력",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "세계일보",
-    "한국경제",
-    "헤럴드경제"
+    "연합뉴스",
+    "조선일보"
    ],
    "n": 5,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "드레스 입고 황후로…'K-로판' 연 신민아 \"묘했지만 재밌었죠\" [인터뷰+]",
-     "link": "https://www.hankyung.com/article/202611307919H"
+     "src": "연합뉴스",
+     "title": "정기고 \"유행 타지 않는 재즈의 매력…AI시대, 공연 가치 커질 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208143400005"
     },
     {
      "src": "세계일보",
-     "title": "“어디서 살 수 있나요?”…카리나가 입은 산타 드레스, 정식 출시",
-     "link": "https://www.segye.com/newsView/20261210502748"
+     "title": "트와이스 쯔위, 허리 드러낸 파격 드레스부터 인어공주 자태까지…반전 매력",
+     "link": "https://www.segye.com/newsView/20261210503507"
     },
     {
-     "src": "헤럴드경제",
-     "title": "김유정, 우아한 드레스 뒤 ‘타투’ 포착…“매력적” vs “왜 굳이” 엇갈린 반응",
-     "link": "https://biz.heraldcorp.com/article/10963067"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"17만원에 판매\"…카리나 입어 난리난 산타 드레스, 정식 출시",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901198"
-    }
-   ]
-  },
-  {
-   "kw": "트로이카",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
-     "link": "https://www.yna.co.kr/view/AKR20261210071600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "차주영·유연석, 시대 초월 로맨스…‘나의 트로이카’ 출연",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135175195/1"
+     "src": "세계일보",
+     "title": "[포토] 이수현 '시크한 매력'",
+     "link": "https://www.segye.com/newsView/20261209510981"
     },
     {
      "src": "뉴시스",
-     "title": "유연석·차주영의 시대 충돌 로맨스…'나의 트로이카' 내년 하반기 첫 선",
-     "link": "https://www.newsis.com/view/NISX20261210_0003903560"
-    },
-    {
-     "src": "조선일보",
-     "title": "차주영, 유연석 만난다..50년 시간 초월 시대 로맨스 '나의 트로이카' 출격",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/10/GNSGGNJQMVSWGM3FG44GIMBUGI/"
+     "title": "거제 바다 낚시의 매력, ‘용왕의 아들’ 거제편 조회 54만 회",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901641"
     }
    ]
   }
