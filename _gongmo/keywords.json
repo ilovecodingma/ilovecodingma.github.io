@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-11 00:00",
+ "updated": "2026-12-11 01:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -24145,8 +24145,8 @@
     "구글트렌드"
    ],
    "score": 4,
-   "status": "작성",
-   "page": "/issue/ai-csat-math-24-models-1126/",
+   "status": "미작성",
+   "page": "",
    "registered": "2026-11-26",
    "expires": "2026-12-10"
   },
