@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 04:30",
+ "at": "2026-12-11 05:30",
  "nitems": 513,
  "cands": [
   {
@@ -77,17 +77,16 @@
   },
   {
    "kw": "시그널",
-   "nsrc": 7,
+   "nsrc": 6,
    "srcs": [
     "뉴시스",
     "세계일보",
     "연합뉴스",
     "조선일보",
-    "한겨레",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -98,41 +97,6 @@
      "src": "연합뉴스",
      "title": "[방송소식] 안재홍, tvN 드라마 '두번째 시그널' 합류",
      "link": "https://www.yna.co.kr/view/AKR20261207019300005"
-    },
-    {
-     "src": "한겨레",
-     "title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "'은퇴' 조진웅, 10년만의 '시그널' 어땠나",
-     "link": "https://www.hankyung.com/article/202612086304H"
-    }
-   ]
-  },
-  {
-   "kw": "조진웅",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261208046700005"
-    },
-    {
-     "src": "한겨레",
-     "title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html"
     },
     {
      "src": "한국경제",
@@ -224,7 +188,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 9,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -283,40 +247,6 @@
    ]
   },
   {
-   "kw": "한국",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[우리품의 아프리카인](64) 15세에 홀로 한국 온 이집트 소녀 자나",
-     "link": "https://www.yna.co.kr/view/AKR20261204099600898"
-    },
-    {
-     "src": "한겨레",
-     "title": "전도연, 한국 첫 골든글로브 여우주연상 후보…‘가능한 사랑’ 4개 부문 후보로",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290956.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"한국 팬덤 매우 중요\"…마블민국 심장 '둠스데이'에 또 뛸까 [종합]",
-     "link": "https://www.hankyung.com/article/202612073559H"
-    },
-    {
-     "src": "세계일보",
-     "title": "멕시코 방송인 크리스티안, 한국 떠나며 큰절…“정말 감사했습니다”",
-     "link": "https://www.segye.com/newsView/20261210505165"
-    }
-   ]
-  },
-  {
    "kw": "아들",
    "nsrc": 5,
    "srcs": [
@@ -351,101 +281,36 @@
    ]
   },
   {
-   "kw": "가능한",
-   "nsrc": 4,
+   "kw": "조진웅",
+   "nsrc": 5,
    "srcs": [
+    "뉴시스",
+    "세계일보",
     "연합뉴스",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 13,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 美흑인영화비평가협회서 최우수 해외영화 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261210033900075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "오바마가 꼽은 올해의 영화 '가능한 사랑'…총 17편 추천",
-     "link": "https://www.yna.co.kr/view/AKR20261209078300075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
-     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
-    }
-   ]
-  },
-  {
-   "kw": "사랑",
-   "nsrc": 4,
-   "srcs": [
-    "연합뉴스",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 13,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 美흑인영화비평가협회서 최우수 해외영화 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261210033900075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "오바마가 꼽은 올해의 영화 '가능한 사랑'…총 17편 추천",
-     "link": "https://www.yna.co.kr/view/AKR20261209078300075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
-     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
-    }
-   ]
-  },
-  {
-   "kw": "전도연",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "한겨레",
+    "조선일보",
     "한국경제"
    ],
-   "n": 11,
+   "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "여성영화인상 전도연 \"'칸의 여왕' 무게 견뎌…보여줄 게 많아\"",
-     "link": "https://www.yna.co.kr/view/AKR20261209181800005"
+     "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
+     "link": "https://www.yna.co.kr/view/AKR20261208046700005"
     },
     {
-     "src": "연합뉴스",
-     "title": "전도연, 골든글로브 후보에 \"특별한 순간…최초 수식어 부담도\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208003400075"
+     "src": "한국경제",
+     "title": "'은퇴' 조진웅, 10년만의 '시그널' 어땠나",
+     "link": "https://www.hankyung.com/article/202612086304H"
     },
     {
-     "src": "연합뉴스",
-     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
+     "src": "세계일보",
+     "title": "조진웅 ‘두번째 시그널’ 위약금 규모는?…현직 변호사 “거액은 아닐 듯”",
+     "link": "https://www.segye.com/newsView/20261210505096"
     },
     {
-     "src": "연합뉴스",
-     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
+     "src": "뉴시스",
+     "title": "조진웅, 거액 위약금 물까 안 물까…1년 밀린 '두번째 시그널' 결국 방영",
+     "link": "https://www.newsis.com/view/NISX20261209_0003902758"
     }
    ]
   },
@@ -479,39 +344,6 @@
      "src": "연합뉴스",
      "title": "머라이어 캐리 캐럴 '올 아이 원트 포…', 빌보드 싱글 차트 1위",
      "link": "https://www.yna.co.kr/view/AKR20261209062800005"
-    }
-   ]
-  },
-  {
-   "kw": "후보",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
-     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[속보] '가능한 사랑' 전도연, 골든글로브 여우주연상 후보 지명",
-     "link": "https://www.yna.co.kr/view/AKR20261207165800075"
     }
    ]
   },
@@ -582,39 +414,6 @@
    ]
   },
   {
-   "kw": "여우주연",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
-     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[속보] '가능한 사랑' 전도연, 골든글로브 여우주연상 후보 지명",
-     "link": "https://www.yna.co.kr/view/AKR20261207165800075"
-    }
-   ]
-  },
-  {
    "kw": "예능",
    "nsrc": 4,
    "srcs": [
@@ -677,72 +476,6 @@
      "src": "헤럴드경제",
      "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
      "link": "https://biz.heraldcorp.com/article/10965493"
-    }
-   ]
-  },
-  {
-   "kw": "공연",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "정기고 \"유행 타지 않는 재즈의 매력…AI시대, 공연 가치 커질 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208143400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "오스트리아 일렉트로닉 듀오 HVOB, 내달 내한 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261207152100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "영화·공연 예매 때 '시야 제한석' 미리 알려준다",
-     "link": "https://www.yna.co.kr/view/AKR20261207040700002"
-    },
-    {
-     "src": "동아일보",
-     "title": "누에라, 3개 대륙 돌더니 새 월드투어…서울 공연 확정",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135180724/1"
-    }
-   ]
-  },
-  {
-   "kw": "해린",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
-    },
-    {
-     "src": "한겨레",
-     "title": "뉴진스, 결국 2인조로 복귀…해린·혜인만 남아 정체성 ‘흔들’",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291050.html"
     }
    ]
   },
@@ -846,6 +579,39 @@
    ]
   },
   {
+   "kw": "한국",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "세계일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[우리품의 아프리카인](64) 15세에 홀로 한국 온 이집트 소녀 자나",
+     "link": "https://www.yna.co.kr/view/AKR20261204099600898"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"한국 팬덤 매우 중요\"…마블민국 심장 '둠스데이'에 또 뛸까 [종합]",
+     "link": "https://www.hankyung.com/article/202612073559H"
+    },
+    {
+     "src": "세계일보",
+     "title": "멕시코 방송인 크리스티안, 한국 떠나며 큰절…“정말 감사했습니다”",
+     "link": "https://www.segye.com/newsView/20261210505165"
+    },
+    {
+     "src": "세계일보",
+     "title": "“한국서 외모 평가에 상처받을 것”…日 인기 아이돌 한국 데뷔에 우려",
+     "link": "https://www.segye.com/newsView/20261209512635"
+    }
+   ]
+  },
+  {
    "kw": "민지",
    "nsrc": 4,
    "srcs": [
@@ -875,39 +641,6 @@
      "src": "한국경제",
      "title": "뉴진스, 내년 해린·혜인 2인 컴백…민지 배우·하니 솔로로",
      "link": "https://www.hankyung.com/article/202612086618H"
-    }
-   ]
-  },
-  {
-   "kw": "두번째",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261208046700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 안재홍, tvN 드라마 '두번째 시그널' 합류",
-     "link": "https://www.yna.co.kr/view/AKR20261207019300005"
-    },
-    {
-     "src": "한겨레",
-     "title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "조진웅 ‘두번째 시그널’ 위약금 규모는?…현직 변호사 “거액은 아닐 듯”",
-     "link": "https://www.segye.com/newsView/20261210505096"
     }
    ]
   },
@@ -945,39 +678,6 @@
    ]
   },
   {
-   "kw": "신동",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[공식] 신동, 테슬라 불법 개조 논란에 사과 “무지했다”",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135177980/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "신동, 테슬라 불법 개조 홍보 논란에 고개 숙였다 “안전 문제 몰랐다”",
-     "link": "https://www.segye.com/newsView/20261210519020"
-    },
-    {
-     "src": "SBS",
-     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 꺼진 경고음, 울리는 웨딩마치…신동 사과·지예은 결혼",
-     "link": "https://www.newsis.com/view/NISX20261210_0003903705"
-    }
-   ]
-  },
-  {
    "kw": "사과",
    "nsrc": 4,
    "srcs": [
@@ -997,6 +697,39 @@
      "src": "세계일보",
      "title": "‘에반게리온’ 성우 메구미, 中日 갈등에 “업계 타격” 주장했다 사과",
      "link": "https://www.segye.com/newsView/20261209505667"
+    },
+    {
+     "src": "SBS",
+     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스] 꺼진 경고음, 울리는 웨딩마치…신동 사과·지예은 결혼",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903705"
+    }
+   ]
+  },
+  {
+   "kw": "신동",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[공식] 신동, 테슬라 불법 개조 논란에 사과 “무지했다”",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135177980/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "신동, 테슬라 불법 개조 홍보 논란에 고개 숙였다 “안전 문제 몰랐다”",
+     "link": "https://www.segye.com/newsView/20261210519020"
     },
     {
      "src": "SBS",
@@ -1106,72 +839,6 @@
      "src": "뉴시스",
      "title": "박진영, 독립유공자 후손에 5100만원 기부…'유퀴즈' 상금 보태",
      "link": "https://www.newsis.com/view/NISX20261210_0003903518"
-    }
-   ]
-  },
-  {
-   "kw": "별세",
-   "nsrc": 4,
-   "srcs": [
-    "세계일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'춤추는 대수사선' 서장역 日배우 기타무라 소이치로 별세",
-     "link": "https://www.yna.co.kr/view/AKR20261210035100073"
-    },
-    {
-     "src": "한겨레",
-     "title": "인병선 짚풀생활사박물관 전 관장 별세",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291077.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "한국전 참전한 '배트맨 집사', 마이클 케인 별세…향년 93세",
-     "link": "https://www.hankyung.com/article/2026120255341"
-    },
-    {
-     "src": "세계일보",
-     "title": "“고마워요, 간다 서장”…‘춤추는 대수사선’ 기타무라 소이치로 별세 [이사람@world]",
-     "link": "https://www.segye.com/newsView/20261210507961"
-    }
-   ]
-  },
-  {
-   "kw": "기념",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "투모로우바이투게더, 유엔본부 연설…\"유니세프 80주년 기념\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208025200371"
-    },
-    {
-     "src": "한겨레",
-     "title": "앤 카슨 ‘노벨상 기념 살롱’ 10일 캐나다대사관서",
-     "link": "https://www.hani.co.kr/arti/culture/book/1290974.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "노브레인, 창단 멤버 차승우와 다시 뭉쳤다…30주년 기념 앨범서 재회",
-     "link": "https://www.segye.com/newsView/20261209505507"
-    },
-    {
-     "src": "SBS",
-     "title": "노브레인, 30주년 기념 앨범 'Part.0' 발매…창단 멤버 차승우 참여",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885254&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -1308,13 +975,13 @@
    ]
   },
   {
-   "kw": "복귀",
+   "kw": "개월",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
     "동아일보",
-    "세계일보",
-    "한겨레"
+    "세계일보"
    ],
    "n": 4,
    "headlines": [
@@ -1324,19 +991,341 @@
      "link": "https://sports.donga.com/ent/article/all/20261210/135178803/1"
     },
     {
-     "src": "한겨레",
-     "title": "뉴진스, 결국 2인조로 복귀…해린·혜인만 남아 정체성 ‘흔들’",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291050.html"
+     "src": "세계일보",
+     "title": "이용규 징역 1년 6개월 구형 당일…아내 유하나, 맥주 건배 영상 올렸다가 삭제",
+     "link": "https://www.segye.com/newsView/20261210502867"
     },
     {
-     "src": "세계일보",
-     "title": "김윤석, 내달 20년 만에 안방극장 복귀",
-     "link": "https://www.segye.com/newsView/20261209514253"
+     "src": "SBS",
+     "title": "'황정민 스토킹 혐의' A씨, 결국 구속…추가 고소 3개월 만",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884527&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
      "title": "'출연료 갈등·경도인지장애' 전원주, 5개월 만에 유튜브 복귀…AI 콘텐츠 도전",
      "link": "https://www.newsis.com/view/NISX20261210_0003904129"
+    }
+   ]
+  },
+  {
+   "kw": "테슬라",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[공식] 신동, 테슬라 불법 개조 논란에 사과 “무지했다”",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135177980/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "신동, 테슬라 불법 개조 홍보 논란에 고개 숙였다 “안전 문제 몰랐다”",
+     "link": "https://www.segye.com/newsView/20261210519020"
+    },
+    {
+     "src": "SBS",
+     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "신동, 테슬라 '후진음 끄기' 불법 개조 영상 사과…\"법적 기준 몰랐다\"",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903611"
+    }
+   ]
+  },
+  {
+   "kw": "개조",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[공식] 신동, 테슬라 불법 개조 논란에 사과 “무지했다”",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135177980/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "신동, 테슬라 불법 개조 홍보 논란에 고개 숙였다 “안전 문제 몰랐다”",
+     "link": "https://www.segye.com/newsView/20261210519020"
+    },
+    {
+     "src": "SBS",
+     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "신동, 테슬라 '후진음 끄기' 불법 개조 영상 사과…\"법적 기준 몰랐다\"",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903611"
+    }
+   ]
+  },
+  {
+   "kw": "가능한",
+   "nsrc": 3,
+   "srcs": [
+    "연합뉴스",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 12,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 美흑인영화비평가협회서 최우수 해외영화 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261210033900075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "오바마가 꼽은 올해의 영화 '가능한 사랑'…총 17편 추천",
+     "link": "https://www.yna.co.kr/view/AKR20261209078300075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
+     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
+    }
+   ]
+  },
+  {
+   "kw": "사랑",
+   "nsrc": 3,
+   "srcs": [
+    "연합뉴스",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 12,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 美흑인영화비평가협회서 최우수 해외영화 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261210033900075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "오바마가 꼽은 올해의 영화 '가능한 사랑'…총 17편 추천",
+     "link": "https://www.yna.co.kr/view/AKR20261209078300075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
+     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
+    }
+   ]
+  },
+  {
+   "kw": "전도연",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "여성영화인상 전도연 \"'칸의 여왕' 무게 견뎌…보여줄 게 많아\"",
+     "link": "https://www.yna.co.kr/view/AKR20261209181800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 골든글로브 후보에 \"특별한 순간…최초 수식어 부담도\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208003400075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
+    }
+   ]
+  },
+  {
+   "kw": "등장",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "한국경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "HK직캠|주민형, '조금 긴장한 모습으로 등장'",
+     "link": "https://www.hankyung.com/article/202611297564H"
+    },
+    {
+     "src": "한국경제",
+     "title": "HK직캠|이정은, '멋지게 슈트 입고 등장'",
+     "link": "https://www.hankyung.com/article/202611297559H"
+    },
+    {
+     "src": "한국경제",
+     "title": "HK직캠|서현우, '그윽한 눈빛으로 등장'",
+     "link": "https://www.hankyung.com/article/202611297558H"
+    },
+    {
+     "src": "한국경제",
+     "title": "HK직캠|문지훈, '배우로 멋지게 레드카펫 등장'",
+     "link": "https://www.hankyung.com/article/202611297553H"
+    }
+   ]
+  },
+  {
+   "kw": "후보",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
+     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[속보] '가능한 사랑' 전도연, 골든글로브 여우주연상 후보 지명",
+     "link": "https://www.yna.co.kr/view/AKR20261207165800075"
+    }
+   ]
+  },
+  {
+   "kw": "돌파",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
+    },
+    {
+     "src": "동아일보",
+     "title": "투모로우바이투게더, 올해 日 출하량 75만 장 돌파…3연속 ‘플래티넘’",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135177491/1"
+    },
+    {
+     "src": "SBS",
+     "title": "결혼 앞둔 하정우, 첫 광고 연출로 대상…누적 조회수 1300만 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886252&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "개봉 전에 100만 찍겠네…'어벤져스: 둠스데이', 예매량 84만 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886190&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "어벤져스",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[박스오피스] '폭설' 3주 연속 정상…'어벤져스: 둠스데이' 예매율 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261207019200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘어벤져스: 둠스데이’ 내한 기자간담회 단청 무기 전달식, 스타일D 주간 조회수 랭킹 1위[주간SD]",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135173864/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'어벤져스:둠스데이', 북미 오프닝 역대 최초 '4억 달러' 전망…신기록 세울까",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887309&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "개봉 전에 100만 찍겠네…'어벤져스: 둠스데이', 예매량 84만 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886190&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "인사",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[인사] KBS",
+     "link": "https://www.yna.co.kr/view/AKR20261210078300005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[인사] KBS",
+     "link": "https://www.yna.co.kr/view/AKR20261208051600005"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[인사] KBS",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903332"
+    },
+    {
+     "src": "조선일보",
+     "title": "[포토] 나홍진 감독, 반갑게 인사",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/10/GVQTKMJYHEYDEMBRGEYGGMRVMU/"
     }
    ]
   }
