@@ -1,42 +1,7 @@
 {
- "at": "2026-12-10 12:30",
- "nitems": 523,
+ "at": "2026-12-10 13:30",
+ "nitems": 525,
  "cands": [
-  {
-   "kw": "내년",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 21,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
-     "link": "https://www.yna.co.kr/view/AKR20261210071600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
-     "link": "https://www.yna.co.kr/view/AKR20261209145600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'파괴지황'에 이도현·전소니 출연…내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261209032200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    }
-   ]
-  },
   {
    "kw": "주년",
    "nsrc": 6,
@@ -178,6 +143,40 @@
    ]
   },
   {
+   "kw": "내년",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 21,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
+     "link": "https://www.yna.co.kr/view/AKR20261210071600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
+     "link": "https://www.yna.co.kr/view/AKR20261209145600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'파괴지황'에 이도현·전소니 출연…내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261209032200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
+    }
+   ]
+  },
+  {
    "kw": "사랑",
    "nsrc": 5,
    "srcs": [
@@ -246,40 +245,6 @@
    ]
   },
   {
-   "kw": "예능",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 13,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] tvN 예능 '꿈의 콜라보'…박정현·소향·차지연 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261209119600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "요리·메이크업 이어 외모·운명까지…벽 허무는 서바이벌 예능",
-     "link": "https://www.yna.co.kr/view/AKR20261205049300005"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "고현정 예능 복귀작 ‘표절 논란’…“제목까지 똑같아” vs “그 제목 아니야”",
-     "link": "https://biz.heraldcorp.com/article/10963959"
-    },
-    {
-     "src": "SBS",
-     "title": "JTBC, 고현정 예능 복귀작 표절 의혹 해명…\"가제 보도 오보, 공식명은 '최애로그'\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884876&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "빌보드",
    "nsrc": 5,
    "srcs": [
@@ -289,7 +254,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -310,6 +275,40 @@
      "src": "연합뉴스",
      "title": "BTS, 연간 투어 매출 7천761억원 세계 1위…빌보드 사상 최대",
      "link": "https://www.yna.co.kr/view/AKR20261209060400005"
+    }
+   ]
+  },
+  {
+   "kw": "예능",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] tvN 예능 '꿈의 콜라보'…박정현·소향·차지연 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261209119600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "요리·메이크업 이어 외모·운명까지…벽 허무는 서바이벌 예능",
+     "link": "https://www.yna.co.kr/view/AKR20261205049300005"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "고현정 예능 복귀작 ‘표절 논란’…“제목까지 똑같아” vs “그 제목 아니야”",
+     "link": "https://biz.heraldcorp.com/article/10963959"
+    },
+    {
+     "src": "SBS",
+     "title": "JTBC, 고현정 예능 복귀작 표절 의혹 해명…\"가제 보도 오보, 공식명은 '최애로그'\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884876&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -378,6 +377,40 @@
      "src": "SBS",
      "title": "\"한국의 에너지에 감탄\"…'어벤져스5' 두 명의 크리스, 그린카펫 달궜다",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885346&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "아들",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "장우영 母, 아들 명품 선물도 거절…“장학재단 만들어라”",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135174220/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "장신영 첫째 아들, 중앙대·동국대 연기과 동시 합격…“자랑스럽다”",
+     "link": "https://www.segye.com/newsView/20261210503176"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "장신영 첫째 아들 정안 군, 중앙대·동국대 동시 합격 경사",
+     "link": "https://biz.heraldcorp.com/article/10964715"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스] 새아버지 강경준 아닌 친부 성…장신영 아들, 합격통지서엔 본명",
+     "link": "https://www.newsis.com/view/NISX20261210_0003902831"
     }
    ]
   },
@@ -484,6 +517,108 @@
    ]
   },
   {
+   "kw": "만원",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "세계일보",
+     "title": "정형돈, 아내 한유라 미국서 병원 갔다가 '진료비 폭탄'…“10분 진료에 60만원”",
+     "link": "https://www.segye.com/newsView/20261210502664"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
+     "link": "https://biz.heraldcorp.com/article/10965493"
+    }
+   ]
+  },
+  {
+   "kw": "박진영",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "아우디 브랜드 홍보대사에 '100일의 거짓말' 배우 박진영",
+     "link": "https://www.yna.co.kr/view/AKR20261210049800003"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "JYP 박진영 프로듀서, 단국대병원에 아동 치료비 2억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261208039100063"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    }
+   ]
+  },
+  {
+   "kw": "시대",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "정기고 \"유행 타지 않는 재즈의 매력…AI시대, 공연 가치 커질 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208143400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'텍스트 힙'의 시대…독서 예능의 부활과 진화",
+     "link": "https://www.yna.co.kr/view/AKR20261205003200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "차주영·유연석, 시대 초월 로맨스…‘나의 트로이카’ 출연",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135175195/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "체크인 없이 아트인…미술감상하러 호텔 가는 시대",
+     "link": "https://www.hani.co.kr/arti/culture/travel/1290679.html"
+    }
+   ]
+  },
+  {
    "kw": "시그널",
    "nsrc": 5,
    "srcs": [
@@ -514,108 +649,6 @@
      "src": "한국경제",
      "title": "'은퇴' 조진웅, 10년만의 '시그널' 어땠나",
      "link": "https://www.hankyung.com/article/202612086304H"
-    }
-   ]
-  },
-  {
-   "kw": "인기",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "인기 유튜버 쯔양, 홍성서 김장 봉사하고 3천만원 후원",
-     "link": "https://www.yna.co.kr/view/AKR20261210077100063"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "공간으로 구현한 인기 애니…부산서 '귀멸의 칼날: 전집중展'",
-     "link": "https://www.yna.co.kr/view/AKR20261210076900005"
-    },
-    {
-     "src": "세계일보",
-     "title": "“한국서 외모 평가에 상처받을 것”…日 인기 아이돌 한국 데뷔에 우려",
-     "link": "https://www.segye.com/newsView/20261209512635"
-    },
-    {
-     "src": "SBS",
-     "title": "멜론 '겨울송 인기 지도' 공개…연말연시 최고 캐럴은?",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883822&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "만원",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
-    },
-    {
-     "src": "세계일보",
-     "title": "정형돈, 아내 한유라 미국서 병원 갔다가 '진료비 폭탄'…“10분 진료에 60만원”",
-     "link": "https://www.segye.com/newsView/20261210502664"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "김장훈 돈도 안 받고 공연하면서…되레 관객에 ‘10만원’ 줬다. 무슨 일?",
-     "link": "https://biz.heraldcorp.com/article/10962846"
-    }
-   ]
-  },
-  {
-   "kw": "시대",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "정기고 \"유행 타지 않는 재즈의 매력…AI시대, 공연 가치 커질 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208143400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'텍스트 힙'의 시대…독서 예능의 부활과 진화",
-     "link": "https://www.yna.co.kr/view/AKR20261205003200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "차주영·유연석, 시대 초월 로맨스…‘나의 트로이카’ 출연",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135175195/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "체크인 없이 아트인…미술감상하러 호텔 가는 시대",
-     "link": "https://www.hani.co.kr/arti/culture/travel/1290679.html"
     }
    ]
   },
@@ -753,6 +786,39 @@
    ]
   },
   {
+   "kw": "미모",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘49kg’ 홍현희, 이 정도로 달라졌다고? 물오른 미모 [DA★]",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135175024/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "HK직캠|장혜진, '세월을 거스르는 눈부신 미모'",
+     "link": "https://www.hankyung.com/article/202611297563H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'49㎏' 홍현희, 몸무게 앞자리 바꾸더니 반전 미모",
+     "link": "https://www.newsis.com/view/NISX20261210_0003902965"
+    },
+    {
+     "src": "뉴시스",
+     "title": "\"디즈니 공주 등장\" 카리나, 핑크 원피스 입고 뽐낸 요정 미모",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901402"
+    }
+   ]
+  },
+  {
    "kw": "여우주연",
    "nsrc": 4,
    "srcs": [
@@ -786,101 +852,35 @@
    ]
   },
   {
-   "kw": "아들",
+   "kw": "로맨스",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "세계일보",
-    "헤럴드경제"
+    "연합뉴스",
+    "조선일보"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
+     "link": "https://www.yna.co.kr/view/AKR20261210071600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "절친과 낯선 남자와의 삼각 로맨스…'내 인생을 망친 제인 오스틴'",
+     "link": "https://www.yna.co.kr/view/AKR20261208166100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "박은빈·김재원의 궁중 로맨스…'궁에는 개꽃이 산다' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261207032100005"
+    },
     {
      "src": "동아일보",
-     "title": "장우영 母, 아들 명품 선물도 거절…“장학재단 만들어라”",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135174220/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "장신영 첫째 아들, 중앙대·동국대 연기과 동시 합격…“자랑스럽다”",
-     "link": "https://www.segye.com/newsView/20261210503176"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "장신영 첫째 아들 정안 군, 중앙대·동국대 동시 합격 경사",
-     "link": "https://biz.heraldcorp.com/article/10964715"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 새아버지 강경준 아닌 친부 성…장신영 아들, 합격통지서엔 본명",
-     "link": "https://www.newsis.com/view/NISX20261210_0003902831"
-    }
-   ]
-  },
-  {
-   "kw": "박진영",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "아우디 브랜드 홍보대사에 '100일의 거짓말' 배우 박진영",
-     "link": "https://www.yna.co.kr/view/AKR20261210049800003"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "JYP 박진영 프로듀서, 단국대병원에 아동 치료비 2억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261208039100063"
-    },
-    {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
-    }
-   ]
-  },
-  {
-   "kw": "합격",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
-     "link": "https://www.yna.co.kr/view/AKR20261209145600005"
-    },
-    {
-     "src": "세계일보",
-     "title": "장신영 첫째 아들, 중앙대·동국대 연기과 동시 합격…“자랑스럽다”",
-     "link": "https://www.segye.com/newsView/20261210503176"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "장신영 첫째 아들 정안 군, 중앙대·동국대 동시 합격 경사",
-     "link": "https://biz.heraldcorp.com/article/10964715"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "성동일 딸 성빈, 성균관대 무용과 합격",
-     "link": "https://biz.heraldcorp.com/article/10963999"
+     "title": "차주영·유연석, 시대 초월 로맨스…‘나의 트로이카’ 출연",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135175195/1"
     }
    ]
   },
@@ -914,39 +914,6 @@
      "src": "한겨레",
      "title": "뉴진스, 결국 2인조로 복귀…해린·혜인만 남아 정체성 ‘흔들’",
      "link": "https://www.hani.co.kr/arti/culture/music/1291050.html"
-    }
-   ]
-  },
-  {
-   "kw": "미모",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘49kg’ 홍현희, 이 정도로 달라졌다고? 물오른 미모 [DA★]",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135175024/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "HK직캠|장혜진, '세월을 거스르는 눈부신 미모'",
-     "link": "https://www.hankyung.com/article/202611297563H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'49㎏' 홍현희, 몸무게 앞자리 바꾸더니 반전 미모",
-     "link": "https://www.newsis.com/view/NISX20261210_0003902965"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"디즈니 공주 등장\" 카리나, 핑크 원피스 입고 뽐낸 요정 미모",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901402"
     }
    ]
   },
@@ -1013,6 +980,39 @@
      "src": "한겨레",
      "title": "‘미스터 션샤인’ 원로배우 이호재 별세…전날까지 무대 투혼",
      "link": "https://www.hani.co.kr/arti/culture/culture_general/1290696.html"
+    }
+   ]
+  },
+  {
+   "kw": "합격",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
+     "link": "https://www.yna.co.kr/view/AKR20261209145600005"
+    },
+    {
+     "src": "세계일보",
+     "title": "장신영 첫째 아들, 중앙대·동국대 연기과 동시 합격…“자랑스럽다”",
+     "link": "https://www.segye.com/newsView/20261210503176"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "장신영 첫째 아들 정안 군, 중앙대·동국대 동시 합격 경사",
+     "link": "https://biz.heraldcorp.com/article/10964715"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "성동일 딸 성빈, 성균관대 무용과 합격",
+     "link": "https://biz.heraldcorp.com/article/10963999"
     }
    ]
   },
@@ -1149,6 +1149,39 @@
    ]
   },
   {
+   "kw": "인기",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "인기 유튜버 쯔양, 홍성서 김장 봉사하고 3천만원 후원",
+     "link": "https://www.yna.co.kr/view/AKR20261210077100063"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "공간으로 구현한 인기 애니…부산서 '귀멸의 칼날: 전집중展'",
+     "link": "https://www.yna.co.kr/view/AKR20261210076900005"
+    },
+    {
+     "src": "세계일보",
+     "title": "“한국서 외모 평가에 상처받을 것”…日 인기 아이돌 한국 데뷔에 우려",
+     "link": "https://www.segye.com/newsView/20261209512635"
+    },
+    {
+     "src": "SBS",
+     "title": "멜론 '겨울송 인기 지도' 공개…연말연시 최고 캐럴은?",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883822&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "연말",
    "nsrc": 4,
    "srcs": [
@@ -1248,72 +1281,6 @@
    ]
   },
   {
-   "kw": "본다",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "데이식스·원 오크 록, 4만 2000명 열광한 무대 다시 본다",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135175072/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "나홍진 '호프', 넷플릭스서 본다…9일 공개",
-     "link": "https://www.hankyung.com/article/202612023694H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "일루미네이션 애니 '낫 얼론' 내년 5월5일에 본다",
-     "link": "https://www.newsis.com/view/NISX20261210_0003903066"
-    },
-    {
-     "src": "조선일보",
-     "title": "데이식스부터 원 오크 록까지…4만 2천 명 열광한 'XMF 2026', 안방서 다시 본다",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/10/GJSDOMZWGNSWMYJXGE2TIZRTGM/"
-    }
-   ]
-  },
-  {
-   "kw": "재회",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "티모시 샬라메·셀레나 고메즈 재회…일루미네이션 신작 ‘낫 얼론’, 내년 5월 개봉",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135174266/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "노브레인, 창단 멤버 차승우와 다시 뭉쳤다…30주년 기념 앨범서 재회",
-     "link": "https://www.segye.com/newsView/20261209505507"
-    },
-    {
-     "src": "뉴시스",
-     "title": "노브레인, 30주년 기념 앨범 'Part.0'…'창단 멤버' 차승우와 24년 만 재회",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901858"
-    },
-    {
-     "src": "조선일보",
-     "title": "[공식] 신애라는 하차했다..오은영·홍현희 '금쪽같은 내새끼' 눈물 종영 후 6개월만 재회(육아일기)",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/10/MY3DKNDBMI4TSMBTGFRGMZBUHA/"
-    }
-   ]
-  },
-  {
    "kw": "드레스",
    "nsrc": 4,
    "srcs": [
@@ -1343,6 +1310,39 @@
      "src": "뉴시스",
      "title": "\"17만원에 판매\"…카리나 입어 난리난 산타 드레스, 정식 출시",
      "link": "https://www.newsis.com/view/NISX20261209_0003901198"
+    }
+   ]
+  },
+  {
+   "kw": "트로이카",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
+     "link": "https://www.yna.co.kr/view/AKR20261210071600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "차주영·유연석, 시대 초월 로맨스…‘나의 트로이카’ 출연",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135175195/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "유연석·차주영의 시대 충돌 로맨스…'나의 트로이카' 내년 하반기 첫 선",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903560"
+    },
+    {
+     "src": "조선일보",
+     "title": "차주영, 유연석 만난다..50년 시간 초월 시대 로맨스 '나의 트로이카' 출격",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/10/GNSGGNJQMVSWGM3FG44GIMBUGI/"
     }
    ]
   }
