@@ -1,6 +1,6 @@
 {
- "at": "2026-12-10 09:30",
- "nitems": 527,
+ "at": "2026-12-10 10:30",
+ "nitems": 525,
  "cands": [
   {
    "kw": "뉴진스",
@@ -39,37 +39,38 @@
    ]
   },
   {
-   "kw": "전도연",
-   "nsrc": 6,
+   "kw": "만원",
+   "nsrc": 7,
    "srcs": [
-    "SBS",
     "뉴시스",
+    "동아일보",
+    "세계일보",
     "연합뉴스",
     "조선일보",
-    "한겨레",
-    "한국경제"
+    "한국경제",
+    "헤럴드경제"
    ],
-   "n": 23,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "여성영화인상 전도연 \"'칸의 여왕' 무게 견뎌…보여줄 게 많아\"",
-     "link": "https://www.yna.co.kr/view/AKR20261209181800005"
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
     },
     {
-     "src": "연합뉴스",
-     "title": "전도연, 골든글로브 후보에 \"특별한 순간…최초 수식어 부담도\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208003400075"
+     "src": "동아일보",
+     "title": "장영란도 입이 쩍…‘연매출 300억’ 30세 CEO, 월급 고작 200만원",
+     "link": "https://sports.donga.com/ent/article/all/20261209/135173377/1"
     },
     {
-     "src": "연합뉴스",
-     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
     },
     {
-     "src": "연합뉴스",
-     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
+     "src": "세계일보",
+     "title": "정형돈, 아내 한유라 미국서 병원 갔다가 '진료비 폭탄'…“10분 진료에 60만원”",
+     "link": "https://www.segye.com/newsView/20261210502664"
     }
    ]
   },
@@ -84,8 +85,13 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 21,
+   "n": 23,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
+     "link": "https://www.yna.co.kr/view/AKR20261210071600005"
+    },
     {
      "src": "연합뉴스",
      "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
@@ -100,11 +106,6 @@
      "src": "연합뉴스",
      "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
      "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
     }
    ]
   },
@@ -119,7 +120,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 11,
+   "n": 12,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -144,6 +145,41 @@
    ]
   },
   {
+   "kw": "주년",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "노브레인, 30주년 앨범 '파트.0'…창단 멤버 차승우 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261209079500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "투모로우바이투게더, 유엔본부 연설…\"유니세프 80주년 기념\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208025200371"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
+     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
+    }
+   ]
+  },
+  {
    "kw": "어벤져스",
    "nsrc": 6,
    "srcs": [
@@ -154,7 +190,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -214,37 +250,37 @@
    ]
   },
   {
-   "kw": "결혼",
+   "kw": "한국",
    "nsrc": 6,
    "srcs": [
-    "뉴시스",
-    "동아일보",
+    "SBS",
+    "세계일보",
     "연합뉴스",
     "조선일보",
-    "한국경제",
-    "헤럴드경제"
+    "한겨레",
+    "한국경제"
    ],
-   "n": 9,
+   "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "러블리즈 진, 비연예인과 결혼 발표…\"평생 함께하고픈 사람\"",
-     "link": "https://www.yna.co.kr/view/AKR20261204174200005"
+     "title": "[우리품의 아프리카인](64) 15세에 홀로 한국 온 이집트 소녀 자나",
+     "link": "https://www.yna.co.kr/view/AKR20261204099600898"
     },
     {
-     "src": "동아일보",
-     "title": "정이랑, ♥남편과 23세에 만나 32세에 결혼…“한 번도 안 헤어져” (전현무계획4)",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135174239/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
+     "src": "한겨레",
+     "title": "전도연, 한국 첫 골든글로브 여우주연상 후보…‘가능한 사랑’ 4개 부문 후보로",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290956.html"
     },
     {
      "src": "한국경제",
-     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
-     "link": "https://www.hankyung.com/article/202611307975H"
+     "title": "\"한국 팬덤 매우 중요\"…마블민국 심장 '둠스데이'에 또 뛸까 [종합]",
+     "link": "https://www.hankyung.com/article/202612073559H"
+    },
+    {
+     "src": "세계일보",
+     "title": "“한국서 외모 평가에 상처받을 것”…日 인기 아이돌 한국 데뷔에 우려",
+     "link": "https://www.segye.com/newsView/20261209512635"
     }
    ]
   },
@@ -284,36 +320,36 @@
    ]
   },
   {
-   "kw": "아들",
+   "kw": "전도연",
    "nsrc": 5,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
    ],
-   "n": 12,
+   "n": 16,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "장우영 母, 아들 명품 선물도 거절…“장학재단 만들어라”",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135174220/1"
+     "src": "연합뉴스",
+     "title": "여성영화인상 전도연 \"'칸의 여왕' 무게 견뎌…보여줄 게 많아\"",
+     "link": "https://www.yna.co.kr/view/AKR20261209181800005"
     },
     {
-     "src": "세계일보",
-     "title": "장신영 첫째 아들, 중앙대·동국대 연기과 동시 합격…“자랑스럽다”",
-     "link": "https://www.segye.com/newsView/20261210503176"
+     "src": "연합뉴스",
+     "title": "전도연, 골든글로브 후보에 \"특별한 순간…최초 수식어 부담도\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208003400075"
     },
     {
-     "src": "헤럴드경제",
-     "title": "장신영 첫째 아들 정안 군, 중앙대·동국대 동시 합격 경사",
-     "link": "https://biz.heraldcorp.com/article/10964715"
+     "src": "연합뉴스",
+     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
     },
     {
-     "src": "뉴시스",
-     "title": "김소현, 포항공대 영재원 아들 근황 전했다",
-     "link": "https://www.newsis.com/view/NISX20261210_0003902850"
+     "src": "연합뉴스",
+     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
     }
    ]
   },
@@ -352,6 +388,40 @@
    ]
   },
   {
+   "kw": "아들",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "장우영 母, 아들 명품 선물도 거절…“장학재단 만들어라”",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135174220/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "장신영 첫째 아들, 중앙대·동국대 연기과 동시 합격…“자랑스럽다”",
+     "link": "https://www.segye.com/newsView/20261210503176"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "장신영 첫째 아들 정안 군, 중앙대·동국대 동시 합격 경사",
+     "link": "https://biz.heraldcorp.com/article/10964715"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김소현, 포항공대 영재원 아들 근황 전했다",
+     "link": "https://www.newsis.com/view/NISX20261210_0003902850"
+    }
+   ]
+  },
+  {
    "kw": "빌보드",
    "nsrc": 5,
    "srcs": [
@@ -386,36 +456,36 @@
    ]
   },
   {
-   "kw": "주년",
+   "kw": "예능",
    "nsrc": 5,
    "srcs": [
     "SBS",
     "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스"
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
    ],
-   "n": 9,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "노브레인, 30주년 앨범 '파트.0'…창단 멤버 차승우 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261209079500005"
+     "title": "[방송소식] tvN 예능 '꿈의 콜라보'…박정현·소향·차지연 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261209119600005"
     },
     {
      "src": "연합뉴스",
-     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
+     "title": "요리·메이크업 이어 외모·운명까지…벽 허무는 서바이벌 예능",
+     "link": "https://www.yna.co.kr/view/AKR20261205049300005"
     },
     {
-     "src": "연합뉴스",
-     "title": "투모로우바이투게더, 유엔본부 연설…\"유니세프 80주년 기념\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208025200371"
+     "src": "헤럴드경제",
+     "title": "고현정 예능 복귀작 ‘표절 논란’…“제목까지 똑같아” vs “그 제목 아니야”",
+     "link": "https://biz.heraldcorp.com/article/10963959"
     },
     {
-     "src": "연합뉴스",
-     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
-     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
+     "src": "SBS",
+     "title": "JTBC, 고현정 예능 복귀작 표절 의혹 해명…\"가제 보도 오보, 공식명은 '최애로그'\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884876&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -429,7 +499,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -450,6 +520,40 @@
      "src": "한국경제",
      "title": "'은퇴' 조진웅, 10년만의 '시그널' 어땠나",
      "link": "https://www.hankyung.com/article/202612086304H"
+    }
+   ]
+  },
+  {
+   "kw": "결혼",
+   "nsrc": 5,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "러블리즈 진, 비연예인과 결혼 발표…\"평생 함께하고픈 사람\"",
+     "link": "https://www.yna.co.kr/view/AKR20261204174200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "정이랑, ♥남편과 23세에 만나 32세에 결혼…“한 번도 안 헤어져” (전현무계획4)",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135174239/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
+     "link": "https://www.hankyung.com/article/2026120510567"
+    },
+    {
+     "src": "한국경제",
+     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
+     "link": "https://www.hankyung.com/article/202611307975H"
     }
    ]
   },
@@ -522,104 +626,36 @@
    ]
   },
   {
-   "kw": "아닌",
+   "kw": "개월",
    "nsrc": 5,
    "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "40주년 이승철 \"끝 아닌 시작…제 노래가 작은 쉼터·위로 되길\"",
-     "link": "https://www.yna.co.kr/view/AKR20261204174700005"
-    },
-    {
-     "src": "한국경제",
-     "title": "조덕배 \"정서주 '꿈에', 커피에 설탕 아닌 소금 탄 느낌\"",
-     "link": "https://www.hankyung.com/article/202612024653H"
-    },
-    {
-     "src": "세계일보",
-     "title": "“번따 아닌 향따”…태연, 치과 의사도 궁금해 한 향수의 정체",
-     "link": "https://www.segye.com/newsView/20261209505341"
-    },
-    {
-     "src": "뉴시스",
-     "title": "장신영 첫째 아들, 강경준 아닌 친부 성 따랐다…중앙대·동국대 동시 합격",
-     "link": "https://www.newsis.com/view/NISX20261209_0003902738"
-    }
-   ]
-  },
-  {
-   "kw": "만원",
-   "nsrc": 5,
-   "srcs": [
+    "SBS",
     "뉴시스",
     "동아일보",
     "세계일보",
-    "조선일보",
-    "헤럴드경제"
+    "조선일보"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "장영란도 입이 쩍…‘연매출 300억’ 30세 CEO, 월급 고작 200만원",
-     "link": "https://sports.donga.com/ent/article/all/20261209/135173377/1"
+     "title": "‘국민 약골’ 이윤석, 건강 문제로 3개월 칩거…“내가 좀 아팠다”",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135174660/1"
     },
     {
      "src": "세계일보",
-     "title": "정형돈, 아내 한유라 미국서 병원 갔다가 '진료비 폭탄'…“10분 진료에 60만원”",
-     "link": "https://www.segye.com/newsView/20261210502664"
+     "title": "이용규 징역 1년 6개월 구형 당일…아내 유하나, 맥주 건배 영상 올렸다가 삭제",
+     "link": "https://www.segye.com/newsView/20261210502867"
     },
     {
-     "src": "헤럴드경제",
-     "title": "김장훈 돈도 안 받고 공연하면서…되레 관객에 ‘10만원’ 줬다. 무슨 일?",
-     "link": "https://biz.heraldcorp.com/article/10962846"
+     "src": "SBS",
+     "title": "'황정민 스토킹 혐의' A씨, 결국 구속…추가 고소 3개월 만",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884527&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "헤럴드경제",
-     "title": "‘174만 유튜버’ 히밥이 5000만원 광고 영업했다?…소속사 측 “사칭이다. 절대 먼저 연락드리지 않아”",
-     "link": "https://biz.heraldcorp.com/article/10962514"
-    }
-   ]
-  },
-  {
-   "kw": "한국",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[우리품의 아프리카인](64) 15세에 홀로 한국 온 이집트 소녀 자나",
-     "link": "https://www.yna.co.kr/view/AKR20261204099600898"
-    },
-    {
-     "src": "한겨레",
-     "title": "전도연, 한국 첫 골든글로브 여우주연상 후보…‘가능한 사랑’ 4개 부문 후보로",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1290956.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"한국 팬덤 매우 중요\"…마블민국 심장 '둠스데이'에 또 뛸까 [종합]",
-     "link": "https://www.hankyung.com/article/202612073559H"
-    },
-    {
-     "src": "세계일보",
-     "title": "“한국서 외모 평가에 상처받을 것”…日 인기 아이돌 한국 데뷔에 우려",
-     "link": "https://www.segye.com/newsView/20261209512635"
+     "src": "뉴시스",
+     "title": "야옹이 작가, 둘째 낳고 9개월 만에 개미허리",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901276"
     }
    ]
   },
@@ -658,10 +694,10 @@
    ]
   },
   {
-   "kw": "엑소",
+   "kw": "인증",
    "nsrc": 5,
    "srcs": [
-    "뉴시스",
+    "동아일보",
     "연합뉴스",
     "조선일보",
     "한국경제",
@@ -671,57 +707,57 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "겨울 최고인기곡은 머라이어 캐리…청취자수 1위는 엑소 '첫 눈'",
-     "link": "https://www.yna.co.kr/view/AKR20261208094700005"
+     "title": "[게시판] JYP, 부패 방지 국제 인증 최신 규격으로 갱신",
+     "link": "https://www.yna.co.kr/view/AKR20261208048800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "하츠투하츠, 日 데뷔 싱글로 레코드협회 첫 ‘골드’ 인증",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135174364/1"
     },
     {
      "src": "한국경제",
-     "title": "비주얼·피지컬 합 미쳤다…엑소-카이세훈, 완성형 유닛의 정석 [신곡in가요]",
-     "link": "https://www.hankyung.com/article/202612012436H"
+     "title": "하츠투하츠, 일본 데뷔하자마자 일본레코드협회 '골드' 인증",
+     "link": "https://www.hankyung.com/article/202612101010H"
     },
     {
      "src": "헤럴드경제",
-     "title": "‘엑소’ 카이, 30대에 길거리 캐스팅…“대학생이냐고 물어보며 명함 줬다”",
-     "link": "https://biz.heraldcorp.com/article/10963152"
-    },
-    {
-     "src": "뉴시스",
-     "title": "엑소 몰라본 배우 소속사 대표…카이 \"30대에 길거리 캐스팅 당해\"",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901470"
+     "title": "‘음주운전’ 이용규 실형 구형된 날…아내 유하나는 맥주잔 인증",
+     "link": "https://biz.heraldcorp.com/article/10964675"
     }
    ]
   },
   {
-   "kw": "조진웅",
+   "kw": "아닌",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
+    "세계일보",
     "연합뉴스",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
+    "조선일보",
+    "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261208046700005"
-    },
-    {
-     "src": "한겨레",
-     "title": "“조진웅 처음 보자마자…” 두번째 시그널 엇갈린 반응",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291029.html"
+     "title": "40주년 이승철 \"끝 아닌 시작…제 노래가 작은 쉼터·위로 되길\"",
+     "link": "https://www.yna.co.kr/view/AKR20261204174700005"
     },
     {
      "src": "한국경제",
-     "title": "'은퇴' 조진웅, 10년만의 '시그널' 어땠나",
-     "link": "https://www.hankyung.com/article/202612086304H"
+     "title": "조덕배 \"정서주 '꿈에', 커피에 설탕 아닌 소금 탄 느낌\"",
+     "link": "https://www.hankyung.com/article/202612024653H"
     },
     {
-     "src": "헤럴드경제",
-     "title": "“조진웅 편집 없이 TV 나왔다”…‘시그널2’ 첫방 시청률은 4.8%",
-     "link": "https://biz.heraldcorp.com/article/10962076"
+     "src": "세계일보",
+     "title": "“번따 아닌 향따”…태연, 치과 의사도 궁금해 한 향수의 정체",
+     "link": "https://www.segye.com/newsView/20261209505341"
+    },
+    {
+     "src": "뉴시스",
+     "title": "장신영 첫째 아들, 강경준 아닌 친부 성 따랐다…중앙대·동국대 동시 합격",
+     "link": "https://www.newsis.com/view/NISX20261209_0003902738"
     }
    ]
   },
@@ -826,6 +862,39 @@
    ]
   },
   {
+   "kw": "후보",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 13,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
+     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[속보] '가능한 사랑' 전도연, 골든글로브 여우주연상 후보 지명",
+     "link": "https://www.yna.co.kr/view/AKR20261207165800075"
+    }
+   ]
+  },
+  {
    "kw": "여우주연",
    "nsrc": 4,
    "srcs": [
@@ -888,39 +957,6 @@
      "src": "한국경제",
      "title": "HK직캠|문지훈, '배우로 멋지게 레드카펫 등장'",
      "link": "https://www.hankyung.com/article/202611297553H"
-    }
-   ]
-  },
-  {
-   "kw": "매출",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 연간 투어 매출 7천761억원 세계 1위…빌보드 사상 최대",
-     "link": "https://www.yna.co.kr/view/AKR20261209060400005"
-    },
-    {
-     "src": "SBS",
-     "title": "BTS 월드투어 '아리랑', 누적 매출 7천700억 이상 기록",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885847&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "방탄소년단, 美 빌보드 연간 투어 매출 1위…누적 1조 원 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885108&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -991,39 +1027,6 @@
    ]
   },
   {
-   "kw": "솔로",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
-     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "34기 광수, 정숙 앞에서 눈물 왈칵…“나 너무 찌질하지?” (나는 솔로)",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135173808/1"
-    }
-   ]
-  },
-  {
    "kw": "해린",
    "nsrc": 4,
    "srcs": [
@@ -1057,6 +1060,39 @@
    ]
   },
   {
+   "kw": "솔로",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
+     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
+    },
+    {
+     "src": "동아일보",
+     "title": "34기 광수, 정숙 앞에서 눈물 왈칵…“나 너무 찌질하지?” (나는 솔로)",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135173808/1"
+    }
+   ]
+  },
+  {
    "kw": "추모",
    "nsrc": 4,
    "srcs": [
@@ -1086,39 +1122,6 @@
      "src": "뉴시스",
      "title": "아이들 슈화, 뉴욕 참변 셰프 추모…\"정의 실현 촉구\"",
      "link": "https://www.newsis.com/view/NISX20261210_0003903051"
-    }
-   ]
-  },
-  {
-   "kw": "눈물",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "34기 광수, 정숙 앞에서 눈물 왈칵…“나 너무 찌질하지?” (나는 솔로)",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135173808/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "서인영 겹경사에 눈물, 재혼 앞두고 100만 유튜버 됐다",
-     "link": "https://sports.donga.com/ent/article/all/20261209/135172722/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
-     "link": "https://www.hankyung.com/article/2026112860637"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김소현, 장윤정과 있는 남편 모습에 눈물…\"더 오래 살아야겠다\"",
-     "link": "https://www.newsis.com/view/NISX20261210_0003902903"
     }
    ]
   },
@@ -1189,79 +1192,79 @@
    ]
   },
   {
-   "kw": "없어",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "박현호, 5세 연상 ♥은가은에 ‘오빠미’ 어필…“누나라고 부른적 없어” (살림남)",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135173896/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "박현호, 5세 연상 ♥은가은에 “단 한 번도 누나라고 부른 적 없어”",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135173825/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "조윤희 “야망도 욕심도 없어... 남편 내조하며 사는 게 꿈이었다”",
-     "link": "https://biz.heraldcorp.com/article/10962062"
-    },
-    {
-     "src": "뉴시스",
-     "title": "결혼 발표 러블리즈 진, 갑자기 사과 \"비하 의도 없어\"",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901079"
-    }
-   ]
-  },
-  {
-   "kw": "이유",
+   "kw": "매력",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "정기고 \"유행 타지 않는 재즈의 매력…AI시대, 공연 가치 커질 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208143400005"
+    },
+    {
+     "src": "세계일보",
+     "title": "트와이스 쯔위, 허리 드러낸 파격 드레스부터 인어공주 자태까지…반전 매력",
+     "link": "https://www.segye.com/newsView/20261210503507"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 이수현 '시크한 매력'",
+     "link": "https://www.segye.com/newsView/20261209510981"
+    },
+    {
+     "src": "뉴시스",
+     "title": "거제 바다 낚시의 매력, ‘용왕의 아들’ 거재편 조회 54만 회",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901641"
+    }
+   ]
+  },
+  {
+   "kw": "깜짝",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
     "조선일보",
     "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
+     "src": "동아일보",
+     "title": "“집 안에 화장실이 2개라고?” 양상국, 츄 어린 시절 고백에 깜짝 (홈즈)",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135173988/1"
     },
     {
-     "src": "세계일보",
-     "title": "클라라, 사무엘 황과 이혼 이유 밝혀…“서로 가고자 하는 방향 달랐다”",
-     "link": "https://www.segye.com/newsView/20261209513722"
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
+     "link": "https://www.hankyung.com/article/2026120360937"
     },
     {
      "src": "뉴시스",
-     "title": "태연, '집순이' 자처한 이유…\"성격도 바뀌어\"",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901119"
-    },
-    {
-     "src": "조선일보",
-     "title": "\"스턴트맨 사고에 죄의식 느껴\" 장혁, 액션 연기 직접 하는 이유",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/09/ME4DMMZRME3TIMJRGQYDSZJZHE/"
+     "title": "에릭남, 집 비밀번호 아는 여사친 있다 '깜짝 공개'",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901694"
     }
    ]
   },
   {
-   "kw": "개월",
+   "kw": "아내",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
     "세계일보",
-    "조선일보"
+    "조선일보",
+    "헤럴드경제"
    ],
    "n": 6,
    "headlines": [
@@ -1271,52 +1274,19 @@
      "link": "https://www.segye.com/newsView/20261210502867"
     },
     {
-     "src": "SBS",
-     "title": "'황정민 스토킹 혐의' A씨, 결국 구속…추가 고소 3개월 만",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884527&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "야옹이 작가, 둘째 낳고 9개월 만에 개미허리",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901276"
-    },
-    {
-     "src": "조선일보",
-     "title": "강다니엘, 전역 8개월 남기고 기쁜 소식 전했다..생일 맞아 \"특별 선물\"",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/10/GU2WCYRQMNSGENJQGU4TKZBVGI/"
-    }
-   ]
-  },
-  {
-   "kw": "예능",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] tvN 예능 '꿈의 콜라보'…박정현·소향·차지연 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261209119600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "요리·메이크업 이어 외모·운명까지…벽 허무는 서바이벌 예능",
-     "link": "https://www.yna.co.kr/view/AKR20261205049300005"
+     "src": "세계일보",
+     "title": "정형돈, 아내 한유라 미국서 병원 갔다가 '진료비 폭탄'…“10분 진료에 60만원”",
+     "link": "https://www.segye.com/newsView/20261210502664"
     },
     {
      "src": "헤럴드경제",
-     "title": "고현정 예능 복귀작 ‘표절 논란’…“제목까지 똑같아” vs “그 제목 아니야”",
-     "link": "https://biz.heraldcorp.com/article/10963959"
+     "title": "‘음주운전’ 이용규 실형 구형된 날…아내 유하나는 맥주잔 인증",
+     "link": "https://biz.heraldcorp.com/article/10964675"
     },
     {
-     "src": "SBS",
-     "title": "JTBC, 고현정 예능 복귀작 표절 의혹 해명…\"가제 보도 오보, 공식명은 '최애로그'\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884876&plink=RSSLINK&cooper=RSSREADER"
+     "src": "뉴시스",
+     "title": "임창정 18세 연하 아내, 헐렁한 옷핏…깡마른 몸매",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903014"
     }
    ]
   },
@@ -1350,6 +1320,39 @@
      "src": "한국경제",
      "title": "쩌렁쩌렁 30곡 라이브…이승철, '라이브 황제'는 40년째 현재진행형 [리뷰]",
      "link": "https://www.hankyung.com/article/202612062207H"
+    }
+   ]
+  },
+  {
+   "kw": "광고",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "하정우, 첫 광고 연출작으로 대상…‘하나 유니버스’ 누적 조회수 1300만회 돌파",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135173906/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘174만 유튜버’ 히밥이 5000만원 광고 영업했다?…소속사 측 “사칭이다. 절대 먼저 연락드리지 않아”",
+     "link": "https://biz.heraldcorp.com/article/10962514"
+    },
+    {
+     "src": "뉴시스",
+     "title": "하정우, 광고 연출로 상 받았다…공공브랜드대상서 대상",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903155"
+    },
+    {
+     "src": "조선일보",
+     "title": "하정우 첫 광고 연출작 1300만뷰 터지더니..대한민국 공공브랜드대상 수상까지",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/10/HA2DSNZXMVTDIM3GGRTDGMTCHE/"
     }
    ]
   }
