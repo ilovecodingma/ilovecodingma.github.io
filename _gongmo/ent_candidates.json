@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 00:30",
+ "at": "2026-12-11 01:30",
  "nitems": 513,
  "cands": [
   {
@@ -351,7 +351,7 @@
    ]
   },
   {
-   "kw": "사랑",
+   "kw": "가능한",
    "nsrc": 4,
    "srcs": [
     "연합뉴스",
@@ -384,7 +384,7 @@
    ]
   },
   {
-   "kw": "가능한",
+   "kw": "사랑",
    "nsrc": 4,
    "srcs": [
     "연합뉴스",
@@ -1044,39 +1044,6 @@
    ]
   },
   {
-   "kw": "사과",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[공식] 신동, 테슬라 불법 개조 논란에 사과 “무지했다”",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135177980/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "‘에반게리온’ 성우 메구미, 中日 갈등에 “업계 타격” 주장했다 사과",
-     "link": "https://www.segye.com/newsView/20261209505667"
-    },
-    {
-     "src": "SBS",
-     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 꺼진 경고음, 울리는 웨딩마치…신동 사과·지예은 결혼",
-     "link": "https://www.newsis.com/view/NISX20261210_0003903705"
-    }
-   ]
-  },
-  {
    "kw": "신동",
    "nsrc": 4,
    "srcs": [
@@ -1096,6 +1063,39 @@
      "src": "세계일보",
      "title": "신동, 테슬라 불법 개조 홍보 논란에 고개 숙였다 “안전 문제 몰랐다”",
      "link": "https://www.segye.com/newsView/20261210519020"
+    },
+    {
+     "src": "SBS",
+     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스] 꺼진 경고음, 울리는 웨딩마치…신동 사과·지예은 결혼",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903705"
+    }
+   ]
+  },
+  {
+   "kw": "사과",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[공식] 신동, 테슬라 불법 개조 논란에 사과 “무지했다”",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135177980/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘에반게리온’ 성우 메구미, 中日 갈등에 “업계 타격” 주장했다 사과",
+     "link": "https://www.segye.com/newsView/20261209505667"
     },
     {
      "src": "SBS",
