@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 05:30",
+ "at": "2026-12-11 06:30",
  "nitems": 513,
  "cands": [
   {
@@ -76,6 +76,41 @@
    ]
   },
   {
+   "kw": "결혼",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
+     "link": "https://www.hankyung.com/article/2026120510567"
+    },
+    {
+     "src": "한국경제",
+     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
+     "link": "https://www.hankyung.com/article/202611307975H"
+    },
+    {
+     "src": "세계일보",
+     "title": "이경실, 딸 혼전동거에 찬성…“결혼 후 헤어지는 것보다는 낫다”",
+     "link": "https://www.segye.com/newsView/20261210505015"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "전현무, 아빠 된 곽튜브 근황에 ‘진저리’…“저렇게 될까 봐 결혼 못 해”",
+     "link": "https://biz.heraldcorp.com/article/10964432"
+    }
+   ]
+  },
+  {
    "kw": "시그널",
    "nsrc": 6,
    "srcs": [
@@ -145,36 +180,36 @@
    ]
   },
   {
-   "kw": "결혼",
+   "kw": "빌보드",
    "nsrc": 5,
    "srcs": [
     "SBS",
     "뉴시스",
     "세계일보",
-    "한국경제",
-    "헤럴드경제"
+    "연합뉴스",
+    "한국경제"
    ],
    "n": 10,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
+     "src": "연합뉴스",
+     "title": "BTS·제니·엔믹스, 미국 빌보드 '2026 최고의 노래 100선'",
+     "link": "https://www.yna.co.kr/view/AKR20261210130400005"
     },
     {
-     "src": "한국경제",
-     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
-     "link": "https://www.hankyung.com/article/202611307975H"
+     "src": "연합뉴스",
+     "title": "지니에서 들은 음악, 빌보드 차트에 반영된다",
+     "link": "https://www.yna.co.kr/view/AKR20261210092800005"
     },
     {
-     "src": "세계일보",
-     "title": "이경실, 딸 혼전동거에 찬성…“결혼 후 헤어지는 것보다는 낫다”",
-     "link": "https://www.segye.com/newsView/20261210505015"
+     "src": "연합뉴스",
+     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
     },
     {
-     "src": "헤럴드경제",
-     "title": "전현무, 아빠 된 곽튜브 근황에 ‘진저리’…“저렇게 될까 봐 결혼 못 해”",
-     "link": "https://biz.heraldcorp.com/article/10964432"
+     "src": "연합뉴스",
+     "title": "머라이어 캐리 캐럴 '올 아이 원트 포…', 빌보드 싱글 차트 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261209062800005"
     }
    ]
   },
@@ -315,39 +350,6 @@
    ]
   },
   {
-   "kw": "빌보드",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS·제니·엔믹스, 미국 빌보드 '2026 최고의 노래 100선'",
-     "link": "https://www.yna.co.kr/view/AKR20261210130400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "지니에서 들은 음악, 빌보드 차트에 반영된다",
-     "link": "https://www.yna.co.kr/view/AKR20261210092800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "머라이어 캐리 캐럴 '올 아이 원트 포…', 빌보드 싱글 차트 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261209062800005"
-    }
-   ]
-  },
-  {
    "kw": "매출",
    "nsrc": 4,
    "srcs": [
@@ -377,39 +379,6 @@
      "src": "SBS",
      "title": "BTS 월드투어 '아리랑', 누적 매출 7천700억 이상 기록",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885847&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "주년",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "세계일보",
-    "연합뉴스"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "노브레인, 30주년 앨범 '파트.0'…창단 멤버 차승우 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261209079500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "투모로우바이투게더, 유엔본부 연설…\"유니세프 80주년 기념\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208025200371"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "소녀시대 티파니 영, 솔로 데뷔 10주년 서울 콘서트 취소",
-     "link": "https://www.yna.co.kr/view/AKR20261206041500005"
     }
    ]
   },
@@ -546,39 +515,6 @@
    ]
   },
   {
-   "kw": "아내",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "정형돈 “♥아내 대상포진, 의사 10분 만났는데 60만원”",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135179380/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "아내 “플라잉 니킥으로 가격”vs남편 “밀친 것뿐” (이혼숙려캠프)",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135177393/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "이용규 징역 1년 6개월 구형 당일…아내 유하나, 맥주 건배 영상 올렸다가 삭제",
-     "link": "https://www.segye.com/newsView/20261210502867"
-    },
-    {
-     "src": "세계일보",
-     "title": "정형돈, 아내 한유라 미국서 병원 갔다가 '진료비 폭탄'…“10분 진료에 60만원”",
-     "link": "https://www.segye.com/newsView/20261210502664"
-    }
-   ]
-  },
-  {
    "kw": "한국",
    "nsrc": 4,
    "srcs": [
@@ -645,6 +581,72 @@
    ]
   },
   {
+   "kw": "기록",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘크리스마스 여왕’ 머라이어 캐리, 올해도 연말 장악…빌보드 기록 경신",
+     "link": "https://www.segye.com/newsView/20261210511305"
+    },
+    {
+     "src": "세계일보",
+     "title": "1000회 맞은 EBS ‘명의’…19년간 980여명 의사 만나 담은 생명의 기록",
+     "link": "https://www.segye.com/newsView/20261210511300"
+    },
+    {
+     "src": "SBS",
+     "title": "BTS 월드투어 '아리랑', 누적 매출 7천700억 이상 기록",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885847&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "아내",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "정형돈 “♥아내 대상포진, 의사 10분 만났는데 60만원”",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135179380/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "이용규 징역 1년 6개월 구형 당일…아내 유하나, 맥주 건배 영상 올렸다가 삭제",
+     "link": "https://www.segye.com/newsView/20261210502867"
+    },
+    {
+     "src": "세계일보",
+     "title": "정형돈, 아내 한유라 미국서 병원 갔다가 '진료비 폭탄'…“10분 진료에 60만원”",
+     "link": "https://www.segye.com/newsView/20261210502664"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘음주운전’ 이용규 실형 구형된 날…아내 유하나는 맥주잔 인증",
+     "link": "https://biz.heraldcorp.com/article/10964675"
+    }
+   ]
+  },
+  {
    "kw": "불법",
    "nsrc": 4,
    "srcs": [
@@ -674,39 +676,6 @@
      "src": "SBS",
      "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "사과",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[공식] 신동, 테슬라 불법 개조 논란에 사과 “무지했다”",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135177980/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "‘에반게리온’ 성우 메구미, 中日 갈등에 “업계 타격” 주장했다 사과",
-     "link": "https://www.segye.com/newsView/20261209505667"
-    },
-    {
-     "src": "SBS",
-     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 꺼진 경고음, 울리는 웨딩마치…신동 사과·지예은 결혼",
-     "link": "https://www.newsis.com/view/NISX20261210_0003903705"
     }
    ]
   },
@@ -777,39 +746,6 @@
    ]
   },
   {
-   "kw": "위해",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "하룻밤 위해 자갈밭 맨발 질주…코쿤도 과몰입 (연애남매2)",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135178576/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
-     "link": "https://biz.heraldcorp.com/article/10965493"
-    },
-    {
-     "src": "SBS",
-     "title": "박진영, 독립유공자 후손 위해 5,100만 원 기부…'유퀴즈' 상금에 사비 보탰다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886246&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "독립유공",
    "nsrc": 4,
    "srcs": [
@@ -843,35 +779,68 @@
    ]
   },
   {
-   "kw": "기록",
+   "kw": "위해",
    "nsrc": 4,
    "srcs": [
     "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스"
+    "동아일보",
+    "연합뉴스",
+    "헤럴드경제"
    ],
    "n": 4,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
     },
     {
-     "src": "세계일보",
-     "title": "1000회 맞은 EBS ‘명의’…19년간 980여명 의사 만나 담은 생명의 기록",
-     "link": "https://www.segye.com/newsView/20261210511300"
+     "src": "동아일보",
+     "title": "하룻밤 위해 자갈밭 맨발 질주…코쿤도 과몰입 (연애남매2)",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135178576/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
+     "link": "https://biz.heraldcorp.com/article/10965493"
     },
     {
      "src": "SBS",
-     "title": "BTS 월드투어 '아리랑', 누적 매출 7천700억 이상 기록",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885847&plink=RSSLINK&cooper=RSSREADER"
+     "title": "박진영, 독립유공자 후손 위해 5,100만 원 기부…'유퀴즈' 상금에 사비 보탰다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886246&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "연말",
+   "nsrc": 4,
+   "srcs": [
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 이승윤, 내일 연말 단독 콘서트 '0'",
+     "link": "https://www.yna.co.kr/view/AKR20261210049100005"
     },
     {
-     "src": "뉴시스",
-     "title": "EBS, 다큐 '명의' 1000회…'특집 1000회의 기록' 방송",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904160"
+     "src": "한국경제",
+     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
+     "link": "https://www.hankyung.com/article/202612023787H"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘크리스마스 여왕’ 머라이어 캐리, 올해도 연말 장악…빌보드 기록 경신",
+     "link": "https://www.segye.com/newsView/20261210511305"
+    },
+    {
+     "src": "조선일보",
+     "title": "'싱글맘' 이지현, 미용실 옮기자마자 연말 예약 완판…\"그 자리에서 바로 엎드려 기도했다\"",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/HE4GIYRQMZRDANRSMIYTIOBSHE/"
     }
    ]
   },
@@ -1008,7 +977,7 @@
    ]
   },
   {
-   "kw": "테슬라",
+   "kw": "개조",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1041,7 +1010,7 @@
    ]
   },
   {
-   "kw": "개조",
+   "kw": "테슬라",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1326,6 +1295,38 @@
      "src": "조선일보",
      "title": "[포토] 나홍진 감독, 반갑게 인사",
      "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/10/GVQTKMJYHEYDEMBRGEYGGMRVMU/"
+    }
+   ]
+  },
+  {
+   "kw": "로맨스",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
+     "link": "https://www.yna.co.kr/view/AKR20261210071600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "절친과 낯선 남자와의 삼각 로맨스…'내 인생을 망친 제인 오스틴'",
+     "link": "https://www.yna.co.kr/view/AKR20261208166100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "박은빈·김재원의 궁중 로맨스…'궁에는 개꽃이 산다' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261207032100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 유연석, 차주영과 50년 뛰어넘는 로맨스…‘나의 트로이카’ 출연",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135180795/1"
     }
    ]
   }
