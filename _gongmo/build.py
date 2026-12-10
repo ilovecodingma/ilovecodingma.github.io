@@ -4048,6 +4048,8 @@ def kin_guides():
                 h = f'<h2><span class="gs-n">{n_}</span>{E(_sh)}</h2>'
             else:
                 h = ''
+            if sc.get('a'):   # 2026-12-10 구글 추천 스니펫: 질문형 소제목 바로 아래 40~80자 한 문장 답
+                h += f'<p class="gs-a"><b>{E(sc["a"])}</b></p>'
             if sc.get('table'):
                 sc['table'] = _tbl_norm(sc['table']); head, rows = sc['table'][0], sc['table'][1:]
                 h += '<div class="tblw"><table class="xb"><thead><tr>' + ''.join(f'<th>{E(c)}</th>' for c in head) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join((f'<td class="hl"><b>{E(c[1:])}</b></td>' if isinstance(c, str) and c.startswith('*') else f'<td>{_hl(E(c))}</td>') for c in r) + '</tr>' for r in rows) + '</tbody></table></div>'

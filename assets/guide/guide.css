@@ -110,3 +110,4 @@ td.hl{background:#fef9c3}td.hl b{font-weight:800}
 .g-more a:hover{text-decoration:underline}
 .g-more .g-more-all{border-top:1px solid var(--bd,#e2e8f0);font-size:14.5px;font-weight:600;color:var(--mu,#475569)}
 @media print{.g-more{display:none}}
+.gs-a{margin:.4em 0 .8em;padding:.6em .8em;background:#f4f8ff;border-left:4px solid #3b6fd8;border-radius:4px;line-height:1.6}
