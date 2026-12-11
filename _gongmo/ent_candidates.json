@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 18:30",
+ "at": "2026-12-11 19:30",
  "nitems": 519,
  "cands": [
   {
@@ -38,76 +38,6 @@
    ]
   },
   {
-   "kw": "매출",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 연간 투어 매출 7천761억원 세계 1위…빌보드 사상 최대",
-     "link": "https://www.yna.co.kr/view/AKR20261209060400005"
-    },
-    {
-     "src": "한국경제",
-     "title": "갤럭시코퍼, '매출 80%' 지드래곤 이적설에 \"계약 유지 중\"",
-     "link": "https://www.hankyung.com/article/202612113563H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“GD 매출 비중 75~80%” …갤럭시코퍼, 지드래곤 이적설에 선긋기 “사실무근”",
-     "link": "https://biz.heraldcorp.com/article/10966451"
-    }
-   ]
-  },
-  {
-   "kw": "박진영",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "아우디 브랜드 홍보대사에 '100일의 거짓말' 배우 박진영",
-     "link": "https://www.yna.co.kr/view/AKR20261210049800003"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "JYP 박진영 프로듀서, 단국대병원에 아동 치료비 2억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261208039100063"
-    },
-    {
-     "src": "한겨레",
-     "title": "‘100일의 거짓말’ 배우 박진영, 독립운동가 후손들에 기부금",
-     "link": "https://www.hani.co.kr/arti/culture/entertainment/1291477.html"
-    }
-   ]
-  },
-  {
    "kw": "결혼",
    "nsrc": 5,
    "srcs": [
@@ -117,8 +47,13 @@
     "세계일보",
     "한국경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
+    {
+     "src": "동아일보",
+     "title": "라붐 출신 유정 웨딩화보, ♥동갑내기 금융맨과 12일 결혼",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135186407/1"
+    },
     {
      "src": "동아일보",
      "title": "황보라, 하정우♥차정원 결혼 미리 알고 있었다…정이랑도? (전현무계획4)",
@@ -133,11 +68,6 @@
      "src": "한국경제",
      "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
      "link": "https://www.hankyung.com/article/202611307975H"
-    },
-    {
-     "src": "세계일보",
-     "title": "이경실, 딸 혼전동거에 찬성…“결혼 후 헤어지는 것보다는 낫다”",
-     "link": "https://www.segye.com/newsView/20261210505015"
     }
    ]
   },
@@ -176,6 +106,108 @@
    ]
   },
   {
+   "kw": "매출",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 연간 투어 매출 7천761억원 세계 1위…빌보드 사상 최대",
+     "link": "https://www.yna.co.kr/view/AKR20261209060400005"
+    },
+    {
+     "src": "한국경제",
+     "title": "갤럭시코퍼, '매출 80%' 지드래곤 이적설에 \"계약 유지 중\"",
+     "link": "https://www.hankyung.com/article/202612113563H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“GD 매출 비중 75~80%” …갤럭시코퍼, 지드래곤 이적설에 선긋기 “사실무근”",
+     "link": "https://biz.heraldcorp.com/article/10966451"
+    }
+   ]
+  },
+  {
+   "kw": "위해",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘일본行’ 논란 덮은 김유정의 선행, 독립운동가 후손 위해 1억 쾌척",
+     "link": "https://biz.heraldcorp.com/article/10966896"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
+     "link": "https://biz.heraldcorp.com/article/10965493"
+    },
+    {
+     "src": "SBS",
+     "title": "박진영, 5천100만 원 기부…독립 유공자 후손들 위해",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887869&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "박진영",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "한겨레",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "아우디 브랜드 홍보대사에 '100일의 거짓말' 배우 박진영",
+     "link": "https://www.yna.co.kr/view/AKR20261210049800003"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "JYP 박진영 프로듀서, 단국대병원에 아동 치료비 2억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261208039100063"
+    },
+    {
+     "src": "한겨레",
+     "title": "‘100일의 거짓말’ 배우 박진영, 독립운동가 후손들에 기부금",
+     "link": "https://www.hani.co.kr/arti/culture/entertainment/1291477.html"
+    }
+   ]
+  },
+  {
    "kw": "최초",
    "nsrc": 5,
    "srcs": [
@@ -210,11 +242,11 @@
    ]
   },
   {
-   "kw": "위해",
+   "kw": "출신",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
+    "동아일보",
     "연합뉴스",
     "조선일보",
     "헤럴드경제"
@@ -223,57 +255,23 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘일본行’ 논란 덮은 김유정의 선행, 독립운동가 후손 위해 1억 쾌척",
-     "link": "https://biz.heraldcorp.com/article/10966896"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
-     "link": "https://biz.heraldcorp.com/article/10965493"
-    },
-    {
-     "src": "SBS",
-     "title": "박진영, 5천100만 원 기부…독립 유공자 후손들 위해",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887869&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "투어",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 연간 투어 매출 7천761억원 세계 1위…빌보드 사상 최대",
-     "link": "https://www.yna.co.kr/view/AKR20261209060400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "제2의 빅뱅·블핑 찾는다…YG, 2년 만에 전국 투어 오디션",
-     "link": "https://www.yna.co.kr/view/AKR20261208052400005"
+     "title": "수색대 출신 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261211108100005"
     },
     {
      "src": "동아일보",
-     "title": "“무대 오르는 이유” 몬스타엑스, 몬베베 사랑으로 꽉 채운 1년…월드 투어 성료",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135185129/1"
+     "title": "라붐 출신 유정 웨딩화보, ♥동갑내기 금융맨과 12일 결혼",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135186407/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘수색대 출신’ 김수현, 지뢰 폭발 부상 장병에 3억 기부 [DA피플]",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135185941/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“술집 출신 의심” 차희연, ‘나솔’ 女출연자에 막말…비난 폭발 “그게 할 말이냐”",
+     "link": "https://biz.heraldcorp.com/article/10966988"
     }
    ]
   },
@@ -308,74 +306,6 @@
      "src": "헤럴드경제",
      "title": "조세호 ‘조폭 연루설’ 악플에 심경고백…“왜 이렇게 날 싫어할까”",
      "link": "https://biz.heraldcorp.com/article/10966749"
-    }
-   ]
-  },
-  {
-   "kw": "만원",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
-    },
-    {
-     "src": "세계일보",
-     "title": "히밥, 5000만원 광고 논란에 입 열었다…“사칭 피해, 터무니없는 단가”",
-     "link": "https://www.segye.com/newsView/20261211509309"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
-     "link": "https://biz.heraldcorp.com/article/10965493"
-    }
-   ]
-  },
-  {
-   "kw": "기록",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
-    },
-    {
-     "src": "세계일보",
-     "title": "‘크리스마스 여왕’ 머라이어 캐리, 올해도 연말 장악…빌보드 기록 경신",
-     "link": "https://www.segye.com/newsView/20261210511305"
-    },
-    {
-     "src": "세계일보",
-     "title": "1000회 맞은 EBS ‘명의’…19년간 980여명 의사 만나 담은 생명의 기록",
-     "link": "https://www.segye.com/newsView/20261210511300"
-    },
-    {
-     "src": "SBS",
-     "title": "BTS 월드투어 '아리랑', 누적 매출 7천700억 이상 기록",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885847&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -448,36 +378,36 @@
    ]
   },
   {
-   "kw": "출신",
+   "kw": "만원",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
-    "동아일보",
+    "세계일보",
     "연합뉴스",
-    "조선일보",
+    "한국경제",
     "헤럴드경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "수색대 출신 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261211108100005"
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
     },
     {
-     "src": "동아일보",
-     "title": "‘수색대 출신’ 김수현, 지뢰 폭발 부상 장병에 3억 기부 [DA피플]",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135185941/1"
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "세계일보",
+     "title": "히밥, 5000만원 광고 논란에 입 열었다…“사칭 피해, 터무니없는 단가”",
+     "link": "https://www.segye.com/newsView/20261211509309"
     },
     {
      "src": "헤럴드경제",
-     "title": "“술집 출신 의심” 차희연, ‘나솔’ 女출연자에 막말…비난 폭발 “그게 할 말이냐”",
-     "link": "https://biz.heraldcorp.com/article/10966988"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'수색대 출신' 김수현, 北 지뢰 부상 장병 치료 위해 3억 기부",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905495"
+     "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
+     "link": "https://biz.heraldcorp.com/article/10965493"
     }
    ]
   },
@@ -614,39 +544,6 @@
    ]
   },
   {
-   "kw": "공연",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "정기고 \"유행 타지 않는 재즈의 매력…AI시대, 공연 가치 커질 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208143400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "오스트리아 일렉트로닉 듀오 HVOB, 내달 내한 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261207152100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "전 세계 케이팝 공연 수요 210% 폭증에 ‘절반 이상’이 방탄소년단",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135176066/1"
-    },
-    {
-     "src": "SBS",
-     "title": "이승기, 서울대어린이병원서 깜짝 공연…\"연말에 좋은 추억 주고자\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887870&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "김수현",
    "nsrc": 4,
    "srcs": [
@@ -676,6 +573,39 @@
      "src": "뉴시스",
      "title": "'수색대 출신' 김수현, 北 지뢰 부상 장병 치료 위해 3억 기부",
      "link": "https://www.newsis.com/view/NISX20261211_0003905495"
+    }
+   ]
+  },
+  {
+   "kw": "깜짝",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 세븐틴 민규, 솔로 신곡 '헬렐레' 깜짝 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261210143600005"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
+     "link": "https://www.hankyung.com/article/2026120360937"
+    },
+    {
+     "src": "SBS",
+     "title": "이승기, 서울대어린이병원서 깜짝 공연…\"연말에 좋은 추억 주고자\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887870&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -713,6 +643,39 @@
    ]
   },
   {
+   "kw": "투어",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 연간 투어 매출 7천761억원 세계 1위…빌보드 사상 최대",
+     "link": "https://www.yna.co.kr/view/AKR20261209060400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "제2의 빅뱅·블핑 찾는다…YG, 2년 만에 전국 투어 오디션",
+     "link": "https://www.yna.co.kr/view/AKR20261208052400005"
+    },
+    {
+     "src": "동아일보",
+     "title": "“무대 오르는 이유” 몬스타엑스, 몬베베 사랑으로 꽉 채운 1년…월드 투어 성료",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135185129/1"
+    }
+   ]
+  },
+  {
    "kw": "참여",
    "nsrc": 4,
    "srcs": [
@@ -746,6 +709,39 @@
    ]
   },
   {
+   "kw": "공연",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "정기고 \"유행 타지 않는 재즈의 매력…AI시대, 공연 가치 커질 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208143400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "오스트리아 일렉트로닉 듀오 HVOB, 내달 내한 공연",
+     "link": "https://www.yna.co.kr/view/AKR20261207152100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "전 세계 케이팝 공연 수요 210% 폭증에 ‘절반 이상’이 방탄소년단",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135176066/1"
+    },
+    {
+     "src": "SBS",
+     "title": "이승기, 서울대어린이병원서 깜짝 공연…\"연말에 좋은 추억 주고자\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887870&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "지드래곤",
    "nsrc": 4,
    "srcs": [
@@ -775,6 +771,72 @@
      "src": "뉴시스",
      "title": "대성이 여장한 줄…지드래곤도 반응한 대만 여배우",
      "link": "https://www.newsis.com/view/NISX20261211_0003905000"
+    }
+   ]
+  },
+  {
+   "kw": "혜리",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "혜리, 시상식 자세 논란에 직접 사과…“다 변명이고 내 잘못”",
+     "link": "https://www.segye.com/newsView/20261211508027"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘안방인 듯 척’ 시상식 자세 논란 혜리 “어깨랑 목이 안 좋은 상태였다”",
+     "link": "https://biz.heraldcorp.com/article/10966519"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "너무 편한 자세였나…혜리, 시상식서 뜻밖의 태도 논란",
+     "link": "https://biz.heraldcorp.com/article/10966251"
+    },
+    {
+     "src": "뉴시스",
+     "title": "혜리 \"첫 녹화 앞두고 설렘·긴장 교차\"…'스타일 워즈' 종영",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905338"
+    }
+   ]
+  },
+  {
+   "kw": "김유정",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김유정, 독립운동 교육·후손 지원에 1억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261211117500005"
+    },
+    {
+     "src": "SBS",
+     "title": "김유정, 독립운동 관련 사업에 1억 원 기부…'100일의 거짓말' 종영 후 조용한 선행",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889179&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스] 소속사도 몰랐다…김수현 3억·김유정 1억 '조용한 기부'",
+     "link": "https://www.newsis.com/view/NISX20261211_0003904869"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'100일의 거짓말' 속 진심…김유정, 독립운동 후손 등에 1억 기부",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905825"
     }
    ]
   },
@@ -845,6 +907,39 @@
    ]
   },
   {
+   "kw": "기안",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 유스피어, 기안84 기획 신곡 '사랑타령' 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261211100200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘바타♥’ 지예은 팩폭, 기안84→김신영 다 긁혔다 (나혼산)",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135186477/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "기안84, 10살 동생 지예은 청첩장에 만감 교차 (나혼산)",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135184533/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "보육원 기부에 썼던 기안84 그림이 1억5000만원에…당근 매물 뜨자 들썩인 이유",
+     "link": "https://www.segye.com/newsView/20261203518392"
+    }
+   ]
+  },
+  {
    "kw": "별세",
    "nsrc": 4,
    "srcs": [
@@ -874,39 +969,6 @@
      "src": "한국경제",
      "title": "한국전 참전한 '배트맨 집사', 마이클 케인 별세…향년 93세",
      "link": "https://www.hankyung.com/article/2026120255341"
-    }
-   ]
-  },
-  {
-   "kw": "깜짝",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 세븐틴 민규, 솔로 신곡 '헬렐레' 깜짝 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261210143600005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
-     "link": "https://www.hankyung.com/article/2026120360937"
-    },
-    {
-     "src": "SBS",
-     "title": "이승기, 서울대어린이병원서 깜짝 공연…\"연말에 좋은 추억 주고자\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887870&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -1006,6 +1068,72 @@
      "src": "뉴시스",
      "title": "홍이삭, 연말 소극장 콘서트 '결' 오늘 개막…9회 전석 매진",
      "link": "https://www.newsis.com/view/NISX20261211_0003906034"
+    }
+   ]
+  },
+  {
+   "kw": "기록",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘크리스마스 여왕’ 머라이어 캐리, 올해도 연말 장악…빌보드 기록 경신",
+     "link": "https://www.segye.com/newsView/20261210511305"
+    },
+    {
+     "src": "세계일보",
+     "title": "1000회 맞은 EBS ‘명의’…19년간 980여명 의사 만나 담은 생명의 기록",
+     "link": "https://www.segye.com/newsView/20261210511300"
+    },
+    {
+     "src": "SBS",
+     "title": "BTS 월드투어 '아리랑', 누적 매출 7천700억 이상 기록",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885847&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "아이유",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "아이유 인스타그램 게시물 모두 사라졌다…‘신원 미상’ 문구까지",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135186455/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
+     "link": "https://www.hankyung.com/article/202612113787H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘3336만 팔로워’ 아이유 인스타 전격 삭제…컴백 신호탄?",
+     "link": "https://biz.heraldcorp.com/article/10966224"
+    },
+    {
+     "src": "뉴시스",
+     "title": "아이유, 인스타 게시물 전부 삭제…내년 정규 6집 컴백 예고?",
+     "link": "https://www.newsis.com/view/NISX20261211_0003904710"
     }
    ]
   },
@@ -1142,105 +1270,6 @@
    ]
   },
   {
-   "kw": "기안",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 유스피어, 기안84 기획 신곡 '사랑타령' 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261211100200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "기안84, 10살 동생 지예은 청첩장에 만감 교차 (나혼산)",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135184533/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "보육원 기부에 썼던 기안84 그림이 1억5000만원에…당근 매물 뜨자 들썩인 이유",
-     "link": "https://www.segye.com/newsView/20261203518392"
-    },
-    {
-     "src": "뉴시스",
-     "title": "기안84 반려묘 보며 근심 가득…\"평범하게 살다 가게 해주고 싶어\"",
-     "link": "https://www.newsis.com/view/NISX20261210_0003903639"
-    }
-   ]
-  },
-  {
-   "kw": "위로",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "옥자연 \"'라이어' 소재 민감하지만 중요한 주제…피해자에 위로 되길\"",
-     "link": "https://www.yna.co.kr/view/AKR20261210117400005"
-    },
-    {
-     "src": "동아일보",
-     "title": "설인아 또 일냈다…297명 중 42위로 결승 진출 (무쇠소녀단3)",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135183592/1"
-    },
-    {
-     "src": "SBS",
-     "title": "\"숯불 불판 위로 넘어져 실명?\" 눈썹 멀쩡한데 눈동자만 화상…'그알', 대구 보험 사망 미스터리 추적",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888294&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "조선일보",
-     "title": "이이담, 강훈의 든든한 버팀목 됐다…시청자들까지 다독인 다정한 위로(‘뜨거운안녕’)",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/GQYTINDEGA4WINRSMNSTGZRXHA/"
-    }
-   ]
-  },
-  {
-   "kw": "독립유공",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
-     "link": "https://biz.heraldcorp.com/article/10965493"
-    },
-    {
-     "src": "SBS",
-     "title": "박진영, 독립유공자 후손 위해 5,100만 원 기부…'유퀴즈' 상금에 사비 보탰다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886246&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "박진영, 독립유공자 후손에 5100만원 기부…'유퀴즈' 상금 보태",
-     "link": "https://www.newsis.com/view/NISX20261210_0003903518"
-    }
-   ]
-  },
-  {
    "kw": "거짓말",
    "nsrc": 4,
    "srcs": [
@@ -1303,39 +1332,6 @@
      "src": "뉴시스",
      "title": "'100일의 거짓말' 속 진심…김유정, 독립운동 후손 등에 1억 기부",
      "link": "https://www.newsis.com/view/NISX20261211_0003905825"
-    }
-   ]
-  },
-  {
-   "kw": "친구",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "친구 잃은 고등학생과 딸 잃은 엄마의 서툰 연대…'마우스'",
-     "link": "https://www.yna.co.kr/view/AKR20261209121600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "박정수, 네덜란드 식비에 충격…“이제 컵라면만 먹어!” (그냥사람친구)",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135183704/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "구준엽, 故서희원 떠나보내고 30년 친구 앞에서 눈물",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905413"
-    },
-    {
-     "src": "조선일보",
-     "title": "구준엽, 故서희원 떠나보내고 30년 친구 앞에서 눈물",
-     "link": "https://www.chosun.com/entertainments/2026/12/11/2DMLCPFQB5GNND4YX4ZCNIWLO4/"
     }
    ]
   }
