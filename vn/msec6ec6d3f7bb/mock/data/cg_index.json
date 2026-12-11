@@ -1,7 +1,7 @@
 {
 "sakura": {
 "portrait": "cg/sakura/_portrait.webp",
-"hog": null,
+"hog": "cg/sakura/_hog.webp",
 "genres": {
 "disposal": [
 "DS1_dead"
@@ -126,15 +126,6 @@
 "G1x_slime",
 "G1x_tentacle"
 ],
-"skewer": [
-"S_grill0",
-"S_grill1",
-"S_grill2",
-"S_oven0",
-"S_oven1",
-"S_oven2",
-"S_spitA0"
-],
 "latrine": [
 "CS11_v4h",
 "CS1_floor",
@@ -236,6 +227,40 @@
 "SEQ_ZS_r2_bench",
 "SEQ_ZS_r3_pillory",
 "SEQ_ZS_12cord"
+],
+"prep": [
+"KP1",
+"BC1_drag_1",
+"BC1_drag_2",
+"BC1_drag_3",
+"KP4_enema",
+"KP4_enema_b",
+"KP4_enema_c",
+"KP4_enema_d",
+"KP5_release",
+"KP5_release_b",
+"KP5_release_c",
+"KP5_release_d",
+"KP3_vomit",
+"KP3_vomit_b",
+"KP3_vomit_c",
+"KP3_vomit_d",
+"BC3x_hook_1",
+"BC3x_hook_1",
+"BC3x_hook_2",
+"BC3x_hook_3",
+"BC3x_hook_4",
+"BC4_drain2_1",
+"BC5_pale_1",
+"BC5_pale_2",
+"BC5_pale_3",
+"BC5_pale_4",
+"KP4x_burst_1",
+"KP4x_burst_2",
+"KP4x_burst_3",
+"KP2x_burst_1",
+"KP2x_burst_2",
+"KP2x_burst_3"
 ]
 }
 },
@@ -369,15 +394,6 @@
 "G1x_orc",
 "G1x_slime",
 "G1x_tentacle"
-],
-"skewer": [
-"S_grill0",
-"S_grill1",
-"S_grill2",
-"S_oven0",
-"S_oven1",
-"S_oven2",
-"S_spitA0"
 ],
 "latrine": [
 "CS11_v4h",
@@ -573,15 +589,6 @@
 "G1x_slime",
 "G1x_tentacle"
 ],
-"skewer": [
-"S_grill0",
-"S_grill1",
-"S_grill2",
-"S_oven0",
-"S_oven1",
-"S_oven2",
-"S_spitA0"
-],
 "latrine": [
 "CS11_v4h",
 "CS1_floor",
@@ -766,15 +773,6 @@
 "G1x_slime",
 "G1x_tentacle"
 ],
-"skewer": [
-"S_grill0",
-"S_grill1",
-"S_grill2",
-"S_oven0",
-"S_oven1",
-"S_oven2",
-"S_spitA0"
-],
 "latrine": [
 "CS11_v4h",
 "CS1_floor",
@@ -935,15 +933,6 @@
 "G1x_orc",
 "G1x_slime",
 "G1x_tentacle"
-],
-"skewer": [
-"S_grill0",
-"S_grill1",
-"S_grill2",
-"S_oven0",
-"S_oven1",
-"S_oven2",
-"S_spitA0"
 ],
 "latrine": [
 "CS11_v4h",
@@ -1409,15 +1398,6 @@
 "G1x_slime",
 "G1x_tentacle"
 ],
-"skewer": [
-"S_grill0",
-"S_grill1",
-"S_grill2",
-"S_oven0",
-"S_oven1",
-"S_oven2",
-"S_spitA0"
-],
 "latrine": [
 "CS11_v4h",
 "CS1_floor",
@@ -1591,15 +1571,6 @@
 "G1x_orc",
 "G1x_slime",
 "G1x_tentacle"
-],
-"skewer": [
-"S_grill0",
-"S_grill1",
-"S_grill2",
-"S_oven0",
-"S_oven1",
-"S_oven2",
-"S_spitA0"
 ],
 "latrine": [
 "CS11_v4h",
@@ -1980,15 +1951,6 @@
 "G1x_orc",
 "G1x_slime",
 "G1x_tentacle"
-],
-"skewer": [
-"S_grill0",
-"S_grill1",
-"S_grill2",
-"S_oven0",
-"S_oven1",
-"S_oven2",
-"S_spitA0"
 ],
 "latrine": [
 "CS11_v4h",
@@ -2674,15 +2636,6 @@
 "G1x_slime",
 "G1x_tentacle"
 ],
-"skewer": [
-"S_grill0",
-"S_grill1",
-"S_grill2",
-"S_oven0",
-"S_oven1",
-"S_oven2",
-"S_spitA0"
-],
 "latrine": [
 "CS10_dip",
 "CS11_v4h",
@@ -3046,15 +2999,6 @@
 "G1x_slime",
 "G1x_tentacle"
 ],
-"skewer": [
-"S_grill0",
-"S_grill1",
-"S_grill2",
-"S_oven0",
-"S_oven1",
-"S_oven2",
-"S_spitA0"
-],
 "latrine": [
 "CS11_v4h",
 "CS1_floor",
@@ -3224,6 +3168,12 @@
 "KD12",
 "KD5",
 "KD8"
+],
+"smelting": [
+"FX0p_potion",
+"FX0h2_beads",
+"FX0b_sealed",
+"FX2_before"
 ],
 "water_feed": [
 "WT1_water",
@@ -3551,7 +3501,11 @@
 "SEQ_HH_b06_anal",
 "SEQ_HH_b11_fella",
 "SEQ_HH_06x",
-"SEQ_HH_07_todeliv"
+"SEQ_HH_07_todeliv",
+"SEQ_HH_08_birth1",
+"SEQ_HH_09_birth2",
+"SEQ_HH_b3_blood",
+"SEQ_HH_b4_crown"
 ],
 "strangle": [
 "ST_d0a_wait_glass",
@@ -3600,9 +3554,6 @@
 "water_feed": [
 "WT1_water"
 ],
-"skewer": [
-"S_grill0"
-],
 "farm_pest": [
 "FP1_night"
 ],
@@ -3619,7 +3570,10 @@
 "SEQ_HH_b06_anal",
 "SEQ_HH_b11_fella",
 "SEQ_HH_06x",
-"SEQ_HH_07_todeliv"
+"SEQ_HH_07_todeliv",
+"SEQ_HH_08_birth1",
+"SEQ_HH_09_birth2",
+"SEQ_HH_b3_blood"
 ],
 "strangle": [
 "ST_d0a_wait_glass",
@@ -3686,7 +3640,11 @@
 "SEQ_HH_b06_anal",
 "SEQ_HH_b11_fella",
 "SEQ_HH_06x",
-"SEQ_HH_07_todeliv"
+"SEQ_HH_07_todeliv",
+"SEQ_HH_08_birth1",
+"SEQ_HH_09_birth2",
+"SEQ_HH_b3_blood",
+"SEQ_HH_b4_crown"
 ],
 "strangle": [
 "ST_d0a_wait_glass",
@@ -3746,7 +3704,10 @@
 "SEQ_HH_b06_anal",
 "SEQ_HH_b11_fella",
 "SEQ_HH_06x",
-"SEQ_HH_07_todeliv"
+"SEQ_HH_07_todeliv",
+"SEQ_HH_08_birth1",
+"SEQ_HH_09_birth2",
+"SEQ_HH_b3_blood"
 ],
 "strangle": [
 "ST_d0a_wait_glass",

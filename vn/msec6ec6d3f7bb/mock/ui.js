@@ -145,9 +145,9 @@ function renderFac() {
     const extra3 = f === 'slaughter' ? `<button class="fx" data-b="massacre"><b>오렌지 집단 도축</b><small>전원 한꺼번에 · 1명 10G · 시세 영향 없음 · 지금 ${no}명</small></button>` : '';
     const extra2 = f === 'assoc' ? `<button class="fx" data-b="bundle" ${C.open('bundle') ? '' : 'disabled'}><b>오렌지 묶어 팔기 (창녀 도매)</b><small>${C.open('bundle') ? `5명 단위 · 1명 10G · 지금 ${no}명` : C.CFG.unlock.bundle + '일째에 해금'}</small></button>` : '';
     const extra = f === 'barn' ? `<button class="fx" data-b="mash" ${C.open('mash') ? '' : 'disabled'}><b>오렌지를 사료 냄비로</b><small>무료 · 마물 먹이(마왕군↑)</small></button><button class="fx" data-b="grind" ${C.open('grind') ? '' : 'disabled'}><b>오렌지를 분쇄기로</b><small>무료 · 마물 먹이(마왕군↑)</small></button>` : '';
-    const P = C.CFG.prep, kp = f === 'kitchen' && (s.kprep || []).length ? `<div class="kp"><h4>손질 중 ${s.kprep.length}명</h4>${s.kprep.map((k, i) => { const done = k.step >= P.length, mul = C.CFG.prepMul.base + C.CFG.prepMul.per * k.step;
-      return `<div class="kp-r"><img src="${C.img(k.u)}"><div class="kp-i"><b>${k.u.name}</b><small>요리장 주문: ${C.genreName ? C.genreName(k.dish) : k.dish}${k.dead ? ' · <span style="color:#ff6a5a">절명</span>' : ''}</small><div class="kp-st">${P.map((p, j) => `<em class="${j < k.step ? 'on' : ''}">${p.ko}</em>`).join('')}</div></div>
-      <div class="kp-b">${done ? '' : `<button data-kp="${i}" data-kpa="step">${P[k.step].ko}</button>`}<button data-kp="${i}" data-kpa="cook" class="${done ? 'primary' : 'ghost'}">${done ? '조리' : '바로 조리'}<small>고기값 ×${mul.toFixed(1)}</small></button></div></div>`; }).join('')}</div>` : '';
+    const P = C.CFG.prep, dst = f === 'kitchen' ? 'cook' : f === 'slaughter' ? 'meat' : '', kl = (s.kprep || []).map((k, i) => [k, i]).filter(([k]) => (k.dest || 'cook') === dst), kp = kl.length ? `<div class="kp"><h4>손질 중 ${kl.length}명</h4>${kl.map(([k, i]) => { const done = k.step >= P.length, mul = C.CFG.prepMul.base + C.CFG.prepMul.per * k.step;
+      return `<div class="kp-r"><img src="${C.img(k.u)}"><div class="kp-i"><b>${k.u.name}</b><small>${k.dest === 'meat' ? '오크 도축 대기' : `요리장 주문: ${C.genreName(k.dish)}`}${k.dead ? ' · <span style="color:#ff6a5a">절명</span>' : ''}</small><div class="kp-st">${P.map((p, j) => `<em class="${j < k.step ? 'on' : ''}">${p.ko}</em>`).join('')}</div></div>
+      <div class="kp-b">${done ? '' : `<button data-kp="${i}" data-kpa="step">${P[k.step].ko}</button>`}<button data-kp="${i}" data-kpa="cook" class="${done ? 'primary' : 'ghost'}">${k.dest === 'meat' ? (done ? '목 긋기' : '바로 도축') : done ? '조리' : '바로 조리'}<small>고기값 ×${mul.toFixed(1)}</small></button></div></div>`; }).join('')}</div>` : '';
     const outs = (s.out || []).filter(o => C.EXITS.find(e => e.id === o.ex).fac === f);
     const rl = outs.length ? `<div class="kp"><h4>대여 중 ${outs.length}명</h4>${outs.map(o => `<div class="kp-r"><img src="${C.img(o.u)}"><div class="kp-i"><b>${o.u.name}</b><small>${C.EXITS.find(e => e.id === o.ex).label} · ${o.back - s.day}일 뒤 돌아옴 · 내구도 ${o.u.dur ?? 100}</small></div></div>`).join('')}</div>` : '';
     const mk = f === 'slaughter' ? `<div class="mk mini">${Object.entries(G).map(([k, g]) => `<div class="mk-row"><span>${g.ja}</span><b>${fmt(g.meat * s.market[k] * C.coopMul(f))}G</b><i class="pbar"><i style="width:${s.market[k] * 100}%"></i></i></div>`).join('')}</div>` : '';
@@ -304,7 +304,9 @@ const TUT = [
   { t: '감옥은 칸(재고 n/20)이 있고 사람 수만큼 유지비가 듭니다. 넘치면 손해. 「다음 날로」.', el: '#btn-next', done: s => s.day > 2 },
   // 3일째: 돈
   { t: '【3일째】 돈 벌기. 시설 → 도축장·처형장의 「도축해서 고기로 출하」.', el: () => $('#panel:not(.hide)') ? '#panel-in .pk[data-g="1"]:not(.lock)' : $('#tab-fac.on') ? '#fac [data-ex="meat"]' : '#nav [data-tab="fac"]', on: 'picker:meat' },
-  { t: '범용 아이 하나를 고릅니다. 고기 시세는 팔수록 떨어지고, 한 달에 6명까지만 받아 줍니다.', el: '#panel-in .pk[data-g="1"]:not(.lock)', done: s => s.q.meat >= 1 },
+  { t: '범용 아이 하나를 고릅니다. 고기 시세는 팔수록 떨어지고, 한 달에 6명까지만 받아 줍니다.', el: '#panel-in .pk[data-g="1"]:not(.lock)', done: s => s.q.meat >= 1 || (s.kprep || []).some(k => k.dest === 'meat') || !$('#mg').classList.contains('hide') },
+  { t: '넘기기 전 처리를 고릅니다. 물 먹이면 무게가 늘어 값이 오르지만 도축장이 눈치채 관계가 나빠집니다. 「관장시키기」가 무난합니다.', el: '#mg [data-pre="enema"]', done: s => s.q.meat >= 1 || (s.kprep || []).some(k => k.dest === 'meat') },
+  { t: '도축장 카드에 「손질 중」이 생겼습니다. 관장·구토를 누를수록 고기값이 오릅니다(누르는 동안 초록 칸에서 떼기). 다 하면 「목 긋기」.', el: '#fac .kp [data-kp]', done: s => s.q.meat >= 1 },
   { t: '팔면 돈은 들어오지만 마왕군은 안 오릅니다. 돈·마왕군·협회, 셋의 균형이 이 게임입니다. 「다음 날로」.', el: '#btn-next', done: s => s.day > 3 },
   // 4일째: 협회
   { t: '【4일째】 협회 의뢰 「범용 1명을 협회에 반납」. 시설 → 협회의 「협회에 반납」.', el: () => $('#panel:not(.hide)') ? '#panel-in .pk[data-g="1"]:not(.lock)' : $('#tab-fac.on') ? '#fac [data-ex="return"]' : '#nav [data-tab="fac"]', on: 'picker:return' },
@@ -362,11 +364,11 @@ function miniGame(k, cb) {
 // 도축 출하 전 처리 고르기
 function meatChoice(u) {
   const box = $('#mg'), G = C.CFG.grade[u.g], base = Math.round(G.meat * st().market[u.g] * C.coopMul('slaughter'));
-  box.innerHTML = `<div class="mg-in"><img src="${C.jailImg(u)}"><div class="mg-r"><h3>${u.name} · 도축 출하</h3><p>오크 도축장은 무게로 값을 매긴다. 넘기기 전에 어떻게 할까?</p>
-    ${Object.entries(C.CFG.meatPre).map(([k, m]) => `<button class="mp" data-pre="${k}"><b>${m.ko}</b><small>고기값 약 ${Math.round(base * m.mul)}G${m.coop ? ` · 도축장 협력도 ${m.coop > 0 ? '+' : ''}${m.coop}` : ''}</small></button>`).join('')}
+  box.innerHTML = `<div class="mg-in"><img src="${C.jailImg(u)}"><div class="mg-r"><h3>${u.name} · 도축 출하</h3><p>오크 도축장은 무게로 값을 매긴다. 넘기기 전에 어떻게 할까? (그다음 도축장에서 관장·구토 → 목 긋기·피 빼기를 한 단계씩)</p>
+    ${Object.entries(C.CFG.meatPre).filter(([k, m]) => !m.hide).map(([k, m]) => `<button class="mp" data-pre="${k}"><b>${m.ko}</b><small>고기값 약 ${Math.round(base * m.mul)}G${m.coop ? ` · 도축장 협력도 ${m.coop > 0 ? '+' : ''}${m.coop}` : ''}</small></button>`).join('')}
     <button class="mp ghost" data-pre="x">그만두기</button></div></div>`;
-  box.classList.remove('hide');
-  box.querySelectorAll('[data-pre]').forEach(b => b.onclick = () => { box.classList.add('hide'); if (b.dataset.pre !== 'x') run(C.act(u, 'meat', { pre: b.dataset.pre })); });
+  box.classList.remove('hide'); tutEv('mg');
+  box.querySelectorAll('[data-pre]').forEach(b => b.onclick = () => { box.classList.add('hide'); if (b.dataset.pre !== 'x') run(C.act(u, 'meat', { pre: b.dataset.pre })); tutEv('mg'); });
 }
 
 // 숙소가 꽉 찼을 때: 누구를 버릴지 → 어떻게 버릴지

@@ -24,18 +24,22 @@ const CFG = {
     dog: { ko: '개밥', code: 'ML2', cost: 1, hp: 10, text: '개밥 그릇이 바닥에 놓였다. 손을 쓸 수 없으니 얼굴을 묻는 수밖에 없다. 먹으면서 운다.' },
     normal: { ko: '일반식', code: 'ML3', cost: 4, hp: 20, text: '평범한 밥이 나왔다. 그래도 개처럼 핥아 먹어야 하는 건 같다. 얼굴을 찌푸린다.' },
   },
-  prep: [ // 조리 전처리 (고블린 요리장). 한 단계씩 직접 진행, 건너뛰면 고기값↓
-    { k: 'enema', ko: '관장', codes: ['KP4_enema', 'KP5_release'], text: '항문에 호스가 꽂힌다. 배가 부풀 때까지 물을 넣고, 양동이 위에서 전부 비워 낸다.' },
-    { k: 'vomit', ko: '구토', codes: ['KP2_stomach', 'KP3_vomit'], text: '입에 호스를 물려 위를 물로 채운다. 요리장이 배를 누르자 양동이에 전부 토해 낸다.' },
-    { k: 'wash', ko: '씻기기', codes: ['KP6_wash'], text: '나무 통에 넣고 솔로 온몸을 박박 문지른다. 이제 고기가 될 몸이다.' },
-    { k: 'dry', ko: '말리기', codes: ['KP7_dry'], text: '갈고리에 매달아 물기를 뺀다. 요리장이 손가락으로 살을 눌러 본다.' },
+  prep: [ // 손질 (12/11 확정: 데려오기→살 검사→관장→배출→구토). 조리장 납품·오크 도축 공통. 씻기기·말리기 폐기
+    { k: 'enema', ko: '관장', codes: ['KP4_enema', 'KP5_release'], text: '엉덩이에 호스가 꽂힌다. 배가 부풀 때까지 물을 넣고, 양동이 위에서 전부 쏟아 낸다.' },
+    { k: 'vomit', ko: '구토', codes: ['KP3_vomit'], text: '입에 호스를 물려 위를 물로 채운다. 배를 누르자 양동이에 전부 토해 낸다.' },
   ],
-  prepMul: { base: 0.6, per: 0.1, fullCoop: 5, burst: 0.3, burstCoop: -5 }, // burst: 관장·구토를 넘치게 해 배가 터질 듯 부풀어 절명 → 그대로 조리
+  intro: ['BC1_drag', 'KP1_check', 'KP1'], // 데려오기·살 검사
+  kill: [ // 오크 도축: 목 긋기 → 피 빼기(쭉 빼면 끝)
+    { codes: ['BC3x_hook'], text: '묶인 채 거꾸로 매달린 목에 오크의 칼이 닿는다. 한 번에 긋는다.' },
+    { codes: ['BC4_drain2'], text: '거꾸로 매달린 채 양동이로 피가 쏟아진다. 발버둥이 점점 약해진다.' },
+    { codes: ['BC5_pale'], text: '피가 완전히 빠졌다. 하얗게 질린 몸이 거꾸로 매달린 채 흔들린다. 머리 밑 양동이가 가득 찼다.' },
+  ],
+  prepMul: { base: 0.6, per: 0.2, fullCoop: 5, burst: 0.3, burstCoop: -5 }, // burst: 관장·구토를 넘치게 해 배가 터질 듯 부풀어 절명 → 그대로 조리
   burstText: { enema: '물이 멈추지 않는다. 배가 한계까지 부풀어 오르고, 비명이 끊긴다. 눈이 뒤집힌 채 더는 움직이지 않는다.', vomit: '위가 터질 만큼 물이 찼다. 입가로 물이 넘쳐흐르고, 몸이 한 번 크게 경련하더니 그대로 늘어진다.' }, // 고기값 배율 = 0.6 + 0.1×끝낸 단계 (4단계=1.0)
-  meatPre: { // 도축 출하 전 처리 (오크 도축장)
-    none: { ko: '그대로', mul: 1, coop: 0, genre: '' },
-    water: { ko: '물 먹여 무게 늘리기', mul: 1.3, coop: -8, genre: 'water_feed', text: '도축장은 무게로 값을 매긴다. 입에 호스를 물려 배가 불룩해질 때까지 물을 먹인다.' },
-    enema: { ko: '관장해서 속 비우기', mul: 1.05, coop: 6, genre: 'enema', text: '오크 도축장이 좋아하는 깨끗한 고기. 장을 비워 내고 넘긴다.' },
+  meatPre: { // 도축 출하 전 처리 (오크 도축장) → 그다음 공통 흐름(데려오기→살 검사→관장→배출→구토→목 긋기→피 빼기)
+    none: { ko: '그대로', mul: 1, coop: 0, codes: [] },
+    water: { ko: '물 먹여 무게 늘리기', mul: 1.3, coop: -8, codes: ['WT1_water', 'WT2_weigh', 'WT2b_vomit'], text: '도축장은 무게로 값을 매긴다. 입에 호스를 물려 배가 불룩해질 때까지 물을 먹이고 저울에 올린다.' },
+    enema: { ko: '관장시키기', mul: 1.05, coop: 6, codes: ['EN0_enema', 'EN1_bucket', 'EN2_weigh'], text: '오크 도축장이 좋아하는 깨끗한 고기. 장을 비워 내고 저울에 올린다.' },
   },
   demand: { meat: 6, auction: 2, vvip: 1, trunk: 2 }, // 한 달에 시장이 받아주는 수 (파는 출구)
   dur: { rent: 25, train: 10 }, // 내구도: 대여·조교로 줄고 회복 없음. 0이면 자동으로 네펜데스 폐기
@@ -305,15 +309,15 @@ function act(u, exId, opt) {
   const ex = EXITS.find(e => e.id === exId), why = canExit(u, ex);
   if (why) return { err: why };
   const G = CFG.grade[u.g], inDorm = st.dorm.includes(u), lines = [];
-  const pre = ex.meat ? CFG.meatPre[(opt && opt.pre) || 'none'] : null;
+  const defer = ex.prep || ex.meat, pk = (opt && opt.pre) || 'none', pre = null;
   if (inDorm && ex.consume) lines.push(...L(S.betray, u.name, img(u)));
   let msg = '';
   if (ex.consume) {
     const base = G.meat * (u.broken ? 0.3 : 1);
     const cm = ex.fac && FAC[ex.fac].zone === 'D' ? coopMul(ex.fac) : 1;
-    if (ex.prep) { st.kprep = st.kprep || []; const dishes = sceneGenres(ex).filter(g => (T(u).cg[g] || []).length); st.kprep.push({ u, step: 0, dish: dishes.length ? pick(dishes) : pick(ex.genres) }); msg = ' 납품'; }
+    if (defer) { st.kprep = st.kprep || []; const dishes = sceneGenres(EXITS.find(e => e.id === 'cook')).filter(g => (T(u).cg[g] || []).length); st.kprep.push({ u, step: 0, pre: ex.meat ? pk : '', dest: ex.meat ? 'meat' : 'cook', dish: ex.meat ? '' : dishes.length ? pick(dishes) : pick(ex.genres) }); msg = ' 손질 대기'; }
     if (ex.pay && !ex.prep) { const v = Math.round(base * ex.pay * cm); st.gold += v; msg += ` ${v}G`; }
-    if (ex.meat) { const v = Math.round(base * st.market[u.g] * cm * pre.mul); if (pre.coop) { addCoop('slaughter', pre.coop); if (pre.coop < 0) log(`오크 도축장이 물 먹인 고기를 눈치챘다. 협력도 ${pre.coop}`, 'bad'); } if (u.g !== 'orange') st.market[u.g] = Math.max(CFG.market.floor, st.market[u.g] - CFG.market.drop); st.gold += v; st.q.meat++; msg = `${v}G`; }
+    if (ex.meat && !defer) { const v = Math.round(base * st.market[u.g] * cm * pre.mul); if (pre.coop) { addCoop('slaughter', pre.coop); if (pre.coop < 0) log(`오크 도축장이 물 먹인 고기를 눈치챘다. 협력도 ${pre.coop}`, 'bad'); } if (u.g !== 'orange') st.market[u.g] = Math.max(CFG.market.floor, st.market[u.g] - CFG.market.drop); st.gold += v; st.q.meat++; msg = `${v}G`; }
     if (ex.gold) { const v = Math.round(base * ex.gold); st.gold += v; msg += ` ${v}G`; if (ex.id === 'auction') st.q.auction++; }
     if (ex.id === 'vvip') { const sc = u.g === 'trans' ? ['블록버스터 흥행', '초월급 헌터의 처형쇼. 표는 몇 달 전에 동났고, 협회 윗선이 맨 앞줄을 차지했다.'] : u.g === 'named' ? ['대형 쇼', 'TV에서만 보던 네임드 헌터의 처형쇼. 객석이 꽉 찼다.'] : ['보통 전시회', '범용 헌터 전시. 단골 몇이 유리 케이스 앞을 서성인다.']; lines.push({ who: '', text: `【VVIP · ${sc[0]}】${sc[1]}` }); }
     if (ex.organ) { const ok = G.meat >= CFG.grade[st.organ.need].meat; const v = Math.round(1000 * (ok ? 1 : 0.5) + G.meat * 0.5); st.gold += v; st.rel = Math.min(100, st.rel + (ok ? 3 : -2)); st.organ = null; st.q.organ++; msg = `장기 ${v}G`; }
@@ -331,7 +335,7 @@ function act(u, exId, opt) {
     if (ex.eat) addSus(-CFG.sus.eat);
     if (ex.sus) addSus(CFG.sus[ex.sus]);
     if (ex.essence) { const n = 1 + u.hin; st.essence += n; msg += ` 엑기스+${n}`; }
-    const od = (st.orders || []).find(o => orderFits(o, u, ex.id, opt)); if (od) { const b = Math.round(G.meat * (ex.gold || 1) * (od.mul - 1) * (ex.meat ? st.market[u.g] : 1)); st.gold += b; st.orders = st.orders.filter(o => o !== od); msg += `  주문 웃돈 +${b}G (${od.who})`; log(`🛒 ${od.who}의 주문을 맞췄다  +${b}G`, 'em'); }
+    const od = !defer && (st.orders || []).find(o => orderFits(o, u, ex.id, opt)); if (od) { const b = Math.round(G.meat * (ex.gold || 1) * (od.mul - 1) * (ex.meat ? st.market[u.g] : 1)); st.gold += b; st.orders = st.orders.filter(o => o !== od); msg += `  주문 웃돈 +${b}G (${od.who})`; log(`🛒 ${od.who}의 주문을 맞췄다  +${b}G`, 'em'); }
     if (!u.generic && NEWS[ex.id]) { st.news = st.news || []; st.news.push({ day: st.day + 3 + Math.floor(rng() * 4), text: pick(NEWS[ex.id]).replace(/\{名\}/g, u.name).replace(/\{客\}/g, od ? od.who : pick(['어느 지방 의원', '협회 이사', '재벌 회장', '이름 모를 손님'])), img: img(u) }); }
     if (st.ds) st.ds.act++;
     if (CFG.demand[ex.id]) { demandLeft(ex.id); st.dem[ex.id] = (st.dem[ex.id] || 0) + 1; }
@@ -347,7 +351,10 @@ function act(u, exId, opt) {
   }
   log(`${u.name} → ${ex.label}　${msg}`);
   const ev = []; checkQuests(ev);
-  if (ex.prep) { const k = st.kprep[st.kprep.length - 1]; lines.push({ who: FAC.kitchen.boss, text: `【납품】요리장이 ${u.name}의 살을 꼬집어 본다. 「…${GJA[k.dish] || k.dish}(으)로 하지. 먼저 속부터 비워.」`, img: hasCode(u, 'KP1_check') ? img(u, 'KP1_check') : img(u) }, ...ev); return { lines }; }
+  if (defer) { const k = st.kprep[st.kprep.length - 1], f = ex.meat ? 'slaughter' : 'kitchen', P0 = ex.meat ? CFG.meatPre[pk] : null, pc = P0 ? P0.codes.map(c => vcode(u, c)).filter(Boolean) : [], cs = CFG.intro.map(c => vcode(u, c)).filter(Boolean); pc.concat(cs).forEach(c => { st.seen[u.id + '/' + c] = 1; });
+    if (P0 && P0.text) lines.push(...(pc.length ? pc : ['']).map((c, j) => ({ who: j ? '' : FAC.slaughter.boss, text: j ? '' : `【${P0.ko}】${P0.text}${pc.length ? '' : '\n(CG 준비 중)'}`, img: c ? img(u, c) : img(u) })));
+    const t = ex.meat ? `【데려오기】${u.name}을(를) 오크 도축장으로 끌고 간다. 오크가 살을 꼬집어 본다. 「먼저 속부터 비워.」` : `【데려오기】요리장이 ${u.name}의 살을 꼬집어 본다. 「…${GJA[k.dish] || k.dish}(으)로 하지. 먼저 속부터 비워.」`;
+    lines.push(...(cs.length ? cs : ['']).map((c, j) => ({ who: j ? '' : FAC[f].boss, text: j ? '' : t, img: c ? img(u, c) : img(u) })), ...ev); return { lines }; }
   if (pre && pre.genre) lines.push({ who: '', text: `【${pre.ko}】${pre.text}` });
   lines.push(...scene(u, pre ? (pre.genre ? [pre.genre] : []) : sceneGenres(ex), msg), ...ev);
   if (!ex.consume && u.dur <= 0) lines.push(...wearOut(u));
@@ -382,17 +389,19 @@ function setMeal(u, k) { // 한 명씩 급식을 정한다
   return { lines: [{ who: u.name, text: `【${M.ko}】${M.text}`, img: has ? img(u, M.code) : img(u) }] };
 }
 const hasCode = (u, c) => Object.values(T(u).cg).some(a => a.includes(c));
+// 같은 장면의 변형(<code>, _b/_c/_d, _번호) 중 하나를 고른다
+function vcode(u, c) { const all_ = [].concat(...Object.values(T(u).cg)), cs = [].concat(c), v = all_.filter(x => cs.some(c => x === c || x.startsWith(c + '_'))); return v.length ? pick(v) : null; }
 function prepStep(i, grade) {
   const k = (st.kprep || [])[i]; if (!k) return { err: '없다' }; if (k.step >= CFG.prep.length) return { err: '전처리가 끝났다. 조리하자' };
-  const P = CFG.prep[k.step]; k.step++; if (st.ds) st.ds.prep++;
-  if (grade === -1) { const u = k.u, cs = [P.k === 'enema' ? 'KP4x_burst' : 'KP2x_burst'].filter(c => hasCode(u, c)); k.dead = 1; k.step = CFG.prep.length; addCoop('kitchen', CFG.prepMul.burstCoop); log(`${u.name} — ${P.ko} 중 절명. 요리장이 혀를 찬다.`, 'bad');
-    return { lines: [{ who: u.name, text: `【절명】${CFG.burstText[P.k] || ''}${cs.length ? '' : '\n(CG 준비 중)'}`, img: cs.length ? img(u, cs[0]) : img(u) }, { who: FAC.kitchen.boss, text: '…쯧. 터지기 직전까지 넣으라 했지, 죽이라곤 안 했다. 그대로 굽는다. 값은 못 쳐준다.', img: npcImg('kitchen') }] }; }
-  if (grade !== undefined) { k.bonus = (k.bonus || 0) + [-0.05, 0.02, 0.05][grade]; if (grade === 2 && st.ds) st.ds.perfect++; } const u = k.u, cs = P.codes.filter(c => hasCode(u, c));
+  const P = CFG.prep[k.step]; k.step++; if (st.ds) st.ds.prep++; const F = k.dest === 'meat' ? 'slaughter' : 'kitchen';
+  if (grade === -1) { const u = k.u, cs = [vcode(u, P.k === 'enema' ? 'KP4x_burst' : 'KP2x_burst')].filter(Boolean); k.dead = 1; k.step = CFG.prep.length; addCoop(F, CFG.prepMul.burstCoop); log(`${u.name} — ${P.ko} 중 절명. ${FAC[F].boss}이(가) 혀를 찬다.`, 'bad');
+    return { lines: [{ who: u.name, text: `【절명】${CFG.burstText[P.k] || ''}${cs.length ? '' : '\n(CG 준비 중)'}`, img: cs.length ? img(u, cs[0]) : img(u) }, { who: FAC[F].boss, text: k.dest === 'meat' ? '…쯧. 죽은 고기는 피가 안 빠진다. 값은 못 쳐준다.' : '…쯧. 터지기 직전까지 넣으라 했지, 죽이라곤 안 했다. 그대로 굽는다. 값은 못 쳐준다.', img: npcImg(F) }] }; }
+  if (grade !== undefined) { k.bonus = (k.bonus || 0) + [-0.05, 0.02, 0.05][grade]; if (grade === 2 && st.ds) st.ds.perfect++; } const u = k.u, cs = P.codes.map(c => vcode(u, c)).filter(Boolean);
   cs.forEach(c => { st.seen[u.id + '/' + c] = 1; }); log(`${u.name} 전처리: ${P.ko}`);
   return { lines: (cs.length ? cs : ['']).map((c, j) => ({ who: u.name, text: j === 0 ? `【${P.ko}】${P.text}${cs.length ? '' : '\n(CG 준비 중)'}` : '', img: c ? img(u, c) : img(u) })) };
 }
 function cookNow(i) {
-  const k = (st.kprep || [])[i]; if (!k) return { err: '없다' }; const u = k.u, G = CFG.grade[u.g], ex = EXITS.find(e => e.id === 'cook');
+  const k = (st.kprep || [])[i]; if (!k) return { err: '없다' }; if (k.dest === 'meat') return slaughterNow(i); const u = k.u, G = CFG.grade[u.g], ex = EXITS.find(e => e.id === 'cook');
   const mul = k.dead ? CFG.prepMul.burst : Math.max(0.3, CFG.prepMul.base + CFG.prepMul.per * k.step + (k.bonus || 0)), base = G.meat * (u.broken ? 0.3 : 1);
   const pay = Math.round(base * ex.pay * coopMul('kitchen') * mul), dp = Math.round(powerOf(u) * ex.dp * CFG.dpMul * mul);
   st.gold += pay; st.dp += dp; if (k.step >= CFG.prep.length && !k.dead) addCoop('kitchen', CFG.prepMul.fullCoop);
@@ -400,6 +409,20 @@ function cookNow(i) {
   const msg = `${pay}G 마왕군+${dp}${k.step < CFG.prep.length ? ` (전처리 ${k.step}/${CFG.prep.length} · 고기값×${mul.toFixed(1)})` : ''}`;
   log(`${u.name} → ${GJA[k.dish] || k.dish}  ${msg}`); const ev = []; checkQuests(ev);
   return { lines: [...scene(u, [k.dish], msg), ...ev] };
+}
+function slaughterNow(i) {
+  const k = st.kprep[i], u = k.u, G = CFG.grade[u.g], full = k.step >= CFG.prep.length && !k.dead;
+  const mul = k.dead ? CFG.prepMul.burst : Math.max(0.3, CFG.prepMul.base + CFG.prepMul.per * k.step + (k.bonus || 0));
+  const P0 = CFG.meatPre[k.pre || 'none']; let v = Math.round(G.meat * (u.broken ? 0.3 : 1) * st.market[u.g] * coopMul('slaughter') * mul * P0.mul); st.gold += v; st.q.meat++;
+  if (P0.coop) { addCoop('slaughter', P0.coop); if (P0.coop < 0) log(`오크 도축장이 물 먹인 고기를 눈치챘다. 협력도 ${P0.coop}`, 'bad'); }
+  if (u.g !== 'orange') st.market[u.g] = Math.max(CFG.market.floor, st.market[u.g] - CFG.market.drop);
+  if (full) addCoop('slaughter', CFG.prepMul.fullCoop); addCoop('slaughter', CFG.coop.per);
+  let msg = `${v}G${k.step < CFG.prep.length ? ` (손질 ${k.step}/${CFG.prep.length} · 고기값×${mul.toFixed(1)})` : ' · 깨끗한 고기, 도축장 협력도↑'}`;
+  const od = (st.orders || []).find(o => orderFits(o, u, 'meat', { pre: k.pre })); if (od) { const b = Math.round(G.meat * (od.mul - 1) * st.market[u.g]); st.gold += b; st.orders = st.orders.filter(o => o !== od); msg += `  주문 웃돈 +${b}G (${od.who})`; }
+  st.kprep.splice(i, 1); log(`${u.name} → 오크 도축  ${msg}`); const ev = []; checkQuests(ev);
+  const steps = k.dead ? CFG.kill.slice(1) : CFG.kill, lines = [];
+  steps.forEach((s_, j) => { const c = vcode(u, s_.codes); if (c) st.seen[u.id + '/' + c] = 1; lines.push({ who: j ? '' : FAC.slaughter.boss, text: s_.text + (j === steps.length - 1 ? `\n${msg}` : '') + (c ? '' : '\n(CG 준비 중)'), img: c ? img(u, c) : img(u) }); });
+  return { lines: [...lines, ...ev] };
 }
 function kprepFinishAll() { while ((st.kprep || []).length) { while (st.kprep[0].step < CFG.prep.length) prepStep(0); cookNow(0); } }
 // 오늘의 목표 (하루 3개, 다 하면 보너스)
@@ -517,7 +540,7 @@ const Core = {
   CFG, EXITS, QUESTS, FAC, GORD,
   init(gd, story) { GD = gd; S = story; HMAP = Object.fromEntries(GD.heroines.map(h => [h.id, h])); GJA = Object.fromEntries(GD.genres.map(g => [g.id, g.ko || g.ja])); },
   get st() { return st; }, set st(v) { st = v; },
-  orderCond, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
+  orderCond, slaughterNow, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
   powerOf, dunPower, raidPower, demonPower, rankOf, nextRaidIn, jailCap, mine, month, open, img, unseenIn, activeQuests, qprog, gradeOf, overflow,
   hmap: () => HMAP, gja: () => GJA,
 };
