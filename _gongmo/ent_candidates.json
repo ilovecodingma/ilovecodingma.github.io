@@ -1,6 +1,6 @@
 {
- "at": "2026-12-11 10:30",
- "nitems": 523,
+ "at": "2026-12-11 11:30",
+ "nitems": 522,
  "cands": [
   {
    "kw": "결혼",
@@ -14,7 +14,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 16,
+   "n": 17,
    "headlines": [
     {
      "src": "동아일보",
@@ -110,6 +110,40 @@
    ]
   },
   {
+   "kw": "내년",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 22,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "신민아·이진욱 로맨스에 박은빈 사극…MBC 내년 라인업",
+     "link": "https://www.yna.co.kr/view/AKR20261211047100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "조이·인탁의 하이틴 로맨스…'찰나의 스토커' 내년 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261211033400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
+     "link": "https://www.yna.co.kr/view/AKR20261210071600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
+     "link": "https://www.yna.co.kr/view/AKR20261209145600005"
+    }
+   ]
+  },
+  {
    "kw": "빌보드",
    "nsrc": 5,
    "srcs": [
@@ -119,7 +153,7 @@
     "연합뉴스",
     "한국경제"
    ],
-   "n": 10,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -178,40 +212,6 @@
    ]
   },
   {
-   "kw": "시그널",
-   "nsrc": 5,
-   "srcs": [
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
-     "link": "https://www.yna.co.kr/view/AKR20261208046700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 안재홍, tvN 드라마 '두번째 시그널' 합류",
-     "link": "https://www.yna.co.kr/view/AKR20261207019300005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'은퇴' 조진웅, 10년만의 '시그널' 어땠나",
-     "link": "https://www.hankyung.com/article/202612086304H"
-    },
-    {
-     "src": "세계일보",
-     "title": "조진웅 ‘두번째 시그널’ 위약금 규모는?…현직 변호사 “거액은 아닐 듯”",
-     "link": "https://www.segye.com/newsView/20261210505096"
-    }
-   ]
-  },
-  {
    "kw": "최초",
    "nsrc": 5,
    "srcs": [
@@ -246,36 +246,36 @@
    ]
   },
   {
-   "kw": "아들",
+   "kw": "지드래곤",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "세계일보",
     "조선일보",
+    "한국경제",
     "헤럴드경제"
    ],
    "n": 7,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "나물 팔아 母 자산 20억·아들 매출 230억 (이웃집 백만장자)",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135180866/1"
+     "title": "[공식] 지드래곤 이적설에 소속사 입 열었다…“계약 종료·이적 논의 사실무근”",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135181870/1"
     },
     {
-     "src": "세계일보",
-     "title": "장신영 첫째 아들, 중앙대·동국대 연기과 동시 합격…“자랑스럽다”",
-     "link": "https://www.segye.com/newsView/20261210503176"
+     "src": "동아일보",
+     "title": "이혜영, 지드래곤 따라 명품백 샀다가 후회…딸도 거절",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135181437/1"
     },
     {
-     "src": "헤럴드경제",
-     "title": "장신영 첫째 아들 정안 군, 중앙대·동국대 동시 합격 경사",
-     "link": "https://biz.heraldcorp.com/article/10964715"
+     "src": "한국경제",
+     "title": "\"난 한 마디도\"…지드래곤, 소속사 이적설 부인 속 SNS 보니",
+     "link": "https://www.hankyung.com/article/202612114046H"
     },
     {
-     "src": "뉴시스",
-     "title": "'집 18채 보유' 윤문식, 재혼 앞두고 6채씩 아들·딸에 증여",
-     "link": "https://www.newsis.com/view/NISX20261211_0003904906"
+     "src": "한국경제",
+     "title": "갤럭시코퍼, '매출 80%' 지드래곤 이적설에 \"계약 유지 중\"",
+     "link": "https://www.hankyung.com/article/202612113563H"
     }
    ]
   },
@@ -314,70 +314,36 @@
    ]
   },
   {
-   "kw": "지드래곤",
+   "kw": "기록",
    "nsrc": 5,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[공식] 지드래곤 이적설에 소속사 입 열었다…“계약 종료·이적 논의 사실무근”",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135181870/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "이혜영, 지드래곤 따라 명품백 샀다가 후회…딸도 거절",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135181437/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "갤럭시코퍼, '매출 80%' 지드래곤 이적설에 \"계약 유지 중\"",
-     "link": "https://www.hankyung.com/article/202612113563H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“GD 매출 비중 75~80%” …갤럭시코퍼, 지드래곤 이적설에 선긋기 “사실무근”",
-     "link": "https://biz.heraldcorp.com/article/10966451"
-    }
-   ]
-  },
-  {
-   "kw": "이윤석",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
     "세계일보",
-    "조선일보",
-    "헤럴드경제"
+    "연합뉴스",
+    "조선일보"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "이윤석, 가발 벗고 탈모 공개…“어머니 우시더라” (갓경규)",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135180488/1"
+     "src": "연합뉴스",
+     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
     },
     {
      "src": "세계일보",
-     "title": "이윤석, 30대부터 시작된 탈모…“미용실 가도 스타일링 안 나와”",
-     "link": "https://www.segye.com/newsView/20261211502512"
+     "title": "‘크리스마스 여왕’ 머라이어 캐리, 올해도 연말 장악…빌보드 기록 경신",
+     "link": "https://www.segye.com/newsView/20261210511305"
     },
     {
-     "src": "헤럴드경제",
-     "title": "“어머니가 보고 우셨다” 이윤석 탈모 공개…이경규도 까맣게 몰랐다",
-     "link": "https://biz.heraldcorp.com/article/10966499"
+     "src": "세계일보",
+     "title": "1000회 맞은 EBS ‘명의’…19년간 980여명 의사 만나 담은 생명의 기록",
+     "link": "https://www.segye.com/newsView/20261210511300"
     },
     {
-     "src": "뉴시스",
-     "title": "'54세' 이윤석, 탈모 이렇게 심했나 \"30대부터 시작\"",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904527"
+     "src": "SBS",
+     "title": "BTS 월드투어 '아리랑', 누적 매출 7천700억 이상 기록",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885847&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -450,88 +416,83 @@
    ]
   },
   {
-   "kw": "탈모",
+   "kw": "소속사",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "세계일보",
     "조선일보",
+    "한국경제",
     "헤럴드경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "이윤석, 가발 벗고 탈모 공개…“어머니 우시더라” (갓경규)",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135180488/1"
+     "title": "[공식] 지드래곤 이적설에 소속사 입 열었다…“계약 종료·이적 논의 사실무근”",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135181870/1"
     },
     {
-     "src": "세계일보",
-     "title": "이윤석, 30대부터 시작된 탈모…“미용실 가도 스타일링 안 나와”",
-     "link": "https://www.segye.com/newsView/20261211502512"
+     "src": "한국경제",
+     "title": "\"난 한 마디도\"…지드래곤, 소속사 이적설 부인 속 SNS 보니",
+     "link": "https://www.hankyung.com/article/202612114046H"
     },
     {
      "src": "헤럴드경제",
-     "title": "“어머니가 보고 우셨다” 이윤석 탈모 공개…이경규도 까맣게 몰랐다",
-     "link": "https://biz.heraldcorp.com/article/10966499"
+     "title": "박미선, 새 소속사 전속계약... 항암치료 중에도 방송투혼",
+     "link": "https://biz.heraldcorp.com/article/10965510"
     },
     {
      "src": "뉴시스",
-     "title": "'54세' 이윤석, 탈모 이렇게 심했나 \"30대부터 시작\"",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904527"
+     "title": "미노이, 전 소속사 대표 저격…\"경찰서 안 가려고 나쁘다\"",
+     "link": "https://www.newsis.com/view/NISX20261211_0003904632"
     }
    ]
   },
   {
-   "kw": "내년",
+   "kw": "사랑",
+   "nsrc": 4,
+   "srcs": [
+    "연합뉴스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 12,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 美흑인영화비평가협회서 최우수 해외영화 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261210033900075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "오바마가 꼽은 올해의 영화 '가능한 사랑'…총 17편 추천",
+     "link": "https://www.yna.co.kr/view/AKR20261209078300075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 골든글로브 4개부문 도전…전도연, 韓 첫 여우주연상 후보",
+     "link": "https://www.yna.co.kr/view/AKR20261207166051075"
+    }
+   ]
+  },
+  {
+   "kw": "컴백",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 21,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "조이·인탁의 하이틴 로맨스…'찰나의 스토커' 내년 공개",
-     "link": "https://www.yna.co.kr/view/AKR20261211033400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
-     "link": "https://www.yna.co.kr/view/AKR20261210071600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
-     "link": "https://www.yna.co.kr/view/AKR20261209145600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'파괴지황'에 이도현·전소니 출연…내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261209032200005"
-    }
-   ]
-  },
-  {
-   "kw": "뉴진스",
-   "nsrc": 4,
-   "srcs": [
-    "연합뉴스",
-    "한겨레",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "하이브, 민희진 '풋옵션' 2심서 \"뉴진스 빼가기 새 증거 확보\"",
-     "link": "https://www.yna.co.kr/view/AKR20261209120800004"
-    },
     {
      "src": "연합뉴스",
      "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
@@ -546,6 +507,11 @@
      "src": "연합뉴스",
      "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
      "link": "https://www.yna.co.kr/view/AKR20261208113500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "밴드 라쿠나 \"전원 군 제대 후 첫 컴백, 무대 가장 그리웠죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261207085500005"
     }
    ]
   },
@@ -579,72 +545,6 @@
      "src": "동아일보",
      "title": "김영희 일냈다…1주년 앞둔 ‘말자쇼’ 자체 최고시청률 터져",
      "link": "https://sports.donga.com/ent/article/all/20261210/135180818/1"
-    }
-   ]
-  },
-  {
-   "kw": "컴백",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "밴드 라쿠나 \"전원 군 제대 후 첫 컴백, 무대 가장 그리웠죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261207085500005"
-    }
-   ]
-  },
-  {
-   "kw": "둠스데이",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[박스오피스] '폭설' 3주 연속 정상…'어벤져스: 둠스데이' 예매율 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261207019200005"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"한국 팬덤 매우 중요\"…마블민국 심장 '둠스데이'에 또 뛸까 [종합]",
-     "link": "https://www.hankyung.com/article/202612073559H"
-    },
-    {
-     "src": "SBS",
-     "title": "'어벤져스:둠스데이', 북미 오프닝 역대 최초 '4억 달러' 전망…신기록 세울까",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887309&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "개봉 전에 100만 찍겠네…'어벤져스: 둠스데이', 예매량 84만 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886190&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -715,6 +615,105 @@
    ]
   },
   {
+   "kw": "시그널",
+   "nsrc": 4,
+   "srcs": [
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "조진웅 그대로 등장한 '두번째 시그널'…4%대 시청률로 출발",
+     "link": "https://www.yna.co.kr/view/AKR20261208046700005"
+    },
+    {
+     "src": "한국경제",
+     "title": "'은퇴' 조진웅, 10년만의 '시그널' 어땠나",
+     "link": "https://www.hankyung.com/article/202612086304H"
+    },
+    {
+     "src": "세계일보",
+     "title": "조진웅 ‘두번째 시그널’ 위약금 규모는?…현직 변호사 “거액은 아닐 듯”",
+     "link": "https://www.segye.com/newsView/20261210505096"
+    },
+    {
+     "src": "조선일보",
+     "title": "'두번째 시그널' 위기 뚫고 날아오른 김혜수 매직..10년 공백 지운 설득력 [핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/HA2TMZLCMY2WMNBWGNRTSYJQMU/"
+    }
+   ]
+  },
+  {
+   "kw": "혜리",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "혜리, 시상식 태도 논란 사과…“내 잘못, 그런 의도 아니었다”",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135182651/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘안방인 듯 척’ 시상식 자세 논란 혜리 “어깨랑 목이 안 좋은 상태였다”",
+     "link": "https://biz.heraldcorp.com/article/10966519"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "너무 편한 자세였나…혜리, 시상식서 뜻밖의 태도 논란",
+     "link": "https://biz.heraldcorp.com/article/10966251"
+    },
+    {
+     "src": "뉴시스",
+     "title": "혜리, 시상식 안방 자세 논란에 \"변명이지만 몸 안 좋았다\"",
+     "link": "https://www.newsis.com/view/NISX20261211_0003904823"
+    }
+   ]
+  },
+  {
+   "kw": "사과",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "혜리, 시상식 태도 논란 사과…“내 잘못, 그런 의도 아니었다”",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135182651/1"
+    },
+    {
+     "src": "SBS",
+     "title": "신동 '테슬라 불법 개조 소개'…논란 일자 결국 사과",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887872&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스] 꺼진 경고음, 울리는 웨딩마치…신동 사과·지예은 결혼",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903705"
+    }
+   ]
+  },
+  {
    "kw": "파격",
    "nsrc": 4,
    "srcs": [
@@ -744,6 +743,39 @@
      "src": "세계일보",
      "title": "트와이스 쯔위, 허리 드러낸 파격 드레스부터 인어공주 자태까지…반전 매력",
      "link": "https://www.segye.com/newsView/20261210503507"
+    }
+   ]
+  },
+  {
+   "kw": "아들",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "나물 팔아 母 자산 20억·아들 매출 230억 (이웃집 백만장자)",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135180866/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "장신영 첫째 아들, 중앙대·동국대 연기과 동시 합격…“자랑스럽다”",
+     "link": "https://www.segye.com/newsView/20261210503176"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "장신영 첫째 아들 정안 군, 중앙대·동국대 동시 합격 경사",
+     "link": "https://biz.heraldcorp.com/article/10964715"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'집 18채 보유' 윤문식, 재혼 앞두고 6채씩 아들·딸에 증여",
+     "link": "https://www.newsis.com/view/NISX20261211_0003904906"
     }
    ]
   },
@@ -814,20 +846,20 @@
    ]
   },
   {
-   "kw": "만원",
+   "kw": "깜짝",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
     "연합뉴스",
-    "한국경제",
-    "헤럴드경제"
+    "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+     "title": "[가요소식] 세븐틴 민규, 솔로 신곡 '헬렐레' 깜짝 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261210143600005"
     },
     {
      "src": "한국경제",
@@ -835,47 +867,14 @@
      "link": "https://www.hankyung.com/article/2026121009267"
     },
     {
-     "src": "헤럴드경제",
-     "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
-     "link": "https://biz.heraldcorp.com/article/10965493"
-    },
-    {
-     "src": "뉴시스",
-     "title": "박진영, 독립유공자 후손에 5100만원 기부…'유퀴즈' 상금 보태",
-     "link": "https://www.newsis.com/view/NISX20261210_0003903518"
-    }
-   ]
-  },
-  {
-   "kw": "민지",
-   "nsrc": 4,
-   "srcs": [
-    "연합뉴스",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
-    },
-    {
-     "src": "한겨레",
-     "title": "‘반쪽’ 뉴진스 파행…NYT “민지·하니, 팀 참여 거듭 요청”",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291447.html"
-    },
-    {
      "src": "한국경제",
-     "title": "뉴진스, 내년 해린·혜인 2인 컴백…민지 배우·하니 솔로로",
-     "link": "https://www.hankyung.com/article/202612086618H"
+     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
+     "link": "https://www.hankyung.com/article/2026120360937"
+    },
+    {
+     "src": "SBS",
+     "title": "이승기, 서울대어린이병원서 깜짝 공연…\"연말에 좋은 추억 주고자\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887870&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -913,68 +912,134 @@
    ]
   },
   {
-   "kw": "기록",
+   "kw": "발매",
    "nsrc": 4,
    "srcs": [
     "SBS",
     "뉴시스",
-    "세계일보",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
-    },
-    {
-     "src": "세계일보",
-     "title": "‘크리스마스 여왕’ 머라이어 캐리, 올해도 연말 장악…빌보드 기록 경신",
-     "link": "https://www.segye.com/newsView/20261210511305"
-    },
-    {
-     "src": "세계일보",
-     "title": "1000회 맞은 EBS ‘명의’…19년간 980여명 의사 만나 담은 생명의 기록",
-     "link": "https://www.segye.com/newsView/20261210511300"
-    },
-    {
-     "src": "SBS",
-     "title": "BTS 월드투어 '아리랑', 누적 매출 7천700억 이상 기록",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885847&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "이혜영",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
     "동아일보",
-    "세계일보",
     "조선일보"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "이혜영, 지드래곤 따라 명품백 샀다가 후회…딸도 거절",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135181437/1"
+     "title": "이게 바로 ‘더 높은 곳을 향한 멋’…에이티즈, 日 싱글 내년 2월 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135182784/1"
     },
     {
-     "src": "세계일보",
-     "title": "이혜영, 30년 모은 명품백 컬렉션 공개…“다 팔면 굶어 죽진 않을 것”",
-     "link": "https://www.segye.com/newsView/20261211502648"
+     "src": "동아일보",
+     "title": "투모로우바이투게더, 올해 발매 음반 모두 日 플래티넘",
+     "link": "https://sports.donga.com/ent/article/all/20261210/135180695/1"
+    },
+    {
+     "src": "SBS",
+     "title": "노브레인, 30주년 기념 앨범 'Part.0' 발매…창단 멤버 차승우 참여",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885254&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "이혜영, 30년 모은 명품백 공개…\"다 팔면 굶어 죽진 않을 것\"",
-     "link": "https://www.newsis.com/view/NISX20261211_0003904615"
+     "title": "효린, 신곡 발매 기념 깜짝 버스킹…겨울 감성",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905063"
+    }
+   ]
+  },
+  {
+   "kw": "하정우",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "황보라, 하정우♥차정원 결혼 미리 알았다…“정이랑도 알고 있어”",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135181936/1"
+    },
+    {
+     "src": "SBS",
+     "title": "결혼 앞둔 하정우, 첫 광고 연출로 대상…누적 조회수 1300만 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886252&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "12월 결혼 하정우·차정원…황보라 \"난 알고 있었다\"",
+     "link": "https://www.newsis.com/view/NISX20261211_0003904959"
+    },
+    {
+     "src": "뉴시스",
+     "title": "하정우, 광고 연출로 상 받았다…공공브랜드대상서 대상",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903155"
+    }
+   ]
+  },
+  {
+   "kw": "아이유",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
+     "link": "https://www.hankyung.com/article/202612113787H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘3336만 팔로워’ 아이유 인스타 전격 삭제…컴백 신호탄?",
+     "link": "https://biz.heraldcorp.com/article/10966224"
+    },
+    {
+     "src": "뉴시스",
+     "title": "아이유, 인스타 게시물 전부 삭제…내년 정규 6집 컴백 예고?",
+     "link": "https://www.newsis.com/view/NISX20261211_0003904710"
+    },
+    {
+     "src": "뉴시스",
+     "title": "숨 고른 아이유, 6년 만에 정규 낸다",
+     "link": "https://www.newsis.com/view/NISX20261210_0003904342"
+    }
+   ]
+  },
+  {
+   "kw": "이윤석",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "이윤석, 30대부터 시작된 탈모…“미용실 가도 스타일링 안 나와”",
+     "link": "https://www.segye.com/newsView/20261211502512"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“어머니가 보고 우셨다” 이윤석 탈모 공개…이경규도 까맣게 몰랐다",
+     "link": "https://biz.heraldcorp.com/article/10966499"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'54세' 이윤석, 탈모 이렇게 심했나 \"30대부터 시작\"",
+     "link": "https://www.newsis.com/view/NISX20261210_0003904527"
     },
     {
      "src": "조선일보",
-     "title": "'54세' 이혜영, 30년 명품백 소개하려 파격 블랙 시스루…\"섹시하고 관능미 있잖아요\"",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/HBSGMZDDHBTDIYTGMQ4GMZTGGI/"
+     "title": "54세 이윤석, 충격 탈모 근황…이경규 “짠하다 윤형빈 때문에 들통나”[핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/MRQTSOBZGEZWKNRRGYZDCMLDGY/"
     }
    ]
   },
@@ -1111,6 +1176,39 @@
    ]
   },
   {
+   "kw": "만원",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
+     "link": "https://biz.heraldcorp.com/article/10965493"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박진영, 독립유공자 후손에 5100만원 기부…'유퀴즈' 상금 보태",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903518"
+    }
+   ]
+  },
+  {
    "kw": "도전",
    "nsrc": 4,
    "srcs": [
@@ -1177,72 +1275,6 @@
    ]
   },
   {
-   "kw": "열었다",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[공식] 지드래곤 이적설에 소속사 입 열었다…“계약 종료·이적 논의 사실무근”",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135181870/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "비밀 모임 폭로했다가 유튜브 중단?…타일러, 직접 입 열었다",
-     "link": "https://www.hankyung.com/article/202612100928H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "타일러, '유튜브 채널 외압설'에 입 열었다",
-     "link": "https://www.newsis.com/view/NISX20261210_0003902782"
-    },
-    {
-     "src": "조선일보",
-     "title": "“내가 진짜 깐다” 이지아, 트랜스젠더설에 입 열었다 “진짜 믿는 사람들 있어”[핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/MYYDGYRXGIZGEYJSGA4DGZRUGM/"
-    }
-   ]
-  },
-  {
-   "kw": "소속사",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[공식] 지드래곤 이적설에 소속사 입 열었다…“계약 종료·이적 논의 사실무근”",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135181870/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "박미선, 새 소속사 전속계약... 항암치료 중에도 방송투혼",
-     "link": "https://biz.heraldcorp.com/article/10965510"
-    },
-    {
-     "src": "뉴시스",
-     "title": "미노이, 전 소속사 대표 저격…\"경찰서 안 가려고 나쁘다\"",
-     "link": "https://www.newsis.com/view/NISX20261211_0003904632"
-    },
-    {
-     "src": "조선일보",
-     "title": "미노이, 광고노쇼가 자랑인가…前 소속사 대표 공개저격 \"경찰서 안가려고\"",
-     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/11/MVQTKNBVG4ZWMMTCGUYTGMJRMQ/"
-    }
-   ]
-  },
-  {
    "kw": "사실무근",
    "nsrc": 4,
    "srcs": [
@@ -1305,39 +1337,6 @@
      "src": "조선일보",
      "title": "'54세' 이혜영, 30년 명품백 소개하려 파격 블랙 시스루…\"섹시하고 관능미 있잖아요\"",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/HBSGMZDDHBTDIYTGMQ4GMZTGGI/"
-    }
-   ]
-  },
-  {
-   "kw": "이지아",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "이지아 트젠 루머 “주민번호 뒷자리 ‘1’이라…” [DA클립]",
-     "link": "https://sports.donga.com/ent/article/all/20261210/135180448/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "이지아, 트랜스젠더설부터 복제인간설까지…“진짜 믿는 사람들 있었다”",
-     "link": "https://www.segye.com/newsView/20261211502965"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이지아, 트랜스젠더설 해명 \"지인한테 묻더라\"",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904483"
-    },
-    {
-     "src": "조선일보",
-     "title": "“내가 진짜 깐다” 이지아, 트랜스젠더설에 입 열었다 “진짜 믿는 사람들 있어”[핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/MYYDGYRXGIZGEYJSGA4DGZRUGM/"
     }
    ]
   }
