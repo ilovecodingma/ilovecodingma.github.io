@@ -113,7 +113,7 @@ function renderJail() {
   $('#jail-filter').innerHTML = [['all', '전체'], ['trans', '초월'], ['named', '네임드'], ['gen', '범용'], ['orange', '오렌지']].map(([k, j]) => `<button data-f="${k}" class="${filter === k ? 'on' : ''} f-${k}">${j}<b>${cnt[k] || 0}</b></button>`).join('');
   $$('#jail-filter button').forEach(b => b.onclick = () => { filter = b.dataset.f; renderJail(); bindCards(); });
   const no = cnt.orange || 0;
-  $('#jail-bulk').innerHTML = no ? `<div class="bulk"><span>오렌지 ${no}명. 소모품. 두면 유지비만 나간다.</span><button data-b="massacre">큰 솥에 대량 조리 <small>+${no * 10}G</small></button><button data-b="mash">사료 냄비(먹이) <small>마왕군↑</small></button></div>` : '';
+  $('#jail-bulk').innerHTML = no ? `<div class="bulk"><span>오렌지 ${no}명. 소모품. 두면 유지비만 나간다.</span><button data-b="massacre">큰 솥에 여물 쑤기 <small>+${no * 10}G · 마왕군↑</small></button></div>` : '';
   $$('#jail-bulk [data-b]').forEach(b => b.onclick = () => run(C.bulkOrange(b.dataset.b)));
   const f = u => filter === 'all' || (filter === 'gen' ? u.generic && u.g !== 'orange' : u.g === filter);
   $('#jail-grid').innerHTML = s.jail.filter(f).sort((a, b) => order.indexOf(a.g) - order.indexOf(b.g)).map(u => card(u)).join('') || '<p class="empty">감옥이 비었다.</p>';
@@ -142,9 +142,9 @@ function renderFac() {
     const d = F[f], c = s.coop[f], req = s.req.find(q => q.fac === f);
     const exs = exOf(f).map(e => `<button class="fx" data-ex="${e.id}" ${C.open(e.id) ? '' : 'disabled'}><b>${e.label}</b><small>${C.open(e.id) ? e.note + (C.CFG.rent[e.id] ? ` · ${C.CFG.rent[e.id].days}일 · 자리 ${(s.out || []).filter(o => o.ex === e.id).length}/${C.CFG.rent[e.id].cap}` : '') + (C.CFG.demand[e.id] ? ` · 이번 달 남은 수요 ${C.demandLeft(e.id)}/${C.CFG.demand[e.id]}` : '') : C.CFG.unlock[e.id] + '일째에 해금'}</small></button>`).join('');
     const no = s.jail.filter(u => u.g === 'orange').length;
-    const extra3 = f === 'kitchen' ? `<button class="fx" data-b="massacre"><b>오렌지 대량 조리 (큰 솥)</b><small>전원 한꺼번에 · 1명 10G · 시세 영향 없음 · 지금 ${no}명</small></button>` : '';
+    const extra3 = '';
     const extra2 = f === 'assoc' ? `<button class="fx" data-b="bundle" ${C.open('bundle') ? '' : 'disabled'}><b>오렌지 묶어 팔기 (창녀 도매)</b><small>${C.open('bundle') ? `5명 단위 · 1명 10G · 지금 ${no}명` : C.CFG.unlock.bundle + '일째에 해금'}</small></button>` : '';
-    const extra = f === 'barn' ? `<button class="fx" data-b="mash" ${C.open('mash') ? '' : 'disabled'}><b>오렌지를 사료 냄비로</b><small>무료 · 마물 먹이(마왕군↑)</small></button><button class="fx" data-b="grind" ${C.open('grind') ? '' : 'disabled'}><b>오렌지를 분쇄기로</b><small>무료 · 마물 먹이(마왕군↑)</small></button>` : '';
+    const extra = f === 'barn' ? `<button class="fx" data-b="massacre"><b>오렌지로 여물 쑤기 (큰 솥)</b><small>전원 한꺼번에 · 마물 사료 · 1명 10G · 마왕군↑ · 지금 ${no}명</small></button>` : '';
     const P = C.CFG.prep, dst = f === 'kitchen' ? 'cook' : f === 'slaughter' ? 'meat' : '', kl = (s.kprep || []).map((k, i) => [k, i]).filter(([k]) => (k.dest || 'cook') === dst), kp = kl.length ? `<div class="kp"><h4>손질 중 ${kl.length}명</h4>${kl.map(([k, i]) => { const done = k.step >= P.length, mul = C.CFG.prepMul.base + C.CFG.prepMul.per * k.step;
       return `<div class="kp-r"><img src="${C.img(k.u)}"><div class="kp-i"><b>${k.u.name}</b><small>${k.dest === 'meat' ? '오크 도축 대기' : `요리장 주문: ${C.genreName(k.dish)}`}${k.dead ? ' · <span style="color:#ff6a5a">절명</span>' : ''}</small><div class="kp-st">${P.map((p, j) => `<em class="${j < k.step ? 'on' : ''}">${p.ko}</em>`).join('')}</div></div>
       <div class="kp-b">${done ? '' : `<button data-kp="${i}" data-kpa="step">${P[k.step].ko}</button>`}<button data-kp="${i}" data-kpa="cook" class="${done ? 'primary' : 'ghost'}">${k.dest === 'meat' ? (done ? '목 긋기' : '바로 도축') : done ? '조리' : '바로 조리'}<small>고기값 ×${mul.toFixed(1)}</small></button></div></div>`; }).join('')}</div>` : '';
