@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>마장전희 목업</title>
+<link rel="stylesheet" href="style.css?v=1211w">
+</head>
+<body>
+<div id="title">
+  <div class="t-bg"><img src="cg/_npc/N01a_demon_lord.webp" onerror="this.style.display='none'"></div>
+  <div class="t-in"><div class="t-logo"><small>魔装戦姫 · MASOU SENKI</small>마장전희<em>― 간수장이 던전의 주인이 되기까지 ―</em></div>
+  <div class="t-menu"><button data-t="new">처음부터</button><button data-t="cont">이어하기</button><button data-t="load">불러오기</button><button data-t="dex">회상</button><button data-t="cfg">설정</button></div>
+  <div class="t-foot">체험판 ver.0.1  /  성인용 작품입니다</div></div>
+</div>
+<div id="sys" class="hide"><div class="sys-in"></div></div>
+<header id="top">
+  <div class="date"><div id="h-date"></div><div id="h-chap"></div></div>
+  <div class="balance">
+    <div class="bl-row"><span class="side d">마왕군 <b id="h-dp"></b><i id="h-rank" class="rank"></i></span><span class="mid" id="h-raidin"></span><span class="side r"><b id="h-rp"></b> 토벌대</span></div>
+    <div class="gauge"><i id="g-d"></i><i id="g-r"></i><em id="g-mark"></em></div>
+  </div>
+  <div class="res">
+    <span class="pill gold" title="소지금">◆<b id="h-gold"></b></span>
+    <span class="pill ess" title="엑기스">⚗<b id="h-ess"></b></span>
+    <span class="pill rel" title="협회 관계">협<b id="h-rel"></b></span>
+    <span class="pill sus" title="마왕의 의심">의<b id="h-sus"></b></span><span class="pill dem" title="간수장 쪽 힘 (마왕 몰래 모음)">간<b id="h-mine"></b></span>
+    <span class="pill arm" title="연구소 병력">병<b id="h-army"></b></span>
+    <span class="pill lv" title="간수장">간수장 Lv<b id="h-lv"></b></span>
+    <button id="btn-menu" class="pill menu" title="메뉴">☰</button>
+  </div>
+</header>
+
+<main>
+  <section id="tab-jail" class="tab on">
+    <div class="jail-hero"><img src="cg/_bg/BG01_jail.webp" onerror="this.parentNode.style.display='none'"><div class="jh-t"><b>감옥</b><span>간수장의 관할. 숙소의 아이 말고는 모두 여기서 호그타이.</span></div></div>
+    <div class="bar"><h2>감옥</h2><span id="jail-cap" class="sub"></span></div>
+    <div id="jail-filter" class="chips"></div>
+    <div id="jail-bulk"></div>
+    <div class="grid" id="jail-grid"></div>
+  </section>
+  <section id="tab-fac" class="tab"><div id="fac"></div></section>
+  <section id="tab-dorm" class="tab">
+    <div class="bar"><h2>숙소</h2><span class="sub">엔트리 5 + 예비 5. 마왕성에 나가는 건 엔트리뿐. 숙소의 아이를 감옥으로 돌려보내면 그 자리에서 정신이 무너진다.</span></div>
+    <h3 class="dh">엔트리</h3><div class="grid big" id="dorm-grid"></div>
+    <h3 class="dh">예비</h3><div class="grid" id="dorm-res"></div>
+  </section>
+  <section id="tab-news" class="tab">
+    <div class="bar"><h2>의뢰·사건</h2></div>
+    <div id="quests"></div><ol id="log"></ol>
+  </section>
+  <section id="tab-dex" class="tab"><div id="dex"></div></section>
+  <section id="tab-castle" class="tab"><div id="castle"></div></section>
+</main>
+
+<nav id="nav">
+  <button data-tab="jail" class="on"><i>⛓</i>감옥</button>
+  <button data-tab="fac"><i>⚒</i>시설</button>
+  <button data-tab="dorm"><i>❦</i>숙소</button>
+  <button data-tab="news"><i>✉</i>의뢰<em id="n-badge"></em></button>
+  <button data-tab="dex"><i>❖</i>회상</button>
+  <button data-tab="castle"><i>♜</i>마왕성</button>
+</nav>
+<div id="advance"><button id="btn-skip">다음 사건까지 ▶▶</button><button id="btn-next"><span>다음 날로</span><small id="next-sub"></small></button></div>
+
+<div id="toasts"></div>
+<div id="panel" class="hide"><div class="sheet" id="panel-in"></div></div>
+
+<div id="viewer" class="hide">
+  <img id="v-img" alt="">
+  <div class="v-ctrl"><span id="v-count"></span><button id="v-auto">AUTO</button><button id="v-log">LOG</button><button id="v-hide">HIDE</button><button id="v-skip">SKIP ▶▶</button></div>
+  <div id="v-backlog" class="hide"><div class="bl-in"></div></div>
+  <div id="v-box"><div id="v-name"></div><div id="v-text"></div><div class="v-next">▼</div></div>
+</div>
+
+<script src="data/game_data.js?v=1211w"></script>
+<script src="story.js?v=1211w"></script>
+<script src="core.js?v=1211w"></script>
+<script src="ui.js?v=1211w"></script>
+</body>
+</html>
