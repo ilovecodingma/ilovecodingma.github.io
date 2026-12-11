@@ -1,7 +1,42 @@
 {
- "at": "2026-12-11 17:30",
+ "at": "2026-12-11 18:30",
  "nitems": 519,
  "cands": [
+  {
+   "kw": "기부",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 16,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김유정, 독립운동 교육·후손 지원에 1억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261211117500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "수색대 출신 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261211108100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
+    }
+   ]
+  },
   {
    "kw": "매출",
    "nsrc": 6,
@@ -73,40 +108,6 @@
    ]
   },
   {
-   "kw": "기부",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 14,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김유정, 독립운동 교육·후손 지원에 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261211117500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "수색대 출신 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261211108100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
-    }
-   ]
-  },
-  {
    "kw": "결혼",
    "nsrc": 5,
    "srcs": [
@@ -116,7 +117,7 @@
     "세계일보",
     "한국경제"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
      "src": "동아일보",
@@ -277,36 +278,36 @@
    ]
   },
   {
-   "kw": "눈물",
+   "kw": "조세호",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
+    "세계일보",
     "조선일보",
-    "한국경제"
+    "헤럴드경제"
    ],
    "n": 7,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "류효영, 이태성과 데이트 중 눈물 “사실 가족들이 방송 보고…” (신랑수업2)",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135185269/1"
+     "title": "‘조폭 친분설’ 조세호, 악플에 속앓이…“왜 이렇게 나를 미워할까”",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135184750/1"
     },
     {
      "src": "동아일보",
-     "title": "박서진, 국가대표 무대 앞두고 대참사…박효정 결국 눈물",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135183525/1"
+     "title": "조세호, 악플러 얼마나 많길래…“가서 보라, 얼마나 많은데”",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135184705/1"
     },
     {
-     "src": "한국경제",
-     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
-     "link": "https://www.hankyung.com/article/2026112860637"
+     "src": "세계일보",
+     "title": "조세호, 조폭 친분 논란 후 심경 고백…“굉장히 불안해졌다”",
+     "link": "https://www.segye.com/newsView/20261211511388"
     },
     {
-     "src": "SBS",
-     "title": "'비서진' 류현진 \"한화 우승하면 대성통곡할 것\"…'두산 팬' 이서진마저 \"나도 눈물 나겠다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888358&plink=RSSLINK&cooper=RSSREADER"
+     "src": "헤럴드경제",
+     "title": "조세호 ‘조폭 연루설’ 악플에 심경고백…“왜 이렇게 날 싫어할까”",
+     "link": "https://biz.heraldcorp.com/article/10966749"
     }
    ]
   },
@@ -379,6 +380,40 @@
    ]
   },
   {
+   "kw": "눈물",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "류효영, 이태성과 데이트 중 눈물 “사실 가족들이 방송 보고…” (신랑수업2)",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135185269/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
+     "link": "https://www.hankyung.com/article/2026112860637"
+    },
+    {
+     "src": "SBS",
+     "title": "'비서진' 류현진 \"한화 우승하면 대성통곡할 것\"…'두산 팬' 이서진마저 \"나도 눈물 나겠다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888358&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "구준엽, 故서희원 떠나보내고 30년 친구 앞에서 눈물",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905413"
+    }
+   ]
+  },
+  {
    "kw": "독립운동",
    "nsrc": 5,
    "srcs": [
@@ -409,6 +444,40 @@
      "src": "SBS",
      "title": "김유정, 독립운동 관련 사업에 1억 원 기부…'100일의 거짓말' 종영 후 조용한 선행",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889179&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "출신",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "수색대 출신 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261211108100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘수색대 출신’ 김수현, 지뢰 폭발 부상 장병에 3억 기부 [DA피플]",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135185941/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“술집 출신 의심” 차희연, ‘나솔’ 女출연자에 막말…비난 폭발 “그게 할 말이냐”",
+     "link": "https://biz.heraldcorp.com/article/10966988"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'수색대 출신' 김수현, 北 지뢰 부상 장병 치료 위해 3억 기부",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905495"
     }
    ]
   },
@@ -578,6 +647,39 @@
    ]
   },
   {
+   "kw": "김수현",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "수색대 출신 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261211108100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘수색대 출신’ 김수현, 지뢰 폭발 부상 장병에 3억 기부 [DA피플]",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135185941/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스] 소속사도 몰랐다…김수현 3억·김유정 1억 '조용한 기부'",
+     "link": "https://www.newsis.com/view/NISX20261211_0003904869"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'수색대 출신' 김수현, 北 지뢰 부상 장병 치료 위해 3억 기부",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905495"
+    }
+   ]
+  },
+  {
    "kw": "키즈",
    "nsrc": 4,
    "srcs": [
@@ -644,35 +746,35 @@
    ]
   },
   {
-   "kw": "조세호",
+   "kw": "지드래곤",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
-    "동아일보",
-    "세계일보",
+    "조선일보",
+    "한국경제",
     "헤럴드경제"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "‘조폭 친분설’ 조세호, 악플에 속앓이…“왜 이렇게 나를 미워할까”",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135184750/1"
+     "src": "한국경제",
+     "title": "\"난 한 마디도\"…지드래곤, 소속사 이적설 부인 속 SNS 보니",
+     "link": "https://www.hankyung.com/article/202612114046H"
     },
     {
-     "src": "동아일보",
-     "title": "조세호, 악플러 얼마나 많길래…“가서 보라, 얼마나 많은데”",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135184705/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "조세호, 조폭 친분 논란 후 심경 고백…“굉장히 불안해졌다”",
-     "link": "https://www.segye.com/newsView/20261211511388"
+     "src": "한국경제",
+     "title": "갤럭시코퍼, '매출 80%' 지드래곤 이적설에 \"계약 유지 중\"",
+     "link": "https://www.hankyung.com/article/202612113563H"
     },
     {
      "src": "헤럴드경제",
-     "title": "조세호 ‘조폭 연루설’ 악플에 심경고백…“왜 이렇게 날 싫어할까”",
-     "link": "https://biz.heraldcorp.com/article/10966749"
+     "title": "“GD 매출 비중 75~80%” …갤럭시코퍼, 지드래곤 이적설에 선긋기 “사실무근”",
+     "link": "https://biz.heraldcorp.com/article/10966451"
+    },
+    {
+     "src": "뉴시스",
+     "title": "대성이 여장한 줄…지드래곤도 반응한 대만 여배우",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905000"
     }
    ]
   },
@@ -710,6 +812,72 @@
    ]
   },
   {
+   "kw": "지뢰",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "수색대 출신 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261211108100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘수색대 출신’ 김수현, 지뢰 폭발 부상 장병에 3억 기부 [DA피플]",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135185941/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'수색대 출신' 김수현, 北 지뢰 부상 장병 치료 위해 3억 기부",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905495"
+    },
+    {
+     "src": "조선일보",
+     "title": "'수색대 출신' 김수현, 北 지뢰 부상 장병 치료 위해 3억 기부",
+     "link": "https://www.chosun.com/entertainments/celebrity/2026/12/11/5XG2ZTNOPBAT7ODFVS5LL2XX3Q/"
+    }
+   ]
+  },
+  {
+   "kw": "별세",
+   "nsrc": 4,
+   "srcs": [
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'아메리칸 파이' 싱어송라이터 돈 매클레인 별세…향년 81세",
+     "link": "https://www.yna.co.kr/view/AKR20261211017200075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'춤추는 대수사선' 서장역 日배우 기타무라 소이치로 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261210035100073"
+    },
+    {
+     "src": "한겨레",
+     "title": "윤석열이 바이든 앞에서 열창한 ‘아메리칸 파이’…원곡자 돈 매클린 별세",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291592.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "한국전 참전한 '배트맨 집사', 마이클 케인 별세…향년 93세",
+     "link": "https://www.hankyung.com/article/2026120255341"
+    }
+   ]
+  },
+  {
    "kw": "깜짝",
    "nsrc": 4,
    "srcs": [
@@ -739,39 +907,6 @@
      "src": "SBS",
      "title": "이승기, 서울대어린이병원서 깜짝 공연…\"연말에 좋은 추억 주고자\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887870&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "인증",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "스트레이 키즈, 일본레코드협회 '밀리언' 인증",
-     "link": "https://www.yna.co.kr/view/AKR20261210078500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[게시판] JYP, 부패 방지 국제 인증 최신 규격으로 갱신",
-     "link": "https://www.yna.co.kr/view/AKR20261208048800005"
-    },
-    {
-     "src": "한국경제",
-     "title": "하츠투하츠, 일본 데뷔하자마자 일본레코드협회 '골드' 인증",
-     "link": "https://www.hankyung.com/article/202612101010H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘음주운전’ 이용규 실형 구형된 날…아내 유하나는 맥주잔 인증",
-     "link": "https://biz.heraldcorp.com/article/10964675"
     }
    ]
   },
@@ -809,6 +944,72 @@
    ]
   },
   {
+   "kw": "인증",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "스트레이 키즈, 일본레코드협회 '밀리언' 인증",
+     "link": "https://www.yna.co.kr/view/AKR20261210078500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[게시판] JYP, 부패 방지 국제 인증 최신 규격으로 갱신",
+     "link": "https://www.yna.co.kr/view/AKR20261208048800005"
+    },
+    {
+     "src": "한국경제",
+     "title": "하츠투하츠, 일본 데뷔하자마자 일본레코드협회 '골드' 인증",
+     "link": "https://www.hankyung.com/article/202612101010H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘음주운전’ 이용규 실형 구형된 날…아내 유하나는 맥주잔 인증",
+     "link": "https://biz.heraldcorp.com/article/10964675"
+    }
+   ]
+  },
+  {
+   "kw": "연말",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 이승윤, 내일 연말 단독 콘서트 '0'",
+     "link": "https://www.yna.co.kr/view/AKR20261210049100005"
+    },
+    {
+     "src": "한국경제",
+     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
+     "link": "https://www.hankyung.com/article/202612023787H"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘크리스마스 여왕’ 머라이어 캐리, 올해도 연말 장악…빌보드 기록 경신",
+     "link": "https://www.segye.com/newsView/20261210511305"
+    },
+    {
+     "src": "뉴시스",
+     "title": "홍이삭, 연말 소극장 콘서트 '결' 오늘 개막…9회 전석 매진",
+     "link": "https://www.newsis.com/view/NISX20261211_0003906034"
+    }
+   ]
+  },
+  {
    "kw": "이윤석",
    "nsrc": 4,
    "srcs": [
@@ -842,13 +1043,46 @@
    ]
   },
   {
-   "kw": "출신",
+   "kw": "몰랐다",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "신동, 테슬라 불법 개조 홍보 논란에 고개 숙였다 “안전 문제 몰랐다”",
+     "link": "https://www.segye.com/newsView/20261210519020"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“어머니가 보고 우셨다” 이윤석 탈모 공개…이경규도 까맣게 몰랐다",
+     "link": "https://biz.heraldcorp.com/article/10966499"
+    },
+    {
+     "src": "SBS",
+     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스] 소속사도 몰랐다…김수현 3억·김유정 1억 '조용한 기부'",
+     "link": "https://www.newsis.com/view/NISX20261211_0003904869"
+    }
+   ]
+  },
+  {
+   "kw": "수색대",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
+    "동아일보",
     "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
+    "조선일보"
    ],
    "n": 4,
    "headlines": [
@@ -858,9 +1092,42 @@
      "link": "https://www.yna.co.kr/view/AKR20261211108100005"
     },
     {
-     "src": "헤럴드경제",
-     "title": "“술집 출신 의심” 차희연, ‘나솔’ 女출연자에 막말…비난 폭발 “그게 할 말이냐”",
-     "link": "https://biz.heraldcorp.com/article/10966988"
+     "src": "동아일보",
+     "title": "‘수색대 출신’ 김수현, 지뢰 폭발 부상 장병에 3억 기부 [DA피플]",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135185941/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'수색대 출신' 김수현, 北 지뢰 부상 장병 치료 위해 3억 기부",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905495"
+    },
+    {
+     "src": "조선일보",
+     "title": "'수색대 출신' 김수현, 北 지뢰 부상 장병 치료 위해 3억 기부",
+     "link": "https://www.chosun.com/entertainments/celebrity/2026/12/11/5XG2ZTNOPBAT7ODFVS5LL2XX3Q/"
+    }
+   ]
+  },
+  {
+   "kw": "부상",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "수색대 출신 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261211108100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘수색대 출신’ 김수현, 지뢰 폭발 부상 장병에 3억 기부 [DA피플]",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135185941/1"
     },
     {
      "src": "뉴시스",
@@ -1040,39 +1307,6 @@
    ]
   },
   {
-   "kw": "연말",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 이승윤, 내일 연말 단독 콘서트 '0'",
-     "link": "https://www.yna.co.kr/view/AKR20261210049100005"
-    },
-    {
-     "src": "한국경제",
-     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
-     "link": "https://www.hankyung.com/article/202612023787H"
-    },
-    {
-     "src": "세계일보",
-     "title": "‘크리스마스 여왕’ 머라이어 캐리, 올해도 연말 장악…빌보드 기록 경신",
-     "link": "https://www.segye.com/newsView/20261210511305"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이승윤, 오늘부터 연말 단독 콘서트 연다",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905439"
-    }
-   ]
-  },
-  {
    "kw": "친구",
    "nsrc": 4,
    "srcs": [
@@ -1102,233 +1336,6 @@
      "src": "조선일보",
      "title": "구준엽, 故서희원 떠나보내고 30년 친구 앞에서 눈물",
      "link": "https://www.chosun.com/entertainments/2026/12/11/2DMLCPFQB5GNND4YX4ZCNIWLO4/"
-    }
-   ]
-  },
-  {
-   "kw": "소속사",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "\"난 한 마디도\"…지드래곤, 소속사 이적설 부인 속 SNS 보니",
-     "link": "https://www.hankyung.com/article/202612114046H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "박미선, 새 소속사 전속계약... 항암치료 중에도 방송투혼",
-     "link": "https://biz.heraldcorp.com/article/10965510"
-    },
-    {
-     "src": "뉴시스",
-     "title": "미노이, 전 소속사 대표 저격…\"경찰서 안 가려고 나쁘다\"",
-     "link": "https://www.newsis.com/view/NISX20261211_0003904632"
-    },
-    {
-     "src": "조선일보",
-     "title": "김수현, 지뢰 폭발 발목 절단 장병들에 3억 기부 \"소속사 모르게 개인적 후원\" [공식입장]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/MQZTQYJXGE4GGOBRG42TAZRYHA/"
-    }
-   ]
-  },
-  {
-   "kw": "탈모",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "이윤석, 30대부터 시작된 탈모…“미용실 가도 스타일링 안 나와”",
-     "link": "https://www.segye.com/newsView/20261211502512"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“어머니가 보고 우셨다” 이윤석 탈모 공개…이경규도 까맣게 몰랐다",
-     "link": "https://biz.heraldcorp.com/article/10966499"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'54세' 이윤석, 탈모 이렇게 심했나 \"30대부터 시작\"",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904527"
-    },
-    {
-     "src": "조선일보",
-     "title": "54세 이윤석, 충격 탈모 근황…이경규 “짠하다 윤형빈 때문에 들통나”[핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/MRQTSOBZGEZWKNRRGYZDCMLDGY/"
-    }
-   ]
-  },
-  {
-   "kw": "몰랐다",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "신동, 테슬라 불법 개조 홍보 논란에 고개 숙였다 “안전 문제 몰랐다”",
-     "link": "https://www.segye.com/newsView/20261210519020"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“어머니가 보고 우셨다” 이윤석 탈모 공개…이경규도 까맣게 몰랐다",
-     "link": "https://biz.heraldcorp.com/article/10966499"
-    },
-    {
-     "src": "SBS",
-     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "신동, 테슬라 '후진음 끄기' 불법 개조 영상 사과…\"법적 기준 몰랐다\"",
-     "link": "https://www.newsis.com/view/NISX20261210_0003903611"
-    }
-   ]
-  },
-  {
-   "kw": "가능한",
-   "nsrc": 3,
-   "srcs": [
-    "연합뉴스",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 美시카고영화비평가협회 외국어 작품상 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261211087200075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 美흑인영화비평가협회서 최우수 해외영화 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261210033900075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "오바마가 꼽은 올해의 영화 '가능한 사랑'…총 17편 추천",
-     "link": "https://www.yna.co.kr/view/AKR20261209078300075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 韓 첫 골든글로브 여우주연상 후보…'가능한 사랑' 파죽지세(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166052075"
-    }
-   ]
-  },
-  {
-   "kw": "미모",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "HK직캠|장혜진, '세월을 거스르는 눈부신 미모'",
-     "link": "https://www.hankyung.com/article/202611297563H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'210만원 니트' 수지·장원영, 같은 옷 다른 미모…극과 극",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905778"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김희선, 90년대 감성 소환…\"미모 여전하네\"",
-     "link": "https://www.newsis.com/view/NISX20261211_0003904809"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]트와이스 미사모 미나-사나, 심쿵 미모",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/11/MI4DANJUMQ2TIZBZGQ4WIYZWGQ/"
-    }
-   ]
-  },
-  {
-   "kw": "수상",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 美시카고영화비평가협회 외국어 작품상 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261211087200075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "CGV, 극장 산업 전시회 '시네아시아'서 올해의 극장상 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261210165300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 美흑인영화비평가협회서 최우수 해외영화 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261210033900075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[게시판] 티빙 오리지널, 6년 연속 해외 시상식 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261208081800017"
-    }
-   ]
-  },
-  {
-   "kw": "뉴진스",
-   "nsrc": 3,
-   "srcs": [
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "하이브, 민희진 '풋옵션' 2심서 \"뉴진스 빼가기 새 증거 확보\"",
-     "link": "https://www.yna.co.kr/view/AKR20261209120800004"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
     }
    ]
   }
