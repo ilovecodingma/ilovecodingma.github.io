@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11 19:30",
+ "at": "2026-12-11 20:30",
  "nitems": 519,
  "cands": [
   {
@@ -39,25 +39,21 @@
   },
   {
    "kw": "결혼",
-   "nsrc": 5,
+   "nsrc": 6,
    "srcs": [
     "SBS",
     "뉴시스",
     "동아일보",
     "세계일보",
+    "조선일보",
     "한국경제"
    ],
-   "n": 11,
+   "n": 12,
    "headlines": [
     {
      "src": "동아일보",
      "title": "라붐 출신 유정 웨딩화보, ♥동갑내기 금융맨과 12일 결혼",
      "link": "https://sports.donga.com/ent/article/all/20261211/135186407/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "황보라, 하정우♥차정원 결혼 미리 알고 있었다…정이랑도? (전현무계획4)",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135183686/1"
     },
     {
      "src": "한국경제",
@@ -68,6 +64,46 @@
      "src": "한국경제",
      "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
      "link": "https://www.hankyung.com/article/202611307975H"
+    },
+    {
+     "src": "세계일보",
+     "title": "이경실, 딸 혼전동거에 찬성…“결혼 후 헤어지는 것보다는 낫다”",
+     "link": "https://www.segye.com/newsView/20261210505015"
+    }
+   ]
+  },
+  {
+   "kw": "최초",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 골든글로브 후보에 \"특별한 순간…최초 수식어 부담도\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208003400075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
+    },
+    {
+     "src": "동아일보",
+     "title": "태진아·이수연, 61세 나이 차…‘불후’ 15년 역사상 최초",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135185165/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
+     "link": "https://www.hankyung.com/article/2026120255271"
     }
    ]
   },
@@ -106,6 +142,40 @@
    ]
   },
   {
+   "kw": "위해",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘일본行’ 논란 덮은 김유정의 선행, 독립운동가 후손 위해 1억 쾌척",
+     "link": "https://biz.heraldcorp.com/article/10966896"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
+     "link": "https://biz.heraldcorp.com/article/10965493"
+    },
+    {
+     "src": "SBS",
+     "title": "박진영, 5천100만 원 기부…독립 유공자 후손들 위해",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887869&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "매출",
    "nsrc": 5,
    "srcs": [
@@ -140,11 +210,11 @@
    ]
   },
   {
-   "kw": "위해",
+   "kw": "출신",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
+    "동아일보",
     "연합뉴스",
     "조선일보",
     "헤럴드경제"
@@ -153,23 +223,23 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+     "title": "수색대 출신 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261211108100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "라붐 출신 유정 웨딩화보, ♥동갑내기 금융맨과 12일 결혼",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135186407/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘수색대 출신’ 김수현, 지뢰 폭발 부상 장병에 3억 기부 [DA피플]",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135185941/1"
     },
     {
      "src": "헤럴드경제",
-     "title": "‘일본行’ 논란 덮은 김유정의 선행, 독립운동가 후손 위해 1억 쾌척",
-     "link": "https://biz.heraldcorp.com/article/10966896"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
-     "link": "https://biz.heraldcorp.com/article/10965493"
-    },
-    {
-     "src": "SBS",
-     "title": "박진영, 5천100만 원 기부…독립 유공자 후손들 위해",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887869&plink=RSSLINK&cooper=RSSREADER"
+     "title": "“술집 출신 의심” 차희연, ‘나솔’ 女출연자에 막말…비난 폭발 “그게 할 말이냐”",
+     "link": "https://biz.heraldcorp.com/article/10966988"
     }
    ]
   },
@@ -204,74 +274,6 @@
      "src": "한겨레",
      "title": "‘100일의 거짓말’ 배우 박진영, 독립운동가 후손들에 기부금",
      "link": "https://www.hani.co.kr/arti/culture/entertainment/1291477.html"
-    }
-   ]
-  },
-  {
-   "kw": "최초",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 골든글로브 후보에 \"특별한 순간…최초 수식어 부담도\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208003400075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
-    },
-    {
-     "src": "동아일보",
-     "title": "태진아·이수연, 61세 나이 차…‘불후’ 15년 역사상 최초",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135185165/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
-     "link": "https://www.hankyung.com/article/2026120255271"
-    }
-   ]
-  },
-  {
-   "kw": "출신",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "수색대 출신 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261211108100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "라붐 출신 유정 웨딩화보, ♥동갑내기 금융맨과 12일 결혼",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135186407/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘수색대 출신’ 김수현, 지뢰 폭발 부상 장병에 3억 기부 [DA피플]",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135185941/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“술집 출신 의심” 차희연, ‘나솔’ 女출연자에 막말…비난 폭발 “그게 할 말이냐”",
-     "link": "https://biz.heraldcorp.com/article/10966988"
     }
    ]
   },
@@ -507,6 +509,72 @@
      "src": "연합뉴스",
      "title": "밴드 라쿠나 \"전원 군 제대 후 첫 컴백, 무대 가장 그리웠죠\"",
      "link": "https://www.yna.co.kr/view/AKR20261207085500005"
+    }
+   ]
+  },
+  {
+   "kw": "혜리",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "혜리, 시상식 자세 논란에 직접 사과…“다 변명이고 내 잘못”",
+     "link": "https://www.segye.com/newsView/20261211508027"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘안방인 듯 척’ 시상식 자세 논란 혜리 “어깨랑 목이 안 좋은 상태였다”",
+     "link": "https://biz.heraldcorp.com/article/10966519"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "너무 편한 자세였나…혜리, 시상식서 뜻밖의 태도 논란",
+     "link": "https://biz.heraldcorp.com/article/10966251"
+    },
+    {
+     "src": "뉴시스",
+     "title": "혜리 \"첫 녹화 앞두고 설렘·긴장 교차\"…'스타일 워즈' 종영",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905338"
+    }
+   ]
+  },
+  {
+   "kw": "기안",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 유스피어, 기안84 기획 신곡 '사랑타령' 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261211100200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘바타♥’ 지예은 팩폭, 기안84→김신영 다 긁혔다 (나혼산)",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135186477/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "기안84, 10살 동생 지예은 청첩장에 만감 교차 (나혼산)",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135184533/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "보육원 기부에 썼던 기안84 그림이 1억5000만원에…당근 매물 뜨자 들썩인 이유",
+     "link": "https://www.segye.com/newsView/20261203518392"
     }
    ]
   },
@@ -775,35 +843,35 @@
    ]
   },
   {
-   "kw": "혜리",
+   "kw": "후손",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "세계일보",
-    "조선일보",
+    "연합뉴스",
     "헤럴드경제"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
-     "src": "세계일보",
-     "title": "혜리, 시상식 자세 논란에 직접 사과…“다 변명이고 내 잘못”",
-     "link": "https://www.segye.com/newsView/20261211508027"
+     "src": "연합뉴스",
+     "title": "김유정, 독립운동 교육·후손 지원에 1억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261211117500005"
     },
     {
      "src": "헤럴드경제",
-     "title": "‘안방인 듯 척’ 시상식 자세 논란 혜리 “어깨랑 목이 안 좋은 상태였다”",
-     "link": "https://biz.heraldcorp.com/article/10966519"
+     "title": "‘일본行’ 논란 덮은 김유정의 선행, 독립운동가 후손 위해 1억 쾌척",
+     "link": "https://biz.heraldcorp.com/article/10966896"
     },
     {
      "src": "헤럴드경제",
-     "title": "너무 편한 자세였나…혜리, 시상식서 뜻밖의 태도 논란",
-     "link": "https://biz.heraldcorp.com/article/10966251"
+     "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
+     "link": "https://biz.heraldcorp.com/article/10965493"
     },
     {
-     "src": "뉴시스",
-     "title": "혜리 \"첫 녹화 앞두고 설렘·긴장 교차\"…'스타일 워즈' 종영",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905338"
+     "src": "SBS",
+     "title": "박진영, 독립유공자 후손 위해 5,100만 원 기부…'유퀴즈' 상금에 사비 보탰다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886246&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -841,39 +909,6 @@
    ]
   },
   {
-   "kw": "후손",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김유정, 독립운동 교육·후손 지원에 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261211117500005"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘일본行’ 논란 덮은 김유정의 선행, 독립운동가 후손 위해 1억 쾌척",
-     "link": "https://biz.heraldcorp.com/article/10966896"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "박진영 ‘친일파’ 연기하더니…독립유공자 후손 위해 5100만원 기부",
-     "link": "https://biz.heraldcorp.com/article/10965493"
-    },
-    {
-     "src": "SBS",
-     "title": "박진영, 독립유공자 후손 위해 5,100만 원 기부…'유퀴즈' 상금에 사비 보탰다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886246&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "지뢰",
    "nsrc": 4,
    "srcs": [
@@ -903,39 +938,6 @@
      "src": "조선일보",
      "title": "'수색대 출신' 김수현, 北 지뢰 부상 장병 치료 위해 3억 기부",
      "link": "https://www.chosun.com/entertainments/celebrity/2026/12/11/5XG2ZTNOPBAT7ODFVS5LL2XX3Q/"
-    }
-   ]
-  },
-  {
-   "kw": "기안",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 유스피어, 기안84 기획 신곡 '사랑타령' 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261211100200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘바타♥’ 지예은 팩폭, 기안84→김신영 다 긁혔다 (나혼산)",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135186477/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "기안84, 10살 동생 지예은 청첩장에 만감 교차 (나혼산)",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135184533/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "보육원 기부에 썼던 기안84 그림이 1억5000만원에…당근 매물 뜨자 들썩인 이유",
-     "link": "https://www.segye.com/newsView/20261203518392"
     }
    ]
   },
@@ -973,39 +975,6 @@
    ]
   },
   {
-   "kw": "스트레이",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "스트레이 키즈, 일본레코드협회 '밀리언' 인증",
-     "link": "https://www.yna.co.kr/view/AKR20261210078500005"
-    },
-    {
-     "src": "한국경제",
-     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
-     "link": "https://www.hankyung.com/article/202612023787H"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 스트레이 키즈 방찬 '강렬한 카리스마'",
-     "link": "https://www.segye.com/newsView/20261211509429"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 스트레이 키즈 필릭스 '강렬한 카리스마'",
-     "link": "https://www.segye.com/newsView/20261211509347"
-    }
-   ]
-  },
-  {
    "kw": "인증",
    "nsrc": 4,
    "srcs": [
@@ -1035,6 +1004,39 @@
      "src": "헤럴드경제",
      "title": "‘음주운전’ 이용규 실형 구형된 날…아내 유하나는 맥주잔 인증",
      "link": "https://biz.heraldcorp.com/article/10964675"
+    }
+   ]
+  },
+  {
+   "kw": "스트레이",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "스트레이 키즈, 일본레코드협회 '밀리언' 인증",
+     "link": "https://www.yna.co.kr/view/AKR20261210078500005"
+    },
+    {
+     "src": "한국경제",
+     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
+     "link": "https://www.hankyung.com/article/202612023787H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 스트레이 키즈 방찬 '강렬한 카리스마'",
+     "link": "https://www.segye.com/newsView/20261211509429"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 스트레이 키즈 필릭스 '강렬한 카리스마'",
+     "link": "https://www.segye.com/newsView/20261211509347"
     }
    ]
   },
@@ -1138,39 +1140,6 @@
    ]
   },
   {
-   "kw": "이윤석",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "이윤석, 30대부터 시작된 탈모…“미용실 가도 스타일링 안 나와”",
-     "link": "https://www.segye.com/newsView/20261211502512"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“어머니가 보고 우셨다” 이윤석 탈모 공개…이경규도 까맣게 몰랐다",
-     "link": "https://biz.heraldcorp.com/article/10966499"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'54세' 이윤석, 탈모 이렇게 심했나 \"30대부터 시작\"",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904527"
-    },
-    {
-     "src": "조선일보",
-     "title": "“100만 돌파 눈앞” 이윤석, 역시 이경규의 30년 충신…가발 벗고 조회수 터졌다[Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/GY4WIYRVGBSTAOJVG44DGMZZGE/"
-    }
-   ]
-  },
-  {
    "kw": "몰랐다",
    "nsrc": 4,
    "srcs": [
@@ -1204,7 +1173,7 @@
    ]
   },
   {
-   "kw": "수색대",
+   "kw": "부상",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1237,7 +1206,7 @@
    ]
   },
   {
-   "kw": "부상",
+   "kw": "수색대",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1332,6 +1301,39 @@
      "src": "뉴시스",
      "title": "'100일의 거짓말' 속 진심…김유정, 독립운동 후손 등에 1억 기부",
      "link": "https://www.newsis.com/view/NISX20261211_0003905825"
+    }
+   ]
+  },
+  {
+   "kw": "친구",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "친구 잃은 고등학생과 딸 잃은 엄마의 서툰 연대…'마우스'",
+     "link": "https://www.yna.co.kr/view/AKR20261209121600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "박정수, 네덜란드 식비에 충격…“이제 컵라면만 먹어!” (그냥사람친구)",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135183704/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "구준엽, 故서희원 떠나보내고 30년 친구 앞에서 눈물",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905413"
+    },
+    {
+     "src": "조선일보",
+     "title": "구준엽, 故서희원 떠나보내고 30년 친구 앞에서 눈물",
+     "link": "https://www.chosun.com/entertainments/2026/12/11/2DMLCPFQB5GNND4YX4ZCNIWLO4/"
     }
    ]
   }
