@@ -498,9 +498,9 @@ function heroDrink() { if (st.essence < 1) return { err: '엑기스가 없다' }
 function bulkOrange(kind) {
   const os = st.jail.filter(u => u.g === 'orange'); if (!os.length) return { err: '오렌지가 없다' };
   if (kind === 'massacre') { // 집단 도축: 오렌지 전원을 마물 고기로 — 시세 하락·수요 제한 없음, 푼돈이지만 확실
-    const v = os.length * CFG.grade.orange.meat; st.gold += v; st.dp += os.length * 2; addCoop('slaughter', CFG.coop.per); st.q.bulk++; if (st.ds) st.ds.act += os.length;
-    st.jail = st.jail.filter(u => u.g !== 'orange'); log(`오렌지 ${os.length}명 집단 도축  +${v}G`, 'em'); const ev = []; checkQuests(ev); const u = os[0];
-    return { lines: [{ who: FAC.slaughter.boss, text: `【집단 도축】줄줄이 매달린 ${os.length}명. 오크 도축장이 한 명씩 셀 것도 없이 갈고리를 밀어 넣는다. 한 명 10G, 묶어서 ${v}G.`, img: jailImg(u) }, ...ev] };
+    const v = os.length * CFG.grade.orange.meat; st.gold += v; st.dp += os.length * 2; addCoop('kitchen', CFG.coop.per); st.q.bulk++; if (st.ds) st.ds.act += os.length;
+    st.jail = st.jail.filter(u => u.g !== 'orange'); log(`오렌지 ${os.length}명 대량 조리(큰 솥)  +${v}G`, 'em'); const ev = []; checkQuests(ev); const u = os[0];
+    st.seen['_mass'] = 1; return { lines: [{ who: FAC.kitchen.boss, text: `【대량 조리】${os.length}명을 한꺼번에 큰 솥에 집어넣는다. 셀 것도 없이 뚜껑을 덮고 불을 올린다. 한 명 10G, 한 솥에 ${v}G.`, img: 'cg/_bg/GBR_mass.webp' }, ...ev] };
   }
   if (kind === 'bundle') { // 협회 경유 창녀 묶음 판매: 5명 단위로만, 값은 도축과 비슷
     if (!open('bundle')) return { err: `${CFG.unlock.bundle}일째에 해금` };
