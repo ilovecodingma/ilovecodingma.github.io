@@ -251,10 +251,10 @@
 "BC3x_hook_3",
 "BC3x_hook_4",
 "BC4_drain2_1",
-"BC5_pale_1",
-"BC5_pale_2",
-"BC5_pale_3",
-"BC5_pale_4",
+"BC5_pale2_1",
+"BC5_pale2_2",
+"BC5_pale2_3",
+"BC5_pale2_4",
 "KP4x_burst_1",
 "KP4x_burst_2",
 "KP4x_burst_3",
@@ -3173,12 +3173,17 @@
 "FX0p_potion",
 "FX0h2_beads",
 "FX0b_sealed",
-"FX2_before"
+"FX2_before",
+"FX2_in"
 ],
 "water_feed": [
 "WT1_water",
 "WT2_weigh",
 "WT2b_vomit"
+],
+"assoc_toilet": [
+"RT1d_lieL",
+"RT2_pee"
 ],
 "fertilizer": [
 "NPR15_plant"
@@ -3505,7 +3510,9 @@
 "SEQ_HH_08_birth1",
 "SEQ_HH_09_birth2",
 "SEQ_HH_b3_blood",
-"SEQ_HH_b4_crown"
+"SEQ_HH_b4_crown",
+"SEQ_HH_b5_out",
+"SEQ_HH_b6_deflate"
 ],
 "strangle": [
 "ST_d0a_wait_glass",
@@ -3573,7 +3580,9 @@
 "SEQ_HH_07_todeliv",
 "SEQ_HH_08_birth1",
 "SEQ_HH_09_birth2",
-"SEQ_HH_b3_blood"
+"SEQ_HH_b3_blood",
+"SEQ_HH_b4_crown",
+"SEQ_HH_b5_out"
 ],
 "strangle": [
 "ST_d0a_wait_glass",
@@ -3644,7 +3653,9 @@
 "SEQ_HH_08_birth1",
 "SEQ_HH_09_birth2",
 "SEQ_HH_b3_blood",
-"SEQ_HH_b4_crown"
+"SEQ_HH_b4_crown",
+"SEQ_HH_b5_out",
+"SEQ_HH_b6_deflate"
 ],
 "strangle": [
 "ST_d0a_wait_glass",
@@ -3707,7 +3718,9 @@
 "SEQ_HH_07_todeliv",
 "SEQ_HH_08_birth1",
 "SEQ_HH_09_birth2",
-"SEQ_HH_b3_blood"
+"SEQ_HH_b3_blood",
+"SEQ_HH_b4_crown",
+"SEQ_HH_b5_out"
 ],
 "strangle": [
 "ST_d0a_wait_glass",
