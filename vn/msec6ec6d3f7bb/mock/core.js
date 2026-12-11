@@ -497,11 +497,16 @@ function enchant(u) {
 function heroDrink() { if (st.essence < 1) return { err: '엑기스가 없다' }; st.essence--; gainExp(40); return {}; }
 function bulkOrange(kind) {
   const os = st.jail.filter(u => u.g === 'orange'); if (!os.length) return { err: '오렌지가 없다' };
-  if (kind === 'massacre') { // 집단 도축: 오렌지 전원을 마물 고기로 — 시세 하락·수요 제한 없음, 푼돈이지만 확실
-    const v = os.length * CFG.grade.orange.meat; st.gold += v; st.dp += os.length * 2; addCoop('barn', CFG.coop.per); st.q.bulk++; if (st.ds) st.ds.act += os.length;
-    st.jail = st.jail.filter(u => u.g !== 'orange'); log(`오렌지 ${os.length}명 여물 쑤기(큰 솥)  +${v}G`, 'em'); const ev = []; checkQuests(ev); const u = os[0];
-    st.seen['_mass'] = 1; return { lines: [{ who: FAC.barn.boss, text: `【여물 쑤기】${os.length}명을 한꺼번에 큰 솥에 집어넣는다. 사람 먹을 요리가 아니다. 마물들에게 줄 여물이다. 셀 것도 없이 불을 올린다. 한 명 10G, 한 솥에 ${v}G · 마왕군 +${os.length * 2}.`, img: 'cg/_bg/GBR_mass.webp' }, ...ev] };
+  if (kind === 'massacre') { // 소모품 마지막(12/11): 오크가 방패에 묶어 살아있는 방패로 들고 다닌다. 효과는 돈+마왕군
+    const v = os.length * CFG.grade.orange.meat; st.gold += v; st.dp += os.length * 2; addCoop('slaughter', CFG.coop.per); st.q.bulk++; if (st.ds) st.ds.act += os.length;
+    st.jail = st.jail.filter(u => u.g !== 'orange'); log(`오렌지 ${os.length}명 방패로 내줌  +${v}G`, 'em'); const ev = []; checkQuests(ev);
+    const sh = os.map(u => [u, vcode(u, 'SH7')]).filter(x => x[1]), cr = os.map(u => [u, vcode(u, 'SH8_carry')]).find(x => x[1]), lines = [];
+    lines.push({ who: FAC.slaughter.boss, text: `【방패 매달기】오크들이 ${os.length}명을 하나씩 방패에 묶는다. 인질이자 살아있는 방패다. 한 명 10G, 모두 ${v}G · 마왕군 +${os.length * 2}.`, img: cr ? img(cr[0], cr[1]) : sh.length ? img(sh[0][0], sh[0][1]) : 'cg/_bg/GBR_mass.webp' });
+    sh.slice(0, 3).forEach(([u, c], j) => { st.seen[u.id + '/' + c] = 1; lines.push({ who: '', text: j ? '' : '화살이 날아든다. 방패에 묶인 몸을 꿰뚫고 방패에 박힌다. 오크는 아랑곳없이 방패를 든 채 전진한다.', img: img(u, c) }); });
+    if (cr) st.seen[cr[0].id + '/' + cr[1]] = 1;
+    return { lines: [...lines, ...ev] };
   }
+
   if (kind === 'bundle') { // 협회 경유 창녀 묶음 판매: 5명 단위로만, 값은 도축과 비슷
     if (!open('bundle')) return { err: `${CFG.unlock.bundle}일째에 해금` };
     const n = Math.floor(os.length / 5) * 5; if (!n) return { err: `5명 단위로만 넘긴다 (지금 ${os.length}명)` };
