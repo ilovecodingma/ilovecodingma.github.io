@@ -1,7 +1,43 @@
 {
- "at": "2026-12-12 18:30",
+ "at": "2026-12-12 19:30",
  "nitems": 518,
  "cands": [
+  {
+   "kw": "투어",
+   "nsrc": 7,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 13,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
+     "link": "https://www.yna.co.kr/view/AKR20261212041000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 연간 투어 매출 7천761억원 세계 1위…빌보드 사상 최대",
+     "link": "https://www.yna.co.kr/view/AKR20261209060400005"
+    }
+   ]
+  },
   {
    "kw": "빌보드",
    "nsrc": 7,
@@ -75,41 +111,6 @@
    ]
   },
   {
-   "kw": "투어",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
-     "link": "https://www.yna.co.kr/view/AKR20261212041000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 연간 투어 매출 7천761억원 세계 1위…빌보드 사상 최대",
-     "link": "https://www.yna.co.kr/view/AKR20261209060400005"
-    }
-   ]
-  },
-  {
    "kw": "결혼",
    "nsrc": 6,
    "srcs": [
@@ -120,7 +121,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 12,
    "headlines": [
     {
      "src": "동아일보",
@@ -687,6 +688,39 @@
    ]
   },
   {
+   "kw": "지예은",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "기안84, ‘바타♥’ 지예은 결혼에 현실 자각…“나이 확 느껴져”",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188349/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "지예은·바타, 오늘 결혼…“서로 의지하며 잘 살겠다”",
+     "link": "https://biz.heraldcorp.com/article/10967355"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스] 지예은♥바타 오늘 결혼",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906325"
+    },
+    {
+     "src": "뉴시스",
+     "title": "지예은·바타, 오늘 결혼…\"알콩달콩 잘 살겠다\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906210"
+    }
+   ]
+  },
+  {
    "kw": "공연",
    "nsrc": 4,
    "srcs": [
@@ -786,6 +820,105 @@
    ]
   },
   {
+   "kw": "주년",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "노브레인, 30주년 앨범 '파트.0'…창단 멤버 차승우 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261209079500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "투모로우바이투게더, 유엔본부 연설…\"유니세프 80주년 기념\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208025200371"
+    },
+    {
+     "src": "SBS",
+     "title": "노브레인, 30주년 기념 앨범 'Part.0' 발매…창단 멤버 차승우 참여",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885254&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "바타",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "기안84, ‘바타♥’ 지예은 결혼에 현실 자각…“나이 확 느껴져”",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188349/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "지예은·바타, 오늘 결혼…“서로 의지하며 잘 살겠다”",
+     "link": "https://biz.heraldcorp.com/article/10967355"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스] 지예은♥바타 오늘 결혼",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906325"
+    },
+    {
+     "src": "뉴시스",
+     "title": "지예은·바타, 오늘 결혼…\"알콩달콩 잘 살겠다\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906210"
+    }
+   ]
+  },
+  {
+   "kw": "분노",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘김연경의 역대급 분노 폭발’ 원더독스 단체 기합까지? (신인감독 김연경)",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188083/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "아이들 슈화, 악의적 합성 사진에 분노 “거지 같은 인생 재밌냐”",
+     "link": "https://www.segye.com/newsView/20261211502843"
+    },
+    {
+     "src": "뉴시스",
+     "title": "정지선, MZ 직원 요구에 분노 \"결혼식날 매장 문 닫아달라더라\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906442"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김원효 분노 \"초대권 이벤트 당첨자 4명 전원 불참 통보\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906395"
+    }
+   ]
+  },
+  {
    "kw": "최고의",
    "nsrc": 4,
    "srcs": [
@@ -852,39 +985,6 @@
    ]
   },
   {
-   "kw": "지예은",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "기안84, ‘바타♥’ 지예은 결혼에 현실 자각…“나이 확 느껴져”",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188349/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "지예은·바타, 오늘 결혼…“서로 의지하며 잘 살겠다”",
-     "link": "https://biz.heraldcorp.com/article/10967355"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 지예은♥바타 오늘 결혼",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906325"
-    },
-    {
-     "src": "뉴시스",
-     "title": "지예은·바타, 오늘 결혼…\"알콩달콩 잘 살겠다\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906210"
-    }
-   ]
-  },
-  {
    "kw": "눈물",
    "nsrc": 4,
    "srcs": [
@@ -918,68 +1018,35 @@
    ]
   },
   {
-   "kw": "분노",
+   "kw": "일본",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "‘김연경의 역대급 분노 폭발’ 원더독스 단체 기합까지? (신인감독 김연경)",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188083/1"
+     "src": "한국경제",
+     "title": "하츠투하츠, 일본 데뷔하자마자 일본레코드협회 '골드' 인증",
+     "link": "https://www.hankyung.com/article/202612101010H"
     },
     {
-     "src": "세계일보",
-     "title": "아이들 슈화, 악의적 합성 사진에 분노 “거지 같은 인생 재밌냐”",
-     "link": "https://www.segye.com/newsView/20261211502843"
-    },
-    {
-     "src": "뉴시스",
-     "title": "정지선, MZ 직원 요구에 분노 \"결혼식날 매장 문 닫아달라더라\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906442"
+     "src": "헤럴드경제",
+     "title": "‘일본行’ 논란 덮은 김유정의 선행, 독립운동가 후손 위해 1억 쾌척",
+     "link": "https://biz.heraldcorp.com/article/10966896"
     },
     {
      "src": "뉴시스",
-     "title": "김원효 분노 \"초대권 이벤트 당첨자 4명 전원 불참 통보\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906395"
-    }
-   ]
-  },
-  {
-   "kw": "같은",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "정시아, 24세 결혼 꿈꾸는 아들에 상처…“엄마 같은 여자면 이혼”",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135187907/1"
+     "title": "조혜련 \"일본 활동 때 우울증…살고 싶지 않았다\"",
+     "link": "https://www.newsis.com/view/NISX20261211_0003906133"
     },
     {
-     "src": "세계일보",
-     "title": "아이들 슈화, 악의적 합성 사진에 분노 “거지 같은 인생 재밌냐”",
-     "link": "https://www.segye.com/newsView/20261211502843"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김호진♥김지호, 결혼 25주년 은혼식…신혼부부 같은 다정함",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906447"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'210만원 니트' 수지·장원영, 같은 옷 다른 미모…극과 극",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905778"
+     "src": "조선일보",
+     "title": "[사진]엔하이픈, 일본 팬들 만나러 갑니다",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/12/MY4TKMRXGQYWMM3CMFTGEMRWGU/"
     }
    ]
   },
@@ -1017,68 +1084,101 @@
    ]
   },
   {
-   "kw": "바타",
+   "kw": "투모로우",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "조선일보",
-    "헤럴드경제"
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "투모로우바이투게더, 유엔본부 연설…\"유니세프 80주년 기념\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208025200371"
+    },
+    {
+     "src": "동아일보",
+     "title": "투모로우바이투게더, 유엔서 울림 전했다…“여러분은 혼자가 아니다”",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135187836/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "투모로우바이투게더, 美 '징글볼 투어' 첫 출격…팀·솔로 6곡 선사",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906486"
+    },
+    {
+     "src": "뉴시스",
+     "title": "투모로우바이투게더(TXT), UN총회장 울린 연대…\"도움 청하는 건 용기\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906222"
+    }
+   ]
+  },
+  {
+   "kw": "바이투게",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "투모로우바이투게더, 유엔본부 연설…\"유니세프 80주년 기념\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208025200371"
+    },
+    {
+     "src": "동아일보",
+     "title": "투모로우바이투게더, 유엔서 울림 전했다…“여러분은 혼자가 아니다”",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135187836/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "투모로우바이투게더, 美 '징글볼 투어' 첫 출격…팀·솔로 6곡 선사",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906486"
+    },
+    {
+     "src": "뉴시스",
+     "title": "투모로우바이투게더(TXT), UN총회장 울린 연대…\"도움 청하는 건 용기\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906222"
+    }
+   ]
+  },
+  {
+   "kw": "같은",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "기안84, ‘바타♥’ 지예은 결혼에 현실 자각…“나이 확 느껴져”",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188349/1"
+     "title": "정시아, 24세 결혼 꿈꾸는 아들에 상처…“엄마 같은 여자면 이혼”",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135187907/1"
     },
     {
-     "src": "헤럴드경제",
-     "title": "지예은·바타, 오늘 결혼…“서로 의지하며 잘 살겠다”",
-     "link": "https://biz.heraldcorp.com/article/10967355"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 지예은♥바타 오늘 결혼",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906325"
+     "src": "세계일보",
+     "title": "아이들 슈화, 악의적 합성 사진에 분노 “거지 같은 인생 재밌냐”",
+     "link": "https://www.segye.com/newsView/20261211502843"
     },
     {
      "src": "뉴시스",
-     "title": "지예은·바타, 오늘 결혼…\"알콩달콩 잘 살겠다\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906210"
-    }
-   ]
-  },
-  {
-   "kw": "일본",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "하츠투하츠, 일본 데뷔하자마자 일본레코드협회 '골드' 인증",
-     "link": "https://www.hankyung.com/article/202612101010H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘일본行’ 논란 덮은 김유정의 선행, 독립운동가 후손 위해 1억 쾌척",
-     "link": "https://biz.heraldcorp.com/article/10966896"
+     "title": "김호진♥김지호, 결혼 25주년 은혼식…신혼부부 같은 다정함",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906447"
     },
     {
      "src": "뉴시스",
-     "title": "조혜련 \"일본 활동 때 우울증…살고 싶지 않았다\"",
-     "link": "https://www.newsis.com/view/NISX20261211_0003906133"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]리센느 원이, 일본 잘 다녀올게요",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/12/MM4WCYLEGVRDKNDCGIZDSNJXGM/"
+     "title": "'210만원 니트' 수지·장원영, 같은 옷 다른 미모…극과 극",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905778"
     }
    ]
   },
@@ -1182,72 +1282,6 @@
    ]
   },
   {
-   "kw": "투모로우",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "투모로우바이투게더, 유엔본부 연설…\"유니세프 80주년 기념\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208025200371"
-    },
-    {
-     "src": "동아일보",
-     "title": "투모로우바이투게더, 유엔서 울림 전했다…“여러분은 혼자가 아니다”",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135187836/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "투모로우바이투게더(TXT), UN총회장 울린 연대…\"도움 청하는 건 용기\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906222"
-    },
-    {
-     "src": "조선일보",
-     "title": "투모로우바이투게더, 美 ‘징글볼 투어’ 첫 출격…팝스타들과 어깨 나란히",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/12/GJSGGZJYGBRGCY3GHFSTQM3CGE/"
-    }
-   ]
-  },
-  {
-   "kw": "바이투게",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "투모로우바이투게더, 유엔본부 연설…\"유니세프 80주년 기념\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208025200371"
-    },
-    {
-     "src": "동아일보",
-     "title": "투모로우바이투게더, 유엔서 울림 전했다…“여러분은 혼자가 아니다”",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135187836/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "투모로우바이투게더(TXT), UN총회장 울린 연대…\"도움 청하는 건 용기\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906222"
-    },
-    {
-     "src": "조선일보",
-     "title": "투모로우바이투게더, 美 ‘징글볼 투어’ 첫 출격…팝스타들과 어깨 나란히",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/12/GJSGGZJYGBRGCY3GHFSTQM3CGE/"
-    }
-   ]
-  },
-  {
    "kw": "배지현",
    "nsrc": 4,
    "srcs": [
@@ -1310,39 +1344,6 @@
      "src": "뉴시스",
      "title": "고현정 너무 앙상한 다리…2박3일 여행인데 옷 한가득",
      "link": "https://www.newsis.com/view/NISX20261211_0003906144"
-    }
-   ]
-  },
-  {
-   "kw": "방탄소년",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "방탄소년단 뷔, 말레이시아 팬덤 화력 이 정도…대형 전광판만 22개",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135187786/1"
-    },
-    {
-     "src": "SBS",
-     "title": "방탄소년단, 美 빌보드 연간 투어 매출 1위…누적 1조 원 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885108&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "방탄소년단, 빌보드·폴스타 연말투어 차트 동시 석권…\"韓 가수 최초\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906361"
-    },
-    {
-     "src": "조선일보",
-     "title": "방탄소년단, 美 빌보드 이어 폴스타 연말 투어 차트도 1위..\"韓 가수 최초\"[공식]",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/12/GQZTSZTBMY2DANZXMJRDCMLGMI/"
     }
    ]
   }
