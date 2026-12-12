@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13 00:30",
+ "at": "2026-12-13 01:30",
  "nitems": 496,
  "cands": [
   {
@@ -315,40 +315,6 @@
    ]
   },
   {
-   "kw": "만원",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
-    },
-    {
-     "src": "세계일보",
-     "title": "히밥, 5000만원 광고 논란에 입 열었다…“사칭 피해, 터무니없는 단가”",
-     "link": "https://www.segye.com/newsView/20261211509309"
-    },
-    {
-     "src": "뉴시스",
-     "title": "유재석, 무명 시절 행사비? 100만원…\"몇 년째 얘기하냐\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906498"
-    }
-   ]
-  },
-  {
    "kw": "위해",
    "nsrc": 5,
    "srcs": [
@@ -379,6 +345,40 @@
      "src": "SBS",
      "title": "박진영, 5천100만 원 기부…독립 유공자 후손들 위해",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887869&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "만원",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "세계일보",
+     "title": "히밥, 5000만원 광고 논란에 입 열었다…“사칭 피해, 터무니없는 단가”",
+     "link": "https://www.segye.com/newsView/20261211509309"
+    },
+    {
+     "src": "뉴시스",
+     "title": "유재석, 무명 시절 행사비? 100만원…\"몇 년째 얘기하냐\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906498"
     }
    ]
   },
@@ -518,7 +518,7 @@
    ]
   },
   {
-   "kw": "가능한",
+   "kw": "사랑",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -551,7 +551,7 @@
    ]
   },
   {
-   "kw": "사랑",
+   "kw": "가능한",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -592,8 +592,13 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 9,
+   "n": 10,
    "headlines": [
+    {
+     "src": "동아일보",
+     "title": "지예은♥바타, 울고 웃은 결혼식 현장…유재석 사회에 변우석·이광수까지",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135188565/1"
+    },
     {
      "src": "동아일보",
      "title": "기안84, ‘바타♥’ 지예은 결혼에 현실 자각…“나이 확 느껴져”",
@@ -608,11 +613,6 @@
      "src": "뉴시스",
      "title": "지예은♥바타 결혼식 공개…김종국 축가에 달달한 눈맞춤",
      "link": "https://www.newsis.com/view/NISX20261212_0003906496"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 지예은♥바타 오늘 결혼",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906325"
     }
    ]
   },
@@ -625,8 +625,13 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 9,
+   "n": 10,
    "headlines": [
+    {
+     "src": "동아일보",
+     "title": "지예은♥바타, 울고 웃은 결혼식 현장…유재석 사회에 변우석·이광수까지",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135188565/1"
+    },
     {
      "src": "동아일보",
      "title": "기안84, ‘바타♥’ 지예은 결혼에 현실 자각…“나이 확 느껴져”",
@@ -641,11 +646,6 @@
      "src": "뉴시스",
      "title": "지예은♥바타 결혼식 공개…김종국 축가에 달달한 눈맞춤",
      "link": "https://www.newsis.com/view/NISX20261212_0003906496"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 지예은♥바타 오늘 결혼",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906325"
     }
    ]
   },
@@ -1276,6 +1276,38 @@
    ]
   },
   {
+   "kw": "유재석",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "지예은♥바타, 울고 웃은 결혼식 현장…유재석 사회에 변우석·이광수까지",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135188565/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "유재석 ‘놀면 뭐하니?’, ’95 서울가요제 음원·굿즈 수익금 전액 기부",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135187913/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "“유재석, 성형과 교정 필요” ‘런닝맨’ 멤버들 내놓고 추천",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135187087/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "유재석, 무명 시절 행사비? 100만원…\"몇 년째 얘기하냐\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906498"
+    }
+   ]
+  },
+  {
    "kw": "뉴진스",
    "nsrc": 3,
    "srcs": [
@@ -1304,38 +1336,6 @@
      "src": "연합뉴스",
      "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
      "link": "https://www.yna.co.kr/view/AKR20261208113500005"
-    }
-   ]
-  },
-  {
-   "kw": "유재석",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "유재석 ‘놀면 뭐하니?’, ’95 서울가요제 음원·굿즈 수익금 전액 기부",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135187913/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "“유재석, 성형과 교정 필요” ‘런닝맨’ 멤버들 내놓고 추천",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135187087/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "유재석, 무명 시절 행사비? 100만원…\"몇 년째 얘기하냐\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906498"
-    },
-    {
-     "src": "조선일보",
-     "title": "'울컥한' 유재석, 출연료 직접 밝혔다 \"김종국 팬미팅 100만원 받아\"",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GMYDONLDGVRTAMZQGZSWEOBXME/"
     }
    ]
   }
