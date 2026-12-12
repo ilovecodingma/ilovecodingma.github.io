@@ -1,7 +1,42 @@
 {
- "at": "2026-12-12 08:30",
- "nitems": 512,
+ "at": "2026-12-12 09:30",
+ "nitems": 516,
  "cands": [
+  {
+   "kw": "결혼",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 17,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "정시아, 24세 결혼 꿈꾸는 아들에 상처…“엄마 같은 여자면 이혼”",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135187907/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "라붐 출신 유정 웨딩화보, ♥동갑내기 금융맨과 12일 결혼",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135186407/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
+     "link": "https://www.hankyung.com/article/2026120510567"
+    },
+    {
+     "src": "한국경제",
+     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
+     "link": "https://www.hankyung.com/article/202611307975H"
+    }
+   ]
+  },
   {
    "kw": "기부",
    "nsrc": 6,
@@ -13,7 +48,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 15,
+   "n": 16,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -142,36 +177,36 @@
    ]
   },
   {
-   "kw": "결혼",
+   "kw": "출신",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
+    "연합뉴스",
     "조선일보",
-    "한국경제"
+    "헤럴드경제"
    ],
-   "n": 14,
+   "n": 10,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "수색대 출신 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261211108100005"
+    },
     {
      "src": "동아일보",
      "title": "라붐 출신 유정 웨딩화보, ♥동갑내기 금융맨과 12일 결혼",
      "link": "https://sports.donga.com/ent/article/all/20261211/135186407/1"
     },
     {
-     "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
+     "src": "동아일보",
+     "title": "‘수색대 출신’ 김수현, 지뢰 폭발 부상 장병에 3억 기부 [DA피플]",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135185941/1"
     },
     {
-     "src": "한국경제",
-     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
-     "link": "https://www.hankyung.com/article/202611307975H"
-    },
-    {
-     "src": "SBS",
-     "title": "결혼 앞둔 하정우, 첫 광고 연출로 대상…누적 조회수 1300만 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886252&plink=RSSLINK&cooper=RSSREADER"
+     "src": "헤럴드경제",
+     "title": "“술집 출신 의심” 차희연, ‘나솔’ 女출연자에 막말…비난 폭발 “그게 할 말이냐”",
+     "link": "https://biz.heraldcorp.com/article/10966988"
     }
    ]
   },
@@ -206,74 +241,6 @@
      "src": "헤럴드경제",
      "title": "너무 편한 자세였나…혜리, 시상식서 뜻밖의 태도 논란",
      "link": "https://biz.heraldcorp.com/article/10966251"
-    }
-   ]
-  },
-  {
-   "kw": "출신",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "수색대 출신 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261211108100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "라붐 출신 유정 웨딩화보, ♥동갑내기 금융맨과 12일 결혼",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135186407/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘수색대 출신’ 김수현, 지뢰 폭발 부상 장병에 3억 기부 [DA피플]",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135185941/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“술집 출신 의심” 차희연, ‘나솔’ 女출연자에 막말…비난 폭발 “그게 할 말이냐”",
-     "link": "https://biz.heraldcorp.com/article/10966988"
-    }
-   ]
-  },
-  {
-   "kw": "기안",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 유스피어, 기안84 기획 신곡 '사랑타령' 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261211100200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘바타♥’ 지예은 팩폭, 기안84→김신영 다 긁혔다 (나혼산)",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135186477/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "기안84, 10살 동생 지예은 청첩장에 만감 교차 (나혼산)",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135184533/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "보육원 기부에 썼던 기안84 그림이 1억5000만원에…당근 매물 뜨자 들썩인 이유",
-     "link": "https://www.segye.com/newsView/20261203518392"
     }
    ]
   },
@@ -346,6 +313,40 @@
    ]
   },
   {
+   "kw": "기안",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 유스피어, 기안84 기획 신곡 '사랑타령' 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261211100200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘바타♥’ 지예은 팩폭, 기안84→김신영 다 긁혔다 (나혼산)",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135186477/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "보육원 기부에 썼던 기안84 그림이 1억5000만원에…당근 매물 뜨자 들썩인 이유",
+     "link": "https://www.segye.com/newsView/20261203518392"
+    },
+    {
+     "src": "뉴시스",
+     "title": "유스피어, 기안84 기획·소연 곡 '사랑타령' 25일 발매…'기안가요제'서 첫선",
+     "link": "https://www.newsis.com/view/NISX20261211_0003906118"
+    }
+   ]
+  },
+  {
    "kw": "위해",
    "nsrc": 5,
    "srcs": [
@@ -376,6 +377,40 @@
      "src": "SBS",
      "title": "박진영, 5천100만 원 기부…독립 유공자 후손들 위해",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887869&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "너무",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "원지·최지수, 아프리카서 돌발 상황…“너무 위험하다” (지구마불4)",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135186983/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "너무 편한 자세였나…혜리, 시상식서 뜻밖의 태도 논란",
+     "link": "https://biz.heraldcorp.com/article/10966251"
+    },
+    {
+     "src": "SBS",
+     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "고현정 너무 앙상한 다리…2박3일 여행인데 옷 한가득",
+     "link": "https://www.newsis.com/view/NISX20261211_0003906144"
     }
    ]
   },
@@ -414,40 +449,6 @@
    ]
   },
   {
-   "kw": "조세호",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘조폭 친분설’ 조세호, 악플에 속앓이…“왜 이렇게 나를 미워할까”",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135184750/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "조세호, 악플러 얼마나 많길래…“가서 보라, 얼마나 많은데”",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135184705/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "조세호, 조폭 친분 논란 후 심경 고백…“굉장히 불안해졌다”",
-     "link": "https://www.segye.com/newsView/20261211511388"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "조세호 ‘조폭 연루설’ 악플에 심경고백…“왜 이렇게 날 싫어할까”",
-     "link": "https://biz.heraldcorp.com/article/10966749"
-    }
-   ]
-  },
-  {
    "kw": "눈물",
    "nsrc": 5,
    "srcs": [
@@ -478,40 +479,6 @@
      "src": "SBS",
      "title": "'비서진' 류현진 \"한화 우승하면 대성통곡할 것\"…'두산 팬' 이서진마저 \"나도 눈물 나겠다\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888358&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "너무",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "원지·최지수, 아프리카서 돌발 상황…“너무 위험하다” (지구마불4)",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135186983/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "너무 편한 자세였나…혜리, 시상식서 뜻밖의 태도 논란",
-     "link": "https://biz.heraldcorp.com/article/10966251"
-    },
-    {
-     "src": "SBS",
-     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "고현정 너무 앙상한 다리…2박3일 여행인데 옷 한가득",
-     "link": "https://www.newsis.com/view/NISX20261211_0003906144"
     }
    ]
   },
@@ -553,10 +520,10 @@
    "kw": "사랑",
    "nsrc": 4,
    "srcs": [
+    "뉴시스",
     "동아일보",
     "연합뉴스",
-    "한국경제",
-    "헤럴드경제"
+    "한국경제"
    ],
    "n": 12,
    "headlines": [
@@ -612,6 +579,72 @@
      "src": "연합뉴스",
      "title": "머라이어 캐리 캐럴 '올 아이 원트 포…', 빌보드 싱글 차트 1위",
      "link": "https://www.yna.co.kr/view/AKR20261209062800005"
+    }
+   ]
+  },
+  {
+   "kw": "지예은",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘바타♥’ 지예은 팩폭, 기안84→김신영 다 긁혔다 (나혼산)",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135186477/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "지예은·바타, 오늘 결혼…“서로 의지하며 잘 살겠다”",
+     "link": "https://biz.heraldcorp.com/article/10967355"
+    },
+    {
+     "src": "뉴시스",
+     "title": "지예은·바타, 오늘 결혼…\"알콩달콩 잘 살겠다\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906210"
+    },
+    {
+     "src": "뉴시스",
+     "title": "기안84, 지예은 청모에서 연애 상담…\"결혼 어떻게 하냐\"",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905568"
+    }
+   ]
+  },
+  {
+   "kw": "넷플릭스",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "넷플릭스, 월드컵 중계권 확보…유료 OTT '시청 장벽' 논란",
+     "link": "https://www.yna.co.kr/view/AKR20261212005500075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[테크스냅] 넷플릭스, 정부 자살예방 캠페인 확산 동참",
+     "link": "https://www.yna.co.kr/view/AKR20261210059600017"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "넷플릭스 놀이터에 '아기상어 키즈 월드' 게임 출시",
+     "link": "https://www.yna.co.kr/view/AKR20261209056100017"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "넷플릭스 '흑백요리사' 시즌3, 내년 1월 5일 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261208070900005"
     }
    ]
   },
@@ -682,35 +715,35 @@
    ]
   },
   {
-   "kw": "지드래곤",
+   "kw": "바타",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
+    "동아일보",
     "조선일보",
-    "한국경제",
     "헤럴드경제"
    ],
    "n": 7,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "\"난 한 마디도\"…지드래곤, 소속사 이적설 부인 속 SNS 보니",
-     "link": "https://www.hankyung.com/article/202612114046H"
-    },
-    {
-     "src": "한국경제",
-     "title": "갤럭시코퍼, '매출 80%' 지드래곤 이적설에 \"계약 유지 중\"",
-     "link": "https://www.hankyung.com/article/202612113563H"
+     "src": "동아일보",
+     "title": "‘바타♥’ 지예은 팩폭, 기안84→김신영 다 긁혔다 (나혼산)",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135186477/1"
     },
     {
      "src": "헤럴드경제",
-     "title": "“GD 매출 비중 75~80%” …갤럭시코퍼, 지드래곤 이적설에 선긋기 “사실무근”",
-     "link": "https://biz.heraldcorp.com/article/10966451"
+     "title": "지예은·바타, 오늘 결혼…“서로 의지하며 잘 살겠다”",
+     "link": "https://biz.heraldcorp.com/article/10967355"
     },
     {
      "src": "뉴시스",
-     "title": "대성이 여장한 줄…지드래곤도 반응한 대만 여배우",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905000"
+     "title": "지예은·바타, 오늘 결혼…\"알콩달콩 잘 살겠다\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906210"
+    },
+    {
+     "src": "조선일보",
+     "title": "지예은·바타, 오늘 결혼…\"알콩달콩 잘 살겠다\"",
+     "link": "https://www.chosun.com/entertainments/2026/12/12/6ZBSVUMZBFG4PD2Y3IMZOGXWUQ/"
     }
    ]
   },
@@ -814,35 +847,68 @@
    ]
   },
   {
-   "kw": "공연",
+   "kw": "조세호",
    "nsrc": 4,
    "srcs": [
-    "SBS",
+    "뉴시스",
+    "동아일보",
     "세계일보",
-    "연합뉴스",
-    "조선일보"
+    "헤럴드경제"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "정기고 \"유행 타지 않는 재즈의 매력…AI시대, 공연 가치 커질 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208143400005"
+     "src": "동아일보",
+     "title": "‘조폭 친분설’ 조세호, 악플에 속앓이…“왜 이렇게 나를 미워할까”",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135184750/1"
     },
     {
-     "src": "연합뉴스",
-     "title": "오스트리아 일렉트로닉 듀오 HVOB, 내달 내한 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261207152100005"
+     "src": "동아일보",
+     "title": "조세호, 악플러 얼마나 많길래…“가서 보라, 얼마나 많은데”",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135184705/1"
     },
     {
      "src": "세계일보",
-     "title": "“짜치게 이게 뭐예요…” 이승환, ‘공연 취소’ 구미시장 증언에 한 말",
-     "link": "https://www.segye.com/newsView/20261211504831"
+     "title": "조세호, 조폭 친분 논란 후 심경 고백…“굉장히 불안해졌다”",
+     "link": "https://www.segye.com/newsView/20261211511388"
     },
     {
-     "src": "SBS",
-     "title": "이승기, 서울대어린이병원서 깜짝 공연…\"연말에 좋은 추억 주고자\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887870&plink=RSSLINK&cooper=RSSREADER"
+     "src": "헤럴드경제",
+     "title": "조세호 ‘조폭 연루설’ 악플에 심경고백…“왜 이렇게 날 싫어할까”",
+     "link": "https://biz.heraldcorp.com/article/10966749"
+    }
+   ]
+  },
+  {
+   "kw": "지드래곤",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "\"난 한 마디도\"…지드래곤, 소속사 이적설 부인 속 SNS 보니",
+     "link": "https://www.hankyung.com/article/202612114046H"
+    },
+    {
+     "src": "한국경제",
+     "title": "갤럭시코퍼, '매출 80%' 지드래곤 이적설에 \"계약 유지 중\"",
+     "link": "https://www.hankyung.com/article/202612113563H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“GD 매출 비중 75~80%” …갤럭시코퍼, 지드래곤 이적설에 선긋기 “사실무근”",
+     "link": "https://biz.heraldcorp.com/article/10966451"
+    },
+    {
+     "src": "뉴시스",
+     "title": "대성이 여장한 줄…지드래곤도 반응한 대만 여배우",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905000"
     }
    ]
   },
@@ -946,6 +1012,72 @@
    ]
   },
   {
+   "kw": "이혼",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "정시아, 24세 결혼 꿈꾸는 아들에 상처…“엄마 같은 여자면 이혼”",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135187907/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "박지윤, 이혼 소송 중 전한 근황…왼손 약지 반지 화제",
+     "link": "https://www.segye.com/newsView/20261211503317"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'최동석과 이혼 공방' 박지윤, 왼손 약지 반지 끼고 근황 공개",
+     "link": "https://www.newsis.com/view/NISX20261211_0003904679"
+    },
+    {
+     "src": "조선일보",
+     "title": "율희, 최민환과 이혼 후 홀로서기 성공했는데..또 안타까운 소식 \"봉합 수술\"[핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/HA2DANTEGYZDGNBRMVRDKMDDMU/"
+    }
+   ]
+  },
+  {
+   "kw": "폭발",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘수색대 출신’ 김수현, 지뢰 폭발 부상 장병에 3억 기부 [DA피플]",
+     "link": "https://sports.donga.com/ent/article/all/20261211/135185941/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“술집 출신 의심” 차희연, ‘나솔’ 女출연자에 막말…비난 폭발 “그게 할 말이냐”",
+     "link": "https://biz.heraldcorp.com/article/10966988"
+    },
+    {
+     "src": "뉴시스",
+     "title": "서인영, 위스키 사는 임시완에 \"꼴값을 떤다\" 폭발",
+     "link": "https://www.newsis.com/view/NISX20261211_0003906173"
+    },
+    {
+     "src": "조선일보",
+     "title": "김연경 감독, 경기전 비디오 미팅서 분노 폭발…단체 기합까지(‘신인감독2’)",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/12/MRQWIOLDMUYTKZRSMM3GMM3GMY/"
+    }
+   ]
+  },
+  {
    "kw": "이유",
    "nsrc": 4,
    "srcs": [
@@ -973,7 +1105,7 @@
     },
     {
      "src": "조선일보",
-     "title": "‘20년 우정’ 이서진·이서진, 필터없이 대하는 이유..“매일 지겹게 봤다” (‘그사친’)",
+     "title": "‘20년 우정’ 이서진·한지민, 필터없이 대하는 이유..“매일 지겹게 봤다”",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/12/MQZTQYRTMU4WINBWGVRDSZJVMU/"
     }
    ]
@@ -1012,7 +1144,7 @@
    ]
   },
   {
-   "kw": "일의",
+   "kw": "거짓말",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1045,7 +1177,7 @@
    ]
   },
   {
-   "kw": "거짓말",
+   "kw": "일의",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1177,72 +1309,6 @@
    ]
   },
   {
-   "kw": "폭발",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘수색대 출신’ 김수현, 지뢰 폭발 부상 장병에 3억 기부 [DA피플]",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135185941/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“술집 출신 의심” 차희연, ‘나솔’ 女출연자에 막말…비난 폭발 “그게 할 말이냐”",
-     "link": "https://biz.heraldcorp.com/article/10966988"
-    },
-    {
-     "src": "뉴시스",
-     "title": "서인영, 위스키 사는 임시완에 \"꼴값을 떤다\" 폭발",
-     "link": "https://www.newsis.com/view/NISX20261211_0003906173"
-    },
-    {
-     "src": "조선일보",
-     "title": "\"꼴값 떠네\" 서인영, '절친' 임시완 배우 일화에 폭발",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/MY4DGMTBMMYWGOJYGBSGKZTEGQ/"
-    }
-   ]
-  },
-  {
-   "kw": "조폭",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘조폭 친분설’ 조세호, 악플에 속앓이…“왜 이렇게 나를 미워할까”",
-     "link": "https://sports.donga.com/ent/article/all/20261211/135184750/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "조세호, 조폭 친분 논란 후 심경 고백…“굉장히 불안해졌다”",
-     "link": "https://www.segye.com/newsView/20261211511388"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "조세호 ‘조폭 연루설’ 악플에 심경고백…“왜 이렇게 날 싫어할까”",
-     "link": "https://biz.heraldcorp.com/article/10966749"
-    },
-    {
-     "src": "조선일보",
-     "title": "'조세호 아내♥' 정수지, '조폭 연루설·악플' 겪는 남편 걱정 \"밖에선 조심해\" [핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/HBSTEM3GHBQWIZRYGYZDANRRGE/"
-    }
-   ]
-  },
-  {
    "kw": "선행",
    "nsrc": 4,
    "srcs": [
@@ -1272,72 +1338,6 @@
      "src": "조선일보",
      "title": "악플러 쏙 들어갈 기부 소식..김유정, 무려 1억원! 남몰래 선행 빛났다 [핫피플]",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/HFSTCMBVGEZGCMDGMYYDCMLCGU/"
-    }
-   ]
-  },
-  {
-   "kw": "탈모",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "이윤석, 30대부터 시작된 탈모…“미용실 가도 스타일링 안 나와”",
-     "link": "https://www.segye.com/newsView/20261211502512"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“어머니가 보고 우셨다” 이윤석 탈모 공개…이경규도 까맣게 몰랐다",
-     "link": "https://biz.heraldcorp.com/article/10966499"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'54세' 이윤석, 탈모 이렇게 심했나 \"30대부터 시작\"",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904527"
-    },
-    {
-     "src": "조선일보",
-     "title": "‘탈모’ 이윤석, 가발 벗은 동영상 하루만에 100만 돌파했다…이경규 ‘활짝’[Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GY4TSZTCG5STEYRQG44DGNRTGQ/"
-    }
-   ]
-  },
-  {
-   "kw": "이윤석",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "이윤석, 30대부터 시작된 탈모…“미용실 가도 스타일링 안 나와”",
-     "link": "https://www.segye.com/newsView/20261211502512"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“어머니가 보고 우셨다” 이윤석 탈모 공개…이경규도 까맣게 몰랐다",
-     "link": "https://biz.heraldcorp.com/article/10966499"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'54세' 이윤석, 탈모 이렇게 심했나 \"30대부터 시작\"",
-     "link": "https://www.newsis.com/view/NISX20261210_0003904527"
-    },
-    {
-     "src": "조선일보",
-     "title": "‘탈모’ 이윤석, 가발 벗은 동영상 하루만에 100만 돌파했다…이경규 ‘활짝’[Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GY4TSZTCG5STEYRQG44DGNRTGQ/"
     }
    ]
   }
