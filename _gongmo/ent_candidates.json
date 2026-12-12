@@ -1,5 +1,5 @@
 {
- "at": "2026-12-12 21:30",
+ "at": "2026-12-12 22:30",
  "nitems": 519,
  "cands": [
   {
@@ -488,7 +488,7 @@
    ]
   },
   {
-   "kw": "사랑",
+   "kw": "가능한",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -521,7 +521,7 @@
    ]
   },
   {
-   "kw": "가능한",
+   "kw": "사랑",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -653,6 +653,39 @@
    ]
   },
   {
+   "kw": "넷플릭스",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "넷플릭스, 월드컵 중계권 확보…유료 OTT '시청 장벽' 논란",
+     "link": "https://www.yna.co.kr/view/AKR20261212005500075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[테크스냅] 넷플릭스, 정부 자살예방 캠페인 확산 동참",
+     "link": "https://www.yna.co.kr/view/AKR20261210059600017"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "넷플릭스 놀이터에 '아기상어 키즈 월드' 게임 출시",
+     "link": "https://www.yna.co.kr/view/AKR20261209056100017"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "넷플릭스 '흑백요리사' 시즌3, 내년 1월 5일 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261208070900005"
+    }
+   ]
+  },
+  {
    "kw": "바타",
    "nsrc": 4,
    "srcs": [
@@ -682,39 +715,6 @@
      "src": "뉴시스",
      "title": "[엔터, 지금 뉴시스] 지예은♥바타 오늘 결혼",
      "link": "https://www.newsis.com/view/NISX20261212_0003906325"
-    }
-   ]
-  },
-  {
-   "kw": "분노",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘김연경의 역대급 분노 폭발’ 원더독스 단체 기합까지? (신인감독 김연경)",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188083/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "아이들 슈화, 악의적 합성 사진에 분노 “거지 같은 인생 재밌냐”",
-     "link": "https://www.segye.com/newsView/20261211502843"
-    },
-    {
-     "src": "뉴시스",
-     "title": "정지선, MZ 직원 요구에 분노 \"결혼식날 매장 문 닫아달라더라\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906442"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김원효 분노 \"초대권 이벤트 당첨자 4명 전원 불참 통보\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906395"
     }
    ]
   },
@@ -785,39 +785,6 @@
    ]
   },
   {
-   "kw": "넷플릭스",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "넷플릭스, 월드컵 중계권 확보…유료 OTT '시청 장벽' 논란",
-     "link": "https://www.yna.co.kr/view/AKR20261212005500075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[테크스냅] 넷플릭스, 정부 자살예방 캠페인 확산 동참",
-     "link": "https://www.yna.co.kr/view/AKR20261210059600017"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "넷플릭스 놀이터에 '아기상어 키즈 월드' 게임 출시",
-     "link": "https://www.yna.co.kr/view/AKR20261209056100017"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "넷플릭스 '흑백요리사' 시즌3, 내년 1월 5일 공개",
-     "link": "https://www.yna.co.kr/view/AKR20261208070900005"
-    }
-   ]
-  },
-  {
    "kw": "주년",
    "nsrc": 4,
    "srcs": [
@@ -880,6 +847,39 @@
      "src": "동아일보",
      "title": "[공식] 육성재, 겨울 발라드로 컴백…13일 신곡 ‘발걸음’ 발표",
      "link": "https://sports.donga.com/ent/article/all/20261212/135188353/1"
+    }
+   ]
+  },
+  {
+   "kw": "분노",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘김연경의 역대급 분노 폭발’ 원더독스 단체 기합까지? (신인감독 김연경)",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188083/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "아이들 슈화, 악의적 합성 사진에 분노 “거지 같은 인생 재밌냐”",
+     "link": "https://www.segye.com/newsView/20261211502843"
+    },
+    {
+     "src": "뉴시스",
+     "title": "정지선, MZ 직원 요구에 분노 \"결혼식날 매장 문 닫아달라더라\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906442"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김원효 분노 \"초대권 이벤트 당첨자 4명 전원 불참 통보\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906395"
     }
    ]
   },
@@ -983,40 +983,7 @@
    ]
   },
   {
-   "kw": "일본",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "하츠투하츠, 일본 데뷔하자마자 일본레코드협회 '골드' 인증",
-     "link": "https://www.hankyung.com/article/202612101010H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘일본行’ 논란 덮은 김유정의 선행, 독립운동가 후손 위해 1억 쾌척",
-     "link": "https://biz.heraldcorp.com/article/10966896"
-    },
-    {
-     "src": "뉴시스",
-     "title": "조혜련 \"일본 활동 때 우울증…살고 싶지 않았다\"",
-     "link": "https://www.newsis.com/view/NISX20261211_0003906133"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]엔하이픈, 일본 팬들 만나러 갑니다",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/12/MY4TKMRXGQYWMM3CMFTGEMRWGU/"
-    }
-   ]
-  },
-  {
-   "kw": "바이투게",
+   "kw": "투모로우",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1049,7 +1016,7 @@
    ]
   },
   {
-   "kw": "투모로우",
+   "kw": "바이투게",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1111,6 +1078,39 @@
      "src": "뉴시스",
      "title": "'210만원 니트' 수지·장원영, 같은 옷 다른 미모…극과 극",
      "link": "https://www.newsis.com/view/NISX20261211_0003905778"
+    }
+   ]
+  },
+  {
+   "kw": "일본",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "하츠투하츠, 일본 데뷔하자마자 일본레코드협회 '골드' 인증",
+     "link": "https://www.hankyung.com/article/202612101010H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘일본行’ 논란 덮은 김유정의 선행, 독립운동가 후손 위해 1억 쾌척",
+     "link": "https://biz.heraldcorp.com/article/10966896"
+    },
+    {
+     "src": "뉴시스",
+     "title": "조혜련 \"일본 활동 때 우울증…살고 싶지 않았다\"",
+     "link": "https://www.newsis.com/view/NISX20261211_0003906133"
+    },
+    {
+     "src": "조선일보",
+     "title": "[사진]엔하이픈, 일본 팬들 만나러 갑니다",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/12/MY4TKMRXGQYWMM3CMFTGEMRWGU/"
     }
    ]
   },
@@ -1280,6 +1280,39 @@
    ]
   },
   {
+   "kw": "폭발",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘김연경의 역대급 분노 폭발’ 원더독스 단체 기합까지? (신인감독 김연경)",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188083/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“술집 출신 의심” 차희연, ‘나솔’ 女출연자에 막말…비난 폭발 “그게 할 말이냐”",
+     "link": "https://biz.heraldcorp.com/article/10966988"
+    },
+    {
+     "src": "뉴시스",
+     "title": "서인영, 위스키 사는 임시완에 \"꼴값을 떤다\" 폭발",
+     "link": "https://www.newsis.com/view/NISX20261211_0003906173"
+    },
+    {
+     "src": "조선일보",
+     "title": "\"애교 폭발 신부\"..라붐 유정, 금융맨 ♥남편 얼마나 좋으면 '하객도 놀란 포즈' [핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/12/G4ZWENDBMEYTAOBSGBQTOOLEGU/"
+    }
+   ]
+  },
+  {
    "kw": "너무",
    "nsrc": 4,
    "srcs": [
@@ -1309,39 +1342,6 @@
      "src": "뉴시스",
      "title": "고현정 너무 앙상한 다리…2박3일 여행인데 옷 한가득",
      "link": "https://www.newsis.com/view/NISX20261211_0003906144"
-    }
-   ]
-  },
-  {
-   "kw": "몰랐다",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "신동, 테슬라 불법 개조 홍보 논란에 고개 숙였다 “안전 문제 몰랐다”",
-     "link": "https://www.segye.com/newsView/20261210519020"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“어머니가 보고 우셨다” 이윤석 탈모 공개…이경규도 까맣게 몰랐다",
-     "link": "https://biz.heraldcorp.com/article/10966499"
-    },
-    {
-     "src": "SBS",
-     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 소속사도 몰랐다…김수현 3억·김유정 1억 '조용한 기부'",
-     "link": "https://www.newsis.com/view/NISX20261211_0003904869"
     }
    ]
   }
