@@ -1,6 +1,6 @@
 {
- "at": "2026-12-13 11:30",
- "nitems": 509,
+ "at": "2026-12-13 12:30",
+ "nitems": 510,
  "cands": [
   {
    "kw": "투어",
@@ -14,7 +14,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 12,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -49,7 +49,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 15,
+   "n": 16,
    "headlines": [
     {
      "src": "동아일보",
@@ -154,7 +154,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 9,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -521,6 +521,40 @@
    ]
   },
   {
+   "kw": "만원",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "세계일보",
+     "title": "히밥, 5000만원 광고 논란에 입 열었다…“사칭 피해, 터무니없는 단가”",
+     "link": "https://www.segye.com/newsView/20261211509309"
+    },
+    {
+     "src": "뉴시스",
+     "title": "윤남노, 마운자로 300만원 쓰고 1kg 감량…\"입맛 없어도 다 들어가\"",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900468"
+    }
+   ]
+  },
+  {
    "kw": "위해",
    "nsrc": 5,
    "srcs": [
@@ -555,36 +589,36 @@
    ]
   },
   {
-   "kw": "만원",
+   "kw": "하정우",
    "nsrc": 5,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "세계일보",
-    "연합뉴스",
+    "동아일보",
     "조선일보",
-    "한국경제"
+    "헤럴드경제"
    ],
-   "n": 7,
+   "n": 6,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+     "src": "동아일보",
+     "title": "전현무, 하정우♥차정원 결혼식 초대 못 받았다 (전현무계획4)",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188265/1"
     },
     {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
+     "src": "헤럴드경제",
+     "title": "하정우·차정원, 오늘 백년가약…사회 김남길·주지훈",
+     "link": "https://biz.heraldcorp.com/article/10967693"
     },
     {
-     "src": "세계일보",
-     "title": "히밥, 5000만원 광고 논란에 입 열었다…“사칭 피해, 터무니없는 단가”",
-     "link": "https://www.segye.com/newsView/20261211509309"
+     "src": "SBS",
+     "title": "결혼 앞둔 하정우, 첫 광고 연출로 대상…누적 조회수 1300만 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886252&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "윤남노, 마운자로 300만원 쓰고 1kg 감량…\"입맛 없어도 다 들어가\"",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900468"
+     "title": "[엔터, 지금 뉴시스] 하정우♥차정원 오늘 결혼",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906707"
     }
    ]
   },
@@ -657,74 +691,7 @@
    ]
   },
   {
-   "kw": "하정우",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "전현무, 하정우♥차정원 결혼식 초대 못 받았다 (전현무계획4)",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188265/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "하정우·차정원, 오늘 백년가약…사회 김남길·주지훈",
-     "link": "https://biz.heraldcorp.com/article/10967693"
-    },
-    {
-     "src": "SBS",
-     "title": "결혼 앞둔 하정우, 첫 광고 연출로 대상…누적 조회수 1300만 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886252&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "하정우·차정원, 오늘 결혼…10년 열애 결실",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906608"
-    }
-   ]
-  },
-  {
-   "kw": "내년",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 14,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "신민아·이진욱 로맨스에 박은빈 사극…MBC 내년 라인업",
-     "link": "https://www.yna.co.kr/view/AKR20261211047100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "조이·인탁의 하이틴 로맨스…'찰나의 스토커' 내년 공개",
-     "link": "https://www.yna.co.kr/view/AKR20261211033400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
-     "link": "https://www.yna.co.kr/view/AKR20261210071600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
-     "link": "https://www.yna.co.kr/view/AKR20261209145600005"
-    }
-   ]
-  },
-  {
-   "kw": "바타",
+   "kw": "지예은",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -757,7 +724,7 @@
    ]
   },
   {
-   "kw": "지예은",
+   "kw": "바타",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -988,6 +955,39 @@
    ]
   },
   {
+   "kw": "차정원",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "전현무, 하정우♥차정원 결혼식 초대 못 받았다 (전현무계획4)",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188265/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "하정우·차정원, 오늘 백년가약…사회 김남길·주지훈",
+     "link": "https://biz.heraldcorp.com/article/10967693"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스] 하정우♥차정원 오늘 결혼",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906707"
+    },
+    {
+     "src": "뉴시스",
+     "title": "하정우·차정원, 오늘 결혼…10년 열애 결실",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906608"
+    }
+   ]
+  },
+  {
    "kw": "선정",
    "nsrc": 4,
    "srcs": [
@@ -1054,39 +1054,6 @@
    ]
   },
   {
-   "kw": "음악",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "지니에서 들은 음악, 빌보드 차트에 반영된다",
-     "link": "https://www.yna.co.kr/view/AKR20261210092800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "아이브 장원영, KBS 연말 음악 축제 5년 연속 MC 발탁",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189231/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "AI 음악 1위에 연예계도 갑론을박…‘노력 도둑질’ vs ‘기술 발전’",
-     "link": "https://www.segye.com/newsView/20261209514312"
-    },
-    {
-     "src": "조선일보",
-     "title": "아일릿, ‘톱 티어 걸그룹’ 각인…日 연말 음악 시상식 연달아 출격",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/12/HE3DMYRUHEZTIMDFMMZWKZRTMM/"
-    }
-   ]
-  },
-  {
    "kw": "마음",
    "nsrc": 4,
    "srcs": [
@@ -1116,6 +1083,39 @@
      "src": "조선일보",
      "title": "백지영, ‘마약 논란’ ♥정석원 품더니..더 애틋해졌다 “마음 아프고 시린 날에도..”",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/13/G4ZDIMZZG5RTMYJSHEYWMM3GMU/"
+    }
+   ]
+  },
+  {
+   "kw": "이혼",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "“숨이 안 쉬어져” 이원석 이혼 심경 고백…집안은 초엘리트 (미우새)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189307/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "박지윤, 이혼 소송 중 전한 근황…왼손 약지 반지 화제",
+     "link": "https://www.segye.com/newsView/20261211503317"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "김선근, KBS 퇴사 후 빚만 7억…이혼 위기까지 간 사연",
+     "link": "https://biz.heraldcorp.com/article/10967681"
+    },
+    {
+     "src": "조선일보",
+     "title": "데이브레이크 이원석, 이제야 밝힌 이혼..\"숨 안 쉬어져\" 심경 토로 ('미우새')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/13/MRRGIYZWMU3TGODDMVRDINRSMY/"
     }
    ]
   },
@@ -1252,39 +1252,6 @@
    ]
   },
   {
-   "kw": "차정원",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "전현무, 하정우♥차정원 결혼식 초대 못 받았다 (전현무계획4)",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188265/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "하정우·차정원, 오늘 백년가약…사회 김남길·주지훈",
-     "link": "https://biz.heraldcorp.com/article/10967693"
-    },
-    {
-     "src": "뉴시스",
-     "title": "하정우·차정원, 오늘 결혼…10년 열애 결실",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906608"
-    },
-    {
-     "src": "조선일보",
-     "title": "하정우♥︎차정원, 10년 열애 끝 오늘(13일) 신라호텔서 결혼..주지훈∙김남길 사회→성시경∙잔나비 축가 [핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/13/ME3WEODFG4YDKZRQGEZGEZLDHA/"
-    }
-   ]
-  },
-  {
    "kw": "일본",
    "nsrc": 4,
    "srcs": [
@@ -1314,6 +1281,38 @@
      "src": "조선일보",
      "title": "[사진]엔하이픈, 일본 팬들 만나러 갑니다",
      "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/12/MY4TKMRXGQYWMM3CMFTGEMRWGU/"
+    }
+   ]
+  },
+  {
+   "kw": "내년",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 13,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "신민아·이진욱 로맨스에 박은빈 사극…MBC 내년 라인업",
+     "link": "https://www.yna.co.kr/view/AKR20261211047100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "조이·인탁의 하이틴 로맨스…'찰나의 스토커' 내년 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261211033400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
+     "link": "https://www.yna.co.kr/view/AKR20261210071600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
+     "link": "https://www.yna.co.kr/view/AKR20261209145600005"
     }
    ]
   },
