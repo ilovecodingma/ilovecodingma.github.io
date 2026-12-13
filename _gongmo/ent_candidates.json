@@ -1,6 +1,6 @@
 {
- "at": "2026-12-13 13:30",
- "nitems": 511,
+ "at": "2026-12-13 14:30",
+ "nitems": 512,
  "cands": [
   {
    "kw": "투어",
@@ -49,7 +49,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 16,
+   "n": 17,
    "headlines": [
     {
      "src": "동아일보",
@@ -214,6 +214,41 @@
    ]
   },
   {
+   "kw": "위해",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "나태주, 성리 위해 공중돌기까지 자제한 이유 (불후)",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188213/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "“관객 위해 광대가 되고 싶어요”…고상지의 유쾌한 크리스마스",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291728.html"
+    }
+   ]
+  },
+  {
    "kw": "매출",
    "nsrc": 6,
    "srcs": [
@@ -360,7 +395,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
      "src": "동아일보",
@@ -521,40 +556,6 @@
    ]
   },
   {
-   "kw": "위해",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "한겨레",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "나태주, 성리 위해 공중돌기까지 자제한 이유 (불후)",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188213/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "“관객 위해 광대가 되고 싶어요”…고상지의 유쾌한 크리스마스",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291728.html"
-    }
-   ]
-  },
-  {
    "kw": "만원",
    "nsrc": 5,
    "srcs": [
@@ -564,7 +565,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -585,74 +586,6 @@
      "src": "뉴시스",
      "title": "윤남노, 마운자로 300만원 쓰고 1kg 감량…\"입맛 없어도 다 들어가\"",
      "link": "https://www.newsis.com/view/NISX20261208_0003900468"
-    }
-   ]
-  },
-  {
-   "kw": "깜짝",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 세븐틴 민규, 솔로 신곡 '헬렐레' 깜짝 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261210143600005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
-     "link": "https://www.hankyung.com/article/2026120360937"
-    },
-    {
-     "src": "SBS",
-     "title": "이승기, 서울대어린이병원서 깜짝 공연…\"연말에 좋은 추억 주고자\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887870&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "하정우",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "전현무, 하정우♥차정원 결혼식 초대 못 받았다 (전현무계획4)",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188265/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "하정우·차정원, 오늘 백년가약…사회 김남길·주지훈",
-     "link": "https://biz.heraldcorp.com/article/10967693"
-    },
-    {
-     "src": "SBS",
-     "title": "결혼 앞둔 하정우, 첫 광고 연출로 대상…누적 조회수 1300만 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886252&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 하정우♥차정원 오늘 결혼",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906707"
     }
    ]
   },
@@ -733,7 +666,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
      "src": "동아일보",
@@ -766,7 +699,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
      "src": "동아일보",
@@ -824,6 +757,39 @@
    ]
   },
   {
+   "kw": "뉴진스",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "하이브, 민희진 '풋옵션' 2심서 \"뉴진스 빼가기 새 증거 확보\"",
+     "link": "https://www.yna.co.kr/view/AKR20261209120800004"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스, 내년 해린·혜인 2인 체제 컴백…민지 연기·하니 솔로(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113552005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스 내년 상반기 해린·혜인으로 컴백…민지 연기·하니 솔로(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261208113551005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "뉴진스 내년 상반기 컴백…혜인·해린 2인 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261208113500005"
+    }
+   ]
+  },
+  {
    "kw": "미모",
    "nsrc": 4,
    "srcs": [
@@ -853,39 +819,6 @@
      "src": "뉴시스",
      "title": "김희선, 호피 미니스커트로 뽐낸 각선미…50세 앞두고 전성기 미모 그대로",
      "link": "https://www.newsis.com/view/NISX20261212_0003906392"
-    }
-   ]
-  },
-  {
-   "kw": "굿파트너",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "장나라표 법정물 시즌2도 통했다…'굿파트너2' 15% 돌파",
-     "link": "https://www.yna.co.kr/view/AKR20261213019600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "김혜윤, 존경하던 권해효가 불륜남이었다…최고 18.4% (굿파트너2)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135188732/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "남편·상간남이 함께… 장나라·김혜윤 띠용 (굿파트너2)",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188256/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "장나라·김혜윤 시너지 터졌다…'굿파트너2' 자체 최고 시청률 16%",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906748"
     }
    ]
   },
@@ -923,6 +856,72 @@
    ]
   },
   {
+   "kw": "깜짝",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 세븐틴 민규, 솔로 신곡 '헬렐레' 깜짝 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261210143600005"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
+     "link": "https://www.hankyung.com/article/2026120360937"
+    },
+    {
+     "src": "SBS",
+     "title": "이승기, 서울대어린이병원서 깜짝 공연…\"연말에 좋은 추억 주고자\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887870&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "데뷔",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
+    },
+    {
+     "src": "동아일보",
+     "title": "유영우, 존박과 가수 데뷔 무대서 눈물…객석까지 울렸다",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188289/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "윤민수, '가수 데뷔' 윤후 매니저 자처…\"김연아·손흥민 부모처럼 하는 중\"",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906789"
+    },
+    {
+     "src": "조선일보",
+     "title": "[공식]코르티스, 日 연말 음악방송 잇달아 접수…데뷔 2년 차의 저력",
+     "link": "https://www.chosun.com/entertainments/music/2026/12/13/MVTDGZJQHBSTMMJQGJTDMM3EGU/"
+    }
+   ]
+  },
+  {
    "kw": "겨울",
    "nsrc": 4,
    "srcs": [
@@ -956,25 +955,25 @@
    ]
   },
   {
-   "kw": "차정원",
+   "kw": "하정우",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "동아일보",
     "조선일보",
     "헤럴드경제"
    ],
    "n": 5,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "전현무, 하정우♥차정원 결혼식 초대 못 받았다 (전현무계획4)",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188265/1"
-    },
-    {
      "src": "헤럴드경제",
      "title": "하정우·차정원, 오늘 백년가약…사회 김남길·주지훈",
      "link": "https://biz.heraldcorp.com/article/10967693"
+    },
+    {
+     "src": "SBS",
+     "title": "결혼 앞둔 하정우, 첫 광고 연출로 대상…누적 조회수 1300만 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886252&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
@@ -985,6 +984,39 @@
      "src": "뉴시스",
      "title": "하정우·차정원, 오늘 결혼…10년 열애 결실",
      "link": "https://www.newsis.com/view/NISX20261213_0003906608"
+    }
+   ]
+  },
+  {
+   "kw": "굿파트너",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "장나라표 법정물 시즌2도 통했다…'굿파트너2' 15% 돌파",
+     "link": "https://www.yna.co.kr/view/AKR20261213019600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "김혜윤, 존경하던 권해효가 불륜남이었다…최고 18.4% (굿파트너2)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135188732/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "장나라·김혜윤 시너지 터졌다…'굿파트너2' 자체 최고 시청률 16%",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906748"
+    },
+    {
+     "src": "조선일보",
+     "title": "'김혜윤이 존경' 권해효, 불륜남이었다..지승현은 '아빠 실격' ('굿파트너2')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/13/MNRDAMLGHE2GCOJWMQ4WKOJSMU/"
     }
    ]
   },
@@ -1315,38 +1347,6 @@
      "src": "조선일보",
      "title": "[사진]엔하이픈, 일본 팬들 만나러 갑니다",
      "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/12/MY4TKMRXGQYWMM3CMFTGEMRWGU/"
-    }
-   ]
-  },
-  {
-   "kw": "내년",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 13,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "신민아·이진욱 로맨스에 박은빈 사극…MBC 내년 라인업",
-     "link": "https://www.yna.co.kr/view/AKR20261211047100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "조이·인탁의 하이틴 로맨스…'찰나의 스토커' 내년 공개",
-     "link": "https://www.yna.co.kr/view/AKR20261211033400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
-     "link": "https://www.yna.co.kr/view/AKR20261210071600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
-     "link": "https://www.yna.co.kr/view/AKR20261209145600005"
     }
    ]
   }
