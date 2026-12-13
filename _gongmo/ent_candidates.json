@@ -1,6 +1,6 @@
 {
- "at": "2026-12-13 12:30",
- "nitems": 510,
+ "at": "2026-12-13 13:30",
+ "nitems": 511,
  "cands": [
   {
    "kw": "투어",
@@ -249,7 +249,7 @@
    ]
   },
   {
-   "kw": "가능한",
+   "kw": "사랑",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -283,7 +283,7 @@
    ]
   },
   {
-   "kw": "사랑",
+   "kw": "가능한",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -419,6 +419,40 @@
    ]
   },
   {
+   "kw": "눈물",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "추성훈, 마지막 경기 지켜본 母의 고백…“눈물 나서 똑바로 못 봐”",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135188593/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "유영우, 존박과 가수 데뷔 무대서 눈물…객석까지 울렸다",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188289/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
+     "link": "https://www.hankyung.com/article/2026112860637"
+    },
+    {
+     "src": "SBS",
+     "title": "'비서진' 류현진 \"한화 우승하면 대성통곡할 것\"…'두산 팬' 이서진마저 \"나도 눈물 나겠다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888358&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "공연",
    "nsrc": 5,
    "srcs": [
@@ -487,36 +521,36 @@
    ]
   },
   {
-   "kw": "눈물",
+   "kw": "위해",
    "nsrc": 5,
    "srcs": [
     "SBS",
-    "뉴시스",
     "동아일보",
-    "조선일보",
-    "한국경제"
+    "연합뉴스",
+    "한겨레",
+    "헤럴드경제"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "추성훈, 마지막 경기 지켜본 母의 고백…“눈물 나서 똑바로 못 봐”",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135188593/1"
+     "src": "연합뉴스",
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
     },
     {
      "src": "동아일보",
-     "title": "유영우, 존박과 가수 데뷔 무대서 눈물…객석까지 울렸다",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188289/1"
+     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
     },
     {
-     "src": "한국경제",
-     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
-     "link": "https://www.hankyung.com/article/2026112860637"
+     "src": "동아일보",
+     "title": "나태주, 성리 위해 공중돌기까지 자제한 이유 (불후)",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188213/1"
     },
     {
-     "src": "SBS",
-     "title": "'비서진' 류현진 \"한화 우승하면 대성통곡할 것\"…'두산 팬' 이서진마저 \"나도 눈물 나겠다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888358&plink=RSSLINK&cooper=RSSREADER"
+     "src": "한겨레",
+     "title": "“관객 위해 광대가 되고 싶어요”…고상지의 유쾌한 크리스마스",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291728.html"
     }
    ]
   },
@@ -555,36 +589,36 @@
    ]
   },
   {
-   "kw": "위해",
+   "kw": "깜짝",
    "nsrc": 5,
    "srcs": [
     "SBS",
-    "동아일보",
+    "뉴시스",
     "연합뉴스",
-    "한겨레",
-    "헤럴드경제"
+    "조선일보",
+    "한국경제"
    ],
-   "n": 7,
+   "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+     "title": "[가요소식] 세븐틴 민규, 솔로 신곡 '헬렐레' 깜짝 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261210143600005"
     },
     {
-     "src": "동아일보",
-     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
     },
     {
-     "src": "동아일보",
-     "title": "나태주, 성리 위해 공중돌기까지 자제한 이유 (불후)",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188213/1"
+     "src": "한국경제",
+     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
+     "link": "https://www.hankyung.com/article/2026120360937"
     },
     {
-     "src": "한겨레",
-     "title": "“관객 위해 광대가 되고 싶어요”…고상지의 유쾌한 크리스마스",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291728.html"
+     "src": "SBS",
+     "title": "이승기, 서울대어린이병원서 깜짝 공연…\"연말에 좋은 추억 주고자\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887870&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -699,7 +733,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
     {
      "src": "동아일보",
@@ -732,7 +766,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
     {
      "src": "동아일보",
@@ -790,39 +824,6 @@
    ]
   },
   {
-   "kw": "주년",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "노브레인, 30주년 앨범 '파트.0'…창단 멤버 차승우 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261209079500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "투모로우바이투게더, 유엔본부 연설…\"유니세프 80주년 기념\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208025200371"
-    },
-    {
-     "src": "SBS",
-     "title": "노브레인, 30주년 기념 앨범 'Part.0' 발매…창단 멤버 차승우 참여",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885254&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "미모",
    "nsrc": 4,
    "srcs": [
@@ -856,6 +857,39 @@
    ]
   },
   {
+   "kw": "굿파트너",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "장나라표 법정물 시즌2도 통했다…'굿파트너2' 15% 돌파",
+     "link": "https://www.yna.co.kr/view/AKR20261213019600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "김혜윤, 존경하던 권해효가 불륜남이었다…최고 18.4% (굿파트너2)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135188732/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "남편·상간남이 함께… 장나라·김혜윤 띠용 (굿파트너2)",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188256/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "장나라·김혜윤 시너지 터졌다…'굿파트너2' 자체 최고 시청률 16%",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906748"
+    }
+   ]
+  },
+  {
    "kw": "예매",
    "nsrc": 4,
    "srcs": [
@@ -885,39 +919,6 @@
      "src": "세계일보",
      "title": "‘어벤져스: 둠스데이’ 예매 100만장 돌파…올해 개봉작 최고 기록",
      "link": "https://www.segye.com/newsView/20261212503523"
-    }
-   ]
-  },
-  {
-   "kw": "깜짝",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 세븐틴 민규, 솔로 신곡 '헬렐레' 깜짝 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261210143600005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
-     "link": "https://www.hankyung.com/article/2026120360937"
-    },
-    {
-     "src": "SBS",
-     "title": "이승기, 서울대어린이병원서 깜짝 공연…\"연말에 좋은 추억 주고자\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887870&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -1120,6 +1121,39 @@
    ]
   },
   {
+   "kw": "최고",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "한겨레"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "김혜윤, 존경하던 권해효가 불륜남이었다…최고 18.4% (굿파트너2)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135188732/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "‘어벤져스: 둠스데이’ 예매 100만장 돌파…올해 최고 기록",
+     "link": "https://www.hani.co.kr/arti/culture/movie/1291704.html"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘어벤져스: 둠스데이’ 예매 100만장 돌파…올해 개봉작 최고 기록",
+     "link": "https://www.segye.com/newsView/20261212503523"
+    },
+    {
+     "src": "뉴시스",
+     "title": "장나라·김혜윤 시너지 터졌다…'굿파트너2' 자체 최고 시청률 16%",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906748"
+    }
+   ]
+  },
+  {
    "kw": "너무",
    "nsrc": 4,
    "srcs": [
@@ -1313,38 +1347,6 @@
      "src": "연합뉴스",
      "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
      "link": "https://www.yna.co.kr/view/AKR20261209145600005"
-    }
-   ]
-  },
-  {
-   "kw": "몸매",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "김희정, 근육질 수영복 몸매…건강미 남달라",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189392/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "45세 맞아? 신지, 상큼한 레이어드룩도 '찰떡'…몸매 관리 비결은",
-     "link": "https://www.newsis.com/view/NISX20261209_0003901939"
-    },
-    {
-     "src": "뉴시스",
-     "title": "모모, 밀착 보디수트에도 군살 없는 몸매…즐겨 하는 운동은?",
-     "link": "https://www.newsis.com/view/NISX20261209_0003902096"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'42세' 신민아, 형광 시스루도 완벽 소화…늘씬한 몸매 비결은",
-     "link": "https://www.newsis.com/view/NISX20261211_0003905457"
     }
    ]
   }
