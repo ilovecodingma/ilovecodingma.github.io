@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14 00:30",
+ "at": "2026-12-14 01:30",
  "nitems": 470,
  "cands": [
   {
@@ -51,12 +51,17 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 70,
+   "n": 69,
    "headlines": [
     {
      "src": "연합뉴스",
      "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
      "link": "https://www.yna.co.kr/view/AKR20261213040700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "황보라 子, 드디어 큰엄마 생겼다…하정우♥차정원에 깜찍한 손편지",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135192760/1"
     },
     {
      "src": "동아일보",
@@ -67,11 +72,6 @@
      "src": "동아일보",
      "title": "하정우♥차정원, 주말 수놓은 연예계 겹경사",
      "link": "https://sports.donga.com/ent/article/all/20261213/135191319/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "하정우♥차정원, 10년 인연 끝 결혼 “과분한 사랑, 평생 보답할 것” [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135190799/1"
     }
    ]
   },
@@ -491,6 +491,40 @@
    ]
   },
   {
+   "kw": "겨울",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "겨울 최고인기곡은 머라이어 캐리…청취자수 1위는 엑소 '첫 눈'",
+     "link": "https://www.yna.co.kr/view/AKR20261208094700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "겨울 감성 입은 DK(디셈버), 오늘(13일) 신곡 ‘채로’ 발표",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189072/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
+     "link": "https://www.hankyung.com/article/202612023859H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "채령, 미니스커트에 니삭스로 뽐낸 겨울 패션…평소 식단·운동법 '재조명'",
+     "link": "https://www.newsis.com/view/NISX20261210_0003903969"
+    }
+   ]
+  },
+  {
    "kw": "기록",
    "nsrc": 5,
    "srcs": [
@@ -566,7 +600,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
     {
      "src": "동아일보",
@@ -987,35 +1021,35 @@
    ]
   },
   {
-   "kw": "겨울",
+   "kw": "순간",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
     "연합뉴스",
-    "한국경제"
+    "조선일보"
    ],
    "n": 4,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "겨울 최고인기곡은 머라이어 캐리…청취자수 1위는 엑소 '첫 눈'",
-     "link": "https://www.yna.co.kr/view/AKR20261208094700005"
+     "title": "전도연, 골든글로브 후보에 \"특별한 순간…최초 수식어 부담도\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208003400075"
     },
     {
      "src": "동아일보",
-     "title": "겨울 감성 입은 DK(디셈버), 오늘(13일) 신곡 ‘채로’ 발표",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189072/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
-     "link": "https://www.hankyung.com/article/202612023859H"
+     "title": "박보검, 신부 앞에서 초긴장…최초 긴급회의→감동의 순간 (보검 매직컬2)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189104/1"
     },
     {
      "src": "뉴시스",
-     "title": "채령, 미니스커트에 니삭스로 뽐낸 겨울 패션…평소 식단·운동법 '재조명'",
-     "link": "https://www.newsis.com/view/NISX20261210_0003903969"
+     "title": "추성훈 은퇴에 야노시호도 뭉클…\"51살에 이런 은퇴전, 기적의 순간\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906504"
+    },
+    {
+     "src": "조선일보",
+     "title": "손담비, ♥이규혁·딸에 애정 가득..“행복을 사진으로 표현하면 지금 이 순간”",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/MMYWEYRUMZRTSZBRGQ3GINTCGE/"
     }
    ]
   },
@@ -1027,7 +1061,7 @@
     "동아일보",
     "조선일보"
    ],
-   "n": 62,
+   "n": 60,
    "headlines": [
     {
      "src": "동아일보",
@@ -1212,6 +1246,38 @@
    ]
   },
   {
+   "kw": "미모",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "HK직캠|장혜진, '세월을 거스르는 눈부신 미모'",
+     "link": "https://www.hankyung.com/article/202611297563H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'50세' 김희선, 안구 정화 화보 공개…세월 역행하는 미모 비결은?",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905627"
+    },
+    {
+     "src": "조선일보",
+     "title": "‘금융맨♥’ 효민, 새 프로필 사진 공개..결혼 후 물오른 미모",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/HE4DOZDCMQ2DQMDFHFRTAZJXGI/"
+    },
+    {
+     "src": "조선일보",
+     "title": "‘시술 고백’ 한그루, 물오른 미모..쌍둥이맘 안 믿기는 우아한 자태",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/HE3DKMLBGVRTGMJWMY2TGMTCMQ/"
+    }
+   ]
+  },
+  {
    "kw": "연속",
    "nsrc": 3,
    "srcs": [
@@ -1272,70 +1338,6 @@
      "src": "세계일보",
      "title": "[포토] 스트레이 키즈 방찬 '강렬한 카리스마'",
      "link": "https://www.segye.com/newsView/20261211509429"
-    }
-   ]
-  },
-  {
-   "kw": "누적",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘누적 84억 스트리밍’ 뉴진스, 어느 나라가 가장 많이 들었을까",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135190053/1"
-    },
-    {
-     "src": "SBS",
-     "title": "결혼 앞둔 하정우, 첫 광고 연출로 대상…누적 조회수 1300만 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886252&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "BTS 월드투어 '아리랑', 누적 매출 7천700억 이상 기록",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885847&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "주년",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "노브레인, 30주년 앨범 '파트.0'…창단 멤버 차승우 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261209079500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "투모로우바이투게더, 유엔본부 연설…\"유니세프 80주년 기념\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208025200371"
-    },
-    {
-     "src": "SBS",
-     "title": "노브레인, 30주년 기념 앨범 'Part.0' 발매…창단 멤버 차승우 참여",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885254&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   }
