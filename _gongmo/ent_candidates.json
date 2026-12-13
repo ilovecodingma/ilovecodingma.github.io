@@ -1,6 +1,6 @@
 {
- "at": "2026-12-13 14:30",
- "nitems": 512,
+ "at": "2026-12-13 15:30",
+ "nitems": 510,
  "cands": [
   {
    "kw": "투어",
@@ -39,6 +39,42 @@
    ]
   },
   {
+   "kw": "연말",
+   "nsrc": 7,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 이승윤, 내일 연말 단독 콘서트 '0'",
+     "link": "https://www.yna.co.kr/view/AKR20261210049100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "아이브 장원영, KBS 연말 음악 축제 5년 연속 MC 발탁",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189231/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "공연 1회당 약 166억 매출…BTS, 빌보드·폴스타 연말 투어 차트 1위",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291718.html"
+    }
+   ]
+  },
+  {
    "kw": "결혼",
    "nsrc": 6,
    "srcs": [
@@ -49,7 +85,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 17,
+   "n": 18,
    "headlines": [
     {
      "src": "동아일보",
@@ -144,41 +180,6 @@
    ]
   },
   {
-   "kw": "연말",
-   "nsrc": 6,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 이승윤, 내일 연말 단독 콘서트 '0'",
-     "link": "https://www.yna.co.kr/view/AKR20261210049100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "아이브 장원영, KBS 연말 음악 축제 5년 연속 MC 발탁",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189231/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "공연 1회당 약 166억 매출…BTS, 빌보드·폴스타 연말 투어 차트 1위",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291718.html"
-    }
-   ]
-  },
-  {
    "kw": "둠스데이",
    "nsrc": 6,
    "srcs": [
@@ -210,41 +211,6 @@
      "src": "세계일보",
      "title": "‘어벤져스: 둠스데이’ 예매 100만장 돌파…올해 개봉작 최고 기록",
      "link": "https://www.segye.com/newsView/20261212503523"
-    }
-   ]
-  },
-  {
-   "kw": "위해",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한겨레",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "나태주, 성리 위해 공중돌기까지 자제한 이유 (불후)",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188213/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "“관객 위해 광대가 되고 싶어요”…고상지의 유쾌한 크리스마스",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291728.html"
     }
    ]
   },
@@ -454,40 +420,6 @@
    ]
   },
   {
-   "kw": "눈물",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "추성훈, 마지막 경기 지켜본 母의 고백…“눈물 나서 똑바로 못 봐”",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135188593/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "유영우, 존박과 가수 데뷔 무대서 눈물…객석까지 울렸다",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188289/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
-     "link": "https://www.hankyung.com/article/2026112860637"
-    },
-    {
-     "src": "SBS",
-     "title": "'비서진' 류현진 \"한화 우승하면 대성통곡할 것\"…'두산 팬' 이서진마저 \"나도 눈물 나겠다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888358&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "공연",
    "nsrc": 5,
    "srcs": [
@@ -590,6 +522,74 @@
    ]
   },
   {
+   "kw": "눈물",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "추성훈, 마지막 경기 지켜본 母의 고백…“눈물 나서 똑바로 못 봐”",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135188593/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
+     "link": "https://www.hankyung.com/article/2026112860637"
+    },
+    {
+     "src": "SBS",
+     "title": "'비서진' 류현진 \"한화 우승하면 대성통곡할 것\"…'두산 팬' 이서진마저 \"나도 눈물 나겠다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888358&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이소라부터 유영우까지…'95 서울가요제', 눈물·감탄 쏟아진 무대",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906403"
+    }
+   ]
+  },
+  {
+   "kw": "위해",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "나태주, 성리 위해 공중돌기까지 자제한 이유 (불후)",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188213/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "“관객 위해 광대가 되고 싶어요”…고상지의 유쾌한 크리스마스",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291728.html"
+    }
+   ]
+  },
+  {
    "kw": "폴스타",
    "nsrc": 5,
    "srcs": [
@@ -658,7 +658,7 @@
    ]
   },
   {
-   "kw": "지예은",
+   "kw": "바타",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -691,7 +691,7 @@
    ]
   },
   {
-   "kw": "바타",
+   "kw": "지예은",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -765,7 +765,7 @@
     "연합뉴스",
     "한국경제"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -885,39 +885,6 @@
      "src": "SBS",
      "title": "이승기, 서울대어린이병원서 깜짝 공연…\"연말에 좋은 추억 주고자\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887870&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "데뷔",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
-    },
-    {
-     "src": "동아일보",
-     "title": "유영우, 존박과 가수 데뷔 무대서 눈물…객석까지 울렸다",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188289/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "윤민수, '가수 데뷔' 윤후 매니저 자처…\"김연아·손흥민 부모처럼 하는 중\"",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906789"
-    },
-    {
-     "src": "조선일보",
-     "title": "[공식]코르티스, 日 연말 음악방송 잇달아 접수…데뷔 2년 차의 저력",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/13/MVTDGZJQHBSTMMJQGJTDMM3EGU/"
     }
    ]
   },
@@ -1087,35 +1054,35 @@
    ]
   },
   {
-   "kw": "마음",
+   "kw": "음악",
    "nsrc": 4,
    "srcs": [
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스"
    ],
    "n": 4,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "저마다 삶으로 다시 쓴 명곡…마음 움직이는 '우리들의 발라드2'",
-     "link": "https://www.yna.co.kr/view/AKR20261207144600005"
+     "title": "지니에서 들은 음악, 빌보드 차트에 반영된다",
+     "link": "https://www.yna.co.kr/view/AKR20261210092800005"
     },
     {
-     "src": "한겨레",
-     "title": "AI 커닝에 ‘정직한 노력’ 믿음 무너져도…나를 지키는 마음 잃지 않기를 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1291729.html"
+     "src": "동아일보",
+     "title": "아이브 장원영, KBS 연말 음악 축제 5년 연속 MC 발탁",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189231/1"
     },
     {
-     "src": "한국경제",
-     "title": "HK직캠|이홍내, '팬들 마음 사로잡는 멋진 미소'",
-     "link": "https://www.hankyung.com/article/202611297562H"
+     "src": "세계일보",
+     "title": "AI 음악 1위에 연예계도 갑론을박…‘노력 도둑질’ vs ‘기술 발전’",
+     "link": "https://www.segye.com/newsView/20261209514312"
     },
     {
-     "src": "조선일보",
-     "title": "백지영, ‘마약 논란’ ♥정석원 품더니..더 애틋해졌다 “마음 아프고 시린 날에도..”",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/13/G4ZDIMZZG5RTMYJSHEYWMM3GMU/"
+     "src": "뉴시스",
+     "title": "믿고 보는 장원영, 5년 연속 KBS 연말 음악 축제 MC 출격",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906841"
     }
    ]
   },
@@ -1252,101 +1219,130 @@
    ]
   },
   {
-   "kw": "년째",
-   "nsrc": 4,
+   "kw": "내년",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 13,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "신민아·이진욱 로맨스에 박은빈 사극…MBC 내년 라인업",
+     "link": "https://www.yna.co.kr/view/AKR20261211047100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "조이·인탁의 하이틴 로맨스…'찰나의 스토커' 내년 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261211033400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
+     "link": "https://www.yna.co.kr/view/AKR20261210071600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
+     "link": "https://www.yna.co.kr/view/AKR20261209145600005"
+    }
+   ]
+  },
+  {
+   "kw": "몸매",
+   "nsrc": 3,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "조선일보",
-    "한국경제"
+    "조선일보"
    ],
-   "n": 4,
+   "n": 9,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "엄지원 20년째 51kg…10년째 해온 관리법 공개 (전참시)",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188318/1"
+     "title": "김희정, 근육질 수영복 몸매…건강미 남달라",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189392/1"
     },
     {
-     "src": "한국경제",
-     "title": "쩌렁쩌렁 30곡 라이브…이승철, '라이브 황제'는 40년째 현재진행형 [리뷰]",
-     "link": "https://www.hankyung.com/article/202612062207H"
+     "src": "뉴시스",
+     "title": "45세 맞아? 신지, 상큼한 레이어드룩도 '찰떡'…몸매 관리 비결은",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901939"
+    },
+    {
+     "src": "뉴시스",
+     "title": "모모, 밀착 보디수트에도 군살 없는 몸매…즐겨 하는 운동은?",
+     "link": "https://www.newsis.com/view/NISX20261209_0003902096"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'42세' 신민아, 형광 시스루도 완벽 소화…늘씬한 몸매 비결은",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905457"
+    }
+   ]
+  },
+  {
+   "kw": "결혼식",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "지예은♥바타, 울고 웃은 결혼식 현장…유재석 사회에 변우석·이광수까지",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135188565/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "안시하, 혼인신고 2년 만에 오늘 결혼식…\"예쁘게 잘 살겠다\"",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906697"
+    },
+    {
+     "src": "뉴시스",
+     "title": "지예은♥바타 결혼식 공개…김종국 축가에 달달한 눈맞춤",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906496"
+    }
+   ]
+  },
+  {
+   "kw": "유재석",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "유재석→김종국 가진 돈 다 걸고 승부수…‘런닝맨’ 베팅 결과는",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189935/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "유재석 편파적이네, 김종국 무력 사용하나 (런닝맨)",
+     "link": "https://sports.donga.com/ent/article/all/20261212/135188330/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "지예은♥바타, 울고 웃은 결혼식 현장…유재석 사회에 변우석·이광수까지",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135188565/1"
     },
     {
      "src": "뉴시스",
      "title": "유재석, 무명 시절 행사비? 100만원…\"몇 년째 얘기하냐\"",
      "link": "https://www.newsis.com/view/NISX20261212_0003906498"
-    },
-    {
-     "src": "조선일보",
-     "title": "[공식]아이브, 美 빌보드 '올해 최고의 K팝 앨범' 선정…5년째 이어가는 신드롬",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/13/GFSWEN3DGQYWGMRXMYZDONBUGY/"
-    }
-   ]
-  },
-  {
-   "kw": "사별",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "하루, 母 3년 암 투병 끝 사별…하늘 향한 노래 (불후)",
-     "link": "https://sports.donga.com/ent/article/all/20261212/135188299/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘서희원 사별’ 구준엽, 비쩍 말라 맥없이 앉은 모습 포착…절친 강원래·홍록기의 위로",
-     "link": "https://biz.heraldcorp.com/article/10967164"
-    },
-    {
-     "src": "뉴시스",
-     "title": "정선희, 故 안재환과 사별 후…\"5살 조카에 죽음 설명 못 해\"",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906605"
-    },
-    {
-     "src": "조선일보",
-     "title": "‘故서희원 사별’ 구준엽, 14kg 빠지더니 눈물만... 강원래도 오열",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/11/GA4TGMJTMI3TGMLDME2WGY3CMQ/"
-    }
-   ]
-  },
-  {
-   "kw": "일본",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "하츠투하츠, 일본 데뷔하자마자 일본레코드협회 '골드' 인증",
-     "link": "https://www.hankyung.com/article/202612101010H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘일본行’ 논란 덮은 김유정의 선행, 독립운동가 후손 위해 1억 쾌척",
-     "link": "https://biz.heraldcorp.com/article/10966896"
-    },
-    {
-     "src": "뉴시스",
-     "title": "조혜련 \"일본 활동 때 우울증…살고 싶지 않았다\"",
-     "link": "https://www.newsis.com/view/NISX20261211_0003906133"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]엔하이픈, 일본 팬들 만나러 갑니다",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/12/MY4TKMRXGQYWMM3CMFTGEMRWGU/"
     }
    ]
   }
