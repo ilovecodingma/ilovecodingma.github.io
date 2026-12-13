@@ -1,21 +1,22 @@
 {
- "at": "2026-12-14 06:30",
- "nitems": 477,
+ "at": "2026-12-14 07:30",
+ "nitems": 481,
  "cands": [
   {
    "kw": "결혼",
-   "nsrc": 8,
+   "nsrc": 9,
    "srcs": [
     "SBS",
     "뉴시스",
     "동아일보",
+    "세계일보",
     "연합뉴스",
     "조선일보",
     "한겨레",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 17,
+   "n": 19,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -51,7 +52,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 68,
+   "n": 61,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -90,6 +91,11 @@
    "headlines": [
     {
      "src": "연합뉴스",
+     "title": "'가능한 사랑', 美보스턴영화비평가협회 최우수 외국어영화상",
+     "link": "https://www.yna.co.kr/view/AKR20261214009700075"
+    },
+    {
+     "src": "연합뉴스",
      "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
      "link": "https://www.yna.co.kr/view/AKR20261213040700005"
     },
@@ -102,11 +108,6 @@
      "src": "연합뉴스",
      "title": "'가능한 사랑', 美시카고영화비평가협회 외국어 작품상 수상",
      "link": "https://www.yna.co.kr/view/AKR20261211087200075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 美흑인영화비평가협회서 최우수 해외영화 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261210033900075"
     }
    ]
   },
@@ -121,7 +122,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 12,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -403,6 +404,11 @@
    "headlines": [
     {
      "src": "연합뉴스",
+     "title": "'가능한 사랑', 美보스턴영화비평가협회 최우수 외국어영화상",
+     "link": "https://www.yna.co.kr/view/AKR20261214009700075"
+    },
+    {
+     "src": "연합뉴스",
      "title": "'가능한 사랑', BBC 올해 최고의 영화 26편 선정",
      "link": "https://www.yna.co.kr/view/AKR20261212032100009"
     },
@@ -415,11 +421,6 @@
      "src": "연합뉴스",
      "title": "'가능한 사랑', 美흑인영화비평가협회서 최우수 해외영화 수상",
      "link": "https://www.yna.co.kr/view/AKR20261210033900075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "오바마가 꼽은 올해의 영화 '가능한 사랑'…총 17편 추천",
-     "link": "https://www.yna.co.kr/view/AKR20261209078300075"
     }
    ]
   },
@@ -454,6 +455,74 @@
      "src": "한겨레",
      "title": "‘어벤져스: 둠스데이’ 예매 100만장 돌파…올해 최고 기록",
      "link": "https://www.hani.co.kr/arti/culture/movie/1291704.html"
+    }
+   ]
+  },
+  {
+   "kw": "빌보드",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS·제니·엔믹스, 미국 빌보드 '2026 최고의 노래 100선'",
+     "link": "https://www.yna.co.kr/view/AKR20261210130400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "지니에서 들은 음악, 빌보드 차트에 반영된다",
+     "link": "https://www.yna.co.kr/view/AKR20261210092800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "머라이어 캐리 캐럴 '올 아이 원트 포…', 빌보드 싱글 차트 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261209062800005"
+    }
+   ]
+  },
+  {
+   "kw": "공연",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
+     "link": "https://www.yna.co.kr/view/AKR20261212041000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "정기고 \"유행 타지 않는 재즈의 매력…AI시대, 공연 가치 커질 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208143400005"
+    },
+    {
+     "src": "동아일보",
+     "title": "방탄소년단, 월드투어 마지막 일정 공개…日 공연 9회 추가",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135193136/1"
     }
    ]
   },
@@ -526,74 +595,6 @@
    ]
   },
   {
-   "kw": "위해",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "“관객 위해 광대가 되고 싶어요”…고상지의 유쾌한 크리스마스",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291728.html"
-    },
-    {
-     "src": "SBS",
-     "title": "박진영, 5천100만 원 기부…독립 유공자 후손들 위해",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887869&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "사과",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "한겨레",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "“AI 번역, 뼈아픈 오만”…글항아리 대표, “실험” 표현도 사과",
-     "link": "https://www.hani.co.kr/arti/culture/book/1291770.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "혜리, 시상식 자세 논란에 직접 사과…“다 변명이고 내 잘못”",
-     "link": "https://www.segye.com/newsView/20261211508027"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "김수민 “이른 결혼·출산으로 외로웠다”…결혼관 글 논란 직접 해명 “배우분께 직접 사과”",
-     "link": "https://biz.heraldcorp.com/article/10968004"
-    },
-    {
-     "src": "SBS",
-     "title": "신동 '테슬라 불법 개조 소개'…논란 일자 결국 사과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887872&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "겨울",
    "nsrc": 5,
    "srcs": [
@@ -612,8 +613,8 @@
     },
     {
      "src": "동아일보",
-     "title": "겨울 감성 입은 DK(디셈버), 오늘(13일) 신곡 ‘채로’ 발표",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189072/1"
+     "title": "엔플라잉, 겨울 스페셜 싱글 ‘스노우볼’ 오늘(14일) 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135193133/1"
     },
     {
      "src": "한국경제",
@@ -657,105 +658,6 @@
      "src": "연합뉴스",
      "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
      "link": "https://www.yna.co.kr/view/AKR20261209145600005"
-    }
-   ]
-  },
-  {
-   "kw": "빌보드",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS·제니·엔믹스, 미국 빌보드 '2026 최고의 노래 100선'",
-     "link": "https://www.yna.co.kr/view/AKR20261210130400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "지니에서 들은 음악, 빌보드 차트에 반영된다",
-     "link": "https://www.yna.co.kr/view/AKR20261210092800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "머라이어 캐리 캐럴 '올 아이 원트 포…', 빌보드 싱글 차트 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261209062800005"
-    }
-   ]
-  },
-  {
-   "kw": "공연",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
-     "link": "https://www.yna.co.kr/view/AKR20261212041000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "정기고 \"유행 타지 않는 재즈의 매력…AI시대, 공연 가치 커질 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208143400005"
-    },
-    {
-     "src": "한겨레",
-     "title": "공연 1회당 약 166억 매출…BTS, 빌보드·폴스타 연말 투어 차트 1위",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291718.html"
-    }
-   ]
-  },
-  {
-   "kw": "최초",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 골든글로브 후보에 \"특별한 순간…최초 수식어 부담도\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208003400075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
-    },
-    {
-     "src": "동아일보",
-     "title": "박보검, 신부 앞에서 초긴장…최초 긴급회의→감동의 순간 (보검 매직컬2)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189104/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
-     "link": "https://www.hankyung.com/article/2026120255271"
     }
    ]
   },
@@ -826,6 +728,39 @@
    ]
   },
   {
+   "kw": "사과",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "한겨레",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "“AI 번역, 뼈아픈 오만”…글항아리 대표, “실험” 표현도 사과",
+     "link": "https://www.hani.co.kr/arti/culture/book/1291770.html"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "김수민 “이른 결혼·출산으로 외로웠다”…결혼관 글 논란 직접 해명 “배우분께 직접 사과”",
+     "link": "https://biz.heraldcorp.com/article/10968004"
+    },
+    {
+     "src": "SBS",
+     "title": "신동 '테슬라 불법 개조 소개'…논란 일자 결국 사과",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887872&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "과분한",
    "nsrc": 4,
    "srcs": [
@@ -892,6 +827,39 @@
    ]
   },
   {
+   "kw": "위해",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+    },
+    {
+     "src": "한겨레",
+     "title": "“관객 위해 광대가 되고 싶어요”…고상지의 유쾌한 크리스마스",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291728.html"
+    },
+    {
+     "src": "SBS",
+     "title": "박진영, 5천100만 원 기부…독립 유공자 후손들 위해",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887869&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "박진영, 독립유공자 후손 위해 5,100만 원 기부…'유퀴즈' 상금에 사비 보탰다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886246&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "만원",
    "nsrc": 4,
    "srcs": [
@@ -925,68 +893,35 @@
    ]
   },
   {
-   "kw": "부부",
+   "kw": "앞두고",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
+    "세계일보",
     "조선일보"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
-    },
-    {
-     "src": "SBS",
-     "title": "'비서진' 류현진X배지현 부부 출격…역대급 노동 지옥부터 30년 단골집 뒤풀이까지",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886628&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "부부 된 하정우·차정원 \"과분한 사랑 평생 돌려드리겠다\"",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906912"
-    },
-    {
-     "src": "조선일보",
-     "title": "[포토] 하정우 결혼식 참석하는 윤계상 부부",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/13/GY2WKMLFGU4DIODBGU2TANDFMI/"
-    }
-   ]
-  },
-  {
-   "kw": "직접",
-   "nsrc": 4,
-   "srcs": [
-    "세계일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "비밀 모임 폭로했다가 유튜브 중단?…타일러, 직접 입 열었다",
-     "link": "https://www.hankyung.com/article/202612100928H"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
+     "title": "박서진, 국제 무대 앞두고 비상…동생 결국 눈물 (살림남)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135190729/1"
     },
     {
      "src": "세계일보",
-     "title": "혜리, 시상식 자세 논란에 직접 사과…“다 변명이고 내 잘못”",
-     "link": "https://www.segye.com/newsView/20261211508027"
+     "title": "김승현, 딸 수빈 결혼 앞두고 깊어진 고민…“친엄마 불러야 하나”",
+     "link": "https://www.segye.com/newsView/20261214501790"
     },
     {
-     "src": "헤럴드경제",
-     "title": "김수민 “이른 결혼·출산으로 외로웠다”…결혼관 글 논란 직접 해명 “배우분께 직접 사과”",
-     "link": "https://biz.heraldcorp.com/article/10968004"
+     "src": "뉴시스",
+     "title": "김승현, 내년 12월 딸 수빈 결혼 앞두고 고민…\"친엄마 불러야 하나\"",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906996"
+    },
+    {
+     "src": "뉴시스",
+     "title": "\"6년간 아시아나 얼굴이었던 고원희\"…항공사 통합 앞두고 뭉클한 인사",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906855"
     }
    ]
   },
@@ -1057,39 +992,6 @@
    ]
   },
   {
-   "kw": "순간",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "전도연, 골든글로브 후보에 \"특별한 순간…최초 수식어 부담도\"",
-     "link": "https://www.yna.co.kr/view/AKR20261208003400075"
-    },
-    {
-     "src": "동아일보",
-     "title": "박보검, 신부 앞에서 초긴장…최초 긴급회의→감동의 순간 (보검 매직컬2)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189104/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "추성훈 은퇴에 야노시호도 뭉클…\"51살에 이런 은퇴전, 기적의 순간\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906504"
-    },
-    {
-     "src": "조선일보",
-     "title": "손담비, ♥이규혁·딸에 애정 가득..“행복을 사진으로 표현하면 지금 이 순간”",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/MMYWEYRUMZRTSZBRGQ3GINTCGE/"
-    }
-   ]
-  },
-  {
    "kw": "결혼식",
    "nsrc": 3,
    "srcs": [
@@ -1097,7 +999,7 @@
     "동아일보",
     "조선일보"
    ],
-   "n": 58,
+   "n": 51,
    "headlines": [
     {
      "src": "동아일보",
@@ -1105,14 +1007,14 @@
      "link": "https://sports.donga.com/ent/article/all/20261213/135192719/1"
     },
     {
-     "src": "동아일보",
-     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
-    },
-    {
      "src": "뉴시스",
      "title": "안시하, 혼인신고 2년 만에 오늘 결혼식…\"예쁘게 잘 살겠다\"",
      "link": "https://www.newsis.com/view/NISX20261213_0003906697"
+    },
+    {
+     "src": "조선일보",
+     "title": "'김승현 딸' 27세 수빈, 결혼한다..친모 결혼식 참석에 \"와야죠, 엄마\" [핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/GRRTAMBXGEZDGZRTGU4GKMRSMM/"
     },
     {
      "src": "조선일보",
@@ -1314,6 +1216,38 @@
    ]
   },
   {
+   "kw": "최초",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 골든글로브 후보에 \"특별한 순간…최초 수식어 부담도\"",
+     "link": "https://www.yna.co.kr/view/AKR20261208003400075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연, 韓배우 첫 골든글로브 여우주연상 후보…연일 최초 기록(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261207166053075"
+    },
+    {
+     "src": "한국경제",
+     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
+     "link": "https://www.hankyung.com/article/2026120255271"
+    },
+    {
+     "src": "한국경제",
+     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
+     "link": "https://www.hankyung.com/article/202612023787H"
+    }
+   ]
+  },
+  {
    "kw": "연속",
    "nsrc": 3,
    "srcs": [
@@ -1342,6 +1276,70 @@
      "src": "동아일보",
      "title": "아이브 장원영, KBS 연말 음악 축제 5년 연속 MC 발탁",
      "link": "https://sports.donga.com/ent/article/all/20261213/135189231/1"
+    }
+   ]
+  },
+  {
+   "kw": "키즈",
+   "nsrc": 3,
+   "srcs": [
+    "세계일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "스트레이 키즈, 일본레코드협회 '밀리언' 인증",
+     "link": "https://www.yna.co.kr/view/AKR20261210078500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "넷플릭스 놀이터에 '아기상어 키즈 월드' 게임 출시",
+     "link": "https://www.yna.co.kr/view/AKR20261209056100017"
+    },
+    {
+     "src": "한국경제",
+     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
+     "link": "https://www.hankyung.com/article/202612023787H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 스트레이 키즈 방찬 '강렬한 카리스마'",
+     "link": "https://www.segye.com/newsView/20261211509429"
+    }
+   ]
+  },
+  {
+   "kw": "누적",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘누적 84억 스트리밍’ 뉴진스, 어느 나라가 가장 많이 들었을까",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135190053/1"
+    },
+    {
+     "src": "SBS",
+     "title": "결혼 앞둔 하정우, 첫 광고 연출로 대상…누적 조회수 1300만 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886252&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "BTS 월드투어 '아리랑', 누적 매출 7천700억 이상 기록",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885847&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   }
