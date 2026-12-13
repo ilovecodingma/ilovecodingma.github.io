@@ -1,5 +1,5 @@
 {
- "at": "2026-12-13 18:30",
+ "at": "2026-12-13 19:30",
  "nitems": 510,
  "cands": [
   {
@@ -51,7 +51,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 24,
+   "n": 27,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -158,7 +158,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 13,
+   "n": 25,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -393,6 +393,41 @@
    ]
   },
   {
+   "kw": "깜짝",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 세븐틴 민규, 솔로 신곡 '헬렐레' 깜짝 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261210143600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "딘딘, 단독콘서트서 신곡 깜짝 공개…규현도 지원사격",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135190941/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
+     "link": "https://www.hankyung.com/article/2026120360937"
+    }
+   ]
+  },
+  {
    "kw": "차정원",
    "nsrc": 5,
    "srcs": [
@@ -402,7 +437,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 11,
+   "n": 21,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -461,40 +496,6 @@
    ]
   },
   {
-   "kw": "눈물",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘최근 부친상’ 엄지원 눈물 “대상 수상, 특히 좋아하셔” (전참시)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135190861/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "박서진, 국제 무대 앞두고 비상…동생 결국 눈물 (살림남)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135190729/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
-     "link": "https://www.hankyung.com/article/2026112860637"
-    },
-    {
-     "src": "SBS",
-     "title": "'비서진' 류현진 \"한화 우승하면 대성통곡할 것\"…'두산 팬' 이서진마저 \"나도 눈물 나겠다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888358&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "고백",
    "nsrc": 5,
    "srcs": [
@@ -504,7 +505,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 9,
+   "n": 10,
    "headlines": [
     {
      "src": "동아일보",
@@ -597,40 +598,6 @@
    ]
   },
   {
-   "kw": "만원",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
-    },
-    {
-     "src": "세계일보",
-     "title": "히밥, 5000만원 광고 논란에 입 열었다…“사칭 피해, 터무니없는 단가”",
-     "link": "https://www.segye.com/newsView/20261211509309"
-    },
-    {
-     "src": "뉴시스",
-     "title": "윤남노, 마운자로 300만원 쓰고 1kg 감량…\"입맛 없어도 다 들어가\"",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900468"
-    }
-   ]
-  },
-  {
    "kw": "평생",
    "nsrc": 5,
    "srcs": [
@@ -665,26 +632,21 @@
    ]
   },
   {
-   "kw": "깜짝",
+   "kw": "만원",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "동아일보",
+    "세계일보",
     "연합뉴스",
+    "조선일보",
     "한국경제"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[가요소식] 세븐틴 민규, 솔로 신곡 '헬렐레' 깜짝 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261210143600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "딘딘, 단독콘서트서 신곡 깜짝 공개…규현도 지원사격",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135190941/1"
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
     },
     {
      "src": "한국경제",
@@ -692,9 +654,48 @@
      "link": "https://www.hankyung.com/article/2026121009267"
     },
     {
+     "src": "세계일보",
+     "title": "히밥, 5000만원 광고 논란에 입 열었다…“사칭 피해, 터무니없는 단가”",
+     "link": "https://www.segye.com/newsView/20261211509309"
+    },
+    {
+     "src": "뉴시스",
+     "title": "윤남노, 마운자로 300만원 쓰고 1kg 감량…\"입맛 없어도 다 들어가\"",
+     "link": "https://www.newsis.com/view/NISX20261208_0003900468"
+    }
+   ]
+  },
+  {
+   "kw": "눈물",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘최근 부친상’ 엄지원 눈물 “대상 수상, 특히 좋아하셔” (전참시)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135190861/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "박서진, 국제 무대 앞두고 비상…동생 결국 눈물 (살림남)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135190729/1"
+    },
+    {
      "src": "한국경제",
-     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
-     "link": "https://www.hankyung.com/article/2026120360937"
+     "title": "\"눈물 날 정도로 속상했다\"…성시경, 쌈디에 절교 선언한 사연",
+     "link": "https://www.hankyung.com/article/2026112860637"
+    },
+    {
+     "src": "SBS",
+     "title": "'비서진' 류현진 \"한화 우승하면 대성통곡할 것\"…'두산 팬' 이서진마저 \"나도 눈물 나겠다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888358&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -999,39 +1000,6 @@
    ]
   },
   {
-   "kw": "얼마나",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "허경환, 크래비티 형준 얼마나 챙겼길래…소속사에 소문까지",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189477/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "정직이 얼마나 빛나는 경쟁력인지…“AI커닝 보고 의욕 잃은” 고2에게 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1291729.html"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'24㎏ 감량' 허각, 날렵해진 근황…얼마나 뺐길래",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906538"
-    },
-    {
-     "src": "조선일보",
-     "title": "‘아어가’ 스타 윤후, 얼마나 벌었길래..벌써 경제적 독립 “용돈 NO... 자산 관리 직접”",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/13/G4ZDSNBXMIZTOMDDGNRWENRSGY/"
-    }
-   ]
-  },
-  {
    "kw": "부부",
    "nsrc": 4,
    "srcs": [
@@ -1061,39 +1029,6 @@
      "src": "조선일보",
      "title": "부부 된 하정우·차정원 “과분한 사랑 평생 돌려드리겠다”",
      "link": "https://www.chosun.com/entertainments/2026/12/13/Y7VWEFJSGZBGFCRHUFCA7H6CBU/"
-    }
-   ]
-  },
-  {
-   "kw": "사과",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "“AI 번역, 뼈아픈 오만”…글항아리 대표, “실험” 표현도 사과",
-     "link": "https://www.hani.co.kr/arti/culture/book/1291770.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "혜리, 시상식 자세 논란에 직접 사과…“다 변명이고 내 잘못”",
-     "link": "https://www.segye.com/newsView/20261211508027"
-    },
-    {
-     "src": "SBS",
-     "title": "신동 '테슬라 불법 개조 소개'…논란 일자 결국 사과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887872&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -1230,39 +1165,6 @@
    ]
   },
   {
-   "kw": "대상",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "KBS, 방송규약 7년 만에 개정…임명동의 대상 6명으로 확대",
-     "link": "https://www.yna.co.kr/view/AKR20261208140900005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘최근 부친상’ 엄지원 눈물 “대상 수상, 특히 좋아하셔” (전참시)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135190861/1"
-    },
-    {
-     "src": "SBS",
-     "title": "결혼 앞둔 하정우, 첫 광고 연출로 대상…누적 조회수 1300만 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886252&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "조선일보",
-     "title": "‘부친상’ 엄지원, 부모님께 헌정한 대상 영상 보다 눈물 “이런 상황 올 줄 몰라”",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/13/GA2DCNZTGI3WGMJWMM4WIYRUGI/"
-    }
-   ]
-  },
-  {
    "kw": "겨울",
    "nsrc": 4,
    "srcs": [
@@ -1325,6 +1227,104 @@
      "src": "조선일보",
      "title": "[공식]방탄소년단, 투어 매출 1조 넘겼다…韓 가수 최초 빌보드·폴스타 동시 석권",
      "link": "https://www.chosun.com/entertainments/music/2026/12/13/HBRDIMLFMJRDMYTGGFQTIZRTGU/"
+    }
+   ]
+  },
+  {
+   "kw": "포착",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "김숙, 대만서 핑크빛 …14살 연하 초훈남과 러브라인 포착",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189791/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘서희원 사별’ 구준엽, 비쩍 말라 맥없이 앉은 모습 포착…절친 강원래·홍록기의 위로",
+     "link": "https://biz.heraldcorp.com/article/10967164"
+    },
+    {
+     "src": "뉴시스",
+     "title": "멜로망스 김민석, 뉴스 화면에 깜짝 포착…동생 김우석도 \"이거 진짜 웃기다\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906397"
+    },
+    {
+     "src": "조선일보",
+     "title": "\"후덕\"vs\"각도 탓\" 임영웅, 하정우♥차정원 결혼식 포착...하객룩 극과 극 반응 [Oh!쎈 이슈]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/13/G43TGZBSGM2TCZLEMUYTANLDGU/"
+    }
+   ]
+  },
+  {
+   "kw": "얼마나",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "허경환, 크래비티 형준 얼마나 챙겼길래…소속사에 소문까지",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189477/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "정직이 얼마나 빛나는 경쟁력인지…“AI커닝 보고 의욕 잃은” 고2에게 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1291729.html"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'24㎏ 감량' 허각, 날렵해진 근황…얼마나 뺐길래",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906538"
+    },
+    {
+     "src": "조선일보",
+     "title": "오마이걸 승희 맞아? 진짜 뼈 밖에 안 남은 몸..김태리가 얼마나 '충격'이었길래",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/13/GE2TGYJQGY4DEZRWG4YGKYZQG4/"
+    }
+   ]
+  },
+  {
+   "kw": "결혼식",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 27,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "안시하, 혼인신고 2년 만에 오늘 결혼식…\"예쁘게 잘 살겠다\"",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906697"
+    },
+    {
+     "src": "뉴시스",
+     "title": "지예은♥바타 결혼식 공개…김종국 축가에 달달한 눈맞춤",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906496"
+    },
+    {
+     "src": "뉴시스",
+     "title": "햄지 결혼식 공개…김태균 사회·김동하·천록담 축가",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906433"
     }
    ]
   },
