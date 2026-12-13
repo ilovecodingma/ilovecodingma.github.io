@@ -1,6 +1,6 @@
 {
- "at": "2026-12-13 20:30",
- "nitems": 510,
+ "at": "2026-12-13 21:30",
+ "nitems": 509,
  "cands": [
   {
    "kw": "결혼",
@@ -15,7 +15,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 24,
+   "n": 17,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -51,7 +51,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 40,
+   "n": 77,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -122,7 +122,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 35,
+   "n": 17,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -322,41 +322,6 @@
    ]
   },
   {
-   "kw": "위해",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "“관객 위해 광대가 되고 싶어요”…고상지의 유쾌한 크리스마스",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291728.html"
-    },
-    {
-     "src": "SBS",
-     "title": "박진영, 5천100만 원 기부…독립 유공자 후손들 위해",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887869&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "돌파",
    "nsrc": 5,
    "srcs": [
@@ -459,40 +424,6 @@
    ]
   },
   {
-   "kw": "고백",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "“숨이 안 쉬어져” 이원석 이혼 심경 고백…집안은 초엘리트 (미우새)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189307/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘은가은♥’ 박현호, 딸 혈관종 고백 “죄책감 크다” (살림남)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189265/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
-     "link": "https://www.hankyung.com/article/202612036358H"
-    },
-    {
-     "src": "세계일보",
-     "title": "오마이걸 미미, 파격 웹툰 취향 고백…“19금 아니면 볼 이유가 없어”",
-     "link": "https://www.segye.com/newsView/20261211505427"
-    }
-   ]
-  },
-  {
    "kw": "최초",
    "nsrc": 5,
    "srcs": [
@@ -523,6 +454,40 @@
      "src": "한국경제",
      "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
      "link": "https://www.hankyung.com/article/2026120255271"
+    }
+   ]
+  },
+  {
+   "kw": "고백",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "“숨이 안 쉬어져” 이원석 이혼 심경 고백…집안은 초엘리트 (미우새)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189307/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘은가은♥’ 박현호, 딸 혈관종 고백 “죄책감 크다” (살림남)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189265/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
+     "link": "https://www.hankyung.com/article/202612036358H"
+    },
+    {
+     "src": "세계일보",
+     "title": "오마이걸 미미, 파격 웹툰 취향 고백…“19금 아니면 볼 이유가 없어”",
+     "link": "https://www.segye.com/newsView/20261211505427"
     }
    ]
   },
@@ -595,6 +560,40 @@
    ]
   },
   {
+   "kw": "위해",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "“관객 위해 광대가 되고 싶어요”…고상지의 유쾌한 크리스마스",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291728.html"
+    },
+    {
+     "src": "SBS",
+     "title": "박진영, 5천100만 원 기부…독립 유공자 후손들 위해",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887869&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "기록",
    "nsrc": 5,
    "srcs": [
@@ -625,6 +624,39 @@
      "src": "헤럴드경제",
      "title": "‘기록 제조기’ BTS, 글로벌 투어 매출 이어 폴스타 연말 투어 차트서도 1위",
      "link": "https://biz.heraldcorp.com/article/10967539"
+    }
+   ]
+  },
+  {
+   "kw": "내년",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 14,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "신민아·이진욱 로맨스에 박은빈 사극…MBC 내년 라인업",
+     "link": "https://www.yna.co.kr/view/AKR20261211047100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "조이·인탁의 하이틴 로맨스…'찰나의 스토커' 내년 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261211033400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
+     "link": "https://www.yna.co.kr/view/AKR20261210071600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
+     "link": "https://www.yna.co.kr/view/AKR20261209145600005"
     }
    ]
   },
@@ -893,6 +925,39 @@
    ]
   },
   {
+   "kw": "부부",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'비서진' 류현진X배지현 부부 출격…역대급 노동 지옥부터 30년 단골집 뒤풀이까지",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886628&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "부부 된 하정우·차정원 \"과분한 사랑 평생 돌려드리겠다\"",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906912"
+    },
+    {
+     "src": "조선일보",
+     "title": "[포토] 하정우 결혼식 참석하는 윤계상 부부",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/13/GY2WKMLFGU4DIODBGU2TANDFMI/"
+    }
+   ]
+  },
+  {
    "kw": "폴스타",
    "nsrc": 4,
    "srcs": [
@@ -1025,105 +1090,6 @@
    ]
   },
   {
-   "kw": "포착",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "김숙, 대만서 핑크빛 …14살 연하 초훈남과 러브라인 포착",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189791/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘서희원 사별’ 구준엽, 비쩍 말라 맥없이 앉은 모습 포착…절친 강원래·홍록기의 위로",
-     "link": "https://biz.heraldcorp.com/article/10967164"
-    },
-    {
-     "src": "뉴시스",
-     "title": "멜로망스 김민석, 뉴스 화면에 깜짝 포착…동생 김우석도 \"이거 진짜 웃기다\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906397"
-    },
-    {
-     "src": "조선일보",
-     "title": "\"후덕\"vs\"각도 탓\" 임영웅, 하정우♥차정원 결혼식 포착...하객룩 극과 극 반응 [Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/13/G43TGZBSGM2TCZLEMUYTANLDGU/"
-    }
-   ]
-  },
-  {
-   "kw": "얼마나",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "허경환, 크래비티 형준 얼마나 챙겼길래…소속사에 소문까지",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189477/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "정직이 얼마나 빛나는 경쟁력인지…“AI커닝 보고 의욕 잃은” 고2에게 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1291729.html"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'24㎏ 감량' 허각, 날렵해진 근황…얼마나 뺐길래",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906538"
-    },
-    {
-     "src": "조선일보",
-     "title": "오마이걸 승희 맞아? 진짜 뼈 밖에 안 남은 몸..김태리가 얼마나 '충격'이었길래",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/13/GE2TGYJQGY4DEZRWG4YGKYZQG4/"
-    }
-   ]
-  },
-  {
-   "kw": "부부",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
-    },
-    {
-     "src": "SBS",
-     "title": "'비서진' 류현진X배지현 부부 출격…역대급 노동 지옥부터 30년 단골집 뒤풀이까지",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886628&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "부부 된 하정우·차정원 \"과분한 사랑 평생 돌려드리겠다\"",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906912"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]다정하게 결혼식 참석하는 주영훈-이윤미 부부",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/13/GAZWIZDGMY4WMNBZMZTDIMBYMM/"
-    }
-   ]
-  },
-  {
    "kw": "결혼식",
    "nsrc": 3,
    "srcs": [
@@ -1131,7 +1097,7 @@
     "동아일보",
     "조선일보"
    ],
-   "n": 43,
+   "n": 70,
    "headlines": [
     {
      "src": "동아일보",
@@ -1156,34 +1122,66 @@
    ]
   },
   {
-   "kw": "내년",
+   "kw": "몸매",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "김희정, 근육질 수영복 몸매…건강미 남달라",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189392/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "45세 맞아? 신지, 상큼한 레이어드룩도 '찰떡'…몸매 관리 비결은",
+     "link": "https://www.newsis.com/view/NISX20261209_0003901939"
+    },
+    {
+     "src": "뉴시스",
+     "title": "모모, 밀착 보디수트에도 군살 없는 몸매…즐겨 하는 운동은?",
+     "link": "https://www.newsis.com/view/NISX20261209_0003902096"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'42세' 신민아, 형광 시스루도 완벽 소화…늘씬한 몸매 비결은",
+     "link": "https://www.newsis.com/view/NISX20261211_0003905457"
+    }
+   ]
+  },
+  {
+   "kw": "이승기",
    "nsrc": 3,
    "srcs": [
     "SBS",
-    "연합뉴스",
-    "한국경제"
+    "뉴시스",
+    "조선일보"
    ],
-   "n": 13,
+   "n": 7,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "신민아·이진욱 로맨스에 박은빈 사극…MBC 내년 라인업",
-     "link": "https://www.yna.co.kr/view/AKR20261211047100005"
+     "src": "SBS",
+     "title": "이승기, 서울대어린이병원서 깜짝 공연…\"연말에 좋은 추억 주고자\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887870&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "연합뉴스",
-     "title": "조이·인탁의 하이틴 로맨스…'찰나의 스토커' 내년 공개",
-     "link": "https://www.yna.co.kr/view/AKR20261211033400005"
+     "src": "뉴시스",
+     "title": "이승기, '내 여자라니까' 비화 공개…\"싸이 가이드 버전에 당황\"",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906654"
     },
     {
-     "src": "연합뉴스",
-     "title": "50년 뛰어넘은 차주영·유연석의 로맨스…내년 '나의 트로이카'",
-     "link": "https://www.yna.co.kr/view/AKR20261210071600005"
+     "src": "뉴시스",
+     "title": "이승기 \"'1박2일' 회식 한 번도 못 껴\"…이수근 \"매주 고기 먹었다\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906531"
     },
     {
-     "src": "연합뉴스",
-     "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
-     "link": "https://www.yna.co.kr/view/AKR20261209145600005"
+     "src": "조선일보",
+     "title": "[포토] 하정우 결혼식 참석하는 이승기",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/13/GVSDANZVGIZWCZRUMJTGIZLEME/"
     }
    ]
   },
