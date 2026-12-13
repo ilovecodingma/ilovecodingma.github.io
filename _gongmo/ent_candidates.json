@@ -1,7 +1,44 @@
 {
- "at": "2026-12-13 17:30",
+ "at": "2026-12-13 18:30",
  "nitems": 510,
  "cands": [
+  {
+   "kw": "투어",
+   "nsrc": 8,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 12,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
+     "link": "https://www.yna.co.kr/view/AKR20261212041000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 연간 투어 매출 7천761억원 세계 1위…빌보드 사상 최대",
+     "link": "https://www.yna.co.kr/view/AKR20261209060400005"
+    }
+   ]
+  },
   {
    "kw": "결혼",
    "nsrc": 7,
@@ -50,7 +87,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 15,
+   "n": 17,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -71,42 +108,6 @@
      "src": "연합뉴스",
      "title": "'가능한 사랑', 美흑인영화비평가협회서 최우수 해외영화 수상",
      "link": "https://www.yna.co.kr/view/AKR20261210033900075"
-    }
-   ]
-  },
-  {
-   "kw": "투어",
-   "nsrc": 7,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
-     "link": "https://www.yna.co.kr/view/AKR20261212041000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 연간 투어 매출 7천761억원 세계 1위…빌보드 사상 최대",
-     "link": "https://www.yna.co.kr/view/AKR20261209060400005"
     }
    ]
   },
@@ -143,6 +144,41 @@
      "src": "한겨레",
      "title": "공연 1회당 약 166억 매출…BTS, 빌보드·폴스타 연말 투어 차트 1위",
      "link": "https://www.hani.co.kr/arti/culture/culture_general/1291718.html"
+    }
+   ]
+  },
+  {
+   "kw": "하정우",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 13,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "하정우♥차정원, 주말 수놓은 연예계 겹경사",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135191319/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "하정우♥차정원, 10년 인연 끝 결혼 “과분한 사랑, 평생 보답할 것” [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135190799/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "하정우·차정원, 오늘 백년가약…사회 김남길·주지훈",
+     "link": "https://biz.heraldcorp.com/article/10967693"
     }
    ]
   },
@@ -213,41 +249,6 @@
      "src": "연합뉴스",
      "title": "머라이어 캐리 캐럴 '올 아이 원트 포…', 빌보드 싱글 차트 1위",
      "link": "https://www.yna.co.kr/view/AKR20261209062800005"
-    }
-   ]
-  },
-  {
-   "kw": "하정우",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "하정우♥차정원, 주말 수놓은 연예계 겹경사",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135191319/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "하정우♥차정원, 10년 인연 끝 결혼 “과분한 사랑, 평생 보답할 것” [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135190799/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "하정우·차정원, 오늘 백년가약…사회 김남길·주지훈",
-     "link": "https://biz.heraldcorp.com/article/10967693"
     }
    ]
   },
@@ -392,6 +393,40 @@
    ]
   },
   {
+   "kw": "차정원",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "하정우♥차정원, 주말 수놓은 연예계 겹경사",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135191319/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "하정우♥차정원, 10년 인연 끝 결혼 “과분한 사랑, 평생 보답할 것” [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135190799/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "하정우·차정원, 오늘 백년가약…사회 김남길·주지훈",
+     "link": "https://biz.heraldcorp.com/article/10967693"
+    }
+   ]
+  },
+  {
    "kw": "가능한",
    "nsrc": 5,
    "srcs": [
@@ -422,40 +457,6 @@
      "src": "연합뉴스",
      "title": "오바마가 꼽은 올해의 영화 '가능한 사랑'…총 17편 추천",
      "link": "https://www.yna.co.kr/view/AKR20261209078300075"
-    }
-   ]
-  },
-  {
-   "kw": "차정원",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "하정우♥차정원, 주말 수놓은 연예계 겹경사",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135191319/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "하정우♥차정원, 10년 인연 끝 결혼 “과분한 사랑, 평생 보답할 것” [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135190799/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "하정우·차정원, 오늘 백년가약…사회 김남길·주지훈",
-     "link": "https://biz.heraldcorp.com/article/10967693"
     }
    ]
   },
@@ -626,6 +627,40 @@
      "src": "뉴시스",
      "title": "윤남노, 마운자로 300만원 쓰고 1kg 감량…\"입맛 없어도 다 들어가\"",
      "link": "https://www.newsis.com/view/NISX20261208_0003900468"
+    }
+   ]
+  },
+  {
+   "kw": "평생",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "하정우♥차정원, 10년 인연 끝 결혼 “과분한 사랑, 평생 보답할 것” [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135190799/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
+     "link": "https://www.hankyung.com/article/2026120510567"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이하늬, 가야금 명인 모친 보관문화훈장 수훈에 감격…\"나의 평생 스승님\"",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906918"
     }
    ]
   },
@@ -832,6 +867,72 @@
    ]
   },
   {
+   "kw": "과분한",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "하정우♥차정원, 10년 인연 끝 결혼 “과분한 사랑, 평생 보답할 것” [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135190799/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스] 하정우♥차정원 \"과분한 사랑 평생 돌려드릴 것\"",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906943"
+    },
+    {
+     "src": "뉴시스",
+     "title": "부부 된 하정우·차정원 \"과분한 사랑 평생 돌려드리겠다\"",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906912"
+    }
+   ]
+  },
+  {
+   "kw": "이혼",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "위자료 6억? 양세찬 결혼 포기 “배우자 바람에도 이혼 재산 분할” (옥문아)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135190739/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "“숨이 안 쉬어져” 이원석 이혼 심경 고백…집안은 초엘리트 (미우새)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189307/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "박지윤, 이혼 소송 중 전한 근황…왼손 약지 반지 화제",
+     "link": "https://www.segye.com/newsView/20261211503317"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "김선근, KBS 퇴사 후 빚만 7억…이혼 위기까지 간 사연",
+     "link": "https://biz.heraldcorp.com/article/10967681"
+    }
+   ]
+  },
+  {
    "kw": "예매",
    "nsrc": 4,
    "srcs": [
@@ -898,39 +999,6 @@
    ]
   },
   {
-   "kw": "이혼",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "위자료 6억? 양세찬 결혼 포기 “배우자 바람에도 이혼 재산 분할” (옥문아)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135190739/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "“숨이 안 쉬어져” 이원석 이혼 심경 고백…집안은 초엘리트 (미우새)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189307/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "박지윤, 이혼 소송 중 전한 근황…왼손 약지 반지 화제",
-     "link": "https://www.segye.com/newsView/20261211503317"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "김선근, KBS 퇴사 후 빚만 7억…이혼 위기까지 간 사연",
-     "link": "https://biz.heraldcorp.com/article/10967681"
-    }
-   ]
-  },
-  {
    "kw": "얼마나",
    "nsrc": 4,
    "srcs": [
@@ -964,6 +1032,39 @@
    ]
   },
   {
+   "kw": "부부",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'비서진' 류현진X배지현 부부 출격…역대급 노동 지옥부터 30년 단골집 뒤풀이까지",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886628&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "부부 된 하정우·차정원 \"과분한 사랑 평생 돌려드리겠다\"",
+     "link": "https://www.newsis.com/view/NISX20261213_0003906912"
+    },
+    {
+     "src": "조선일보",
+     "title": "부부 된 하정우·차정원 “과분한 사랑 평생 돌려드리겠다”",
+     "link": "https://www.chosun.com/entertainments/2026/12/13/Y7VWEFJSGZBGFCRHUFCA7H6CBU/"
+    }
+   ]
+  },
+  {
    "kw": "사과",
    "nsrc": 4,
    "srcs": [
@@ -993,72 +1094,6 @@
      "src": "SBS",
      "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "과분한",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "하정우♥차정원, 10년 인연 끝 결혼 “과분한 사랑, 평생 보답할 것” [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135190799/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "부부 된 하정우·차정원 \"과분한 사랑 평생 돌려드리겠다\"",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906912"
-    },
-    {
-     "src": "조선일보",
-     "title": "하정우♥︎차정원, 오늘(13일) 결혼 앞두고 꿀 뚝뚝 웨딩화보..\"과분한 사랑\"",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/13/ME2DMZDBGIZWGMJYHA3TONZQMU/"
-    }
-   ]
-  },
-  {
-   "kw": "평생",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "하정우♥차정원, 10년 인연 끝 결혼 “과분한 사랑, 평생 보답할 것” [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135190799/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
-    },
-    {
-     "src": "뉴시스",
-     "title": "부부 된 하정우·차정원 \"과분한 사랑 평생 돌려드리겠다\"",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906912"
     }
    ]
   },
@@ -1261,7 +1296,7 @@
    ]
   },
   {
-   "kw": "부부",
+   "kw": "방탄소년",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1273,23 +1308,23 @@
    "headlines": [
     {
      "src": "동아일보",
-     "title": "박보검, 결혼식 못 올린 부부 위해 웨딩숍까지 차렸다 (보검 매직컬2)",
-     "link": "https://sports.donga.com/ent/article/all/20261213/135189077/1"
+     "title": "방탄소년단 투어 ‘아리랑’ 1조 돌파는 ‘중간 정산’ 더 큰 거 남았다",
+     "link": "https://sports.donga.com/ent/article/all/20261213/135190749/1"
     },
     {
      "src": "SBS",
-     "title": "'비서진' 류현진X배지현 부부 출격…역대급 노동 지옥부터 30년 단골집 뒤풀이까지",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886628&plink=RSSLINK&cooper=RSSREADER"
+     "title": "방탄소년단, 美 빌보드 연간 투어 매출 1위…누적 1조 원 돌파",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885108&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "부부 된 하정우·차정원 \"과분한 사랑 평생 돌려드리겠다\"",
-     "link": "https://www.newsis.com/view/NISX20261213_0003906912"
+     "title": "방탄소년단, 빌보드·폴스타 연말투어 차트 동시 석권…\"韓 가수 최초\"",
+     "link": "https://www.newsis.com/view/NISX20261212_0003906361"
     },
     {
      "src": "조선일보",
-     "title": "[SC이슈]지예은♥바타, 드디어 부부 됐다…유재석부터 변우석까지 초호화 하객",
-     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/13/GI2DIY3CGRTDANRUHE2TCNBZMM/"
+     "title": "[공식]방탄소년단, 투어 매출 1조 넘겼다…韓 가수 최초 빌보드·폴스타 동시 석권",
+     "link": "https://www.chosun.com/entertainments/music/2026/12/13/HBRDIMLFMJRDMYTGGFQTIZRTGU/"
     }
    ]
   },
@@ -1322,38 +1357,6 @@
      "src": "연합뉴스",
      "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
      "link": "https://www.yna.co.kr/view/AKR20261209145600005"
-    }
-   ]
-  },
-  {
-   "kw": "바타",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "헤럴드경제",
-     "title": "지예은·바타, 오늘 결혼…“서로 의지하며 잘 살겠다”",
-     "link": "https://biz.heraldcorp.com/article/10967355"
-    },
-    {
-     "src": "뉴시스",
-     "title": "지예은♥바타 결혼식 공개…김종국 축가에 달달한 눈맞춤",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906496"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 지예은♥바타 오늘 결혼",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906325"
-    },
-    {
-     "src": "뉴시스",
-     "title": "지예은·바타, 오늘 결혼…\"알콩달콩 잘 살겠다\"",
-     "link": "https://www.newsis.com/view/NISX20261212_0003906210"
     }
    ]
   }
