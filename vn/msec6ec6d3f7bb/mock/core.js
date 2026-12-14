@@ -552,7 +552,7 @@ function sortie(rid, picks) {
   let our = st.army * S_.troopPw + fighters.reduce((a, u) => a + powerOf(u), 0) * (nid ? S_.deck : 1);
   for (const u of by('ration')) { if (our >= E) break; our += powerOf(u) * S_.rationMul + S_.rationAdd; drop(u); lines.push({ who: '', text: `【비상식량】밀린다. 오크들이 ${u.name}을(를) 끌어내 그 자리에서 산 채로 뜯어먹는다. 마물들의 눈이 붉게 번들거린다.`, img: img(u) }); }
   const win = our >= E * (0.9 + rng() * 0.2); let lr = win ? 0.1 * Math.min(2, E / Math.max(1, our)) : 0.4;
-  const sh = by('shield'); if (sh.length) { lr *= 1 - S_.shieldCut; const v = sh.map(u => [u, vcode(u, 'SH7')]); sh.forEach(drop); lines.push({ who: '', text: `【방패】오크와 트롤이 오렌지 ${sh.length}명을 거대한 성기에 박아 넣고 머리채를 잡아 방패처럼 앞에 든다. 헌터들은 민간인을 함부로 못 친다. 화살이 몸을 꿰뚫어도 전진한다.`, img: (v.find(x => x[1]) || [])[1] ? img(v.find(x => x[1])[0], v.find(x => x[1])[1]) : 'cg/_bg/GBR_mass.webp' }); }
+  const sh = by('shield'); if (sh.length) { lr *= 1 - S_.shieldCut; sh.forEach(drop); lines.push({ who: '', text: `【방패】오크와 트롤이 오렌지 ${sh.length}명을 거대한 성기에 박아 넣고 머리채를 잡아 방패처럼 앞에 든다. 카메라가 지켜보는 현장이라 헌터들은 민간인을 함부로 못 친다. 빗나간 화살이 몸을 꿰뚫어도 오크는 전진한다.`, img: 'cg/_bg/SH33.webp' }); }
   if (!win) { const dc = by('decoy'); if (dc.length) { lr *= 1 - S_.decoyCut; drop(dc[0]); lines.push({ who: '', text: `【미끼】${dc[0].name}을(를) 길바닥에 던져 두고 물러난다. 헌터들이 그녀를 붙잡는 사이 병력이 빠진다.`, img: img(dc[0]) }); } }
   const loss = Math.round(st.army * lr); st.army -= loss; st.returned += R.rp; st.karma = (st.karma || 0) + R.karma; addSus(-2);
   if (R.branch) { st.rel = Math.max(0, st.rel - 10); }
@@ -578,10 +578,8 @@ function bulkOrange(kind) {
   if (kind === 'massacre') { // 소모품 마지막(12/11): 오크가 방패에 묶어 살아있는 방패로 들고 다닌다. 효과는 돈+마왕군
     const v = os.length * CFG.grade.orange.meat; st.gold += v; st.dp += os.length * 2; addCoop('slaughter', CFG.coop.per); st.q.bulk++; if (st.ds) st.ds.act += os.length;
     st.jail = st.jail.filter(u => u.g !== 'orange'); log(`오렌지 ${os.length}명 방패로 내줌  +${v}G`, 'em'); const ev = []; checkQuests(ev);
-    const sh = os.map(u => [u, vcode(u, 'SH7')]).filter(x => x[1]), cr = os.map(u => [u, vcode(u, 'SH8_carry')]).find(x => x[1]), lines = [];
-    lines.push({ who: FAC.slaughter.boss, text: `【방패 매달기】오크와 트롤이 ${os.length}명을 하나씩 거대한 성기에 박아 넣고 머리채를 잡아 앞에 든다. 인질이자 살아있는 방패다. 한 명 10G, 모두 ${v}G · 마왕군 +${os.length * 2}.`, img: cr ? img(cr[0], cr[1]) : sh.length ? img(sh[0][0], sh[0][1]) : 'cg/_bg/GBR_mass.webp' });
-    sh.slice(0, 3).forEach(([u, c], j) => { st.seen[u.id + '/' + c] = 1; lines.push({ who: '', text: j ? '' : '화살이 날아든다. 방패에 묶인 몸을 꿰뚫고 방패에 박힌다. 오크는 아랑곳없이 방패를 든 채 전진한다.', img: img(u, c) }); });
-    if (cr) st.seen[cr[0].id + '/' + cr[1]] = 1;
+    const lines = [{ who: FAC.slaughter.boss, text: `【방패 매달기】오크와 트롤이 ${os.length}명을 하나씩 거대한 성기에 박아 넣고 머리채를 잡아 앞에 든다. 인질이자 살아있는 방패다. 한 명 10G, 모두 ${v}G · 마왕군 +${os.length * 2}.`, img: 'cg/_bg/SH33.webp' },
+      { who: '', text: '카메라가 지켜보는 토벌 현장. 헌터들은 함부로 쏘지 못한다. 빗나간 화살이 몸에 박혀도 오크는 아랑곳없이 전진한다.', img: '' }];
     return { lines: [...lines, ...ev] };
   }
 

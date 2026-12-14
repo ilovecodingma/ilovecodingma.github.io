@@ -4295,10 +4295,6 @@
 ],
 "misc": [
 "DS2p_plant"
-],
-"prep": [
-"SH7_1",
-"SH7_2"
 ]
 }
 },
@@ -4428,12 +4424,6 @@
 ],
 "misc": [
 "DS2p_plant"
-],
-"prep": [
-"SH7",
-"SH8_carry_1",
-"SH8_carry_2",
-"SH8_carry_3"
 ],
 "tx": [
 "TX_1",
@@ -5120,5 +5110,58 @@
 "portrait": "cg/toy_s2/_portrait.webp",
 "hog": null,
 "genres": {}
+},
+"mecha_y": {
+"portrait": "cg/mecha_y/_portrait.webp",
+"hog": null,
+"genres": {
+"disposal": [
+"DS1_dead"
+],
+"enema": [
+"EN0_enema"
+],
+"intake": [
+"KD10",
+"KD11"
+]
+}
+},
+"mecha_r": {
+"portrait": "cg/mecha_r/_portrait.webp",
+"hog": null,
+"genres": {
+"disposal": [
+"DS1_dead"
+],
+"intake": [
+"KD10"
+]
+}
+},
+"mecha_b": {
+"portrait": "cg/mecha_b/_portrait.webp",
+"hog": null,
+"genres": {
+"disposal": [
+"DS1_dead"
+],
+"intake": [
+"KD11"
+]
+}
+},
+"mecha_o": {
+"portrait": "cg/mecha_o/_portrait.webp",
+"hog": null,
+"genres": {
+"disposal": [
+"DS1_dead"
+],
+"enema": [
+"EN0_enema",
+"EN1_bucket"
+]
+}
 }
 }
