@@ -101,6 +101,7 @@ const EXITS = [
   { id: 'textbook', side: 'A', fac: 'assoc', label: '협회 교보재·변기로 대여', genres: ['textbook', 'assoc_toilet'], consume: 0, rent: 1, rel: 1, note: '협회 관계↑ · 돌아오면 체력 −40 · 내구도 −25' },
   { id: 'breed', side: 'A', fac: 'assoc', label: '연구소 교배 교환', genres: ['breeding'], consume: 1, army: 1, sus: 'breed', note: '병력을 받음 · 마왕이 의심' },
   { id: 'organ', side: 'A', fac: 'assoc', label: '장기 의뢰에 내기', genres: ['organ'], consume: 1, organ: 1, note: '의뢰가 있을 때만 · 1,000G' },
+  { id: 'launder', side: 'A', fac: 'assoc', label: '신원 세탁 → 성노예로', genres: [], consume: 1, gold: 4, rel: 1, note: '오렌지 전용 · 대놓고는 못 판다 — 행방불명 처리 후 해외 업소로' }, // 12/15 사용자: 서민도 협회에선 돌려서 팔면 이익
   { id: 'return', side: 'A', fac: 'assoc', label: '협회에 반납', genres: [], consume: 1, gold: 0.5, rp: 1, rel: 6, better: 1, note: '협회 관계↑↑ · 토벌대↑↑' },
   { id: 'pet', side: 'A', fac: 'assoc', label: 'VVIP 애완 인형으로 판매', genres: ['pet'], consume: 1, gold: 2.5, rp: 0.5, rel: 3, note: '고기값×2.5 · 저택 사냥개의 신부 · 판매 후 소식' }, // 12/14 LD
   { id: 'stuff', side: 'A', fac: 'assoc', label: '박제로 납품 (VVIP 수집가)', genres: ['tx'], consume: 1, gold: 3.5, rp: 0.5, rel: 3, note: '고기값×3.5 · 저택에 전시' }, // 12/14 TX
@@ -325,8 +326,8 @@ function canExit(u, ex) {
   if (ex.side === 'A' && !st.pact) return '밀약 전 — 협회와 거래할 길이 없다 (협회 사자를 풀어 주면 열린다)';
   if (!open(ex.id)) return `${CFG.unlock[ex.id]}일째에 해금`;
   if (ex.onlyGeneric && !u.generic) return '네임드 이상은 교수형 불가 (폐기는 네펜데스)';
+  if (ex.id === 'launder' && u.g !== 'orange') return '오렌지 전용 (서민을 돌려서 파는 루트)';
   if (u.g === 'orange') {
-    if (ex.id === 'organ') return '협회「의사 인건비가 더 든다」';
     if (ex.id === 'trunk') return '브로커「그럴 값어치가 없어」';
     if (ex.id === 'pet' || ex.id === 'stuff') return 'VVIP「서민은 안 산다」';
     if (['rent', 'smelt', 'extract', 'textbook', 'breed'].includes(ex.id)) return '마력 순환이 너무 약해서 못 쓴다';
@@ -354,7 +355,7 @@ function act(u, exId, opt) {
     if (ex.side === 'A') addSus(CFG.pact.sus);
     if (ex.gold) { const v = Math.round(base * ex.gold * (ex.side === 'A' ? 1 + (st.pactBonus || 0) : 1)); st.gold += v; msg += ` ${v}G`; if (ex.id === 'auction') st.q.auction++; }
     if (ex.id === 'vvip') { const sc = u.g === 'trans' ? ['블록버스터 흥행', '초월급 헌터의 처형쇼. 표는 몇 달 전에 동났고, 협회 윗선이 맨 앞줄을 차지했다.'] : u.g === 'named' ? ['대형 쇼', 'TV에서만 보던 네임드 헌터의 처형쇼. 객석이 꽉 찼다.'] : ['보통 전시회', '범용 헌터 전시. 단골 몇이 유리 케이스 앞을 서성인다.']; lines.push({ who: '', text: `【VVIP · ${sc[0]}】${sc[1]}` }); }
-    if (ex.organ) { const ok = G.meat >= CFG.grade[st.organ.need].meat; const v = Math.round(1000 * (ok ? 1 : 0.5) + G.meat * 0.5); st.gold += v; st.rel = Math.min(100, st.rel + (ok ? 3 : -2)); st.organ = null; st.q.organ++; msg = `장기 ${v}G`; }
+    if (ex.organ) { const ok = G.meat >= CFG.grade[st.organ.need].meat; const v = u.g === 'orange' ? 60 : Math.round(1000 * (ok ? 1 : 0.5) + G.meat * 0.5); /* 오렌지: 세탁비 빼고 60G */ st.gold += v; st.rel = Math.min(100, st.rel + (ok ? 3 : -2)); st.organ = null; st.q.organ++; msg = `장기 ${v}G`; }
     if (ex.dp && !ex.prep) { const v = Math.round(powerOf(u) * ex.dp * CFG.dpMul * (inDorm ? 1.5 : 1)); st.dp += v; msg += ` 마왕군+${v}`; }
     if (ex.eat && u.generic && (ex.id === 'cook' || ex.id === 'feed')) st.q.eat++;
     if (ex.exp) gainExp(G.pw);
