@@ -619,11 +619,12 @@ function tortureEnvoy() { const u = st.envoy; // 12/14 협상 고문: 마물에�
 function lezEnvoy() { // 12/14 3번째 사자 마지막 루트: 범용(C급)과 레즈 대결 → 사자가 이긴다 → 둘 다 교수형 or 협상을 들어준다
   const u = st.envoy; if (!u) return { err: '사자가 없다' }; if (u.envN !== 3) return { err: '세 번째 사자에게만 시킬 수 있다' };
   if (!u.tort) return { err: '먼저 고문으로 협상부터 (여러 고문 끝의 마지막 루트)' }; if (u.duel || u.duelDone) return { err: '대결은 이미 끝났다' };
-  const g = st.jail.find(x => T(x).tier === '汎用' && !x.broken) || st.jail.find(x => T(x).tier === '汎用'); if (!g) return { err: '감옥에 범용 히로인이 없다' };
+  let g = st.jail.find(x => x.id === 'generic_c'); // 12/14 대결 상대는 generic_c 고정 (검은 하이 포니테일·빨간 등급)
+  if (!g) { [g] = arrive(['generic_c'], '레즈 대결용으로 끌려온 C급'); } if (!g) return { err: '감옥이 가득 찼다 (C급을 데려올 자리가 없다)' };
   u.duel = g.u; log(`협회 사자와 ${g.name}의 레즈 대결 — 사자가 이겼다`);
   const c = x => envRaw(x) || envoyImg();
   return { lines: [
-    { who: '간수장', text: `${g.name}에게 묻는다. 「너는 원하는 게 뭐냐.」`, img: img(g) },
+    { who: '간수장', text: `검은 하이 포니테일의 C급, ${g.name}에게 묻는다. 「너는 원하는 게 뭐냐.」`, img: img(g) },
     { who: g.name, text: '「푸, 풀어 주세요… 집에 보내 주세요…」', img: img(g) },
     { who: '간수장', text: '「좋아. 둘 중 이기는 쪽의 말을 들어주지. 먼저 상대를 가게 만드는 쪽이 이긴다.」', img: c('EV_look_3c') },
     { who: '', text: '감옥 바닥에 둘을 전라로 던져 넣는다. 철창 밖에 마물들이 몰려든다. 둘은 떨리는 입술을 겹치고 서로를 더듬기 시작한다.', img: c('EV_t7lez_3a') },
