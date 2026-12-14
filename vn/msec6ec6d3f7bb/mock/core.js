@@ -635,7 +635,7 @@ function lezEnvoy() { // 12/14 3번째 사자 마지막 루트: 범용(C급)과 
 function hangBothEnvoy() { // 레즈 대결 뒤: 「재미없군」 진 C급만 교수형, 사자는 밑에서 겁에 질려 올려다본다 (사자는 남는다)
   const u = st.envoy; if (!u || !u.duel) return { err: '레즈 대결이 아직이다' }; const g = st.jail.find(x => x.u === u.duel);
   u.duel = 0; u.duelDone = 1; if (g) st.jail = st.jail.filter(x => x !== g); log(`「재미없군」 진 ${g ? g.name : '범용'}을(를) 교수형`, 'bad');
-  return { lines: [{ who: '간수장', text: '「……재미없군.」' }, { who: '', text: `【교수형】진 ${g ? g.name : '그 아이'}를 감옥 들보에 매단다. 그 바로 밑에서 사자가 전라로 주저앉은 채, 발끝을 떠는 그 아이를 겁에 질려 올려다본다.\n(진 아이는 그대로 폐기. 사자는 남았다. 풀어 줄지, 처분할지는 간수장 마음이다)`, img: g ? img(g, ((T(g).cg.execution || []).includes('DP_hangH') ? 'DP_hangH' : (T(g).cg.execution || [])[0])) : null } // 12/14 기존 generic_c 교수형 CG 재사용] };
+  return { lines: [{ who: '간수장', text: '「……재미없군.」' }, { who: '', text: `【교수형】진 ${g ? g.name : '그 아이'}를 감옥 들보에 매단다. 그 바로 밑에서 사자가 전라로 주저앉은 채, 발끝을 떠는 그 아이를 겁에 질려 올려다본다.\n(진 아이는 그대로 폐기. 사자는 남았다. 풀어 줄지, 처분할지는 간수장 마음이다)`, img: g ? img(g, ((T(g).cg.execution || []).includes('DP_hangH') ? 'DP_hangH' : (T(g).cg.execution || [])[0])) : null /* 12/14 기존 generic_c 교수형 CG 재사용 */ }] };
 }
 function disposeEnvoy(kind) { const u = st.envoy; // 사자는 주황 계급 취급: 분쇄기나 여물(사료 냄비)로 바로 처분
   if (!u) return { err: '사자가 없다' }; if (typeof kind !== 'string') kind = arguments[1] || 'grind'; st.envoy = null; st.dp += 4; addCoop('barn', CFG.coop.per); addSus(-CFG.sus.bulk);
