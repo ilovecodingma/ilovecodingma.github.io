@@ -43,10 +43,12 @@ const CFG = {
   },
   demand: { meat: 6, auction: 2, vvip: 1, pet: 1, stuff: 1, trunk: 2 }, // 한 달에 시장이 받아주는 수 (파는 출구)
   dur: { rent: 25, train: 10 }, // 내구도: 대여·조교로 줄고 회복 없음. 0이면 자동으로 네펜데스 폐기
-  dormOn: false, entryMulJail: 2.2, // 숙소(평상복·배신·선물 CG)가 나올 때까지 숨김
+  dormOn: true, entryMulJail: 2.2, // 숙소(평상복·배신·선물 CG)가 나올 때까지 숨김
   trial: { on: false, endDay: 61 }, // 体験版：2か月目の終わりで切る
   relTier: { chu: 30, kou: 60, named: 80, trans: 90 },
   market: { drop: 0.15, floor: 0.2, recover: 0.15 },
+  pact: { sus: 1, envoyG: 'kou' }, // 12/14 밀약=간수장 개인×협회. 맺기 전엔 협회 판로 없음(돈 지옥), 맺은 뒤엔 협회에 팔 때마다 마왕 의심↑
+  quota: { base: 500, per: 150, ok: -10, ng: 12, reward: 200 }, // 12/14 「한 달 = 한 막」: 마왕의 월간 납품 할당(마왕군 증가량)
   sortie: { // 12/14 출격: 마물 병력+데려간 히로인으로 도시 구역을 털어 헌터를 잡아 온다
     army0: 20, troopPw: 8, buyN: 10, buyBase: 25, few: 10, fewAdd: 0.1, trainSafe: 3, deck: 1.5, rationMul: 2, rationAdd: 30, shieldCut: 0.3, decoyCut: 0.5, karmaDiv: 600,
     esc: { orange: 0.15, ippan: 0.2, chu: 0.25, kou: 0.3, named: 0.4, trans: 0.5 }, // 전투 용도 도주 기본값 (조교 부족일 때). 등급 높을수록 잘 도망
@@ -153,7 +155,7 @@ const L = (arr, name, im) => arr.map(([w, t], i) => ({ who: (w || '').replace('{
 function log(t, cls) { st.log.unshift({ d: st.day, t, cls: cls || '' }); if (st.log.length > 300) st.log.length = 300; }
 
 function newGame(seed) {
-  st = { seed: seed || (Date.now() & 0xffffff), day: 1, gold: 800, dp: CFG.dpStart, returned: 0, sold: 0, rel: 10, army: CFG.sortie.army0, karma: 0, lv: 1, exp: 0, equip: 0, essence: 0,
+  st = { seed: seed || (Date.now() & 0xffffff), day: 1, gold: 800, dp: CFG.dpStart, returned: 0, sold: 0, rel: 10, army: CFG.sortie.army0, karma: 0, pact: 0, envoyN: 0, lv: 1, exp: 0, equip: 0, essence: 0,
     chap: 0, jail: [], dorm: [], sus: 0, coop: {}, req: [], seen: {}, market: {}, log: [], organ: null, rentUsed: 0, uid: 1, over: null, jailPlus: 0, warned: {},
     tut: 0, q: { eat: 0, return: 0, meat: 0, bulk: 0, organ: 0, auction: 0 }, qdone: {}, pendingBetter: 0 };
   for (const k in CFG.grade) st.market[k] = 1;
@@ -163,6 +165,7 @@ function newGame(seed) {
   log('서장: 첫 토벌대 생존자 6명이 입고되었다.', 'em');
   const pro = L(S.prologue, '', ''); const k = pro.findIndex(l => l.text.includes('그중 한 명')); if (k >= 0) pro[k].img = img(sak, (T(sak).cg.intake || [])[0]);
   newGoals();
+  quotaNew();
   return [...pro, ...scene(sak, ['intake'], '입고·신체검사'), ...L(S.prologueEnd, '사쿠라', img(sak))];
 }
 const poolBy = f => GD.heroines.filter(h => (h.license !== 'orange' || gradeOf(h) === 'orange') && f(h)).map(h => h.id); // 주황 헌터증(무소속 포함)은 정규 입고에 안 섞임 — 사고로만
@@ -226,6 +229,7 @@ function nextDay() {
     st.jail.push(u); log(`${u.name} 대여에서 돌아옴  ${v}G · 내구도 ${u.dur}`);
   }
   orderTick(ev); newsTick(ev);
+  if (st.day === 4) envoyArrive(ev); // 첫 사자는 4일째에 (이후 달마다)
   st.dorm.forEach(u => { u.love = Math.min(100, u.love + CFG.loveDay); u.train = Math.min(CFG.trainCap, u.train + u.pot / 5000); });
   const g1 = st.gold; st.jail.forEach(u => { const M = CFG.meal[u.meal || 'dog']; st.gold -= M.cost; u.hp = Math.min(100, u.hp + M.hp); });
   if (overflow()) { st.jail.forEach(u => { u.hp = Math.max(0, u.hp - 10); }); log(`감옥이 넘쳤다 (${st.jail.length}/${jailCap()}). 전원 체력 −10`, 'bad'); }
@@ -253,7 +257,7 @@ function nextDay() {
     ev.push({ who: '', text: '【돌발】' + S.accident + '\n오렌지 헌터증이 15장. 팔리지도 않고, 두면 손해, 버리는 데도 돈이 든다.', img: img(got[0]) });
   }
   // 臓器依頼
-  if (st.day % CFG.organEvery === 0) {
+  if (st.pact && st.day % CFG.organEvery === 0) {
     const r = rng(), need = r < 0.55 ? 'ippan' : r < 0.85 ? 'chu' : 'named';
     st.organ = { need, until: st.day + 7 };
     const t = S.organ[0].replace('{客}', pick(['어느 지방 의원', '협회 이사', '재벌 회장', 'S급 헌터'])).replace('{格}', CFG.grade[need].ja);
@@ -261,7 +265,7 @@ function nextDay() {
   }
   if (st.organ && st.day > st.organ.until) { st.rel = Math.max(0, st.rel - 8); log('장기 의뢰를 방치했다. 협회 관계 −8', 'bad'); st.organ = null; }
   // 依頼の期限
-  for (const q of activeQuests()) if (st.day > q.due) { st.qdone[q.id] = 'fail'; if (q.who === 'A') st.rel = Math.max(0, st.rel - 5); log(`의뢰 실패: ${q.text}`, 'bad'); }
+  for (const q of activeQuests()) if (st.day > q.due && (st.pact || q.who !== 'A')) { st.qdone[q.id] = 'fail'; if (q.who === 'A') st.rel = Math.max(0, st.rel - 5); log(`의뢰 실패: ${q.text}`, 'bad'); }
   checkQuests(ev);
   // 月末
   if ((st.day - 1) % 30 === 0) {
@@ -271,6 +275,7 @@ function nextDay() {
     if (rp > dp) return [bt, ...ending('free')];
     if (dp >= CFG.doomAt) { if (st.warned.doom) return ending('doom'); st.warned.doom = 1; ev.push({ who: '', text: '던전이 너무 부풀었다. 다음 달 말까지 마왕성에 가지 않으면 지상으로 넘친다.' }); }
     ev.push(bt, { who: '', text: S.raidWin });
+    quotaSettle(ev); envoyArrive(ev);
     if (st.rel >= CFG.relTier.trans && !st.warned['trans' + month()]) { st.warned['trans' + month()] = 1; const tr = poolBy(h => h.tier === '超越' && !ownedIds().has(h.id)); if (tr.length) { const [u] = arrive([pick(tr)], '초월의 침공 (포획)'); ev.push({ who: '', text: S.transInvade }, { who: u.name, text: S.arrive[u.id] || S.arrive._red, img: img(u) }); } }
     arrive(raidArrivals(), '토벌대 생존자').filter(u => !u.generic).forEach(u => ev.push({ who: u.name, text: S.arrive[u.id] || S.arrive._red, img: img(u) }));
     for (const n of [1, 2, 3]) if (st.chap < n && st.day >= S.chapters[n].day) { st.chap = n; ev.unshift(...L(S.chapters[n].text)); ev.unshift({ who: '', text: '― ' + S.chapters[n].title + ' ―', img: '' }); }
@@ -313,6 +318,7 @@ function demandLeft(id) { if (!CFG.demand[id]) return Infinity; if (!st.dem || s
 function canExit(u, ex) {
   if (CFG.demand[ex.id] && demandLeft(ex.id) <= 0) return '이번 달 수요가 찼다 (다음 달까지)';
   if (ex.auto) return '내구도가 0이 되면 자동으로 폐기된다';
+  if (ex.side === 'A' && !st.pact) return '밀약 전 — 협회와 거래할 길이 없다 (협회 사자를 풀어 주면 열린다)';
   if (!open(ex.id)) return `${CFG.unlock[ex.id]}일째에 해금`;
   if (ex.onlyGeneric && !u.generic) return '네임드 이상은 교수형 불가 (폐기는 네펜데스)';
   if (u.g === 'orange') {
@@ -339,6 +345,7 @@ function act(u, exId, opt) {
     if (defer) { st.kprep = st.kprep || []; const dishes = sceneGenres(EXITS.find(e => e.id === 'cook')).filter(g => (T(u).cg[g] || []).length); st.kprep.push({ u, step: 0, pre: ex.meat ? pk : '', dest: ex.meat ? 'meat' : 'cook', dish: ex.meat ? '' : dishes.length ? pick(dishes) : pick(ex.genres) }); msg = ' 손질 대기'; }
     if (ex.pay && !ex.prep) { const v = Math.round(base * ex.pay * cm); st.gold += v; msg += ` ${v}G`; }
     if (ex.meat && !defer) { const v = Math.round(base * st.market[u.g] * cm * pre.mul); if (pre.coop) { addCoop('slaughter', pre.coop); if (pre.coop < 0) log(`오크 도축장이 물 먹인 고기를 눈치챘다. 협력도 ${pre.coop}`, 'bad'); } if (u.g !== 'orange') st.market[u.g] = Math.max(CFG.market.floor, st.market[u.g] - CFG.market.drop); st.gold += v; st.q.meat++; msg = `${v}G`; }
+    if (ex.side === 'A') addSus(CFG.pact.sus);
     if (ex.gold) { const v = Math.round(base * ex.gold); st.gold += v; msg += ` ${v}G`; if (ex.id === 'auction') st.q.auction++; }
     if (ex.id === 'vvip') { const sc = u.g === 'trans' ? ['블록버스터 흥행', '초월급 헌터의 처형쇼. 표는 몇 달 전에 동났고, 협회 윗선이 맨 앞줄을 차지했다.'] : u.g === 'named' ? ['대형 쇼', 'TV에서만 보던 네임드 헌터의 처형쇼. 객석이 꽉 찼다.'] : ['보통 전시회', '범용 헌터 전시. 단골 몇이 유리 케이스 앞을 서성인다.']; lines.push({ who: '', text: `【VVIP · ${sc[0]}】${sc[1]}` }); }
     if (ex.organ) { const ok = G.meat >= CFG.grade[st.organ.need].meat; const v = Math.round(1000 * (ok ? 1 : 0.5) + G.meat * 0.5); st.gold += v; st.rel = Math.min(100, st.rel + (ok ? 3 : -2)); st.organ = null; st.q.organ++; msg = `장기 ${v}G`; }
@@ -565,6 +572,28 @@ function sortie(rid, picks) {
   } else { lines.push({ who: '', text: `【패배】밀려서 물러났다. 병력 −${loss}. 잡아 온 사람은 없다.` }); log(`${R.ko} 출격 패배  병력 −${loss}`, 'bad'); }
   const ev = []; checkQuests(ev); return { lines: [...lines, ...ev] };
 }
+function quotaNew() { st.mq = { start: st.dp, need: CFG.quota.base + CFG.quota.per * (month() - 1) }; }
+function quotaGot() { return st.mq ? st.dp - st.mq.start : 0; }
+function quotaSettle(ev) { // 월말 결산: 마왕에게 이번 달 납품 보고
+  if (!st.mq) return quotaNew(); const Q = CFG.quota, got = quotaGot(), ok = got >= st.mq.need;
+  if (ok) { addSus(Q.ok); st.gold += Q.reward; } else addSus(Q.ng);
+  ev.push({ who: '마왕', text: ok ? `【월말 결산】이번 달 납품 ${got} / ${st.mq.need}.\n「……그래, 그 정도면 됐다.」 마왕이 하사금 ${Q.reward}G를 던진다. 의심 ${Q.ok}.` : `【월말 결산】이번 달 납품 ${got} / ${st.mq.need}.\n「이게 다냐. 감옥에서 뭘 빼돌리고 있지?」 의심 +${Q.ng}.` });
+  log(`월말 결산: 납품 ${got}/${st.mq.need} ${ok ? '달성' : '미달'}`, ok ? 'em' : 'bad'); quotaNew();
+}
+function envoyArrive(ev) { // 밀약 전: 달마다 빨간 헌터증 사자가 온다. 고기로 만들면 다음 달 또 온다
+  if (st.pact || st.jail.some(u => u.envoy)) return;
+  const pool = poolBy(h => h.tier === '汎用' && gradeOf(h) === CFG.pact.envoyG); if (!pool.length) return;
+  const [u] = arrive([pick(pool)], '협회 사자'); if (!u) return; u.envoy = 1; st.envoyN = (st.envoyN || 0) + 1;
+  ev.push(st.envoyN === 1
+    ? { who: u.name, text: `【협회 사자】빨간 헌터증을 목에 건 여자가 감옥 철창 너머로 명함을 내민다.\n「간수장님 개인과 거래하고 싶습니다. 마왕은 모르게. 저를 돌려보내 주시면 협회와 밀약이 맺어집니다. 돈 될 길은 저희 쪽에 다 있어요.」`, img: img(u) }
+    : { who: u.name, text: `【협회 사자】또 한 명이 왔다. 앞의 사자가 어떻게 됐는지 아는 얼굴이다. 다 벗겨진 채 무릎을 꿇고 울면서 빈다.\n「사, 살려 주세요… 저를 살려 보내 주시면 협회와 계약할 수 있어요. 제발…」`, img: img(u) });
+}
+function releaseEnvoy(u) {
+  if (!u.envoy) return { err: '사자가 아니다' }; st.jail = st.jail.filter(x => x !== u); st.pact = 1; st.rel = Math.min(100, st.rel + 10);
+  log('🤝 협회 사자를 풀어 주었다. 협회와 밀약이 맺어졌다', 'em');
+  return { lines: [{ who: u.name, text: '「……약속은 지키겠습니다.」 사자는 옷을 여미고 출구 쪽으로 사라졌다.', img: img(u) },
+    { who: '', text: '【밀약 성립】이제 경매·반납·장기 의뢰 같은 협회 쪽 판로가 열린다. 돈은 훨씬 잘 돈다.\n다만 협회에 넘길 때마다 마왕의 의심이 쌓인다. 의심이 가득 차면 간수장은 처형이다.' }] };
+}
 function frozenValue() { const F = CFG.freeze; return (st.frozen || []).reduce((a, d) => a + F.base * (st.fzp || 1) * (st.day - d > F.old ? F.oldMul : 1), 0); }
 function sellFrozen() {
   const fz = st.frozen || []; if (!fz.length) return { err: '냉동 재고가 없다' };
@@ -628,7 +657,7 @@ const Core = {
   CFG, EXITS, QUESTS, FAC, GORD,
   init(gd, story) { GD = gd; S = story; HMAP = Object.fromEntries(GD.heroines.map(h => [h.id, h])); GJA = Object.fromEntries(GD.genres.map(g => [g.id, g.ko || g.ja])); },
   get GD() { return GD; }, get st() { return st; }, set st(v) { st = v; },
-  orderCond, slaughterNow, sortie, sortieEsc, sortieOpen, buyTroops, troopPrice, sellFrozen, frozenValue, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
+  orderCond, slaughterNow, releaseEnvoy, quotaGot, sortie, sortieEsc, sortieOpen, buyTroops, troopPrice, sellFrozen, frozenValue, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
   powerOf, dunPower, raidPower, demonPower, rankOf, nextRaidIn, jailCap, mine, month, open, img, unseenIn, activeQuests, qprog, gradeOf, overflow,
   hmap: () => HMAP, gja: () => GJA,
 };

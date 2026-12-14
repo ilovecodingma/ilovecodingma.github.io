@@ -12,8 +12,8 @@ function tip(k) { if (C.st && C.st.tut < TUT.length) return; const seen = tipSee
   el.innerHTML = `<div class="tip-in"><p>${window.STORY.tips[k]}</p><button>확인</button></div>`; el.classList.remove('hide'); el.querySelector('button').onclick = () => el.classList.add('hide'); }
 const SAVE = 'majo_mock_v3', S = window.STORY;
 const LIC = { orange: '오렌지', red: '빨강', blue: '파랑', gold: '금', none: '증 없음' };
-const SIDES = [['grow', '육성'], ['D', '던전 시설'], ['A', '협회'], ['M', '브로커']];
-const SIDE_NOTE = { D: '시설장이 값을 치른다. 협력도가 오를수록 비싸게 사고 새 장면이 열린다. 먹일수록 마왕이 강해진다', A: '돈과 협회 관계 (들어오는 아이 등급↑) / 반납할수록 토벌대↑', M: '큰돈 / 마왕의 입으로' };
+const SIDES = [['grow', '내가 쓴다'], ['D', '마왕에게 바친다'], ['A', '인간에게 판다']]; // 12/14 세 개의 문 (브로커 트렁크는 마왕 쪽)
+const SIDE_NOTE = { grow: '이 아이를 내 손에 둔다: 조교·숙소·엑기스', D: '던전 시설장과 마왕에게 넘긴다. 마왕군이 강해지고 이번 달 납품이 찬다. 시설장 협력도가 오를수록 비싸게 산다', A: '협회·VVIP에 판다. 돈이 크다. 대신 넘길 때마다 마왕의 의심이 쌓인다 (밀약 후에만)' };
 const WHO = w => w === 'A' ? '협회' : w === 'demon' ? '마왕' : (C.FAC[w] || {}).boss || w;
 const noimg = "this.style.visibility='hidden'";
 let filter = 'all', sideTab = 'grow', cur = null;
@@ -73,8 +73,8 @@ function run(r) { if (r && r.err) { toast(r.err, true); return; } save(); closeS
 function unseenFor(u) { return C.EXITS.filter(e => !C.canExit(u, e)).reduce((a, e) => a + C.unseenIn(u, e.genres), 0) + C.unseenIn(u, ['gift', 'fullmoon']); }
 function card(u, big) {
   const h = H(u), n = unseenFor(u), hp = Math.max(0, u.hp);
-  return `<div class="lic L-${h.license}${u.broken ? ' broken' : ''}${big ? ' big' : ''}" data-u="${u.u}">
-    <div class="lic-top"><span>HUNTER LICENSE</span><b>${C.CFG.grade[u.g].rank}</b></div>
+  return `<div class="lic L-${h.license}${u.broken ? ' broken' : ''}${big ? ' big' : ''}" data-u="${u.u}"${u.envoy ? ' data-envoy="1"' : ''}>
+    <div class="lic-top"><span>${u.envoy ? '🤝 협회 사자' : 'HUNTER LICENSE'}</span><b>${C.CFG.grade[u.g].rank}</b></div>
     <div class="lic-img"><img loading="lazy" src="${!st().dorm.includes(u) ? C.jailImg(u) : C.img(u)}" alt="" class="${!st().dorm.includes(u) && C.jailImg(u) !== C.img(u) ? 'hog' : ''}">${n ? `<em class="new">NEW ${n > 99 ? '99+' : n}</em>` : ''}${u.broken ? '<em class="brk">정신 붕괴</em>' : ''}</div>
     <div class="lic-foot"><div class="nm">${u.name}</div><div class="meta"><span class="hin">${C.CFG.hin[u.hin]}</span>${st().dorm.includes(u) ? `<span class="love">♥${u.love}</span>` : `<i class="hp"><i style="width:${hp}%"></i></i>`}</div></div>
   </div>`;
@@ -99,7 +99,7 @@ function render() {
   $('#h-raidin').textContent = `토벌대까지 ${C.nextRaidIn()}일`;
   $('#g-d').style.width = (share * 100) + '%'; $('#g-r').style.width = ((1 - share) * 100) + '%';
   $('.balance').classList.toggle('danger', rp > dp * C.CFG.raid.warn);
-  $('#h-gold').textContent = fmt(s.gold); $('#h-ess').textContent = s.essence; $('#h-rel').textContent = s.rel; $('#h-sus').textContent = Math.round(s.sus); $('#h-mine').textContent = fmt(C.mine()); $('.pill.sus').classList.toggle('hot', s.sus >= 60); $('#h-army').textContent = s.army; $('#h-lv').textContent = s.lv;
+  $('#h-quota').textContent = s.mq ? `${fmt(C.quotaGot())}/${fmt(s.mq.need)}` : '-'; $('.pill.quota').classList.toggle('hot', s.mq && C.quotaGot() < s.mq.need && ((s.day - 1) % 30) >= 20); $('#h-rel').parentNode.title = s.pact ? '협회 관계 (밀약 중)' : '밀약 전 — 협회 판로 닫힘'; $('#h-gold').textContent = fmt(s.gold); $('#h-ess').textContent = s.essence; $('#h-rel').textContent = s.rel; $('#h-sus').textContent = Math.round(s.sus); $('#h-mine').textContent = fmt(C.mine()); $('.pill.sus').classList.toggle('hot', s.sus >= 60); $('#h-army').textContent = s.army; $('#h-lv').textContent = s.lv;
   $('#next-sub').textContent = s.over ? '끝' : `${s.day}일째`;
   const q = C.activeQuests().length + (s.organ ? 1 : 0) + s.req.length; $('#n-badge').textContent = q || ''; $('#n-badge').classList.toggle('on', !!q);
   renderJail(); renderFac(); renderDorm(); renderNews(); renderDex(); renderCastle(); renderSortie();
@@ -242,11 +242,12 @@ function openSheet(u) {
     if (side === 'grow') return [
       inDorm ? '' : Object.entries(C.CFG.meal).map(([k, m]) => { const has = (h.cg.feeding || []).includes(m.code); return `<button class="tile meal ${(u.meal || 'dog') === k ? 'on' : ''}" data-a="meal:${k}">${has ? `<img src="${C.img(u, m.code)}" loading="lazy">` : `<span class="noimg">${m.ko[0]}</span>`}<div class="t-l"><b>급식: ${m.ko}${(u.meal || 'dog') === k ? ' ✔' : ''}</b><small>하루 ${m.cost}G · 체력+${m.hp}</small></div></button>`; }).join(''),
       !C.CFG.dormOn ? '' : inDorm ? tile('gift', '선물', `호감도+10 · 100G`, ['gift', 'fullmoon']) : tile('dorm', '숙소에 들이기', '호감도가 열림 · 엔트리', ['gift']),
+      u.envoy ? tile('release', '풀어 주기 — 협회와 밀약', '협회 판로가 열림 · 돈↑ · 대신 팔 때마다 마왕 의심↑') : '',
       tile('train', '조교', `체력−20 · 내구도−${C.CFG.dur.train} · 힘↑`), tile('ess', '엑기스 먹이기', `품↑ (보유 ${s.essence})`),
       u.generic ? '' : tile('ench', '인챈트', '네임드 10명 이상 · 초월로'),
       !C.CFG.dormOn ? '' : inDorm ? tile('entry', u.entry ? '예비로 돌리기' : '엔트리에 넣기', u.entry ? '마왕성에 안 나감' : `엔트리 ${C.entries().length}/${C.CFG.jail.entry}`) : '',
       !C.CFG.dormOn ? '' : inDorm ? tile('out', '감옥으로 돌려보내기', '즉시 정신 붕괴', null, 'warn') : ''].join('');
-    return C.EXITS.filter(e => e.side === side).map(e => { const why = C.canExit(u, e), F = C.FAC[e.fac], c = s.coop[e.fac]; return tile('x:' + e.id, e.label, `${F.boss}${c !== undefined ? ' · 협력도' + Math.round(c) : ''}　${e.note}${C.CFG.demand[e.id] ? ` · 이번 달 남은 수요 ${C.demandLeft(e.id)}/${C.CFG.demand[e.id]}` : ''}`, C.sceneGenres(e).length ? C.sceneGenres(e) : e.genres, why ? 'lock' : '', why); }).join('');
+    return C.EXITS.filter(e => e.side === side || (side === 'D' && e.side === 'M')).map(e => { const why = C.canExit(u, e), F = C.FAC[e.fac], c = s.coop[e.fac]; return tile('x:' + e.id, e.label, `${F.boss}${c !== undefined ? ' · 협력도' + Math.round(c) : ''}　${e.note}${C.CFG.demand[e.id] ? ` · 이번 달 남은 수요 ${C.demandLeft(e.id)}/${C.CFG.demand[e.id]}` : ''}`, C.sceneGenres(e).length ? C.sceneGenres(e) : e.genres, why ? 'lock' : '', why); }).join('');
   };
   const tile = (id, label, note, genres, cls, why) => {
     const g = (genres || []).find(x => h.cg[x]), th = g ? C.img(u, h.cg[g][0]) : '', n = genres ? C.unseenIn(u, genres) : 0;
@@ -270,7 +271,7 @@ function openSheet(u) {
     if (b.classList.contains('lock')) return toast(b.querySelector('small').textContent, true);
     if (a.startsWith('meal:')) { if ((u.meal || 'dog') === a.slice(5)) return; const r = C.setMeal(u, a.slice(5)); save(); closeSheet(); render(); return play(r.lines); }
     if (a.startsWith('x:')) { if (st().dorm.includes(u) && !b.dataset.armed) { b.dataset.armed = 1; b.querySelector('small').textContent = '숙소의 아이입니다. 한 번 더 누르면 내보냄'; return; } if (a === 'x:meat') return meatChoice(u); return run(C.act(u, a.slice(2))); }
-    const r = { gift: () => C.gift(u), dorm: () => { const r = C.dormIn(u); if (r.full) { swapChoice(u); return {}; } return r; }, train: () => C.train(u), ess: () => C.feedEssence(u), ench: () => C.enchant(u), out: () => C.dormOut(u), entry: () => C.setEntry(u) }[a]();
+    const r = { release: () => C.releaseEnvoy(u), gift: () => C.gift(u), dorm: () => { const r = C.dormIn(u); if (r.full) { swapChoice(u); return {}; } return r; }, train: () => C.train(u), ess: () => C.feedEssence(u), ench: () => C.enchant(u), out: () => C.dormOut(u), entry: () => C.setEntry(u) }[a]();
     if (r && r.err) return toast(r.err, true);
     save(); if (r && r.lines) { closeSheet(); play(r.lines); } else { render(); openSheet(u); }
   });
@@ -335,6 +336,7 @@ const TUT = [
   { t: '도축장 카드에 「손질 중」이 생겼습니다. 관장·구토를 누를수록 고기값이 오릅니다(누르는 동안 초록 칸에서 떼기). 다 하면 「목 긋기」.', el: '#fac .kp [data-kp]', done: s => s.q.meat >= 1 },
   { t: '팔면 돈은 들어오지만 마왕군은 안 오릅니다. 돈·마왕군·협회, 셋의 균형이 이 게임입니다. 「다음 날로」.', el: '#btn-next', done: s => s.day > 3 },
   // 4일째: 협회
+  { t: '【4일째】 감옥에 「🤝 협회 사자」가 와 있습니다. 풀어 주면 간수장 개인과 협회의 밀약이 맺어져 돈 되는 판로가 열립니다. 대신 협회에 넘길 때마다 마왕의 의심이 쌓입니다. 사자 카드를 누르세요.', el: () => $('#panel:not(.hide)') ? '#panel-in [data-a="release"]' : $('#tab-jail.on') ? '#jail-grid .lic[data-envoy]' : '#nav [data-tab="jail"]', done: s => !!s.pact },
   { t: '【4일째】 협회 의뢰 「범용 1명을 협회에 반납」. 시설 → 협회의 「협회에 반납」.', el: () => $('#panel:not(.hide)') ? '#panel-in .pk[data-g="1"]:not(.lock)' : $('#tab-fac.on') ? '#fac [data-ex="return"]' : '#nav [data-tab="fac"]', on: 'picker:return' },
   { t: '범용 아이 하나를 고릅니다.', el: '#panel-in .pk[data-g="1"]:not(.lock)', done: s => s.q.return >= 1 },
   { t: '반납하면 협회 관계(위쪽 「협」)가 올라 더 좋은 아이가 들어옵니다. 대신 토벌대도 강해집니다. 의뢰 보상으로 새 히로인이 왔습니다. 「다음 날로」.', el: '#btn-next', done: s => s.day > 4 },
