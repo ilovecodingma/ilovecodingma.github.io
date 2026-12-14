@@ -5130,16 +5130,79 @@
 "mecha_r": {
 "portrait": "cg/mecha_r/_portrait.webp",
 "hog": null,
-"genres": {}
+"genres": {
+"disposal": [
+"DS1_dead"
+],
+"intake": [
+"KD10"
+]
+}
 },
 "mecha_b": {
 "portrait": "cg/mecha_b/_portrait.webp",
 "hog": null,
-"genres": {}
+"genres": {
+"intake": [
+"KD11"
+]
+}
 },
 "mecha_o": {
 "portrait": "cg/mecha_o/_portrait.webp",
 "hog": null,
-"genres": {}
+"genres": {
+"disposal": [
+"DS1_dead"
+],
+"enema": [
+"EN0_enema",
+"EN1_bucket",
+"EN2_weigh"
+],
+"feeding": [
+"ML1",
+"ML1_face",
+"ML2",
+"ML3"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
+],
+"gift": [
+"GF1_gift"
+],
+"smelting": [
+"FX0p_potion",
+"FX0h2_beads",
+"FX0b_sealed",
+"FX2_before",
+"FX2_in"
+],
+"water_feed": [
+"WT1_water",
+"WT2_weigh",
+"WT2b_vomit"
+],
+"assoc_toilet": [
+"RT1d_lieL",
+"RT2_pee",
+"RT2b_scat"
+],
+"auction": [
+"SL1_wash",
+"SL2_cookA",
+"SL2_dispMast",
+"SL2_market",
+"SL2_ovenS1",
+"SL2_ovenS2",
+"SL2_ovenS3",
+"SL2_ovenS4",
+"SL2_ovenS5",
+"SL2_ovenS5R"
+]
+}
 }
 }

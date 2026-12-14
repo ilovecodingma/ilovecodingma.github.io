@@ -53,12 +53,12 @@ const CFG = {
     army0: 20, troopPw: 8, buyN: 10, buyBase: 25, few: 10, fewAdd: 0.1, trainSafe: 3, deck: 1.5, rationMul: 2, rationAdd: 30, shieldCut: 0.3, decoyCut: 0.5, karmaDiv: 600,
     esc: { orange: 0.15, ippan: 0.2, chu: 0.25, kou: 0.3, named: 0.4, trans: 0.5 }, // 전투 용도 도주 기본값 (조교 부족일 때). 등급 높을수록 잘 도망
     regions: [
-      { id: 'port', ko: '항구 창고가', day: 1, cost: 50, pw: 130, g: { ippan: 0.8, chu: 0.2 }, n: [1, 2], np: 0.04, named: ['sling'], rp: 3, karma: 1 },
-      { id: 'factory', ko: '공장지대', day: 1, cost: 80, pw: 200, g: { ippan: 0.5, chu: 0.4, kou: 0.1 }, n: [1, 3], np: 0.06, named: ['berserker', 'knight'], rp: 5, karma: 1 },
-      { id: 'campus', ko: '대학가', day: 15, cost: 110, pw: 300, g: { chu: 0.5, kou: 0.5 }, n: [1, 3], np: 0.1, named: ['onmyo', 'koharu', 'miko2'], rp: 8, karma: 2 },
-      { id: 'night', ko: '유흥가', day: 31, cost: 140, pw: 420, g: { chu: 0.3, kou: 0.7 }, n: [2, 3], np: 0.12, named: ['ninja', 'lieutenant'], rp: 10, karma: 2 },
-      { id: 'biz', ko: '업무지구', day: 61, cost: 180, pw: 560, g: { kou: 1 }, n: [2, 3], np: 0.15, named: ['slayer', 'priest', 'saint'], rp: 14, karma: 3 },
-      { id: 'branch', ko: '협회 지부 앞', day: 61, cost: 220, pw: 760, g: { kou: 1 }, n: [2, 4], np: 0.25, named: ['saint', 'slayer', 'rin'], rp: 20, karma: 15, branch: 1 },
+      { id: 'port', bg: 'BG30', ko: '항구 창고가', day: 1, cost: 50, pw: 130, g: { ippan: 0.8, chu: 0.2 }, n: [1, 2], np: 0.04, named: ['sling'], rp: 3, karma: 1 },
+      { id: 'factory', bg: 'BG31', ko: '공장지대', day: 1, cost: 80, pw: 200, g: { ippan: 0.5, chu: 0.4, kou: 0.1 }, n: [1, 3], np: 0.06, named: ['berserker', 'knight'], rp: 5, karma: 1 },
+      { id: 'campus', bg: 'BG32', ko: '대학가', day: 15, cost: 110, pw: 300, g: { chu: 0.5, kou: 0.5 }, n: [1, 3], np: 0.1, named: ['onmyo', 'koharu', 'miko2'], rp: 8, karma: 2 },
+      { id: 'night', bg: 'BG33', ko: '유흥가', day: 31, cost: 140, pw: 420, g: { chu: 0.3, kou: 0.7 }, n: [2, 3], np: 0.12, named: ['ninja', 'lieutenant'], rp: 10, karma: 2 },
+      { id: 'biz', bg: 'BG34', ko: '업무지구', day: 61, cost: 180, pw: 560, g: { kou: 1 }, n: [2, 3], np: 0.15, named: ['slayer', 'priest', 'saint'], rp: 14, karma: 3 },
+      { id: 'branch', bg: 'BG35', ko: '협회 지부 앞', day: 61, cost: 220, pw: 760, g: { kou: 1 }, n: [2, 4], np: 0.25, named: ['saint', 'slayer', 'rin'], rp: 20, karma: 15, branch: 1 },
     ],
   },
   freeze: { base: 10, min: 0.5, max: 2.4, step: 0.3, old: 30, oldMul: 0.4, dp: 1 }, // 12/14 냉동 재고: 오렌지를 얼려 두고 인육 시세가 오르면 판다
@@ -213,7 +213,7 @@ function nextDay() {
   st.day++; const ev = [];
   if ((st.karma || 0) > 0 && rng() < st.karma / CFG.sortie.karmaDiv) { // 카르마: 대규모 헌터 토벌
     const lostA = Math.round(st.army * 0.5), fr = st.jail.filter(u => u.g !== 'orange').slice(0, 2); st.army -= lostA; st.jail = st.jail.filter(u => !fr.includes(u)); st.karma = Math.round(st.karma / 2); st.returned += 20;
-    log(`⚔ 대규모 헌터 토벌! 병력 −${lostA}${fr.length ? ` · ${fr.map(u => u.name).join('·')} 구출됨` : ''}`, 'bad'); ev.push({ who: '', text: `【대규모 토벌】쌓인 카르마에 협회가 칼을 뺐다. 헌터 수십 명이 감옥 층까지 밀고 들어왔다.\n병력 −${lostA}${fr.length ? `, ${fr.map(u => u.name).join('·')}을(를) 빼앗겼다` : ''}.` });
+    log(`⚔ 대규모 헌터 토벌! 병력 −${lostA}${fr.length ? ` · ${fr.map(u => u.name).join('·')} 구출됨` : ''}`, 'bad'); ev.push({ img: 'cg/_bg/BG38.webp', who: '', text: `【대규모 토벌】쌓인 카르마에 협회가 칼을 뺐다. 헌터 수십 명이 감옥 층까지 밀고 들어왔다.\n병력 −${lostA}${fr.length ? `, ${fr.map(u => u.name).join('·')}을(를) 빼앗겼다` : ''}.` });
   }
   { const F = CFG.freeze; st.fzp = Math.max(F.min, Math.min(F.max, (st.fzp || 1) + (rng() - 0.5) * 2 * F.step)); }
   if (CFG.trial.on && st.day > CFG.trial.endDay) return ending('trial');
@@ -271,7 +271,7 @@ function nextDay() {
   if ((st.day - 1) % 30 === 0) {
     const rp = Math.round((CFG.raid.base * Math.pow(CFG.raid.growth, month() - 2) + st.returned * CFG.raid.perReturn) * (1 - (st.raidCut || 0))), dp = dunPower(); st.raidCut = 0;
     log(`⚔ 토벌대 ${rp} vs 마왕군 ${dp}`, rp > dp ? 'bad' : 'em');
-    const bt = { who: '', text: rp > dp ? '마왕군이 밀렸다. 토벌대가 감옥까지 들이닥친다.' : '마왕군이 토벌대를 막아 냈다.', battle: { rp, dp, win: dp >= rp }, img: '' };
+    const bt = { who: '', text: rp > dp ? '마왕군이 밀렸다. 토벌대가 감옥까지 들이닥친다.' : '마왕군이 토벌대를 막아 냈다.', battle: { rp, dp, win: dp >= rp }, img: rp > dp ? 'cg/_bg/BG40.webp' : 'cg/_bg/BG39.webp' };
     if (rp > dp) return [bt, ...ending('free')];
     if (dp >= CFG.doomAt) { if (st.warned.doom) return ending('doom'); st.warned.doom = 1; ev.push({ who: '', text: '던전이 너무 부풀었다. 다음 달 말까지 마왕성에 가지 않으면 지상으로 넘친다.' }); }
     ev.push(bt, { who: '', text: S.raidWin });
@@ -547,7 +547,8 @@ function sortie(rid, picks) {
   for (const p of picks) if (p.role === 'shield' && p.u.g !== 'orange') return { err: '방패는 오렌지만' };
   st.gold -= R.cost; st.sortieDay = st.day; const lines = [], gone = new Set(), by = r => picks.filter(p => p.role === r && !gone.has(p.u)).map(p => p.u);
   const drop = u => { gone.add(u); st.jail = st.jail.filter(x => x !== u); st.dorm = st.dorm.filter(x => x !== u); };
-  lines.push({ who: '', text: `【출격 · ${R.ko}】병력 ${st.army}에 ${picks.length}명을 끌고 나선다. 출격비 ${R.cost}G.${picks.some(p => p.naked) ? ' 몇은 실오라기 하나 걸치지 않았다.' : ''}`, img: '' });
+  lines.push({ who: '', text: `【출격 · ${R.ko}】병력 ${st.army}에 ${picks.length}명을 끌고 나선다. 출격비 ${R.cost}G.${picks.some(p => p.naked) ? ' 몇은 실오라기 하나 걸치지 않았다.' : ''}`, img: 'cg/_bg/BG36.webp' });
+  lines.push({ who: '', text: `${R.ko}. 헌터들이 진을 치고 있고, 그 뒤로 방송국 중계차가 보인다.`, img: 'cg/_bg/BG37.webp' });
   for (const u of by('fight')) if (rng() < sortieEsc(u)) { drop(u); lines.push({ who: u.name, text: `【도주】난전 틈에 ${u.name}이(가) 사슬을 끊고 달아났다. 조교가 덜 됐다.`, img: img(u) }); log(`${u.name} 출격 중 도주`, 'bad'); }
   let E = R.pw * (0.8 + rng() * 0.5), nid = null;
   if (rng() < R.np) { const own = ownedIds(), cand = R.named.filter(id => HMAP[id] && !own.has(id)); if (cand.length) { nid = pick(cand); E += CFG.grade[gradeOf(HMAP[nid])].pw * 1.5; lines.push({ who: '', text: `【강적 출현】${HMAP[nid].name}이(가) 앞을 막아선다. 카드 덱 전투로 바뀐다.`, img: '' }); } }
@@ -659,7 +660,7 @@ function disposeEnvoy(kind) { const u = st.envoy; // 사자는 주황 계급 취
 function reportSecret() { // 캐낸 협회 정보를 던전(마왕)에 알린다
   if (!(st.secrets > 0)) return { err: '알릴 협회 비밀이 없다 (사자를 강하게 고문해서 캐낸다)' }; const P = CFG.pact; st.secrets--; addSus(-P.repSus); st.raidCut = Math.min(0.6, (st.raidCut || 0) + P.repCut); st.rel = Math.max(0, st.rel - P.repRel);
   log(`마왕에게 협회 정보를 알렸다  의심 −${P.repSus} · 이번 달 토벌대 −${Math.round(P.repCut * 100)}%`, 'em');
-  return { lines: [{ who: '마왕', text: `【협회 정보 보고】「……쓸 만한 걸 물어 왔군.」 마왕이 처음으로 간수장을 쳐다본다.\n의심 −${P.repSus} · 이번 달 토벌대 전력 −${Math.round(P.repCut * 100)}% · 협회 관계 −${P.repRel} (협회도 어디서 샜는지 눈치챈다)` }] };
+  return { lines: [{ img: 'cg/_bg/BG42.webp', who: '마왕', text: `【협회 정보 보고】「……쓸 만한 걸 물어 왔군.」 마왕이 처음으로 간수장을 쳐다본다.\n의심 −${P.repSus} · 이번 달 토벌대 전력 −${Math.round(P.repCut * 100)}% · 협회 관계 −${P.repRel} (협회도 어디서 샜는지 눈치챈다)` }] };
 }
 function releaseEnvoy() { const u = st.envoy;
   if (!u) return { err: '사자가 없다' }; st.envoy = null; st.pact = 1; st.rel = Math.min(100, st.rel + 10); st.pactBonus = Math.max(st.pactBonus || 0, u.offer || 0);
