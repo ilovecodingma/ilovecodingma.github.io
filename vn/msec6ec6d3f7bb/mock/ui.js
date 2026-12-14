@@ -74,7 +74,7 @@ function unseenFor(u) { return C.EXITS.filter(e => !C.canExit(u, e)).reduce((a, 
 function card(u, big) {
   const h = H(u), n = unseenFor(u), hp = Math.max(0, u.hp);
   return `<div class="lic L-${h.license}${u.broken ? ' broken' : ''}${big ? ' big' : ''}" data-u="${u.u}"${u.envoy ? ' data-envoy="1"' : ''}>
-    <div class="lic-top"><span>${u.envoy ? '🤝 협회 사자' : 'HUNTER LICENSE'}</span><b>${C.CFG.grade[u.g].rank}</b></div>
+    <div class="lic-top"><span>${u.envoy ? '🤝 협회 사자' : C.guildOf(u).ko}</span><b>${C.CFG.grade[u.g].rank}</b></div>
     <div class="lic-img"><img loading="lazy" src="${!st().dorm.includes(u) ? C.jailImg(u) : C.img(u)}" alt="" class="${!st().dorm.includes(u) && C.jailImg(u) !== C.img(u) ? 'hog' : ''}">${n ? `<em class="new">NEW ${n > 99 ? '99+' : n}</em>` : ''}${u.broken ? '<em class="brk">정신 붕괴</em>' : ''}</div>
     <div class="lic-foot"><div class="nm">${u.name}</div><div class="meta"><span class="hin">${C.CFG.hin[u.hin]}</span>${st().dorm.includes(u) ? `<span class="love">♥${u.love}</span>` : `<i class="hp"><i style="width:${hp}%"></i></i>`}</div></div>
   </div>`;

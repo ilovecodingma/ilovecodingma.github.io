@@ -18,6 +18,9 @@ const CFG = {
   doomAt: 15000, debtLimit: -3000,
   jail: { cap: 20, step: 5, stepCost: 500, upkeep: 3, upkeepOrange: 1, dorm: 10, entry: 5, dormUpkeep: 5 },
   coop: { start: 30, per: 3, win: 12, lose: 15, mulMin: 0.4, mulMax: 1.5, sceneAt: [0, 30, 60], reqEvery: 5, reqFrom: 8, reqDays: 7 },
+  guilds: { // 12/15 대표 5길드 (物語_全ヒロイン.md) · 범용=협회 소속(기존 설정)
+    hq: { ko: '협회 소속' }, silver: { ko: '백은기사단' }, church: { ko: '성광교회' }, yata: { ko: '야타가라스' }, fang: { ko: '비색의 송곳니' }, acad: { ko: '성엘리스 학원' }, free: { ko: '무소속' } },
+  guildOf: { generic: 'hq', generic_b: 'hq', generic_c: 'hq', generic_h: 'hq', generic_m: 'hq', generic_m2: 'hq', generic_m3: 'hq', generic_s: 'hq', generic_s2: 'hq', generic_s3: 'hq', nurse: 'hq', researcher: 'hq', doctor: 'hq', hero: 'silver', rin: 'silver', slayer: 'silver', knight: 'silver', porter: 'silver', errand: 'silver', gymnast: 'silver', toy_s: 'silver', toy_s2: 'silver', washer: 'silver', cleaner: 'silver', saint: 'church', priest: 'church', healer_f: 'church', medic: 'church', lamp: 'church', runaway_h: 'church', onmyo: 'yata', miko2: 'yata', ninja: 'yata', sniper: 'yata', scout: 'yata', mapper: 'yata', trapper: 'yata', sorter: 'yata', looter: 'yata', berserker: 'fang', sling: 'fang', lieutenant: 'fang', tank_f: 'fang', archer_f: 'fang', runner: 'fang', carver: 'fang', digger: 'fang', gambler: 'fang', debtor: 'fang', bait: 'fang', mecha_y: 'acad', mecha_r: 'acad', mecha_b: 'acad', mecha_o: 'acad', sakura: 'acad', sena: 'acad', hina: 'acad', nana: 'acad', shizuku: 'acad', koharu: 'acad', trainee_f: 'acad', intern: 'acad', tamer: 'acad', cook: 'acad', sweeper: 'acad', streamer: 'acad', subject: 'acad' },
   bond: { mul: 1.5, pairs: [['saint', 'priest', '성녀와 사제'], ['slayer', 'rin', '선배와 후배'], ['sena', 'hina', '세나와 히나']] }, // 12/15 사용자: 주종·인연 관계는 이야기로 말고, 짝이 남아 있을 때 제련·엑기스 효과 ×1.5
   sus: { from: 0.85, rate: 8, eat: 2, bulk: 3, namedEntry: 0.1, breed: 2, smelt: 1, warn: 80 },
   meal: { // 감옥 급식 (ML1~3 그림)
@@ -54,12 +57,12 @@ const CFG = {
     army0: 20, troopPw: 8, buyN: 10, buyBase: 25, few: 10, fewAdd: 0.1, trainSafe: 3, deck: 1.5, rationMul: 2, rationAdd: 30, shieldCut: 0.3, decoyCut: 0.5, karmaDiv: 600,
     esc: { orange: 0.15, ippan: 0.2, chu: 0.25, kou: 0.3, named: 0.4, trans: 0.5 }, // 전투 용도 도주 기본값 (조교 부족일 때). 등급 높을수록 잘 도망
     regions: [
-      { id: 'port', bg: 'BG30', ko: '항구 창고가', day: 1, cost: 50, pw: 130, g: { ippan: 0.8, chu: 0.2 }, n: [1, 2], np: 0.04, named: ['sling'], rp: 3, karma: 1 },
-      { id: 'factory', bg: 'BG31', ko: '공장지대', day: 1, cost: 80, pw: 200, g: { ippan: 0.5, chu: 0.4, kou: 0.1 }, n: [1, 3], np: 0.06, named: ['berserker', 'knight'], rp: 5, karma: 1 },
-      { id: 'campus', bg: 'BG32', ko: '대학가', day: 15, cost: 110, pw: 300, g: { chu: 0.5, kou: 0.5 }, n: [1, 3], np: 0.1, named: ['onmyo', 'koharu', 'miko2'], rp: 8, karma: 2 },
-      { id: 'night', bg: 'BG33', ko: '유흥가', day: 31, cost: 140, pw: 420, g: { chu: 0.3, kou: 0.7 }, n: [2, 3], np: 0.12, named: ['ninja', 'lieutenant'], rp: 10, karma: 2 },
-      { id: 'biz', bg: 'BG34', ko: '업무지구', day: 61, cost: 180, pw: 560, g: { kou: 1 }, n: [2, 3], np: 0.15, named: ['slayer', 'priest', 'saint'], rp: 14, karma: 3 },
-      { id: 'branch', bg: 'BG35', ko: '협회 지부 앞', day: 61, cost: 220, pw: 760, g: { kou: 1 }, n: [2, 4], np: 0.25, named: ['saint', 'slayer', 'rin'], rp: 20, karma: 15, branch: 1 },
+      { id: 'port', bg: 'BG30', ko: '항구 창고가', day: 1, cost: 50, pw: 130, g: { ippan: 0.8, chu: 0.2 }, n: [1, 2], np: 0.04, named: ['sling', 'berserker', 'lieutenant'], rp: 3, karma: 1 },
+      { id: 'factory', bg: 'BG31', ko: '공장지대', day: 1, cost: 80, pw: 200, g: { ippan: 0.5, chu: 0.4, kou: 0.1 }, n: [1, 3], np: 0.06, named: ['mecha_y'], rp: 5, karma: 1 },
+      { id: 'campus', bg: 'BG32', ko: '대학가', day: 15, cost: 110, pw: 300, g: { chu: 0.5, kou: 0.5 }, n: [1, 3], np: 0.1, named: ['koharu', 'nana', 'shizuku'], rp: 8, karma: 2 },
+      { id: 'night', bg: 'BG33', ko: '유흥가', day: 31, cost: 140, pw: 420, g: { chu: 0.3, kou: 0.7 }, n: [2, 3], np: 0.12, named: ['ninja', 'onmyo', 'miko2', 'sniper'], rp: 10, karma: 2 },
+      { id: 'biz', bg: 'BG34', ko: '업무지구', day: 61, cost: 180, pw: 560, g: { kou: 1 }, n: [2, 3], np: 0.15, named: ['knight', 'saint', 'priest'], rp: 14, karma: 3 },
+      { id: 'branch', bg: 'BG35', ko: '협회 지부 앞', day: 61, cost: 220, pw: 760, g: { kou: 1 }, n: [2, 4], np: 0.25, named: ['rin', 'slayer', 'hero'], rp: 20, karma: 15, branch: 1 },
     ],
   },
   freeze: { base: 10, min: 0.5, max: 2.4, step: 0.3, old: 30, oldMul: 0.4, dp: 1 }, // 12/14 냉동 재고: 오렌지를 얼려 두고 인육 시세가 오르면 판다
@@ -333,6 +336,7 @@ function canExit(u, ex) {
   if (ex.rent && u.hp < 40) return '체력이 모자라다';
   return '';
 }
+const guildOf = u => CFG.guilds[CFG.guildOf[u.id] || 'free'];
 function bondOf(u) { const all = st.jail.concat(st.dorm); for (const [a, b, ko] of CFG.bond.pairs) { const o = u.id === a ? b : u.id === b ? a : null; if (o && all.some(x => x !== u && x.id === o)) return { ko, other: o }; } return null; }
 function act(u, exId, opt) {
   const ex = EXITS.find(e => e.id === exId), why = canExit(u, ex);
@@ -734,7 +738,7 @@ const Core = {
   CFG, EXITS, QUESTS, FAC, GORD,
   init(gd, story) { GD = gd; S = story; HMAP = Object.fromEntries(GD.heroines.map(h => [h.id, h])); GJA = Object.fromEntries(GD.genres.map(g => [g.id, g.ko || g.ja])); },
   get GD() { return GD; }, get st() { return st; }, set st(v) { st = v; },
-  orderCond, slaughterNow, envoyImg, lezEnvoy, hangBothEnvoy, disposeEnvoy, releaseEnvoy, tortureEnvoy, reportSecret, quotaGot, sortie, sortieEsc, sortieOpen, buyTroops, troopPrice, sellFrozen, frozenValue, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
+  orderCond, slaughterNow, guildOf, envoyImg, lezEnvoy, hangBothEnvoy, disposeEnvoy, releaseEnvoy, tortureEnvoy, reportSecret, quotaGot, sortie, sortieEsc, sortieOpen, buyTroops, troopPrice, sellFrozen, frozenValue, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
   powerOf, dunPower, raidPower, demonPower, rankOf, nextRaidIn, jailCap, mine, month, open, img, unseenIn, activeQuests, qprog, gradeOf, overflow,
   hmap: () => HMAP, gja: () => GJA,
 };
