@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14 18:30",
+ "at": "2026-12-14 19:30",
  "nitems": 517,
  "cands": [
   {
@@ -51,7 +51,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 18,
+   "n": 19,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -158,7 +158,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -281,40 +281,6 @@
      "src": "헤럴드경제",
      "title": "김선근, KBS 퇴사 후 빚만 7억…이혼 위기까지 간 사연",
      "link": "https://biz.heraldcorp.com/article/10967681"
-    }
-   ]
-  },
-  {
-   "kw": "빌보드",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS·제니·엔믹스, 미국 빌보드 '2026 최고의 노래 100선'",
-     "link": "https://www.yna.co.kr/view/AKR20261210130400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "지니에서 들은 음악, 빌보드 차트에 반영된다",
-     "link": "https://www.yna.co.kr/view/AKR20261210092800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "머라이어 캐리 캐럴 '올 아이 원트 포…', 빌보드 싱글 차트 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261209062800005"
     }
    ]
   },
@@ -557,6 +523,72 @@
    ]
   },
   {
+   "kw": "키즈",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 16,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "스트레이 키즈, 일본레코드협회 '밀리언' 인증",
+     "link": "https://www.yna.co.kr/view/AKR20261210078500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "넷플릭스 놀이터에 '아기상어 키즈 월드' 게임 출시",
+     "link": "https://www.yna.co.kr/view/AKR20261209056100017"
+    },
+    {
+     "src": "한국경제",
+     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
+     "link": "https://www.hankyung.com/article/202612023787H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "스트레이 키즈 '탑라인'도 넘겼다…24번째 1억뷰 뮤비",
+     "link": "https://www.newsis.com/view/NISX20261214_0003908596"
+    }
+   ]
+  },
+  {
+   "kw": "스트레이",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 15,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "스트레이 키즈, 일본레코드협회 '밀리언' 인증",
+     "link": "https://www.yna.co.kr/view/AKR20261210078500005"
+    },
+    {
+     "src": "한국경제",
+     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
+     "link": "https://www.hankyung.com/article/202612023787H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "스트레이 키즈 '탑라인'도 넘겼다…24번째 1억뷰 뮤비",
+     "link": "https://www.newsis.com/view/NISX20261214_0003908596"
+    },
+    {
+     "src": "조선일보",
+     "title": "[사진]스트레이 키즈 방찬 '카리스마'",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/14/GMZDANTEMFRDCYTGG44GKNBUGM/"
+    }
+   ]
+  },
+  {
    "kw": "사랑",
    "nsrc": 4,
    "srcs": [
@@ -685,6 +717,39 @@
      "src": "동아일보",
      "title": "김지웅, 생일 기념 첫 EP 발매…뜻 깊은 음악 선물",
      "link": "https://sports.donga.com/ent/article/all/20261214/135196244/1"
+    }
+   ]
+  },
+  {
+   "kw": "빌보드",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS·제니·엔믹스, 미국 빌보드 '2026 최고의 노래 100선'",
+     "link": "https://www.yna.co.kr/view/AKR20261210130400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "지니에서 들은 음악, 빌보드 차트에 반영된다",
+     "link": "https://www.yna.co.kr/view/AKR20261210092800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "머라이어 캐리 캐럴 '올 아이 원트 포…', 빌보드 싱글 차트 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261209062800005"
     }
    ]
   },
@@ -986,6 +1051,39 @@
    ]
   },
   {
+   "kw": "염정아",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "고현정·김성령·오현경·염정아, 하정우 결혼식서 뭉쳤다…“역대급 재회” [SD톡톡]",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135195948/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "염정아·고현정·김성령·오현경 한자리에…미스코리아 출신 4인방 여전한 미모",
+     "link": "https://www.segye.com/newsView/20261214516866"
+    },
+    {
+     "src": "뉴시스",
+     "title": "50대 맞아? 고현정·김성령·염정아·오현경 미코 회동",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907966"
+    },
+    {
+     "src": "뉴시스",
+     "title": "염정아, 고3 학부모였다 \"수능 AI 논란에 마음 안 좋았다\"",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907284"
+    }
+   ]
+  },
+  {
    "kw": "이재욱",
    "nsrc": 4,
    "srcs": [
@@ -1015,6 +1113,39 @@
      "src": "조선일보",
      "title": "이재욱, 입대하자마자 다쳤다..뒤늦게 알려진 어깨 부상 \"재활치료 받으며 복무 중\" [공식입장]",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/GVQTAYJQHAYGKMBWGY2GGYZYGM/"
+    }
+   ]
+  },
+  {
+   "kw": "있는",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "이적, 내년 3월 호주 시드니서 콘서트…\"울림 있는 무대로\"",
+     "link": "https://www.yna.co.kr/view/AKR20261214034600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "신이자 인간인 무앗딥의 설득력 있는 최후…'듄: 파트 3'",
+     "link": "https://www.yna.co.kr/view/AKR20261211159400005"
+    },
+    {
+     "src": "동아일보",
+     "title": "19년 차 톱티어 아티스트 아이유의 이유 있는 ‘리셋’",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135196024/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "완벽한 복제본보다 결점 있는 팝스타가 좋아 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1291697.html"
     }
    ]
   },
@@ -1085,39 +1216,6 @@
    ]
   },
   {
-   "kw": "만의",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김건모, 15일 10년 만의 자작곡 '솔파미레도시라솔'",
-     "link": "https://www.yna.co.kr/view/AKR20261211059800005"
-    },
-    {
-     "src": "세계일보",
-     "title": "'64세' 김장훈, 42년 만의 소개팅 앞두고 솔직 고백…“집·차 없지만 곧 국민연금”",
-     "link": "https://www.segye.com/newsView/20261214502955"
-    },
-    {
-     "src": "세계일보",
-     "title": "아이유, 인스타 게시물 싹 지웠다…6년 만의 정규 앨범 예고?",
-     "link": "https://www.segye.com/newsView/20261211504355"
-    },
-    {
-     "src": "SBS",
-     "title": "인스타 피드 지우고 말없이 8분 라이브…아이유가 던진 단서, 6년 만의 정규 컴백이었다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891602&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "별세",
    "nsrc": 4,
    "srcs": [
@@ -1184,7 +1282,40 @@
    ]
   },
   {
-   "kw": "결혼식서",
+   "kw": "이유",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "19년 차 톱티어 아티스트 아이유의 이유 있는 ‘리셋’",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135196024/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
+     "link": "https://www.hankyung.com/article/2026120360727"
+    },
+    {
+     "src": "뉴시스",
+     "title": "미미, 파격 웹툰 취향 \"19금 아니면 볼 이유 없어\"",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907325"
+    },
+    {
+     "src": "조선일보",
+     "title": "하정우♥차정원, 철통보안이라더니..'무늬만 비공개' 결혼식 된 이유 [Oh!쎈 이슈]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/ME4DQZRQG4YDMYJTHBSTCMJQGI/"
+    }
+   ]
+  },
+  {
+   "kw": "고현정",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1201,150 +1332,18 @@
     },
     {
      "src": "세계일보",
-     "title": "변우석, 지예은 결혼식서 울었나…이광수 폭로에 “코 풀고 준 냅킨” 반박",
-     "link": "https://www.segye.com/newsView/20261214508162"
-    },
-    {
-     "src": "세계일보",
-     "title": "탁재훈, 8년 함께한 매니저 결혼식서 생애 첫 주례…\"이혼은 실패 아닌 성공\"",
-     "link": "https://www.segye.com/newsView/20261214502357"
+     "title": "염정아·고현정·김성령·오현경 한자리에…미스코리아 출신 4인방 여전한 미모",
+     "link": "https://www.segye.com/newsView/20261214516866"
     },
     {
      "src": "뉴시스",
-     "title": "변우석이 지예은 결혼식서 왜 울어…변우석 \"운 적 없다\"",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907322"
-    }
-   ]
-  },
-  {
-   "kw": "아이유",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291868.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
-     "link": "https://www.hankyung.com/article/202612147881H"
-    },
-    {
-     "src": "한국경제",
-     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
-     "link": "https://www.hankyung.com/article/202612113787H"
-    },
-    {
-     "src": "세계일보",
-     "title": "아이유, 인스타 게시물 싹 지웠다…6년 만의 정규 앨범 예고?",
-     "link": "https://www.segye.com/newsView/20261211504355"
-    }
-   ]
-  },
-  {
-   "kw": "지예은",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "변우석, 지예은 결혼식서 울었나…이광수 폭로에 “코 풀고 준 냅킨” 반박",
-     "link": "https://www.segye.com/newsView/20261214508162"
-    },
-    {
-     "src": "SBS",
-     "title": "지예은·바타 결혼식 현장…SNS서 공개돼 눈길",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890904&plink=RSSLINK&cooper=RSSREADER"
+     "title": "50대 맞아? 고현정·김성령·염정아·오현경 미코 회동",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907966"
     },
     {
      "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 하정우·지예은 '웨딩 주말'…변우석은 \"안 울었다\"",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907220"
-    },
-    {
-     "src": "뉴시스",
-     "title": "변우석이 지예은 결혼식서 왜 울어…변우석 \"운 적 없다\"",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907322"
-    }
-   ]
-  },
-  {
-   "kw": "이다해",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "헤럴드경제",
-     "title": "이다해·세븐, 생후 14일 딸 공개…“태명도 본명도 해븐”",
-     "link": "https://biz.heraldcorp.com/article/10968889"
-    },
-    {
-     "src": "SBS",
-     "title": "이다해♥세븐 부부, 생후 14일 된 딸 정식 공개…부모 쏙 빼닮은 인형 비주얼",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891938&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이다해, 딸 이름 짓는데 세븐의 확고한 의지 있었다",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907851"
-    },
-    {
-     "src": "조선일보",
-     "title": "세븐♥이다해 딸, 아빠 판박이였네..자는 모습마저 복사·붙여넣기",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/GE3TCNBVMU4GCYRTGMZWIMJSMU/"
-    }
-   ]
-  },
-  {
-   "kw": "재활치료",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이재욱, 군복무 중 어깨 다쳐 수술…\"재활치료 받으며 복무\"",
-     "link": "https://www.yna.co.kr/view/AKR20261214068000005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 이재욱, 군 복무 중 어깨 부상…“현재 재활치료 중”",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135194795/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이재욱, 군 복무 중 어깨 부상…\"수술받고 재활치료\"",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907978"
-    },
-    {
-     "src": "조선일보",
-     "title": "이재욱, 입대하자마자 다쳤다..뒤늦게 알려진 어깨 부상 \"재활치료 받으며 복무 중\" [공식입장]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/GVQTAYJQHAYGKMBWGY2GGYZYGM/"
+     "title": "55세 고현정, 하정우 결혼식 하객룩…마네킹 몸매",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907319"
     }
    ]
   }
