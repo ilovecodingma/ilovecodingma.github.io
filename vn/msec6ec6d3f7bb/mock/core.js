@@ -47,7 +47,7 @@ const CFG = {
   trial: { on: false, endDay: 61 }, // 体験版：2か月目の終わりで切る
   relTier: { chu: 30, kou: 60, named: 80, trans: 90 },
   market: { drop: 0.15, floor: 0.2, recover: 0.15 },
-  pact: { sus: 1, envoyG: 'kou', tHp: 30, tBonus: 0.05, tMax: 0.25, hHp: 60, repSus: 15, repCut: 0.25, repRel: 10 }, // 강한 고문(hHp): 협회 비밀 1개 → 마왕에게 알리면 의심−15·이번 달 토벌대−25%·협회 관계−10 // 사자 고문: 협회 단가를 털어놓게 해서 밀약 후 협회 판매가↑ // 12/14 밀약=간수장 개인×협회. 맺기 전엔 협회 판로 없음(돈 지옥), 맺은 뒤엔 협회에 팔 때마다 마왕 의심↑
+  pact: { sus: 1, envoyG: 'kou', tHp: 25, tBonus: 0.07, tMax: 0.28, hHp: 60, repSus: 15, repCut: 0.25, repRel: 10 }, // 강한 고문(hHp): 협회 비밀 1개 → 마왕에게 알리면 의심−15·이번 달 토벌대−25%·협회 관계−10 // 사자 고문: 협회 단가를 털어놓게 해서 밀약 후 협회 판매가↑ // 12/14 밀약=간수장 개인×협회. 맺기 전엔 협회 판로 없음(돈 지옥), 맺은 뒤엔 협회에 팔 때마다 마왕 의심↑
   quota: { base: 500, per: 150, ok: -10, ng: 12, reward: 200 }, // 12/14 「한 달 = 한 막」: 마왕의 월간 납품 할당(마왕군 증가량)
   sortie: { // 12/14 출격: 마물 병력+데려간 히로인으로 도시 구역을 털어 헌터를 잡아 온다
     army0: 20, troopPw: 8, buyN: 10, buyBase: 25, few: 10, fewAdd: 0.1, trainSafe: 3, deck: 1.5, rationMul: 2, rationAdd: 30, shieldCut: 0.3, decoyCut: 0.5, karmaDiv: 600,
@@ -588,20 +588,20 @@ function envoyArrive(ev) { // 밀약 전: 달마다 빨간 헌터증 사자가 �
     ? { who: u.name, text: `【협회 사자】빨간 헌터증을 목에 건 여자가 묶인 채로도 턱을 치켜든다.\n「간수장님, 마왕 밑에서 푼돈 받고 사시는 거 지겹지 않아요? 협회가 간수장님 개인과 거래해 드리겠다는 거예요. 저를 돌려보내기만 하면 돼요. ……이 정도 판단은 하실 수 있죠?」`, img: img(u) }
     : { who: u.name, text: `【협회 사자】또 한 명이 왔다. 앞의 사자가 어떻게 됐는지 아는 얼굴이다. 다 벗겨진 채 바닥에 이마를 박고 운다.\n「사, 살려 주세요… 뭐든 할게요. 저를 살려 보내 주시면 협회와 계약할 수 있어요. 간수장님 몫도 제가 윗선에 꼭 말할게요. 제발…」`, img: img(u) });
 }
-function tortureEnvoy(u) {
-  if (!u.envoy) return { err: '사자가 아니다' }; const P = CFG.pact; u.hp -= P.tHp; u.tort = (u.tort || 0) + 1; const before = st.pactBonus || 0; st.pactBonus = Math.min(P.tMax, before + P.tBonus); const up = Math.round((st.pactBonus - before) * 100);
-  const say = u.tort === 1 ? (st.envoyN === 1 ? '건방지던 입이 첫 비명과 함께 다물어지지 않는다. 「아, 알았어요! 협회가 실제로 쳐 주는 값은 그게 아니에요…!」' : '「말할게요, 다 말할게요! 그러니까 제발…!」 묻지도 않은 협회 단가가 쏟아진다.') : u.tort === 2 ? '울면서 경매 수수료와 VVIP 단가표를 줄줄 읊는다.' : '더 짜낼 게 별로 없다. 숨만 겨우 붙어 있다.';
-  log(`${u.name}(협회 사자)을(를) 고문했다${up ? `  밀약 후 협회 판매 +${Math.round(st.pactBonus * 100)}%` : ''}`);
-  const lines = [{ who: u.name, text: `【사자 고문】${say}${up ? `\n(밀약하면 협회에 파는 값 +${Math.round(st.pactBonus * 100)}%)` : ''}`, img: img(u) }];
-  if (u.hp <= 0) { st.jail = st.jail.filter(x => x !== u); lines.push({ who: '', text: '사자의 숨이 끊어졌다. 다음 달이면 협회는 또 다른 사자를 보낼 것이다. 알아낸 단가는 머릿속에 남았다.' }); log(`협회 사자 ${u.name} 고문 중 사망`, 'bad'); }
-  return { lines };
-}
-function tortureEnvoyHard(u) { // 사자 전용 강한 고문: 협회의 비밀을 캔다(죽을 수 있다)
-  if (!u.envoy) return { err: '사자가 아니다' }; const P = CFG.pact; u.hp -= P.hHp; u.tort = (u.tort || 0) + 1; st.secrets = (st.secrets || 0) + 1;
-  const sec = pick(['다음 달 토벌대의 진입 경로와 인원표', '협회 지부의 금고 위치와 경비 교대 시간', '협회장이 VVIP 연회에 쓰는 헌터 명단', '토벌대 지휘관들의 약점과 매수 단가']);
-  log(`${u.name}(협회 사자)에게서 비밀을 캐냈다: ${sec}`, 'em');
-  const lines = [{ who: u.name, text: `【강한 고문】손톱이 하나씩 뽑힐 때마다 비명이 문장이 된다. 「${sec}…! 다 말했어요, 제발 그만…!」\n(협회의 비밀 +1 · 보유 ${st.secrets}. 마왕성 탭에서 마왕에게 알릴 수 있다)`, img: img(u) }];
-  if (u.hp <= 0) { st.jail = st.jail.filter(x => x !== u); lines.push({ who: '', text: '마지막 비밀을 토해 내고 사자는 숨이 끊어졌다. 다음 달 협회는 또 사자를 보낼 것이다.' }); log(`협회 사자 ${u.name} 강한 고문 중 사망`, 'bad'); }
+function evImg(u, code) { const cs = (T(u).cg.envoy || []).filter(c => c.startsWith(code)); return cs.length ? img(u, pick(cs)) : img(u); }
+function tortureEnvoy(u) { // 12/14 협상 고문: 마물에게 따먹히게 → 조건을 듣고 → 마음에 안 들면 똥·주입 후 또 따먹히게 (반복)
+  if (!u.envoy) return { err: '사자가 아니다' }; const P = CFG.pact, lines = [];
+  if (u.tort) { const dung = u.tort % 2 === 1;
+    lines.push(dung ? { who: '', text: '【마음에 안 든다】손이 묶인 채, 오크가 사자의 얼굴을 똥 그릇에 처박는다. 헛구역질이 그릇 속에서 거품이 된다.', img: evImg(u, 'EV_t3dung') }
+      : { who: '', text: '【마음에 안 든다】호그타이로 묶어 입에 깔때기, 항문에 호스. 배가 부풀어 오르고 입으로 넘쳐 나온다.', img: evImg(u, 'EV_t4fill') });
+    lines.push({ who: '', text: '머리채를 잡혀 다시 감방으로 끌려간다. 안에서 고블린들이 기다리고 있다.', img: evImg(u, 'EV_t5again') }); }
+  u.tort = (u.tort || 0) + 1; u.hp -= P.tHp; u.offer = Math.min(P.tMax, (u.offer || 0) + P.tBonus);
+  lines.push({ who: '', text: `【협상 고문 ${u.tort}회째】감옥 바닥에서 오크와 고블린이 돌아가며 범한다. 30분쯤. 협회 정장은 이미 넝마다.`, img: evImg(u, 'EV_t1gang') });
+  const say = u.tort === 1 ? (st.envoyN === 1 ? '「아, 알았어요… 협회가 진짜로 쳐 줄 수 있는 값은 그게 아니에요…」 건방지던 목소리가 갈라져 있다.' : '「말할게요, 다 말할게요…! 조건 더 올려 드릴게요…!」') : u.tort === 2 ? '「수수료… 수수료도 빼 드릴게요… 제발…」' : '「제 권한으로 줄 수 있는 건 이게 전부예요… 더는…」';
+  lines.push({ who: u.name, text: `${say}\n(지금 조건: 밀약하면 협회에 파는 값 +${Math.round(u.offer * 100)}%${u.offer >= P.tMax ? ' · 더 오르지 않는다' : ''})`, img: evImg(u, 'EV_t2talk') });
+  if (u.tort === 3) { st.secrets = (st.secrets || 0) + 1; const sec = pick(['다음 달 토벌대의 진입 경로와 인원표', '협회 지부의 금고 위치와 경비 교대 시간', '협회장이 VVIP 연회에 쓰는 헌터 명단', '토벌대 지휘관들의 약점과 매수 단가']); lines.push({ who: u.name, text: `「그, 그리고… ${sec}… 이것도 드릴게요…」\n(협회의 비밀 +1 · 마왕성 탭에서 마왕에게 알릴 수 있다)` }); log(`협회 사자에게서 비밀을 캐냈다: ${sec}`, 'em'); }
+  log(`${u.name}(협회 사자) 협상 고문 ${u.tort}회  조건 +${Math.round(u.offer * 100)}%`);
+  if (u.hp <= 0) { st.jail = st.jail.filter(x => x !== u); lines.push({ who: '', text: '사자의 숨이 끊어졌다. 받아 낸 조건도 함께 사라졌다. 다음 달 협회는 또 다른 사자를 보낼 것이다.' }); log(`협회 사자 ${u.name} 고문 중 사망`, 'bad'); }
   return { lines };
 }
 function disposeEnvoy(u, kind) { // 사자는 주황 계급 취급: 분쇄기나 여물(사료 냄비)로 바로 처분
@@ -616,10 +616,10 @@ function reportSecret() { // 캐낸 협회 정보를 던전(마왕)에 알린다
   return { lines: [{ who: '마왕', text: `【협회 정보 보고】「……쓸 만한 걸 물어 왔군.」 마왕이 처음으로 간수장을 쳐다본다.\n의심 −${P.repSus} · 이번 달 토벌대 전력 −${Math.round(P.repCut * 100)}% · 협회 관계 −${P.repRel} (협회도 어디서 샜는지 눈치챈다)` }] };
 }
 function releaseEnvoy(u) {
-  if (!u.envoy) return { err: '사자가 아니다' }; st.jail = st.jail.filter(x => x !== u); st.pact = 1; st.rel = Math.min(100, st.rel + 10);
+  if (!u.envoy) return { err: '사자가 아니다' }; st.jail = st.jail.filter(x => x !== u); st.pact = 1; st.rel = Math.min(100, st.rel + 10); st.pactBonus = Math.max(st.pactBonus || 0, u.offer || 0);
   log('🤝 협회 사자를 풀어 주었다. 협회와 밀약이 맺어졌다', 'em');
   return { lines: [{ who: u.name, text: '「……약속은 지키겠습니다.」 사자는 옷을 여미고 출구 쪽으로 사라졌다.', img: img(u) },
-    { who: '', text: '【밀약 성립】이제 경매·반납·장기 의뢰 같은 협회 쪽 판로가 열린다. 돈은 훨씬 잘 돈다.\n다만 협회에 넘길 때마다 마왕의 의심이 쌓인다. 의심이 가득 차면 간수장은 처형이다.' }] };
+    { who: '', text: `【밀약 성립】${st.pactBonus ? `받아 낸 조건: 협회에 파는 값 +${Math.round(st.pactBonus * 100)}%. ` : ''}이제 경매·반납·장기 의뢰 같은 협회 쪽 판로가 열린다. 돈은 훨씬 잘 돈다.\n다만 협회에 넘길 때마다 마왕의 의심이 쌓인다. 의심이 가득 차면 간수장은 처형이다.` }] };
 }
 function frozenValue() { const F = CFG.freeze; return (st.frozen || []).reduce((a, d) => a + F.base * (st.fzp || 1) * (st.day - d > F.old ? F.oldMul : 1), 0); }
 function sellFrozen() {
@@ -684,7 +684,7 @@ const Core = {
   CFG, EXITS, QUESTS, FAC, GORD,
   init(gd, story) { GD = gd; S = story; HMAP = Object.fromEntries(GD.heroines.map(h => [h.id, h])); GJA = Object.fromEntries(GD.genres.map(g => [g.id, g.ko || g.ja])); },
   get GD() { return GD; }, get st() { return st; }, set st(v) { st = v; },
-  orderCond, slaughterNow, disposeEnvoy, releaseEnvoy, tortureEnvoy, tortureEnvoyHard, reportSecret, quotaGot, sortie, sortieEsc, sortieOpen, buyTroops, troopPrice, sellFrozen, frozenValue, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
+  orderCond, slaughterNow, disposeEnvoy, releaseEnvoy, tortureEnvoy, reportSecret, quotaGot, sortie, sortieEsc, sortieOpen, buyTroops, troopPrice, sellFrozen, frozenValue, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
   powerOf, dunPower, raidPower, demonPower, rankOf, nextRaidIn, jailCap, mine, month, open, img, unseenIn, activeQuests, qprog, gradeOf, overflow,
   hmap: () => HMAP, gja: () => GJA,
 };
