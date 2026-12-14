@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14 22:30",
+ "at": "2026-12-14 23:30",
  "nitems": 517,
  "cands": [
   {
@@ -15,7 +15,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 14,
+   "n": 15,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -87,7 +87,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 13,
+   "n": 12,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -620,39 +620,6 @@
    ]
   },
   {
-   "kw": "키즈",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "스트레이 키즈, 일본레코드협회 '밀리언' 인증",
-     "link": "https://www.yna.co.kr/view/AKR20261210078500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "넷플릭스 놀이터에 '아기상어 키즈 월드' 게임 출시",
-     "link": "https://www.yna.co.kr/view/AKR20261209056100017"
-    },
-    {
-     "src": "한국경제",
-     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
-     "link": "https://www.hankyung.com/article/202612023787H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "스트레이 키즈 '탑라인'도 넘겼다…24번째 1억뷰 뮤비",
-     "link": "https://www.newsis.com/view/NISX20261214_0003908596"
-    }
-   ]
-  },
-  {
    "kw": "부부",
    "nsrc": 4,
    "srcs": [
@@ -719,72 +686,6 @@
    ]
   },
   {
-   "kw": "인사",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[인사] KBS",
-     "link": "https://www.yna.co.kr/view/AKR20261214061200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[인사] KBS",
-     "link": "https://www.yna.co.kr/view/AKR20261210078300005"
-    },
-    {
-     "src": "동아일보",
-     "title": "강정환·정유진, ‘계약결혼’ 종료…마지막 작별 인사 (계약결혼)",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135195507/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[인사] KBS",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907587"
-    }
-   ]
-  },
-  {
-   "kw": "스트레이",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "스트레이 키즈, 일본레코드협회 '밀리언' 인증",
-     "link": "https://www.yna.co.kr/view/AKR20261210078500005"
-    },
-    {
-     "src": "한국경제",
-     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
-     "link": "https://www.hankyung.com/article/202612023787H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "스트레이 키즈 '탑라인'도 넘겼다…24번째 1억뷰 뮤비",
-     "link": "https://www.newsis.com/view/NISX20261214_0003908596"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]스트레이 키즈 방찬 '카리스마'",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/14/GMZDANTEMFRDCYTGG44GKNBUGM/"
-    }
-   ]
-  },
-  {
    "kw": "데뷔",
    "nsrc": 4,
    "srcs": [
@@ -818,6 +719,39 @@
    ]
   },
   {
+   "kw": "예고",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "김종현♥이현주 열애 인정, 동거는 부인…법적 대응 예고 [전문]",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135199690/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291868.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
+     "link": "https://www.hankyung.com/article/202612113787H"
+    },
+    {
+     "src": "한국경제",
+     "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
+     "link": "https://www.hankyung.com/article/202612023859H"
+    }
+   ]
+  },
+  {
    "kw": "출신",
    "nsrc": 4,
    "srcs": [
@@ -847,6 +781,39 @@
      "src": "동아일보",
      "title": "Y2K 출신 마츠오 코지, 약 4년 만에 韓 단독 콘서트",
      "link": "https://sports.donga.com/ent/article/all/20261214/135197202/1"
+    }
+   ]
+  },
+  {
+   "kw": "인사",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[인사] KBS",
+     "link": "https://www.yna.co.kr/view/AKR20261214061200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[인사] KBS",
+     "link": "https://www.yna.co.kr/view/AKR20261210078300005"
+    },
+    {
+     "src": "동아일보",
+     "title": "강정환·정유진, ‘계약결혼’ 종료…마지막 작별 인사 (계약결혼)",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135195507/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[인사] KBS",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907587"
     }
    ]
   },
@@ -983,39 +950,6 @@
    ]
   },
   {
-   "kw": "예고",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "김종현♥이현주 열애 인정, 동거는 부인…법적 대응 예고 [전문]",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135199690/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291868.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
-     "link": "https://www.hankyung.com/article/202612113787H"
-    },
-    {
-     "src": "한국경제",
-     "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
-     "link": "https://www.hankyung.com/article/202612023859H"
-    }
-   ]
-  },
-  {
    "kw": "배성재",
    "nsrc": 4,
    "srcs": [
@@ -1148,6 +1082,39 @@
    ]
   },
   {
+   "kw": "키즈",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "스트레이 키즈, 일본레코드협회 '밀리언' 인증",
+     "link": "https://www.yna.co.kr/view/AKR20261210078500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "넷플릭스 놀이터에 '아기상어 키즈 월드' 게임 출시",
+     "link": "https://www.yna.co.kr/view/AKR20261209056100017"
+    },
+    {
+     "src": "한국경제",
+     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
+     "link": "https://www.hankyung.com/article/202612023787H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "스트레이 키즈 '탑라인'도 넘겼다…24번째 1억뷰 뮤비",
+     "link": "https://www.newsis.com/view/NISX20261214_0003908596"
+    }
+   ]
+  },
+  {
    "kw": "위해",
    "nsrc": 4,
    "srcs": [
@@ -1247,6 +1214,39 @@
    ]
   },
   {
+   "kw": "아이유",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291868.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
+     "link": "https://www.hankyung.com/article/202612147881H"
+    },
+    {
+     "src": "한국경제",
+     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
+     "link": "https://www.hankyung.com/article/202612113787H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "아이유, 역시 음원강자…올해 멜론 누적 스트리밍 2억3038만 회 돌파",
+     "link": "https://www.newsis.com/view/NISX20261214_0003908420"
+    }
+   ]
+  },
+  {
    "kw": "지예은",
    "nsrc": 4,
    "srcs": [
@@ -1313,7 +1313,7 @@
    ]
   },
   {
-   "kw": "김다영",
+   "kw": "득남",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1340,8 +1340,8 @@
     },
     {
      "src": "조선일보",
-     "title": "배성재♥김다영, 첫아들 품에 안았다..\"산모와 아이 모두 건강\" [공식]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/HA3GCYLGMZTDAZDDMQ4GINRUMU/"
+     "title": "'득남' 배성재, 기저귀값 열심히 번다 \"육아휴직 NO\" 열일 예고 [Oh!쎈 이슈]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/HAYGINZTMYZTMNZWMI3GEYRYME/"
     }
    ]
   }
