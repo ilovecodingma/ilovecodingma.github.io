@@ -68,6 +68,13 @@ def main():
     m = datetime.datetime.now().minute
     if os.path.exists(os.path.join(HERE, '.lock')) or 5 <= m <= 22:
         print('전체 빌드 시간대라 건너뜀'); return
+    # 12/14 구글 노출 급락 → 하루 상한(기본 25편). 오늘 로그의 「올림 N편」 합계로 센다
+    cap = int(a[a.index('--cap') + 1]) if '--cap' in a else 25
+    today = f'{datetime.datetime.now():%m-%d}'
+    done_today = sum(int(x.group(1)) for x in re.finditer(r'^' + today + r' \S+ 올림 (\d+)편', open(LOG, encoding='utf-8').read() if os.path.exists(LOG) else '', re.M))
+    if done_today >= cap:
+        print(f'오늘 상한 {cap}편 채움'); return
+    n = min(n, cap - done_today)
     files = sorted(glob.glob(os.path.join(Q, '*.json')))[:n]
     if not files:
         print('대기열 비었음'); return
