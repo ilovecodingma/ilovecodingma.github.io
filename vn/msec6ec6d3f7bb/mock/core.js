@@ -604,6 +604,12 @@ function tortureEnvoyHard(u) { // 사자 전용 강한 고문: 협회의 비밀�
   if (u.hp <= 0) { st.jail = st.jail.filter(x => x !== u); lines.push({ who: '', text: '마지막 비밀을 토해 내고 사자는 숨이 끊어졌다. 다음 달 협회는 또 사자를 보낼 것이다.' }); log(`협회 사자 ${u.name} 강한 고문 중 사망`, 'bad'); }
   return { lines };
 }
+function disposeEnvoy(u, kind) { // 사자는 주황 계급 취급: 분쇄기나 여물(사료 냄비)로 바로 처분
+  if (!u.envoy) return { err: '사자가 아니다' }; st.jail = st.jail.filter(x => x !== u); st.dp += 4; addCoop('barn', CFG.coop.per); addSus(-CFG.sus.bulk);
+  log(`협회 사자 ${u.name}을(를) ${kind === 'grind' ? '분쇄기' : '여물'}로 처분`);
+  return { lines: [{ who: '', text: kind === 'grind' ? `【사자 처분 · 분쇄기】협회 사자라 해도 여기선 오렌지와 같은 취급이다. 빨간 헌터증이 호퍼 위에서 벗겨져 나간다. 「자, 잠깐, 협회가—」 말은 끝나지 않았다.` : `【사자 처분 · 여물】짚, 채소 찌꺼기와 함께 거대한 사료 냄비에 던져진다. 고블린이 지루한 얼굴로 휘젓는다. 협회의 제안은 냄비 속에서 끝났다.`, img: img(u) },
+    { who: '', text: '다음 달이면 협회는 또 다른 사자를 보낼 것이다. (마왕군 +4)' }] };
+}
 function reportSecret() { // 캐낸 협회 정보를 던전(마왕)에 알린다
   if (!(st.secrets > 0)) return { err: '알릴 협회 비밀이 없다 (사자를 강하게 고문해서 캐낸다)' }; const P = CFG.pact; st.secrets--; addSus(-P.repSus); st.raidCut = Math.min(0.6, (st.raidCut || 0) + P.repCut); st.rel = Math.max(0, st.rel - P.repRel);
   log(`마왕에게 협회 정보를 알렸다  의심 −${P.repSus} · 이번 달 토벌대 −${Math.round(P.repCut * 100)}%`, 'em');
@@ -678,7 +684,7 @@ const Core = {
   CFG, EXITS, QUESTS, FAC, GORD,
   init(gd, story) { GD = gd; S = story; HMAP = Object.fromEntries(GD.heroines.map(h => [h.id, h])); GJA = Object.fromEntries(GD.genres.map(g => [g.id, g.ko || g.ja])); },
   get GD() { return GD; }, get st() { return st; }, set st(v) { st = v; },
-  orderCond, slaughterNow, releaseEnvoy, tortureEnvoy, tortureEnvoyHard, reportSecret, quotaGot, sortie, sortieEsc, sortieOpen, buyTroops, troopPrice, sellFrozen, frozenValue, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
+  orderCond, slaughterNow, disposeEnvoy, releaseEnvoy, tortureEnvoy, tortureEnvoyHard, reportSecret, quotaGot, sortie, sortieEsc, sortieOpen, buyTroops, troopPrice, sellFrozen, frozenValue, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
   powerOf, dunPower, raidPower, demonPower, rankOf, nextRaidIn, jailCap, mine, month, open, img, unseenIn, activeQuests, qprog, gradeOf, overflow,
   hmap: () => HMAP, gja: () => GJA,
 };
