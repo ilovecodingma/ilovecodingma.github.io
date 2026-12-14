@@ -1,5 +1,5 @@
 {
- "at": "2026-12-15 03:30",
+ "at": "2026-12-15 04:30",
  "nitems": 517,
  "cands": [
   {
@@ -257,8 +257,13 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘일라이와 이혼’ 지연수, 이제 외모 안 본다…“나를 딸처럼 대해주는 남자”",
+     "link": "https://sports.donga.com/ent/article/all/20261215/135200464/1"
+    },
     {
      "src": "동아일보",
      "title": "이혜영 “이혼 후 빚만 약 40억… 미친듯이 일했다”",
@@ -273,11 +278,6 @@
      "src": "헤럴드경제",
      "title": "이혜영도 ‘이상민 빚’ 30~40억 갚았다…“이상민 빚 모르고 이혼. 나쁘게 말하고 싶지 않아”",
      "link": "https://biz.heraldcorp.com/article/10968987"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "김선근, KBS 퇴사 후 빚만 7억…이혼 위기까지 간 사연",
-     "link": "https://biz.heraldcorp.com/article/10967681"
     }
    ]
   },
@@ -884,39 +884,6 @@
    ]
   },
   {
-   "kw": "배성재",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "배성재·김다영 부부 득남…\"육아휴직 없이 더 열심히 일할 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261214174100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "배성재♥김다영 득남 “산모와 아이 모두 건강” [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135199810/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "배성재·김다영 부부 득남…\"산모와 아이 모두 건강\"",
-     "link": "https://www.newsis.com/view/NISX20261214_0003908653"
-    },
-    {
-     "src": "조선일보",
-     "title": "'출산' 김다영, 子 사진 공개..♥배성재 닮았나 “최애랑 만든 최애 버전2”",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/15/GVSWCZBYGY2DMZDCGQ2TGZRUG4/"
-    }
-   ]
-  },
-  {
    "kw": "부부",
    "nsrc": 4,
    "srcs": [
@@ -946,6 +913,39 @@
      "src": "SBS",
      "title": "하정우-차정원, 부부 됐다…송강호부터 임영웅까지 '스타 하객' 눈길",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891344&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "배성재",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "배성재·김다영 부부 득남…\"육아휴직 없이 더 열심히 일할 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261214174100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "배성재♥김다영 득남 “산모와 아이 모두 건강” [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135199810/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "배성재·김다영 부부 득남…\"산모와 아이 모두 건강\"",
+     "link": "https://www.newsis.com/view/NISX20261214_0003908653"
+    },
+    {
+     "src": "조선일보",
+     "title": "'출산' 김다영, 子 사진 공개..♥배성재 닮았나 “최애랑 만든 최애 버전2”",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/15/GVSWCZBYGY2DMZDCGQ2TGZRUG4/"
     }
    ]
   },
