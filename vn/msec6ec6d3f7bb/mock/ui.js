@@ -99,6 +99,7 @@ function render() {
   $('#h-raidin').textContent = `토벌대까지 ${C.nextRaidIn()}일`;
   $('#g-d').style.width = (share * 100) + '%'; $('#g-r').style.width = ((1 - share) * 100) + '%';
   $('.balance').classList.toggle('danger', rp > dp * C.CFG.raid.warn);
+  if ($('#h-karma')) $('#h-karma').textContent = Math.round(s.karma || 0);
   $('#h-quota').textContent = s.mq ? `${fmt(C.quotaGot())}/${fmt(s.mq.need)}` : '-'; $('.pill.quota').classList.toggle('hot', s.mq && C.quotaGot() < s.mq.need && ((s.day - 1) % 30) >= 20); $('#h-rel').parentNode.title = s.pact ? '협회 관계 (밀약 중)' : '밀약 전 — 협회 판로 닫힘'; $('#h-gold').textContent = fmt(s.gold); $('#h-ess').textContent = s.essence; $('#h-rel').textContent = s.rel; $('#h-sus').textContent = Math.round(s.sus); $('#h-mine').textContent = fmt(C.mine()); $('.pill.sus').classList.toggle('hot', s.sus >= 60); $('#h-army').textContent = s.army; $('#h-lv').textContent = s.lv;
   $('#next-sub').textContent = s.over ? '끝' : `${s.day}일째`;
   const q = C.activeQuests().length + (s.organ ? 1 : 0) + s.req.length; $('#n-badge').textContent = q || ''; $('#n-badge').classList.toggle('on', !!q);
@@ -160,13 +161,14 @@ function renderFac() {
       <div class="kp-b">${done ? '' : `<button data-kp="${i}" data-kpa="step">${P[k.step].ko}</button>`}<button data-kp="${i}" data-kpa="cook" class="${done ? 'primary' : 'ghost'}">${k.dest === 'meat' ? (done ? '목 긋기' : '바로 도축') : done ? '조리' : '바로 조리'}<small>고기값 ×${mul.toFixed(1)}</small></button></div></div>`; }).join('')}</div>` : '';
     const outs = (s.out || []).filter(o => C.EXITS.find(e => e.id === o.ex).fac === f);
     const rl = outs.length ? `<div class="kp"><h4>대여 중 ${outs.length}명</h4>${outs.map(o => `<div class="kp-r"><img src="${C.img(o.u)}"><div class="kp-i"><b>${o.u.name}</b><small>${C.EXITS.find(e => e.id === o.ex).label} · ${o.back - s.day}일 뒤 돌아옴 · 내구도 ${o.u.dur ?? 100}</small></div></div>`).join('')}</div>` : '';
+    const amk = f === 'assoc' && s.pact ? `<div class="mk mini"><div class="mk-row"><span>협회 세탁 시세</span><b>조건 +${Math.round((s.pactBonus || 0) * 100)}%</b></div>${C.CFG.amarket.ch.map(id => { const e = C.EXITS.find(x => x.id === id), v = C.amk(id); return `<div class="mk-row"><span>${e ? e.label : id}</span><b class="${v > 1 ? 'up' : v < 0.8 ? 'down' : ''}">×${v.toFixed(2)}</b><i class="pbar"><i style="width:${Math.min(100, v / C.CFG.amarket.max * 100)}%"></i></i></div>`; }).join('')}<small>몰아서 팔면 떨어지고, 쉬면 수요가 쌓여 ×${C.CFG.amarket.max}까지 오른다</small></div>` : '';
     const mk = f === 'slaughter' ? `<div class="mk mini">${Object.entries(G).map(([k, g]) => `<div class="mk-row"><span>${g.ja}</span><b>${fmt(g.meat * s.market[k] * C.coopMul(f))}G</b><i class="pbar"><i style="width:${s.market[k] * 100}%"></i></i></div>`).join('')}</div>` : '';
     return `<div class="fac z-${d.zone}"><div class="fac-bg"><img src="cg/_bg/${d.bg}.webp" onerror="this.style.display='none'"></div>
       <div class="fac-h"><img class="npc" src="${C.npcImg(f)}" onerror="${noimg}"><div><h3>${d.name}</h3><span class="boss">${d.boss}${d.mute ? ' (말 못 함 · 배고픔뿐)' : ''}</span>
       ${c !== undefined ? `<div class="coop"><span>협력도 ${Math.round(c)}</span><i class="pbar"><i style="width:${c}%"></i></i><small>대금 ×${C.coopMul(f).toFixed(2)}</small></div>` : ''}
       ${f === 'assoc' ? `<div class="coop"><span>협회 관계 ${s.rel}</span><i class="pbar"><i style="width:${s.rel}%"></i></i><small>${['30 중급', '60 고급', '80 네임드 매달', '90 초월 침공'].map(t => `<em class="${s.rel >= +t.split(' ')[0] ? 'on' : ''}">${t}</em>`).join('')}</small></div>` : ''}</div></div>
       ${req ? `<div class="freq">📜 ${C.CFG.grade[req.g].ja} 이상 ${req.n} 명 (${req.got}/${req.n}) 남은 날  ${req.due - s.day} 일</div>` : ''}
-      <div class="fxs">${exs}${extra}${extra2}${extra3}</div>${kp}${rl}${mk}</div>`;
+      <div class="fxs">${exs}${extra}${extra2}${extra3}</div>${kp}${rl}${mk}${amk || ''}</div>`;
   };
   const zone = (z, t) => `<h3 class="zh">${t}</h3><div class="facs">${Object.keys(F).filter(f => F[f].zone === z).map(facCard).join('')}</div>`;
   $('#fac').innerHTML = `<div class="bar"><h2>시설</h2><span class="sub">시설은 마왕의 것. 시설장은 간수장과 같은 급으로 서로 돕는 사이.</span></div>`
@@ -254,7 +256,7 @@ function openSheet(u) {
       u.generic ? '' : tile('ench', '인챈트', '네임드 10명 이상 · 초월로'),
       !C.CFG.dormOn ? '' : inDorm ? tile('entry', u.entry ? '예비로 돌리기' : '엔트리에 넣기', u.entry ? '마왕성에 안 나감' : `엔트리 ${C.entries().length}/${C.CFG.jail.entry}`) : '',
       !C.CFG.dormOn ? '' : inDorm ? tile('out', '감옥으로 돌려보내기', '즉시 정신 붕괴', null, 'warn') : ''].join('');
-    return C.EXITS.filter(e => e.side === side || (side === 'D' && e.side === 'M')).map(e => { const why = C.canExit(u, e), F = C.FAC[e.fac], c = s.coop[e.fac]; return tile('x:' + e.id, e.label, `${F.boss}${c !== undefined ? ' · 협력도' + Math.round(c) : ''}　${e.note}${C.CFG.demand[e.id] ? ` · 이번 달 남은 수요 ${C.demandLeft(e.id)}/${C.CFG.demand[e.id]}` : ''}`, C.sceneGenres(e).length ? C.sceneGenres(e) : e.genres, why ? 'lock' : '', why); }).join('');
+    return C.EXITS.filter(e => e.side === side || (side === 'D' && e.side === 'M')).map(e => { const why = C.canExit(u, e), F = C.FAC[e.fac], c = s.coop[e.fac]; return tile('x:' + e.id, e.label, `${F.boss}${c !== undefined ? ' · 협력도' + Math.round(c) : ''}${e.id !== 'meat' && e.id !== 'dispose' ? ` · 시세 ×${C.amk(e.id).toFixed(2)}` : ''}　${e.note}${C.CFG.demand[e.id] ? ` · 이번 달 남은 수요 ${C.demandLeft(e.id)}/${C.CFG.demand[e.id]}` : ''}`, C.sceneGenres(e).length ? C.sceneGenres(e) : e.genres, why ? 'lock' : '', why); }).join('');
   };
   const tile = (id, label, note, genres, cls, why) => {
     const g = (genres || []).find(x => h.cg[x]), th = g ? C.img(u, h.cg[g][0]) : '', n = genres ? C.unseenIn(u, genres) : 0;
