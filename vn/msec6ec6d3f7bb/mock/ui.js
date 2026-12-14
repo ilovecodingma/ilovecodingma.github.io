@@ -113,7 +113,10 @@ function renderJail() {
   $('#jail-filter').innerHTML = [['all', '전체'], ['trans', '초월'], ['named', '네임드'], ['gen', '범용'], ['orange', '오렌지']].map(([k, j]) => `<button data-f="${k}" class="${filter === k ? 'on' : ''} f-${k}">${j}<b>${cnt[k] || 0}</b></button>`).join('');
   $$('#jail-filter button').forEach(b => b.onclick = () => { filter = b.dataset.f; renderJail(); bindCards(); });
   const no = cnt.orange || 0;
-  $('#jail-bulk').innerHTML = no ? `<div class="bulk"><span>오렌지 ${no}명. 소모품. 두면 유지비만 나간다.</span><button data-b="massacre">방패로 내주기 <small>+${no * 10}G · 마왕군↑</small></button></div>` : '';
+  const fz = (st().frozen || []).length, fzp = (st().fzp || 1);
+  $('#jail-bulk').innerHTML = (no ? `<div class="bulk"><span>오렌지 ${no}명. 소모품. 두면 유지비만 나간다.</span><button data-b="massacre">방패로 내주기 <small>+${no * 10}G · 마왕군↑</small></button><button data-b="freeze">냉동실에 넣기 <small>유지비 0 · 시세 오르면 판다</small></button></div>` : '')
+    + (fz ? `<div class="bulk"><span>냉동 재고 ${fz}구 · 인육 시세 ×${fzp.toFixed(2)}${fzp >= 1.5 ? ' 📈 비쌈' : fzp <= 0.8 ? ' 📉 쌈' : ''}</span><button id="fz-sell">냉동 재고 팔기 <small>지금 ${Math.round(C.frozenValue())}G</small></button></div>` : '');
+  const fzb = $('#fz-sell'); if (fzb) fzb.onclick = () => run(C.sellFrozen());
   $$('#jail-bulk [data-b]').forEach(b => b.onclick = () => run(C.bulkOrange(b.dataset.b)));
   const f = u => filter === 'all' || (filter === 'gen' ? u.generic && u.g !== 'orange' : u.g === filter);
   $('#jail-grid').innerHTML = s.jail.filter(f).sort((a, b) => order.indexOf(a.g) - order.indexOf(b.g)).map(u => card(u)).join('') || '<p class="empty">감옥이 비었다.</p>';

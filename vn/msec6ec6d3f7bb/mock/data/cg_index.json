@@ -65,7 +65,12 @@
 "SL2_ovenS3",
 "SL2_ovenS4",
 "SL2_ovenS5",
-"SL2_prep"
+"SL2_ovenS5R",
+"SL2_prep",
+"SL2_prepCooked",
+"SL2_tableR",
+"SL2_walk",
+"SL2_walkLine"
 ],
 "onahole": [
 "SK_trunkX0_cut",
@@ -105,12 +110,15 @@
 "EG4"
 ],
 "fertilizer": [
-"NPR15_plant"
+"NPR15_plant",
+"NPR12_iv"
 ],
 "fishing": [
+"FB1_hook",
 "FB1_pole",
 "FB2_gag",
-"FB3"
+"FB3",
+"FB4_eaten"
 ],
 "liquor": [
 "L0a_anal_r4",
@@ -238,6 +246,44 @@
 "BC4_drain2",
 "BC5_pale2"
 ],
+"goblin_cook": [
+"GK01_oil_armpit",
+"GK01b_dry_down",
+"GK01c_spread",
+"GK01d_anus_finger",
+"GK01e_anal_fist",
+"GK02_oil_breast",
+"GK02a_oil_butt",
+"GK02b_oil_anus",
+"GK02c_anus_forearm",
+"GK02d_flip_pant",
+"GK02e_pussy_finger",
+"GK02f_pussy_fist",
+"GK02g_fist_out",
+"GK03a_armpit_L",
+"GK03b_armpit_R",
+"GK03c_breast_oil",
+"GK03d_breast_press",
+"GK03e_nipple_pull",
+"GK03f_breast_circle",
+"GK03g_breast_lift",
+"GK04_oil_pussy",
+"GK04a_herb_anus",
+"GK04b_herb_hand",
+"GK04f_herb_fist_anus",
+"GK05_oil_anus",
+"GK05a_yak_fist_pussy",
+"GK05b_flip_oil",
+"GK05c_oil_back",
+"GK05d_oil_butt",
+"GK06g_bottle_mouth",
+"GK07y_trussed_boil",
+"GK10h_mixed_fear",
+"GK10n_shrimp2",
+"GK14a_sew_anus",
+"GK19c_device",
+"GK19u_glass_close"
+],
 "prep": [
 "KP1",
 "BC1_drag_1",
@@ -271,6 +317,28 @@
 "KP2x_burst_1",
 "KP2x_burst_2",
 "KP2x_burst_3"
+],
+"gk": [
+"GK03a_1",
+"GK02_1",
+"GK04a_1",
+"GK04b_1",
+"GK04f_1",
+"GK06g_1",
+"GK07j_1",
+"GK07z_1",
+"GK07y_1",
+"GK10h_1",
+"GK11c_1",
+"GK11j_1",
+"GK18g_1",
+"GK18n_1",
+"GK19e_1",
+"GK19v_1",
+"GK20_1",
+"GK20_2",
+"GK20_3",
+"GK20_4"
 ]
 }
 },
@@ -286,6 +354,9 @@
 "EN1_bucket",
 "EN2_weigh"
 ],
+"execution": [
+"DP_hangH"
+],
 "feeding": [
 "ML1",
 "ML2",
@@ -293,6 +364,7 @@
 ],
 "fullmoon": [
 "WM0_setup",
+"WM7b",
 "WM8"
 ],
 "gift": [
@@ -405,6 +477,10 @@
 "G1x_slime",
 "G1x_tentacle"
 ],
+"skewer": [
+"S_grill0",
+"S_oven0"
+],
 "latrine": [
 "CS11_v4h",
 "CS1_floor",
@@ -473,14 +549,21 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -496,6 +579,9 @@
 "EN1_bucket",
 "EN2_weigh"
 ],
+"execution": [
+"DP_hangH"
+],
 "feeding": [
 "ML1",
 "ML2",
@@ -509,7 +595,9 @@
 "GF1_gift"
 ],
 "intake": [
-"KD0f_kneel"
+"KD0f_kneel",
+"KD5",
+"KD8"
 ],
 "smelting": [
 "FX0p_potion",
@@ -611,6 +699,10 @@
 "G1x_slime",
 "G1x_tentacle"
 ],
+"skewer": [
+"S_grill0",
+"S_oven0"
+],
 "latrine": [
 "CS11_v4h",
 "CS1_floor",
@@ -662,17 +754,53 @@
 "SK_org4_scream",
 "SK_org5_dead"
 ],
+"breeding": [
+"SEQ_HH_01_drag",
+"SEQ_HH_p_chain",
+"SEQ_HH_02x",
+"SEQ_HH_v_lick",
+"SEQ_HH_03xy",
+"SEQ_HH_v_knot",
+"SEQ_HH_v_cumback",
+"SEQ_HH_p_bench",
+"SEQ_HH_b05_prone",
+"SEQ_HH_b06_anal",
+"SEQ_HH_b11_fella",
+"SEQ_HH_06x",
+"SEQ_HH_07_todeliv",
+"SEQ_HH_08_birth1",
+"SEQ_HH_09_birth2",
+"SEQ_HH_b3_blood",
+"SEQ_HH_b4_crown",
+"SEQ_HH_b5_out",
+"SEQ_HH_b6_deflate",
+"SEQ_HH_b7_faint",
+"SEQ_HH_b8_cage",
+"SEQ_HH_r1_floorC",
+"SEQ_HH_r2_bench",
+"SEQ_HH_r3_pillory",
+"SEQ_HH_12cord",
+"SEQ_ZS_01_drag",
+"SEQ_ZS_b01_strap"
+],
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -687,6 +815,9 @@
 "EN0_enema",
 "EN1_bucket",
 "EN2_weigh"
+],
+"execution": [
+"DP_hangH"
 ],
 "feeding": [
 "ML1",
@@ -807,6 +938,10 @@
 "G1x_slime",
 "G1x_tentacle"
 ],
+"skewer": [
+"S_grill0",
+"S_oven0"
+],
 "latrine": [
 "CS11_v4h",
 "CS1_floor",
@@ -868,6 +1003,9 @@
 "BC4_drain2",
 "BC5_pale2"
 ],
+"goblin_cook": [
+"GK02_oil_breast"
+],
 "prep": [
 "KP1_1",
 "KP1_2",
@@ -900,6 +1038,9 @@
 "EN1_bucket",
 "EN2_weigh"
 ],
+"execution": [
+"DP_hangH"
+],
 "fullmoon": [
 "WM8"
 ],
@@ -927,7 +1068,9 @@
 "WT2b_vomit"
 ],
 "assoc_toilet": [
-"RT1d_lieL"
+"RT1d_lieL",
+"RT2_pee",
+"RT2b_scat"
 ],
 "auction": [
 "SL1_wash",
@@ -939,8 +1082,12 @@
 "SL2_ovenS3",
 "SL2_ovenS4",
 "SL2_ovenS5",
+"SL2_ovenS5R",
 "SL2_prep",
-"SL2_prepCooked"
+"SL2_prepCooked",
+"SL2_tableR",
+"SL2_walk",
+"SL2_walkLine"
 ],
 "textbook": [
 "TM1_lecture",
@@ -972,14 +1119,16 @@
 "EG4"
 ],
 "fertilizer": [
-"NPR15_plant"
+"NPR15_plant",
+"NPR12_iv"
 ],
 "fishing": [
 "FB1_hook",
 "FB1_pole",
 "FB2_gag",
 "FB3",
-"FB3_bite"
+"FB3_bite",
+"FB4_eaten"
 ],
 "liquor": [
 "L0a_anal_r4",
@@ -995,6 +1144,9 @@
 "G1x_orc",
 "G1x_slime",
 "G1x_tentacle"
+],
+"skewer": [
+"S_grill0"
 ],
 "latrine": [
 "CS11_v4h",
@@ -1105,14 +1257,21 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -1122,6 +1281,9 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"execution": [
+"DP_hangH"
 ],
 "gift": [
 "GF1_gift"
@@ -1141,13 +1303,25 @@
 "FX2_before",
 "FX2_in"
 ],
+"assoc_toilet": [
+"RT1d_lieL",
+"RT2_pee",
+"RT2b_scat"
+],
 "auction": [
+"SL2_cookA",
 "SL2_dispMast",
 "SL2_ovenS1",
 "SL2_ovenS2",
 "SL2_ovenS3",
 "SL2_ovenS4",
-"SL2_ovenS5"
+"SL2_ovenS5",
+"SL2_ovenS5R",
+"SL2_prep",
+"SL2_prepCooked",
+"SL2_tableR",
+"SL2_walk",
+"SL2_walkLine"
 ],
 "textbook": [
 "TM1_lecture",
@@ -1162,13 +1336,16 @@
 "EG1"
 ],
 "fertilizer": [
-"NPR15_plant"
+"NPR15_plant",
+"NPR12_iv"
 ],
 "fishing": [
+"FB1_hook",
 "FB1_pole",
 "FB2_gag",
 "FB3",
-"FB3_bite"
+"FB3_bite",
+"FB4_eaten"
 ],
 "liquor": [
 "L0a_anal_r4",
@@ -1177,6 +1354,9 @@
 "L0c_fill_r8",
 "L0s_sealed_r4",
 "L2_jarfin"
+],
+"skewer": [
+"S_grill0"
 ],
 "latrine": [
 "CS10_dip"
@@ -1203,14 +1383,28 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK01_oil_armpit",
+"GK01b_dry_down",
+"GK01c_spread",
+"GK01d_anus_finger",
+"GK01e_anal_fist",
+"GK02_oil_breast",
+"GK02a_oil_butt",
+"GK02b_oil_anus"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -1221,12 +1415,16 @@
 "disposal": [
 "DS1_dead"
 ],
+"execution": [
+"DP_hangH"
+],
 "gift": [
 "GF1_gift"
 ],
 "intake": [
 "KD10",
 "KD11",
+"KD12",
 "KD5",
 "KD8"
 ],
@@ -1237,13 +1435,25 @@
 "FX2_before",
 "FX2_in"
 ],
+"assoc_toilet": [
+"RT1d_lieL",
+"RT2_pee",
+"RT2b_scat"
+],
 "auction": [
+"SL2_cookA",
 "SL2_dispMast",
 "SL2_ovenS1",
 "SL2_ovenS2",
 "SL2_ovenS3",
 "SL2_ovenS4",
-"SL2_ovenS5"
+"SL2_ovenS5",
+"SL2_ovenS5R",
+"SL2_prep",
+"SL2_prepCooked",
+"SL2_tableR",
+"SL2_walk",
+"SL2_walkLine"
 ],
 "textbook": [
 "TM1_lecture",
@@ -1255,7 +1465,12 @@
 "TM7_after"
 ],
 "fertilizer": [
-"NPR15_plant"
+"NPR15_plant",
+"NPR12_iv"
+],
+"fishing": [
+"FB1_hook",
+"FB4_eaten"
 ],
 "liquor": [
 "L0a_anal_r4",
@@ -1264,6 +1479,9 @@
 "L0c_fill_r8",
 "L0s_sealed_r4",
 "L2_jarfin"
+],
+"skewer": [
+"S_grill0"
 ],
 "misc": [
 "DS2p_plant"
@@ -1287,14 +1505,28 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK01_oil_armpit",
+"GK01b_dry_down",
+"GK01c_spread",
+"GK01d_anus_finger",
+"GK01e_anal_fist",
+"GK02_oil_breast",
+"GK02a_oil_butt",
+"GK02b_oil_anus"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -1305,6 +1537,9 @@
 "disposal": [
 "DS1_dead"
 ],
+"execution": [
+"DP_hangH"
+],
 "gift": [
 "GF1_gift"
 ],
@@ -1312,7 +1547,9 @@
 "KD0f_kneel",
 "KD10",
 "KD11",
-"KD5"
+"KD12",
+"KD5",
+"KD8"
 ],
 "smelting": [
 "FX0p_potion",
@@ -1327,12 +1564,19 @@
 "RT2b_scat"
 ],
 "auction": [
+"SL2_cookA",
 "SL2_dispMast",
 "SL2_ovenS1",
 "SL2_ovenS2",
 "SL2_ovenS3",
 "SL2_ovenS4",
-"SL2_ovenS5"
+"SL2_ovenS5",
+"SL2_ovenS5R",
+"SL2_prep",
+"SL2_prepCooked",
+"SL2_tableR",
+"SL2_walk",
+"SL2_walkLine"
 ],
 "textbook": [
 "TM1_lecture",
@@ -1344,7 +1588,12 @@
 "TM7_after"
 ],
 "fertilizer": [
-"NPR15_plant"
+"NPR15_plant",
+"NPR12_iv"
+],
+"fishing": [
+"FB1_hook",
+"FB4_eaten"
 ],
 "liquor": [
 "L0a_anal_r4",
@@ -1353,6 +1602,9 @@
 "L0c_fill_r8",
 "L0s_sealed_r4",
 "L2_jarfin"
+],
+"skewer": [
+"S_grill0"
 ],
 "misc": [
 "DS2p_plant"
@@ -1382,14 +1634,21 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -1399,6 +1658,9 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"execution": [
+"DP_hangH"
 ],
 "feeding": [
 "ML1",
@@ -1508,6 +1770,9 @@
 "G1x_slime",
 "G1x_tentacle"
 ],
+"skewer": [
+"S_grill0"
+],
 "latrine": [
 "CS11_v4h",
 "CS1_floor",
@@ -1562,14 +1827,21 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -1694,6 +1966,9 @@
 "G1x_slime",
 "G1x_tentacle"
 ],
+"skewer": [
+"S_grill0"
+],
 "latrine": [
 "CS11_v4h",
 "CS1_floor",
@@ -1748,14 +2023,21 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -1780,218 +2062,8 @@
 "ML3"
 ],
 "fullmoon": [
-"WM0_setup"
-],
-"gift": [
-"GF1_gift"
-],
-"intake": [
-"KD0f_kneel",
-"KD10",
-"KD11",
-"KD12",
-"KD5",
-"KD8"
-],
-"smelting": [
-"FX0p_potion",
-"FX0h2_beads",
-"FX0b_sealed",
-"FX2_before",
-"FX2_in"
-],
-"water_feed": [
-"WT1_water",
-"WT2_weigh",
-"WT2b_vomit"
-],
-"assoc_toilet": [
-"RT1d_lieL",
-"RT2_pee",
-"RT2b_scat"
-],
-"auction": [
-"SL1_wash",
-"SL2_cookA",
-"SL2_dispMast",
-"SL2_market",
-"SL2_ovenS1",
-"SL2_ovenS2",
-"SL2_ovenS3",
-"SL2_ovenS4",
-"SL2_ovenS5",
-"SL2_ovenS5R",
-"SL2_prepCooked",
-"SL2_tableR"
-],
-"textbook": [
-"TM1_lecture",
-"TM2_vag",
-"TM3_anal",
-"TM4_oral",
-"TM5_magic",
-"TM6_birth",
-"TM7_after"
-],
-"bugs": [
-"OV1c_bug",
-"OV3_done",
-"OV4a_ahe",
-"OV4b_ahe",
-"OV4c_ahe",
-"PR1b_bugs",
-"PR1b_bugsA",
-"PR2_ready"
-],
-"cook_misc": [
-"BO0_pot",
-"BO1_boil",
-"BO2_done",
-"I4_icebox1111",
-"P0_pill"
-],
-"egg": [
-"EG1",
-"EG2",
-"EG3a",
-"EG3b",
-"EG4"
-],
-"fertilizer": [
-"NPR15_plant"
-],
-"fishing": [
-"FB1_hook",
-"FB1_pole",
-"FB2_gag",
-"FB3",
-"FB3_bite"
-],
-"liquor": [
-"L0a_anal_r4",
-"L0b_mouth_r4",
-"L0c2a_small",
-"L0c_fill_r8",
-"L0s_sealed_r4",
-"L2_jarfin"
-],
-"monster_feed": [
-"G1x_goblin",
-"G1x_minotaur",
-"G1x_orc",
-"G1x_slime",
-"G1x_tentacle"
-],
-"latrine": [
-"CS11_v4h",
-"CS1_floor",
-"CS2_trough",
-"CS4_drag",
-"CS5_stomp",
-"CS6b_bowl"
-],
-"misc": [
-"DS2p_plant"
-],
-"water_tank": [
-"CN_CN12",
-"CN_CN13",
-"CN_CN13b",
-"CN_CN14a",
-"CN_CN14b",
-"CN_CN6",
-"CN_CN7b",
-"CN_CN8",
-"CN_CN9"
-],
-"roast": [
-"RR0_raw",
-"RR1_roast",
-"RR2_board1111",
-"RR2_board2222",
-"G_spit",
-"G_spit2"
-],
-"bug_service": [
-"SV6a_mouth",
-"SV6b_swarm",
-"SV6c_belly",
-"SV6d_anal",
-"BN1_nest",
-"BN2_serve",
-"BN3_return"
-],
-"farm_pest": [
-"FP1_night",
-"FP2_morning",
-"FP3_pit",
-"FP4_bury"
-],
-"organ": [
-"SK_org1_teary",
-"SK_org2_photo",
-"SK_org3_what",
-"SK_org4_scream",
-"SK_org5_dead"
-],
-"strangle": [
-"ST_d0a_wait_glass",
-"ST_d0c_what_glass",
-"ST_d0d_touch_glass",
-"ST_d0e_puppet_glass",
-"ST_d0f_present_glass",
-"ST_d0g_tease_glass",
-"ST_d0h_glass",
-"ST_p1_fella_glass",
-"ST_p2_deep_glass",
-"ST_p3_facerub_glass",
-"ST_p4_paizuri_glass",
-"ST_p5_grope_glass",
-"ST_p6_glass_glass",
-"ST_p7_wet_glass",
-"ST_p8_spent_glass",
-"ST_d1_tight",
-"ST_d1b_struggle",
-"ST_d2_fade",
-"ST_d3_dead",
-"ST_d4_finale"
-],
-"butcher": [
-"BC1_drag",
-"KP1_check_d",
-"KP4_enema"
-],
-"prep": [
-"KP1_1",
-"KP1_2",
-"BC1_drag_1",
-"BC1_drag_2",
-"KP4_enema"
-]
-}
-},
-"generic_b": {
-"portrait": "cg/generic_b/_portrait.webp",
-"hog": null,
-"genres": {
-"disposal": [
-"DS1_dead"
-],
-"enema": [
-"EN0_enema",
-"EN1_bucket",
-"EN2_weigh"
-],
-"execution": [
-"DP_hangH"
-],
-"feeding": [
-"ML1",
-"ML2",
-"ML3"
-],
-"fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM8"
 ],
 "gift": [
 "GF1_gift"
@@ -2098,6 +2170,243 @@
 "G1x_slime",
 "G1x_tentacle"
 ],
+"skewer": [
+"S_grill0"
+],
+"latrine": [
+"CS11_v4h",
+"CS1_floor",
+"CS2_trough",
+"CS4_drag",
+"CS5_stomp",
+"CS6b_bowl"
+],
+"misc": [
+"DS2p_plant"
+],
+"water_tank": [
+"CN_CN12",
+"CN_CN13",
+"CN_CN13b",
+"CN_CN14a",
+"CN_CN14b",
+"CN_CN6",
+"CN_CN7b",
+"CN_CN8",
+"CN_CN9"
+],
+"roast": [
+"RR0_raw",
+"RR1_roast",
+"RR2_board1111",
+"RR2_board2222",
+"G_spit",
+"G_spit2"
+],
+"bug_service": [
+"SV6a_mouth",
+"SV6b_swarm",
+"SV6c_belly",
+"SV6d_anal",
+"BN1_nest",
+"BN2_serve",
+"BN3_return"
+],
+"farm_pest": [
+"FP1_night",
+"FP2_morning",
+"FP3_pit",
+"FP4_bury"
+],
+"organ": [
+"SK_org1_teary",
+"SK_org2_photo",
+"SK_org3_what",
+"SK_org4_scream",
+"SK_org5_dead"
+],
+"strangle": [
+"ST_d0a_wait_glass",
+"ST_d0c_what_glass",
+"ST_d0d_touch_glass",
+"ST_d0e_puppet_glass",
+"ST_d0f_present_glass",
+"ST_d0g_tease_glass",
+"ST_d0h_glass",
+"ST_p1_fella_glass",
+"ST_p2_deep_glass",
+"ST_p3_facerub_glass",
+"ST_p4_paizuri_glass",
+"ST_p5_grope_glass",
+"ST_p6_glass_glass",
+"ST_p7_wet_glass",
+"ST_p8_spent_glass",
+"ST_d1_tight",
+"ST_d1b_struggle",
+"ST_d2_fade",
+"ST_d3_dead",
+"ST_d4_finale"
+],
+"butcher": [
+"BC1_drag",
+"KP1_check_d",
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK01_oil_armpit",
+"GK01b_dry_down",
+"GK01c_spread",
+"GK01d_anus_finger",
+"GK01e_anal_fist",
+"GK02_oil_breast",
+"GK02a_oil_butt",
+"GK02b_oil_anus"
+],
+"prep": [
+"KP1_1",
+"KP1_2",
+"BC1_drag_1",
+"BC1_drag_2",
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+]
+}
+},
+"generic_b": {
+"portrait": "cg/generic_b/_portrait.webp",
+"hog": null,
+"genres": {
+"disposal": [
+"DS1_dead"
+],
+"enema": [
+"EN0_enema",
+"EN1_bucket",
+"EN2_weigh"
+],
+"execution": [
+"DP_hangH"
+],
+"feeding": [
+"ML1",
+"ML2",
+"ML3"
+],
+"fullmoon": [
+"WM0_setup",
+"WM8"
+],
+"gift": [
+"GF1_gift"
+],
+"intake": [
+"KD0f_kneel",
+"KD10",
+"KD11",
+"KD12",
+"KD5",
+"KD8"
+],
+"smelting": [
+"FX0p_potion",
+"FX0h2_beads",
+"FX0b_sealed",
+"FX2_before",
+"FX2_in"
+],
+"water_feed": [
+"WT1_water",
+"WT2_weigh",
+"WT2b_vomit"
+],
+"assoc_toilet": [
+"RT1d_lieL",
+"RT2_pee",
+"RT2b_scat"
+],
+"auction": [
+"SL1_wash",
+"SL2_cookA",
+"SL2_dispMast",
+"SL2_market",
+"SL2_ovenS1",
+"SL2_ovenS2",
+"SL2_ovenS3",
+"SL2_ovenS4",
+"SL2_ovenS5",
+"SL2_ovenS5R",
+"SL2_prep",
+"SL2_prepCooked",
+"SL2_tableR",
+"SL2_walk",
+"SL2_walkLine"
+],
+"textbook": [
+"TM1_lecture",
+"TM2_vag",
+"TM3_anal",
+"TM4_oral",
+"TM5_magic",
+"TM6_birth",
+"TM7_after"
+],
+"bugs": [
+"OV1c_bug",
+"OV3_done",
+"OV4a_ahe",
+"OV4b_ahe",
+"OV4c_ahe",
+"PR1b_bugs",
+"PR1b_bugsA",
+"PR2_ready"
+],
+"cook_misc": [
+"BO0_pot",
+"BO1_boil",
+"BO2_done",
+"I4_icebox1111",
+"P0_pill"
+],
+"egg": [
+"EG1",
+"EG2",
+"EG3a",
+"EG3b",
+"EG4"
+],
+"fertilizer": [
+"NPR15_plant",
+"NPR12_iv"
+],
+"fishing": [
+"FB1_hook",
+"FB1_pole",
+"FB2_gag",
+"FB3",
+"FB3_bite",
+"FB4_eaten"
+],
+"liquor": [
+"L0a_anal_r4",
+"L0b_mouth_r4",
+"L0c2a_small",
+"L0c_fill_r8",
+"L0s_sealed_r4",
+"L2_jarfin"
+],
+"monster_feed": [
+"G1x_goblin",
+"G1x_minotaur",
+"G1x_orc",
+"G1x_slime",
+"G1x_tentacle"
+],
+"skewer": [
+"S_grill0"
+],
 "latrine": [
 "CS11_v4h",
 "CS1_floor",
@@ -2156,14 +2465,28 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK01_oil_armpit",
+"GK01b_dry_down",
+"GK01c_spread",
+"GK01d_anus_finger",
+"GK01e_anal_fist",
+"GK02_oil_breast",
+"GK02a_oil_butt",
+"GK02b_oil_anus"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -2188,14 +2511,16 @@
 "ML3"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM8"
 ],
 "gift": [
 "GF1_gift"
 ],
 "intake": [
 "KD0f_kneel",
-"KD10"
+"KD10",
+"KD5"
 ],
 "smelting": [
 "FX0p_potion",
@@ -2215,7 +2540,13 @@
 "RT2b_scat"
 ],
 "auction": [
+"SL2_cookA",
 "SL2_dispMast",
+"SL2_ovenS1",
+"SL2_ovenS2",
+"SL2_ovenS3",
+"SL2_ovenS4",
+"SL2_ovenS5",
 "SL2_ovenS5R",
 "SL2_prep",
 "SL2_prepCooked",
@@ -2261,19 +2592,27 @@
 "EG3b",
 "EG4"
 ],
+"fertilizer": [
+"NPR12_iv"
+],
 "fishing": [
 "FB1_hook",
 "FB1_pole",
 "FB2_gag",
 "FB3",
-"FB3_bite"
+"FB3_bite",
+"FB4_eaten"
 ],
 "liquor": [
 "L0a_anal_r4",
 "L0b_mouth_r4",
 "L0c2a_small",
 "L0c_fill_r8",
-"L0s_sealed_r4"
+"L0s_sealed_r4",
+"L2_jarfin"
+],
+"skewer": [
+"S_grill0"
 ],
 "latrine": [
 "CS11_v4h",
@@ -2372,7 +2711,12 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
@@ -2380,7 +2724,31 @@
 "BC1_drag_1",
 "BC1_drag_2",
 "BC1_drag_3",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"pet": [
+"LD34_case",
+"LD34_buyer",
+"LD34_sold"
+],
+"pet_after": [
+"LD39_1_mount",
+"LD39_2b_blood",
+"LD39_3c_maul",
+"LD39_4_eaten",
+"LD39_6_dying",
+"LD39_7_bag",
+"LD39_8_burn"
+],
+"tx": [
+"TX_1",
+"TX_2",
+"TX_3",
+"TX_4",
+"TX_5",
+"TX_6"
 ]
 }
 },
@@ -2462,6 +2830,9 @@
 "L0s_sealed_r4",
 "L2_jarfin"
 ],
+"skewer": [
+"S_grill0"
+],
 "misc": [
 "DS2p_plant"
 ],
@@ -2490,14 +2861,21 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -2543,6 +2921,7 @@
 "RT2b_scat"
 ],
 "auction": [
+"SL2_cookA",
 "SL2_dispMast",
 "SL2_ovenS1",
 "SL2_ovenS2",
@@ -2575,6 +2954,9 @@
 "L0s_sealed_r4",
 "L2_jarfin"
 ],
+"skewer": [
+"S_grill0"
+],
 "misc": [
 "DS2p_plant"
 ],
@@ -2603,14 +2985,21 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -2655,6 +3044,7 @@
 "RT2b_scat"
 ],
 "auction": [
+"SL2_cookA",
 "SL2_dispMast",
 "SL2_ovenS1",
 "SL2_ovenS2",
@@ -2687,6 +3077,9 @@
 "L0s_sealed_r4",
 "L2_jarfin"
 ],
+"skewer": [
+"S_grill0"
+],
 "misc": [
 "DS2p_plant"
 ],
@@ -2715,14 +3108,21 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -2843,6 +3243,9 @@
 "G1x_slime",
 "G1x_tentacle"
 ],
+"skewer": [
+"S_grill0"
+],
 "latrine": [
 "CS10_dip",
 "CS11_v4h",
@@ -2898,14 +3301,21 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -2950,6 +3360,7 @@
 "RT2b_scat"
 ],
 "auction": [
+"SL2_cookA",
 "SL2_dispMast",
 "SL2_ovenS1",
 "SL2_ovenS2",
@@ -2982,6 +3393,9 @@
 "L0s_sealed_r4",
 "L2_jarfin"
 ],
+"skewer": [
+"S_grill0"
+],
 "misc": [
 "DS2p_plant"
 ],
@@ -3010,14 +3424,21 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -3062,6 +3483,7 @@
 "RT2b_scat"
 ],
 "auction": [
+"SL2_cookA",
 "SL2_dispMast",
 "SL2_ovenS1",
 "SL2_ovenS2",
@@ -3093,6 +3515,9 @@
 "L0s_sealed_r4",
 "L2_jarfin"
 ],
+"skewer": [
+"S_grill0"
+],
 "misc": [
 "DS2p_plant"
 ],
@@ -3114,14 +3539,21 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -3242,6 +3674,9 @@
 "G1x_slime",
 "G1x_tentacle"
 ],
+"skewer": [
+"S_grill0"
+],
 "latrine": [
 "CS11_v4h",
 "CS1_floor",
@@ -3289,14 +3724,21 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -3304,8 +3746,14 @@
 "portrait": "cg/lieutenant/_portrait.webp",
 "hog": null,
 "genres": {
+"disposal": [
+"DS1_dead"
+],
 "enema": [
 "EN0_enema"
+],
+"gift": [
+"GF1_gift"
 ],
 "intake": [
 "KD0f_kneel",
@@ -3324,6 +3772,35 @@
 ],
 "water_feed": [
 "WT1_water"
+],
+"assoc_toilet": [
+"RT1d_lieL",
+"RT2_pee",
+"RT2b_scat"
+],
+"auction": [
+"SL2_cookA",
+"SL2_dispMast",
+"SL2_ovenS1",
+"SL2_ovenS2",
+"SL2_ovenS3",
+"SL2_ovenS4",
+"SL2_ovenS5",
+"SL2_ovenS5R",
+"SL2_prep",
+"SL2_prepCooked",
+"SL2_tableR",
+"SL2_walk",
+"SL2_walkLine"
+],
+"textbook": [
+"TM1_lecture",
+"TM2_vag",
+"TM3_anal",
+"TM4_oral",
+"TM5_magic",
+"TM6_birth",
+"TM7_after"
 ],
 "bugs": [
 "OV1c_bug",
@@ -3346,20 +3823,27 @@
 "EG4"
 ],
 "fertilizer": [
-"NPR15_plant"
+"NPR15_plant",
+"NPR12_iv"
 ],
 "fishing": [
+"FB1_hook",
 "FB1_pole",
 "FB2_gag",
 "FB3",
-"FB3_bite"
+"FB3_bite",
+"FB4_eaten"
 ],
 "liquor": [
 "L0a_anal_r4",
 "L0b_mouth_r4",
 "L0c2a_small",
 "L0c_fill_r8",
-"L0s_sealed_r4"
+"L0s_sealed_r4",
+"L2_jarfin"
+],
+"skewer": [
+"S_grill0"
 ],
 "latrine": [
 "CS11_v4h",
@@ -3383,20 +3867,42 @@
 "CN_CN8",
 "CN_CN9"
 ],
+"bug_service": [
+"SV6a_mouth",
+"SV6b_swarm",
+"SV6c_belly",
+"SV6d_anal",
+"BN1_nest",
+"BN2_serve",
+"BN3_return"
+],
+"farm_pest": [
+"FP1_night",
+"FP2_morning",
+"FP3_pit",
+"FP4_bury"
+],
 "strangle": [
 "ST_d0a_wait_glass"
 ],
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -3452,6 +3958,14 @@
 "RT1d_lieL",
 "RT2_pee"
 ],
+"auction": [
+"SL2_cookA",
+"SL2_ovenS1",
+"SL2_ovenS2",
+"SL2_ovenS3",
+"SL2_ovenS4",
+"SL2_ovenS5"
+],
 "fertilizer": [
 "NPR15_plant"
 ],
@@ -3463,8 +3977,62 @@
 "L0s_sealed_r4",
 "L2_jarfin"
 ],
+"skewer": [
+"S_grill0"
+],
 "misc": [
 "DS2p_plant"
+],
+"breeding": [
+"SEQ_HH_01_drag",
+"SEQ_HH_p_chain",
+"SEQ_HH_02x",
+"SEQ_HH_v_lick",
+"SEQ_HH_03xy",
+"SEQ_HH_v_knot",
+"SEQ_HH_v_cumback",
+"SEQ_HH_p_bench",
+"SEQ_HH_b05_prone",
+"SEQ_HH_b06_anal",
+"SEQ_HH_b11_fella",
+"SEQ_HH_06x",
+"SEQ_HH_07_todeliv",
+"SEQ_HH_08_birth1",
+"SEQ_HH_09_birth2",
+"SEQ_HH_b3_blood",
+"SEQ_HH_b4_crown",
+"SEQ_HH_b5_out",
+"SEQ_HH_b6_deflate",
+"SEQ_HH_b7_faint",
+"SEQ_HH_b8_cage",
+"SEQ_HH_r1_floorC",
+"SEQ_HH_r2_bench",
+"SEQ_HH_r3_pillory",
+"SEQ_HH_12cord",
+"SEQ_ZS_01_drag",
+"SEQ_ZS_b01_strap",
+"SEQ_ZS_p_chain",
+"SEQ_ZS_b02_lick",
+"SEQ_ZS_b04_in",
+"SEQ_ZS_b05_prone",
+"SEQ_ZS_b06_anal",
+"SEQ_ZS_b08_spit",
+"SEQ_ZS_b07_legsup",
+"SEQ_ZS_b10_after",
+"SEQ_ZS_p_floor",
+"SEQ_ZS_06_preg",
+"SEQ_ZS_07_todeliv",
+"SEQ_ZS_08_birth1",
+"SEQ_ZS_b2_waterE",
+"SEQ_ZS_b3_bloodB",
+"SEQ_ZS_b4_crown",
+"SEQ_ZS_b6_deflate",
+"SEQ_ZS_b7_faint",
+"SEQ_ZS_b8_cageC",
+"SEQ_ZS_r1_floorC",
+"SEQ_ZS_r2_bench",
+"SEQ_ZS_r3_pillory",
+"SEQ_ZS_12cord"
 ],
 "strangle": [
 "ST_d0a_wait_glass",
@@ -3491,48 +4059,21 @@
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
+],
+"goblin_cook": [
+"GK02_oil_breast"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
-]
-}
-},
-"idol": {
-"portrait": "cg/idol/_portrait.webp",
-"hog": null,
-"genres": {
-"smelting": [
-"FX0p_potion",
-"FX0h2_beads",
-"FX0b_sealed",
-"FX2_before",
-"FX2_in"
-],
-"latrine": [
-"CS10_dip"
-],
-"misc": [
-"DS2p_plant"
-],
-"organ": [
-"SK_org1_teary"
-],
-"butcher": [
-"BC1_drag",
-"KP1_check_d",
-"KP4_enema"
-],
-"prep": [
-"KP1_1",
-"KP1_2",
-"BC1_drag_1",
-"BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release",
+"KP3_vomit"
 ]
 }
 },
@@ -3550,20 +4091,42 @@
 "FX2_before",
 "FX2_in"
 ],
+"auction": [
+"SL2_cookA",
+"SL2_ovenS1",
+"SL2_ovenS2",
+"SL2_ovenS3",
+"SL2_ovenS4"
+],
+"skewer": [
+"S_grill0"
+],
 "misc": [
 "DS2p_plant"
 ],
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release"
+],
+"goblin_cook": [
+"GK01_oil_armpit",
+"GK01b_dry_down",
+"GK01c_spread",
+"GK01d_anus_finger",
+"GK01e_anal_fist",
+"GK02_oil_breast",
+"GK02a_oil_butt",
+"GK02b_oil_anus"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release"
 ]
 }
 },
@@ -3581,20 +4144,42 @@
 "FX2_before",
 "FX2_in"
 ],
+"auction": [
+"SL2_cookA",
+"SL2_ovenS1",
+"SL2_ovenS2",
+"SL2_ovenS3",
+"SL2_ovenS4"
+],
+"skewer": [
+"S_grill0"
+],
 "misc": [
 "DS2p_plant"
 ],
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release"
+],
+"goblin_cook": [
+"GK01_oil_armpit",
+"GK01b_dry_down",
+"GK01c_spread",
+"GK01d_anus_finger",
+"GK01e_anal_fist",
+"GK02_oil_breast",
+"GK02a_oil_butt",
+"GK02b_oil_anus"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release"
 ]
 }
 },
@@ -3609,20 +4194,42 @@
 "FX2_before",
 "FX2_in"
 ],
+"auction": [
+"SL2_cookA",
+"SL2_ovenS1",
+"SL2_ovenS2",
+"SL2_ovenS3",
+"SL2_ovenS4"
+],
+"skewer": [
+"S_grill0"
+],
 "misc": [
 "DS2p_plant"
 ],
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release"
+],
+"goblin_cook": [
+"GK01_oil_armpit",
+"GK01b_dry_down",
+"GK01c_spread",
+"GK01d_anus_finger",
+"GK01e_anal_fist",
+"GK02_oil_breast",
+"GK02a_oil_butt",
+"GK02b_oil_anus"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release"
 ]
 }
 },
@@ -3637,20 +4244,42 @@
 "FX2_before",
 "FX2_in"
 ],
+"auction": [
+"SL2_cookA",
+"SL2_ovenS1",
+"SL2_ovenS2",
+"SL2_ovenS3",
+"SL2_ovenS4"
+],
+"skewer": [
+"S_grill0"
+],
 "misc": [
 "DS2p_plant"
 ],
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
-"KP4_enema"
+"KP4_enema",
+"KP5_release"
+],
+"goblin_cook": [
+"GK01_oil_armpit",
+"GK01b_dry_down",
+"GK01c_spread",
+"GK01d_anus_finger",
+"GK01e_anal_fist",
+"GK02_oil_breast",
+"GK02a_oil_butt",
+"GK02b_oil_anus"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
 "BC1_drag_2",
-"KP4_enema"
+"KP4_enema",
+"KP5_release"
 ]
 }
 },
@@ -3805,6 +4434,14 @@
 "SH8_carry_1",
 "SH8_carry_2",
 "SH8_carry_3"
+],
+"tx": [
+"TX_1",
+"TX_2",
+"TX_3",
+"TX_4",
+"TX_5",
+"TX_6"
 ]
 }
 },
@@ -3824,15 +4461,139 @@
 "portrait": "cg/indie/_portrait.webp",
 "hog": null,
 "genres": {
+"enema": [
+"EN0_enema",
+"EN1_bucket",
+"EN2_weigh"
+],
+"execution": [
+"DP_hangH"
+],
+"feeding": [
+"ML1",
+"ML1_face",
+"ML2",
+"ML3"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
+],
+"gift": [
+"GF1_gift"
+],
+"intake": [
+"KD0f_kneel",
+"KD10",
+"KD11",
+"KD12",
+"KD5",
+"KD8"
+],
+"smelting": [
+"FX0p_potion",
+"FX0h2_beads",
+"FX0b_sealed",
+"FX2_before",
+"FX2_in"
+],
+"water_feed": [
+"WT1_water",
+"WT2_weigh",
+"WT2b_vomit"
+],
+"assoc_toilet": [
+"RT1d_lieL",
+"RT2_pee",
+"RT2b_scat"
+],
+"auction": [
+"SL1_wash",
+"SL2_cookA",
+"SL2_dispMast",
+"SL2_market",
+"SL2_ovenS1",
+"SL2_ovenS2",
+"SL2_ovenS3",
+"SL2_ovenS4",
+"SL2_ovenS5",
+"SL2_ovenS5R",
+"SL2_prep",
+"SL2_prepCooked",
+"SL2_tableR",
+"SL2_walk",
+"SL2_walkLine"
+],
+"onahole": [
+"SK_trunkX0_cut",
+"SK_trunkX1_stuff",
+"SK_trunkX2_zip"
+],
+"textbook": [
+"TM1_lecture",
+"TM2_vag",
+"TM3_anal",
+"TM4_oral",
+"TM5_magic",
+"TM6_birth",
+"TM7_after"
+],
+"bugs": [
+"OV1c_bug",
+"OV3_done",
+"OV4a_ahe",
+"OV4b_ahe",
+"OV4c_ahe",
+"PR1b_bugs",
+"PR1b_bugsA",
+"PR2_ready"
+],
+"cook_misc": [
+"BO0_pot",
+"BO1_boil",
+"BO2_done",
+"I4_icebox1111",
+"P0_pill"
+],
+"egg": [
+"EG1",
+"EG2",
+"EG3a",
+"EG3b",
+"EG4"
+],
+"fertilizer": [
+"NPR15_plant",
+"NPR12_iv"
+],
+"fishing": [
+"FB1_hook",
+"FB1_pole",
+"FB2_gag",
+"FB3",
+"FB3_bite",
+"FB4_eaten"
+],
+"liquor": [
+"L0a_anal_r4",
+"L0b_mouth_r4",
+"L0c2a_small"
+],
+"misc": [
+"DS2p_plant"
+],
 "butcher": [
 "BC1_drag",
-"KP1_check_d"
+"KP1_check_d",
+"KP4_enema"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
-"BC1_drag_2"
+"BC1_drag_2",
+"KP4_enema"
 ]
 }
 },
@@ -3843,9 +4604,19 @@
 "smelting": [
 "FX0p_potion"
 ],
+"auction": [
+"SL2_cookA",
+"SL2_ovenS1",
+"SL2_ovenS2",
+"SL2_ovenS3",
+"SL2_ovenS4"
+],
 "fishing": [
 "FB1_hook",
 "FB1_pole"
+],
+"skewer": [
+"S_grill0"
 ],
 "misc": [
 "DS2p_plant"
@@ -3906,20 +4677,38 @@
 ],
 "butcher": [
 "BC1_drag",
-"KP1_check_d"
+"KP1_check_d",
+"KP4_enema",
+"KP5_release"
+],
+"goblin_cook": [
+"GK01_oil_armpit",
+"GK01b_dry_down",
+"GK01c_spread",
+"GK01d_anus_finger",
+"GK01e_anal_fist",
+"GK02_oil_breast",
+"GK02a_oil_butt",
+"GK02b_oil_anus"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
-"BC1_drag_2"
+"BC1_drag_2",
+"KP4_enema",
+"KP5_release"
 ]
 }
 },
 "gymnast": {
 "portrait": "cg/gymnast/_portrait.webp",
 "hog": null,
-"genres": {}
+"genres": {
+"misc": [
+"DS2p_plant"
+]
+}
 },
 "berserker": {
 "portrait": null,
@@ -3930,6 +4719,16 @@
 ],
 "water_feed": [
 "WT1_water"
+],
+"auction": [
+"SL2_cookA",
+"SL2_ovenS1",
+"SL2_ovenS2",
+"SL2_ovenS3",
+"SL2_ovenS4"
+],
+"skewer": [
+"S_grill0"
 ],
 "farm_pest": [
 "FP1_night"
@@ -3953,7 +4752,11 @@
 "SEQ_HH_b3_blood",
 "SEQ_HH_b4_crown",
 "SEQ_HH_b5_out",
-"SEQ_HH_b6_deflate"
+"SEQ_HH_b6_deflate",
+"SEQ_HH_b7_faint",
+"SEQ_HH_b8_cage",
+"SEQ_HH_r1_floorC",
+"SEQ_HH_r2_bench"
 ],
 "strangle": [
 "ST_d0a_wait_glass",
@@ -3987,13 +4790,26 @@
 ],
 "butcher": [
 "BC1_drag",
-"KP1_check_d"
+"KP1_check_d",
+"KP4_enema",
+"KP5_release"
+],
+"goblin_cook": [
+"GK01_oil_armpit",
+"GK01b_dry_down",
+"GK01c_spread",
+"GK01d_anus_finger",
+"GK01e_anal_fist",
+"GK02_oil_breast",
+"GK02a_oil_butt"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
-"BC1_drag_2"
+"BC1_drag_2",
+"KP4_enema",
+"KP5_release"
 ]
 }
 },
@@ -4004,8 +4820,18 @@
 "feeding": [
 "ML1"
 ],
+"auction": [
+"SL2_cookA",
+"SL2_ovenS1",
+"SL2_ovenS2",
+"SL2_ovenS3",
+"SL2_ovenS4"
+],
 "bugs": [
 "OV1c_bug"
+],
+"skewer": [
+"S_grill0"
 ],
 "misc": [
 "DS2p_plant"
@@ -4070,13 +4896,26 @@
 ],
 "butcher": [
 "BC1_drag",
-"KP1_check_d"
+"KP1_check_d",
+"KP4_enema",
+"KP5_release"
+],
+"goblin_cook": [
+"GK01_oil_armpit",
+"GK01b_dry_down",
+"GK01c_spread",
+"GK01d_anus_finger",
+"GK01e_anal_fist",
+"GK02_oil_breast",
+"GK02a_oil_butt"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
-"BC1_drag_2"
+"BC1_drag_2",
+"KP4_enema",
+"KP5_release"
 ]
 }
 },
@@ -4087,8 +4926,18 @@
 "fullmoon": [
 "WM0_setup"
 ],
+"auction": [
+"SL2_cookA",
+"SL2_ovenS1",
+"SL2_ovenS2",
+"SL2_ovenS3",
+"SL2_ovenS4"
+],
 "cook_misc": [
 "BO0_pot"
+],
+"skewer": [
+"S_grill0"
 ],
 "misc": [
 "DS2p_plant"
@@ -4145,14 +4994,131 @@
 ],
 "butcher": [
 "BC1_drag",
-"KP1_check_d"
+"KP1_check_d",
+"KP4_enema",
+"KP5_release"
+],
+"goblin_cook": [
+"GK01_oil_armpit",
+"GK01b_dry_down",
+"GK01c_spread",
+"GK01d_anus_finger",
+"GK01e_anal_fist",
+"GK02_oil_breast",
+"GK02a_oil_butt"
 ],
 "prep": [
 "KP1_1",
 "KP1_2",
 "BC1_drag_1",
-"BC1_drag_2"
+"BC1_drag_2",
+"KP4_enema",
+"KP5_release"
 ]
 }
+},
+"looter": {
+"portrait": "cg/looter/_portrait.webp",
+"hog": null,
+"genres": {
+"misc": [
+"DS2p_plant"
+]
+}
+},
+"medic": {
+"portrait": "cg/medic/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"mapper": {
+"portrait": "cg/mapper/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"trapper": {
+"portrait": "cg/trapper/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"cook": {
+"portrait": "cg/cook/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"sweeper": {
+"portrait": "cg/sweeper/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"tamer": {
+"portrait": "cg/tamer/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"runner": {
+"portrait": "cg/runner/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"healer_f": {
+"portrait": "cg/healer_f/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"archer_f": {
+"portrait": "cg/archer_f/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"tank_f": {
+"portrait": "cg/tank_f/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"washer": {
+"portrait": "cg/washer/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"digger": {
+"portrait": "cg/digger/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"sorter": {
+"portrait": "cg/sorter/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"lamp": {
+"portrait": "cg/lamp/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"runaway_h": {
+"portrait": "cg/runaway_h/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"gambler": {
+"portrait": "cg/gambler/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"trainee_f": {
+"portrait": "cg/trainee_f/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"toy_s": {
+"portrait": "cg/toy_s/_portrait.webp",
+"hog": null,
+"genres": {}
+},
+"toy_s2": {
+"portrait": "cg/toy_s2/_portrait.webp",
+"hog": null,
+"genres": {}
 }
 }

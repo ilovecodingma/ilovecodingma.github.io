@@ -41,17 +41,18 @@ const CFG = {
     water: { ko: '물 먹여 무게 늘리기', mul: 1.3, coop: -8, codes: ['WT1_water', 'WT2_weigh', 'WT2b_vomit'], text: '도축장은 무게로 값을 매긴다. 입에 호스를 물려 배가 불룩해질 때까지 물을 먹이고 저울에 올린다.' },
     enema: { ko: '관장시키기', mul: 1.05, coop: 6, codes: ['EN0_enema', 'EN1_bucket', 'EN2_weigh'], text: '오크 도축장이 좋아하는 깨끗한 고기. 장을 비워 내고 저울에 올린다.' },
   },
-  demand: { meat: 6, auction: 2, vvip: 1, trunk: 2 }, // 한 달에 시장이 받아주는 수 (파는 출구)
+  demand: { meat: 6, auction: 2, vvip: 1, pet: 1, stuff: 1, trunk: 2 }, // 한 달에 시장이 받아주는 수 (파는 출구)
   dur: { rent: 25, train: 10 }, // 내구도: 대여·조교로 줄고 회복 없음. 0이면 자동으로 네펜데스 폐기
   dormOn: false, entryMulJail: 2.2, // 숙소(평상복·배신·선물 CG)가 나올 때까지 숨김
   trial: { on: false, endDay: 61 }, // 体験版：2か月目の終わりで切る
   relTier: { chu: 30, kou: 60, named: 80, trans: 90 },
   market: { drop: 0.15, floor: 0.2, recover: 0.15 },
+  freeze: { base: 10, min: 0.5, max: 2.4, step: 0.3, old: 30, oldMul: 0.4, dp: 1 }, // 12/14 냉동 재고: 오렌지를 얼려 두고 인육 시세가 오르면 판다
   rentSlots: 3, rent: { rent: { days: 2, cap: 3, pay: 0.35 }, textbook: { days: 3, cap: 2, pay: 0.4 } }, // 대여: 며칠 나갔다 돌아옴, 대여처마다 자리 수
   order: { every: 6, from: 20, days: 10 }, // 주문형 판매
  plunderEvery: 7, organEvery: 21, accidentFrom: 31,
   black: { chu: 600, kou: 1200, named: 4000 },
-  unlock: { cook: 1, feed: 1, meat: 1, dispose: 1, return: 1, rent: 31, hang: 1, extract: 31, mash: 31, grind: 31, bundle: 31, massacre: 1, auction: 61, smelt: 61, breed: 61, textbook: 61, vvip: 91, trunk: 91, organ: 1, black: 91, enchant: 121 },
+  unlock: { cook: 1, feed: 1, meat: 1, dispose: 1, return: 1, rent: 31, hang: 1, extract: 31, mash: 31, grind: 31, bundle: 31, massacre: 1, auction: 61, smelt: 61, breed: 61, textbook: 61, vvip: 91, pet: 91, stuff: 91, trunk: 91, organ: 1, black: 91, enchant: 121 },
 };
 // 施設（ダンジョンの施設は魔王のもの。施設長は看守長と同格で、依頼を出し、協力度で代金と場面が変わる）
 const FAC = {
@@ -83,6 +84,8 @@ const EXITS = [
   { id: 'breed', side: 'A', fac: 'assoc', label: '연구소 교배 교환', genres: ['breeding'], consume: 1, army: 1, sus: 'breed', note: '병력을 받음 · 마왕이 의심' },
   { id: 'organ', side: 'A', fac: 'assoc', label: '장기 의뢰에 내기', genres: ['organ'], consume: 1, organ: 1, note: '의뢰가 있을 때만 · 1,000G' },
   { id: 'return', side: 'A', fac: 'assoc', label: '협회에 반납', genres: [], consume: 1, gold: 0.5, rp: 1, rel: 6, better: 1, note: '협회 관계↑↑ · 토벌대↑↑' },
+  { id: 'pet', side: 'A', fac: 'assoc', label: 'VVIP 애완 인형으로 판매', genres: ['pet'], consume: 1, gold: 2.5, rp: 0.5, rel: 3, note: '고기값×2.5 · 저택 사냥개의 신부 · 판매 후 소식' }, // 12/14 LD
+  { id: 'stuff', side: 'A', fac: 'assoc', label: '박제로 납품 (VVIP 수집가)', genres: ['tx'], consume: 1, gold: 3.5, rp: 0.5, rel: 3, note: '고기값×3.5 · 저택에 전시' }, // 12/14 TX
   { id: 'trunk', side: 'M', fac: 'hut', label: '트렁크 포장해 브로커에게', genres: ['trunk_sale', 'onahole'], consume: 1, gold: 4, trunk: 1, note: '고기값×4 · 마왕의 입으로' },
 ];
 const QUESTS = [
@@ -158,7 +161,7 @@ function scene(u, genres, head) {
   const out = []; let fresh = 0;
   for (const gid of genres) {
     const codes = T(u).cg[gid] || [];
-    codes.forEach((c, i) => { const key = u.id + '/' + c; if (!st.seen[key]) { st.seen[key] = 1; fresh++; } out.push({ who: u.name, text: i === 0 ? `【${GJA[gid]}】${head || ''}` : '', img: img(u, c) }); });
+    codes.forEach((c, i) => { const key = u.id + '/' + c; if (!st.seen[key]) { st.seen[key] = 1; fresh++; } out.push({ who: u.name, text: i === 0 ? `【${GJA[gid] || { pet: 'VVIP 애완 인형', tx: '박제', gk: '고블린 조리' }[gid] || gid}】${head || ''}` : '', img: img(u, c) }); });
     if (codes.length) break;
   }
   if (!out.length) out.push({ who: u.name, text: `【CG 준비 중】${head || ''}`, img: img(u) });
@@ -193,6 +196,7 @@ function nextDay() {
   if (st.over) return [];
   const g0 = st.gold, earned = g0 - ((st.ds || {}).gold ?? g0), dpUp = st.dp - ((st.ds || {}).dp ?? st.dp);
   st.day++; const ev = [];
+  { const F = CFG.freeze; st.fzp = Math.max(F.min, Math.min(F.max, (st.fzp || 1) + (rng() - 0.5) * 2 * F.step)); }
   if (CFG.trial.on && st.day > CFG.trial.endDay) return ending('trial');
   const jailUp = st.jail.reduce((a, u) => a + (u.g === 'orange' ? CFG.jail.upkeepOrange : CFG.jail.upkeep), 0);
   st.gold -= jailUp + st.dorm.length * CFG.jail.dormUpkeep;
@@ -298,6 +302,7 @@ function canExit(u, ex) {
   if (u.g === 'orange') {
     if (ex.id === 'organ') return '협회「의사 인건비가 더 든다」';
     if (ex.id === 'trunk') return '브로커「그럴 값어치가 없어」';
+    if (ex.id === 'pet' || ex.id === 'stuff') return 'VVIP「서민은 안 산다」';
     if (['rent', 'smelt', 'extract', 'textbook', 'breed'].includes(ex.id)) return '마력 순환이 너무 약해서 못 쓴다';
   }
   if (ex.id === 'organ' && !st.organ) return '지금은 장기 의뢰가 없다';
@@ -337,6 +342,13 @@ function act(u, exId, opt) {
     if (ex.essence) { const n = 1 + u.hin; st.essence += n; msg += ` 엑기스+${n}`; }
     const od = !defer && (st.orders || []).find(o => orderFits(o, u, ex.id, opt)); if (od) { const b = Math.round(G.meat * (ex.gold || 1) * (od.mul - 1) * (ex.meat ? st.market[u.g] : 1)); st.gold += b; st.orders = st.orders.filter(o => o !== od); msg += `  주문 웃돈 +${b}G (${od.who})`; log(`🛒 ${od.who}의 주문을 맞췄다  +${b}G`, 'em'); }
     if (!u.generic && NEWS[ex.id]) { st.news = st.news || []; st.news.push({ day: st.day + 3 + Math.floor(rng() * 4), text: pick(NEWS[ex.id]).replace(/\{名\}/g, u.name).replace(/\{客\}/g, od ? od.who : pick(['어느 지방 의원', '협회 이사', '재벌 회장', '이름 모를 손님'])), img: img(u) }); }
+    if (ex.id === 'pet') { // 판매 후 저택 소식 3번: 마운트 인형 → 먹힘 → 화장
+      const pa = T(u).cg.pet_after || [], im = c => pa.includes(c) ? img(u, c) : img(u); st.news = st.news || []; const d0 = st.day;
+      st.news.push({ day: d0 + 3, lines: [{ text: `${u.name}은(는) VVIP 저택 사육동에서 사냥개의 마운트 인형이 되었다. 신부옷을 입힌 채 매일 올라탄다.`, img: im('LD39_1_mount') }, { text: '생리혈 냄새가 났다. 개들의 눈빛이 바뀌었다.', img: im('LD39_2b_blood') }] });
+      st.news.push({ day: d0 + 8, lines: [{ text: `주인이 질렸다. 사냥개들이 ${u.name}에게 한꺼번에 달려들었다. 다른 인형들은 묶인 채 떨며 지켜본다.`, img: im('LD39_3c_maul') }, { text: '', img: im('LD39_4_eaten') }, { text: '', img: im('LD39_6_dying') }] });
+      st.news.push({ day: d0 + 10, lines: [{ text: `남은 것은 검은 시체 봉투 하나. 저택 직원이 화장로로 밀어 넣었다. ${u.name}의 이름은 사육 장부에서 지워졌다.`, img: im('LD39_7_bag') }, { text: '', img: im('LD39_8_burn') }] });
+    }
+    if (ex.id === 'stuff') { const tx = T(u).cg.tx || []; st.news = st.news || []; st.news.push({ day: st.day + 4, text: `${u.name}의 박제가 ${od ? od.who : pick(['협회 이사', '재벌 회장', '어느 지방 의원'])}의 저택 응접실에 놓였다. 손님들이 목에 걸린 헌터증 카드를 들여다본다.`, img: tx.length ? img(u, pick(tx)) : img(u) }); }
     if (st.ds) st.ds.act++;
     if (CFG.demand[ex.id]) { demandLeft(ex.id); st.dem[ex.id] = (st.dem[ex.id] || 0) + 1; }
     st.jail = st.jail.filter(x => x !== u); st.dorm = st.dorm.filter(x => x !== u);
@@ -408,6 +420,12 @@ function cookNow(i) {
   st.kprep.splice(i, 1); st.q.cooked = (st.q.cooked || 0) + 1;
   const msg = `${pay}G 마왕군+${dp}${k.step < CFG.prep.length ? ` (전처리 ${k.step}/${CFG.prep.length} · 고기값×${mul.toFixed(1)})` : ''}`;
   log(`${u.name} → ${GJA[k.dish] || k.dish}  ${msg}`); const ev = []; checkQuests(ev);
+  const gk = T(u).cg.gk || [];
+  if (gk.length) { // 12/14 고블린 조리 정본(사쿠라): 향유→데치기→속→봉합→오븐→굽기
+    const cap = ['향유', , , , , , '데치기', , , '속 채우기', , , '매달아 봉합', , , '오븐', '굽기'], say = { 0: `요리장이 ${u.name}을(를) 닭처럼 묶어 도마에 눕히고 향유를 바른다. ${msg}`, 6: '끓는 솥에 거꾸로 담근다. 피부가 붉은 분홍으로 익어 간다.', 9: '항문에 허브와 속을 꾹꾹 채운다.', 12: '매달아 놓고 굵은 실로 꿰맨다. 기구째 오븐으로.', 15: '오븐에 불이 들어온다.', 16: '산 채로 구워진다. 비명이 유리문 안에서 울린다.', 19: '노릇하게 다 구워졌다.' };
+    const lines = gk.map((c, j) => { st.seen[u.id + '/' + c] = 1; return { who: j ? '' : FAC.kitchen.boss, text: (cap[j] ? `【${cap[j]}】` : '') + (say[j] || ''), img: img(u, c) }; });
+    return { lines: [...lines, ...ev] };
+  }
   return { lines: [...scene(u, [k.dish], msg), ...ev] };
 }
 function slaughterNow(i) {
@@ -470,7 +488,7 @@ const NEWS = {
   organ: ['{客}의 아들이 퇴원했다. {名}의 이름은 어디에도 남지 않았다.'],
   meat: ['오늘 저녁 어느 식탁에 고기가 올랐다. 그게 {名}이었다는 걸 아는 사람은 간수장뿐이다.'],
 };
-function newsTick(ev) { st.news = (st.news || []).filter(n => { if (st.day >= n.day) { ev.push({ who: '', text: `【그 뒤의 소식】${n.text}`, img: n.img }); log('✉ ' + n.text); return false; } return true; }); }
+function newsTick(ev) { st.news = (st.news || []).filter(n => { if (st.day >= n.day) { if (n.lines) { n.lines.forEach((l, j) => ev.push({ who: '', text: j ? l.text : `【그 뒤의 소식】${l.text}`, img: l.img })); log('✉ ' + n.lines[0].text); } else { ev.push({ who: '', text: `【그 뒤의 소식】${n.text}`, img: n.img }); log('✉ ' + n.text); } return false; } return true; }); }
 function wearOut(u) { // 내구도를 다 쓴 아이: 네펜데스에 버려진다
   const ex = EXITS.find(e => e.id === 'dispose'), v = Math.round(powerOf(u) * ex.dp * CFG.dpMul);
   st.dp += v; addCoop('greenhouse', CFG.coop.per); addSus(-CFG.sus.eat);
@@ -495,6 +513,14 @@ function enchant(u) {
   log(`${mat.name}을(를) 재료로 ${u.name}을(를) 인챈트. 초월로.`, 'em'); return {};
 }
 function heroDrink() { if (st.essence < 1) return { err: '엑기스가 없다' }; st.essence--; gainExp(40); return {}; }
+function frozenValue() { const F = CFG.freeze; return (st.frozen || []).reduce((a, d) => a + F.base * (st.fzp || 1) * (st.day - d > F.old ? F.oldMul : 1), 0); }
+function sellFrozen() {
+  const fz = st.frozen || []; if (!fz.length) return { err: '냉동 재고가 없다' };
+  const F = CFG.freeze, n = fz.length, old = fz.filter(d => st.day - d > F.old).length, v = Math.round(frozenValue()); st.gold += v; st.dp += n * F.dp; st.frozen = [];
+  log(`냉동 재고 ${n}구 인육으로 판매  +${v}G (시세×${(st.fzp || 1).toFixed(2)})`, 'em'); const ev = []; checkQuests(ev);
+  return { lines: [{ who: '', text: `【냉동 재고 판매】M자로 굳은 ${n}구를 꺼내 인육 상인에게 넘긴다. 시세 ×${(st.fzp || 1).toFixed(2)}, ${v}G · 마왕군 +${n * F.dp}.${old ? `\n오래 묵은 ${old}구는 서리를 뒤집어써 헐값이다.` : ''}`, img: 'cg/_bg/FZ_mdead.webp' },
+    ...(old ? [{ who: '', text: '', img: 'cg/_bg/FZ_old.webp' }] : []), ...ev] };
+}
 function bulkOrange(kind) {
   const os = st.jail.filter(u => u.g === 'orange'); if (!os.length) return { err: '오렌지가 없다' };
   if (kind === 'massacre') { // 소모품 마지막(12/11): 오크가 방패에 묶어 살아있는 방패로 들고 다닌다. 효과는 돈+마왕군
@@ -507,6 +533,13 @@ function bulkOrange(kind) {
     return { lines: [...lines, ...ev] };
   }
 
+  if (kind === 'freeze') { // 12/14 냉동실: 얼려서 재고로. 유지비 없음, 돈은 팔 때
+    st.frozen = (st.frozen || []).concat(os.map(() => st.day)); st.jail = st.jail.filter(u => u.g !== 'orange'); st.q.bulk++; if (st.ds) st.ds.act += os.length;
+    log(`오렌지 ${os.length}명 냉동실로  재고 ${st.frozen.length}`, 'em'); const ev = []; checkQuests(ev);
+    return { lines: [{ who: '', text: `【냉동실】${os.length}명을 얼음방에 몰아넣고 문을 잠근다. 서로 몸을 비비며 버틴다.`, img: 'cg/_bg/FZ_rub.webp' },
+      { who: '', text: '얼마 안 가 하나둘 정신을 잃는다. 사이에 누운 아이는 벌써 굳었다.', img: 'cg/_bg/FZ_fade.webp' },
+      { who: '', text: `냉동 재고로 쌓아 둔다. 인육 시세가 오르면 판다. (재고 ${st.frozen.length})`, img: 'cg/_bg/FZ_stock.webp' }, ...ev] };
+  }
   if (kind === 'bundle') { // 협회 경유 창녀 묶음 판매: 5명 단위로만, 값은 도축과 비슷
     if (!open('bundle')) return { err: `${CFG.unlock.bundle}일째에 해금` };
     const n = Math.floor(os.length / 5) * 5; if (!n) return { err: `5명 단위로만 넘긴다 (지금 ${os.length}명)` };
@@ -545,7 +578,7 @@ const Core = {
   CFG, EXITS, QUESTS, FAC, GORD,
   init(gd, story) { GD = gd; S = story; HMAP = Object.fromEntries(GD.heroines.map(h => [h.id, h])); GJA = Object.fromEntries(GD.genres.map(g => [g.id, g.ko || g.ja])); },
   get st() { return st; }, set st(v) { st = v; },
-  orderCond, slaughterNow, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
+  orderCond, slaughterNow, sellFrozen, frozenValue, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
   powerOf, dunPower, raidPower, demonPower, rankOf, nextRaidIn, jailCap, mine, month, open, img, unseenIn, activeQuests, qprog, gradeOf, overflow,
   hmap: () => HMAP, gja: () => GJA,
 };
