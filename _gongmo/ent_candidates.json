@@ -1,44 +1,7 @@
 {
- "at": "2026-12-14 19:30",
+ "at": "2026-12-14 20:30",
  "nitems": 517,
  "cands": [
-  {
-   "kw": "결혼",
-   "nsrc": 8,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 15,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
-    },
-    {
-     "src": "한겨레",
-     "title": "하정우·차정원 결혼 “과분한 사랑, 평생 보답하겠다”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291828.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
-    },
-    {
-     "src": "한국경제",
-     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
-     "link": "https://www.hankyung.com/article/202611307975H"
-    }
-   ]
-  },
   {
    "kw": "하정우",
    "nsrc": 7,
@@ -51,7 +14,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 19,
+   "n": 18,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -112,6 +75,42 @@
    ]
   },
   {
+   "kw": "결혼",
+   "nsrc": 7,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "한겨레",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 13,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
+    },
+    {
+     "src": "한겨레",
+     "title": "하정우·차정원 결혼 “과분한 사랑, 평생 보답하겠다”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291828.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
+     "link": "https://www.hankyung.com/article/2026120510567"
+    },
+    {
+     "src": "한국경제",
+     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
+     "link": "https://www.hankyung.com/article/202611307975H"
+    }
+   ]
+  },
+  {
    "kw": "사과",
    "nsrc": 7,
    "srcs": [
@@ -123,7 +122,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 9,
    "headlines": [
     {
      "src": "동아일보",
@@ -158,7 +157,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -251,6 +250,40 @@
    ]
   },
   {
+   "kw": "투어",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 킥플립, 내달 서울서 첫 투어 '킥 오프 더 월' 시작",
+     "link": "https://www.yna.co.kr/view/AKR20261214155700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
+     "link": "https://www.yna.co.kr/view/AKR20261212041000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
+    }
+   ]
+  },
+  {
    "kw": "이혼",
    "nsrc": 5,
    "srcs": [
@@ -281,6 +314,40 @@
      "src": "헤럴드경제",
      "title": "김선근, KBS 퇴사 후 빚만 7억…이혼 위기까지 간 사연",
      "link": "https://biz.heraldcorp.com/article/10967681"
+    }
+   ]
+  },
+  {
+   "kw": "고백",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "강예원, 크리스마스 앞두고 외로움 고백…“남친도 없고”",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135195629/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
+     "link": "https://www.hankyung.com/article/202612036358H"
+    },
+    {
+     "src": "세계일보",
+     "title": "'64세' 김장훈, 42년 만의 소개팅 앞두고 솔직 고백…“집·차 없지만 곧 국민연금”",
+     "link": "https://www.segye.com/newsView/20261214502955"
+    },
+    {
+     "src": "세계일보",
+     "title": "데이브레이크 이원석, 5년 전 이혼 고백…“집 근처만 가도 숨 안 쉬어져”",
+     "link": "https://www.segye.com/newsView/20261214502223"
     }
    ]
   },
@@ -387,40 +454,6 @@
    ]
   },
   {
-   "kw": "고백",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "강예원, 크리스마스 앞두고 외로움 고백…“남친도 없고”",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135195629/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
-     "link": "https://www.hankyung.com/article/202612036358H"
-    },
-    {
-     "src": "세계일보",
-     "title": "'64세' 김장훈, 42년 만의 소개팅 앞두고 솔직 고백…“집·차 없지만 곧 국민연금”",
-     "link": "https://www.segye.com/newsView/20261214502955"
-    },
-    {
-     "src": "세계일보",
-     "title": "데이브레이크 이원석, 5년 전 이혼 고백…“집 근처만 가도 숨 안 쉬어져”",
-     "link": "https://www.segye.com/newsView/20261214502223"
-    }
-   ]
-  },
-  {
    "kw": "국립경기",
    "nsrc": 5,
    "srcs": [
@@ -451,40 +484,6 @@
      "src": "SBS",
      "title": "방탄소년단, 월드투어 '아리랑' 피날레 일정 공개…日 국립경기장 사상 최초 7회 공연",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892161&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "김수민",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[전문] 김수민, 고아성 저격 논란 사과…“불편함 죄송”",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135196127/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "김수민, 고아성 결혼관 반박 논란에 결국 사과…“직접 죄송하다고 전할 것”",
-     "link": "https://www.segye.com/newsView/20261214501949"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "김수민 “이른 결혼·출산으로 외로웠다”…결혼관 글 논란 직접 해명 “배우분께 직접 사과”",
-     "link": "https://biz.heraldcorp.com/article/10968004"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김수민 전 아나, 고아성 저격 논란 사과…\"겨냥 의도 아냐\"",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907041"
     }
    ]
   },
@@ -655,72 +654,6 @@
    ]
   },
   {
-   "kw": "투어",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 킥플립, 내달 서울서 첫 투어 '킥 오프 더 월' 시작",
-     "link": "https://www.yna.co.kr/view/AKR20261214155700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
-     "link": "https://www.yna.co.kr/view/AKR20261212041000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 연간 투어 매출 빌보드 사상 최대…누적 1조원 돌파(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261209060451005"
-    }
-   ]
-  },
-  {
-   "kw": "발매",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "GTA 6, '저스티스' 작곡 사운드트랙 앨범 발매…위켄드도 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261214067300017"
-    },
-    {
-     "src": "동아일보",
-     "title": "日 애니 타고 세계로…요네즈 켄시, 새 싱글 ‘하루가토모리’ 전 세계 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135196327/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "주우재 놀라운 근황, 13년만에 가수 데뷔…18일 첫 EP 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135196321/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "김지웅, 생일 기념 첫 EP 발매…뜻 깊은 음악 선물",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135196244/1"
-    }
-   ]
-  },
-  {
    "kw": "빌보드",
    "nsrc": 4,
    "srcs": [
@@ -754,7 +687,7 @@
    ]
   },
   {
-   "kw": "데뷔",
+   "kw": "발매",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -762,12 +695,17 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
+     "title": "GTA 6, '저스티스' 작곡 사운드트랙 앨범 발매…위켄드도 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261214067300017"
+    },
+    {
+     "src": "동아일보",
+     "title": "日 애니 타고 세계로…요네즈 켄시, 새 싱글 ‘하루가토모리’ 전 세계 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135196327/1"
     },
     {
      "src": "동아일보",
@@ -776,13 +714,8 @@
     },
     {
      "src": "동아일보",
-     "title": "‘데뷔 15주년’ 보이프렌드, 완전체 겨울 시즌송 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135195037/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "인피니트 김성규, 내년 아시아투어…솔로 데뷔 15주년",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907201"
+     "title": "김지웅, 생일 기념 첫 EP 발매…뜻 깊은 음악 선물",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135196244/1"
     }
    ]
   },
@@ -853,7 +786,7 @@
    ]
   },
   {
-   "kw": "어깨",
+   "kw": "아이돌",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -861,27 +794,27 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "이재욱, 군복무 중 어깨 다쳐 수술…\"재활치료 받으며 복무\"",
-     "link": "https://www.yna.co.kr/view/AKR20261214068000005"
+     "title": "성숙기 접어든 日 K팝 한류…J-아이돌 도전엔 현지화로 돌파구",
+     "link": "https://www.yna.co.kr/view/AKR20261212026800005"
     },
     {
      "src": "동아일보",
-     "title": "[공식] 이재욱, 군 복무 중 어깨 부상…“현재 재활치료 중”",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135194795/1"
+     "title": "‘아이돌 출신 배우 커플’ 김종현·이현주, 열애 인정…“교제 외 의혹 사실과 달라”",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135199676/1"
     },
     {
-     "src": "뉴시스",
-     "title": "이재욱, 군 복무 중 어깨 부상…\"수술받고 재활치료\"",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907978"
+     "src": "동아일보",
+     "title": "새 연습생 깜짝 합류…데뷔조 구성에 혼란 (죽어도 아이돌2)",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135197022/1"
     },
     {
-     "src": "뉴시스",
-     "title": "이다희, 직각 어깨 시선 강탈…비하인드 컷서 뽐낸 여신 자태",
-     "link": "https://www.newsis.com/view/NISX20261208_0003900755"
+     "src": "동아일보",
+     "title": "‘아이돌픽’ 강다니엘, 겨울 코트 스타일링이 가장 잘 어울리는 아이돌",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135194699/1"
     }
    ]
   },
@@ -952,171 +885,6 @@
    ]
   },
   {
-   "kw": "아이돌",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "성숙기 접어든 日 K팝 한류…J-아이돌 도전엔 현지화로 돌파구",
-     "link": "https://www.yna.co.kr/view/AKR20261212026800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "새 연습생 깜짝 합류…데뷔조 구성에 혼란 (죽어도 아이돌2)",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135197022/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘아이돌픽’ 강다니엘, 겨울 코트 스타일링이 가장 잘 어울리는 아이돌",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135194699/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "조현아, 17㎏ 빼더니 긴 생머리까지…아이돌 분위기",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907278"
-    }
-   ]
-  },
-  {
-   "kw": "박진영",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "아우디 브랜드 홍보대사에 '100일의 거짓말' 배우 박진영",
-     "link": "https://www.yna.co.kr/view/AKR20261210049800003"
-    },
-    {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
-    },
-    {
-     "src": "SBS",
-     "title": "박진영, 5천100만 원 기부…독립 유공자 후손들 위해",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887869&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "주년",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "노브레인, 30주년 앨범 '파트.0'…창단 멤버 차승우 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261209079500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 신동엽·성시경·나연, 40주년 KBS 연예대상 MC 확정",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135195807/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘데뷔 15주년’ 보이프렌드, 완전체 겨울 시즌송 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135195037/1"
-    }
-   ]
-  },
-  {
-   "kw": "염정아",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "고현정·김성령·오현경·염정아, 하정우 결혼식서 뭉쳤다…“역대급 재회” [SD톡톡]",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135195948/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "염정아·고현정·김성령·오현경 한자리에…미스코리아 출신 4인방 여전한 미모",
-     "link": "https://www.segye.com/newsView/20261214516866"
-    },
-    {
-     "src": "뉴시스",
-     "title": "50대 맞아? 고현정·김성령·염정아·오현경 미코 회동",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907966"
-    },
-    {
-     "src": "뉴시스",
-     "title": "염정아, 고3 학부모였다 \"수능 AI 논란에 마음 안 좋았다\"",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907284"
-    }
-   ]
-  },
-  {
-   "kw": "이재욱",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이재욱, 군복무 중 어깨 다쳐 수술…\"재활치료 받으며 복무\"",
-     "link": "https://www.yna.co.kr/view/AKR20261214068000005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 이재욱, 군 복무 중 어깨 부상…“현재 재활치료 중”",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135194795/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이재욱, 군 복무 중 어깨 부상…\"수술받고 재활치료\"",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907978"
-    },
-    {
-     "src": "조선일보",
-     "title": "이재욱, 입대하자마자 다쳤다..뒤늦게 알려진 어깨 부상 \"재활치료 받으며 복무 중\" [공식입장]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/GVQTAYJQHAYGKMBWGY2GGYZYGM/"
-    }
-   ]
-  },
-  {
    "kw": "있는",
    "nsrc": 4,
    "srcs": [
@@ -1183,13 +951,13 @@
    ]
   },
   {
-   "kw": "부상",
+   "kw": "출신",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "연합뉴스",
-    "조선일보"
+    "세계일보",
+    "연합뉴스"
    ],
    "n": 5,
    "headlines": [
@@ -1200,18 +968,18 @@
     },
     {
      "src": "동아일보",
-     "title": "[공식] 이재욱, 군 복무 중 어깨 부상…“현재 재활치료 중”",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135194795/1"
+     "title": "‘아이돌 출신 배우 커플’ 김종현·이현주, 열애 인정…“교제 외 의혹 사실과 달라”",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135199676/1"
     },
     {
-     "src": "뉴시스",
-     "title": "이재욱, 군 복무 중 어깨 부상…\"수술받고 재활치료\"",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907978"
+     "src": "동아일보",
+     "title": "Y2K 출신 마츠오 코지, 약 4년 만에 韓 단독 콘서트",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135197202/1"
     },
     {
-     "src": "조선일보",
-     "title": "이재욱, 입대하자마자 다쳤다..뒤늦게 알려진 어깨 부상 \"재활치료 받으며 복무 중\" [공식입장]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/GVQTAYJQHAYGKMBWGY2GGYZYGM/"
+     "src": "세계일보",
+     "title": "염정아·고현정·김성령·오현경 한자리에…미스코리아 출신 4인방 여전한 미모",
+     "link": "https://www.segye.com/newsView/20261214516866"
     }
    ]
   },
@@ -1249,73 +1017,40 @@
    ]
   },
   {
-   "kw": "위해",
+   "kw": "예고",
    "nsrc": 4,
    "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박진영, 독립유공자 후손들 위해 5천100만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261210053600005"
-    },
-    {
-     "src": "한겨레",
-     "title": "“관객 위해 광대가 되고 싶어요”…고상지의 유쾌한 크리스마스",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291728.html"
-    },
-    {
-     "src": "SBS",
-     "title": "박진영, 5천100만 원 기부…독립 유공자 후손들 위해",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887869&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "박진영, 독립유공자 후손 위해 5,100만 원 기부…'유퀴즈' 상금에 사비 보탰다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886246&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "이유",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
     "동아일보",
     "조선일보",
+    "한겨레",
     "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "19년 차 톱티어 아티스트 아이유의 이유 있는 ‘리셋’",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135196024/1"
+     "title": "김종현♥이현주 열애 인정, 동거는 부인…법적 대응 예고 [전문]",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135199690/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291868.html"
     },
     {
      "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
+     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
+     "link": "https://www.hankyung.com/article/202612113787H"
     },
     {
-     "src": "뉴시스",
-     "title": "미미, 파격 웹툰 취향 \"19금 아니면 볼 이유 없어\"",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907325"
-    },
-    {
-     "src": "조선일보",
-     "title": "하정우♥차정원, 철통보안이라더니..'무늬만 비공개' 결혼식 된 이유 [Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/ME4DQZRQG4YDMYJTHBSTCMJQGI/"
+     "src": "한국경제",
+     "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
+     "link": "https://www.hankyung.com/article/202612023859H"
     }
    ]
   },
   {
-   "kw": "고현정",
+   "kw": "결혼식서",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1332,18 +1067,282 @@
     },
     {
      "src": "세계일보",
-     "title": "염정아·고현정·김성령·오현경 한자리에…미스코리아 출신 4인방 여전한 미모",
-     "link": "https://www.segye.com/newsView/20261214516866"
+     "title": "변우석, 지예은 결혼식서 울었나…이광수 폭로에 “코 풀고 준 냅킨” 반박",
+     "link": "https://www.segye.com/newsView/20261214508162"
+    },
+    {
+     "src": "세계일보",
+     "title": "탁재훈, 8년 함께한 매니저 결혼식서 생애 첫 주례…\"이혼은 실패 아닌 성공\"",
+     "link": "https://www.segye.com/newsView/20261214502357"
     },
     {
      "src": "뉴시스",
-     "title": "50대 맞아? 고현정·김성령·염정아·오현경 미코 회동",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907966"
+     "title": "변우석이 지예은 결혼식서 왜 울어…변우석 \"운 적 없다\"",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907322"
+    }
+   ]
+  },
+  {
+   "kw": "지예은",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "변우석, 지예은 결혼식서 울었나…이광수 폭로에 “코 풀고 준 냅킨” 반박",
+     "link": "https://www.segye.com/newsView/20261214508162"
+    },
+    {
+     "src": "SBS",
+     "title": "지예은·바타 결혼식 현장…SNS서 공개돼 눈길",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890904&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "55세 고현정, 하정우 결혼식 하객룩…마네킹 몸매",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907319"
+     "title": "[엔터, 지금 뉴시스] 하정우·지예은 '웨딩 주말'…변우석은 \"안 울었다\"",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907220"
+    },
+    {
+     "src": "뉴시스",
+     "title": "변우석이 지예은 결혼식서 왜 울어…변우석 \"운 적 없다\"",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907322"
+    }
+   ]
+  },
+  {
+   "kw": "이다해",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "헤럴드경제",
+     "title": "이다해·세븐, 생후 14일 딸 공개…“태명도 본명도 해븐”",
+     "link": "https://biz.heraldcorp.com/article/10968889"
+    },
+    {
+     "src": "SBS",
+     "title": "이다해♥세븐 부부, 생후 14일 된 딸 정식 공개…부모 쏙 빼닮은 인형 비주얼",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891938&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이다해, 딸 이름 짓는데 세븐의 확고한 의지 있었다",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907851"
+    },
+    {
+     "src": "조선일보",
+     "title": "세븐♥이다해 딸, 아빠 판박이였네..자는 모습마저 복사·붙여넣기",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/GE3TCNBVMU4GCYRTGMZWIMJSMU/"
+    }
+   ]
+  },
+  {
+   "kw": "이재욱",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "이재욱, 군복무 중 어깨 다쳐 수술…\"재활치료 받으며 복무\"",
+     "link": "https://www.yna.co.kr/view/AKR20261214068000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 이재욱, 군 복무 중 어깨 부상…“현재 재활치료 중”",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135194795/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이재욱, 군 복무 중 어깨 부상…\"수술받고 재활치료\"",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907978"
+    },
+    {
+     "src": "조선일보",
+     "title": "결별 '2년' 넘었는데...이재욱 부상에, '산타걸' 카리나 열애설 또 소환",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/MFRGINBTMY3GCOJUMVQWIYRUMQ/"
+    }
+   ]
+  },
+  {
+   "kw": "추가",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[테크스냅] 쿠팡플레이, 리센느 콘서트 매진에 대전 등 추가 공연",
+     "link": "https://www.yna.co.kr/view/AKR20261214052700017"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘5분 만에 끝났다’…리센느, 첫 단독 콘서트 전석 매진에 추가 공연 확정",
+     "link": "https://biz.heraldcorp.com/article/10968350"
+    },
+    {
+     "src": "뉴시스",
+     "title": "리센느, 첫 단독 콘서트 5분 만에 전석 매진…대전·광주·부산 추가 공연",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907879"
+    },
+    {
+     "src": "조선일보",
+     "title": "리센느, 첫 단독 콘서트 5분 만에 전석 매진…대전·광주·부산 추가 공연",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/TEFOYPM7TBFDZEREIB7SSSYZXY/"
+    }
+   ]
+  },
+  {
+   "kw": "그룹",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "5인조 보이드태그, 연말 첫 싱글…'우영우' 제작사 K팝 그룹 첫선",
+     "link": "https://www.yna.co.kr/view/AKR20261214056500005"
+    },
+    {
+     "src": "동아일보",
+     "title": "A2O SOUL·제트, ‘키윙’ 그룹·개인 부문 1위",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135194961/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "롱샷, '주목해야 할 그룹' 1위 \"샷티 덕분…더 성장하겠다\"",
+     "link": "https://www.hankyung.com/article/202611309957H"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘K팝 그룹’ TXT, 유엔 연단서 영어 연설",
+     "link": "https://www.segye.com/newsView/20261213508411"
+    }
+   ]
+  },
+  {
+   "kw": "만의",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김건모, 15일 10년 만의 자작곡 '솔파미레도시라솔'",
+     "link": "https://www.yna.co.kr/view/AKR20261211059800005"
+    },
+    {
+     "src": "세계일보",
+     "title": "'64세' 김장훈, 42년 만의 소개팅 앞두고 솔직 고백…“집·차 없지만 곧 국민연금”",
+     "link": "https://www.segye.com/newsView/20261214502955"
+    },
+    {
+     "src": "SBS",
+     "title": "인스타 피드 지우고 말없이 8분 라이브…아이유가 던진 단서, 6년 만의 정규 컴백이었다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891602&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "64세 김장훈, 42년 만의 소개팅 앞두고 재산 공개…\"집·차 없지만 곧 국민연금\"",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907122"
+    }
+   ]
+  },
+  {
+   "kw": "합격",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "SF9 찬희, 내년 1월 11일 입대…\"군악대 합격\"",
+     "link": "https://www.yna.co.kr/view/AKR20261209145600005"
+    },
+    {
+     "src": "세계일보",
+     "title": "우지원, 두 딸 연이은 경사…첫째는 미스코리아 진·둘째는 한예종 합격",
+     "link": "https://www.segye.com/newsView/20261214515894"
+    },
+    {
+     "src": "뉴시스",
+     "title": "우지원, 둘째 딸 한예종 합격…12년 무용 외길 결실",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907818"
+    },
+    {
+     "src": "조선일보",
+     "title": "우지원, 자식농사 또 대박..첫째 '미코 眞' 이어 둘째 '한예종' 합격",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/GIYTKYLGGNRTSYLCGRTDMYZWMM/"
+    }
+   ]
+  },
+  {
+   "kw": "마음",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "저마다 삶으로 다시 쓴 명곡…마음 움직이는 '우리들의 발라드2'",
+     "link": "https://www.yna.co.kr/view/AKR20261207144600005"
+    },
+    {
+     "src": "한국경제",
+     "title": "HK직캠|이홍내, '팬들 마음 사로잡는 멋진 미소'",
+     "link": "https://www.hankyung.com/article/202611297562H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "염정아도 고3 학부모였다…AI 입시 논란에 “애들도 스트레스, 마음 안 좋았다” 속앓이",
+     "link": "https://biz.heraldcorp.com/article/10968307"
+    },
+    {
+     "src": "뉴시스",
+     "title": "염정아, 고3 학부모였다 \"수능 AI 논란에 마음 안 좋았다\"",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907284"
     }
    ]
   }
