@@ -445,3 +445,9 @@ button.primary,#btn-next{background:linear-gradient(#8e1b24,#4a0b10)!important;b
 #mg .sw-u{background:#160d10;border:1px solid #4a3326;color:#eadcc4;padding:4px;cursor:pointer;display:flex;flex-direction:column;align-items:center}
 #mg .sw-u img{width:100%;height:110px;object-fit:cover;object-position:top}
 #mg .sw-u:hover{border-color:#c49a56}#mg .sw-u small{color:#c97a8a}
+
+.regions{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px;margin-bottom:12px}
+.regions .reg{text-align:left;padding:8px 10px}.regions .reg.on{outline:2px solid #e0a040}.regions .reg.lock{opacity:.45}
+.sortie-list{display:flex;flex-direction:column;gap:6px;margin-bottom:10px}
+.srow{display:flex;align-items:center;gap:8px;padding:6px 8px;border:1px solid var(--line2);border-radius:4px}
+.srow img{width:44px;height:44px;object-fit:cover;border-radius:4px}.srow span{flex:1;font-size:12px}.srow select{font-size:12px}.srow label{font-size:11px}

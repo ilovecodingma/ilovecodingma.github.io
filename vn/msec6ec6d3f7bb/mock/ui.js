@@ -102,7 +102,7 @@ function render() {
   $('#h-gold').textContent = fmt(s.gold); $('#h-ess').textContent = s.essence; $('#h-rel').textContent = s.rel; $('#h-sus').textContent = Math.round(s.sus); $('#h-mine').textContent = fmt(C.mine()); $('.pill.sus').classList.toggle('hot', s.sus >= 60); $('#h-army').textContent = s.army; $('#h-lv').textContent = s.lv;
   $('#next-sub').textContent = s.over ? '끝' : `${s.day}일째`;
   const q = C.activeQuests().length + (s.organ ? 1 : 0) + s.req.length; $('#n-badge').textContent = q || ''; $('#n-badge').classList.toggle('on', !!q);
-  renderJail(); renderFac(); renderDorm(); renderNews(); renderDex(); renderCastle();
+  renderJail(); renderFac(); renderDorm(); renderNews(); renderDex(); renderCastle(); renderSortie();
   $$('.lic').forEach(c => c.onclick = () => openSheet(s.jail.concat(s.dorm).find(u => u.u == c.dataset.u)));
 }
 function renderJail() {
@@ -193,6 +193,29 @@ function renderDex() {
   $('#dex').innerHTML = `<div class="bar"><h2>회상</h2><span class="sub">${seen} / ${tot} (${Math.round(seen / tot * 100)}%)</span><button id="dex-all" class="ghost">테스트용: 전부 해금</button></div><div class="dxs">${rows}</div>`;
   $('#dex-all').onclick = () => { for (const h of window.GD.heroines) for (const c of Object.values(h.cg).flat()) s.seen[h.id + '/' + c] = 1; save(); render(); };
   $$('.dx-t img').forEach(i => i.onclick = () => play([{ who: C.hmap()[i.dataset.h].name, text: '', img: i.src }]));
+}
+// 12/14 출격 탭: 지역 고르기 → 데려갈 아이와 용도 → 출격
+const ROLES = [['', '안 데려감'], ['fight', '전투'], ['ration', '비상식량'], ['decoy', '도주용 미끼'], ['shield', '방패 (오렌지)']];
+let sortieSel = { r: 'port', roles: {}, naked: {} };
+function renderSortie() {
+  const s = st(), S_ = C.CFG.sortie, R = S_.regions.find(r => r.id === sortieSel.r) || S_.regions[0], GR = C.CFG.grade;
+  const pool = [...s.jail, ...s.dorm], picks = pool.filter(u => sortieSel.roles[u.u]);
+  const est = s.army * S_.troopPw + picks.filter(u => sortieSel.roles[u.u] === 'fight').reduce((a, u) => a + C.powerOf(u), 0);
+  const nm = id => (C.GD.heroines.find(h => h.id === id) || {}).name || id;
+  $('#sortie').innerHTML = `<div class="bar"><h2>출격</h2><span class="sub">마물 병력과 데려간 아이로 도시 구역을 털어 헌터를 잡아 온다. 하루 한 번.</span></div>
+  <div class="bulk"><span>병력 <b>${s.army}</b> · 카르마 <b>${s.karma || 0}</b>${(s.karma || 0) >= 30 ? ' ⚠ 대규모 토벌 위험' : ''} · 병력 1 = 전력 ${S_.troopPw}</span><button id="buy-troop">병력 ${S_.buyN} 교환 매입 <small>${S_.buyN * C.troopPrice()}G · 마왕 의심이 낮을수록 쌈</small></button></div>
+  <div class="regions">${S_.regions.map(r => { const op = C.sortieOpen(r); return `<button class="fx reg ${r.id === R.id ? 'on' : ''} ${op ? '' : 'lock'}" data-r="${r.id}"><b>${r.ko}</b><small>${op ? `출격비 ${r.cost}G · 적 전력 약 ${r.pw}<br>${Object.entries(r.g).map(([g, w]) => `${GR[g].ja} ${Math.round(w * 100)}%`).join(' · ')}<br>네임드 ${Math.round(r.np * 100)}%: ${r.named.map(nm).join('·')}${r.branch ? '<br>⚠ 협회 관계−10 · 카르마 크게↑' : ''}` : `${r.day}일째부터`}</small></button>`; }).join('')}</div>
+  <div class="bulk"><span>예상 전력 <b>${est}</b> (병력 ${s.army * S_.troopPw} + 전투 요원) vs 적 약 <b>${R.pw}</b>${R.np ? ' + 네임드가 나오면 더 셈' : ''}</span><button id="go-sortie" class="primary">${R.ko}로 출격 <small>${R.cost}G${s.sortieDay === s.day ? ' · 오늘은 끝' : ''}</small></button></div>
+  <div class="sortie-list">${pool.map(u => { const r = sortieSel.roles[u.u] || '', e = Math.round(C.sortieEsc(u) * 100);
+    return `<div class="srow"><img src="${C.img(u)}"><span><b>${u.name}</b> <small>${GR[u.g].ja} · 전력 ${C.powerOf(u)} · 조교 ${u.train.toFixed(1)}${r === 'fight' ? ` · 도주 ${e}%` : ''}</small></span>
+    <select data-u="${u.u}">${ROLES.filter(([k]) => k !== 'shield' || u.g === 'orange').map(([k, j]) => `<option value="${k}" ${k === r ? 'selected' : ''}>${j}</option>`).join('')}</select>
+    <label><input type="checkbox" data-n="${u.u}" ${sortieSel.naked[u.u] ? 'checked' : ''}>나체</label></div>`; }).join('') || '<small>데려갈 아이가 없다. 병력만 나갈 수 있다.</small>'}</div>
+  <small class="sub">전투: 조교가 덜 됐으면 도주할 수 있음(등급 높을수록·병력 적을수록 잘 도망). 비상식량: 밀리면 그 자리에서 마물이 뜯어먹고 전력↑. 미끼: 지면 버리고 손실 절반. 방패: 오렌지를 방패로 앞세워 손실 −30%. 네임드가 나왔는데 전투 요원이 없으면 병력이 도주한다.</small>`;
+  $$('#sortie .reg').forEach(b => b.onclick = () => { sortieSel.r = b.dataset.r; renderSortie(); });
+  $$('#sortie select[data-u]').forEach(x => x.onchange = () => { sortieSel.roles[x.dataset.u] = x.value; renderSortie(); });
+  $$('#sortie input[data-n]').forEach(x => x.onchange = () => { sortieSel.naked[x.dataset.n] = x.checked; });
+  $('#buy-troop').onclick = () => { const r = C.buyTroops(); if (r.err) toast(r.err, true); else { save(); render(); } };
+  $('#go-sortie').onclick = () => { const ps = pool.filter(u => sortieSel.roles[u.u]).map(u => ({ u, role: sortieSel.roles[u.u], naked: !!sortieSel.naked[u.u] })); const r = C.sortie(R.id, ps); if (!r.err) sortieSel.roles = {}; run(r); };
 }
 function renderCastle() {
   const s = st(), dp = C.dunPower(), m = C.mine(), d = C.demonPower(), rk = C.rankOf(dp), mx = Math.max(m, d);
