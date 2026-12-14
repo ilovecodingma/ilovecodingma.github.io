@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-14 09:00",
+ "updated": "2026-12-14 10:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -28602,6 +28602,1306 @@
    "status": "작성",
    "page": "/money/guide/susi-2027-admission-give-up-full-refund-before-semester-guide/",
    "registered": "2026-12-11",
+   "expires": ""
+  },
+  {
+   "query": "근로장려금 하반기 지급일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "근로장려금 심사결과 확인",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "근로장려금 반기신청 정기신청 차이",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "자녀장려금 지급일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "기초연금 12월 지급일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "아동수당 지급일 12월",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "부모급여 지급일 12월",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "실업급여 지급일 12월",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "생계급여 12월 지급일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "장애인연금 12월 지급일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "연말정산 미리보기 환급금 조회",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "간소화 자료 조회 기간",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "연말정산 환급금 지급일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "연말정산 카드공제 한도",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "카드공제 몰아주기",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "체크카드 신용카드 공제율",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "간소화 자료 회사 제출",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "간소화 자료 pdf 받는 곳",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "환급금 미지급 대처",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "카드공제 25% 문턱",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 달라지는 복지 날짜표",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 달라지는 제도 1월 1일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 달라지는 법 세법",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 달라지는 정책 날짜표",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 국민연금 인상률",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 최저임금 실수령액",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 최저임금 인상률",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 최저임금 적용시기",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 건강보험료 인상률",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 근로장려금",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "동지 팥죽 먹는 시간",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "동지 팥죽 유래",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "동지 팥죽 새알심",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "크리스마스 택배 마감",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "크리스마스 우체국",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "크리스마스 은행 영업",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "크리스마스 병원 쉬는날",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "12월 31일 우체국",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "연말 택배 마감",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "1월 1일 병원 진료",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "호미곶 해맞이 행사 2027",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "정동진 해돋이 기차 2027",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "간절곶 일출시간 2027",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "성산일출봉 해돋이 2027",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "독도 일출 시간 2027",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "신정 고속도로 통행료 2027",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "부산 제야의 종 타종행사 2026",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "서울 해돋이 명소 2027",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "해맞이 행사 2027",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "동해 해돋이 명소 2027",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 정시 원서 마감시간",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 정시 서류제출 마감",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 정시 경쟁률 공개일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 정시 경쟁률 보는 법",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 정시 지원 횟수",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 정시 면접 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 정시 실기 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 정시 지원 전략 날짜표",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 정시 원서 수정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 정시 최초합 발표일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "수시 추가합격 마지막 날",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "수시 추가합격 공휴일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "충원합격 전화 시간",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "수시 추가합격 예비번호",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "수시 등록 포기 방법",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "수시 등록포기 후 재등록",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "수시 합격 취소",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "수시 이월 발표",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "수시 등록금 납부기간",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "추가합격 등록 기간",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "자동차세 연납 할인율 월별",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "자동차세 연납 취소",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "자동차세 연납 카드 납부",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "자동차세 연납 자동이체",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "자동차세 연납 환급 기간",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "자동차세 1월 납부",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "자동차세 연납 고지서",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "자동차세 연납 조회",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "자동차세 연납 공제율",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "위택스 자동차세 납부",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "생리용품 바우처 사용기한",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "경기도 여성청소년 지원금",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "위기청소년 특별지원",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "학교밖청소년 지원센터 꿈드림",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "청소년증 발급",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "고립·은둔 청소년 지원",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "청소년방과후아카데미",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "청소년상담 1388",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "경기도 어린이·청소년 교통비 지원",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "학교 밖 청소년 건강검진",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "토익 1월 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "토익 특별추가접수 기간",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "토익 성적발표일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "토익 접수 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "토익 시험 시간표",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "토익 성적 유효기간",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "토익 중도 퇴실",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "한국사능력검정시험 82회 접수",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "9급 공무원 원서접수 기간 한능검",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "토익 모바일 신분증",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-14",
    "expires": ""
   },
   {
