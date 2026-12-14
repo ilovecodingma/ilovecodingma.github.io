@@ -18,6 +18,7 @@ const CFG = {
   doomAt: 15000, debtLimit: -3000,
   jail: { cap: 20, step: 5, stepCost: 500, upkeep: 3, upkeepOrange: 1, dorm: 10, entry: 5, dormUpkeep: 5 },
   coop: { start: 30, per: 3, win: 12, lose: 15, mulMin: 0.4, mulMax: 1.5, sceneAt: [0, 30, 60], reqEvery: 5, reqFrom: 8, reqDays: 7 },
+  bond: { mul: 1.5, pairs: [['saint', 'priest', '성녀와 사제'], ['slayer', 'rin', '선배와 후배'], ['sena', 'hina', '세나와 히나']] }, // 12/15 사용자: 주종·인연 관계는 이야기로 말고, 짝이 남아 있을 때 제련·엑기스 효과 ×1.5
   sus: { from: 0.85, rate: 8, eat: 2, bulk: 3, namedEntry: 0.1, breed: 2, smelt: 1, warn: 80 },
   meal: { // 감옥 급식 (ML1~3 그림)
     orc: { ko: '오크똥', code: 'ML1', cost: 0, hp: 5, text: '그릇에 오크 똥이 담겨 나왔다. 손발이 묶인 채 얼굴을 들이밀자 헛구역질 소리가 감옥에 번진다.' },
@@ -332,6 +333,7 @@ function canExit(u, ex) {
   if (ex.rent && u.hp < 40) return '체력이 모자라다';
   return '';
 }
+function bondOf(u) { const all = st.jail.concat(st.dorm); for (const [a, b, ko] of CFG.bond.pairs) { const o = u.id === a ? b : u.id === b ? a : null; if (o && all.some(x => x !== u && x.id === o)) return { ko, other: o }; } return null; }
 function act(u, exId, opt) {
   const ex = EXITS.find(e => e.id === exId), why = canExit(u, ex);
   if (why) return { err: why };
@@ -353,7 +355,8 @@ function act(u, exId, opt) {
     if (ex.eat && u.generic && (ex.id === 'cook' || ex.id === 'feed')) st.q.eat++;
     if (ex.exp) gainExp(G.pw);
     if (ex.cost) { const c = Math.round(G.meat * ex.cost); st.gold -= c; msg += ` 비용 ${c}G`; }
-    if (ex.equip) { const n = Math.max(1, Math.round(powerOf(u) / 20)); st.equip += n; msg += ` 장비+${n}`;
+    const bond = bondOf(u); if (bond && (ex.equip || ex.essence)) msg += ` 〔인연: ${bond.ko} ×${CFG.bond.mul}〕`;
+    if (ex.equip) { const n = Math.max(1, Math.round(powerOf(u) / 20 * (bond ? CFG.bond.mul : 1))); st.equip += n; msg += ` 장비+${n}`;
       if (u.id === 'slayer') all().filter(x => x.id === 'rin').forEach(x => { x.pot *= 2; x.hin = 3; log('슬레이어의 칼날을 받은 검성 린이 「검신」으로 각성했다.', 'em'); }); }
     if (ex.army) { const n = Math.round((u.generic ? 2 : 6) * CFG.hinMul[u.hin] * (1 + u.love / 100)); st.army += n; msg += ` 병력+${n}`; if (!u.generic && rng() < 0.3) { st.army += 10; msg += ' (영웅급)'; } }
     if (ex.rp) { st.returned += ex.rp * G.pw / 10; msg += ' 토벌대↑'; }
@@ -362,7 +365,7 @@ function act(u, exId, opt) {
     if (ex.trunk) { const v = G.pw * CFG.trunkDp; st.dp += v; st.sold += G.pw; msg += ` 마왕+${v}`; }
     if (ex.eat) addSus(-CFG.sus.eat);
     if (ex.sus) addSus(CFG.sus[ex.sus]);
-    if (ex.essence) { const n = 1 + u.hin; st.essence += n; msg += ` 엑기스+${n}`; }
+    if (ex.essence) { const n = Math.round((1 + u.hin) * (bond ? CFG.bond.mul : 1)); st.essence += n; msg += ` 엑기스+${n}`; }
     const od = !defer && (st.orders || []).find(o => orderFits(o, u, ex.id, opt)); if (od) { const b = Math.round(G.meat * (ex.gold || 1) * (od.mul - 1) * (ex.meat ? st.market[u.g] : 1)); st.gold += b; st.orders = st.orders.filter(o => o !== od); msg += `  주문 웃돈 +${b}G (${od.who})`; log(`🛒 ${od.who}의 주문을 맞췄다  +${b}G`, 'em'); }
     if (!u.generic && NEWS[ex.id]) { st.news = st.news || []; st.news.push({ day: st.day + 3 + Math.floor(rng() * 4), text: pick(NEWS[ex.id]).replace(/\{名\}/g, u.name).replace(/\{客\}/g, od ? od.who : pick(['어느 지방 의원', '협회 이사', '재벌 회장', '이름 모를 손님'])), img: img(u) }); }
     if (ex.id === 'pet') { // 판매 후 저택 소식 3번: 마운트 인형 → 먹힘 → 화장
