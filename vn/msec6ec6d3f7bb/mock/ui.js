@@ -123,8 +123,9 @@ function renderJail() {
   if (eb) { eb.innerHTML = E ? `<div class="envoy"><div class="ev-img">${C.envoyImg() ? `<img src="${C.envoyImg()}" alt="">` : ''}</div><div class="ev-body"><b>🤝 협회 사자 · ${E.envN}번째</b> <small>(최대 3명${E.offer ? '' : ''})</small><div class="ev-hp"><i style="width:${Math.max(0, E.hp)}%"></i><span>체력 ${Math.max(0, E.hp)} · 0이 되면 ${E.envN === 1 ? '분쇄기' : '교수형'}</span></div><small>(${E.offer ? ` · 받아 낸 조건 +${Math.round(E.offer * 100)}%` : ''})</small>
       <div class="ev-btns"><button data-ea="release">${E.tort ? `이 조건으로 풀어 주기 (+${Math.round(E.offer * 100)}%)` : '바로 풀어 주기 — 협회와 밀약'}<small>처음이면 이것 · 협회 판로가 바로 열림 · 대신 팔 때마다 마왕 의심↑</small></button>
       <button data-ea="torture">${E.tort ? '마음에 안 든다 — 또 따먹히게' : '고문으로 협상 — 마물에게 따먹히게'}<small>체력−${P.tHp} · 조건 +${Math.round(P.tBonus * 100)}%씩 (최대 +${Math.round(P.tMax * 100)}%) · 3회째엔 협회 비밀도 · 체력 0이면 ${E.envN === 1 ? '분쇄기' : '교수형'}·폐기</small></button>
+      ${E.envN === 3 ? `<button data-ea="lez">범용 히로인과 레즈 쇼<small>마물들이 철창 밖에서 구경 · 체력−10 · 조건 +4%</small></button>` : ''}
       <button data-ea="grind">처분 — 분쇄기<small>오렌지 취급 · 돈 없음 · 마왕군 +4</small></button><button data-ea="mash">처분 — 여물<small>오렌지 취급 · 사료 냄비 · 마왕군 +4</small></button></div></div></div>` : '';
-    eb.querySelectorAll('[data-ea]').forEach(b => b.onclick = () => run({ release: () => C.releaseEnvoy(), torture: () => C.tortureEnvoy(), grind: () => C.disposeEnvoy('grind'), mash: () => C.disposeEnvoy('mash') }[b.dataset.ea]())); }
+    eb.querySelectorAll('[data-ea]').forEach(b => b.onclick = () => run({ release: () => C.releaseEnvoy(), torture: () => C.tortureEnvoy(), lez: () => C.lezEnvoy(), grind: () => C.disposeEnvoy('grind'), mash: () => C.disposeEnvoy('mash') }[b.dataset.ea]())); }
   $('#jail-grid').innerHTML = s.jail.filter(f).sort((a, b) => order.indexOf(a.g) - order.indexOf(b.g)).map(u => card(u)).join('') || '<p class="empty">감옥이 비었다.</p>';
 }
 function bindCards() { $$('.lic').forEach(c => c.onclick = () => openSheet(st().jail.concat(st().dorm).find(u => u.u == c.dataset.u))); }

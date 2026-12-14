@@ -616,6 +616,17 @@ function tortureEnvoy() { const u = st.envoy; // 12/14 협상 고문: 마물에�
     else lines.push({ who: '', text: `【교수형】더는 쓸모가 없다. 축 늘어진 사자를 감옥 들보에 매달아 폐기한다. 받아 낸 조건도 함께 사라졌다.`, img: evImg(u, 'EV_t6hang') }); lines.push({ who: '', text: ` ${(st.envoyN || 0) >= 3 ? '협회가 보낼 사자는 더 없다.' : '다음 달 협회는 또 다른 사자를 보낼 것이다.'}` }); log('협회 사자 고문 중 사망', 'bad'); }
   return { lines };
 }
+function lezEnvoy() { // 12/14 3번째 사자 전용: 범용 히로인과 레즈를 시킨다 (마물들이 철창 밖에서 구경)
+  const u = st.envoy; if (!u) return { err: '사자가 없다' }; if (u.envN !== 3) return { err: '세 번째 사자에게만 시킬 수 있다' };
+  const g = st.jail.find(x => T(x).tier === '汎用' && !x.broken) || st.jail.find(x => T(x).tier === '汎用'); if (!g) return { err: '감옥에 범용 히로인이 없다' };
+  const P = CFG.pact; u.lez = (u.lez || 0) + 1; u.hp -= 10; u.offer = Math.min(P.tMax, (u.offer || 0) + 0.04);
+  log(`협회 사자와 ${g.name} 레즈 쇼 · 조건 +${Math.round(u.offer * 100)}%`);
+  const lines = [{ who: '', text: `【레즈 쇼】감옥 바닥에 사자와 ${g.name}을(를) 전라로 던져 넣는다. 철창 밖에서 마물들이 침을 흘리며 구경한다. 둘은 울면서 입술을 겹치고 서로를 더듬는다.`, img: envRaw('EV_t7lez_3a') || envoyImg() },
+    { who: '', text: `「더 해.」 사자의 머리채를 잡아 ${g.name}의 다리 사이로 처박는다. 사자는 흐느끼며 혀를 움직인다.`, img: envRaw('EV_t7lez_3b') || envoyImg() },
+    { who: u.name, text: `「하, 할게요… 뭐든… 조건도 더 드릴게요…」\n(지금 조건: 밀약하면 협회에 파는 값 +${Math.round(u.offer * 100)}% · 체력 −10)`, img: envRaw('EV_look_3c') || envoyImg() }];
+  if (u.hp <= 0) { st.envoy = null; lines.push({ who: '', text: '【교수형】더는 쓸모가 없다. 축 늘어진 사자를 감옥 들보에 매달아 폐기한다. 받아 낸 조건도 함께 사라졌다. 협회가 보낼 사자는 더 없다.', img: evImg(u, 'EV_t6hang') }); }
+  return { lines };
+}
 function disposeEnvoy(kind) { const u = st.envoy; // 사자는 주황 계급 취급: 분쇄기나 여물(사료 냄비)로 바로 처분
   if (!u) return { err: '사자가 없다' }; if (typeof kind !== 'string') kind = arguments[1] || 'grind'; st.envoy = null; st.dp += 4; addCoop('barn', CFG.coop.per); addSus(-CFG.sus.bulk);
   log(`협회 사자를 ${kind === 'grind' ? '분쇄기' : '여물'}로 처분`);
@@ -696,7 +707,7 @@ const Core = {
   CFG, EXITS, QUESTS, FAC, GORD,
   init(gd, story) { GD = gd; S = story; HMAP = Object.fromEntries(GD.heroines.map(h => [h.id, h])); GJA = Object.fromEntries(GD.genres.map(g => [g.id, g.ko || g.ja])); },
   get GD() { return GD; }, get st() { return st; }, set st(v) { st = v; },
-  orderCond, slaughterNow, envoyImg, disposeEnvoy, releaseEnvoy, tortureEnvoy, reportSecret, quotaGot, sortie, sortieEsc, sortieOpen, buyTroops, troopPrice, sellFrozen, frozenValue, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
+  orderCond, slaughterNow, envoyImg, lezEnvoy, disposeEnvoy, releaseEnvoy, tortureEnvoy, reportSecret, quotaGot, sortie, sortieEsc, sortieOpen, buyTroops, troopPrice, sellFrozen, frozenValue, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
   powerOf, dunPower, raidPower, demonPower, rankOf, nextRaidIn, jailCap, mine, month, open, img, unseenIn, activeQuests, qprog, gradeOf, overflow,
   hmap: () => HMAP, gja: () => GJA,
 };
