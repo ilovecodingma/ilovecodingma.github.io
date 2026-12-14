@@ -1,43 +1,7 @@
 {
- "at": "2026-12-15 06:30",
+ "at": "2026-12-15 07:30",
  "nitems": 517,
  "cands": [
-  {
-   "kw": "결혼",
-   "nsrc": 7,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 14,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
-    },
-    {
-     "src": "한겨레",
-     "title": "하정우·차정원 결혼 “과분한 사랑, 평생 보답하겠다”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291828.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
-    },
-    {
-     "src": "한국경제",
-     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
-     "link": "https://www.hankyung.com/article/202611307975H"
-    }
-   ]
-  },
   {
    "kw": "하정우",
    "nsrc": 7,
@@ -71,6 +35,42 @@
      "src": "헤럴드경제",
      "title": "‘하정우 결혼’ 차정원, 시어머니와 단 4살 차. 시동생은 5살?…가족관계 화제",
      "link": "https://biz.heraldcorp.com/article/10968545"
+    }
+   ]
+  },
+  {
+   "kw": "결혼",
+   "nsrc": 7,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 14,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
+    },
+    {
+     "src": "한겨레",
+     "title": "하정우·차정원 결혼 “과분한 사랑, 평생 보답하겠다”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291828.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
+     "link": "https://www.hankyung.com/article/2026120510567"
+    },
+    {
+     "src": "한국경제",
+     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
+     "link": "https://www.hankyung.com/article/202611307975H"
     }
    ]
   },
@@ -110,75 +110,6 @@
    ]
   },
   {
-   "kw": "사과",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "한겨레",
-    "헤럴드경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[전문] 김수민, 고아성 저격 논란 사과…“불편함 죄송”",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135196127/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "“AI 번역, 뼈아픈 오만”…글항아리 대표, “실험” 표현도 사과",
-     "link": "https://www.hani.co.kr/arti/culture/book/1291770.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "김수민, 고아성 결혼관 반박 논란에 결국 사과…“직접 죄송하다고 전할 것”",
-     "link": "https://www.segye.com/newsView/20261214501949"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "김수민 “이른 결혼·출산으로 외로웠다”…결혼관 글 논란 직접 해명 “배우분께 직접 사과”",
-     "link": "https://biz.heraldcorp.com/article/10968004"
-    }
-   ]
-  },
-  {
-   "kw": "리센느",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 14,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[테크스냅] 쿠팡플레이, 리센느 콘서트 매진에 대전 등 추가 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261214052700017"
-    },
-    {
-     "src": "동아일보",
-     "title": "엔하이픈·리센느 선두 ‘디 어워즈’ 인기상 투표하고 초대권 받자",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135196551/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "쿠팡플레이 단독 예매 5분 컷…리센느, 전국 투어 확장",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135196133/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘5분 만에 끝났다’…리센느, 첫 단독 콘서트 전석 매진에 추가 공연 확정",
-     "link": "https://biz.heraldcorp.com/article/10968350"
-    }
-   ]
-  },
-  {
    "kw": "고백",
    "nsrc": 5,
    "srcs": [
@@ -188,7 +119,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 13,
+   "n": 15,
    "headlines": [
     {
      "src": "동아일보",
@@ -209,6 +140,40 @@
      "src": "세계일보",
      "title": "데이브레이크 이원석, 5년 전 이혼 고백…“집 근처만 가도 숨 안 쉬어져”",
      "link": "https://www.segye.com/newsView/20261214502223"
+    }
+   ]
+  },
+  {
+   "kw": "이혼",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 12,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘일라이와 이혼’ 지연수, 이제 외모 안 본다…“나를 딸처럼 대해주는 남자”",
+     "link": "https://sports.donga.com/ent/article/all/20261215/135200464/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "이혜영 “이혼 후 빚만 약 40억… 미친듯이 일했다”",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135196541/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "데이브레이크 이원석, 5년 전 이혼 고백…“집 근처만 가도 숨 안 쉬어져”",
+     "link": "https://www.segye.com/newsView/20261214502223"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "이혜영도 ‘이상민 빚’ 30~40억 갚았다…“이상민 빚 모르고 이혼. 나쁘게 말하고 싶지 않아”",
+     "link": "https://biz.heraldcorp.com/article/10968987"
     }
    ]
   },
@@ -281,36 +246,36 @@
    ]
   },
   {
-   "kw": "이혼",
+   "kw": "리센느",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "세계일보",
+    "연합뉴스",
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "‘일라이와 이혼’ 지연수, 이제 외모 안 본다…“나를 딸처럼 대해주는 남자”",
-     "link": "https://sports.donga.com/ent/article/all/20261215/135200464/1"
+     "src": "연합뉴스",
+     "title": "[테크스냅] 쿠팡플레이, 리센느 콘서트 매진에 대전 등 추가 공연",
+     "link": "https://www.yna.co.kr/view/AKR20261214052700017"
     },
     {
      "src": "동아일보",
-     "title": "이혜영 “이혼 후 빚만 약 40억… 미친듯이 일했다”",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135196541/1"
+     "title": "엔하이픈·리센느 선두 ‘디 어워즈’ 인기상 투표하고 초대권 받자",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135196551/1"
     },
     {
-     "src": "세계일보",
-     "title": "데이브레이크 이원석, 5년 전 이혼 고백…“집 근처만 가도 숨 안 쉬어져”",
-     "link": "https://www.segye.com/newsView/20261214502223"
+     "src": "동아일보",
+     "title": "쿠팡플레이 단독 예매 5분 컷…리센느, 전국 투어 확장",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135196133/1"
     },
     {
      "src": "헤럴드경제",
-     "title": "이혜영도 ‘이상민 빚’ 30~40억 갚았다…“이상민 빚 모르고 이혼. 나쁘게 말하고 싶지 않아”",
-     "link": "https://biz.heraldcorp.com/article/10968987"
+     "title": "‘5분 만에 끝났다’…리센느, 첫 단독 콘서트 전석 매진에 추가 공연 확정",
+     "link": "https://biz.heraldcorp.com/article/10968350"
     }
    ]
   },
@@ -413,6 +378,40 @@
      "src": "헤럴드경제",
      "title": "하정우·차정원, 오늘 백년가약…사회 김남길·주지훈",
      "link": "https://biz.heraldcorp.com/article/10967693"
+    }
+   ]
+  },
+  {
+   "kw": "사과",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "한겨레",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[전문] 김수민, 고아성 저격 논란 사과…“불편함 죄송”",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135196127/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "“AI 번역, 뼈아픈 오만”…글항아리 대표, “실험” 표현도 사과",
+     "link": "https://www.hani.co.kr/arti/culture/book/1291770.html"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "김수민 “이른 결혼·출산으로 외로웠다”…결혼관 글 논란 직접 해명 “배우분께 직접 사과”",
+     "link": "https://biz.heraldcorp.com/article/10968004"
+    },
+    {
+     "src": "SBS",
+     "title": "신동 '테슬라 불법 개조 소개'…논란 일자 결국 사과",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887872&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -553,40 +552,6 @@
    ]
   },
   {
-   "kw": "결국",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "김수민, 고아성 결혼관 반박 논란에 결국 사과…“직접 죄송하다고 전할 것”",
-     "link": "https://www.segye.com/newsView/20261214501949"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘유명 가수’ 팬 1만명 모였는데 쓰러져. 결국 공연 취소…‘역대급 보상안’ 화제",
-     "link": "https://biz.heraldcorp.com/article/10969072"
-    },
-    {
-     "src": "SBS",
-     "title": "신동 '테슬라 불법 개조 소개'…논란 일자 결국 사과",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887872&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "28기 영숙, 16기 상철과 결국 작별인사 \"마음이 아파요\"",
-     "link": "https://www.newsis.com/view/NISX20261214_0003908165"
-    }
-   ]
-  },
-  {
    "kw": "내년",
    "nsrc": 4,
    "srcs": [
@@ -719,6 +684,39 @@
    ]
   },
   {
+   "kw": "데뷔",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
+    },
+    {
+     "src": "동아일보",
+     "title": "킥플립, 데뷔 첫 투어 개최…27년 1월 KBS 아레나에서 시작",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135200001/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "주우재 놀라운 근황, 13년만에 가수 데뷔…18일 첫 EP 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135196321/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘데뷔 15주년’ 보이프렌드, 완전체 겨울 시즌송 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135195037/1"
+    }
+   ]
+  },
+  {
    "kw": "연말",
    "nsrc": 4,
    "srcs": [
@@ -785,39 +783,6 @@
    ]
   },
   {
-   "kw": "데뷔",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "윤항기, 이달말 데뷔 65주년 기념공연…수익금 전액 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261209052400371"
-    },
-    {
-     "src": "동아일보",
-     "title": "킥플립, 데뷔 첫 투어 개최…27년 1월 KBS 아레나에서 시작",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135200001/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "주우재 놀라운 근황, 13년만에 가수 데뷔…18일 첫 EP 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135196321/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘데뷔 15주년’ 보이프렌드, 완전체 겨울 시즌송 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135195037/1"
-    }
-   ]
-  },
-  {
    "kw": "예고",
    "nsrc": 4,
    "srcs": [
@@ -851,39 +816,6 @@
    ]
   },
   {
-   "kw": "배성재",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "배성재·김다영 부부 득남…\"육아휴직 없이 더 열심히 일할 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261214174100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "배성재♥김다영 득남 “산모와 아이 모두 건강” [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20261214/135199810/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "배성재·김다영 부부 득남…\"산모와 아이 모두 건강\"",
-     "link": "https://www.newsis.com/view/NISX20261214_0003908653"
-    },
-    {
-     "src": "조선일보",
-     "title": "'출산' 김다영, 子 사진 공개..♥배성재 닮았나 “최애랑 만든 최애 버전2”",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/15/GVSWCZBYGY2DMZDCGQ2TGZRUG4/"
-    }
-   ]
-  },
-  {
    "kw": "부부",
    "nsrc": 4,
    "srcs": [
@@ -913,6 +845,39 @@
      "src": "SBS",
      "title": "하정우-차정원, 부부 됐다…송강호부터 임영웅까지 '스타 하객' 눈길",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891344&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "배성재",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "배성재·김다영 부부 득남…\"육아휴직 없이 더 열심히 일할 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261214174100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "배성재♥김다영 득남 “산모와 아이 모두 건강” [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261214/135199810/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "배성재·김다영 부부 득남…\"산모와 아이 모두 건강\"",
+     "link": "https://www.newsis.com/view/NISX20261214_0003908653"
+    },
+    {
+     "src": "조선일보",
+     "title": "'출산' 김다영, 子 사진 공개..♥배성재 닮았나 “최애랑 만든 최애 버전2”",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/15/GVSWCZBYGY2DMZDCGQ2TGZRUG4/"
     }
    ]
   },
@@ -1016,6 +981,39 @@
    ]
   },
   {
+   "kw": "넷플릭스",
+   "nsrc": 4,
+   "srcs": [
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "넷플릭스, 월드컵 중계권 확보…유료 OTT '시청 장벽' 논란",
+     "link": "https://www.yna.co.kr/view/AKR20261212005500075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[테크스냅] 넷플릭스, 정부 자살예방 캠페인 확산 동참",
+     "link": "https://www.yna.co.kr/view/AKR20261210059600017"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "넷플릭스 놀이터에 '아기상어 키즈 월드' 게임 출시",
+     "link": "https://www.yna.co.kr/view/AKR20261209056100017"
+    },
+    {
+     "src": "한겨레",
+     "title": "엠넷에 넷플릭스까지…다시 불붙는 걸그룹 탄생 프로젝트",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291698.html"
+    }
+   ]
+  },
+  {
    "kw": "이유",
    "nsrc": 4,
    "srcs": [
@@ -1045,39 +1043,6 @@
      "src": "조선일보",
      "title": "\"거짓말 안 해\" '27조 재력가♥' 이혜영, 재혼 결심 이유 따로 있었다",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/15/MVQTMN3EGBRTSYRRGE2WEOLDMY/"
-    }
-   ]
-  },
-  {
-   "kw": "너무",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "조혜련, 거침없는 부부 토크에 웃음바다…심진화 “너무 센 대화”",
-     "link": "https://www.segye.com/newsView/20261214506555"
-    },
-    {
-     "src": "SBS",
-     "title": "신동, 테슬라 불법 개조 모듈 소개 논란 사과…\"법적 기준 너무 몰랐다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886773&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이혜영, 녹화 중 돌발행동…\"너무 더워, 갱년기까지 같이 왔다\"",
-     "link": "https://www.newsis.com/view/NISX20261214_0003908674"
-    },
-    {
-     "src": "조선일보",
-     "title": "김지수, 혼돈의 서울 집 공개..방 3개 꽉 채운 옷에 침대는 거실행 “짐 너무 많아”",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/14/HFQTKYJRHE3WMYJRHAZTEMRWMY/"
     }
    ]
   },
@@ -1342,6 +1307,39 @@
      "src": "뉴시스",
      "title": "변우석이 지예은 결혼식서 왜 울어…변우석 \"운 적 없다\"",
      "link": "https://www.newsis.com/view/NISX20261214_0003907322"
+    }
+   ]
+  },
+  {
+   "kw": "아이유",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291868.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
+     "link": "https://www.hankyung.com/article/202612147881H"
+    },
+    {
+     "src": "한국경제",
+     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
+     "link": "https://www.hankyung.com/article/202612113787H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "아이유, 역시 음원강자…올해 멜론 누적 스트리밍 2억3038만 회 돌파",
+     "link": "https://www.newsis.com/view/NISX20261214_0003908420"
     }
    ]
   }
