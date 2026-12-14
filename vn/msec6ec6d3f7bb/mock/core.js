@@ -585,27 +585,35 @@ function envoyArrive(ev) { // 밀약 전: 달마다 빨간 헌터증 사자가 �
   if ((st.envoyN || 0) >= 3) { if (!st.warned.envoyEnd) { st.warned.envoyEnd = 1; ev.push({ who: '', text: '【협회의 침묵】세 번째 사자까지 돌아오지 않았다. 협회는 더는 사자를 보내지 않는다. 밀약의 길은 닫혔다.' }); log('협회가 더는 사자를 보내지 않는다', 'bad'); } return; } // 12/14 사자는 최대 3명
   st.envoyN = (st.envoyN || 0) + 1; const n = st.envoyN; // 12/14 사자는 히로인이 아니다: 감옥 명단에 넣지 않고 사자 이벤트에서만
   const u = st.envoy = { envN: n, name: '협회 사자', hp: 100, tort: 0, offer: 0 }; log(`협회 사자가 왔다 (${n}번째 · 최대 3명)`, 'em');
-  ev.push([null,
+  ev.push(...[].concat([null,
     { who: u.name, text: `【협회 사자 · 첫 번째】와인레드 땋은머리에 무테안경. 묶인 채로도 안경을 밀어 올리며 비웃는다.\n「간수장님, 마왕 밑에서 푼돈 받고 사시는 거 지겹지 않아요? 협회가 간수장님 개인과 거래해 드리겠다는 거예요. 저를 돌려보내기만 하면 돼요. ……이 정도 판단은 하실 수 있죠?」`, img: evImg(u, 'EV_look') },
-    { who: u.name, text: `【협회 사자 · 두 번째】잿빛 머리의 여자. 앞의 사자가 어떻게 됐는지 아는 얼굴이다. 억지로 공손한 척하지만 손끝이 떨린다.\n「가, 간수장님… 지난번 일은 저희도 사과드려요. 조건은 다시 맞춰 드릴게요. 그러니까… 부디…」`, img: evImg(u, 'EV_look') },
-    { who: u.name, text: `【협회 사자 · 세 번째】남흑색 웨이브 머리. 감방에 들어서자마자 스스로 옷을 벗어 개어 두고, 전라로 바닥에 이마를 박는다.\n「살려 주세요… 뭐든 할게요. 저를 살려 보내 주시면 협회와 계약할 수 있어요. 제가 마지막이에요… 제발…」`, img: evImg(u, 'EV_look') }][Math.min(n, 3)]);
+    { who: u.name, text: `【협회 사자 · 두 번째】잿빛 머리의 여자. 앞의 사자가 어떻게 됐는지 아는 얼굴이다. 허리를 깊이 숙인 채 고개를 들지 못하고, 웃음기 하나 없이 떨고 있다.\n「가, 간수장님… 지난번 일은 정말 죄송했습니다. 조건은 다시 맞춰 드리겠습니다. 그러니까… 부디…」`, img: evImg(u, 'EV_look') },
+    [{ who: u.name, text: '【협회 사자 · 세 번째】남흑색 웨이브 머리의 여자. 던전 입구를 넘자마자 정장 차림 그대로 바닥에 엎드려 이마를 박는다.', img: envRaw('EV_look_3a') || envCg('EV_look', 3) },
+     { who: u.name, text: '엎드린 채 울면서 재킷부터 벗는다.', img: envRaw('EV_look_3b1') || envCg('EV_look', 3) },
+     { who: u.name, text: '흐느끼며 블라우스 단추를 푼다. 손이 떨려 몇 번이나 놓친다.', img: envRaw('EV_look_3b2') || envCg('EV_look', 3) },
+     { who: u.name, text: '스타킹과 치마를 끌어내린다. 눈물이 바닥에 떨어진다.', img: envRaw('EV_look_3b3') || envCg('EV_look', 3) },
+     { who: u.name, text: '마지막으로 브래지어까지 벗어 정장 위에 내려놓는다.', img: envRaw('EV_look_3b4') || envCg('EV_look', 3) },
+     { who: u.name, text: '전라로 엎드린 채 부들부들 떨며, 계약서를 바닥에 밀어 내민다.\n「살려 주세요… 뭐든 할게요. 저를 살려 보내 주시면 협회와 계약할 수 있어요. 제가 마지막이에요… 제발…」', img: envRaw('EV_look_3c') || envCg('EV_look', 3) }]][Math.min(n, 3)]));
 }
-const envCg = (code, n) => { const L_ = (typeof window !== 'undefined' && window.ENVOY_CG) || []; return L_.includes(code + '_' + n) ? `cg/_envoy/${code}_${n}.webp` : null; }; // 12/14 사자 전용 그림 food_cg/envoy (EV_xxx_1/_2/_3)
+const envCg = (code, n) => { const L_ = (typeof window !== 'undefined' && window.ENVOY_CG) || []; for (const c of [code + '_' + n].concat(code === 'EV_look' && n === 3 ? ['EV_look_3c', 'EV_look_3a', 'EV_look_3b'] : [])) if (L_.includes(c)) return `cg/_envoy/${c}.webp`; return null; };
+const envRaw = c => ((typeof window !== 'undefined' && window.ENVOY_CG) || []).includes(c) ? `cg/_envoy/${c}.webp` : null; // 12/14 사자 전용 그림 food_cg/envoy (EV_xxx_1/_2/_3)
 function evImg(u, code) { return envCg(code, u.envN || 1) || envCg('EV_look', u.envN || 1) || null; }
-const envoyImg = () => st.envoy ? evImg(st.envoy, 'EV_look') : null;
+const envoyImg = () => st.envoy ? (st.envoy.envN === 3 && envRaw('EV_look_3c')) || evImg(st.envoy, 'EV_look') : null;
 function tortureEnvoy() { const u = st.envoy; // 12/14 협상 고문: 마물에게 따먹히게 → 조건을 듣고 → 마음에 안 들면 똥·주입 후 또 따먹히게 (반복)
   if (!u) return { err: '사자가 없다' }; const P = CFG.pact, lines = [];
   if (u.tort) { const dung = u.tort % 2 === 1;
     lines.push(dung ? { who: '', text: '【마음에 안 든다】손이 묶인 채, 오크가 사자의 얼굴을 똥 그릇에 처박는다. 헛구역질이 그릇 속에서 거품이 된다.', img: evImg(u, 'EV_t3dung') }
       : { who: '', text: '【마음에 안 든다】호그타이로 묶어 입에 깔때기, 항문에 호스. 배가 부풀어 오르고 입으로 넘쳐 나온다.', img: evImg(u, 'EV_t4fill') });
-    lines.push({ who: '', text: '머리채를 잡혀 다시 감방으로 끌려간다. 안에서 고블린들이 기다리고 있다.', img: evImg(u, 'EV_t5again') }); }
+    lines.push({ who: '', text: `머리채를 잡혀 다시 감방으로 끌려간다. 안에서 ${pick(['트롤', '미노타우로스', '리저드맨들', '늑대인간'])}이(가) 기다리고 있다.`, img: evImg(u, 'EV_t5again') }); }
   u.tort = (u.tort || 0) + 1; u.hp -= P.tHp; u.offer = Math.min(P.tMax, (u.offer || 0) + P.tBonus);
-  lines.push({ who: '', text: `【협상 고문 ${u.tort}회째】감옥 바닥에서 오크와 고블린이 돌아가며 범한다. 30분쯤. 협회 정장은 이미 넝마다.`, img: evImg(u, 'EV_t1gang') });
+  lines.push({ who: '', text: `【협상 고문 ${u.tort}회째】${pick(['오크와 트롤', '미노타우로스', '리저드맨 무리', '늑대인간', '오크와 고블린'])}이(가) 감옥 바닥에서 돌아가며 범한다. 30분쯤. 협회 정장은 이미 넝마다.`, img: evImg(u, 'EV_t1gang') });
   const SAY = { 1: ['「이, 이런 짓 해 봤자… 아, 알았어요… 협회가 진짜로 쳐 줄 수 있는 값은 그게 아니에요…」 깨진 안경 너머로 비웃음이 사라졌다.', '「수수료… 수수료도 빼 드릴게요… 그러니까 그만…」', '「제 권한으로 줄 수 있는 건 이게 전부예요… 더는…」'], 2: ['「죄, 죄송해요, 죄송해요…! 조건 올려 드릴게요…!」', '「수수료도… 다 빼 드릴게요… 제발 살려만…」', '「이게 정말 끝이에요… 믿어 주세요…」'], 3: ['「말할게요, 다 말할게요…! 뭐든 드릴게요…!」', '「저… 저 마지막이라고 했잖아요… 수수료도 다…」', '「더는 없어요… 정말로… 살려만 주세요…」'] }[Math.min(u.envN || 1, 3)], say = SAY[Math.min(u.tort, 3) - 1];
-  lines.push({ who: u.name, text: `${say}\n(지금 조건: 밀약하면 협회에 파는 값 +${Math.round(u.offer * 100)}%${u.offer >= P.tMax ? ' · 더 오르지 않는다' : ''})`, img: evImg(u, 'EV_t2talk') });
+  lines.push({ who: u.name, text: `${say}\n(지금 조건: 밀약하면 협회에 파는 값 +${Math.round(u.offer * 100)}%${u.offer >= P.tMax ? ' · 더 오르지 않는다' : ''})`, img: (u.envN === 3 && !envRaw('EV_t2talk_3') && envRaw('EV_look_3c')) || evImg(u, 'EV_t2talk') });
   if (u.tort === 3) { st.secrets = (st.secrets || 0) + 1; const sec = pick(['다음 달 토벌대의 진입 경로와 인원표', '협회 지부의 금고 위치와 경비 교대 시간', '협회장이 VVIP 연회에 쓰는 헌터 명단', '토벌대 지휘관들의 약점과 매수 단가']); lines.push({ who: u.name, text: `「그, 그리고… ${sec}… 이것도 드릴게요…」\n(협회의 비밀 +1 · 마왕성 탭에서 마왕에게 알릴 수 있다)` }); log(`협회 사자에게서 비밀을 캐냈다: ${sec}`, 'em'); }
   log(`협회 사자 협상 고문 ${u.tort}회  조건 +${Math.round(u.offer * 100)}%`);
-  if (u.hp <= 0) { st.envoy = null; lines.push({ who: '', text: `사자의 숨이 끊어졌다. 받아 낸 조건도 함께 사라졌다. ${(st.envoyN || 0) >= 3 ? '협회가 보낼 사자는 더 없다.' : '다음 달 협회는 또 다른 사자를 보낼 것이다.'}` }); log('협회 사자 고문 중 사망', 'bad'); }
+  if (u.hp <= 0) { st.envoy = null; const raw = c => ((typeof window !== 'undefined' && window.ENVOY_CG) || []).includes(c) ? `cg/_envoy/${c}.webp` : evImg(u, 'EV_look');
+    if (u.envN === 1) lines.push({ who: '', text: '【분쇄기】더는 쓸모가 없다. 재수 없던 그 입이 비명을 지르는 채로 분쇄기 호퍼에 다리부터 밀어 넣어진다. 종아리까지 들어갔다.', img: raw('EV_t6grind_1_calf') }, { who: '', text: '비명이 끊기고, 깨진 안경이 호퍼 가장자리에 걸린 채 기절한다.', img: raw('EV_t6grind_2_faint') }, { who: '', text: '분쇄기는 멈추지 않는다. 받아 낸 조건도 함께 갈려 나갔다.', img: raw('EV_t6grind_3_dead') });
+    else lines.push({ who: '', text: `【교수형】더는 쓸모가 없다. 축 늘어진 사자를 감옥 들보에 매달아 폐기한다. 받아 낸 조건도 함께 사라졌다.`, img: evImg(u, 'EV_t6hang') }); lines.push({ who: '', text: ` ${(st.envoyN || 0) >= 3 ? '협회가 보낼 사자는 더 없다.' : '다음 달 협회는 또 다른 사자를 보낼 것이다.'}` }); log('협회 사자 고문 중 사망', 'bad'); }
   return { lines };
 }
 function disposeEnvoy(kind) { const u = st.envoy; // 사자는 주황 계급 취급: 분쇄기나 여물(사료 냄비)로 바로 처분
@@ -622,7 +630,7 @@ function reportSecret() { // 캐낸 협회 정보를 던전(마왕)에 알린다
 function releaseEnvoy() { const u = st.envoy;
   if (!u) return { err: '사자가 없다' }; st.envoy = null; st.pact = 1; st.rel = Math.min(100, st.rel + 10); st.pactBonus = Math.max(st.pactBonus || 0, u.offer || 0);
   log('🤝 협회 사자를 풀어 주었다. 협회와 밀약이 맺어졌다', 'em');
-  return { lines: [{ who: u.name, text: '「……약속은 지키겠습니다.」 사자는 옷을 여미고 출구 쪽으로 사라졌다.', img: evImg(u, "EV_look") },
+  return { lines: [{ who: u.name, text: '【협상 체결】「……약속은 지키겠습니다.」 사자는 넝마가 된 옷을 여미고 출구 쪽으로 돌아갔다.', img: evImg(u, "EV_look") },
     { who: '', text: `【밀약 성립】${st.pactBonus ? `받아 낸 조건: 협회에 파는 값 +${Math.round(st.pactBonus * 100)}%. ` : ''}이제 경매·반납·장기 의뢰 같은 협회 쪽 판로가 열린다. 돈은 훨씬 잘 돈다.\n다만 협회에 넘길 때마다 마왕의 의심이 쌓인다. 의심이 가득 차면 간수장은 처형이다.` }] };
 }
 function frozenValue() { const F = CFG.freeze; return (st.frozen || []).reduce((a, d) => a + F.base * (st.fzp || 1) * (st.day - d > F.old ? F.oldMul : 1), 0); }

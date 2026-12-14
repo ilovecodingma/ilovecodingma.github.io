@@ -1,1 +1,1 @@
-window.ENVOY_CG=["EV_look_1", "EV_look_2", "EV_look_3", "EV_t1gang_1", "EV_t2talk_1", "EV_t3dung_1", "EV_t4fill_1"];
+window.ENVOY_CG=["EV_look_1", "EV_look_3b3", "EV_look_3b2", "EV_look_3b1", "EV_t5again_2", "EV_t4fill_2", "EV_t3dung_2", "EV_look_3c", "EV_look_3a", "EV_t2talk_2", "EV_t1gang_2", "EV_t3dung_1", "EV_t1gang_1", "EV_look_2", "EV_t5again_1", "EV_t4fill_1", "EV_t2talk_1"];
