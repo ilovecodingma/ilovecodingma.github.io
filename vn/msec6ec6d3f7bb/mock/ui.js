@@ -119,6 +119,12 @@ function renderJail() {
   const fzb = $('#fz-sell'); if (fzb) fzb.onclick = () => run(C.sellFrozen());
   $$('#jail-bulk [data-b]').forEach(b => b.onclick = () => run(C.bulkOrange(b.dataset.b)));
   const f = u => filter === 'all' || (filter === 'gen' ? u.generic && u.g !== 'orange' : u.g === filter);
+  const E = s.envoy, P = C.CFG.pact, eb = $('#envoy-box');
+  if (eb) { eb.innerHTML = E ? `<div class="envoy"><div class="ev-img">${C.envoyImg() ? `<img src="${C.envoyImg()}" alt="">` : ''}</div><div class="ev-body"><b>🤝 협회 사자 · ${E.envN}번째</b> <small>(최대 3명 · 체력 ${Math.max(0, E.hp)}${E.offer ? ` · 받아 낸 조건 +${Math.round(E.offer * 100)}%` : ''})</small>
+      <div class="ev-btns"><button data-ea="release">${E.tort ? `이 조건으로 풀어 주기 (+${Math.round(E.offer * 100)}%)` : '바로 풀어 주기 — 협회와 밀약'}<small>처음이면 이것 · 협회 판로가 바로 열림 · 대신 팔 때마다 마왕 의심↑</small></button>
+      <button data-ea="torture">${E.tort ? '마음에 안 든다 — 또 따먹히게' : '고문으로 협상 — 마물에게 따먹히게'}<small>체력−${P.tHp} · 조건 +${Math.round(P.tBonus * 100)}%씩 (최대 +${Math.round(P.tMax * 100)}%) · 3회째엔 협회 비밀도 · 죽으면 조건도 사라짐</small></button>
+      <button data-ea="grind">처분 — 분쇄기<small>오렌지 취급 · 돈 없음 · 마왕군 +4</small></button><button data-ea="mash">처분 — 여물<small>오렌지 취급 · 사료 냄비 · 마왕군 +4</small></button></div></div></div>` : '';
+    eb.querySelectorAll('[data-ea]').forEach(b => b.onclick = () => run({ release: () => C.releaseEnvoy(), torture: () => C.tortureEnvoy(), grind: () => C.disposeEnvoy('grind'), mash: () => C.disposeEnvoy('mash') }[b.dataset.ea]())); }
   $('#jail-grid').innerHTML = s.jail.filter(f).sort((a, b) => order.indexOf(a.g) - order.indexOf(b.g)).map(u => card(u)).join('') || '<p class="empty">감옥이 비었다.</p>';
 }
 function bindCards() { $$('.lic').forEach(c => c.onclick = () => openSheet(st().jail.concat(st().dorm).find(u => u.u == c.dataset.u))); }
@@ -243,10 +249,6 @@ function openSheet(u) {
     if (side === 'grow') return [
       inDorm ? '' : Object.entries(C.CFG.meal).map(([k, m]) => { const has = (h.cg.feeding || []).includes(m.code); return `<button class="tile meal ${(u.meal || 'dog') === k ? 'on' : ''}" data-a="meal:${k}">${has ? `<img src="${C.img(u, m.code)}" loading="lazy">` : `<span class="noimg">${m.ko[0]}</span>`}<div class="t-l"><b>급식: ${m.ko}${(u.meal || 'dog') === k ? ' ✔' : ''}</b><small>하루 ${m.cost}G · 체력+${m.hp}</small></div></button>`; }).join(''),
       !C.CFG.dormOn ? '' : inDorm ? tile('gift', '선물', `호감도+10 · 100G`, ['gift', 'fullmoon']) : tile('dorm', '숙소에 들이기', '호감도가 열림 · 엔트리', ['gift']),
-      u.envoy ? tile('release', u.tort ? `이 조건으로 풀어 주기 — 밀약 (+${Math.round((u.offer || 0) * 100)}%)` : '바로 풀어 주기 — 협회와 밀약', '처음이면 이것 · 협회 판로가 바로 열림 · 돈↑ · 대신 팔 때마다 마왕 의심↑') : '',
-      u.envoy ? tile('dgrind', '사자 처분 — 분쇄기', '오렌지 취급 · 돈 없음 · 마왕군 +4 · 다음 달 다른 사자') : '',
-      u.envoy ? tile('dmash', '사자 처분 — 여물', '오렌지 취급 · 사료 냄비 · 마왕군 +4 · 다음 달 다른 사자') : '',
-      u.envoy ? tile('torture', u.tort ? '마음에 안 든다 — 또 따먹히게' : '고문으로 협상 — 마물에게 따먹히게', `체력−${C.CFG.pact.tHp} · 오크·고블린에게 돌린 뒤 조건을 듣는다 · 조건 +7%씩 (최대 +28%, 지금 +${Math.round((u.offer || 0) * 100)}%) · 3회째엔 협회 비밀도 · 죽으면 조건도 사라짐`) : '',
       tile('train', '조교', `체력−20 · 내구도−${C.CFG.dur.train} · 힘↑`), tile('ess', '엑기스 먹이기', `품↑ (보유 ${s.essence})`),
       u.generic ? '' : tile('ench', '인챈트', '네임드 10명 이상 · 초월로'),
       !C.CFG.dormOn ? '' : inDorm ? tile('entry', u.entry ? '예비로 돌리기' : '엔트리에 넣기', u.entry ? '마왕성에 안 나감' : `엔트리 ${C.entries().length}/${C.CFG.jail.entry}`) : '',
@@ -275,7 +277,7 @@ function openSheet(u) {
     if (b.classList.contains('lock')) return toast(b.querySelector('small').textContent, true);
     if (a.startsWith('meal:')) { if ((u.meal || 'dog') === a.slice(5)) return; const r = C.setMeal(u, a.slice(5)); save(); closeSheet(); render(); return play(r.lines); }
     if (a.startsWith('x:')) { if (st().dorm.includes(u) && !b.dataset.armed) { b.dataset.armed = 1; b.querySelector('small').textContent = '숙소의 아이입니다. 한 번 더 누르면 내보냄'; return; } if (a === 'x:meat') return meatChoice(u); return run(C.act(u, a.slice(2))); }
-    const r = { dgrind: () => C.disposeEnvoy(u, 'grind'), dmash: () => C.disposeEnvoy(u, 'mash'), release: () => C.releaseEnvoy(u), torture: () => C.tortureEnvoy(u), gift: () => C.gift(u), dorm: () => { const r = C.dormIn(u); if (r.full) { swapChoice(u); return {}; } return r; }, train: () => C.train(u), ess: () => C.feedEssence(u), ench: () => C.enchant(u), out: () => C.dormOut(u), entry: () => C.setEntry(u) }[a]();
+    const r = { gift: () => C.gift(u), dorm: () => { const r = C.dormIn(u); if (r.full) { swapChoice(u); return {}; } return r; }, train: () => C.train(u), ess: () => C.feedEssence(u), ench: () => C.enchant(u), out: () => C.dormOut(u), entry: () => C.setEntry(u) }[a]();
     if (r && r.err) return toast(r.err, true);
     save(); if (r && r.lines) { closeSheet(); play(r.lines); } else { render(); openSheet(u); }
   });
@@ -340,7 +342,7 @@ const TUT = [
   { t: '도축장 카드에 「손질 중」이 생겼습니다. 관장·구토를 누를수록 고기값이 오릅니다(누르는 동안 초록 칸에서 떼기). 다 하면 「목 긋기」.', el: '#fac .kp [data-kp]', done: s => s.q.meat >= 1 },
   { t: '팔면 돈은 들어오지만 마왕군은 안 오릅니다. 돈·마왕군·협회, 셋의 균형이 이 게임입니다. 「다음 날로」.', el: '#btn-next', done: s => s.day > 3 },
   // 4일째: 협회
-  { t: '【4일째】 감옥에 「🤝 협회 사자」가 와 있습니다. 풀어 주면 간수장 개인과 협회의 밀약이 맺어져 돈 되는 판로가 열립니다. 대신 협회에 넘길 때마다 마왕의 의심이 쌓입니다. 사자 카드를 누르세요.', el: () => $('#panel:not(.hide)') ? '#panel-in [data-a="release"]' : $('#tab-jail.on') ? '#jail-grid .lic[data-envoy]' : '#nav [data-tab="jail"]', done: s => !!s.pact },
+  { t: '【4일째】 감옥에 「🤝 협회 사자」가 와 있습니다. 풀어 주면 간수장 개인과 협회의 밀약이 맺어져 돈 되는 판로가 열립니다. 대신 협회에 넘길 때마다 마왕의 의심이 쌓입니다. 감옥 맨 위 사자 칸에서 「바로 풀어 주기」를 누르세요.', el: () => $('#tab-jail.on') ? '#envoy-box [data-ea="release"]' : '#nav [data-tab="jail"]', done: s => !!s.pact },
   { t: '【4일째】 협회 의뢰 「범용 1명을 협회에 반납」. 시설 → 협회의 「협회에 반납」.', el: () => $('#panel:not(.hide)') ? '#panel-in .pk[data-g="1"]:not(.lock)' : $('#tab-fac.on') ? '#fac [data-ex="return"]' : '#nav [data-tab="fac"]', on: 'picker:return' },
   { t: '범용 아이 하나를 고릅니다.', el: '#panel-in .pk[data-g="1"]:not(.lock)', done: s => s.q.return >= 1 },
   { t: '반납하면 협회 관계(위쪽 「협」)가 올라 더 좋은 아이가 들어옵니다. 대신 토벌대도 강해집니다. 의뢰 보상으로 새 히로인이 왔습니다. 「다음 날로」.', el: '#btn-next', done: s => s.day > 4 },

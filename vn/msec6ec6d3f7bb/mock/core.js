@@ -581,44 +581,48 @@ function quotaSettle(ev) { // 월말 결산: 마왕에게 이번 달 납품 보�
   log(`월말 결산: 납품 ${got}/${st.mq.need} ${ok ? '달성' : '미달'}`, ok ? 'em' : 'bad'); quotaNew();
 }
 function envoyArrive(ev) { // 밀약 전: 달마다 빨간 헌터증 사자가 온다. 고기로 만들면 다음 달 또 온다
-  if (st.pact || st.jail.some(u => u.envoy)) return;
-  const pool = poolBy(h => h.tier === '汎用' && gradeOf(h) === CFG.pact.envoyG); if (!pool.length) return;
-  const [u] = arrive([pick(pool)], '협회 사자'); if (!u) return; u.envoy = 1; st.envoyN = (st.envoyN || 0) + 1;
-  ev.push(st.envoyN === 1
-    ? { who: u.name, text: `【협회 사자】빨간 헌터증을 목에 건 여자가 묶인 채로도 턱을 치켜든다.\n「간수장님, 마왕 밑에서 푼돈 받고 사시는 거 지겹지 않아요? 협회가 간수장님 개인과 거래해 드리겠다는 거예요. 저를 돌려보내기만 하면 돼요. ……이 정도 판단은 하실 수 있죠?」`, img: img(u) }
-    : { who: u.name, text: `【협회 사자】또 한 명이 왔다. 앞의 사자가 어떻게 됐는지 아는 얼굴이다. 다 벗겨진 채 바닥에 이마를 박고 운다.\n「사, 살려 주세요… 뭐든 할게요. 저를 살려 보내 주시면 협회와 계약할 수 있어요. 간수장님 몫도 제가 윗선에 꼭 말할게요. 제발…」`, img: img(u) });
+  if (st.pact || st.envoy) return;
+  if ((st.envoyN || 0) >= 3) { if (!st.warned.envoyEnd) { st.warned.envoyEnd = 1; ev.push({ who: '', text: '【협회의 침묵】세 번째 사자까지 돌아오지 않았다. 협회는 더는 사자를 보내지 않는다. 밀약의 길은 닫혔다.' }); log('협회가 더는 사자를 보내지 않는다', 'bad'); } return; } // 12/14 사자는 최대 3명
+  st.envoyN = (st.envoyN || 0) + 1; const n = st.envoyN; // 12/14 사자는 히로인이 아니다: 감옥 명단에 넣지 않고 사자 이벤트에서만
+  const u = st.envoy = { envN: n, name: '협회 사자', hp: 100, tort: 0, offer: 0 }; log(`협회 사자가 왔다 (${n}번째 · 최대 3명)`, 'em');
+  ev.push([null,
+    { who: u.name, text: `【협회 사자 · 첫 번째】와인레드 땋은머리에 무테안경. 묶인 채로도 안경을 밀어 올리며 비웃는다.\n「간수장님, 마왕 밑에서 푼돈 받고 사시는 거 지겹지 않아요? 협회가 간수장님 개인과 거래해 드리겠다는 거예요. 저를 돌려보내기만 하면 돼요. ……이 정도 판단은 하실 수 있죠?」`, img: evImg(u, 'EV_look') },
+    { who: u.name, text: `【협회 사자 · 두 번째】잿빛 머리의 여자. 앞의 사자가 어떻게 됐는지 아는 얼굴이다. 억지로 공손한 척하지만 손끝이 떨린다.\n「가, 간수장님… 지난번 일은 저희도 사과드려요. 조건은 다시 맞춰 드릴게요. 그러니까… 부디…」`, img: evImg(u, 'EV_look') },
+    { who: u.name, text: `【협회 사자 · 세 번째】남흑색 웨이브 머리. 감방에 들어서자마자 스스로 옷을 벗어 개어 두고, 전라로 바닥에 이마를 박는다.\n「살려 주세요… 뭐든 할게요. 저를 살려 보내 주시면 협회와 계약할 수 있어요. 제가 마지막이에요… 제발…」`, img: evImg(u, 'EV_look') }][Math.min(n, 3)]);
 }
-function evImg(u, code) { const cs = (T(u).cg.envoy || []).filter(c => c.startsWith(code)); return cs.length ? img(u, pick(cs)) : img(u); }
-function tortureEnvoy(u) { // 12/14 협상 고문: 마물에게 따먹히게 → 조건을 듣고 → 마음에 안 들면 똥·주입 후 또 따먹히게 (반복)
-  if (!u.envoy) return { err: '사자가 아니다' }; const P = CFG.pact, lines = [];
+const envCg = (code, n) => { const L_ = (typeof window !== 'undefined' && window.ENVOY_CG) || []; return L_.includes(code + '_' + n) ? `cg/_envoy/${code}_${n}.webp` : null; }; // 12/14 사자 전용 그림 food_cg/envoy (EV_xxx_1/_2/_3)
+function evImg(u, code) { return envCg(code, u.envN || 1) || envCg('EV_look', u.envN || 1) || null; }
+const envoyImg = () => st.envoy ? evImg(st.envoy, 'EV_look') : null;
+function tortureEnvoy() { const u = st.envoy; // 12/14 협상 고문: 마물에게 따먹히게 → 조건을 듣고 → 마음에 안 들면 똥·주입 후 또 따먹히게 (반복)
+  if (!u) return { err: '사자가 없다' }; const P = CFG.pact, lines = [];
   if (u.tort) { const dung = u.tort % 2 === 1;
     lines.push(dung ? { who: '', text: '【마음에 안 든다】손이 묶인 채, 오크가 사자의 얼굴을 똥 그릇에 처박는다. 헛구역질이 그릇 속에서 거품이 된다.', img: evImg(u, 'EV_t3dung') }
       : { who: '', text: '【마음에 안 든다】호그타이로 묶어 입에 깔때기, 항문에 호스. 배가 부풀어 오르고 입으로 넘쳐 나온다.', img: evImg(u, 'EV_t4fill') });
     lines.push({ who: '', text: '머리채를 잡혀 다시 감방으로 끌려간다. 안에서 고블린들이 기다리고 있다.', img: evImg(u, 'EV_t5again') }); }
   u.tort = (u.tort || 0) + 1; u.hp -= P.tHp; u.offer = Math.min(P.tMax, (u.offer || 0) + P.tBonus);
   lines.push({ who: '', text: `【협상 고문 ${u.tort}회째】감옥 바닥에서 오크와 고블린이 돌아가며 범한다. 30분쯤. 협회 정장은 이미 넝마다.`, img: evImg(u, 'EV_t1gang') });
-  const say = u.tort === 1 ? (st.envoyN === 1 ? '「아, 알았어요… 협회가 진짜로 쳐 줄 수 있는 값은 그게 아니에요…」 건방지던 목소리가 갈라져 있다.' : '「말할게요, 다 말할게요…! 조건 더 올려 드릴게요…!」') : u.tort === 2 ? '「수수료… 수수료도 빼 드릴게요… 제발…」' : '「제 권한으로 줄 수 있는 건 이게 전부예요… 더는…」';
+  const SAY = { 1: ['「이, 이런 짓 해 봤자… 아, 알았어요… 협회가 진짜로 쳐 줄 수 있는 값은 그게 아니에요…」 깨진 안경 너머로 비웃음이 사라졌다.', '「수수료… 수수료도 빼 드릴게요… 그러니까 그만…」', '「제 권한으로 줄 수 있는 건 이게 전부예요… 더는…」'], 2: ['「죄, 죄송해요, 죄송해요…! 조건 올려 드릴게요…!」', '「수수료도… 다 빼 드릴게요… 제발 살려만…」', '「이게 정말 끝이에요… 믿어 주세요…」'], 3: ['「말할게요, 다 말할게요…! 뭐든 드릴게요…!」', '「저… 저 마지막이라고 했잖아요… 수수료도 다…」', '「더는 없어요… 정말로… 살려만 주세요…」'] }[Math.min(u.envN || 1, 3)], say = SAY[Math.min(u.tort, 3) - 1];
   lines.push({ who: u.name, text: `${say}\n(지금 조건: 밀약하면 협회에 파는 값 +${Math.round(u.offer * 100)}%${u.offer >= P.tMax ? ' · 더 오르지 않는다' : ''})`, img: evImg(u, 'EV_t2talk') });
   if (u.tort === 3) { st.secrets = (st.secrets || 0) + 1; const sec = pick(['다음 달 토벌대의 진입 경로와 인원표', '협회 지부의 금고 위치와 경비 교대 시간', '협회장이 VVIP 연회에 쓰는 헌터 명단', '토벌대 지휘관들의 약점과 매수 단가']); lines.push({ who: u.name, text: `「그, 그리고… ${sec}… 이것도 드릴게요…」\n(협회의 비밀 +1 · 마왕성 탭에서 마왕에게 알릴 수 있다)` }); log(`협회 사자에게서 비밀을 캐냈다: ${sec}`, 'em'); }
-  log(`${u.name}(협회 사자) 협상 고문 ${u.tort}회  조건 +${Math.round(u.offer * 100)}%`);
-  if (u.hp <= 0) { st.jail = st.jail.filter(x => x !== u); lines.push({ who: '', text: '사자의 숨이 끊어졌다. 받아 낸 조건도 함께 사라졌다. 다음 달 협회는 또 다른 사자를 보낼 것이다.' }); log(`협회 사자 ${u.name} 고문 중 사망`, 'bad'); }
+  log(`협회 사자 협상 고문 ${u.tort}회  조건 +${Math.round(u.offer * 100)}%`);
+  if (u.hp <= 0) { st.envoy = null; lines.push({ who: '', text: `사자의 숨이 끊어졌다. 받아 낸 조건도 함께 사라졌다. ${(st.envoyN || 0) >= 3 ? '협회가 보낼 사자는 더 없다.' : '다음 달 협회는 또 다른 사자를 보낼 것이다.'}` }); log('협회 사자 고문 중 사망', 'bad'); }
   return { lines };
 }
-function disposeEnvoy(u, kind) { // 사자는 주황 계급 취급: 분쇄기나 여물(사료 냄비)로 바로 처분
-  if (!u.envoy) return { err: '사자가 아니다' }; st.jail = st.jail.filter(x => x !== u); st.dp += 4; addCoop('barn', CFG.coop.per); addSus(-CFG.sus.bulk);
-  log(`협회 사자 ${u.name}을(를) ${kind === 'grind' ? '분쇄기' : '여물'}로 처분`);
-  return { lines: [{ who: '', text: kind === 'grind' ? `【사자 처분 · 분쇄기】협회 사자라 해도 여기선 오렌지와 같은 취급이다. 빨간 헌터증이 호퍼 위에서 벗겨져 나간다. 「자, 잠깐, 협회가—」 말은 끝나지 않았다.` : `【사자 처분 · 여물】짚, 채소 찌꺼기와 함께 거대한 사료 냄비에 던져진다. 고블린이 지루한 얼굴로 휘젓는다. 협회의 제안은 냄비 속에서 끝났다.`, img: img(u) },
-    { who: '', text: '다음 달이면 협회는 또 다른 사자를 보낼 것이다. (마왕군 +4)' }] };
+function disposeEnvoy(kind) { const u = st.envoy; // 사자는 주황 계급 취급: 분쇄기나 여물(사료 냄비)로 바로 처분
+  if (!u) return { err: '사자가 없다' }; if (typeof kind !== 'string') kind = arguments[1] || 'grind'; st.envoy = null; st.dp += 4; addCoop('barn', CFG.coop.per); addSus(-CFG.sus.bulk);
+  log(`협회 사자를 ${kind === 'grind' ? '분쇄기' : '여물'}로 처분`);
+  return { lines: [{ who: '', text: kind === 'grind' ? `【사자 처분 · 분쇄기】협회 사자라 해도 여기선 오렌지와 같은 취급이다. 빨간 헌터증이 호퍼 위에서 벗겨져 나간다. 「자, 잠깐, 협회가—」 말은 끝나지 않았다.` : `【사자 처분 · 여물】짚, 채소 찌꺼기와 함께 거대한 사료 냄비에 던져진다. 고블린이 지루한 얼굴로 휘젓는다. 협회의 제안은 냄비 속에서 끝났다.`, img: evImg(u, "EV_look") },
+    { who: '', text: `${(st.envoyN || 0) >= 3 ? '세 번째 사자였다. 협회는 더는 사자를 보내지 않을 것이다.' : '다음 달이면 협회는 또 다른 사자를 보낼 것이다.'} (마왕군 +4)` }] };
 }
 function reportSecret() { // 캐낸 협회 정보를 던전(마왕)에 알린다
   if (!(st.secrets > 0)) return { err: '알릴 협회 비밀이 없다 (사자를 강하게 고문해서 캐낸다)' }; const P = CFG.pact; st.secrets--; addSus(-P.repSus); st.raidCut = Math.min(0.6, (st.raidCut || 0) + P.repCut); st.rel = Math.max(0, st.rel - P.repRel);
   log(`마왕에게 협회 정보를 알렸다  의심 −${P.repSus} · 이번 달 토벌대 −${Math.round(P.repCut * 100)}%`, 'em');
   return { lines: [{ who: '마왕', text: `【협회 정보 보고】「……쓸 만한 걸 물어 왔군.」 마왕이 처음으로 간수장을 쳐다본다.\n의심 −${P.repSus} · 이번 달 토벌대 전력 −${Math.round(P.repCut * 100)}% · 협회 관계 −${P.repRel} (협회도 어디서 샜는지 눈치챈다)` }] };
 }
-function releaseEnvoy(u) {
-  if (!u.envoy) return { err: '사자가 아니다' }; st.jail = st.jail.filter(x => x !== u); st.pact = 1; st.rel = Math.min(100, st.rel + 10); st.pactBonus = Math.max(st.pactBonus || 0, u.offer || 0);
+function releaseEnvoy() { const u = st.envoy;
+  if (!u) return { err: '사자가 없다' }; st.envoy = null; st.pact = 1; st.rel = Math.min(100, st.rel + 10); st.pactBonus = Math.max(st.pactBonus || 0, u.offer || 0);
   log('🤝 협회 사자를 풀어 주었다. 협회와 밀약이 맺어졌다', 'em');
-  return { lines: [{ who: u.name, text: '「……약속은 지키겠습니다.」 사자는 옷을 여미고 출구 쪽으로 사라졌다.', img: img(u) },
+  return { lines: [{ who: u.name, text: '「……약속은 지키겠습니다.」 사자는 옷을 여미고 출구 쪽으로 사라졌다.', img: evImg(u, "EV_look") },
     { who: '', text: `【밀약 성립】${st.pactBonus ? `받아 낸 조건: 협회에 파는 값 +${Math.round(st.pactBonus * 100)}%. ` : ''}이제 경매·반납·장기 의뢰 같은 협회 쪽 판로가 열린다. 돈은 훨씬 잘 돈다.\n다만 협회에 넘길 때마다 마왕의 의심이 쌓인다. 의심이 가득 차면 간수장은 처형이다.` }] };
 }
 function frozenValue() { const F = CFG.freeze; return (st.frozen || []).reduce((a, d) => a + F.base * (st.fzp || 1) * (st.day - d > F.old ? F.oldMul : 1), 0); }
@@ -684,7 +688,7 @@ const Core = {
   CFG, EXITS, QUESTS, FAC, GORD,
   init(gd, story) { GD = gd; S = story; HMAP = Object.fromEntries(GD.heroines.map(h => [h.id, h])); GJA = Object.fromEntries(GD.genres.map(g => [g.id, g.ko || g.ja])); },
   get GD() { return GD; }, get st() { return st; }, set st(v) { st = v; },
-  orderCond, slaughterNow, disposeEnvoy, releaseEnvoy, tortureEnvoy, reportSecret, quotaGot, sortie, sortieEsc, sortieOpen, buyTroops, troopPrice, sellFrozen, frozenValue, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
+  orderCond, slaughterNow, envoyImg, disposeEnvoy, releaseEnvoy, tortureEnvoy, reportSecret, quotaGot, sortie, sortieEsc, sortieOpen, buyTroops, troopPrice, sellFrozen, frozenValue, checkGoals, goalProg, genreName: g => GJA[g] || g, dormSwap, prepStep, cookNow, kprepFinishAll, jailImg, setMeal, demandLeft, newGame, nextDay, skipToEvent, act, canExit, dormIn, dormOut, gift, train, feedEssence, enchant, heroDrink, bulkOrange, buyBlack, expandJail, castle, setEntry, entries, hinCost, coopMul, sceneGenres, genreLock, npcImg, bgImg,
   powerOf, dunPower, raidPower, demonPower, rankOf, nextRaidIn, jailCap, mine, month, open, img, unseenIn, activeQuests, qprog, gradeOf, overflow,
   hmap: () => HMAP, gja: () => GJA,
 };
