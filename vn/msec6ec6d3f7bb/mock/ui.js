@@ -225,9 +225,10 @@ function renderCastle() {
   <div><span>마왕</span><b>${fmt(d)}</b><i class="pbar m"><i style="width:${d / mx * 100}%"></i></i><small>= 마왕군(던전 전력). 먹일수록 강해진다</small></div>
   <div><span>의심</span><b>${Math.round(s.sus)}</b><i class="pbar s"><i style="width:${s.sus}%"></i></i><small>간수장이 마왕의 ${Math.round(C.CFG.sus.from * 100)}%를 넘으면 쌓인다. 100이면 즉시 마왕전. 먹이면 내려간다</small></div></div>
   <div class="entry">${C.entries().map(u => `<img src="${C.img(u)}" title="${u.name}">`).join('') || '<small>엔트리 없음</small>'}</div>
-  <div class="castle-btns"><button id="btn-drink">간수장이 엑기스를 마신다 <small>Lv${s.lv} · 보유 ${s.essence}</small></button>
+  <div class="castle-btns"><button id="btn-secret">협회 정보를 마왕에게 알린다 <small>보유 ${s.secrets || 0} · 의심 −${C.CFG.pact.repSus} · 이번 달 토벌대 −${Math.round(C.CFG.pact.repCut * 100)}% · 협회 관계 −${C.CFG.pact.repRel}</small></button><button id="btn-drink">간수장이 엑기스를 마신다 <small>Lv${s.lv} · 보유 ${s.essence}</small></button>
   ${s.over ? `<button id="btn-new" class="primary">처음부터 <small>${({ true: '진엔딩', lose: '패배', free: '해방', doom: '인류 멸망', trial: '체험판 끝' })[s.over]}</small></button>` : '<button id="btn-castle" class="primary danger">마왕성에 도전</button>'}</div></div><div class="castle-r"><img src="cg/_npc/${s.sus >= 60 ? 'N01b_demon_beast' : 'N01a_demon_lord'}.webp" onerror="this.style.display='none'"><div class="cr-t"><b>마왕</b><span>${s.sus >= 60 ? '……짐의 입에 들어와야 할 것이 어디로 사라지고 있지?' : '간수장. 감옥 고기는 살쪘느냐.'}</span></div></div></div></div>`;
   $('#btn-drink').onclick = () => run(C.heroDrink());
+  $('#btn-secret').onclick = () => run(C.reportSecret());
   const b = $('#btn-castle'); if (b) b.onclick = () => { if (confirmTwice(b)) run({ lines: C.castle() }); };
   const n = $('#btn-new'); if (n) n.onclick = start;
 }
@@ -243,6 +244,9 @@ function openSheet(u) {
       inDorm ? '' : Object.entries(C.CFG.meal).map(([k, m]) => { const has = (h.cg.feeding || []).includes(m.code); return `<button class="tile meal ${(u.meal || 'dog') === k ? 'on' : ''}" data-a="meal:${k}">${has ? `<img src="${C.img(u, m.code)}" loading="lazy">` : `<span class="noimg">${m.ko[0]}</span>`}<div class="t-l"><b>급식: ${m.ko}${(u.meal || 'dog') === k ? ' ✔' : ''}</b><small>하루 ${m.cost}G · 체력+${m.hp}</small></div></button>`; }).join(''),
       !C.CFG.dormOn ? '' : inDorm ? tile('gift', '선물', `호감도+10 · 100G`, ['gift', 'fullmoon']) : tile('dorm', '숙소에 들이기', '호감도가 열림 · 엔트리', ['gift']),
       u.envoy ? tile('release', '풀어 주기 — 협회와 밀약', '협회 판로가 열림 · 돈↑ · 대신 팔 때마다 마왕 의심↑') : '',
+      u.envoy ? tile('torture2', '사자 강한 고문', `체력−${C.CFG.pact.hHp} · 협회의 비밀을 캔다 (보유 ${s.secrets || 0}) → 마왕에게 알리면 의심↓·토벌대↓ · 죽을 수 있음`) : '',
+      u.envoy ? tile('x:meat', '사자를 바로 고기로', '오크 도축장으로 · 다음 달 다른 사자가 온다') : '',
+      u.envoy ? tile('torture', '사자 고문', `체력−${C.CFG.pact.tHp} · 협회 단가를 털어놓음 → 밀약 후 협회 판매가 +5% (최대 +25%, 지금 +${Math.round((s.pactBonus || 0) * 100)}%) · 죽으면 다음 달 다른 사자`) : '',
       tile('train', '조교', `체력−20 · 내구도−${C.CFG.dur.train} · 힘↑`), tile('ess', '엑기스 먹이기', `품↑ (보유 ${s.essence})`),
       u.generic ? '' : tile('ench', '인챈트', '네임드 10명 이상 · 초월로'),
       !C.CFG.dormOn ? '' : inDorm ? tile('entry', u.entry ? '예비로 돌리기' : '엔트리에 넣기', u.entry ? '마왕성에 안 나감' : `엔트리 ${C.entries().length}/${C.CFG.jail.entry}`) : '',
@@ -271,7 +275,7 @@ function openSheet(u) {
     if (b.classList.contains('lock')) return toast(b.querySelector('small').textContent, true);
     if (a.startsWith('meal:')) { if ((u.meal || 'dog') === a.slice(5)) return; const r = C.setMeal(u, a.slice(5)); save(); closeSheet(); render(); return play(r.lines); }
     if (a.startsWith('x:')) { if (st().dorm.includes(u) && !b.dataset.armed) { b.dataset.armed = 1; b.querySelector('small').textContent = '숙소의 아이입니다. 한 번 더 누르면 내보냄'; return; } if (a === 'x:meat') return meatChoice(u); return run(C.act(u, a.slice(2))); }
-    const r = { release: () => C.releaseEnvoy(u), gift: () => C.gift(u), dorm: () => { const r = C.dormIn(u); if (r.full) { swapChoice(u); return {}; } return r; }, train: () => C.train(u), ess: () => C.feedEssence(u), ench: () => C.enchant(u), out: () => C.dormOut(u), entry: () => C.setEntry(u) }[a]();
+    const r = { release: () => C.releaseEnvoy(u), torture: () => C.tortureEnvoy(u), torture2: () => C.tortureEnvoyHard(u), gift: () => C.gift(u), dorm: () => { const r = C.dormIn(u); if (r.full) { swapChoice(u); return {}; } return r; }, train: () => C.train(u), ess: () => C.feedEssence(u), ench: () => C.enchant(u), out: () => C.dormOut(u), entry: () => C.setEntry(u) }[a]();
     if (r && r.err) return toast(r.err, true);
     save(); if (r && r.lines) { closeSheet(); play(r.lines); } else { render(); openSheet(u); }
   });
