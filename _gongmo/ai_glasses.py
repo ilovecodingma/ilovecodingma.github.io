@@ -42,7 +42,9 @@ def pages(page):
         d = _load(os.path.basename(f)[:-5])
         if d:
             series.append(d)
-    if not series:
+    if not series:   # 2026-12-15 편이 모두 내려가면 빈 허브도 내린다(링크 0·사이트맵 밖)
+        import shutil
+        shutil.rmtree(os.path.join(os.path.dirname(HERE), 'ai-glasses'), ignore_errors=True)
         return []
     rel = [d for d in (_load(s) for s in RELATED) if d]
     li = ''.join(_li(d, f'<b class="agn">{i}편</b> ') for i, d in enumerate(series, 1))
