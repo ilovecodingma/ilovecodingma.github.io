@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-15 15:00",
+ "updated": "2026-12-15 16:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -9196,19 +9196,6 @@
    "expires": ""
   },
   {
-   "query": "기초연금 2026",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/basic-pension/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "출산 지원금 총정리",
    "tier": "장기",
    "signal": [
@@ -13707,19 +13694,6 @@
    "expires": ""
   },
   {
-   "query": "유류세 인하 기한",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/fuel-tax-cut-until-when/",
-   "registered": "2026-11-06",
-   "expires": ""
-  },
-  {
    "query": "청약 1순위 조건·예치금",
    "tier": "장기",
    "signal": [
@@ -13898,19 +13872,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/homeless-household-member-definition/",
-   "registered": "2026-11-06",
-   "expires": ""
-  },
-  {
-   "query": "근로장려금 기한 후 신청",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/eitc-late-apply-95-percent/",
    "registered": "2026-11-06",
    "expires": ""
   },
@@ -14236,19 +14197,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/unemployment-benefit-overseas-travel-during-period/",
-   "registered": "2026-11-06",
-   "expires": ""
-  },
-  {
-   "query": "조기재취업수당",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/early-reemployment-allowance-conditions-amount/",
    "registered": "2026-11-06",
    "expires": ""
   },
@@ -15483,7 +15431,7 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "/money/guide/seollal-2027-train-ticket-booking-schedule/",
+   "page": "/money/guide/seollal-2027-train-ticket-booking-date/",
    "registered": "2026-11-19",
    "expires": ""
   },
@@ -15887,19 +15835,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/minimum-wage-2027-weekly-holiday-pay-table-guide/",
-   "registered": "2026-12-03",
-   "expires": ""
-  },
-  {
-   "query": "근로장려금 소득·재산 기준표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/eitc-income-asset-criteria-table-guide/",
    "registered": "2026-12-03",
    "expires": ""
   },
@@ -17152,19 +17087,6 @@
    "expires": ""
   },
   {
-   "query": "최저임금 미달 지급 처벌·신고 (2026)",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/minimum-wage-violation-penalty-report-2026/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
    "query": "12월 25일·1월 1일 근무 수당 (2026)",
    "tier": "장기",
    "signal": [
@@ -17290,7 +17212,7 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "/money/guide/financial-income-comprehensive-tax-20m-interest-tax-guide/",
+   "page": "/money/guide/financial-income-comprehensive-tax-20-million-guide/",
    "registered": "2026-12-09",
    "expires": ""
   },
@@ -17399,19 +17321,6 @@
    "expires": ""
   },
   {
-   "query": "여권 발급 수수료 2026",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/passport-fee-2026-march-increase-table-guide/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
    "query": "국제운전면허증 발급",
    "tier": "장기",
    "signal": [
@@ -17420,7 +17329,7 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "/money/guide/international-driving-permit-issue-guide/",
+   "page": "/money/guide/international-driving-permit-apply-guide/",
    "registered": "2026-12-09",
    "expires": ""
   },
@@ -17529,19 +17438,6 @@
    "expires": ""
   },
   {
-   "query": "영유아 건강검진 8차",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/infant-health-checkup-8-stages-schedule/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
    "query": "예방접종 피해보상 신청",
    "tier": "장기",
    "signal": [
@@ -17555,19 +17451,6 @@
    "expires": ""
   },
   {
-   "query": "실손24 청구",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/silson24-claim-how-to-2026/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
    "query": "65세 폐렴구균 무료접종",
    "tier": "장기",
    "signal": [
@@ -17576,7 +17459,7 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "/money/guide/senior-pneumococcal-ppsv23-free-vaccine-1961-guide/",
+   "page": "/money/guide/pneumococcal-vaccine-65-free-2026/",
    "registered": "2026-12-09",
    "expires": ""
   },
@@ -19869,19 +19752,6 @@
    "expires": ""
   },
   {
-   "query": "청년 생애 첫 국민연금 보험료 지원",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/nps-youth-first-premium-support-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "국민연금 군복무 크레딧 확대",
    "tier": "장기",
    "signal": [
@@ -21936,19 +21806,6 @@
    "expires": ""
   },
   {
-   "query": "국민연금 지역가입자 보험료 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/nps-regional-premium-2027-rate-10-calc/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "저소득 지역가입자 국민연금 보험료 지원",
    "tier": "장기",
    "signal": [
@@ -21958,19 +21815,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/nps-low-income-regional-premium-support-50/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "군복무 크레딧 2027 복무기간 전체",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/nps-military-service-credit-2027-full-period/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -23275,19 +23119,6 @@
    "expires": ""
   },
   {
-   "query": "국가장학금 1차 마감",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/national-scholarship-2027-first-round-jan-7-deadline-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "노인일자리 2027 모집",
    "tier": "장기",
    "signal": [
@@ -23340,19 +23171,6 @@
    "expires": ""
   },
   {
-   "query": "육아수당·출산수당 신설 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/childcare-allowance-non-employment-insurance-150-2027-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "두루누리 2027 확대",
    "tier": "장기",
    "signal": [
@@ -23362,19 +23180,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/durunuri-2027-expansion-179-9-man-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "2027 국민연금·기초연금 지급일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/nps-basic-pension-payment-dates-2027-calendar/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -23821,19 +23626,6 @@
    "expires": ""
   },
   {
-   "query": "4시간 근무 휴게시간 개정 12월 10일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/labor-standards-act-article54-4hour-break-dec10-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "2027년 1월 장애인 고용부담금 부담기초액",
    "tier": "장기",
    "signal": [
@@ -23843,19 +23635,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/disability-employment-levy-base-amount-jan-2027-filing/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 시급별 월급·연봉 환산표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/hourly-wage-to-monthly-salary-table-2027/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -24012,19 +23791,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/long-term-care-home-benefit-limit-2027-48-visits/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 복지부 예산안 달라지는 복지",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/welfare-2027-budget-changes-checklist/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -24315,32 +24081,6 @@
    "expires": ""
   },
   {
-   "query": "2026 증시 폐장일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/stock-market-closing-day-2026-dec-30/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2026 제야의 종",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/bosingak-jeyaui-jong-2026-schedule/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "2027 해돋이 시각",
    "tier": "장기",
    "signal": [
@@ -24363,19 +24103,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/seollal-2027-parcel-special-delivery-period/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 설 고속도로 통행료",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/seollal-2027-highway-toll-free-period/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -24458,19 +24185,6 @@
    "expires": ""
   },
   {
-   "query": "리모델링 동의율 70% 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/remodeling-consent-70-percent-2027-housing-act/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "보금자리론 신혼 소득요건",
    "tier": "장기",
    "signal": [
@@ -24545,19 +24259,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/daily-worker-unemployment-benefit-conditions-1-3-rule/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "65세 이후 고용과 실업급여",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/unemployment-benefit-age-65-after-hired-rule/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -25498,19 +25199,6 @@
    "expires": ""
   },
   {
-   "query": "청년도약계좌 갈아타기",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/youth-leap-to-future-savings-switch-steps/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "청년월세 2027 소득기준 완화",
    "tier": "장기",
    "signal": [
@@ -25884,19 +25572,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/senior-denture-nhis-65-30-percent-7-years-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "어르신 독감 무료접종 일정",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/senior-flu-free-shot-2026-2027-season-dates-guide/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -26473,32 +26148,6 @@
    "expires": ""
   },
   {
-   "query": "세대주 변경 신고 2026",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/household-head-change-correction-report-14days-gov24-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "여권 재발급 정부24 온라인",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/passport-reissue-gov24-online-8-workdays-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "여권 사진 규격 2026",
    "tier": "장기",
    "signal": [
@@ -26521,19 +26170,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/name-change-report-1month-family-register-passport-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "가족관계 증명서 5종 차이",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/family-register-five-certificates-general-detail-comparison-guide/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -27006,19 +26642,6 @@
    "expires": ""
   },
   {
-   "query": "사적연금 수령 세율",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/private-pension-1500-separate-tax-withholding-rates-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "청년 세제 개편안",
    "tier": "장기",
    "signal": [
@@ -27067,19 +26690,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/disability-pension-supplement-by-type-table-2026/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "발달재활서비스 바우처 금액표 2026",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/development-rehab-voucher-amount-by-income-2026/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -27522,19 +27132,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/age-17-18-19-2027-birth-year-id-license-vote/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "1962년생 기초연금 신청 시기",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/basic-pension-age-65-1962-born-2027-apply-month/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -28930,19 +28527,6 @@
    "expires": ""
   },
   {
-   "query": "2027 최저임금 실수령액",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/2027-minimum-wage-net-pay-deductions/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
    "query": "2027 최저임금 인상률",
    "tier": "장기",
    "signal": [
@@ -29567,19 +29151,6 @@
    "expires": ""
   },
   {
-   "query": "자동차세 연납 환급 기간",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/car-tax-prepay-refund-period-sold-scrapped-2027/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
    "query": "자동차세 1월 납부",
    "tier": "장기",
    "signal": [
@@ -29615,32 +29186,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/car-tax-prepay-lookup-did-i-prepay-2027/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "자동차세 연납 공제율",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/car-tax-prepay-deduction-rate-law-5-percent-2027/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "위택스 자동차세 납부",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/car-tax-wetax-payment-dec-31-second-period-2026/",
    "registered": "2026-12-14",
    "expires": ""
   },
@@ -29970,6 +29515,45 @@
    "expires": ""
   },
   {
+   "query": "자동차세 연납 할인 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/car-tax-prepay-discount-calculator/",
+   "registered": "2026-12-15",
+   "expires": ""
+  },
+  {
+   "query": "일반직 공무원 봉급 조회기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/civil-servant-pay-step-calculator/",
+   "registered": "2026-12-15",
+   "expires": ""
+  },
+  {
+   "query": "사업주 4대보험 부담액 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/employer-four-insurance-calculator-2027/",
+   "registered": "2026-12-15",
+   "expires": ""
+  },
+  {
    "query": "4대보험 계산기 2027",
    "tier": "장기",
    "signal": [
@@ -30006,6 +29590,19 @@
    "status": "작성",
    "page": "/money/tools/gift-tax-calculator-2026/",
    "registered": "2026-11-12",
+   "expires": ""
+  },
+  {
+   "query": "고향사랑기부 세액공제·답례품 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/hometown-donation-tax-credit-calculator/",
+   "registered": "2026-12-15",
    "expires": ""
   },
   {
@@ -30048,6 +29645,32 @@
    "expires": ""
   },
   {
+   "query": "경찰·소방 공무원 봉급 조회기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/police-fire-pay-step-calculator/",
+   "registered": "2026-12-15",
+   "expires": ""
+  },
+  {
+   "query": "공안직 공무원 봉급 조회기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/public-security-pay-step-calculator/",
+   "registered": "2026-12-15",
+   "expires": ""
+  },
+  {
    "query": "교사 호봉 봉급 조회기",
    "tier": "장기",
    "signal": [
@@ -30084,6 +29707,19 @@
    "status": "작성",
    "page": "/money/tools/year-end-tax-settlement-calculator-2026/",
    "registered": "2026-11-12",
+   "expires": ""
+  },
+  {
+   "query": "띠·삼재 확인기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/zodiac-samjae-2027-calculator/",
+   "registered": "2026-12-15",
    "expires": ""
   },
   {
