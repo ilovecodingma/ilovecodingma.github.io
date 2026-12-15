@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-15 18:00",
+ "updated": "2026-12-15 19:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -29827,7 +29827,7 @@
    ],
    "score": 7,
    "status": "작성",
-   "page": "",
+   "page": "/money/guide/national-scholarship/",
    "registered": "2026-11-03",
    "expires": "2026-12-29"
   },
@@ -29889,7 +29889,7 @@
    ],
    "score": 6,
    "status": "작성",
-   "page": "/money/guide/resident-certificate/",
+   "page": "",
    "registered": "2026-11-03",
    "expires": "2026-12-29"
   },
@@ -30243,7 +30243,7 @@
    ],
    "score": 5,
    "status": "작성",
-   "page": "",
+   "page": "/money/guide/resident-certificate/",
    "registered": "2026-11-03",
    "expires": "2026-12-29"
   },
@@ -30658,7 +30658,7 @@
    ],
    "score": 4,
    "status": "작성",
-   "page": "/money/guide/national-scholarship-payment-date/",
+   "page": "/money/guide/national-scholarship/",
    "registered": "2026-11-03",
    "expires": "2026-12-29"
   },
@@ -31523,7 +31523,7 @@
    ],
    "score": 3,
    "status": "작성",
-   "page": "",
+   "page": "/money/guide/national-scholarship/",
    "registered": "2026-11-03",
    "expires": "2026-12-29"
   },
