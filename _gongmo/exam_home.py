@@ -97,24 +97,23 @@ def _stats():
 def hero(ic):
     stats = _stats()
     chips = ''.join(f'<a href="/exam/{i}/">{E(n)}</a>' for n, i in CHIPS if _exists(f'/exam/{i}/'))
-    return ('<div class="ct"><div class="ct-tick" aria-hidden="true"><div class="ct-tick-in"><span>니 점수에 잠이 오냐</span><span>남들은 이미 뭐 땄다더라</span><span>그래서 취직하겠냐</span><span>이거라도 해야 먹고살지 않겠냐</span><span>지금 자면 내일은 라면 한 봉지에 2,000원이다</span><span>학점도 월급도 그 모양인데</span><span>니 점수에 잠이 오냐</span><span>남들은 이미 뭐 땄다더라</span><span>그래서 취직하겠냐</span><span>이거라도 해야 먹고살지 않겠냐</span><span>지금 자면 내일은 라면 한 봉지에 2,000원이다</span><span>학점도 월급도 그 모양인데</span></div></div><canvas id="ct-bg" aria-hidden="true"></canvas><section class="ct-hero" aria-labelledby="h2-t"><div>'
+    return ('<div class="ct"><div class="ct-tick" aria-hidden="true"><div class="ct-tick-in"><span>이번 달 접수 일정부터 확인</span><span>오늘 한 문제만 풀어도 충분</span><span>시험 D-day를 한눈에</span><span>지원금·공모전 마감도 같이</span><span>퇴근 후 30분 공부 계획</span><span>자격증 하나씩 차근차근</span><span>이번 달 접수 일정부터 확인</span><span>오늘 한 문제만 풀어도 충분</span><span>시험 D-day를 한눈에</span><span>지원금·공모전 마감도 같이</span><span>퇴근 후 30분 공부 계획</span><span>자격증 하나씩 차근차근</span></div></div><canvas id="ct-bg" aria-hidden="true"></canvas><section class="ct-hero" aria-labelledby="h2-t"><div>'
             '<h1 id="h2-t">가난한 박과장과 <b>헬조선 <mark>살아남기</mark></b></h1>'
-            '<p class="lead">남들은 이미 뭐 땄다더라. 니는 아직 아무것도 안 했지? 일정 보고, 문제 풀고, 따.</p>'
+            '<p class="lead">시험 접수일과 시험일, 기출 문제, 지원금·공모전 마감을 한곳에 모았습니다. 일정을 확인하고, 문제를 풀고, 자격증을 따 보세요.</p>'
 
             '<form class="h2-s" role="search" action="/wiki/"><div class="row"><label class="sr" for="hs">검색 범위</label><select id="hs"><option value="">전체</option><option value="c">공모전</option><option value="a">지원금</option><option value="w">가이드</option><option value="r">식단</option></select>'
-            '<label class="sr" for="hq">검색어</label><input id="hq" type="search" placeholder="뭘 딸 건지부터 검색해 (한능검, 토익, 컴활)" autocomplete="off" enterkeyhint="search"><button type="submit" class="go">검색</button></div>'
+            '<label class="sr" for="hq">검색어</label><input id="hq" type="search" placeholder="시험·자격증 검색 (한능검, 토익, 컴활)" autocomplete="off" enterkeyhint="search"><button type="submit" class="go">검색</button></div>'
             '<div class="res" id="hr" aria-live="polite"></div></form>'
             f'<div class="ct-chips"><small>자주 찾는 시험</small>{chips}</div>{stats}</div>'
-            '<div class="ct-ruri"><img src="/assets/ruri/o_sn_point.webp" width="260" height="360" alt="박과장의 전속 비서 루리"><span class="ct-stamp">아직도<br>안 배움?</span></div></section>'
-            '<div class="ct-paths"><a href="/park/"><b>자기개발</b><span>아직도 아무것도 안 했냐</span></a>'
-            '<a href="/exam/"><b>자격증·시험</b><span>남들은 이미 땄다더라</span></a></div>'
+            '<div class="ct-ruri"><img src="/assets/ruri/o_sn_point.webp" width="260" height="360" alt="박과장의 전속 비서 루리"><span class="ct-stamp">오늘도<br>한 걸음</span></div></section>'
+            '<div class="ct-paths"><a href="/park/"><b>자기개발</b><span>AI·코딩·글쓰기·습관</span></a>'
+            '<a href="/exam/"><b>자격증·시험</b><span>접수·시험일·합격 발표</span></a></div>'
 
             '<nav class="ct-tabs" aria-label="바로가기"><a href="/park/">자기개발</a><a href="/exam/">전체 시험 일정</a><a href="/exam/bank/">문제은행</a><a href="/exam/articles/">시험 글</a>'
             '<a href="/issue/">시험 뉴스</a><a href="/contest/">공모전</a><a href="/diet/">식단</a><a href="/plaza/">이야기방</a><a href="/wiki/">위키</a></nav>')
 
 
-WEIRD = {'자기개발': '일단 뭐라도 배워라', '분야별로 찾기': '니가 뭘 따야 하는지도 모르지?', '다가오는 시험': '곧 터진다. 원서는 냈냐',
-         '문제은행': '문제나 풀어', '시험 뉴스·글': '알고나 있어라', '공모전': '스펙 없으면 이거라도 내라'}
+WEIRD = {}   # 2026-12-15 애드센스 품질: 조롱조 소제목(「니가 뭘 따야 하는지도 모르지?」 등) 제거
 
 
 def _hd(t, more):
@@ -131,13 +130,13 @@ def sections(ctx, ic):
     out = hero(ic)
     out += '<section class="ct-sec"><div id="d3"></div><script defer src="/assets/daily/d3.js?v=1"></script></section>'
     out += ('<section class="ct-sec" id="join"><div class="ct-hd"><h2>가입하면 해주는 것 <small>전부 무료</small></h2></div><ul class="ct-grid">'
-            '<li><a class="ct-card" href="/me/"><span class="d far">상태창</span><h3>헬조선 생존 확률</h3><p>능력치 6개와 레벨. 활동할 때마다 바뀐다</p></a></li>'
-            '<li><a class="ct-card" href="/me/"><span class="d far">플랜</span><h3>목표 · 기한 · 할 일</h3><p>시험·자격증·습관 중 골라라. 짜 준다</p></a></li>'
-            '<li><a class="ct-card" href="/app/"><span class="d far">퀘스트</span><h3>오늘의 퀘스트 알림</h3><p>앱 깔면 목표에 맞게 폰으로 던진다</p></a></li>'
-            '<li><a class="ct-card" href="/exam/bank/"><span class="d far">기록</span><h3>점수 · 틀린 문제 저장</h3><p>폰·PC 어디서든 이어서 푼다</p></a></li>'
-            '<li><a class="ct-card" href="/me/"><span class="d far">업적</span><h3>목표 달성 업적</h3><p>해내면 준다. 칭찬은 안 한다</p></a></li>'
-            '<li><a class="ct-card" href="/me/"><span class="d far">요청</span><h3>없는 목표 추가 요청</h3><p>말하면 하루 안에 플랜을 넣는다</p></a></li></ul>'
-            '<p style="margin:14px 0"><button type="button" class="ct-join" onclick="if(window.JUP&&JUP.authModal){JUP.authModal(function(){location.href=&#39;/me/&#39;})}else{location.href=&#39;/me/&#39;}" style="padding:12px 26px;border:0;border-radius:12px;background:linear-gradient(90deg,#6c7bff,#ff5c9a);color:#fff;font-weight:800;font-size:16px;cursor:pointer">가입하고 살아남기</button></p></section><script>try{if(localStorage.getItem("jupjup_tok"))document.getElementById("join").hidden=true}catch(e){}</script>')
+            '<li><a class="ct-card" href="/me/"><span class="d far">상태창</span><h3>나의 학습 상태</h3><p>능력치 6개와 레벨이 활동할 때마다 쌓입니다</p></a></li>'
+            '<li><a class="ct-card" href="/me/"><span class="d far">플랜</span><h3>목표 · 기한 · 할 일</h3><p>시험·자격증·습관 중 고르면 계획을 짜 드립니다</p></a></li>'
+            '<li><a class="ct-card" href="/app/"><span class="d far">퀘스트</span><h3>오늘의 퀘스트 알림</h3><p>앱을 설치하면 목표에 맞는 알림을 보내 드립니다</p></a></li>'
+            '<li><a class="ct-card" href="/exam/bank/"><span class="d far">기록</span><h3>점수 · 틀린 문제 저장</h3><p>휴대폰과 PC 어디서든 이어서 풀 수 있습니다</p></a></li>'
+            '<li><a class="ct-card" href="/me/"><span class="d far">업적</span><h3>목표 달성 업적</h3><p>목표를 이루면 업적이 기록됩니다</p></a></li>'
+            '<li><a class="ct-card" href="/me/"><span class="d far">요청</span><h3>없는 목표 추가 요청</h3><p>요청하시면 하루 안에 계획을 추가합니다</p></a></li></ul>'
+            '<p style="margin:14px 0"><button type="button" class="ct-join" onclick="if(window.JUP&&JUP.authModal){JUP.authModal(function(){location.href=&#39;/me/&#39;})}else{location.href=&#39;/me/&#39;}" style="padding:12px 26px;border:0;border-radius:12px;background:linear-gradient(90deg,#6c7bff,#ff5c9a);color:#fff;font-weight:800;font-size:16px;cursor:pointer">무료로 가입하기</button></p></section><script>try{if(localStorage.getItem("jupjup_tok"))document.getElementById("join").hidden=true}catch(e){}</script>')
     # 2026-11-27 사용자 「이거 메인에서 없애」: 자기개발(AI 에이전트 서비스·개발 지식·기술 블로그) 블록 제거 — 주소는 그대로
     tiles = ''
     for nm, sub, keys in CATS12:
@@ -145,9 +144,9 @@ def sections(ctx, ic):
         href = '/park/' if nm == '자기개발' else '/exam/'
         n = n or (1 if nm == '자기개발' else 0)
         tiles += (f'<a class="ct-cat{"" if n else " off"}" href="{href}"><b>{E(nm)}</b><span>{E(sub)}</span>'
-                  f'<em>{("공부나 해" if nm == "자기개발" else f"{n}개 시험 일정") if n else "준비 중"}</em></a>')
+                  f'<em>{("AI·코딩·습관" if nm == "자기개발" else f"{n}개 시험 일정") if n else "준비 중"}</em></a>')
     out += '<section class="ct-sec">' + _hd('분야별로 찾기', ('/exam/', '전체 일정')) + f'<div class="ct-cats">{tiles}</div></section>'
-    out += '<div class="ct-tape" aria-hidden="true"><span>남들은 이미 땄다 · 니는? · 남들은 이미 땄다 · 니는? · 남들은 이미 땄다 · 니는? · 남들은 이미 땄다 · 니는? · </span></div>'
+    out += '<div class="ct-tape" aria-hidden="true"><span>일정 확인 · 문제 풀이 · 자격증 취득 · 일정 확인 · 문제 풀이 · 자격증 취득 · 일정 확인 · 문제 풀이 · 자격증 취득 · </span></div>'
     up = _upcoming(ex)
     if up:
         li = ''
@@ -155,7 +154,7 @@ def sections(ctx, ic):
             tag = '오늘' if dday == 0 else f'D-{dday}'
             far = '' if dday <= 30 else ' far'
             li += (f'<li><a class="ct-card" href="/exam/{E(x["id"])}/"><span class="d{far}">{tag}</span>'
-                   f'<h3>{E(x["name"])}</h3><p>{E(x.get("exam_date") or "")} · {E(x.get("category") or "")}' + (' · 원서는 냈냐' if dday <= 14 else '') + '</p></a></li>')
+                   f'<h3>{E(x["name"])}</h3><p>{E(x.get("exam_date") or "")} · {E(x.get("category") or "")}' + (' · 접수 확인' if dday <= 14 else '') + '</p></a></li>')
         out += '<section class="ct-sec">' + _hd('다가오는 시험', ('/exam/', '시험 일정 전체')) + f'<ul class="ct-grid">{li}</ul></section>'
     bk = _banks()
     ar = _articles()

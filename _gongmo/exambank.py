@@ -49,11 +49,11 @@ JS = r'''<script>(function(){var el=document.getElementById('bk-data');if(!el)re
 var sheet=document.getElementById('bk-sheet'),res=document.getElementById('bk-res'),clock=document.getElementById('bk-clock'),gb=document.getElementById('bk-grade'),rs=document.getElementById('bk-reset'),setup=document.getElementById('bk-setup'),info=document.getElementById('bk-info'),nin=document.getElementById('bk-n'),bar=document.getElementById('bk-gbar');
 var cfg={n:'all',m:'p',o:'seq',r:'all'},order=[],timed=false,tmr=null,tleft=0,tstart=0,graded=false,SEC=D.sec_per_q||60;
 var IMG='/assets/ruri/o_sn_smirk_s.webp',FB='/assets/ruri/o_present_s.webp';
-var WR=['이걸 틀려? 남들은 이미 땄다더라.','이 점수로 취직하겠냐?','찍었냐? 찍어도 이건 안 틀리겠다.','틀렸어. 해설 읽어. 읽으라고 써 놨으니까.','이거라도 해야 먹고살지 않겠냐?','아깝지도 않냐. 그냥 몰랐던 거잖아.','시험장에서 이러면 올해도 끝이다.','이 정도는 외우고 와야지. 누가 대신 풀어 주냐?'];
+var WR=['아쉽게 틀렸어요. 해설을 읽고 다시 풀어 보세요.','헷갈리기 쉬운 문제예요. 해설의 핵심만 기억해 두세요.','이 문제는 시험에 자주 나옵니다. 한 번 더 풀어 보세요.','틀린 문제는 오답 노트에 저장됩니다.'];
 function nag(p,w){var tk;try{tk=localStorage.getItem('jupjup_tok')}catch(e){}
 if(tk)return '<p class="nt">틀린 문제 '+w+'개 기록했다. 상태창에 반영된다.</p>';
-var L=p>=90?'점수는 나쁘지 않네. 근데 이거 저장 안 된다. 다음에 또 처음부터다.':p>=60?'그렇게 해서 살아남겠냐? 틀린 '+w+'개는 이 브라우저에만 남는다.':'이 점수로 살아남겠냐? 틀린 '+w+'개, 이대로 두면 시험장에서 또 틀린다.';
-return '<div class="nag"><b>'+L+'</b><p>가입하면 점수와 틀린 문제가 계정에 쌓이고, 헬조선 생존 확률이 나온다. 목표를 정하면 플랜이랑 오늘의 퀘스트도 던져 준다. 전부 무료다.</p><div class="bar"><button id="b-join">가입하고 살아남기</button></div></div>'+'<p class="nt">틀린 문제 '+w+'개는 이 브라우저에만 저장돼.</p>'}
+var L=p>=90?'좋은 점수예요. 가입하면 기록이 계속 남습니다.':'틀린 '+w+'개를 저장해 두고 다시 풀어 보세요.';
+return '<div class="nag"><b>'+L+'</b><p>가입하면 점수와 틀린 문제가 계정에 저장되고, 목표를 정하면 학습 계획과 오늘의 문제를 보내 드립니다. 모두 무료입니다.</p><div class="bar"><button id="b-join">무료로 가입하기</button></div></div>'+'<p class="nt">틀린 문제 '+w+'개는 이 브라우저에만 저장됩니다.</p>'}
 function pick(a){return a[Math.floor(Math.random()*a.length)]}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function ru(t){return '<div class="ru"><img src="'+IMG+'" width="56" height="78" alt="비웃는 루리" onerror="this.onerror=null;this.src=\''+FB+'\'"><p>'+esc(t)+'</p></div>'}
@@ -61,7 +61,7 @@ function fmt(s){s=Math.max(0,s);var m=Math.floor(s/60),r=s%60;return m+':'+(r<10
 function sv(w){try{localStorage.setItem(key,JSON.stringify(w))}catch(e){}}function ld(){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return[]}}
 function all(){return Q.map(function(_,i){return i})}
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
-function verdict(p,to){if(to)return '시간 초과. 시험장은 안 기다려 준다.';if(p>=90)return '니가? 만점이라고? 남들은 이미 땄다.';if(p>=70)return '그 점수로 취직하겠냐. 틀린 거나 다시 풀어.';if(p>=40)return '이 점수에 잠이 오냐?';return '기초부터 다시 해. 지금 자면 내년에도 똑같다.'}
+function verdict(p,to){if(to)return '시간이 끝났어요. 실제 시험 시간에 맞춰 연습해 보세요.';if(p>=90)return '아주 잘했어요. 이 실력이면 합격권입니다.';if(p>=70)return '좋아요. 틀린 문제만 다시 보면 됩니다.';if(p>=40)return '절반 정도 맞혔어요. 해설을 읽고 다시 풀어 보세요.';return '기초부터 차근차근 다시 풀어 보세요.'}
 function pool(){return cfg.r==='wrong'?ld().filter(function(i){return Q[i]}):all()}
 function count(){var p=pool().length;var n=cfg.n==='all'?p:parseInt(cfg.n,10);if(!(n>0))n=p;return Math.min(n,p)}
 function refresh(){var n=count();info.textContent=n+'문제 · '+(cfg.m==='t'?'시간제 '+Math.max(1,Math.round(n*SEC/60))+'분 (끝나면 자동 채점)':'시간 제한 없음')+' · '+(cfg.o==='shuf'?'섞어서':'순서대로')}
@@ -86,8 +86,8 @@ function shatter(){var cs=[].slice.call(sheet.querySelectorAll('div.q')),list=or
 cs.forEach(function(c){var r=c.getBoundingClientRect();if(r.bottom<-40||r.top>innerHeight+40)return;var ys=[0,12,26,40,55,70,85,100],pts=ys.map(function(y){return [50+(Math.random()*12-6),y]});
 var L='polygon(0 0,'+pts.map(function(p){return p[0].toFixed(1)+'% '+p[1]+'%'}).join(',')+',0 100%)',R='polygon('+pts.map(function(p){return p[0].toFixed(1)+'% '+p[1]+'%'}).join(',')+',100% 100%,100% 0)';
 [[L,-1],[R,1]].forEach(function(h){var cl=c.cloneNode(true);cl.removeAttribute('id');cl.className='q bk-half';cl.style.cssText='position:fixed;left:'+r.left+'px;top:'+r.top+'px;width:'+r.width+'px;height:'+r.height+'px;margin:0;z-index:99998;pointer-events:none;clip-path:'+h[0]+';--dx:'+(h[1]*(70+Math.random()*130))+'px;--dy:'+(420+Math.random()*420)+'px;--r:'+(h[1]*(8+Math.random()*26))+'deg;animation:bkTear 1.1s cubic-bezier(.45,0,.85,.5) '+(Math.random()*.2)+'s forwards';document.body.appendChild(cl);fx.push(cl)});c.style.visibility='hidden'});
-var tp=document.createElement('div');tp.className='bk-tearmsg';tp.textContent='니가? 만점이라고? 인정 안 해. 다시 풀어.';document.body.appendChild(tp);
-setTimeout(function(){fx.forEach(function(e){e.remove()});tp.remove();render(list,false);[].slice.call(sheet.querySelectorAll('div.q')).forEach(function(c,k){c.style.animation='bkHand .7s cubic-bezier(.2,1.2,.4,1) '+(k*.09)+'s both'});res.innerHTML=ru('니가? 만점이라고? 새 시험지 줄 테니까 다시 풀어.');pocket();setTimeout(function(){[].slice.call(sheet.querySelectorAll('div.q')).forEach(function(c){c.style.animation=''})},700+list.length*90+400)},1500)}
+var tp=document.createElement('div');tp.className='bk-tearmsg';tp.textContent='만점입니다! 다른 문제도 풀어 보세요.';document.body.appendChild(tp);
+setTimeout(function(){fx.forEach(function(e){e.remove()});tp.remove();render(list,false);[].slice.call(sheet.querySelectorAll('div.q')).forEach(function(c,k){c.style.animation='bkHand .7s cubic-bezier(.2,1.2,.4,1) '+(k*.09)+'s both'});res.innerHTML=ru('만점입니다! 새 시험지로 한 번 더 풀어 보세요.');pocket();setTimeout(function(){[].slice.call(sheet.querySelectorAll('div.q')).forEach(function(c){c.style.animation=''})},700+list.length*90+400)},1500)}
 function pocket(){var box=document.createElement('div');box.className='bk-big';box.innerHTML='<div class="bk-sc"><b class="bk-one">1</b><span class="bk-zz">00점</span></div><img class="bk-rr" src="/assets/ruri/sc_perfect_1.webp" alt=""><i class="bk-bub"></i>';res.insertBefore(box,res.firstChild);
 var one=box.querySelector('.bk-one'),rr=box.querySelector('.bk-rr'),bub=box.querySelector('.bk-bub'),zz=box.querySelector('.bk-zz');
 function say(t){bub.textContent=t;bub.style.opacity=1}
@@ -96,7 +96,7 @@ var a=rr.animate([{transform:'translateX(160%) rotate(14deg)',opacity:0},{transf
 a.onfinish=function(){say('이게 뭐야? 1이 붙어 있네?');setTimeout(function(){var r1=one.getBoundingClientRect(),r2=rr.getBoundingClientRect(),dx=r2.left+r2.width*.55-r1.left-r1.width/2,dy=r2.top+r2.height*.72-r1.top-r1.height/2;
 one.style.position='relative';one.style.zIndex=5;var b=one.animate([{transform:'none',opacity:1},{transform:'translate(-18px,-70px) rotate(-20deg) scale(1.2)',opacity:1,offset:.35},{transform:'translate('+dx+'px,'+dy+'px) rotate(300deg) scale(.15)',opacity:.9}],{duration:900,easing:'ease-in',fill:'forwards'});
 b.onfinish=function(){one.style.visibility='hidden';rr.animate([{transform:'none'},{transform:'scale(1.06,.94)'},{transform:'none'}],{duration:260});zz.animate([{transform:'none'},{transform:'translateX(-8px)'},{transform:'none'}],{duration:300});
-setTimeout(function(){say('0점이네 ㅋ');setTimeout(function(){say('니가? 만점이라고? 0점인데?')},1700)},900)}},1100)}}
+setTimeout(function(){say('만점 축하해요!');setTimeout(function(){say('다음 문제도 도전해 보세요.')},1700)},900)}},1100)}}
 function gate(){var n=count(),list=pool();if(cfg.o==='shuf')list=shuffle(list);list=list.slice(0,n);if(!list.length){res.innerHTML='<p class="nt">풀 문제가 없어.</p>';return}
 setup.hidden=true;res.innerHTML='<div class="ai"><b>읽고 시작해</b><br>'+(D.method==='rework'?'AI 에이전트들이 실제 기출을 보고 새로 만들었고, 다른 AI 에이전트가 검수했어.':'AI 에이전트가 공식 자료를 보고 새로 만들었고, 다른 AI 에이전트가 검수했어.')+'</div><p class="nt">'+list.length+'문제 · '+(cfg.m==='t'?'시간제 '+Math.max(1,Math.round(list.length*SEC/60))+'분. 시간 끝나면 자동 채점':'시간 제한 없음. 다 풀고 채점')+'</p><div class="bar"><button id="b-go">시작</button><button class="g" id="b-no">설정으로</button></div>';
 document.getElementById('b-go').onclick=function(){render(list,cfg.m==='t');window.scrollTo(0,0)};document.getElementById('b-no').onclick=function(){res.innerHTML='';setup.hidden=false}}
