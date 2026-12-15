@@ -4059,6 +4059,16 @@ def _topic_more(g, GN, top, n=3, hubs=None):
         return ''
 
 
+ISSUE_REDIR = {   # 2026-12-15 서치콘솔 28일 노출이 남은 지난 이슈 주소 → 상시 가이드
+    'suneung-2027-answers-official-by-subject-1119': '/money/guide/suneung-2027-objection-answer/',
+    'suneung-2027-grade-cut-difficulty-answers-1119': '/money/guide/suneung-2027-korean-math-all-grade-cut-1-9-guide/',
+    'holidays-2027-calendar-1104': '/money/guide/public-holidays-2027-calendar-table/',
+    'suneung-score-report-1105': '/money/guide/suneung-2027-score-release-date-check/',
+    'suneung-day-checklist-1104': '/money/guide/suneung-2027-timetable/',
+    'military-enlistment-date-selection-start-1125': '/money/guide/military-enlistment-2027-date-selection-schedule/',
+}
+
+
 def guide_merged_pages():
     """2026-12-15 사용자 「애드센스 받을 수 있게 수정」(전부 진행 승인): 같은 질문에 답하던 중복 가이드는 대표 글로 합치고(kin_guides.json 에서 빼서
     kin_guides_merged.json 에 보관), 옛 주소는 대표 글로 바로 넘긴다(noindex + canonical + 즉시 이동). 되돌리려면 보관 파일의 글을 guides 로 돌려놓으면 됨."""
@@ -4594,6 +4604,14 @@ def issue_json_pages():
         for f_ in os.listdir(idir):
             if f_ != 'kim-jong-un-rumor' and f_ not in keep and os.path.isdir(os.path.join(idir, f_)):
                 shutil.rmtree(os.path.join(idir, f_), ignore_errors=True)   # 보관 기간이 지났거나 원고가 없어진 단기 이슈
+    # 2026-12-15 지난 이슈 중 검색 노출이 남은 주소는 지금 유효한 상시 가이드로 넘긴다(404 대신 이동, noindex+canonical)
+    for _sl, _to in ISSUE_REDIR.items():
+        if _sl in keep:
+            continue
+        page(f'/issue/{_sl}/', '최신 정리 글로 이동', '이 이슈 글은 기간이 지나 최신 정리 글로 옮겼습니다.',
+             f'<meta http-equiv="refresh" content="0; url={_to}"><p>이 이슈 글은 기간이 지나 <a href="{_to}">최신 정리 글</a>로 옮겼습니다.</p>',
+             [('홈', '/'), ('이슈', '/issue/')], noindex=True, canon=_to)
+        NOINDEX.add(f'/issue/{_sl}/')
     if os.path.exists(os.path.join(HERE, 'essays', 'kim-rumor.html')):
         icards.append(('2026-10-21', '<li><div><a href="/issue/kim-jong-un-rumor/">김정은 건강 이상설 보도, 확인된 사실과 출처 정리</a><p>확인된 것과 아닌 것을 나눠 정리했어.</p><small>이슈 · 10/21 기준</small></div></li>'))
     if icards:
