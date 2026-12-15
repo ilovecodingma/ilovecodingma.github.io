@@ -984,6 +984,15 @@ THIN_FORCE_NOINDEX = {'/community/', '/me/', '/plaza/', '/ssul/', '/dev/tag/wind
                       '/fridge/solo/', '/fridge/weather/', '/fridge/c/myeon/', '/fridge/c/bokkeum/', '/fridge/c/jeon/', '/fridge/c/guk/', '/fridge/c/jorim/', '/fridge/c/bap/', '/fridge/c/banchan/', '/fridge/h/full/', '/fridge/h/light/', '/fridge/h/veggie/', '/fridge/h/lowoil/', '/fridge/h/night/', '/fridge/h/protein/'}   # 2026-12-10 사용자 「전략대로」: 고유 본문 140~240자인 냉장고 분류 목록(레시피 상세 /fridge/r/ 는 그대로)   # 2026-11-04 사용자 「애드센스 통과·구글 유입」: 본문 120~530자인 빈 화면·태그·풍자 1건을 검색에서 뺌
 
 
+# 2026-12-15 사용자 「애드센스 받을 수 있게 수정」(전부 진행 승인): 본문 800자 미만이고 30일 방문이 거의 없는 페이지를 검색 제외.
+# 방문 있는 허브(/event/ /issue/ /all/ /price/ /contact/)·교사 임용 일정은 남기고 보강. 되돌리려면 이 집합에서 빼면 됨.
+THIN_1215 = {'/app/', '/dev/tag/static-site/', '/devlog/', '/devlog/2026-11-18/', '/exam/cards/csat-math-1/', '/exam/cards/csat-math-2/', '/exam/cards/electric-basic/', '/exam/cards/fire-science-basic/', '/exam/cards/gsat-style-reasoning/', '/exam/cards/labor-standards-basic/', '/exam/fire-2026/', '/exam/military-civilian-2026-career-5/', '/exam/military-civilian-2026-open-7-9/', '/exam/mma-select-2027-1/', '/exam/mma-select-2027-2/', '/exam/mma-select-2027-3/', '/exam/qnet-gineungsa-2026-2-pilgi-exempt/', '/exam/qnet-gineungsa-2026-2/', '/exam/qnet-gisa-2026-1/', '/exam/qnet-gisa-2026-2/', '/exam/qnet-gisa-2026-3/', '/exam/qnet-realtor-37/', '/exam/susi-2027/', '/fridge/q/autumn-easy-side-dishes/', '/fridge/q/easy-vegetable-sides/', '/hot/', '/money/daily/', '/money/daily/capsule/', '/money/daily/dish/', '/money/daily/laundry/', '/money/daily/noodle/', '/money/daily/rice/', '/money/daily/shampoo/', '/money/daily/tissue/', '/money/daily/water/', '/money/daily/wipes/', '/money/guide/journey/finance/', '/money/guide/journey/housing/', '/money/guide/journey/parttime/', '/money/guide/journey/resign/', '/park/share/', '/pick/', '/play/ns3d/', '/ref/', '/review/', '/satire/', '/ssul/naming-weekend/', '/ssul/slogan-one-line/', '/study/cutoff-and-subject-allocation/', '/study/past-exam-three-rounds/', '/study/study-plan-d-day-backward/', '/study/workday-study-time-blocks/', '/study/wrong-answer-note-method/', '/watch/'}
+THIN_FORCE_NOINDEX |= THIN_1215
+# 같은 날: 30일 방문 0건인 가이드는 사이트맵에서만 뺀다(색인 제외 아님). 목록은 sitemap_skip_1215.txt, 방문이 생기면 줄을 지우면 됨
+_SMS_F = os.path.join(HERE, 'sitemap_skip_1215.txt')
+SMSKIP = {l.strip() for l in open(_SMS_F, encoding='utf-8') if l.strip()} if os.path.exists(_SMS_F) else set()
+
+
 def prune_1116(urls):
     """2026-11-16 사장님 지시(방향 전환: AI 격동기 분석 + 생활 정보): 방문·검색 근거가 없는 영역을 단계별로 검색 제외한다.
     prune_1116.json 의 areas 에 든 영역에서 keep_pages_1116.txt(방문·검색 클릭이 있던 주소)와 keep_extra 를 뺀 나머지를 noindex 로 돌리고 사이트맵에서 뺀다.
@@ -3082,7 +3091,7 @@ def build():
     sm = os.path.join(ROOT, 'sitemap.xml')
     SENT = os.path.join(HERE, 'indexnow_sent.json')   # 2026-10-19: 로컬 빌드가 먼저 돌아도 새 주소를 놓치지 않게, 실제로 보낸 주소를 기록해서 비교
     old = set(json.load(open(SENT, encoding='utf-8'))) if os.path.exists(SENT) else (set(re.findall(r'<loc>([^<]+)</loc>', open(sm, encoding='utf-8').read())) if os.path.exists(sm) else set())
-    NEW_URLS = [SITE + u for u in urls if SITE + u not in old and u not in NOINDEX]
+    NEW_URLS = [SITE + u for u in urls if SITE + u not in old and u not in NOINDEX and u not in SMSKIP]
     with open(sm, 'w', encoding='utf-8', newline='\n') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n')
         LM = os.path.join(HERE, 'lastmod.json')
@@ -3095,13 +3104,13 @@ def build():
         jdump(lm, LM, ensure_ascii=False)
         chg = [SITE + u for u in urls if u.startswith('/c/') and u not in NOINDEX and lm[u][1] == TODAY.isoformat() and SITE + u not in NEW_URLS and lm[u][0] != _lm_old.get(u)]
         NEW_URLS.extend(chg[:100])   # 2026-10-19: 바뀐 공모전 상세도 IndexNow 로
-        f.writelines(f'<url><loc>{SITE}{u}</loc><lastmod>{lm[u][1]}</lastmod>' + sm_alts(u) + '</url>\n' for u in urls if u not in NOINDEX)
+        f.writelines(f'<url><loc>{SITE}{u}</loc><lastmod>{lm[u][1]}</lastmod>' + sm_alts(u) + '</url>\n' for u in urls if u not in NOINDEX and u not in SMSKIP)
         f.write('</urlset>\n')
     SMT = [('contest', ('/c/', '/cat/', '/contest/', '/lab/', '/guide/', '/prep/', '/widget/', '/ssul/')), ('apply', ('/a/', '/apply/', '/event/', '/fridge/', '/qa/')),
            ('money', ('/analyst/', '/money/')), ('issue', ('/news/', '/talk/', '/mag/', '/kw/', '/hot/', '/satire/', '/review/', '/trend/'))]
     idx = []
     for nm, pre in SMT + [('etc', None)]:
-        L = [u for u in urls if u not in NOINDEX and ((pre and u.startswith(pre)) or (not pre and not any(u.startswith(x) for _, ps in SMT for x in ps)))]
+        L = [u for u in urls if u not in NOINDEX and u not in SMSKIP and ((pre and u.startswith(pre)) or (not pre and not any(u.startswith(x) for _, ps in SMT for x in ps)))]
         with open(os.path.join(ROOT, f'sitemap-{nm}.xml'), 'w', encoding='utf-8', newline='\n') as f2:
             f2.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n')
             f2.writelines(f'<url><loc>{SITE}{u}</loc><lastmod>{lm[u][1]}</lastmod>' + sm_alts(u) + '</url>\n' for u in L)
@@ -4004,6 +4013,22 @@ def _topic_more(g, GN, top, n=3, hubs=None):
         return ''
 
 
+def guide_merged_pages():
+    """2026-12-15 사용자 「애드센스 받을 수 있게 수정」(전부 진행 승인): 같은 질문에 답하던 중복 가이드는 대표 글로 합치고(kin_guides.json 에서 빼서
+    kin_guides_merged.json 에 보관), 옛 주소는 대표 글로 바로 넘긴다(noindex + canonical + 즉시 이동). 되돌리려면 보관 파일의 글을 guides 로 돌려놓으면 됨."""
+    f = os.path.join(HERE, 'kin_guides_merged.json')
+    if not os.path.exists(f):
+        return 0
+    n = 0
+    for d, v in json.load(open(f, encoding='utf-8')).items():
+        to, p = f'/money/guide/{v["keep"]}/', f'/money/guide/{d}/'
+        page(p, (v.get('title') or '대표 글로 이동')[:60], '이 글은 같은 내용을 다룬 대표 글로 합쳐졌습니다.',
+             f'<meta http-equiv="refresh" content="0; url={to}"><p>이 글은 같은 내용을 다룬 <a href="{to}">대표 글</a>로 합쳐졌습니다.</p>',
+             [('루리 줍줍', '/'), ('생활 돈 가이드', '/money/guide/')], noindex=True, canon=to)
+        NOINDEX.add(p); n += 1
+    return n
+
+
 def kin_guides():
     """/money/guide/ 생활 돈 가이드 (2026-10-20 홍보 세션 지식iN 반복 질문): 근로장려금·내일배움카드·월세 세액공제 vs 청년월세·퇴직금. 공식 출처로 확인된 칸만 JSON 에 담고 숫자는 표로 분리."""
     if not os.path.exists(KIN_F):
@@ -4228,6 +4253,7 @@ def kin_guides():
            '})();</script>',
          [('루리 줍줍', '/'), ('머니', '/analyst/'), ('생활 돈 가이드', '/money/guide/')])
     urls.append('/money/guide/')
+    print('합친 가이드 이동 페이지', guide_merged_pages())
     return urls
 
 
