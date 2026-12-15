@@ -99,7 +99,7 @@ def hero(ic):
     chips = ''.join(f'<a href="/exam/{i}/">{E(n)}</a>' for n, i in CHIPS if _exists(f'/exam/{i}/'))
     return ('<div class="ct"><div class="ct-tick" aria-hidden="true"><div class="ct-tick-in"><span>니 점수에 잠이 오냐</span><span>남들은 이미 뭐 땄다더라</span><span>그래서 취직하겠냐</span><span>이거라도 해야 먹고살지 않겠냐</span><span>지금 자면 내일은 라면 한 봉지에 2,000원이다</span><span>학점도 월급도 그 모양인데</span><span>니 점수에 잠이 오냐</span><span>남들은 이미 뭐 땄다더라</span><span>그래서 취직하겠냐</span><span>이거라도 해야 먹고살지 않겠냐</span><span>지금 자면 내일은 라면 한 봉지에 2,000원이다</span><span>학점도 월급도 그 모양인데</span></div></div><canvas id="ct-bg" aria-hidden="true"></canvas><section class="ct-hero" aria-labelledby="h2-t"><div>'
             '<h1 id="h2-t">가난한 박과장과 <b>헬조선 <mark>살아남기</mark></b></h1>'
-            '<p class="lead">남들은 이미 뭐 땄다더라. 니는 아직 아무것도 안 했지? 일정 보고, 문제 풀고, 따.</p><p class="ct-rant">어차피 에드센스도 통과 안 되는 거 그냥 막장으로 간다. 구글 씹 ㅅㄲ들</p>'
+            '<p class="lead">남들은 이미 뭐 땄다더라. 니는 아직 아무것도 안 했지? 일정 보고, 문제 풀고, 따.</p>'
 
             '<form class="h2-s" role="search" action="/wiki/"><div class="row"><label class="sr" for="hs">검색 범위</label><select id="hs"><option value="">전체</option><option value="c">공모전</option><option value="a">지원금</option><option value="w">가이드</option><option value="r">식단</option></select>'
             '<label class="sr" for="hq">검색어</label><input id="hq" type="search" placeholder="뭘 딸 건지부터 검색해 (한능검, 토익, 컴활)" autocomplete="off" enterkeyhint="search"><button type="submit" class="go">검색</button></div>'

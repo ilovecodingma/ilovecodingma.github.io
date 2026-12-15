@@ -362,6 +362,10 @@ def _dark(doc):
 
 
 def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noindex=False, og=None, lang='ko', canon=None):
+    # 2026-12-15 애드센스 원인 분석: 한 페이지 안에 사이트 이름이 「가난한 박과장」(제목)과 「루리 줍줍」(빵부스러기·본문)으로 섞여 있어 이름을 하나로 맞춘다. 마스코트 「루리」는 그대로
+    if lang == 'ko':
+        title, desc, body = (x.replace('루리 줍줍', '가난한 박과장') for x in (title, desc, body))
+        crumbs = [(n.replace('루리 줍줍', '가난한 박과장'), u) for n, u in crumbs] if crumbs else crumbs
     _ov = _title_ov().get(path)
     if _ov:
         title = _ov.get('title') or title
@@ -396,6 +400,8 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
         body = body.replace('</h1>', '</h1>' + _pb, 1) if '</h1>' in body else body
     if re.match(r'^/(guide|review|dev|mag|ssul|en/guide)/[^/]+/$|^/ailog/$', path) and not noindex:
         body = article_enhance(path, body)
+    # 2026-12-15 애드센스 원인 분석: 루리 말풍선과 바로 뒤 첫 문단이 같은 글이면 문단을 뺀다(가이드 400여 편에서 첫 요약이 두 번 보였음)
+    body = re.sub(r'(<div class="bub"><b>루리</b><div>(.{40,}?)</div></div></div>)<p>\2</p>', r'\1', body, flags=re.S)
     lds = []
     if crumbs:
         lds.append({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
