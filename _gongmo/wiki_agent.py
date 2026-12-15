@@ -128,7 +128,7 @@ def _talk(d, revs):
 
 def _hist(d, revs):
     slug = d['slug']
-    rows = ''.join(f'<tr><td>r{r["n"]}</td><td>{E(r["ts"] or "")}</td><td>{E(r["note"])}</td><td><a href="/wiki/{slug}/r{r["n"]}/">{"현재판" if r["n"] == revs[-1]["n"] else "그때 내용"}</a></td></tr>' for r in reversed(revs))
+    rows = ''.join(f'<tr><td>r{r["n"]}</td><td>{E(r["ts"] or "")}</td><td>{E(r["note"])}</td><td><a href="/wiki/{slug}/{"" if r["n"] == revs[-1]["n"] else "r" + str(r["n"]) + "/"}">{"현재판" if r["n"] == revs[-1]["n"] else "그때 내용"}</a></td></tr>' for r in reversed(revs))
     return (f'<div class="aw"><p class="bc"><a href="/">홈</a> › <a href="/wiki/">박과장 위키</a> › <a href="/wiki/{slug}/">{E(d["title"])}</a> › 역사</p>' + _tabs(slug, 'h', len({x.get("r", 1) for x in d.get("debate", [])}), revs[-1]['n'])
             + f'<h1>{E(d["title"])} <small style="font-size:16px;font-weight:400">역사</small></h1>'
             '<p class="meta">고쳐진 판은 전부 남는다. 잘못 올라간 판은 이전 개정으로 되돌려서 다시 빌드한다(운영자 작업).</p>'
