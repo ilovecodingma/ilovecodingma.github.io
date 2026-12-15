@@ -366,6 +366,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
     if lang == 'ko':
         title, desc, body = (x.replace('루리 줍줍', '가난한 박과장') for x in (title, desc, body))
         crumbs = [(n.replace('루리 줍줍', '가난한 박과장'), u) for n, u in crumbs] if crumbs else crumbs
+        ld = json.loads(json.dumps(ld, ensure_ascii=False).replace('루리 줍줍', '가난한 박과장')) if ld else ld
     _ov = _title_ov().get(path)
     if _ov:
         title = _ov.get('title') or title
@@ -414,13 +415,13 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 <html lang="{lang}" data-built="{TODAY.isoformat()}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(t)}</title>
 <meta name="description" content="{E(desc)}">{'<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="max-image-preview:large">'}
-<link rel="canonical" href="{url}">{'<link rel="alternate" type="application/rss+xml" title="루리 줍줍 기술 블로그" href="/dev/rss.xml">' if path.startswith('/dev/') or path == '/ailog/' else ''}{hreflang_links(path, url, lang)}
+<link rel="canonical" href="{url}">{'<link rel="alternate" type="application/rss+xml" title="가난한 박과장 기술 블로그" href="/dev/rss.xml">' if path.startswith('/dev/') or path == '/ailog/' else ''}{hreflang_links(path, url, lang)}
 <meta property="og:type" content="website"><meta property="og:locale" content="{LANGS.get(lang, ('ko_KR',))[0]}"><meta property="og:site_name" content="{NAME}">
 <meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}{og or "/assets/ruri/og.jpg"}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}{og or "/assets/ruri/og.jpg"}">
 <meta name="theme-color" content="{TH[3] if TH else '#5b21b6'}"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="오늘 뭐하지">
-<link rel="icon" href="/favicon.ico?v=7" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/icon-48.png?v=7"><link rel="icon" type="image/png" sizes="96x96" href="/assets/icons/icon-96.png?v=7"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png?v=7"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7"><link rel="manifest" href="/site.webmanifest"><link rel="alternate" type="application/rss+xml" title="루리 줍줍" href="/rss.xml">
+<link rel="icon" href="/favicon.ico?v=7" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/icon-48.png?v=7"><link rel="icon" type="image/png" sizes="96x96" href="/assets/icons/icon-96.png?v=7"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png?v=7"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7"><link rel="manifest" href="/site.webmanifest"><link rel="alternate" type="application/rss+xml" title="가난한 박과장" href="/rss.xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="/assets/gm.css?v=29"><link rel="stylesheet" href="/assets/ds.css?v=15"><link rel="stylesheet" href="/assets/print.css?v=1"><link rel="stylesheet" href="/assets/pro.css?v=17"><link rel="stylesheet" href="/assets/exam-skin.css?v=1"><script defer src="/assets/print.js?v=1"></script><script src="/assets/img-fallback.js?v=1"></script>{('<link rel="stylesheet" href="/assets/chat/ruri-chat.css?v=9">') if not (TH and TH[0] == 'ai') else ''}{COMM_TAGS}{('<script type="module" src="/assets/chat/ruri-chat.js?v=17"></script>') if not (TH and TH[0] == 'ai') else ''}<link rel="stylesheet" href="/assets/app/shell.css?v=1"><script defer src="/assets/app/app.js?v=5"></script>
 {ldh}
