@@ -8,6 +8,7 @@ import shorten as SH
 import collections, json, os, re, sys, html, shutil, datetime, subprocess, hashlib, time, urllib.request, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import parse as P
+import polite as POL   # 2026-12-15 반말 문장 끝 → 합니다체
 import contest_quality as CQ   # 2026-10-23 Sprint 1: 사진/영상 구분·링크 표기·마감일 문구 규칙(tests/test_contest_quality.py)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -393,6 +394,9 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
     # 2026-12-15 애드센스 원인 분석: 한 페이지 안에 사이트 이름이 「가난한 박과장」(제목)과 「루리 줍줍」(빵부스러기·본문)으로 섞여 있어 이름을 하나로 맞춘다. 마스코트 「루리」는 그대로
     if lang == 'ko':
         title, desc, body = (x.replace('루리 줍줍', '가난한 박과장') for x in (title, desc, body))
+        body = POL.polite(body)
+        desc = POL.polite(desc)
+        ld = json.loads(POL.polite(json.dumps(ld, ensure_ascii=False))) if ld else ld
         if _DEAD_RE is not None:
             body = _DEAD_RE.sub(r'\2', body)
             body = re.sub(r'<li>\s*</li>', '', body)
@@ -464,13 +468,13 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 <main class="w">
 {body}{PAGE_INTRO.get(path, '')}
 </main>
-<footer class="ft"><div class="w ft-in"><div class="ft-top"><div class="ft-b">{('<b>가난한 박과장</b><p>퇴근 후 AI로 서비스 만드는 사이트야. 루리 줍줍은 저자가 만든 정보 사이트, 문서 모음은 「루리 위키」.</p>' if PLAT else '<b>가난한 박과장</b><p>뭐라도 하나 더 해야 버티는 나라야. 자기개발·시험 정보는 루리가 정리해. 문서는 「박과장 위키」.</p>')}<p class="ft-m">문의 <a href="mailto:{MAIL}">{MAIL}</a>{"" if PARTNER == MAIL else f' · 제휴 <a href="mailto:{PARTNER}">{PARTNER}</a>'}</p></div>
+<footer class="ft"><div class="w ft-in"><div class="ft-top"><div class="ft-b">{('<b>가난한 박과장</b><p>퇴근 후 AI로 서비스를 만드는 사이트입니다. 문서 모음은 「박과장 위키」입니다.</p>' if PLAT else '<b>가난한 박과장</b><p>시험 일정·자격증·생활 돈 정보를 공식 출처 기준으로 정리합니다. 문서 모음은 「박과장 위키」입니다.</p>')}<p class="ft-m">문의 <a href="mailto:{MAIL}">{MAIL}</a>{"" if PARTNER == MAIL else f' · 제휴 <a href="mailto:{PARTNER}">{PARTNER}</a>'}</p></div>
 <nav class="ft-g" aria-label="사이트 메뉴">{('<div><b>가난한 박과장</b><a href="/park/#start">하네스 시작</a><a href="/park/">사례 찾기</a><a href="/park/archive/">운영 기록</a><a href="/dev/">개발 지식</a></div>' if PLAT else '')}<div><b>읽을거리</b><a href="/issue/">이슈</a><a href="/money/guide/">생활 가이드</a><a href="/analyst/">애널리스트</a><a href="/fridge/">레시피</a></div>
 <div><b>기회 찾기</b><a href="/apply/">지원금·청약</a><a href="/contest/">공모전</a><a href="/today/">오늘 마감</a><a href="/event/">경품 이벤트</a><a href="/exam/">시험 일정·컷</a><a href="/exam/bank/">시험 문제은행</a></div>
 <div><b>도구·탐색</b><a href="/wiki/">박과장 위키</a><a href="/money/tools/salary/">계산기</a><a href="/price/">최저가 찾기</a><a href="/all/">전체 메뉴</a></div>
 <div><b>운영 정보</b><a href="/about/">소개·만드는 방식</a><a href="/corrections/">정정 기록</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></div></nav></div>
 {('<p class="ft-c"><span>외부 채널</span> ' + comm_btns() + '</p>') if COMM_LINKS else ''}
-<p class="ft-n">공고·보도·공개 자료를 AI로 모은 거야. 정확한 건 공식 공고에서 확인해. 일부 링크는 쿠팡 파트너스 수수료가 붙어. © 2026 {'가난한 박과장'} · sungprofile.cloud</p></div></footer>{CL_CSS if COMM_LINKS else ''}
+<p class="ft-n">공고·보도·공개 자료를 AI로 모아 정리했습니다. 정확한 내용은 공식 공고에서 확인하세요. 일부 링크에는 쿠팡 파트너스 수수료가 붙습니다. © 2026 {'가난한 박과장'} · sungprofile.cloud</p></div></footer>{CL_CSS if COMM_LINKS else ''}
 <script defer src="/assets/dday.js?v=1"></script><script defer src="/assets/mydday/mydday.js?v=1"></script><script defer src="/assets/jam/track.js?v=3"></script><script defer src="/assets/jam/hud.js?v=1"></script></body></html>'''
     doc = RURI_IMG_RX.sub(lambda m_: m_.group(0) if m_.group(1) else '', doc)   # 2026-11-03 사용자 방침: 루리는 메인이 아닌 요소(루리의 한마디 코너)로만. 헤더·푸터·히어로 그림은 뺀다(자산 파일 보존)
     try:
