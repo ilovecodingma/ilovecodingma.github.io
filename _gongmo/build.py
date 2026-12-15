@@ -361,10 +361,41 @@ def _dark(doc):
     return doc.replace('<meta charset="utf-8">', '<meta charset="utf-8"><meta name="color-scheme" content="dark">', 1)
 
 
+def _dead_links_1215():
+    """2026-12-15 애드센스 품질: 보관 기간이 지난 단기 이슈·공개 보류 문제은행으로 가는 링크는 글자만 남긴다(깨진 링크 방지)."""
+    out = set()
+    d_ = os.path.join(HERE, 'issues')
+    for f_ in (os.listdir(d_) if os.path.isdir(d_) else []):
+        if f_.endswith('.json'):
+            try:
+                c_ = json.load(open(os.path.join(d_, f_), encoding='utf-8'))
+                if (TODAY - datetime.date.fromisoformat(c_['date'])).days > int(c_.get('keep_days', 4)):
+                    out.add('/issue/%s/' % c_['slug'])
+            except Exception:
+                pass
+    b_ = os.path.join(HERE, 'exam_data', 'bank')
+    for f_ in (os.listdir(b_) if os.path.isdir(b_) else []):
+        if f_.endswith('.json'):
+            try:
+                c_ = json.load(open(os.path.join(b_, f_), encoding='utf-8'))
+                if c_.get('hold'):
+                    out.add('/exam/bank/%s/' % (c_.get('id') or f_[:-5]))
+            except Exception:
+                pass
+    return out
+
+
+DEAD_LINKS = _dead_links_1215()
+_DEAD_RE = re.compile(r'<a\b[^>]*href="(%s)"[^>]*>(.*?)</a>' % '|'.join(re.escape(u) for u in DEAD_LINKS), re.S) if DEAD_LINKS else None
+
+
 def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noindex=False, og=None, lang='ko', canon=None):
     # 2026-12-15 애드센스 원인 분석: 한 페이지 안에 사이트 이름이 「가난한 박과장」(제목)과 「루리 줍줍」(빵부스러기·본문)으로 섞여 있어 이름을 하나로 맞춘다. 마스코트 「루리」는 그대로
     if lang == 'ko':
         title, desc, body = (x.replace('루리 줍줍', '가난한 박과장') for x in (title, desc, body))
+        if _DEAD_RE is not None:
+            body = _DEAD_RE.sub(r'\2', body)
+            body = re.sub(r'<li>\s*</li>', '', body)
         crumbs = [(n.replace('루리 줍줍', '가난한 박과장'), u) for n, u in crumbs] if crumbs else crumbs
         ld = json.loads(json.dumps(ld, ensure_ascii=False).replace('루리 줍줍', '가난한 박과장')) if ld else ld
     _ov = _title_ov().get(path)

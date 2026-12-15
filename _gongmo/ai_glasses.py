@@ -17,9 +17,16 @@ def _load(slug):
     if not os.path.exists(f) or not os.path.exists(os.path.join(os.path.dirname(HERE), 'issue', slug, 'index.html')):
         return None      # 원고가 없거나 보관 기간이 지나 내려간 글은 링크하지 않는다
     try:
-        return json.load(open(f, encoding='utf-8'))
+        d = json.load(open(f, encoding='utf-8'))
     except Exception:
         return None
+    try:   # 2026-12-15 보관 기간이 지난 편은 이번 빌드에서 지워지므로 링크하지 않는다
+        import datetime
+        if (datetime.date.today() - datetime.date.fromisoformat(d['date'])).days > int(d.get('keep_days', 4)):
+            return None
+    except Exception:
+        pass
+    return d
 
 
 def _li(d, tag=''):
