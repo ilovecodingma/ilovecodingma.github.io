@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-15 09:00",
+ "updated": "2026-12-15 10:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -29902,6 +29902,32 @@
    "status": "작성",
    "page": "/money/guide/toeic-mobile-id-accepted-rules-guide/",
    "registered": "2026-12-14",
+   "expires": ""
+  },
+  {
+   "query": "2027 고용보험요율 표",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/employment-insurance-rate-2027-business-size-table/",
+   "registered": "2026-12-15",
+   "expires": ""
+  },
+  {
+   "query": "2027년 달력 공휴일·음력 표",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/calendar-2027-monthly-holidays-lunar-free-source/",
+   "registered": "2026-12-15",
    "expires": ""
   },
   {
