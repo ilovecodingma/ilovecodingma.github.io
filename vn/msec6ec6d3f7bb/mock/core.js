@@ -129,6 +129,26 @@ function train(S,uid,k){const u=dormU(S,uid),e=act(S,u);if(e)return{ok:0,msg:e};
    選び方3つ：0=人として扱う寄り 1=物として扱う 2=魔物・恐怖に任せる。d=[服従,羞恥,恐怖,憎しみ,好感,知能] */
 const COEF={o:1,r1:1.5,r2:1.5,r3:1.5,b:2,g:3};
 const COND={
+ serve:{nm:'봉사',sub:'입 · 손 · 몸으로 모시는 법',cg:['gift','intake'],scene:['숙소 바닥에 무릎을 꿇린다. 손은 뒤로 묶여 있다.','"모시는 건 순서가 있다. 처음부터 외워."'],
+  ch:[{t:'내가 직접 하나씩 가르친다',tone:'담담하게',d:[4,-5,0,0,2,0],pt:{mouth:3}},{t:'접대 순서를 통째로 외울 때까지 되풀이시킨다',tone:'엄하게',d:[5,-8,2,0,0,1],pt:{mouth:2,breast:2}},{t:'연회장에 내놓고 돌아가며 모시게 한다',tone:'가혹하게',d:[6,-14,5,0,-4,0],pt:{mouth:2,breast:2,vag:2,anal:2}}]},
+ breedA:{nm:'교배 훈련 — 짐승',sub:'개 마물 · 늑대 · 말 마물. 짐승은 무심하다. 올라타도 버티는 법을 익힌다',cg:['pet','breeding','monster_feed'],scene:['우리 한가운데 낮은 틀에 엎드려 묶는다.','짐승은 냄새만 맡고 할 일을 한다. 이쪽 얼굴은 보지도 않는다.'],
+  ch:[{t:'헬하운드',tone:'개',d:[3,-10,4,0,-2,0],breed:'dog',pt:{vag:3,anal:2}},{t:'늑대',tone:'늑대',d:[3,-10,6,0,-2,0],breed:'wlf',pt:{vag:3,anal:3}},{t:'마물 말',tone:'말',d:[4,-12,8,0,-3,0],breed:'hrs',pt:{vag:5,anal:3},dur:8}]},
+ breedB:{nm:'교배 훈련 — 병사',sub:'고블린 · 오크 · 트롤. 병사들은 차례만 기다린다',cg:['breeding','monster_feed','feeding'],scene:['병영 뒤 창고에 틀을 놓는다. 줄이 선다.','병사들은 먹이통 순서를 기다리듯 서 있다.'],
+  ch:[{t:'고블린 여럿',tone:'고블린',d:[3,-10,3,0,-2,0],breed:'gob',pt:{mouth:3,vag:3}},{t:'오크',tone:'오크',d:[4,-12,6,0,-3,0],breed:'orc',pt:{vag:4,anal:3},dur:5},{t:'트롤',tone:'트롤',d:[5,-14,10,0,-4,0],breed:'trl',pt:{vag:6,anal:4},dur:12}]},
+ breedC:{nm:'교배 훈련 — 이형',sub:'벌레 · 뱀 · 소머리. 사람 모양이 아닌 것들',cg:['bug_service','bugs','egg','breeding'],scene:['모판 옆 구덩이로 내려보낸다. 벽이 젖어 있다.','무엇이 오는지는 어두워서 소리로만 안다.'],
+  ch:[{t:'벌레 떼',tone:'벌레',d:[3,-12,8,0,-3,0],breed:'bug',pt:{vag:3,anal:3,breast:2}},{t:'나가',tone:'뱀',d:[4,-12,8,0,-3,0],breed:'nga',pt:{vag:4,anal:4,mouth:2},dur:5},{t:'미노타우로스',tone:'소머리',d:[5,-15,12,0,-5,0],breed:'min',pt:{vag:7,anal:5},dur:15}]},
+ mast:{nm:'자위 가르치기',sub:'보는 사람이 있다는 것을 잊지 않게. 예쁘게 하는 법',cg:['gift','intake','auction'],scene:['거울 앞에 앉힌다. 등 뒤에서 손목을 잡아 자리를 잡아 준다.','"얼굴은 들고. 소리는 삼키지 마."'],
+  ch:[{t:'단둘이, 될 때까지 지켜봐 준다',tone:'사람 대우',d:[3,-6,0,0,3,0],pt:{vag:2,breast:2},n:'mast'},{t:'손님 눈높이에 맞춰 각도와 표정을 고친다',tone:'엄하게',d:[4,-10,1,0,0,1],pt:{vag:3,breast:2},n:'mast'},{t:'살롱의 붉은 소파에 올려 여럿 앞에서 시킨다',tone:'가혹하게',d:[5,-18,3,0,-3,0],pt:{vag:3,breast:3,anal:2},n:'mast',n2:1}]},
+ choke:{nm:'교살 연습',sub:'아름답게 목 졸려 죽는 법. 표정 · 손끝 · 발끝까지',cg:['strangle','execution','auction'],scene:['비단 끈을 목에 건다. 거울이 정면에 있다.','"버둥거리지 마. 끝까지 보이는 건 얼굴이다."'],
+  ch:[{t:'숨이 막히기 전에 풀어 준다',tone:'담담하게',d:[3,-3,6,0,0,0],n:'choke'},{t:'눈이 풀릴 때까지 조였다가 깨운다',tone:'엄하게',d:[5,-5,12,0,-2,0],n:'choke',dur:5},{t:'손님들 앞에서 정신을 잃을 때까지',tone:'가혹하게',d:[6,-10,18,0,-5,-1],n:'choke',n2:1,dur:10}]},
+ pose:{nm:'자세 굳히기',sub:'가구 · 전시용 자세를 몸에 새긴다',cg:['intake','auction'],scene:['받침대 위에 올린다. 무릎과 팔꿈치의 자리를 분필로 그어 둔다.','"움직이면 처음부터."'],
+  ch:[{t:'한 시간마다 쉬게 한다',tone:'담담하게',d:[3,-4,0,0,1,0]},{t:'등에 찻잔을 올려 둔다. 쏟으면 다시',tone:'엄하게',d:[5,-8,3,0,-1,0]},{t:'손님이 드나드는 복도에 밤새 세워 둔다',tone:'가혹하게',d:[6,-16,6,0,-4,0],dur:4}]},
+ leash:{nm:'목줄 산책',sub:'네 발로 걷는다. 말은 못 한다',cg:['pet','feeding','intake'],scene:['목줄을 채우고 손발에 덧신을 씌운다. 일어설 수 없다.','복도를 한 바퀴. 밥그릇은 바닥에 있다.'],
+  ch:[{t:'내 곁에서만 걷게 한다',tone:'담담하게',d:[4,-6,0,0,2,-1]},{t:'짖는 것으로만 대답하게 한다',tone:'엄하게',d:[6,-12,2,0,-1,-2]},{t:'우리의 개들과 같이 묶어 둔다',tone:'가혹하게',d:[7,-18,6,0,-4,-3],breed:'dog',pt:{anal:2}}]},
+ deny:{nm:'참기 훈련',sub:'허락 없이는 끝내지 못한다',cg:['intake','gift'],scene:['침대 기둥에 손목을 묶는다.','"내가 됐다고 할 때까지다."'],
+  ch:[{t:'끝에는 허락해 준다',tone:'사람 대우',d:[4,-6,0,0,4,0],pt:{vag:3,breast:2}},{t:'허락 없이 밤을 넘긴다',tone:'엄하게',d:[6,-8,2,0,0,0],pt:{vag:4,breast:3}},{t:'사흘을 넘긴다. 빌어도 듣지 않는다',tone:'가혹하게',d:[8,-12,5,0,-3,-1],pt:{vag:6,breast:4,anal:3}}]},
+ pain:{nm:'매질 견디기',sub:'소리를 내지 않는 법',cg:['intake','execution'],scene:['기둥에 세워 묶는다. 입에는 아무것도 물리지 않는다.','"소리 내면 한 대 더."'],
+  ch:[{t:'열 대. 세게 치지 않는다',tone:'담담하게',d:[3,0,4,0,0,0],dur:3},{t:'스무 대. 제 입으로 세게 한다',tone:'엄하게',d:[5,-3,8,0,-2,0],dur:6},{t:'쓰러질 때까지',tone:'가혹하게',d:[7,-5,14,0,-6,0],dur:14}]},
  edu:{nm:'교양',sub:'읽기 · 예법 · 손님 다루기',cg:['textbook','intake'],scene:['숙소 책상 앞에 앉힌다. 붓과 종이, 찻잔이 놓여 있다.','연회와 접대에 내놓으려면 말씨와 손끝부터 고쳐야 한다.'],
   ch:[{t:'틀려도 끝까지 기다려 준다',tone:'사람 대우',d:[2,0,-2,0,3,4]},{t:'틀릴 때마다 처음부터 다시 시킨다',tone:'엄하게',d:[4,0,2,0,0,3]},{t:'손님 앞에 세워 놓고 실전으로 가르친다',tone:'가혹하게',d:[3,-6,4,0,-2,2]}]},
  drill:{nm:'훈육',sub:'명령과 상 · 벌. 모든 것의 바탕',cg:['feeding','intake'],scene:['"꿇어." 숙소 바닥에 급식 그릇을 내려놓는다.','명령을 들을 때까지, 그릇에는 손을 못 댄다.'],
@@ -175,7 +195,7 @@ function cond(S,uid,k,ci){const u=dormU(S,uid),e=act(S,u)||condBlock(S,u,k);if(e
  if(ch.erase){u.obe=100;u.int=9;u.aff=0;u.empty=1;u.entry=0;R.notes.push('텅 빈 아이가 되었다 — 싸우지 못하고, 말하지 않는다. 되돌릴 수 없다.')}
  else{const d=condCalc(S,u,k,ci);if(S.condBuff>0&&d[0]>0){d[0]=Math.round(d[0]*1.5);S.condBuff--;R.notes.push(`조련약 — 복종 효과 1.5배 (남은 ${S.condBuff}번)`)}u.obe=cl(u.obe+d[0]);u.shame=cl(u.shame+d[1]);u.fear=cl(u.fear+d[2]);u.hate=cl(u.hate+d[3]);u.aff=cl(u.aff+d[4]);u.int=cl(u.int+d[5]);
   if(c.victim){const v=[...S.pen,...S.jail].sort((a,b)=>value(a)-value(b))[0];take(S,v.u);R.notes.push(`본보기로 ${v.nm}을(를) 썼다`)}
-  if(c.flag)u[c.flag]=S.day;if(ch.loyal){u.loyal=1;u.obe=100;R.notes.push('달아나지 않았다. 목줄을 제 손으로 다시 채운다 — 특성 「충견」')}
+  if(ch.pt)for(const p in ch.pt){u.part[p]=Math.min((u.ext||{})[p]?150:100,u.part[p]+ch.pt[p])}if(ch.breed){u.breed=u.breed||{};u.breed[ch.breed]=(u.breed[ch.breed]||0)+1;R.notes.push(`교배 훈련 — ${ch.tone} ${u.breed[ch.breed]}번째`)}if(ch.n){u.lesson=u.lesson||{};u.lesson[ch.n]=(u.lesson[ch.n]||0)+1+(ch.n2||0);R.notes.push(`${c.nm} ${u.lesson[ch.n]}번째`)}if(ch.dur){u.dur=Math.max(1,u.dur-ch.dur);R.notes.push(`내구 −${ch.dur}`)}if(c.flag)u[c.flag]=S.day;if(ch.loyal){u.loyal=1;u.obe=100;R.notes.push('달아나지 않았다. 목줄을 제 손으로 다시 채운다 — 특성 「충견」')}
   if(k==='shame'&&has(u,'꿋꿋')&&u.shame<30){u.tr=u.tr.filter(t=>t!=='꿋꿋');R.notes.push('특성 「꿋꿋」이 사라졌다')}
   if(k==='name'&&has(u,'유명인')){R.notes.push('「유명인」 값이 옅어졌다 (경매 −20%)');u.faded=1}}
  STAGE.forEach(([th,nm,line])=>{if(b.obe<th&&u.obe>=th)R.stage={nm,line}});
@@ -689,7 +709,8 @@ Object.assign(CONTEST,{
  breed:{nm:'다산 품평',at:'모판 · 벌레 여왕 주최',gone:1,prize:[1800,800,300,50],note:'모판에 넘긴다 — 돌아오지 않는다',f:(S,u)=>[['다산',has(u,'다산')?25:0],['체력',Math.round(u.st.vit*.3)],['내구',Math.round(u.dur/u.durMax*20)],['살집',Math.round(Math.min(15,(weigh(u).kg-48)*.6))],['여왕 협력',Math.round(coopOf(S,'queen')*.12)]]},
  pig:{nm:'통구이 담음새 품평',at:'주방 · 요리사 주최',gone:1,prize:[1500,650,250,50],note:'식사는 눈으로도 먹는다 — 구워서 상에 올린다 · 돌아오지 않는다',f:(S,u)=>[['등급(얼굴·몸)',({o:0,r1:8,r2:16,r3:26,b:38,g:50})[u.t]],['싱싱함',Math.round(25*u.dur/u.durMax)],['덜 쓴 몸',Math.round(wornOf(u)*15)],['속을 비웠다',u.bd&&u.bd.dung<=.2?10:0],['주방 협력',Math.round(coopOf(S,'cook')/10)]]},
  doll:{nm:'인형 대회',at:'암시장 · 수집가 심사',gone:1,prize:[2200,900,350,60],note:'상자에 담아 넘긴다 — 돌아오지 않는다',f:(S,u)=>[['복종',Math.round(u.obe*.35)],['비어 있음(지능 낮음)',Math.round((100-u.int)*.25)],['수치심 없음',Math.round((100-u.shame)*.15)],['내구',Math.round(u.dur/u.durMax*12)]]}});
-const CPOOL=['cook','ona','serve','show','meiki','milk','endure','breed','pig','doll'];
+CONTEST.mast={nm:'자위 대회 — 연회의 막을 올린다',at:'마족 연회장',gone:0,lastRoast:1,prize:[2600,1100,400,150],note:'무대에서 겨룬다 — 꼴찌는 그 자리에서 오븐에 구워 연회의 첫 접시가 된다 (보상 150 G) · 나머지는 돌아온다',f:(S,u)=>[['자위 가르치기',Math.min(40,lsN(u,'mast')*8)],['질 개발',Math.round(u.part.vag*.2)],['가슴 개발',Math.round(u.part.breast*.15)],['수치심 없음',Math.round((100-u.shame)*.15)],['등급(얼굴)',({o:0,r1:3,r2:6,r3:10,b:16,g:22})[u.t]],['공포(굳는다 −)',-Math.round(u.fear*.1)]]};
+const CPOOL=['cook','ona','serve','show','meiki','milk','endure','breed','pig','doll','mast','serve'];
 const conIdx=S=>Math.floor((S.day-1)/10);
 function contestList(S){const n=conIdx(S);return[0,1,2].map(i=>CPOOL[(n*3+i)%CPOOL.length])}
 const contestNow=S=>contestList(S)[0];
@@ -698,9 +719,9 @@ const contestDone=(S,k)=>!!(S.conDone&&S.conDone.d===S.day&&S.conDone[k]);
 function contestScore(S,u,k){const L=CONTEST[k||contestNow(S)].f(S,u);return{L,score:Math.max(0,L.reduce((a,x)=>a+x[1],0))}}
 const contestBar=S=>Math.round(38+S.day/8);
 function contestEnter(S,uid,k){k=k||contestNow(S);const X=CONTEST[k];if(!X||!contestList(S).includes(k))return{ok:0,msg:'이번에 열리는 종목이 아니다'};if(!contestOn(S))return{ok:0,msg:`대회는 ${10-S.day%10}일 뒤다`};if(contestDone(S,k))return{ok:0,msg:'이 종목은 이미 냈다'};const inD=S.dorm.find(x=>x.u===uid),u=inD||find(S,uid);if(!u)return{ok:0,msg:'없음'};const q=contestScore(S,u,k),b=contestBar(S),R=[b+rng(S)*22,b-8+rng(S)*22,b-16+rng(S)*22].sort((a,b)=>b-a).map(Math.round),rank=R.filter(r=>r>q.score).length,g=X.prize[rank];
- if(!S.conDone||S.conDone.d!==S.day)S.conDone={d:S.day};S.conDone[k]=1;S.gold+=g;S.conWin=S.conWin||{};if(rank===0)S.conWin[k]=(S.conWin[k]||0)+1;if(X.assoc)S.karma=Math.min(100,S.karma+3);dexAdd(S,u.id,'con');let w='';
- if(X.gone){if(inD)S.dorm.splice(S.dorm.indexOf(u),1);else take(S,uid);w=tagAdd(S,u,X.nm)}else{u.dur=Math.max(1,u.dur-(X.wear||20));u.shame=Math.max(0,u.shame-8);if(rank===0)u.pop=(u.pop||0)+1}
- addLog(S,`${X.nm} — ${u.nm} ${rank<3?(rank+1)+'등':'등외'} · +${g} G`);return{ok:1,k,nm:u.nm,id:u.id,rank,g,score:q.score,R,w,gone:X.gone}}
+ if(!S.conDone||S.conDone.d!==S.day)S.conDone={d:S.day};S.conDone[k]=1;S.gold+=g;S.conWin=S.conWin||{};if(rank===0)S.conWin[k]=(S.conWin[k]||0)+1;if(X.assoc)S.karma=Math.min(100,S.karma+3);dexAdd(S,u.id,'con');let w='';const roast=X.lastRoast&&rank===3;
+ if(X.gone||roast){if(inD)S.dorm.splice(S.dorm.indexOf(u),1);else take(S,uid);w=tagAdd(S,u,X.nm)}else{u.dur=Math.max(1,u.dur-(X.wear||20));u.shame=Math.max(0,u.shame-8);if(rank===0)u.pop=(u.pop||0)+1}
+ addLog(S,roast?`${X.nm} — ${u.nm} 꼴찌 · 오븐에 구워 연회의 첫 접시가 되었다 · +${g} G`:`${X.nm} — ${u.nm} ${rank<3?(rank+1)+'등':'등외'} · +${g} G`);return{ok:1,k,nm:u.nm,id:u.id,rank,g,score:q.score,R,w,gone:X.gone||roast,roast}}
 /* ===== 納品の注文（確：「VVIP接待用に高級娼妓に育てて送る」「低品質の奴隷として送ることもできる」＝金の稼ぎ方を多様に）。7日ごとに3件 ===== */
 const ORDER={
  vvip:{nm:'VVIP 전속 창기',who:'협회 VVIP',n:1,assoc:1,note:'예기 · 복종 80 · 두 곳 이상 개발 70',t:(S,u)=>u.int>=70&&u.obe>=80&&Object.values(u.part).filter(v=>v>=70).length>=2,pay:(S,L)=>6000+Math.round(L.reduce((a,u)=>a+value(u),0)*.5)},
@@ -719,8 +740,11 @@ function orderPick(S,k){const O=ORDER[k],fine=['vvip','geiki','meiki','virgin'].
 function orderFill(S,i){const B=orderBoard(S),o=B.L[i];if(!o)return{ok:0};if(o.done)return{ok:0,msg:'이미 납품했다'};const O=ORDER[o.k],p=orderPick(S,o.k);if(!p.ok)return{ok:0,msg:`조건에 맞는 아이가 ${p.have}/${O.n}마리뿐이다`};const g=O.pay(S,p.L);p.L.forEach(u=>{const d=S.dorm.indexOf(u);if(d>=0)S.dorm.splice(d,1);else take(S,u.u);dexAdd(S,u.id,'ord');tagAdd(S,u,O.nm)});S.gold+=g;o.done=1;if(O.assoc)S.karma=Math.min(100,S.karma+2*O.n);S.ordN=(S.ordN||0)+1;addLog(S,`납품 — ${O.nm} (${O.who}) · ${p.L.map(u=>u.nm).join(' · ')} · +${g} G`);return{ok:1,k:o.k,g,L:p.L.map(u=>({nm:u.nm,id:u.id}))}}
 /* ===== 出荷（宿舎で仕上げた子を売る）。原材料の値ではなく、仕込んだ分が値になる。SALE は掛けない ===== */
 const pavg=u=>(u.part.mouth+u.part.breast+u.part.vag+u.part.anal)/4;
+const brN=(u,k)=>(u.breed||{})[k]||0,lsN=(u,k)=>(u.lesson||{})[k]||0;
 const SHIP={
- courtesan:{nm:'VVIP 장난감',to:'협회 VVIP',assoc:1,need:'네임드 이상: 지능 70 · 복종 50 / 범용 · 소모품(개 마운트 인형): 복종 50 · 부위 개발 20',ok:(S,u)=>(u.t==='b'||u.t==='g')?(u.int>=70&&u.obe>=50):(u.obe>=50&&pavg(u)>=20),f:(S,u)=>[['바탕 값',value(u)],['복종',Math.round(value(u)*u.obe/300)],['부위 개발',Math.round(value(u)*pavg(u)/150)],['명기',Math.round(value(u)*.5*traits(u).filter(t=>t.startsWith('명기')).length)],['인기',Math.round(value(u)*.2*(u.pop||0))]]},
+ courtesan:{nm:'VVIP 장난감',to:'협회 VVIP',assoc:1,need:'네임드 이상: 지능 70 · 복종 50 / 범용 · 소모품(개 마운트 인형): 복종 50 · 개 교배 훈련 3번',ok:(S,u)=>(u.t==='b'||u.t==='g')?(u.int>=70&&u.obe>=50):(u.obe>=50&&brN(u,'dog')>=3),f:(S,u)=>[['바탕 값',value(u)],['복종',Math.round(value(u)*u.obe/300)],['부위 개발',Math.round(value(u)*pavg(u)/150)],['명기',Math.round(value(u)*.5*traits(u).filter(t=>t.startsWith('명기')).length)],['인기',Math.round(value(u)*.2*(u.pop||0))],['개 교배 훈련',(u.t==='b'||u.t==='g')?0:Math.round(value(u)*.2*Math.min(5,brN(u,'dog')))]]},
+ beast:{nm:'이종 교배 쇼용',to:'연회 · 다른 던전의 흥행주',need:'한 종족과 교배 훈련 3번 · 복종 40',ok:(S,u)=>u.obe>=40&&Object.values(u.breed||{}).some(n=>n>=3),f:(S,u)=>[['바탕 값',value(u)],['익힌 종족 수',Math.round(value(u)*.35*Object.keys(u.breed||{}).length)],['횟수',Math.round(value(u)*.03*Math.min(30,Object.values(u.breed||{}).reduce((a,b)=>a+b,0)))]]},
+ choke:{nm:'교살 쇼용',to:'연회 · 이벤트 (돌아오지 않는다)',need:'교살 연습 3번 · 복종 50',ok:(S,u)=>u.obe>=50&&lsN(u,'choke')>=3,f:(S,u)=>[['바탕 값',value(u)],['교살 연습',Math.round(value(u)*.3*Math.min(8,lsN(u,'choke')))],['얼굴(등급)',Math.round(value(u)*({o:0,r1:.1,r2:.2,r3:.4,b:.8,g:1.2})[u.t])],['자위 솜씨(막을 올린다)',Math.round(value(u)*.1*Math.min(5,lsN(u,'mast')))]]},
  pet:{nm:'애완용',to:'마족 귀족',need:'호감 40 · 복종 50',ok:(S,u)=>u.aff>=40&&u.obe>=50,f:(S,u)=>[['바탕 값',value(u)],['호감',Math.round(value(u)*u.aff/80)],['복종',Math.round(value(u)*u.obe/150)],['정신 정복',Math.round(value(u)*conq(u)/100)]]},
  gladiator:{nm:'투기 노예',to:'다른 던전의 투기장',need:'전투력 200',ok:(S,u)=>power(u)>=200,f:(S,u)=>[['바탕 값',value(u)],['전투력',Math.round(value(u)*Math.min(1.5,power(u)/400))],['장비째',gearOf(u)*20]]},
  broodmare:{nm:'씨받이',to:'교배장 · 가축지기',need:'체력 50 · 내구 100',ok:(S,u)=>u.st.vit>=50&&u.dur>=100,f:(S,u)=>[['바탕 값',value(u)],['체력',Math.round(value(u)*u.st.vit/100)],['다산',has(u,'다산')?Math.round(value(u)*.8):0]]},
