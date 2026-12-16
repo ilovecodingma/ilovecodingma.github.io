@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-17 04:00",
+ "updated": "2026-12-17 05:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30213,6 +30213,19 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/year-end-group-gift-ideas-budget-2026/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "연말 홈파티 음식 메뉴",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/year-end-party-food-menu-home/",
    "registered": "2026-12-17",
    "expires": ""
   },
