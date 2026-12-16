@@ -706,10 +706,10 @@ function orderFill(S,i){const B=orderBoard(S),o=B.L[i];if(!o)return{ok:0};if(o.d
 /* ===== 出荷（宿舎で仕上げた子を売る）。原材料の値ではなく、仕込んだ分が値になる。SALE は掛けない ===== */
 const pavg=u=>(u.part.mouth+u.part.breast+u.part.vag+u.part.anal)/4;
 const SHIP={
- courtesan:{nm:'고급 창기',to:'협회 VVIP 전속',assoc:1,need:'예기(지능 70 · 복종 50)',ok:(S,u)=>u.int>=70&&u.obe>=50,f:(S,u)=>[['바탕 값',value(u)],['복종',Math.round(value(u)*u.obe/120)],['부위 개발',Math.round(value(u)*pavg(u)/60)],['명기',traits(u).filter(t=>t.startsWith('명기')).length*1500],['인기',(u.pop||0)*800]]},
- pet:{nm:'애완용',to:'마족 귀족',need:'호감 40 · 복종 50',ok:(S,u)=>u.aff>=40&&u.obe>=50,f:(S,u)=>[['바탕 값',value(u)],['호감',Math.round(value(u)*u.aff/80)],['복종',Math.round(value(u)*u.obe/150)],['정신 정복',conq(u)*25]]},
- gladiator:{nm:'투기 노예',to:'다른 던전의 투기장',need:'전투력 200',ok:(S,u)=>power(u)>=200,f:(S,u)=>[['전투력',power(u)*14],['장비째',gearOf(u)*20]]},
- broodmare:{nm:'씨받이',to:'교배장 · 가축지기',need:'체력 50 · 내구 100',ok:(S,u)=>u.st.vit>=50&&u.dur>=100,f:(S,u)=>[['바탕 값',value(u)],['체력',u.st.vit*18],['다산',has(u,'다산')?1500:0],['내구',Math.round(u.dur*6)]]},
+ courtesan:{nm:'고급 창기',to:'협회 VVIP 전속',assoc:1,need:'예기(지능 70 · 복종 50)',ok:(S,u)=>u.int>=70&&u.obe>=50,f:(S,u)=>[['바탕 값',value(u)],['복종',Math.round(value(u)*u.obe/250)],['부위 개발',Math.round(value(u)*pavg(u)/120)],['명기',Math.round(value(u)*.5*traits(u).filter(t=>t.startsWith('명기')).length)],['인기',Math.round(value(u)*.2*(u.pop||0))]]},
+ pet:{nm:'애완용',to:'마족 귀족',need:'호감 40 · 복종 50',ok:(S,u)=>u.aff>=40&&u.obe>=50,f:(S,u)=>[['바탕 값',value(u)],['호감',Math.round(value(u)*u.aff/80)],['복종',Math.round(value(u)*u.obe/150)],['정신 정복',Math.round(value(u)*conq(u)/100)]]},
+ gladiator:{nm:'투기 노예',to:'다른 던전의 투기장',need:'전투력 200',ok:(S,u)=>power(u)>=200,f:(S,u)=>[['바탕 값',value(u)],['전투력',Math.round(value(u)*Math.min(1.5,power(u)/400))],['장비째',gearOf(u)*20]]},
+ broodmare:{nm:'씨받이',to:'교배장 · 가축지기',need:'체력 50 · 내구 100',ok:(S,u)=>u.st.vit>=50&&u.dur>=100,f:(S,u)=>[['바탕 값',value(u)],['체력',Math.round(value(u)*u.st.vit/100)],['다산',has(u,'다산')?Math.round(value(u)*.8):0]]},
  cheap:{nm:'저품질 노예',to:'암시장 브로커',need:'아무나',ok:()=>true,f:(S,u)=>[['바탕 값의 절반',Math.round(value(u)*.5)]]}};
 function shipQuote(S,u,k){const X=SHIP[k],L=X.f(S,u).filter(x=>x[1]),g=Math.round(L.reduce((a,x)=>a+x[1],0)*(1+S.market.auction/200));return{ok:X.ok(S,u),L,g}}
 function ship(S,uid,k){const X=SHIP[k],u=S.dorm.find(x=>x.u===uid);if(!X||!u)return{ok:0,msg:'숙소 아이만 출하한다'};const q=shipQuote(S,u,k);if(!q.ok)return{ok:0,msg:'조건: '+X.need};S.dorm.splice(S.dorm.indexOf(u),1);S.gold+=q.g;if(X.assoc)S.karma=Math.min(100,S.karma+3);S.market.auction=Math.max(CFG.marketMin,S.market.auction-6);dexAdd(S,u.id,'ship');S.shipN=(S.shipN||0)+1;const w=tagAdd(S,u,X.nm+'로 출하');const m=mateOf(S,u);addLog(S,`${u.nm} → ${X.to} (${X.nm}) · +${q.g} G`);return{ok:1,nm:u.nm,id:u.id,g:q.g,k,w}}
