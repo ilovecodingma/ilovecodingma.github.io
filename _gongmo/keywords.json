@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-17 06:00",
+ "updated": "2026-12-17 07:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30239,6 +30239,19 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/hyundai-kia-december-2026-purchase-discount/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "설 상여금 지급 기준·세금",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/seollal-bonus-2027-tax-company-standard/",
    "registered": "2026-12-17",
    "expires": ""
   },
