@@ -2,7 +2,7 @@
 (function(root){
 const CFG={
  start:{gold:3000,karma:10,aggr:20,rel:50,raidD:30,moonD:14},
- jailCap:20,dormCap:8,dormUpkeep:20,penCap:15,penFeed:2,cap:{o:45,r1:60,r2:75,r3:90,b:120,g:150},jailFeed:6,idleInt:2,stonePrice:90,
+ jailCap:20,dormCap:8,dormUpkeep:8,penCap:15,penFeed:2,cap:{o:45,r1:60,r2:75,r3:90,b:120,g:150},jailFeed:6,idleInt:2,stonePrice:90,
  tier:{o:{nm:'오렌지',cl:'Lo',base:60,trib:1,stat:14,dur:60},r1:{nm:'범용 일반',cl:'Lr',base:160,trib:2,stat:26,dur:90},r2:{nm:'범용 중급',cl:'Lr',base:420,trib:3,stat:40,dur:110},r3:{nm:'범용 고급',cl:'Lr',base:900,trib:5,stat:54,dur:130},b:{nm:'네임드',cl:'Lb',base:4200,trib:10,stat:66,dur:150},g:{nm:'초월',cl:'Lg',base:22000,trib:25,stat:88,dur:180}},
  types:['검','창','방패','활','술','유','패'],
  /* 出口：mult=値に掛ける率、drop=1回流すと相場が下がる%、keep=戻るか */
@@ -26,7 +26,7 @@ function pool(GD){const p={};GD.heroines.filter(h=>h.name&&h.portrait).forEach(h
 function newGame(GD,seed){const S={v:2,seed:seed||12345,day:1,hm:480,acts:3,cnt:{},quests:null,uid:1,title:0,stage:0,troops:{gob:300},stock:{},demons:[],place:{},deck:{f:[],b:[],r:[]},pending:0,B:null,dishes:0,
   jail:[],pen:[],dorm:[],out:[],jobs:[],items:[],market:{},log:[],me:{lv:1,exp:0},quota:{done:0},over:null,taken:{},last:null,...CFG.start};
  Object.keys(CFG.exits).forEach(k=>S.market[k]=0);
- intake(S,GD,5);addLog(S,'간수장으로 부임했다. 감옥에 첫 재고가 들어왔다.');return S}
+ intake(S,GD,5);{const h=GD.heroines.find(x=>x.id==='sakura');if(h&&h.portrait&&!S.taken.sakura){S.taken.sakura=1;S.jail.unshift(makeUnit(S,h))}}S.pro=1;addLog(S,'간수장으로 부임했다. 감옥에 첫 재고가 들어왔다.');return S}
 function addLog(S,t,c){S.log.unshift({d:S.day,t,c:c||''});if(S.log.length>200)S.log.pop()}
 function makeUnit(S,h){const t=tierOf(h),T=CFG.tier[t],st={},ty=CFG.types[ri(S,0,CFG.types.length-1)];
  ['str','vit','mag','agi','spi'].forEach(k=>st[k]=Math.max(3,Math.round(T.stat*(.55+rng(S)*.9))));
@@ -42,7 +42,9 @@ function intake(S,GD,force){const P=pool(GD),n=force||Math.max(1,Math.round(1+S.
 function value(u){const T=CFG.tier[u.t],avg=(u.st.str+u.st.vit+u.st.mag+u.st.agi+u.st.spi)/5;
  return Math.round(T.base*(.5+.5*u.dur/u.durMax)*(.3+.7*u.int/100)*(.8+.4*avg/T.stat/1.1))}
 const EXHEAD={cook:'cook',ext:'lich',rent:'queen'},ASSOC={auction:1,organ:1};
-function price(S,u,ex){const E=CFG.exits[ex],hk=EXHEAD[ex],a=ASSOC[ex];return Math.max(1,Math.round(value(u)*E.mult*(1+S.market[ex]/100)*(hk?coopMult(coopOf(S,hk)):1)*(a?(1+meOf(S).st.talk/500)*(1+sk(S,'deal')*.03)*(S.pact?1.1:1)*(u.erased?.8:1):1)))}
+/* 金は稼ぎにくく（確）。シミュで30日2.2万Gだったので売値全体を0.45倍 */
+const SALE=.45;
+function price(S,u,ex){const E=CFG.exits[ex],hk=EXHEAD[ex],a=ASSOC[ex];return Math.max(1,Math.round(SALE*value(u)*E.mult*(1+S.market[ex]/100)*(hk?coopMult(coopOf(S,hk)):1)*(a?(1+meOf(S).st.talk/500)*(1+sk(S,'deal')*.03)*(S.pact?1.1:1)*(u.erased?.8:1):1)))}
 function best(S,u){let b='rent',bv=-1;['rent','auction','organ','meat','cook','ext'].forEach(k=>{if(CFG.exits[k].slots&&slotsUsed(S,k)>=CFG.exits[k].slots)return;let v=price(S,u,k);if(k==='rent')v*=Math.max(1,Math.floor(u.dur/25))*.8;if(v>bv){bv=v;b=k}});return b}
 function slotsUsed(S,ex){return S.jobs.filter(j=>j.ex===ex).length}
 function find(S,uid){return S.jail.find(u=>u.u===uid)||S.pen.find(u=>u.u===uid)}
@@ -79,14 +81,14 @@ function check(S){if(S.karma>=100)S.over='카르마가 가득 찼다 — 협회�
 /* 1日送り。戻り値＝精算 */
 function dayRoll(S,GD){const R={day:S.day,back:[],dead:[],done:[],gold0:S.gold,in:[],notes:[]};
  const up=S.dorm.length*CFG.dormUpkeep;S.gold-=up;R.upkeep=up;
- if(!(S.intKeep>=S.day))S.jail.forEach(u=>{u.int=Math.max(0,u.int-CFG.idleInt)});R.idle=S.jail.length;if(S.day%30===0)Object.keys(TROOP).forEach(k=>{if(S.troops[k]>0&&vetOf(S,k)>0&&rng(S)<.25)spawnSpec(S,k,'오래 살아남음')});R.fed=[];Object.keys(TROOP).forEach(k=>{if(S.troops[k]>0&&larderOf(S,k)<=0&&(foodOf(S)[k]||[]).length){const r=eatNow(S,k,1);if(r.ok)R.fed.push(`${TROOP[k].nm} — 배가 고파 ${r.nm}을(를) 잡아먹었다`)}});R.feed=feedCost(S)+upkeep(S);for(const k in (S.larder||{}))if(S.larder[k]>0)S.larder[k]=Math.max(0,Math.round((S.larder[k]-daily(S,k))*10)/10);S.gold-=R.feed;S.dorm.forEach(u=>{u.busy=0;if(!u.empty)u.int=Math.min(100,u.int+.5);if(!u.empty&&!u.broken)u.aff=Math.min(100,u.aff+.5)});
+ if(!(S.intKeep>=S.day))S.jail.forEach(u=>{u.int=Math.max(0,u.int-CFG.idleInt)});R.idle=S.jail.length;if(S.day%30===0)Object.keys(TROOP).forEach(k=>{if(S.troops[k]>0&&vetOf(S,k)>0&&rng(S)<.25)spawnSpec(S,k,'오래 살아남음')});R.fed=[];Object.keys(TROOP).forEach(k=>{if(S.troops[k]>0&&larderOf(S,k)<=0&&(foodOf(S)[k]||[]).length){const r=eatNow(S,k,1);if(r.ok)R.fed.push(`${TROOP[k].nm} — 배가 고파 ${r.nm}을(를) 잡아먹었다`)}});R.feed=feedCost(S)+upkeep(S);for(const k in (S.larder||{}))if(S.larder[k]>0)S.larder[k]=Math.max(0,Math.round((S.larder[k]-daily(S,k))*10)/10);S.gold-=R.feed;S.dorm.forEach(u=>{u.busy=0;if(!u.empty)u.int=Math.min(100,u.int+.5);u.dormD=(u.dormD||0)+1;if(!u.empty&&!u.broken)u.aff=Math.min(100,u.aff+.5)});
  S.day++;S.acts=3;
  S.out=S.out.filter(o=>{if(o.back>S.day)return true;bodyOf(o.u);o.u.bd.f=Math.max(-o.u.bd.f-99,o.u.bd.f-.4);o.u.bd.stom=0;o.u.bd.dung=.2;if(!o.dorm)o.u.dur-=Math.round(CFG.exits.rent.wear*((o.u.tr||[]).includes('튼튼')?.8:(o.u.tr||[]).includes('허약')?1.2:1));if(o.u.dur<=0){R.dead.push(o.u);addLog(S,`${o.u.nm} 대여 중 소진`,'r')}else if(o.dorm){o.u.busy=0;S.dorm.push(o.u);R.back.push(o.u)}else if(o.u.pen){S.pen.push(o.u);R.back.push(o.u)}else if(S.jail.length<CFG.jailCap){S.jail.push(o.u);R.back.push(o.u)}else{R.dead.push(o.u)}return false});
  jobsDue(S,R.done);
  Object.keys(S.market).forEach(k=>{S.market[k]=Math.min(CFG.marketMax,S.market[k]+CFG.marketRecover)});
  if(S.day%5===0)S.karma=Math.max(0,S.karma-1);if(S.day%3===0)S.aggr=Math.max(0,S.aggr-1);
  R.in=intake(S,GD);
- moonNight(S,R);S.moonD--;if(S.moonD<-2)S.moonD=27;if(S.moonD===0&&S.me.lv>=5)R.notes.push('보름이 떴다 — 사흘 동안 밤마다 상대를 대 줘야 한다');tvDay(S,R);envoyDay(S);fdefDay(S);outDaily(S,R);dispDay(S,R);hostDay(S,R);feastDay(S,R);monthDay(S);ransomDay(S);
+ moonNight(S,R);S.moonD--;if(S.moonD<-2)S.moonD=27;if(S.moonD===0&&S.me.lv>=5)R.notes.push('보름이 떴다 — 사흘 동안 밤마다 상대를 대 줘야 한다');tvDay(S,R);envoyDay(S);fdefDay(S);outDaily(S,R);dispDay(S,R);hostDay(S,R);feastDay(S,R);monthDay(S);ransomDay(S);arriveDay(S,GD);fiefDay(S);if(S.watch>0)S.watch--;
  if((S.day-1)%30===0){const nd=quotaNeed(S);if(S.quota.done<nd){S.raidD=Math.max(1,S.raidD-CFG.quotaLatePenalty);R.notes.push(`상납 ${S.quota.done}/${nd} — 모자랐다. 위 귀족이 거두러 온다 (습격 ${CFG.quotaLatePenalty}일 당겨짐)`)}else R.notes.push(`상납 ${S.quota.done}/${nd} — 할당을 채웠다`);S.quota.done=0}
  if(S.raidD>0&&S.stage===0)S.raidD--;(S.demons||[]).forEach(d=>{if(S.day%6===0&&d.nightD!==S.day)d.loy=Math.max(d.noble?40:0,d.loy-1)});
  if(S.raidD===0&&S.stage===0&&S.title<5&&!S.pending){S.pending=1;R.notes.push(`${CFG.foes[S.title][0]}이(가) 감옥으로 쳐들어왔다 — 편성하고 전장에 배치해 맞아 싸운다`)}
@@ -106,7 +108,7 @@ const TRAIN={str:{nm:'근력',g:'A',st:'str'},vit:{nm:'체력',g:'A',st:'vit'},a
  mouth:{nm:'입',g:'B',pt:'mouth'},breast:{nm:'가슴',g:'B',pt:'breast'},vag:{nm:'질',g:'B',pt:'vag'},anal:{nm:'항문',g:'B',pt:'anal'}};
 const dormU=(S,uid)=>S.dorm.find(u=>u.u===uid);
 /* 訓練費＝肉価格×1%×(1＋訓練値/10)（設定_育成） */
-function trainCost(u,k){const T=TRAIN[k],v=T.st?u.st[T.st]:u.part[T.pt];return Math.max(1,Math.round(value(u)*.01*(1+v/10)))}
+function trainCost(u,k){const T=TRAIN[k],v=T.st?u.st[T.st]:u.part[T.pt];return Math.max(1,Math.round(value(u)*.005*(1+v/50)))}
 /* 拡張（確）：膣・肛門の上限100→150、費用＝値×4% */
 function extend(S,uid,pt){const u=dormU(S,uid);if(!u||!['vag','anal'].includes(pt))return{ok:0};if((u.ext||{})[pt])return{ok:0,msg:'이미 넓혔다'};if(u.part[pt]<100)return{ok:0,msg:'개발 100부터'};const c=Math.max(1,Math.round(value(u)*.04));if(S.gold<c)return{ok:0,msg:`${c} G가 없다`};S.gold-=c;u.ext=u.ext||{};u.ext[pt]=1;u.dur=Math.max(1,u.dur-5);addLog(S,`${u.nm} ${pt==='vag'?'질':'항문'} 확장 — 상한 150`);return{ok:1,nm:u.nm,id:u.id}}
 function trainPrev(u,k){const T=TRAIN[k];if(T.st){const v=u.st[T.st];return{gain:Math.max(0,Math.round(3.5*(1-v/CFG.cap[u.t])*(T.slow||1))),cap:CFG.cap[u.t],wear:0,durUp:T.st==='vit'?5:T.st==='str'?2:0,stone:T.stone?1:0}}const v=u.part[T.pt];return{gain:Math.max(2,Math.round(9*(1-v/110)*((T.pt==='breast'&&(u.tr||[]).includes('거유'))?1.25:1))),wear:0,cost:0,shame:-3}}
@@ -484,7 +486,7 @@ function envoy(S,ch){const e=S.event;if(!e||e.t!=='envoy')return{ok:0};const E=E
 /* 地上への出撃（確：ギルドの縄張り＝出撃地域、ふだんは自動）。数は案（シミュ：捕獲＝兵÷12、損害3〜30%） */
 const REGION={port:{nm:'항구 창고가',g:'비색의 송곳니',en:'창병',pw:60,k:.5,tier:[50,35,12,3,0]},plant:{nm:'공장 지대',g:'금성 중공',en:'사수',pw:120,k:.5,tier:[40,38,17,5,0]},univ:{nm:'대학가',g:'금성 중공',en:'사수',pw:220,k:1,tier:[25,40,25,9,1]},night:{nm:'환락가',g:'야타가라스',en:'기병',pw:350,k:1,tier:[20,35,30,13,2]},office:{nm:'업무 지구',g:'백은 · 성광',en:'창병',pw:600,k:1.5,tier:[10,30,35,20,5]},branch:{nm:'협회 지부 앞',g:'백은 · 협회',en:'기병',pw:1000,k:4,tier:[0,20,40,30,10]}};
 function sortiePlan(S){const cap=sortieCap(S);let left=cap;const P={};Object.keys(TROOP).sort((a,b)=>TROOP[b].p-TROOP[a].p).forEach(k=>{const n=Math.min(left,S.troops[k]||0);if(n>0){P[k]=n;left-=n}});return{P,n:cap-left,cap}}
-function sortieQuote(S,rk){const R=REGION[rk],{P,n,cap}=sortiePlan(S);let pw=0;for(const k in P)pw+=P[k]*TROOP[k].p*((AFF[TROOP[k].ty]||{})[R.en]||1);pw*=1+(S.me.blood||[]).length*.02;const foe=Math.round(R.pw*(1+(S.day-1)/90)*(1+guildOf(S,R.g)/40)),r=pw/Math.max(1,foe),loss=r>=1.5?.03:r>=1?.08:r>=.7?.15:.3,cm=(r>=1.5?1.4:r>=1?1:r>=.7?.5:0)*(1+sk(S,'hunt')*.1);return{P,n,cap,pw:Math.round(pw),foe,r,loss,cm,cap0:Math.round(n/36*cm)}}
+function sortieQuote(S,rk){const R=REGION[rk],{P,n,cap}=sortiePlan(S);let pw=0;for(const k in P)pw+=P[k]*TROOP[k].p*((AFF[TROOP[k].ty]||{})[R.en]||1);pw*=1+(S.me.blood||[]).length*.02;const foe=Math.round(R.pw*(1+(S.day-1)/90)*(1+guildOf(S,R.g)/40)*(regOpen(S,rk)?1:2.5)),r=pw/Math.max(1,foe),loss=r>=1.5?.03:r>=1?.08:r>=.7?.15:.3,cm=(r>=1.5?1.4:r>=1?1:r>=.7?.5:0)*(1+sk(S,'hunt')*.1);return{P,n,cap,pw:Math.round(pw),foe,r,loss,cm,cap0:Math.round(n/36*cm)}}
 function sortie(S,GD,rk){const R=REGION[rk];if(!R)return{ok:0};if((S.sortieT||0)>now(S))return{ok:0,msg:`부대가 아직 돌아오지 않았다 — ${left(S,S.sortieT)}`};const q=sortieQuote(S,rk);if(!q.n)return{ok:0,msg:'보낼 병력이 없다'};
  S.sortieT=now(S)+360;let lost=0;for(const k in q.P){const d=Math.round(q.P[k]*q.loss*(.7+rng(S)*.6));S.troops[k]-=d;lost+=d}const Pp=pool(GD),got=[],ks=['o','r1','r2','r3','b'];
  for(let i=0;i<q.cap0;i++){let r=rng(S)*100,t='o';for(let j=0;j<5;j++){if(r<R.tier[j]){t=ks[j];break}r-=R.tier[j]}if(t==='b'){const free=(Pp.b||[]).filter(h=>!S.taken[h.id]);if(!free.length)t='r3'}let list=Pp[t]||Pp.r1;if(t==='b')list=list.filter(h=>!S.taken[h.id]);const h=list[ri(S,0,list.length-1)],u=makeUnit(S,h);
@@ -492,7 +494,7 @@ function sortie(S,GD,rk){const R=REGION[rk];if(!R)return{ok:0};if((S.sortieT||0)
  S.karma=Math.min(100,S.karma+R.k*(got.length?1:.3)*(1-sk(S,'dark')*.15));S.guild=S.guild||{};S.guild[R.g]=(S.guild[R.g]||0)+got.length;addLog(S,`${R.nm} 습격 — ${got.length}마리 잡음 · 병력 −${lost} · 카르마 +${R.k}`);check(S);return{ok:1,got,lost,r:q.r,nm:R.nm}}
 /* 製錬＝装備（確：3枠・一番高い能力で種類が決まる・銘入り）。値＝合計÷5（案） */
 const GSLOT={w:'무기',a:'방어구',c:'장신구'};
-function smelt(S,uid){const u=find(S,uid);if(!u)return{ok:0,msg:'없음'};const st=u.st,hi=Object.keys(st).sort((a,b)=>st[b]-st[a])[0],sl=hi==='str'||hi==='agi'?'w':hi==='mag'?'c':'a',sum=st.str+st.vit+st.mag+st.agi+st.spi,v=Math.max(1,Math.round(sum/5*coopMult(coopOf(S,'smith')))),named=u.t==='b'||u.t==='g';
+function smelt(S,uid){const u=find(S,uid);if(!u)return{ok:0,msg:'없음'};const st=u.st,hi=Object.keys(st).sort((a,b)=>st[b]-st[a])[0],sl=hi==='str'||hi==='agi'?'w':hi==='mag'?'c':'a',sum=st.str+st.vit+st.mag+st.agi+st.spi,v=Math.max(1,Math.round(sum/5*coopMult(coopOf(S,'smith'))*pairMult(S,u))),named=u.t==='b'||u.t==='g';
  take(S,uid);bump(S,'smelt');dexAdd(S,u.id,'smelt');const it={i:S.uid++,k:'gear',sl,v,nm:named?`${u.nm}의 ${GSLOT[sl]}`:`${SNM[hi]||hi} ${GSLOT[sl]}`,g:v*12,named,from:u.nm,up:0};S.items.push(it);coopAdd(S,'smith',1);addLog(S,`${u.nm}을(를) 용광로에 넣었다 → ${it.nm} (+${v})`);return{ok:1,it,nm:u.nm,id:u.id}}
 function equip(S,uid,iid){const u=S.dorm.find(x=>x.u===uid),i=S.items.findIndex(x=>x.i===iid);if(!u||i<0)return{ok:0};const it=S.items[i];if(it.k!=='gear')return{ok:0};u.gear=u.gear||{};S.items.splice(i,1);if(u.gear[it.sl])S.items.push(u.gear[it.sl]);u.gear[it.sl]=it;return{ok:1}}
 function unequip(S,uid,sl){const u=S.dorm.find(x=>x.u===uid);if(!u||!u.gear||!u.gear[sl])return{ok:0};S.items.push(u.gear[sl]);delete u.gear[sl];return{ok:1}}
@@ -554,9 +556,11 @@ function alienSend(S,i){const k=(S.alien||[]).findIndex(x=>x.i===i);if(k<0)retur
 /* 魔王城 5階（確：公爵の次・負け＝ゲームオーバー・勝てば真エンド。買った兵は魔王の物なので使えない＝研究所の兵とエントリーと看守長だけ） */
 const OWN=['dog','hrs','wlf'];
 /* 精神の征服度（企画_肉体の征服と精神の征服 §3・案）：服従×.5＋好感×.3＋憎しみ×.2、上限は知能 */
-function conq(u){if(u.empty||u.broken)return 0;return Math.round(Math.max(0,Math.min(u.int,u.obe*.5+u.aff*.3+(u.hate||0)*.2)))}
+/* 心は急がせられない：上限＝20＋宿舎で暮らした日×0.5（80まで120日）。シミュで20日で落ちたため 12/16 追加 */
+const conqCap=u=>Math.min(100,20+(u.dormD||0)*.5);
+function conq(u){if(u.empty||u.broken)return 0;return Math.round(Math.max(0,Math.min(u.int,conqCap(u),u.obe*.5+u.aff*.3+(u.hate||0)*.2)))}
 const conqNm=c=>c>=80?'마음까지 떨어졌다':c>=50?'말을 듣는다':'몸뿐';
-function castleQuote(S){const f=S.castle||0,own=OWN.reduce((a,k)=>a+(S.troops[k]||0)*TROOP[k].p*(1+vetOf(S,k)/100),0),E=S.dorm.filter(u=>u.entry),won=E.filter(u=>conq(u)>=80).length,deck=Math.round(E.reduce((a,u)=>{const c=conq(u);return a+power(u)*(c>=80?2:c>=50?1:f>=2?0:.5)},0)),me=S.me.lv*40+Object.values(meOf(S).st).reduce((a,b)=>a+b,0)*3,ally=Object.keys(HEADS).filter(k=>coopOf(S,k)>=80).length*150,dem=(S.demons||[]).filter(d=>d.loy>=80).length*200;return{f,own:Math.round(own),deck,me,ally,dem,won,mine:Math.round(own+deck+me+ally+dem),pw:Math.round(1800*(1+f*.6)*(1-Math.min(5,won)*.06))}}
+function castleQuote(S){const f=S.castle||0,own=OWN.reduce((a,k)=>a+(S.troops[k]||0)*TROOP[k].p*(1+vetOf(S,k)/100),0),E=S.dorm.filter(u=>u.entry),won=E.filter(u=>conq(u)>=80).length,deck=Math.round(E.reduce((a,u)=>{const c=conq(u);return a+power(u)*(c>=80?2:c>=50?1:f>=2?0:.5)},0)*comboOf(S).m),me=S.me.lv*40+Object.values(meOf(S).st).reduce((a,b)=>a+b,0)*3,ally=Object.keys(HEADS).filter(k=>coopOf(S,k)>=80).length*150,dem=(S.demons||[]).filter(d=>d.loy>=80).length*200;return{f,own:Math.round(own),deck,me,ally,dem,won,mine:Math.round(own+deck+me+ally+dem),pw:Math.round(1800*(1+f*.6)*(1-Math.min(5,won)*.06))}}
 function castle(S){if(S.title<5)return{ok:0,msg:'공작을 꺾어야 마왕성 문이 열린다'};const q=castleQuote(S);if(q.mine<q.pw){S.over=`마왕성 ${q.f+1}층에서 쓰러졌다.`;addLog(S,S.over,'r');return{ok:1,win:0}}S.castle=q.f+1;OWN.forEach(k=>{if(S.troops[k]>0)S.troops[k]=Math.round(S.troops[k]*.85)});if(S.castle>=5){S.over='마왕을 쓰러뜨렸다 — 이제 간수장이 마왕이다. 협회의 사자가 다시 찾아와 고개를 숙인다. 「변함없는 거래를 부탁드립니다.」';S.won=1;addLog(S,'마왕을 쓰러뜨렸다')}else addLog(S,`마왕성 ${S.castle}층을 넘었다`);return{ok:1,win:1,f:S.castle}}
 /* 貴族の敵意 0〜100（設定_世界と勢力 §さらに改定）。30＝嫌がらせ、50〜＝襲来が早まる。宴・贈り物で下がる */
 function hostAdd(S,n){S.host=Math.max(0,Math.min(100,(S.host||0)+n))}
@@ -622,6 +626,33 @@ function alienUse(S,i){const a=(S.alien||[]).find(x=>x.i===i);if(!a)return{ok:0}
 function useEat(S,uid){const u=find(S,uid);if(!u)return{ok:0,msg:'없음'};const virgin=has(u,'처녀'),nm=u.nm,id=u.id;u.useN=(u.useN||0)+1;bump(S,'use');dexAdd(S,id,'use');const b=Math.round(value(u)*.1);const r=eat(S,uid);if(!r.ok)return r;S.me.exp+=b;addLog(S,`${nm}을(를) 범하다가 그대로 먹었다`);return{ok:1,nm,id,virgin,x:r.x+b,up:r.up}}
 /* 絶対服従（服従80〜）の子は命令ひとつで死ぬ */
 function orderDie(S,uid){const u=S.dorm.find(x=>x.u===uid);if(!u)return{ok:0};if(u.obe<80)return{ok:0,msg:'절대복종(복종 80)이 아니면 듣지 않는다'};S.dorm.splice(S.dorm.indexOf(u),1);dexAdd(S,u.id,'die');addLog(S,`${u.nm} — 「죽어」 한마디에 스스로 죽었다`);return{ok:1,nm:u.nm,id:u.id}}
-const API={extend,appoint,ransomPay,trainCost,orderDie,conq,conqNm,useEat,inspect,alienUse,USE,usePrev,useHer,BMCAT,useDrug,bmOf,bmBuy,bmSellQuote,bmSell,useHeal,SKILL,sk,skPt,skUp,BLOOD,rankOf,HILEND,hiQuote,hiLend,facLv,facCost,facUp,dispCap,DISP,dispOf,dispYield,dispatch,recall,verdictQuote,verdict,alienCap,gateQuote,gateRaid,alienTame,alienSend,castleQuote,castle,nobleGift,SEATS,seatOn,MONTH,monthEv,DEXK,FEAST,feastOn,SPECIAL,specialHave,special,mateOf,yanRate,twoOne,fdef,guildOf,dormCap,MEST,meOf,meSpend,sortieCap,HEADS,coopOf,coopAdd,coopStage,coopMult,giftScore,gift,bribe,bribeCost,allyPower,moonOn,moonOf,moonNm,moonCap,moonGive,TRUTH,setTv,ENVOY,envoy,REGION,sortiePlan,sortieQuote,sortie,GSLOT,smelt,equip,unequip,reforge,gearOf,worth,MEATFORM,favOf,FEEDLV,feedLv,setFeedLv,feedCost,BODYACT,bodyAct,bodyOf,bodyTick,meatQuote,sendMeat,tierOf,now,clock,left,DUR,tick,quests,questCheck,QDEF,KILLCG,KILL,PREF,prefM,larderOf,daily,VETM,SPECP,HEROB,VETCAP,heroesOf,heroPct,specOf,spawnSpec,feedSpec,weigh,BODY,autoOf,setAuto,headNeed,vetOf,fullOf,troopCost,upkeep,eatNow,stockCap,stockN,eatPlan,PARTS,DIET,dietPct,dietNm,parts,body,MANA,meat,meatNeed,meatHave,EAT,liqOf,setLiq,buyLiquor,FOODPCT,foodOf,foodBonus,feedTroop,reserved,CARRY,setCarry,carryOf,setLead,TROOP,MAPS,BOSS,SYN,warInfo,enemies,canPlace,place,lanes,buyTroop,deckOf,setSlot,synergy,startBattle,order,turn,endBattle,night,bestow,seat,loyStage,fighter,traits,condCalc,condCost,condLine,temper,STAGE,LEND,sellItem,buyStone,item,SNM,condBlock,TRAIN,COND,train,trainPrev,cond,talk,feed,power,lend,lendPrice,CFG,newGame,endDay,send,tribute,eat,toDorm,toJail,setEntry,value,price,best,forecast,idleLoss,quotaNeed,slotsUsed,need,tierOf};
+/* ===== 12/16 機能表の × を埋める（確の物から）。数は案 ===== */
+/* ペア（確）：片方を残して使うと ×1.5 */
+const PAIR=[['saint','priest','주종'],['slayer','rin','선후배'],['sena','hina','연인']];
+function mateAlive(S,u){const p=PAIR.find(x=>x[0]===u.id||x[1]===u.id);if(!p)return null;const o=p[0]===u.id?p[1]:p[0],m=[...S.jail,...S.pen,...S.dorm].find(x=>x.id===o&&x!==u);return m?{m,rel:p[2]}:null}
+const pairMult=(S,u)=>mateAlive(S,u)?1.5:1;
+/* デッキの組み合わせ（確）：聖女＋司祭／スレイヤー＋リン／同じギルド3人 */
+const GUILD={sakura:'백은',knight:'백은',lieutenant:'백은',saint:'성광',priest:'성광',miko2:'성광',ninja:'야타가라스',onmyo:'야타가라스',slayer:'야타가라스',rin:'야타가라스',berserker:'비색의 송곳니',sling:'비색의 송곳니',sena:'비색의 송곳니',hina:'비색의 송곳니',mecha_y:'금성 중공',mecha_r:'금성 중공',mecha_b:'금성 중공',mecha_o:'금성 중공',nana:'금성 중공',shizuku:'성광',koharu:'백은'};
+function comboOf(S){const E=S.dorm.filter(u=>u.entry),ids=E.map(u=>u.id),L=[];let m=1;if(ids.includes('saint')&&ids.includes('priest')){m+=.15;L.push('성녀 + 사제 — 잘 쓰러지지 않는다 +15%')}if(ids.includes('slayer')&&ids.includes('rin')){m+=.3;L.push('슬레이어 + 린 — 사제의 연격 +30%')}const g={};E.forEach(u=>{const k=GUILD[u.id];if(k)g[k]=(g[k]||0)+1});for(const k in g)if(g[k]>=3){m+=.15;L.push(`${k} 셋 — 손발이 맞는다 +15%`)}return{m,L}}
+/* 時期の決まった入荷（確）：1年目 セナとヒナ・ナナ・シズク・コハル、2年目 メカ分隊、3年目 リン */
+const ARRIVE=[[20,['sena','hina'],'연인 사이인 세나와 히나가 함께 잡혀 왔다'],[45,['nana'],'나나가 들어왔다'],[70,['shizuku'],'시즈쿠가 들어왔다'],[100,['koharu'],'코하루가 들어왔다'],[380,['mecha_r'],'메카 분대의 첫 번째가 들어왔다'],[420,['mecha_b'],'메카 분대의 두 번째가 들어왔다'],[460,['mecha_o'],'메카 분대의 세 번째가 들어왔다'],[500,['mecha_y'],'메카 분대의 대장이 들어왔다'],[760,['rin'],'검성 린이 왔다 — 인기가 협회장을 넘었다']];
+function arriveDay(S,GD){ARRIVE.forEach(([d,ids,t])=>{if(S.day!==d)return;ids.forEach(id=>{const h=GD.heroines.find(x=>x.id===id);if(!h||!h.portrait||S.taken[id])return;S.taken[id]=1;const u=makeUnit(S,h);S.jail.push(u);dexAdd(S,id,'in')});addLog(S,t);S.news=t})}
+/* 地域の解放（確）：1年目 港・工場／2年目 大学街・歓楽街・業務地区／3年目 支部。禁止はしない＝解放前は敵×2.5 */
+const REGYEAR={port:1,plant:1,univ:2,night:2,office:2,branch:3};
+const regOpen=(S,rk)=>Math.ceil(S.day/360)>=REGYEAR[rk];
+/* 証の引き出し・最後の一言（確） */
+const LASTW=['…집에 고양이 밥, 누가 주고 있을까.','엄마한테 전화한다고 했는데.','한 번만 더 바다 보고 싶었어.','내일 월급날이었는데.','동생 졸업식, 가기로 했는데.','…따뜻한 거, 먹고 싶다.','이름이라도 불러 주면 안 돼?','나 아직 고백도 못 했어.','빨래 널어놓고 나왔는데.','…춥다.','다음 생엔 헌터 안 할래.','사진 한 장만 남겨 줘.'];
+function tagAdd(S,u,how){S.tags=S.tags||[];const w=LASTW[(u.u*7+S.day)%LASTW.length];S.tags.unshift({id:u.id,nm:u.nm,t:u.t,d:S.day,how,w});if(S.tags.length>400)S.tags.pop();return w}
+/* 交換（確）：子を渡して施設の品を受ける */
+const BARTER={cook:{nm:'요리 한 접시',f:(S,u)=>{const[k,v]=topStat(u);S.items.push({i:S.uid++,k:'dish',nm:`${u.nm} 요리`,from:u.nm,t:u.t,st:k,gain:Math.max(1,Math.round(v*.08)),g:Math.round(value(u)*.4)});return '요리 1'}},troll:{nm:'트롤 병사',f:(S,u)=>{const n=Math.max(1,Math.round(value(u)/60));S.troops.trl=(S.troops.trl||0)+n;return `트롤 ${n}`}},smith:{nm:'마석',f:(S,u)=>{const n=Math.max(1,Math.round(value(u)/90));for(let i=0;i<n;i++)S.items.push({i:S.uid++,k:'stone',nm:'마석',g:CFG.stonePrice});return `마석 ${n}`}},lich:{nm:'회복약',f:(S,u)=>{const n=Math.max(1,Math.round(value(u)/600));for(let i=0;i<n;i++)S.items.push({i:S.uid++,k:'heal',nm:'회복약',g:1200});return `회복약 ${n}`}},queen:{nm:'벌레 파수꾼',f:(S,u)=>{S.watch=(S.watch||0)+7;return '벌레 파수 7일 (감옥 방어 +20%)'}},butcher:{nm:'고기 선금',f:(S,u)=>{const g=Math.round(value(u)*.45);S.gold+=g;return `${g} G`}},herd:{nm:'급식',f:(S,u)=>{S.feedFree=(S.feedFree||0)+5;return '급식 5일분'}}};
+function barter(S,hk,uid){const B=BARTER[hk],u=find(S,uid);if(!B||!u)return{ok:0};take(S,uid);const got=B.f(S,u);coopAdd(S,hk,2);dexAdd(S,u.id,'barter');const w=tagAdd(S,u,HEADS[hk].nm+'에게 넘김');addLog(S,`${u.nm} → ${HEADS[hk].nm} · ${got}`);return{ok:1,nm:u.nm,id:u.id,got,w}}
+/* 新聞を見せる（確）：牢の子の英雄消しは看守長が選ぶ */
+function showPaper(S,uid){const u=find(S,uid);if(!u)return{ok:0};if((u.truth||0)>=3)return{ok:0,msg:'이미 다 안다'};u.truth=(u.truth||0)+1;u.hate=Math.min(100,(u.hate||0)+12);u.int=Math.max(0,u.int-1);return{ok:1,nm:u.nm,id:u.id,tr:TRUTH[u.truth]}}
+/* 領地（確）：下級貴族に任命＝毎月の上がり */
+function fiefSet(S,id){const d=(S.demons||[]).find(x=>x.id===id);if(!d)return{ok:0};if(d.loy<80)return{ok:0,msg:'충성 80부터 맡길 수 있다'};const cap=S.title,n=(S.demons||[]).filter(x=>x.fief).length;if(!d.fief&&n>=cap)return{ok:0,msg:`영지는 작위만큼 — 지금 ${cap}곳`};d.fief=d.fief?0:1;d.seat=null;d.head=null;addLog(S,`${d.nm}에게 영지를 ${d.fief?'맡겼다':'거뒀다'}`);return{ok:1,nm:d.nm}}
+function fiefDay(S){if(S.day%30!==0)return;const n=(S.demons||[]).filter(x=>x.fief).length;if(n){const g=n*250*Math.max(1,S.title);S.gold+=g;addLog(S,`영지 ${n}곳의 수입 +${g} G`)}}
+/* 魔王の声（確：姿は見せない、声だけ。調子は「錠剤の補充」） */
+const LORD={trib:['「…받았다.」','「다음.」','「모자라다. 더 가져와라.」'],short:'「이번 달 몫이, 모자라구나.」',full:'「이번 달 몫은 찼다. 다음 달도.」',pro:['마왕성의 옥좌. 모습은 보이지 않고 목소리만 내려온다.','「매달, 정해진 양을 바쳐라.」','「곁에서 강해져서, 복수해 보거라.」','S급 헌터였던 나는 브레이크 때 혼자 남아 마왕에게 졌고, 늑대인간이 되어 이 감옥을 맡았다.','첫 토벌대가 왔다. 물어뜯어 흩어 놓았고, 살아남은 것들이 감옥에 들어왔다. 그중 하나가 사쿠라다.']};
+const API={conqCap,PAIR,mateAlive,pairMult,GUILD,comboOf,ARRIVE,REGYEAR,regOpen,tagAdd,BARTER,barter,showPaper,fiefSet,LORD,extend,appoint,ransomPay,trainCost,orderDie,conq,conqNm,useEat,inspect,alienUse,USE,usePrev,useHer,BMCAT,useDrug,bmOf,bmBuy,bmSellQuote,bmSell,useHeal,SKILL,sk,skPt,skUp,BLOOD,rankOf,HILEND,hiQuote,hiLend,facLv,facCost,facUp,dispCap,DISP,dispOf,dispYield,dispatch,recall,verdictQuote,verdict,alienCap,gateQuote,gateRaid,alienTame,alienSend,castleQuote,castle,nobleGift,SEATS,seatOn,MONTH,monthEv,DEXK,FEAST,feastOn,SPECIAL,specialHave,special,mateOf,yanRate,twoOne,fdef,guildOf,dormCap,MEST,meOf,meSpend,sortieCap,HEADS,coopOf,coopAdd,coopStage,coopMult,giftScore,gift,bribe,bribeCost,allyPower,moonOn,moonOf,moonNm,moonCap,moonGive,TRUTH,setTv,ENVOY,envoy,REGION,sortiePlan,sortieQuote,sortie,GSLOT,smelt,equip,unequip,reforge,gearOf,worth,MEATFORM,favOf,FEEDLV,feedLv,setFeedLv,feedCost,BODYACT,bodyAct,bodyOf,bodyTick,meatQuote,sendMeat,tierOf,now,clock,left,DUR,tick,quests,questCheck,QDEF,KILLCG,KILL,PREF,prefM,larderOf,daily,VETM,SPECP,HEROB,VETCAP,heroesOf,heroPct,specOf,spawnSpec,feedSpec,weigh,BODY,autoOf,setAuto,headNeed,vetOf,fullOf,troopCost,upkeep,eatNow,stockCap,stockN,eatPlan,PARTS,DIET,dietPct,dietNm,parts,body,MANA,meat,meatNeed,meatHave,EAT,liqOf,setLiq,buyLiquor,FOODPCT,foodOf,foodBonus,feedTroop,reserved,CARRY,setCarry,carryOf,setLead,TROOP,MAPS,BOSS,SYN,warInfo,enemies,canPlace,place,lanes,buyTroop,deckOf,setSlot,synergy,startBattle,order,turn,endBattle,night,bestow,seat,loyStage,fighter,traits,condCalc,condCost,condLine,temper,STAGE,LEND,sellItem,buyStone,item,SNM,condBlock,TRAIN,COND,train,trainPrev,cond,talk,feed,power,lend,lendPrice,CFG,newGame,endDay,send,tribute,eat,toDorm,toJail,setEntry,value,price,best,forecast,idleLoss,quotaNeed,slotsUsed,need,tierOf};
 if(typeof module!=='undefined'&&module.exports)module.exports=API;else root.Core=API;
 })(typeof window!=='undefined'?window:globalThis);
