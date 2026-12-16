@@ -2,7 +2,7 @@
 (function(root){
 const CFG={
  start:{gold:3000,karma:10,aggr:20,rel:50,raidD:30,moonD:14},
- jailCap:20,dormCap:8,dormUpkeep:8,penCap:15,penFeed:2,cap:{o:45,r1:60,r2:75,r3:90,b:120,g:150},jailFeed:6,idleInt:2,stonePrice:90,
+ jailCap:20,dormCap:8,dormUpkeep:8,penCap:15,penFeed:2,cap:{o:45,r1:60,r2:75,r3:90,b:120,g:150},jailFeed:10,idleInt:2,stonePrice:90,
  tier:{o:{nm:'오렌지',cl:'Lo',base:60,trib:1,stat:14,dur:60},r1:{nm:'범용 일반',cl:'Lr',base:160,trib:2,stat:26,dur:90},r2:{nm:'범용 중급',cl:'Lr',base:420,trib:3,stat:40,dur:110},r3:{nm:'범용 고급',cl:'Lr',base:900,trib:5,stat:54,dur:130},b:{nm:'네임드',cl:'Lb',base:4200,trib:10,stat:66,dur:150},g:{nm:'초월',cl:'Lg',base:22000,trib:25,stat:88,dur:180}},
  types:['검','창','방패','활','술','유','패'],
  /* 出口：mult=値に掛ける率、drop=1回流すと相場が下がる%、keep=戻るか */
@@ -720,7 +720,7 @@ function orderFill(S,i){const B=orderBoard(S),o=B.L[i];if(!o)return{ok:0};if(o.d
 /* ===== 出荷（宿舎で仕上げた子を売る）。原材料の値ではなく、仕込んだ分が値になる。SALE は掛けない ===== */
 const pavg=u=>(u.part.mouth+u.part.breast+u.part.vag+u.part.anal)/4;
 const SHIP={
- courtesan:{nm:'VVIP 장난감',to:'협회 VVIP',assoc:1,need:'예기(지능 70 · 복종 50)',ok:(S,u)=>u.int>=70&&u.obe>=50,f:(S,u)=>[['바탕 값',value(u)],['복종',Math.round(value(u)*u.obe/300)],['부위 개발',Math.round(value(u)*pavg(u)/150)],['명기',Math.round(value(u)*.5*traits(u).filter(t=>t.startsWith('명기')).length)],['인기',Math.round(value(u)*.2*(u.pop||0))]]},
+ courtesan:{nm:'VVIP 장난감',to:'협회 VVIP',assoc:1,need:'네임드 이상: 지능 70 · 복종 50 / 범용 · 소모품(개 마운트 인형): 복종 50 · 부위 개발 20',ok:(S,u)=>(u.t==='b'||u.t==='g')?(u.int>=70&&u.obe>=50):(u.obe>=50&&pavg(u)>=20),f:(S,u)=>[['바탕 값',value(u)],['복종',Math.round(value(u)*u.obe/300)],['부위 개발',Math.round(value(u)*pavg(u)/150)],['명기',Math.round(value(u)*.5*traits(u).filter(t=>t.startsWith('명기')).length)],['인기',Math.round(value(u)*.2*(u.pop||0))]]},
  pet:{nm:'애완용',to:'마족 귀족',need:'호감 40 · 복종 50',ok:(S,u)=>u.aff>=40&&u.obe>=50,f:(S,u)=>[['바탕 값',value(u)],['호감',Math.round(value(u)*u.aff/80)],['복종',Math.round(value(u)*u.obe/150)],['정신 정복',Math.round(value(u)*conq(u)/100)]]},
  gladiator:{nm:'투기 노예',to:'다른 던전의 투기장',need:'전투력 200',ok:(S,u)=>power(u)>=200,f:(S,u)=>[['바탕 값',value(u)],['전투력',Math.round(value(u)*Math.min(1.5,power(u)/400))],['장비째',gearOf(u)*20]]},
  broodmare:{nm:'씨받이',to:'교배장 · 가축지기',need:'체력 50 · 내구 100',ok:(S,u)=>u.st.vit>=50&&u.dur>=100,f:(S,u)=>[['바탕 값',value(u)],['체력',Math.round(value(u)*u.st.vit/100)],['다산',has(u,'다산')?Math.round(value(u)*.8):0]]},
