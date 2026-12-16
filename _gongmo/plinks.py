@@ -130,6 +130,39 @@ def fix_ld(urls):
     return n
 
 
+def _hot_search(sm, n=10):
+    """2026-12-16: 고정 목록 대신 최근 7일 검색(다음·네이버·구글·빙) 도착 상위 글"""
+    try:
+        d = json.load(open(os.path.join(HERE, 'inflow_daily.json'), encoding='utf-8'))
+    except Exception:
+        return []
+    c = {}
+    for day in d.get('days', [])[:7]:
+        for ch, lst in (day.get('by_channel') or {}).items():
+            if '검색' not in ch:
+                continue
+            for u, k in lst:
+                if u in sm and os.path.exists(_f(u)) and u not in ('/', '/money/guide/', '/guide/'):
+                    c[u] = c.get(u, 0) + k
+    return [u for u, _ in sorted(c.items(), key=lambda x: -x[1])[:n]]
+
+
+def _newest(sm, n=10):
+    """2026-12-16: kin_guides.json 끝(가장 최근에 넣은 글)부터 n편"""
+    try:
+        G = json.load(open(os.path.join(HERE, 'kin_guides.json'), encoding='utf-8'))['guides']
+    except Exception:
+        return []
+    out = []
+    for g in reversed(G):
+        u = '/money/guide/' + g['slug'] + '/'
+        if u in sm and os.path.exists(_f(u)):
+            out.append(u)
+        if len(out) >= n:
+            break
+    return out
+
+
 def run(urls, page):
     sm = {u for u in urls if u.endswith('/')}
     # 인바운드 계산(우리가 끼운 블록은 뺀다)
@@ -155,8 +188,10 @@ def run(urls, page):
          '<div class="sk"><p class="bc"><a href="/">홈</a> › 놓치기 쉬운 글</p><h1>놓치기 쉬운 글 모음</h1><p>목록 깊숙이 있어 잘 보이지 않는 글을 분야별로 모았습니다.</p>' + secs + '</div>', [('홈', '/'), ('놓치기 쉬운 글', '/more/')])
     sm.add('/more/')
     # A
-    pri = [(u, _title(u)) for u in PRIORITY if os.path.exists(_f(u))]
-    blockA = ('<section class="pl"><h2>지금 많이 찾는 가이드</h2><ul>' + ''.join(f'<li><a href="{E(u)}">{E(t)}</a></li>' for u, t in pri) + '<li><a href="/more/">놓치기 쉬운 글 모음 →</a></li></ul></section>' + CSS)
+    pri = [(u, _title(u)) for u in _hot_search(sm)] or [(u, _title(u)) for u in PRIORITY if os.path.exists(_f(u))]
+    newest = [(u, _title(u)) for u in _newest(sm)]
+    blockA = ('<section class="pl"><h2>지금 많이 찾는 가이드</h2><ul>' + ''.join(f'<li><a href="{E(u)}">{E(t)}</a></li>' for u, t in pri) + '<li><a href="/more/">놓치기 쉬운 글 모음 →</a></li></ul>'
+              + ('<h2>새로 올라온 글</h2><ul>' + ''.join(f'<li><a href="{E(u)}">{E(t)}</a></li>' for u, t in newest) + '</ul>' if newest else '') + '</section>' + CSS)
     nA = sum(_inject(u, blockA) for u in HOSTS_A if u in sm)
     # B: /more/ 모음(분야별) + 분야 허브 블록
     by = {}

@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-16 09:00",
+ "updated": "2026-12-16 10:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -26364,7 +26364,7 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "/money/guide/cheorwon-hantangang-ice-trekking-2027-fee-guide/",
+   "page": "/money/guide/cheorwon-hantangang-ice-trekking-2027/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -29502,6 +29502,461 @@
    "expires": ""
   },
   {
+   "query": "어벤져스 둠스데이 쿠키영상",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/avengers-doomsday-cookie-scene-count/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "어벤져스 둠스데이 보기 전 마블 순서",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/avengers-doomsday-mcu-watch-order-before/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "어벤져스 둠스데이 출연진",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/avengers-doomsday-cast-characters/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "어벤져스 둠스데이 특별관 비교",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/avengers-doomsday-4dx-screenx-dolby-compare/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "듄 파트3 국내 개봉",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/dune-part-three-release-korea/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "어벤져스 둠스데이 관객수",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/avengers-doomsday-box-office-audience/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "SBS 가요대전 2026 라인업·시간",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/sbs-gayo-daejeon-2026-lineup-time/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "SBS 연기대상 2026 방송시간·MC",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/sbs-drama-awards-2026-date-mc/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "KBS 연예대상 2026 방송시간·MC",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/kbs-entertainment-awards-2026-date-mc/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "2027년 1월 금통위 기준금리 결정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/bok-rate-decision-2027-01-14/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "제로 A.D. 새로운 시대 개봉일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/movie-zero-ad-2027-01-20/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "NCT WISH 고척돔 콘서트 2027",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/nct-wish-gocheok-concert-2027-01/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "KBS 연기대상 방송시간·MC",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/kbs-drama-awards-2026-date-mc/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "2026 연말 시상식 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/year-end-awards-2026-schedule-hub/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "SBS 연예대상 방송시간·MC",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/sbs-entertainment-awards-2026-date-mc/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "정가네 개봉일·출연진",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/movie-jeongganae-2027-01-13/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "태연 서울 콘서트 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/taeyeon-fly-seoul-concert-2027-01/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "구직촉진수당 65만원 인상",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/national-employment-support-2027-65man/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "MBC 가요대제전 MC·방송시간",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/mbc-gayo-daejejeon-2026-mc-time/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "MBC 연기대상 날짜·MC",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/mbc-drama-awards-2026-date-mc/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "MBC 방송연예대상 날짜·MC",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/mbc-entertainment-awards-2026-date-mc/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "골든디스크어워즈 2027 하노이",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/golden-disc-awards-2027-hanoi/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "극장판 브레드이발소 개봉일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/movie-bread-barbershop-time-machine-2027-01-21/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "2027 호주오픈 일정·중계",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/australian-open-2027-schedule-korea-time/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "APAN 스타 어워즈 2026",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/apan-star-awards-2026-date-winners/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "2027 아시안컵 한국 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/afc-asian-cup-2027-korea-schedule/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "2027년 환갑·칠순·팔순 나이표",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/age-table-2027-palsun-chilsun-hwangap/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "CES 2027 일정·한국 기업",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/ces-2027-schedule-korea-companies/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "2027 한식·삼복·사순절·라마단",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/special-days-2027-hansik-sambok-lent-ramadan/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "2027학년도 자사고 경쟁률",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/jasago-2027-competition-rate/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "2027 장애인일자리 신청",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/disabled-jobs-2027-apply/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "2027 참전명예수당",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/veteran-honor-allowance-2027/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "2027 청년문화패스",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/youth-culture-pass-2027/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "네이버 AI 에이전트 버드",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "CGV 어벤져스 둠스데이 예매·할인",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
    "query": "연차수당 계산기",
    "tier": "장기",
    "signal": [
@@ -29827,7 +30282,7 @@
    ],
    "score": 7,
    "status": "작성",
-   "page": "/money/guide/national-scholarship/",
+   "page": "",
    "registered": "2026-11-03",
    "expires": "2026-12-30"
   },
@@ -29877,7 +30332,7 @@
    ],
    "score": 6,
    "status": "작성",
-   "page": "/money/guide/national-scholarship/",
+   "page": "/money/guide/national-scholarship-1st-2nd-gap/",
    "registered": "2026-11-03",
    "expires": "2026-12-30"
   },
@@ -31523,7 +31978,7 @@
    ],
    "score": 3,
    "status": "작성",
-   "page": "/money/guide/national-scholarship/",
+   "page": "",
    "registered": "2026-11-03",
    "expires": "2026-12-30"
   },
