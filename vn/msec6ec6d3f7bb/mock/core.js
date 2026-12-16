@@ -49,8 +49,8 @@ const grownOf=u=>1+(u.part?(u.part.mouth+u.part.breast+u.part.vag+u.part.anal)/8
 const EXHEAD={cook:'cook',ext:'lich',rent:'queen'},ASSOC={auction:1,organ:1};
 /* 金は稼ぎにくく（確）。シミュで30日2.2万Gだったので売値全体を0.45倍 */
 const SALE=.45;
-/* 手を掛けるほど高い（確 12/16：「原材料を売るだけでは限界、育てるか調理して売って初めて大金」）。調理の下ごしらえ：腹を空にした＋30%／60kg以上＋30%／羞恥70以上＋20%／身体検査済み＋10% */
-function prepOf(S,u,ex){if(ex!=='cook'&&ex!=='ext')return{m:1,L:[]};const L=[],w=weigh(u);if(u.bd&&u.bd.dung<=.2&&u.bd.stom<=.2)L.push(['속을 비웠다',.3]);if(w.kg>=60)L.push(['살을 찌웠다',.3]);if(u.shame>=70)L.push(['수치심이 남았다',.2]);if(u.insp)L.push(['신체검사',.1]);if(has(u,'처녀'))L.push(['처녀',.2]);return{m:1+L.reduce((a,x)=>a+x[1],0),L}}
+/* 手を掛けるほど高い（確 12/16：「原材料を売るだけでは限界、育てるか調理して売って初めて大金」）。調理の下ごしらえ：腹を空にした＋30%／60kg以上＋30%／内耐80%以上（新鮮）＋20%／身体検査済み＋10%。羞恥・処女は肉には意味が無いので外した（12/16 ユーザー指摘） */
+function prepOf(S,u,ex){if(ex!=='cook'&&ex!=='ext')return{m:1,L:[]};const L=[],w=weigh(u);if(u.bd&&u.bd.dung<=.2&&u.bd.stom<=.2)L.push(['속을 비웠다',.3]);if(w.kg>=60)L.push(['살을 찌웠다',.3]);if(u.dur>=u.durMax*.8)L.push(['싱싱하다(내구 80% 이상)',.2]);if(u.insp)L.push(['신체검사',.1]);return{m:1+L.reduce((a,x)=>a+x[1],0),L}}
 function price(S,u,ex){const E=CFG.exits[ex],hk=EXHEAD[ex],a=ASSOC[ex];return Math.max(1,Math.round(SALE*prepOf(S,u,ex).m*value(u)*E.mult*(1+S.market[ex]/100)*(hk?coopMult(coopOf(S,hk)):1)*(a?(1+meOf(S).st.talk/500)*(1+sk(S,'deal')*.03)*(S.pact?1.1:1)*(u.erased?.8:1):1)))}
 function best(S,u){let b='rent',bv=-1;['rent','auction','organ','meat','cook','ext'].forEach(k=>{if(CFG.exits[k].slots&&slotsUsed(S,k)>=CFG.exits[k].slots)return;let v=price(S,u,k);if(k==='rent')v*=Math.max(1,Math.floor(u.dur/25))*.8;if(v>bv){bv=v;b=k}});return b}
 function slotsUsed(S,ex){return S.jobs.filter(j=>j.ex===ex).length}
@@ -663,7 +663,7 @@ const LORD={trib:['「…받았다.」','「다음.」','「모자라다. 더 �
 /* ===== 大会（確 12/16：「ヒロイン調理大会やオナホ大会のように、仕込んで納品して金を稼ぐイベントが要る」）。10日ごと・種目は順番。数は案 =====
    金は稼ぎにくい世界で、大きく稼げるのは大会。そのために育てる・仕込む。出した子は戻らない種目と戻る種目がある */
 const CONTEST={
- cook:{nm:'히로인 조리 대회',at:'주방 · 요리장 주최',gone:1,prize:[2400,1000,400,60],note:'통째로 내놓는다 — 돌아오지 않는다',f:(S,u)=>{const w=weigh(u);return[['살집 · 무게',Math.round(Math.min(40,(w.kg-45)*1.6))],['내구(신선도)',Math.round(u.dur/u.durMax*25)],['수치심(맛)',Math.round(u.shame*.15)],['손질(안 비움 −)',u.bd&&u.bd.dung>.5?-10:5],['요리장 협력',Math.round(coopOf(S,'cook')*.15)]]}},
+ cook:{nm:'히로인 조리 대회',at:'주방 · 요리장 주최',gone:1,prize:[2400,1000,400,60],note:'통째로 내놓는다 — 돌아오지 않는다',f:(S,u)=>{const w=weigh(u);return[['살집 · 무게',Math.round(Math.min(40,(w.kg-45)*1.6))],['내구(신선도)',Math.round(u.dur/u.durMax*25)],['안 쓴 몸(대여·범함 적음)',Math.round(wornOf(u)*15)],['손질(안 비움 −)',u.bd&&u.bd.dung>.5?-10:5],['요리장 협력',Math.round(coopOf(S,'cook')*.15)]]}},
  ona:{nm:'오나홀 대회',at:'암시장 · 브로커 주최',gone:1,prize:[2800,1200,450,60],note:'가공해서 납품한다 — 돌아오지 않는다',f:(S,u)=>[['질 개발',Math.round(u.part.vag*.3)],['항문 개발',Math.round(u.part.anal*.25)],['입 개발',Math.round(u.part.mouth*.15)],['명기',traits(u).filter(t=>t.startsWith('명기')).length*8],['복종(안 문다)',Math.round(u.obe*.15)]]},
  serve:{nm:'봉사 경연',at:'마족 연회장',gone:0,prize:[1500,650,250,40],note:'하룻밤 내보낸다 — 내구 −20, 돌아온다',f:(S,u)=>[['입 개발',Math.round(u.part.mouth*.3)],['가슴 개발',Math.round(u.part.breast*.25)],['복종',Math.round(u.obe*.25)],['지능(말귀)',Math.round(u.int*.1)],['공포(굳는다 −)',-Math.round(u.fear*.1)]]},
  show:{nm:'품평회',at:'협회 지하 · VVIP',gone:0,assoc:1,prize:[2000,850,300,50],note:'무대에 세운다 — 돌아온다 · 카르마 +3',f:(S,u)=>[['등급',({o:0,r1:6,r2:12,r3:20,b:32,g:45})[u.t]],['능력 평균',Math.round((u.st.str+u.st.vit+u.st.mag+u.st.agi+u.st.spi)/5*.3)],['내구',Math.round(u.dur/u.durMax*15)],['처녀',has(u,'처녀')?10:0],['수치심(볼거리)',Math.round(u.shame*.1)]]}};
