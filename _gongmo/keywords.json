@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-17 05:00",
+ "updated": "2026-12-17 06:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30226,6 +30226,19 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/year-end-party-food-menu-home/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "현대차·기아 12월 구매 조건",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/hyundai-kia-december-2026-purchase-discount/",
    "registered": "2026-12-17",
    "expires": ""
   },
