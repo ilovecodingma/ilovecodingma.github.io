@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-16 12:00",
+ "updated": "2026-12-16 13:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30018,6 +30018,32 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/hyundai-avante-2027-price-trim/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "잠실 야구장 2027 이전",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/jamsil-baseball-stadium-2027-dome-relocation/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "SCHD 배당 일정·세금",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/schd-dividend-schedule-2027-korea-tax/",
    "registered": "2026-12-16",
    "expires": ""
   },

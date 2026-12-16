@@ -1,32 +1,25 @@
 {
- "at": "2026-12-16 11:30",
- "nitems": 522,
+ "at": "2026-12-16 12:30",
+ "nitems": 523,
  "cands": [
   {
    "kw": "결혼",
-   "nsrc": 9,
+   "nsrc": 7,
    "srcs": [
     "SBS",
     "뉴시스",
-    "동아일보",
     "세계일보",
     "연합뉴스",
-    "조선일보",
     "한겨레",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 13,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
      "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
      "link": "https://www.yna.co.kr/view/AKR20261213040700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "빠니보틀, 10세 연하 여친과 2028년 결혼? 기안84 “빼도 박도 못하지 않냐”",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135208704/1"
     },
     {
      "src": "한겨레",
@@ -37,6 +30,11 @@
      "src": "한국경제",
      "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
      "link": "https://www.hankyung.com/article/2026120510567"
+    },
+    {
+     "src": "한국경제",
+     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
+     "link": "https://www.hankyung.com/article/202611307975H"
     }
    ]
   },
@@ -87,7 +85,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 13,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -157,12 +155,17 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 8,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
      "title": "美 빌보드 휩쓴 캐럴…'크리스마스 여왕' 머라이어 캐리 또 1위",
      "link": "https://www.yna.co.kr/view/AKR20261216065600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "코드 쿤스트·BTS 정국 통했다…빌보드 디지털 송 세일즈 1위",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135210186/1"
     },
     {
      "src": "동아일보",
@@ -173,11 +176,6 @@
      "src": "한겨레",
      "title": "공연 1회당 약 166억 매출…BTS, 빌보드·폴스타 연말 투어 차트 1위",
      "link": "https://www.hani.co.kr/arti/culture/culture_general/1291718.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
-     "link": "https://www.hankyung.com/article/202612023787H"
     }
    ]
   },
@@ -287,41 +285,6 @@
    ]
   },
   {
-   "kw": "고백",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "박규리 급성 뇌출혈 후유증 심각…외사시 증세 고백",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135209740/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
-     "link": "https://www.hankyung.com/article/202612036358H"
-    },
-    {
-     "src": "세계일보",
-     "title": "사유리, 아들 젠 출산 후 7년간 연애 공백 고백…“결혼 생각 있다”",
-     "link": "https://www.segye.com/newsView/20261216503898"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘건강 이상설’ 한승연 “24시간 내내 괴로워…자다가 일어나 울기도” 고백",
-     "link": "https://biz.heraldcorp.com/article/10970860"
-    }
-   ]
-  },
-  {
    "kw": "내년",
    "nsrc": 5,
    "srcs": [
@@ -331,7 +294,7 @@
     "연합뉴스",
     "한국경제"
    ],
-   "n": 22,
+   "n": 23,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -365,7 +328,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 15,
+   "n": 16,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -399,12 +362,17 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 14,
+   "n": 16,
    "headlines": [
     {
      "src": "세계일보",
      "title": "이상민, 이혜영 40억 변제에 \"내 빚은 내가 갚았다\" 반박",
      "link": "https://www.segye.com/newsView/20261216502842"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“이상민, 이혜영 오니까 숨어”…40억 채무 공방 속 과거 일화 재조명",
+     "link": "https://biz.heraldcorp.com/article/10971203"
     },
     {
      "src": "헤럴드경제",
@@ -415,11 +383,40 @@
      "src": "헤럴드경제",
      "title": "이혜영 “‘이상민 40억 빚’ 사실이다” 재반박…“사과 의사 없다고 받아들이겠다”",
      "link": "https://biz.heraldcorp.com/article/10970258"
+    }
+   ]
+  },
+  {
+   "kw": "이상민",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 15,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "이상민, 이혜영 40억 변제에 \"내 빚은 내가 갚았다\" 반박",
+     "link": "https://www.segye.com/newsView/20261216502842"
     },
     {
-     "src": "SBS",
-     "title": "이혜영 \"빚 40억 원 대신 갚아\"…이상민 \"모든 채무 내가 책임\" 반박",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894716&plink=RSSLINK&cooper=RSSREADER"
+     "src": "헤럴드경제",
+     "title": "“이상민, 이혜영 오니까 숨어”…40억 채무 공방 속 과거 일화 재조명",
+     "link": "https://biz.heraldcorp.com/article/10971203"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "이상민·이혜영 40억 채무 공방에…고영욱 “누나 고생 많았네”",
+     "link": "https://biz.heraldcorp.com/article/10970894"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "이혜영 “‘이상민 40억 빚’ 사실이다” 재반박…“사과 의사 없다고 받아들이겠다”",
+     "link": "https://biz.heraldcorp.com/article/10970258"
     }
    ]
   },
@@ -433,7 +430,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 12,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -467,7 +464,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 12,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -492,40 +489,6 @@
    ]
   },
   {
-   "kw": "이상민",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "이상민, 이혜영 40억 변제에 \"내 빚은 내가 갚았다\" 반박",
-     "link": "https://www.segye.com/newsView/20261216502842"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "이상민·이혜영 40억 채무 공방에…고영욱 “누나 고생 많았네”",
-     "link": "https://biz.heraldcorp.com/article/10970894"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "이혜영 “‘이상민 40억 빚’ 사실이다” 재반박…“사과 의사 없다고 받아들이겠다”",
-     "link": "https://biz.heraldcorp.com/article/10970258"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "이혜영도 ‘이상민 빚’ 30~40억 갚았다…“이상민 빚 모르고 이혼. 나쁘게 말하고 싶지 않아”",
-     "link": "https://biz.heraldcorp.com/article/10968987"
-    }
-   ]
-  },
-  {
    "kw": "연속",
    "nsrc": 5,
    "srcs": [
@@ -535,7 +498,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -628,70 +591,104 @@
    ]
   },
   {
-   "kw": "연말",
+   "kw": "법적",
    "nsrc": 5,
    "srcs": [
-    "동아일보",
+    "SBS",
+    "뉴시스",
+    "세계일보",
     "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
+    "조선일보"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "5인조 보이드태그, 연말 첫 싱글…'우영우' 제작사 K팝 그룹 첫선",
-     "link": "https://www.yna.co.kr/view/AKR20261214056500005"
+     "title": "[가요소식] 엔플라잉 김재현 사칭 주의보…소속사 \"법적 대응\"",
+     "link": "https://www.yna.co.kr/view/AKR20261216087000005"
     },
     {
-     "src": "연합뉴스",
-     "title": "[가요소식]브랜뉴뮤직 가수들 연말 싱글…범키·전웅 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261214018900005"
+     "src": "세계일보",
+     "title": "박은지, 생활고 루머에 분노 폭발…“미안한데 미국서 잘 산다, 법적 대응 검토”",
+     "link": "https://www.segye.com/newsView/20261216503271"
     },
     {
-     "src": "연합뉴스",
-     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
+     "src": "SBS",
+     "title": "뉴이스트 출신 김종현♥에이프릴 출신 이현주, 열애 공식 인정…동거설엔 \"사실 아냐, 법적 조치 검토\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893215&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "동아일보",
-     "title": "경민 ‘안경 파트’ 직접 짰다…투어스, 연말 무대 최고 화제성 입증",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135208982/1"
+     "src": "뉴시스",
+     "title": "박은지, 루머에 법적 대응 예고 \"공개 경고는 마지막\"",
+     "link": "https://www.newsis.com/view/NISX20261216_0003910801"
     }
    ]
   },
   {
-   "kw": "예고",
+   "kw": "하렘의",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
     "동아일보",
+    "연합뉴스",
     "조선일보",
-    "한겨레",
     "한국경제"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
     {
+     "src": "연합뉴스",
+     "title": "수지와 다섯 후궁의 궁중 판타지…넷플릭스 '하렘의 남자들'",
+     "link": "https://www.yna.co.kr/view/AKR20261216053800005"
+    },
+    {
      "src": "동아일보",
-     "title": "“돈? 내가 없겠니?” 박은지, 파산 루머에 분노+법적대응 예고 [DA피플]",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135209228/1"
+     "title": "넷플릭스 ‘하렘의 남자들’, 수지·지창욱·이종원·신승호·유정후·덱스·김단 출연 확정",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135208888/1"
     },
     {
-     "src": "한겨레",
-     "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291868.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
-     "link": "https://www.hankyung.com/article/202612113787H"
+     "src": "동아일보",
+     "title": "지창욱은 첫사랑, 덱스는 후궁…수지의 남자들 공개 (하렘의 남자들)",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135208929/1"
     },
     {
      "src": "한국경제",
-     "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
-     "link": "https://www.hankyung.com/article/202612023859H"
+     "title": "넷플릭스, '하렘의 남자들' 제작 확정…수지와 다섯 남자 공개",
+     "link": "https://www.hankyung.com/article/202612162911H"
+    }
+   ]
+  },
+  {
+   "kw": "남자들",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "수지와 다섯 후궁의 궁중 판타지…넷플릭스 '하렘의 남자들'",
+     "link": "https://www.yna.co.kr/view/AKR20261216053800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "넷플릭스 ‘하렘의 남자들’, 수지·지창욱·이종원·신승호·유정후·덱스·김단 출연 확정",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135208888/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "지창욱은 첫사랑, 덱스는 후궁…수지의 남자들 공개 (하렘의 남자들)",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135208929/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "넷플릭스, '하렘의 남자들' 제작 확정…수지와 다섯 남자 공개",
+     "link": "https://www.hankyung.com/article/202612162911H"
     }
    ]
   },
@@ -730,6 +727,40 @@
    ]
   },
   {
+   "kw": "연말",
+   "nsrc": 5,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "5인조 보이드태그, 연말 첫 싱글…'우영우' 제작사 K팝 그룹 첫선",
+     "link": "https://www.yna.co.kr/view/AKR20261214056500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식]브랜뉴뮤직 가수들 연말 싱글…범키·전웅 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261214018900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
+    },
+    {
+     "src": "동아일보",
+     "title": "경민 ‘안경 파트’ 직접 짰다…투어스, 연말 무대 최고 화제성 입증",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135208982/1"
+    }
+   ]
+  },
+  {
    "kw": "까지",
    "nsrc": 5,
    "srcs": [
@@ -764,36 +795,36 @@
    ]
   },
   {
-   "kw": "법적",
+   "kw": "예고",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
+    "동아일보",
+    "조선일보",
+    "한겨레",
+    "한국경제"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "[가요소식] 엔플라잉 김재현 사칭 주의보…소속사 \"법적 대응\"",
-     "link": "https://www.yna.co.kr/view/AKR20261216087000005"
+     "src": "동아일보",
+     "title": "“돈? 내가 없겠니?” 박은지, 파산 루머에 분노+법적대응 예고 [DA피플]",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135209228/1"
     },
     {
-     "src": "세계일보",
-     "title": "박은지, 생활고 루머에 분노 폭발…“미안한데 미국서 잘 산다, 법적 대응 검토”",
-     "link": "https://www.segye.com/newsView/20261216503271"
+     "src": "한겨레",
+     "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291868.html"
     },
     {
-     "src": "SBS",
-     "title": "뉴이스트 출신 김종현♥에이프릴 출신 이현주, 열애 공식 인정…동거설엔 \"사실 아냐, 법적 조치 검토\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893215&plink=RSSLINK&cooper=RSSREADER"
+     "src": "한국경제",
+     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
+     "link": "https://www.hankyung.com/article/202612113787H"
     },
     {
-     "src": "뉴시스",
-     "title": "박은지, 루머에 법적 대응 예고 \"공개 경고는 마지막\"",
-     "link": "https://www.newsis.com/view/NISX20261216_0003910801"
+     "src": "한국경제",
+     "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
+     "link": "https://www.hankyung.com/article/202612023859H"
     }
    ]
   },
@@ -866,41 +897,75 @@
    ]
   },
   {
-   "kw": "유재석",
+   "kw": "고백",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
     "동아일보",
+    "세계일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "박규리 급성 뇌출혈 후유증 심각…외사시 증세 고백",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135209740/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
+     "link": "https://www.hankyung.com/article/202612036358H"
+    },
+    {
+     "src": "세계일보",
+     "title": "사유리, 아들 젠 출산 후 7년간 연애 공백 고백…“결혼 생각 있다”",
+     "link": "https://www.segye.com/newsView/20261216503898"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘건강 이상설’ 한승연 “24시간 내내 괴로워…자다가 일어나 울기도” 고백",
+     "link": "https://biz.heraldcorp.com/article/10970860"
+    }
+   ]
+  },
+  {
+   "kw": "매출",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
     "연합뉴스",
     "조선일보",
-    "헤럴드경제"
+    "한겨레",
+    "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "유재석, 15년 연속 올해를 빛낸 예능방송인…한국갤럽 조사",
-     "link": "https://www.yna.co.kr/view/AKR20261215123100005"
+     "title": "김우빈 '기프트' 인기에 원작 웹툰 매출 27배 상승",
+     "link": "https://www.yna.co.kr/view/AKR20261216092000005"
     },
     {
-     "src": "동아일보",
-     "title": "‘모범 납세자’ 유재석, 70대 팬의 극찬에 진땀…“청렴결백까지 가면..”",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135209029/1"
+     "src": "한겨레",
+     "title": "공연 1회당 약 166억 매출…BTS, 빌보드·폴스타 연말 투어 차트 1위",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291718.html"
     },
     {
-     "src": "헤럴드경제",
-     "title": "유재석 ‘20년째’ 예능방송인·코미디언 1위…박나래 ‘톱10’서 빠지고 ‘이 사람’이 들었다",
-     "link": "https://biz.heraldcorp.com/article/10970199"
+     "src": "한국경제",
+     "title": "갤럭시코퍼, '매출 80%' 지드래곤 이적설에 \"계약 유지 중\"",
+     "link": "https://www.hankyung.com/article/202612113563H"
     },
     {
      "src": "뉴시스",
-     "title": "유재석, '올해의 예능인' 15년 연속 1위…박나래, 10위권 이탈",
-     "link": "https://www.newsis.com/view/NISX20261215_0003909896"
+     "title": "'불륜탐정' 김태익, 월 매출 1억 \"하루 의뢰비 70만원\"",
+     "link": "https://www.newsis.com/view/NISX20261215_0003910406"
     }
    ]
   },
   {
-   "kw": "하정우",
+   "kw": "차정원",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -934,7 +999,7 @@
    ]
   },
   {
-   "kw": "차정원",
+   "kw": "하정우",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -976,7 +1041,7 @@
     "동아일보",
     "조선일보"
    ],
-   "n": 11,
+   "n": 12,
    "headlines": [
     {
      "src": "동아일보",
@@ -1009,7 +1074,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -1030,6 +1095,72 @@
      "src": "한국경제",
      "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
      "link": "https://www.hankyung.com/article/2026120360937"
+    }
+   ]
+  },
+  {
+   "kw": "대응",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 엔플라잉 김재현 사칭 주의보…소속사 \"법적 대응\"",
+     "link": "https://www.yna.co.kr/view/AKR20261216087000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "코바코, 한중 디지털 광고 부정 클릭 대응 방안 논의",
+     "link": "https://www.yna.co.kr/view/AKR20261211172900017"
+    },
+    {
+     "src": "세계일보",
+     "title": "박은지, 생활고 루머에 분노 폭발…“미안한데 미국서 잘 산다, 법적 대응 검토”",
+     "link": "https://www.segye.com/newsView/20261216503271"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박은지, 루머에 법적 대응 예고 \"공개 경고는 마지막\"",
+     "link": "https://www.newsis.com/view/NISX20261216_0003910801"
+    }
+   ]
+  },
+  {
+   "kw": "선정",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "올해 청소년 K-창작학교 우수작 12편 선정…온라인 생중계도",
+     "link": "https://www.yna.co.kr/view/AKR20261215154000017"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 코르티스, 美 버라이어티 '라이징 스타' K팝 유일 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261214109000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', BBC 올해 최고의 영화 26편 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261212032100009"
+    },
+    {
+     "src": "동아일보",
+     "title": "이즈나, 美 빌보드 주목…‘2026년 최고의 K팝 25선’ 선정",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135209967/1"
     }
    ]
   },
@@ -1067,39 +1198,6 @@
    ]
   },
   {
-   "kw": "대응",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 엔플라잉 김재현 사칭 주의보…소속사 \"법적 대응\"",
-     "link": "https://www.yna.co.kr/view/AKR20261216087000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "코바코, 한중 디지털 광고 부정 클릭 대응 방안 논의",
-     "link": "https://www.yna.co.kr/view/AKR20261211172900017"
-    },
-    {
-     "src": "세계일보",
-     "title": "박은지, 생활고 루머에 분노 폭발…“미안한데 미국서 잘 산다, 법적 대응 검토”",
-     "link": "https://www.segye.com/newsView/20261216503271"
-    },
-    {
-     "src": "뉴시스",
-     "title": "박은지, 루머에 법적 대응 예고 \"공개 경고는 마지막\"",
-     "link": "https://www.newsis.com/view/NISX20261216_0003910801"
-    }
-   ]
-  },
-  {
    "kw": "파트",
    "nsrc": 4,
    "srcs": [
@@ -1129,138 +1227,6 @@
      "src": "뉴시스",
      "title": "'어벤져스:둠스데이' 예매 170만명…'듄:파트3' 40만명",
      "link": "https://www.newsis.com/view/NISX20261216_0003910521"
-    }
-   ]
-  },
-  {
-   "kw": "하렘의",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "수지와 다섯 후궁의 궁중 판타지…넷플릭스 '하렘의 남자들'",
-     "link": "https://www.yna.co.kr/view/AKR20261216053800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "넷플릭스 ‘하렘의 남자들’, 수지·지창욱·이종원·신승호·유정후·덱스·김단 출연 확정",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135208888/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "지창욱은 첫사랑, 덱스는 후궁…수지의 남자들 공개 (하렘의 남자들)",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135208929/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "넷플릭스, '하렘의 남자들' 제작 확정…수지와 다섯 남자 공개",
-     "link": "https://www.hankyung.com/article/202612162911H"
-    }
-   ]
-  },
-  {
-   "kw": "남자들",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "수지와 다섯 후궁의 궁중 판타지…넷플릭스 '하렘의 남자들'",
-     "link": "https://www.yna.co.kr/view/AKR20261216053800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "넷플릭스 ‘하렘의 남자들’, 수지·지창욱·이종원·신승호·유정후·덱스·김단 출연 확정",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135208888/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "지창욱은 첫사랑, 덱스는 후궁…수지의 남자들 공개 (하렘의 남자들)",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135208929/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "넷플릭스, '하렘의 남자들' 제작 확정…수지와 다섯 남자 공개",
-     "link": "https://www.hankyung.com/article/202612162911H"
-    }
-   ]
-  },
-  {
-   "kw": "선정",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "올해 청소년 K-창작학교 우수작 12편 선정…온라인 생중계도",
-     "link": "https://www.yna.co.kr/view/AKR20261215154000017"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 코르티스, 美 버라이어티 '라이징 스타' K팝 유일 선정",
-     "link": "https://www.yna.co.kr/view/AKR20261214109000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', BBC 올해 최고의 영화 26편 선정",
-     "link": "https://www.yna.co.kr/view/AKR20261212032100009"
-    },
-    {
-     "src": "동아일보",
-     "title": "이즈나, 美 빌보드 주목…‘2026년 최고의 K팝 25선’ 선정",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135209967/1"
-    }
-   ]
-  },
-  {
-   "kw": "여우주연",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 뉴욕온라인비평가協서도 여우주연상 등 3관왕",
-     "link": "https://www.yna.co.kr/view/AKR20261215065600075"
-    },
-    {
-     "src": "한국경제",
-     "title": "전도연, 또 '여우주연상' 받았다…'가능한 사랑' NYFCO 3관왕",
-     "link": "https://www.hankyung.com/article/2026121506557"
-    },
-    {
-     "src": "한국경제",
-     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
-     "link": "https://www.hankyung.com/article/2026120255271"
-    },
-    {
-     "src": "SBS",
-     "title": "전도연, 뉴욕온라인비평가협회 여우주연상…평단의 압도적 지지로 오스카 청신호",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894526&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -1298,6 +1264,39 @@
    ]
   },
   {
+   "kw": "개월",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "안효섭, 2년 2개월 만에 서울 팬미팅 개최…내년 1월 30일 국내 팬 만난다",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135209124/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 안효섭, 2년 2개월 만에 서울팬미팅…27년 첫 공식 일정",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135209156/1"
+    },
+    {
+     "src": "SBS",
+     "title": "아빠 된 배성재 \"다행히 저를 닮지 않았다\"…김다영과 결혼 1년 7개월 만에 득남",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893286&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김지민, 만삭에도 날씬한 몸매 \"사람들이 4개월 배라고\"",
+     "link": "https://www.newsis.com/view/NISX20261215_0003910409"
+    }
+   ]
+  },
+  {
    "kw": "해명",
    "nsrc": 4,
    "srcs": [
@@ -1331,35 +1330,35 @@
    ]
   },
   {
-   "kw": "연애",
+   "kw": "책임",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
     "동아일보",
-    "세계일보",
     "조선일보"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "이준수는 혜인 언급, 전지우는 이승훈에 호감 (내새끼의연애3)",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135208858/1"
+     "title": "블랙핑크 리사, 가족까지 건드린 악플러에 칼 빼들었다…“최대한의 책임 물을 것”",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135208762/1"
     },
     {
-     "src": "동아일보",
-     "title": "사유리, 출산 후 7년째 연애 못 해…“돌싱도 좋다”",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135208729/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "사유리, 아들 젠 출산 후 7년간 연애 공백 고백…“결혼 생각 있다”",
-     "link": "https://www.segye.com/newsView/20261216503898"
+     "src": "SBS",
+     "title": "이혜영 \"빚 40억 원 대신 갚아\"…이상민 \"모든 채무 내가 책임\" 반박",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894716&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "이혜영 \"남편과 연애 1년 만에 다이아 반지로 프러포즈 받아\"",
-     "link": "https://www.newsis.com/view/NISX20261216_0003910811"
+     "title": "리사, 성적 모욕·허위 주장에 법적 대응 예고 \"책임 물을 것\"",
+     "link": "https://www.newsis.com/view/NISX20261215_0003910399"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'강제추행 벌금형' 유재환, 복귀 시사 \"음악 수익으로 책임 이행\"",
+     "link": "https://www.newsis.com/view/NISX20261215_0003910362"
     }
    ]
   }
