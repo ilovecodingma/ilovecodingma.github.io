@@ -555,7 +555,7 @@ function apt(u,hk){const k=WORK[hk].st,v=k==='dur'?u.durMax/2:(u.st[k]||0),m=Mat
 const EATP=.4,FEEDCAP=3,FULLDAY=15,FULLV={o:30,r1:45,r2:60,r3:80,b:100,g:100};
 const fullAt=(S,hk)=>((S.full=S.full||{})[hk]||0),feedAt=(S,hk)=>((S.feedH=S.feedH||{})[hk]=S.feedH[hk]||[]);
 function eatRisk(S,hk){if(S.title<1)return EATP;const f=fullAt(S,hk);return f>=50?0:EATP*(1-f/50)}
-function wageOf(S,u,hk){return Math.max(1,Math.round(value(u)*DISP[hk][1]*coopMult(coopOf(S,hk))))}
+function wageOf(S,u,hk){if(u.t==='o')return DISP[hk][1]>=.035?3:2;return Math.max(1,Math.round(value(u)*DISP[hk][1]*coopMult(coopOf(S,hk))))}
 function feedPut(S,uid,hk){if(!DISP[hk])return{ok:0};if(S.title<1)return{ok:0,msg:'작위를 얻은 뒤에 먹이를 넣어 둘 수 있다'};if(feedAt(S,hk).length>=FEEDCAP)return{ok:0,msg:'먹이 칸이 찼다'};const u=take(S,uid);if(!u)return{ok:0,msg:'없음'};feedAt(S,hk).push(u);dexAdd(S,u.id,'feed');addLog(S,`${u.nm} → ${HEADS[hk].at}에 먹이로 넣어 두었다`);return{ok:1,nm:u.nm,id:u.id}}
 function feedDay(S,R){S.full=S.full||{};if(S.title<1)return;Object.keys(DISP).forEach(hk=>{S.full[hk]=Math.max(0,fullAt(S,hk)-FULLDAY);const L=feedAt(S,hk);if(S.full[hk]<50&&L.length){const u=L.shift();S.full[hk]=Math.min(100,S.full[hk]+FULLV[u.t]);R.notes.push(`${HEADS[hk].at} — 먹이로 넣어 둔 ${u.nm}을(를) 먹었다 (포만도 ${S.full[hk]})`)}})}
 function dispOut(S,u,hk){const y=dispYield(S,u,hk);return hk==='queen'?`벌레 ${Math.max(1,Math.round(y/2))}/일`:hk==='smith'?`광석 ${y}/일`:hk==='troll'||hk==='herd'?`−${y} G/일`:WORK[hk].out}
