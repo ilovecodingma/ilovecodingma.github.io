@@ -256,7 +256,11 @@ function settle(){const R=S.last;if(!R)return'';return `<div class="mdl"><div cl
  ${S.over?`<p class="r" style="margin-top:16px;font-size:15px">${S.over}</p>`:''}
  <button class="btn m" id="mclose" style="width:100%;margin-top:18px">${S.over?'처음부터 다시':'확인'}</button></div></div>`}
 
-function draw(){if(S.event&&!dp&&!cut&&!S.over)dp={t:'ev',s:'',a:''};document.getElementById('top').innerHTML=top();
+/* 장소별 배경 — 은은하게 깔고, 장소가 바뀌면 천천히 바뀐다. PL_<장소>.webp 가 있으면 그것을 먼저 쓴다 */
+const PLBG={hub:'BG40',jail:'BG40',dorm:'BG41',room:'BG41',army:'BG31',deck:'BG39',field:'BG39',war:'BG39',trade:'BG35',bm:'BG33',items:'OVEN',log:'BG42',title:'BG42',train:'BG41',cond:'BG41'},POPBG={sor:'BG30',gate:'BG38',castle:'BG42',trib:'BG42',heads:'BG31',hd:'BG31',moon:'BG41',bm:'BG33'};
+let bgNow='';function setBg(){const k=(dp&&POPBG[dp.t])?'p_'+dp.t:cur,f=(dp&&POPBG[dp.t])||PLBG[cur]||'BG40';if(k===bgNow)return;bgNow=k;let a=document.getElementById('bgA'),b=document.getElementById('bgB');if(!a){for(const id of['bgA','bgB']){const e=document.createElement('div');e.id=id;e.className='plbg';document.body.prepend(e)}a=document.getElementById('bgA');b=document.getElementById('bgB')}
+ const on=a.classList.contains('on')?b:a,off=on===a?b:a,pl=`cg/x_bg/PL_${cur}.webp`,src=`cg/x_bg/${f}.webp`;const im=new Image();im.onload=()=>{on.style.backgroundImage=`url(${pl})`};im.src=pl;on.style.backgroundImage=`url(${src})`;on.classList.add('on');off.classList.remove('on')}
+function draw(){if(S.event&&!dp&&!cut&&!S.over)dp={t:'ev',s:'',a:''};setBg();document.getElementById('top').innerHTML=top();
  document.getElementById('tabs').innerHTML=TABS.map(([k,n,on],i)=>`<button class="${k===cur||SUB[cur]===k?'on':''} ${on?'':'na'}" data-s="${k}"><small>${String(i+1).padStart(2,'0')}</small>${n}</button>`).join('');
  const m=document.getElementById('main');m.innerHTML=SCR[cur]()+(S.over?overv():modal==='settle'?settle():'')+(dp?dpv():'')+(cut?cutv():'')+(toast?`<div class="toast">${toast}</div>`:'');toast='';
  const on=(sel,fn)=>document.querySelectorAll(sel).forEach(b=>b.onclick=e=>fn(b,e));
