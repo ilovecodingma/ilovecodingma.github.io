@@ -349,3 +349,13 @@ tr[data-j]{cursor:pointer}
 .plbg{position:fixed;inset:0;z-index:0;background-size:cover;background-position:50% 30%;opacity:0;filter:blur(3px) saturate(.7);transition:opacity 1.2s ease;pointer-events:none}
 .plbg.on{opacity:.16}
 #top,#tabs,#main{position:relative;z-index:1}
+
+/* 12/16 팝업 정리: 폭 · 줄바꿈 · 버튼 줄맞춤 · 묶음 */
+.mbox td{white-space:normal;height:auto;padding-top:9px;padding-bottom:9px;line-height:1.45}.mbox td.n,.mbox td:last-child{white-space:nowrap}
+.mbox .hd{flex-wrap:wrap;row-gap:4px}
+.pacts{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:0}.pacts .btn{margin:0 -1px -1px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-left:8px;padding-right:8px}
+.pg{margin-top:14px}.pg>.lb{display:block;margin-bottom:6px}.pg .pacts{margin-top:0}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin-top:4px}.cgp{margin-top:14px}.cgp>.lb{display:block;padding-bottom:6px;border-bottom:1px solid var(--ln2)}
+.cr{display:grid;grid-template-columns:1fr auto 62px;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--ln);min-height:46px}.cr b{display:block;font-weight:500;font-size:13px}.cr small{display:block;color:var(--tx3);font-size:11px;line-height:1.35;margin-top:2px}.cr.off b{color:var(--tx3)}.cr .btn{height:26px;padding:0 10px}
+@media(max-width:700px){.cgrid{grid-template-columns:1fr}.pacts{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}}
+.mbox td:first-child{white-space:nowrap}
