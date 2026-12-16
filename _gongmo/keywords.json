@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-16 13:00",
+ "updated": "2026-12-16 14:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30044,6 +30044,32 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/schd-dividend-schedule-2027-korea-tax/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "VIX 지수 뜻·확인법",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/vix-index-meaning-check-today/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "관리종목 지정·상장폐지 사유",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/krx-administrative-issue-designation-reasons/",
    "registered": "2026-12-16",
    "expires": ""
   },
