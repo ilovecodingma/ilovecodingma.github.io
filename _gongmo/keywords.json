@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-17 07:00",
+ "updated": "2026-12-17 08:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30252,6 +30252,19 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/seollal-bonus-2027-tax-company-standard/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "자동차정비기능사 2027 필기 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/auto-maintenance-craftsman-2027-written-schedule/",
    "registered": "2026-12-17",
    "expires": ""
   },

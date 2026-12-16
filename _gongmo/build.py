@@ -89,7 +89,7 @@ THEMES = [  # (키, 이름, 아이콘, 테마색, 홈, [하위 메뉴], [이 테
 # 2026-10-19 사용자 「소비 쪽으로 가중치, URL 그대로 메인만」: 테마 줄 순서만 생활 먼저 (주소·테마 소속은 그대로)
 THEMES += [   # 2026-10-23 사용자 「런처·주제별 메인 분리」: 생활을 쪼개 주제마다 자기 화면(헤더·하위메뉴·색)을 갖게 한다
     ('today', '오늘 마감', '⏰', '#dc2626', '/today/', [('/today/', '오늘 마감'), ('/contest/week/', '이번 주 마감'), ('/app/', '마감 알림')], ['/today/']),
-    ('apply', '지원금·청약', '📋', '#0f766e', '/apply/', [('/apply/', '지원금·청약'), ('/apply/recommend/', '청약 추천'), ('/apply/r/', '지역별'), ('/apply/youth-rent/', '청년 월세'), ('/apply/newlywed/', '신혼부부')], ['/apply/', '/a/']),
+    ('apply', '지원금·청약', '📋', '#0f766e', '/apply/', [('/apply/', '지원금·청약'), ('/apply/recommend/', '청약 추천'), ('/apply/r/', '지역별'), ('/apply/youth-rent/', '청년 월세'), ('/apply/newlywed/', '신혼부부'), ('/apply/ipo/', '이번주 공모주')], ['/apply/', '/a/']),
     ('event', '경품', '🎁', '#db2777', '/event/', [('/event/', '경품·이벤트')], ['/event/']),
     ('plaza', '광장', '🗣️', '#0891b2', '/plaza/', [('/plaza/', '광장'), ('/qa/', '고민 해결'), ('/ssul/', '썰')], ['/plaza/', '/qa/', '/ssul/']),
     ('watch', '웹툰·애니', '🎯', '#9333ea', '/watch/', [('/watch/', '오늘의 추천'), ('/watch/#webtoon', '웹툰'), ('/watch/#anime', '애니')], ['/watch/']),
@@ -2504,6 +2504,30 @@ def apply_hubs(aps):
         page(path, f'{m}월 청약 일정 {mo.year} — 아파트·공공임대·공모주 ({len(L)}건)', f'{mo.year}년 {m}월 청약 일정: 아파트·공공임대 {len(apt)}건, 공모주 {len(ipo)}건, 지원금 {len(etc)}건 접수 시작·마감일 정리.',
              body, [('루리 줍줍', '/'), ('지원금·청약', '/apply/'), (f'{m}월 일정', path)], noindex=len(L) < 5)
         urls.append(path)
+    # 2026-12-17 유입 전략: 매주 반복 검색어 「이번주 공모주 청약 일정」 — 이번 주 월~다음 주 일 사이에 청약이 걸친 공모주
+    try:
+        _w0 = TODAY - datetime.timedelta(days=TODAY.weekday()); _w1 = _w0 + datetime.timedelta(days=13)
+        _wk = (TODAY.day - 1 + TODAY.replace(day=1).weekday()) // 7 + 1
+        IP = [a for a in aps if a.get('kk') == 'ipo' and (a.get('end') or '9999') >= _w0.isoformat() and (a.get('start') or a.get('end') or '0000') <= _w1.isoformat()]
+        IP.sort(key=lambda a: (a.get('start') or a.get('end') or '', a.get('end') or ''))
+        _tw = [a for a in IP if (a.get('start') or a.get('end') or '') <= (_w0 + datetime.timedelta(days=6)).isoformat()]
+        _nw = [a for a in IP if a not in _tw]
+        _row = lambda a: f'<tr><td>{E(P.clean(a["title"]))}</td><td>{(a.get("start") or "")[5:].replace("-", "/")}~{(a.get("end") or "")[5:].replace("-", "/")}</td><td>{E(a.get("org") or "")}</td></tr>'
+        _tb = lambda X: ('<table class="tbl"><tr><th>종목</th><th>청약일</th><th>주관·공고</th></tr>' + ''.join(_row(a) for a in X) + '</table>') if X else '<p>지금 확인된 건이 없어.</p>'
+        ip_path = '/apply/ipo/'
+        body = (f'<p class="bc"><a href="/">홈</a> › <a href="/apply/">지원금·청약</a> › 이번주 공모주</p><h1>📈 이번주 공모주 청약 일정 — {TODAY.month}월 {_wk}주차 ({len(_tw)}건)</h1>'
+                f'<p class="cat-st">📌 {_w0.month}/{_w0.day}~{(_w0 + datetime.timedelta(days=6)).month}/{(_w0 + datetime.timedelta(days=6)).day} 청약이 걸린 공모주 {len(_tw)}건, 다음 주 {len(_nw)}건이야. 공모주는 투자 상품이라 청약 전 증권신고서·투자설명서(DART)를 꼭 읽어 봐.</p>'
+                f'<p class="hm-scope">기준: 공고 데이터 중 청약 기간이 이번 주·다음 주에 걸친 공모주 · {NOW_KST():%m/%d %H:%M} 갱신(한국 시간)</p>'
+                + '<h2>이번 주 청약</h2>' + _tb(_tw) + '<h2>다음 주 청약</h2>' + _tb(_nw)
+                + (f'<ul class="list">{"".join(ap_card(a) for a in IP)}</ul>' if IP else '')
+                + '<h2>공모주 청약 방법</h2><ol><li>주관 증권사 계좌를 청약일 전에 만들어 둬(신규 계좌는 청약 제한이 있는 증권사도 있어).</li><li>청약일에 증권사 앱 「공모주 청약」에서 종목을 고르고 수량을 넣어. 증거금은 보통 청약 금액의 50%야.</li><li>균등 배정은 최소 수량만 넣어도 받을 수 있고, 비례 배정은 넣은 증거금에 비례해.</li><li>환불일에 남은 증거금이 돌아오고, 상장일부터 팔 수 있어.</li></ol>'
+                + '<p class="note">일반적인 절차 안내야. 종목마다 다르니 증권신고서와 주관사 안내를 기준으로 해. 투자 권유가 아니야.</p>'
+                + rel_block(r'공모주|청약|주식', [(f'/apply/month/{TODAY:%Y-%m}/', f'{TODAY.month}월 청약 일정'), ('/apply/', '전체 일정')]))
+        page(ip_path, f'이번주 공모주 청약 일정 — {TODAY.month}월 {_wk}주차 {len(_tw)}건 · 다음 주 {len(_nw)}건', f'이번주 공모주 청약 일정({_w0.month}/{_w0.day}~): 청약일·주관사 표, 다음 주 예정, 청약 방법(균등·비례·증거금) 정리. 매시간 갱신.',
+             body, [('루리 줍줍', '/'), ('지원금·청약', '/apply/'), ('이번주 공모주', ip_path)], noindex=len(IP) < 1)
+        urls.append(ip_path)
+    except Exception as _e:
+        print('공모주 주간 페이지 실패', _e)
     L = [a for a in aps if re.search(r'신혼|결혼|예비부부|웨딩|혼인', a['title'] + ' ' + (a.get('target') or ''))]
     by = collections.Counter(SIDO_FULL.get(sido_of(a), '전국·기타') for a in L)
     body = (f'<p class="bc"><a href="/">홈</a> › <a href="/apply/">지원금·청약</a> › 신혼부부</p><h1>💍 신혼부부 지원금 {YR} — 지역별 결혼·주거 지원 ({len(L)}건)</h1>'
