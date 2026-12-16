@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16 18:30",
+ "at": "2026-12-16 19:30",
  "nitems": 520,
  "cands": [
   {
@@ -82,8 +82,18 @@
     "연합뉴스",
     "한국경제"
    ],
-   "n": 21,
+   "n": 24,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "MC몽, 내년 1월 연인과 결혼…\"소중한 사람과 예쁘게 살겠다\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261216094551005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "MC몽, 내년 1월 여자친구와 비공개로 결혼",
+     "link": "https://www.yna.co.kr/view/AKR20261216094500005"
+    },
     {
      "src": "연합뉴스",
      "title": "[방송소식] 김희애·노상현의 치명적 로맨스…'골드디거' 내년 1월 첫선",
@@ -93,16 +103,40 @@
      "src": "연합뉴스",
      "title": "미지의 존재 마주한 구교환…'왕을 찾아서' 내년 2월 개봉",
      "link": "https://www.yna.co.kr/view/AKR20261216044000005"
+    }
+   ]
+  },
+  {
+   "kw": "결혼",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 14,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "MC몽, 내년 1월 연인과 결혼…\"소중한 사람과 예쁘게 살겠다\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261216094551005"
     },
     {
      "src": "연합뉴스",
-     "title": "디아스포라영화제, 내년 1월 15일까지 국내외 출품작 공모",
-     "link": "https://www.yna.co.kr/view/AKR20261215158200371"
+     "title": "MC몽, 내년 1월 여자친구와 비공개로 결혼",
+     "link": "https://www.yna.co.kr/view/AKR20261216094500005"
     },
     {
      "src": "연합뉴스",
-     "title": "[가요소식] 서울재즈페스티벌, 내년 5월 21∼23일 올림픽공원서 열려",
-     "link": "https://www.yna.co.kr/view/AKR20261215126400005"
+     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
+    },
+    {
+     "src": "한겨레",
+     "title": "하정우·차정원 결혼 “과분한 사랑, 평생 보답하겠다”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291828.html"
     }
    ]
   },
@@ -116,7 +150,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 13,
+   "n": 14,
    "headlines": [
     {
      "src": "동아일보",
@@ -150,7 +184,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 13,
+   "n": 14,
    "headlines": [
     {
      "src": "동아일보",
@@ -243,40 +277,6 @@
    ]
   },
   {
-   "kw": "결혼",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
-    },
-    {
-     "src": "한겨레",
-     "title": "하정우·차정원 결혼 “과분한 사랑, 평생 보답하겠다”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291828.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
-    },
-    {
-     "src": "한국경제",
-     "title": "갓세븐 마크, 결혼…\"소중한 사람과 인생 함께하기로\"",
-     "link": "https://www.hankyung.com/article/202611307975H"
-    }
-   ]
-  },
-  {
    "kw": "어벤져스",
    "nsrc": 5,
    "srcs": [
@@ -345,40 +345,6 @@
    ]
   },
   {
-   "kw": "선정",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "올해 청소년 K-창작학교 우수작 12편 선정…온라인 생중계도",
-     "link": "https://www.yna.co.kr/view/AKR20261215154000017"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 코르티스, 美 버라이어티 '라이징 스타' K팝 유일 선정",
-     "link": "https://www.yna.co.kr/view/AKR20261214109000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', BBC 올해 최고의 영화 26편 선정",
-     "link": "https://www.yna.co.kr/view/AKR20261212032100009"
-    },
-    {
-     "src": "동아일보",
-     "title": "82메이저 ‘Sign’, 美 틴 보그 올해의 K팝 MV 선정",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135211414/1"
-    }
-   ]
-  },
-  {
    "kw": "발매",
    "nsrc": 5,
    "srcs": [
@@ -443,6 +409,40 @@
      "src": "한국경제",
      "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
      "link": "https://www.hankyung.com/article/202612023859H"
+    }
+   ]
+  },
+  {
+   "kw": "이혼",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "20년 전 ‘세기의 이혼’ 딸깍, 구태만 남은 이혜영 이상민의 ‘치킨게임’",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135211179/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "요즘 이혼 상담 1위는 불륜 아닌 ‘이것’…양나래 “위자료조차 못 줘”",
+     "link": "https://biz.heraldcorp.com/article/10971452"
+    },
+    {
+     "src": "SBS",
+     "title": "이혜영 \"사과받고 싶다\" vs 이상민 \"모든 채무 내가 갚아\"…이혼 21년 만에 터진 진실공방",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894314&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'40대女' 채팅에 7억 날린 70대男…이혼 후에도 \"그녀 기다려\"",
+     "link": "https://www.newsis.com/view/NISX20261216_0003912041"
     }
    ]
   },
@@ -549,39 +549,6 @@
    ]
   },
   {
-   "kw": "공식",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[공식] 김재현 사칭해 이성 접근…FNC 측 “법적대응”",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135213012/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] ‘역주행 신화’ 베스티, 완전체로 ‘아는 형님’ 출격",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135212869/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 이상민 2차 입장 “이혜영에 미안, 다만 40억 사실관계 필요”",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135212187/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 강타♥정유미 결혼설 “아직 계획無…잘 만나는 중”",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135211720/1"
-    }
-   ]
-  },
-  {
    "kw": "미소",
    "nsrc": 4,
    "srcs": [
@@ -644,6 +611,39 @@
      "src": "한겨레",
      "title": "한국 문화 칭찬해~…오늘 국중박 7백만, 궁궐·왕릉 2천만 함께 첫 돌파",
      "link": "https://www.hani.co.kr/arti/culture/culture_general/1292319.html"
+    }
+   ]
+  },
+  {
+   "kw": "선정",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "올해 청소년 K-창작학교 우수작 12편 선정…온라인 생중계도",
+     "link": "https://www.yna.co.kr/view/AKR20261215154000017"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 코르티스, 美 버라이어티 '라이징 스타' K팝 유일 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261214109000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', BBC 올해 최고의 영화 26편 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261212032100009"
+    },
+    {
+     "src": "동아일보",
+     "title": "82메이저 ‘Sign’, 美 틴 보그 올해의 K팝 MV 선정",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135211414/1"
     }
    ]
   },
@@ -747,35 +747,35 @@
    ]
   },
   {
-   "kw": "이혼",
+   "kw": "소속사",
    "nsrc": 4,
    "srcs": [
     "SBS",
     "뉴시스",
-    "동아일보",
-    "헤럴드경제"
+    "연합뉴스",
+    "한국경제"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "20년 전 ‘세기의 이혼’ 딸깍, 구태만 남은 이혜영 이상민의 ‘치킨게임’",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135211179/1"
+     "src": "연합뉴스",
+     "title": "[가요소식] 엔플라잉 김재현 사칭 주의보…소속사 \"법적 대응\"",
+     "link": "https://www.yna.co.kr/view/AKR20261216087000005"
     },
     {
-     "src": "헤럴드경제",
-     "title": "요즘 이혼 상담 1위는 불륜 아닌 ‘이것’…양나래 “위자료조차 못 줘”",
-     "link": "https://biz.heraldcorp.com/article/10971452"
+     "src": "연합뉴스",
+     "title": "아린 소속사 ATRP, 내년 1월 신인 걸그룹 선보인다",
+     "link": "https://www.yna.co.kr/view/AKR20261215089900005"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"난 한 마디도\"…지드래곤, 소속사 이적설 부인 속 SNS 보니",
+     "link": "https://www.hankyung.com/article/202612114046H"
     },
     {
      "src": "SBS",
-     "title": "이혜영 \"사과받고 싶다\" vs 이상민 \"모든 채무 내가 갚아\"…이혼 21년 만에 터진 진실공방",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894314&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'40대女' 채팅에 7억 날린 70대男…이혼 후에도 \"그녀 기다려\"",
-     "link": "https://www.newsis.com/view/NISX20261216_0003912041"
+     "title": "뉴이스트 출신 김종현X에이프릴 출신 이현주, 열애설 이어 동거설까지…소속사 \"확인 중\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892545&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -809,39 +809,6 @@
      "src": "뉴시스",
      "title": "리사, 성적 모욕·허위 주장에 법적 대응 예고 \"책임 물을 것\"",
      "link": "https://www.newsis.com/view/NISX20261215_0003910399"
-    }
-   ]
-  },
-  {
-   "kw": "소속사",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 엔플라잉 김재현 사칭 주의보…소속사 \"법적 대응\"",
-     "link": "https://www.yna.co.kr/view/AKR20261216087000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "아린 소속사 ATRP, 내년 1월 신인 걸그룹 선보인다",
-     "link": "https://www.yna.co.kr/view/AKR20261215089900005"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"난 한 마디도\"…지드래곤, 소속사 이적설 부인 속 SNS 보니",
-     "link": "https://www.hankyung.com/article/202612114046H"
-    },
-    {
-     "src": "SBS",
-     "title": "뉴이스트 출신 김종현X에이프릴 출신 이현주, 열애설 이어 동거설까지…소속사 \"확인 중\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892545&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -974,105 +941,6 @@
      "src": "뉴시스",
      "title": "이혜영 \"40억 갚아\"·이상민 \"모두 내가 변제\"…엇갈린 채무 주장 왜?",
      "link": "https://www.newsis.com/view/NISX20261216_0003911169"
-    }
-   ]
-  },
-  {
-   "kw": "강렬하게",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "이해우, ‘최민식 오른팔’에서 ‘클럽 연예부장’으로(천천히 강렬하게)",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135210852/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "‘천천히 강렬하게’…송혜교·공유 보려다 아역 배우에 반했다",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291965.html"
-    },
-    {
-     "src": "뉴시스",
-     "title": "천천히 강렬하게 노희경 \"야만과 폭력의 시대? 흥미와 낭만의 시대\"",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911593"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]한혜진, 파워숄더 강렬하게",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/16/G4YTIZLCGA4TEZDEGA2WEMRVMM/"
-    }
-   ]
-  },
-  {
-   "kw": "얼굴",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "경수진 얼굴 무슨 일? 사당패서 목숨 건 여정 (실록)",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135210910/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘베스티’ 다혜 “어떠한 성형도 안 했다…시술로 만들어진 얼굴” 직접 해명",
-     "link": "https://biz.heraldcorp.com/article/10971007"
-    },
-    {
-     "src": "뉴시스",
-     "title": "55세 이영애, 믿기지 않는 맑은 얼굴…화장기 없이도 청순",
-     "link": "https://www.newsis.com/view/NISX20261216_0003910657"
-    },
-    {
-     "src": "조선일보",
-     "title": "박은지, 악플러 얼굴 공개 예고→지인 만류에 스토리 일부 삭제…“나한테 홍보비 입금해라” [Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GQZGKZJVGBSGKM3CMM4GMYZWGA/"
-    }
-   ]
-  },
-  {
-   "kw": "방탄소년",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "방탄소년단, 내년 日 국립경기장서 7회 공연…'사상 최초'",
-     "link": "https://www.hankyung.com/article/202612147238H"
-    },
-    {
-     "src": "SBS",
-     "title": "방탄소년단 월드투어 '아리랑'…내년 4월 일본서 마무리",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892860&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "방탄소년단, 월드투어 '아리랑' 피날레 일정 공개…日 국립경기장 사상 최초 7회 공연",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892161&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "방탄소년단부터 캣츠아이까지…하이브, 첫 공식 응원봉 팝업 개막",
-     "link": "https://www.newsis.com/view/NISX20261215_0003909506"
     }
    ]
   },
@@ -1242,7 +1110,7 @@
    ]
   },
   {
-   "kw": "천천히",
+   "kw": "강렬하게",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1269,8 +1137,74 @@
     },
     {
      "src": "조선일보",
-     "title": "이해우, 매 작품마다 얼굴 갈아끼우네…'천천히 강렬하게' 신스틸러 활약",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/16/ME2DOMZSMQZDIYTCGA4DKYRSMM/"
+     "title": "[사진]한혜진, 파워숄더 강렬하게",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/16/G4YTIZLCGA4TEZDEGA2WEMRVMM/"
+    }
+   ]
+  },
+  {
+   "kw": "얼굴",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "경수진 얼굴 무슨 일? 사당패서 목숨 건 여정 (실록)",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135210910/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘베스티’ 다혜 “어떠한 성형도 안 했다…시술로 만들어진 얼굴” 직접 해명",
+     "link": "https://biz.heraldcorp.com/article/10971007"
+    },
+    {
+     "src": "뉴시스",
+     "title": "55세 이영애, 믿기지 않는 맑은 얼굴…화장기 없이도 청순",
+     "link": "https://www.newsis.com/view/NISX20261216_0003910657"
+    },
+    {
+     "src": "조선일보",
+     "title": "박은지, 악플러 얼굴 공개 예고→지인 만류에 스토리 일부 삭제…“나한테 홍보비 입금해라” [Oh!쎈 이슈]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GQZGKZJVGBSGKM3CMM4GMYZWGA/"
+    }
+   ]
+  },
+  {
+   "kw": "세에",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "박규리, 34세에 뇌출혈로 죽을 뻔했다…14년째 외사시 후유증",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135210396/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
+     "link": "https://www.hankyung.com/article/202612150634H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박규리 \"34세에 급성 뇌출혈…생사 위기\"",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911291"
+    },
+    {
+     "src": "조선일보",
+     "title": "박규리, 34세에 '급성 뇌출혈' 충격..\"14년째 후유증\" 최초 고백(기분 좋은 날)",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GEZDOYRVGA3TAYLGHA3TIOJVME/"
     }
    ]
   },
@@ -1308,35 +1242,99 @@
    ]
   },
   {
-   "kw": "세에",
+   "kw": "아냐",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
+    "한국경제",
+    "헤럴드경제"
    ],
    "n": 4,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "박규리, 34세에 뇌출혈로 죽을 뻔했다…14년째 외사시 후유증",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135210396/1"
+     "src": "한국경제",
+     "title": "'아이돌 출신' 김종현·이현주, 열애 인정…동거설엔 \"사실 아냐\"",
+     "link": "https://www.hankyung.com/article/202612159743H"
     },
     {
-     "src": "한국경제",
-     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
-     "link": "https://www.hankyung.com/article/202612150634H"
+     "src": "헤럴드경제",
+     "title": "‘동거설’까지 나오더니…김종현·이현주, 아이돌 커플 탄생 “교제 이외 의혹은 사실 아냐”",
+     "link": "https://biz.heraldcorp.com/article/10969476"
+    },
+    {
+     "src": "SBS",
+     "title": "뉴이스트 출신 김종현♥에이프릴 출신 이현주, 열애 공식 인정…동거설엔 \"사실 아냐, 법적 조치 검토\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893215&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "박규리 \"34세에 급성 뇌출혈…생사 위기\"",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911291"
+     "title": "\"110억 빚 아냐\" 반박글 올린 이상민, 비난 쇄도에 SNS 댓글 창구 닫아",
+     "link": "https://www.newsis.com/view/NISX20261216_0003910712"
+    }
+   ]
+  },
+  {
+   "kw": "연속",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박보검, 2년 연속 올해를 빛낸 탤런트…한국갤럽 조사",
+     "link": "https://www.yna.co.kr/view/AKR20261216121300005"
     },
     {
-     "src": "조선일보",
-     "title": "박규리, 34세에 '급성 뇌출혈' 충격..\"14년째 후유증\" 최초 고백(기분 좋은 날)",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GEZDOYRVGA3TAYLGHA3TIOJVME/"
+     "src": "연합뉴스",
+     "title": "황가람 '나는 반딧불', 금영노래방 연간 차트 2년 연속 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261216082600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "유재석, 15년 연속 올해를 빛낸 예능방송인…한국갤럽 조사",
+     "link": "https://www.yna.co.kr/view/AKR20261215123100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 웨이션브이, 中 상하이 최대 공연장 3년 연속 입성",
+     "link": "https://www.yna.co.kr/view/AKR20261214073000005"
+    }
+   ]
+  },
+  {
+   "kw": "공식",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[공식] 김재현 사칭해 이성 접근…FNC 측 “법적대응”",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135213012/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] ‘역주행 신화’ 베스티, 완전체로 ‘아는 형님’ 출격",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135212869/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 이상민 2차 입장 “이혜영에 미안, 다만 40억 사실관계 필요”",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135212187/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 강타♥정유미 결혼설 “아직 계획無…잘 만나는 중”",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135211720/1"
     }
    ]
   }
