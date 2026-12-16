@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-17 00:00",
+ "updated": "2026-12-17 01:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30162,6 +30162,19 @@
    "status": "작성",
    "page": "/money/guide/mabinogi-mobile-season3-dragon-blood-update/",
    "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "크리스마스 2026 영업시간",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/christmas-2026-business-hours-dec-25/",
+   "registered": "2026-12-17",
    "expires": ""
   },
   {
