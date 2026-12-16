@@ -4087,6 +4087,9 @@ def guide_merged_pages():
     return n
 
 
+import tblimg as TBLIMG   # 2026-12-16 표 이미지
+
+
 def kin_guides():
     """/money/guide/ 생활 돈 가이드 (2026-10-20 홍보 세션 지식iN 반복 질문): 근로장려금·내일배움카드·월세 세액공제 vs 청년월세·퇴직금. 공식 출처로 확인된 칸만 JSON 에 담고 숫자는 표로 분리."""
     if not os.path.exists(KIN_F):
@@ -4119,6 +4122,7 @@ def kin_guides():
     for g in G:
         secs, toc = '', []
         _unf_g, n_ = '', 0
+        _timg_done = False
         for sc in g['sections']:
             # 2026-11-10: 「확인하지 못한 것」만 모은 섹션(22쪽, 모두 마지막 섹션·목록뿐)은 본문 뒤에 접어 둔다. 11/06 이슈에 적용한 기준과 같게 — 지우지 않는다.
             _sh = (sc.get('h') or '').strip()   # 2026-11-10: 제목 없는 섹션(표 뒤에 덧붙인 설명)이 오면 앞 섹션에 이어 붙인다 — 예전엔 KeyError 로 빌드가 멈췄다
@@ -4136,6 +4140,15 @@ def kin_guides():
             if sc.get('table'):
                 sc['table'] = _tbl_norm(sc['table']); head, rows = sc['table'][0], sc['table'][1:]
                 h += '<div class="tblw"><table class="xb"><thead><tr>' + ''.join(f'<th>{E(c)}</th>' for c in head) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join((f'<td class="hl"><b>{E(c[1:])}</b></td>' if isinstance(c, str) and c.startswith('*') else f'<td>{_hl(E(c))}</td>') for c in r) + '</tr>' for r in rows) + '</tbody></table></div>'
+                if not _timg_done and f'/money/guide/{g["slug"]}/' not in THIN_FORCE_NOINDEX:   # 2026-12-16 표 이미지(이미지 검색 유입 0 대응): 글마다 첫 표 하나만
+                    try:
+                        _ti = TBLIMG.render(g['slug'], 1, _sh or g['h1'], head, rows, create=False)
+                        if _ti:
+                            _timg_done = True
+                            _alt = E(f'{g["h1"]} — {_sh} 표' if _sh else f'{g["h1"]} 표')
+                            h += f'<figure class="g-timg" style="margin:12px 0"><img src="{_ti}" alt="{_alt}" width="1080" loading="lazy" style="width:100%;height:auto;border:1px solid #e2e8f0;border-radius:10px"><figcaption style="font-size:.85em;color:#64748b">표 이미지 — 길게 눌러 저장해 두고 보세요</figcaption></figure>'
+                    except Exception as _e:
+                        print('표 이미지 실패', g['slug'], repr(_e)[:80])
             if sc.get('ul'):
                 tag_ = 'ol class="gs-steps"' if re.search(r'절차|순서|단계', _sh) else 'ul class="gm-l"'
                 h += f'<{tag_}>' + ''.join(f'<li>{x}</li>' for x in sc['ul']) + f'</{tag_.split()[0]}>'

@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-16 14:00",
+ "updated": "2026-12-16 16:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30070,6 +30070,71 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/krx-administrative-issue-designation-reasons/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "아시아나 통합 대한항공 변경점",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/asiana-korean-air-integration-guide-2026/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "은마아파트 재건축 이주 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/eunma-apartment-reconstruction-relocation-2027/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "KBO FA 보상선수 규정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/kbo-fa-compensation-rules-2026-offseason/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "독감 유행·증상·무료접종",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "2027 설 차례상 비용·차리는 법",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
    "registered": "2026-12-16",
    "expires": ""
   },
