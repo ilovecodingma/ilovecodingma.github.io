@@ -3150,6 +3150,8 @@ def build():
         jdump(lm, LM, ensure_ascii=False)
         chg = [SITE + u for u in urls if u.startswith('/c/') and u not in NOINDEX and lm[u][1] == TODAY.isoformat() and SITE + u not in NEW_URLS and lm[u][0] != _lm_old.get(u)]
         NEW_URLS.extend(chg[:100])   # 2026-10-19: 바뀐 공모전 상세도 IndexNow 로
+        _chg2 = [SITE + u for u in urls if u.startswith(('/money/guide/', '/guide/', '/exam/')) and u not in NOINDEX and u not in SMSKIP and lm[u][1] == TODAY.isoformat() and SITE + u not in NEW_URLS and lm[u][0] != _lm_old.get(u)]
+        NEW_URLS.extend(_chg2[:300])   # 2026-12-16 구글 유입 급감 대응: 내용이 바뀐 가이드·시험 글도 네이버·빙에 바로 알린다
         f.writelines(f'<url><loc>{SITE}{u}</loc><lastmod>{lm[u][1]}</lastmod>' + sm_alts(u) + '</url>\n' for u in urls if u not in NOINDEX and u not in SMSKIP)
         f.write('</urlset>\n')
     SMT = [('contest', ('/c/', '/cat/', '/contest/', '/lab/', '/guide/', '/prep/', '/widget/', '/ssul/')), ('apply', ('/a/', '/apply/', '/event/', '/fridge/', '/qa/')),
