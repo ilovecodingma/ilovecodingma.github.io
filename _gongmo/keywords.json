@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-16 10:00",
+ "updated": "2026-12-16 11:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -29939,7 +29939,7 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "",
+   "page": "/money/guide/naver-bird-ai-agent-launch-how-to-use/",
    "registered": "2026-12-16",
    "expires": ""
   },
@@ -29952,7 +29952,46 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "",
+   "page": "/money/guide/cgv-avengers-doomsday-booking-discount/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "전시작전통제권(전작권) 전환",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/opcon-transfer-korea-meaning-timeline/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "2027 미국 CPI 발표일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/us-cpi-release-dates-2027-korea-time/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "2027 정시 배치표 보는 법",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/jeongsi-2027-baechipyo-how-to-read/",
    "registered": "2026-12-16",
    "expires": ""
   },
