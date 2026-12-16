@@ -1,7 +1,77 @@
 {
- "at": "2026-12-16 21:30",
+ "at": "2026-12-16 22:30",
  "nitems": 520,
  "cands": [
+  {
+   "kw": "내년",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 24,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "MC몽, 내년 1월 연인과 결혼…\"소중한 사람과 예쁘게 살겠다\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261216094551005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "MC몽, 내년 1월 여자친구와 비공개로 결혼",
+     "link": "https://www.yna.co.kr/view/AKR20261216094500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 김희애·노상현의 치명적 로맨스…'골드디거' 내년 1월 첫선",
+     "link": "https://www.yna.co.kr/view/AKR20261216051100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "미지의 존재 마주한 구교환…'왕을 찾아서' 내년 2월 개봉",
+     "link": "https://www.yna.co.kr/view/AKR20261216044000005"
+    }
+   ]
+  },
+  {
+   "kw": "결혼",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 15,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "MC몽, 내년 1월 연인과 결혼…\"소중한 사람과 예쁘게 살겠다\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261216094551005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "MC몽, 내년 1월 여자친구와 비공개로 결혼",
+     "link": "https://www.yna.co.kr/view/AKR20261216094500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
+    },
+    {
+     "src": "한겨레",
+     "title": "하정우·차정원 결혼 “과분한 사랑, 평생 보답하겠다”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291828.html"
+    }
+   ]
+  },
   {
    "kw": "사랑",
    "nsrc": 6,
@@ -73,74 +143,6 @@
    ]
   },
   {
-   "kw": "내년",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 23,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "MC몽, 내년 1월 연인과 결혼…\"소중한 사람과 예쁘게 살겠다\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261216094551005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "MC몽, 내년 1월 여자친구와 비공개로 결혼",
-     "link": "https://www.yna.co.kr/view/AKR20261216094500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 김희애·노상현의 치명적 로맨스…'골드디거' 내년 1월 첫선",
-     "link": "https://www.yna.co.kr/view/AKR20261216051100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "미지의 존재 마주한 구교환…'왕을 찾아서' 내년 2월 개봉",
-     "link": "https://www.yna.co.kr/view/AKR20261216044000005"
-    }
-   ]
-  },
-  {
-   "kw": "결혼",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 14,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "MC몽, 내년 1월 연인과 결혼…\"소중한 사람과 예쁘게 살겠다\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261216094551005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "MC몽, 내년 1월 여자친구와 비공개로 결혼",
-     "link": "https://www.yna.co.kr/view/AKR20261216094500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
-    },
-    {
-     "src": "한겨레",
-     "title": "하정우·차정원 결혼 “과분한 사랑, 평생 보답하겠다”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291828.html"
-    }
-   ]
-  },
-  {
    "kw": "이상민",
    "nsrc": 5,
    "srcs": [
@@ -184,7 +186,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 14,
+   "n": 13,
    "headlines": [
     {
      "src": "동아일보",
@@ -354,7 +356,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -368,13 +370,47 @@
     },
     {
      "src": "동아일보",
-     "title": "육성재, ‘나인투식스’ OST 불렀다…17일 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135211371/1"
+     "title": "이수 ‘파문’ 일으킨다…엠씨더맥스 7년만 정규 앨범 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135212890/1"
     },
     {
-     "src": "헤럴드경제",
-     "title": "김건모 돌아왔다…오늘 10년만에 자작곡 발매",
-     "link": "https://biz.heraldcorp.com/article/10969625"
+     "src": "동아일보",
+     "title": "육성재, ‘나인투식스’ OST 불렀다…17일 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135211371/1"
+    }
+   ]
+  },
+  {
+   "kw": "공연",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[테크스냅] 쿠팡플레이, 리센느 콘서트 매진에 대전 등 추가 공연",
+     "link": "https://www.yna.co.kr/view/AKR20261214052700017"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
+     "link": "https://www.yna.co.kr/view/AKR20261212041000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
+    },
+    {
+     "src": "한겨레",
+     "title": "공연 1회당 약 166억 매출…BTS, 빌보드·폴스타 연말 투어 차트 1위",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291718.html"
     }
    ]
   },
@@ -579,35 +615,35 @@
    ]
   },
   {
-   "kw": "공연",
+   "kw": "내가",
    "nsrc": 4,
    "srcs": [
     "SBS",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
+    "뉴시스",
+    "동아일보",
+    "조선일보"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "[테크스냅] 쿠팡플레이, 리센느 콘서트 매진에 대전 등 추가 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261214052700017"
+     "src": "동아일보",
+     "title": "박은지, 美서 명품 팔아 생활한다는 루머에 폭발…“돈? 내가 없겠느냐”",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135211174/1"
     },
     {
-     "src": "연합뉴스",
-     "title": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
-     "link": "https://www.yna.co.kr/view/AKR20261212041000005"
+     "src": "SBS",
+     "title": "이혜영 \"빚 40억 원 대신 갚아\"…이상민 \"모든 채무 내가 책임\" 반박",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894716&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "연합뉴스",
-     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
+     "src": "SBS",
+     "title": "이혜영 \"사과받고 싶다\" vs 이상민 \"모든 채무 내가 갚아\"…이혼 21년 만에 터진 진실공방",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894314&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "한겨레",
-     "title": "공연 1회당 약 166억 매출…BTS, 빌보드·폴스타 연말 투어 차트 1위",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291718.html"
+     "src": "뉴시스",
+     "title": "이혜영 \"40억 갚아\"·이상민 \"모두 내가 변제\"…엇갈린 채무 주장 왜?",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911169"
     }
    ]
   },
@@ -810,6 +846,39 @@
    ]
   },
   {
+   "kw": "정규",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "이수 ‘파문’ 일으킨다…엠씨더맥스 7년만 정규 앨범 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261216/135212890/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291868.html"
+    },
+    {
+     "src": "SBS",
+     "title": "아이유, 내년 1월 정규 6집 발매…월드투어로 글로벌 팬 만난다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893111&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "인스타 피드 지우고 말없이 8분 라이브…아이유가 던진 단서, 6년 만의 정규 컴백이었다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891602&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "예고",
    "nsrc": 4,
    "srcs": [
@@ -846,8 +915,8 @@
    "kw": "고백",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
     "동아일보",
+    "조선일보",
     "한국경제",
     "헤럴드경제"
    ],
@@ -872,72 +941,6 @@
      "src": "헤럴드경제",
      "title": "‘건강 이상설’ 한승연 “24시간 내내 괴로워…자다가 일어나 울기도” 고백",
      "link": "https://biz.heraldcorp.com/article/10970860"
-    }
-   ]
-  },
-  {
-   "kw": "내가",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "박은지, 美서 명품 팔아 생활한다는 루머에 폭발…“돈? 내가 없겠느냐”",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135211174/1"
-    },
-    {
-     "src": "SBS",
-     "title": "이혜영 \"빚 40억 원 대신 갚아\"…이상민 \"모든 채무 내가 책임\" 반박",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894716&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "이혜영 \"사과받고 싶다\" vs 이상민 \"모든 채무 내가 갚아\"…이혼 21년 만에 터진 진실공방",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894314&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이혜영 \"40억 갚아\"·이상민 \"모두 내가 변제\"…엇갈린 채무 주장 왜?",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911169"
-    }
-   ]
-  },
-  {
-   "kw": "매출",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김우빈 '기프트' 인기에 원작 웹툰 매출 27배 상승",
-     "link": "https://www.yna.co.kr/view/AKR20261216092000005"
-    },
-    {
-     "src": "한겨레",
-     "title": "공연 1회당 약 166억 매출…BTS, 빌보드·폴스타 연말 투어 차트 1위",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291718.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "갤럭시코퍼, '매출 80%' 지드래곤 이적설에 \"계약 유지 중\"",
-     "link": "https://www.hankyung.com/article/202612113563H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'불륜탐정' 김태익, 월 매출 1억 \"하루 의뢰비 70만원\"",
-     "link": "https://www.newsis.com/view/NISX20261215_0003910406"
     }
    ]
   },
@@ -1008,7 +1011,7 @@
    ]
   },
   {
-   "kw": "하렘의",
+   "kw": "다섯",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1041,7 +1044,7 @@
    ]
   },
   {
-   "kw": "다섯",
+   "kw": "하렘의",
    "nsrc": 4,
    "srcs": [
     "SBS",
