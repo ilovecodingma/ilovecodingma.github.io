@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-16 16:00",
+ "updated": "2026-12-16 17:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30121,7 +30121,7 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "",
+   "page": "/money/guide/flu-symptoms-2026-2027-season-kdca/",
    "registered": "2026-12-16",
    "expires": ""
   },
@@ -30134,7 +30134,33 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "",
+   "page": "/money/guide/seollal-2027-charye-table-cost/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "오늘 금 한 돈 시세",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/gold-price-today-don-december-2026/",
+   "registered": "2026-12-16",
+   "expires": ""
+  },
+  {
+   "query": "마비노기 모바일 시즌3 용의 피",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/mabinogi-mobile-season3-dragon-blood-update/",
    "registered": "2026-12-16",
    "expires": ""
   },

@@ -38,7 +38,7 @@ def render(slug, idx, title, head, rows, max_rows=10, create=True):
     if len(head) < 2 or not rows or len(head) > 6:
         return None
     key = hashlib.md5(repr((title, head, rows)).encode()).hexdigest()[:8]
-    name = f'{slug[:80]}-{idx}-{key}.webp'
+    name = f'{slug[:80]}-t{idx}.webp'   # 글마다 한 장(빌드가 같은 글을 여러 번 그려도 파일 하나)
     url = f'/img/gt/{name}'; path = os.path.join(OUT, name)
     if os.path.exists(path):
         return url
@@ -85,7 +85,8 @@ def render(slug, idx, title, head, rows, max_rows=10, create=True):
         d.line([PAD, y + rh[k], W - PAD, y + rh[k]], fill='#e2e8f0', width=1)
         y += rh[k]
     d.text((PAD, y + 22), '가난한 박과장 · sungprofile.cloud', font=F(20), fill='#64748b')
-    im.save(path, 'WEBP', quality=72, method=0)
+    im = im.resize((720, int(H * 720 / W)), Image.LANCZOS)
+    im.save(path, 'WEBP', quality=60, method=4)
     return url
 
 
