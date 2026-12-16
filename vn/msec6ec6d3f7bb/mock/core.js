@@ -712,10 +712,11 @@ const SHIP={
  broodmare:{nm:'씨받이',to:'교배장 · 가축지기',need:'체력 50 · 내구 100',ok:(S,u)=>u.st.vit>=50&&u.dur>=100,f:(S,u)=>[['바탕 값',value(u)],['체력',Math.round(value(u)*u.st.vit/100)],['다산',has(u,'다산')?Math.round(value(u)*.8):0]]},
  cheap:{nm:'저품질 노예',to:'암시장 브로커',need:'아무나',ok:()=>true,f:(S,u)=>[['바탕 값의 절반',Math.round(value(u)*.5)]]}};
 /* 確 12/16：仕込んだ先の一番上は等級で決まる。汎用＝VVIPのおもちゃ／ネームド＝性奴隷／超越＝高級なおもちゃ */
-const topNm=u=>u.t==='g'?'고급 장난감':u.t==='b'?'성노예':'VVIP 장난감';
+/* 確：オレンジ・赤（汎用）は納品されると、そのVIPの飼い犬のマウント人形にされ、そのまま食われる用途 */
+const topNm=u=>u.t==='g'?'고급 장난감':u.t==='b'?'성노예':'VIP 개 마운트 인형';
 const shipNm=(u,k)=>k==='courtesan'?topNm(u):SHIP[k].nm;
 function shipQuote(S,u,k){const X=SHIP[k],L=X.f(S,u).filter(x=>x[1]),g=Math.round(L.reduce((a,x)=>a+x[1],0)*(1+S.market.auction/200));return{ok:X.ok(S,u),L,g}}
-function ship(S,uid,k){const X=SHIP[k],u=S.dorm.find(x=>x.u===uid);if(!X||!u)return{ok:0,msg:'숙소 아이만 출하한다'};const q=shipQuote(S,u,k);if(!q.ok)return{ok:0,msg:'조건: '+X.need};S.dorm.splice(S.dorm.indexOf(u),1);S.gold+=q.g;if(X.assoc)S.karma=Math.min(100,S.karma+3);S.market.auction=Math.max(CFG.marketMin,S.market.auction-6);dexAdd(S,u.id,'ship');S.shipN=(S.shipN||0)+1;const w=tagAdd(S,u,shipNm(u,k)+'로 출하');const m=mateOf(S,u);addLog(S,`${u.nm} → ${X.to} (${shipNm(u,k)}) · +${q.g} G`);return{ok:1,nm:u.nm,id:u.id,g:q.g,k,w,pn:shipNm(u,k)}}
+function ship(S,uid,k){const X=SHIP[k],u=S.dorm.find(x=>x.u===uid);if(!X||!u)return{ok:0,msg:'숙소 아이만 출하한다'};const q=shipQuote(S,u,k);if(!q.ok)return{ok:0,msg:'조건: '+X.need};S.dorm.splice(S.dorm.indexOf(u),1);S.gold+=q.g;if(X.assoc)S.karma=Math.min(100,S.karma+3);S.market.auction=Math.max(CFG.marketMin,S.market.auction-6);dexAdd(S,u.id,'ship');S.shipN=(S.shipN||0)+1;const w=tagAdd(S,u,shipNm(u,k)+'로 출하');const m=mateOf(S,u);addLog(S,`${u.nm} → ${X.to} (${shipNm(u,k)}) · +${q.g} G${k==='courtesan'&&u.t!=='b'&&u.t!=='g'?' · VIP의 개가 올라탄 뒤 그대로 먹혔다':''}`);return{ok:1,nm:u.nm,id:u.id,g:q.g,k,w,pn:shipNm(u,k)}}
 /* 魔王城の軍資金：一階ごとに補給の金が要る（金の価値を光らせる）。8000×階 */
 const warChest=f=>8000*(f+1);
 /* 経営育成の三つの道（確 12/16）：入荷してすぐ屠る＝底値／貸して使い潰す／よく育てて高く売る。稼いだ金でエントリーを強くする */
