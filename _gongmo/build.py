@@ -2506,19 +2506,20 @@ def apply_hubs(aps):
         urls.append(path)
     # 2026-12-17 유입 전략: 매주 반복 검색어 「이번주 공모주 청약 일정」 — 이번 주 월~다음 주 일 사이에 청약이 걸친 공모주
     try:
-        _w0 = TODAY - datetime.timedelta(days=TODAY.weekday()); _w1 = _w0 + datetime.timedelta(days=13)
+        _w0 = TODAY - datetime.timedelta(days=TODAY.weekday()); _w1 = _w0 + datetime.timedelta(days=13); _w2 = TODAY + datetime.timedelta(days=45)
         _wk = (TODAY.day - 1 + TODAY.replace(day=1).weekday()) // 7 + 1
-        IP = [a for a in aps if a.get('kk') == 'ipo' and (a.get('end') or '9999') >= _w0.isoformat() and (a.get('start') or a.get('end') or '0000') <= _w1.isoformat()]
+        IP = [a for a in aps if a.get('kk') == 'ipo' and (a.get('end') or '9999') >= _w0.isoformat() and (a.get('start') or a.get('end') or '0000') <= _w2.isoformat()]
         IP.sort(key=lambda a: (a.get('start') or a.get('end') or '', a.get('end') or ''))
         _tw = [a for a in IP if (a.get('start') or a.get('end') or '') <= (_w0 + datetime.timedelta(days=6)).isoformat()]
-        _nw = [a for a in IP if a not in _tw]
+        _nw = [a for a in IP if a not in _tw and (a.get('start') or a.get('end') or '') <= _w1.isoformat()]
+        _lt = [a for a in IP if a not in _tw and a not in _nw]
         _row = lambda a: f'<tr><td>{E(P.clean(a["title"]))}</td><td>{(a.get("start") or "")[5:].replace("-", "/")}~{(a.get("end") or "")[5:].replace("-", "/")}</td><td>{E(a.get("org") or "")}</td></tr>'
         _tb = lambda X: ('<table class="tbl"><tr><th>종목</th><th>청약일</th><th>주관·공고</th></tr>' + ''.join(_row(a) for a in X) + '</table>') if X else '<p>지금 확인된 건이 없어.</p>'
         ip_path = '/apply/ipo/'
         body = (f'<p class="bc"><a href="/">홈</a> › <a href="/apply/">지원금·청약</a> › 이번주 공모주</p><h1>📈 이번주 공모주 청약 일정 — {TODAY.month}월 {_wk}주차 ({len(_tw)}건)</h1>'
-                f'<p class="cat-st">📌 {_w0.month}/{_w0.day}~{(_w0 + datetime.timedelta(days=6)).month}/{(_w0 + datetime.timedelta(days=6)).day} 청약이 걸린 공모주 {len(_tw)}건, 다음 주 {len(_nw)}건이야. 공모주는 투자 상품이라 청약 전 증권신고서·투자설명서(DART)를 꼭 읽어 봐.</p>'
+                f'<p class="cat-st">📌 {_w0.month}/{_w0.day}~{(_w0 + datetime.timedelta(days=6)).month}/{(_w0 + datetime.timedelta(days=6)).day} 청약이 걸린 공모주 {len(_tw)}건, 다음 주 {len(_nw)}건, 45일 안에 예정된 것 {len(_lt)}건이야. 공모주는 투자 상품이라 청약 전 증권신고서·투자설명서(DART)를 꼭 읽어 봐.</p>'
                 f'<p class="hm-scope">기준: 공고 데이터 중 청약 기간이 이번 주·다음 주에 걸친 공모주 · {NOW_KST():%m/%d %H:%M} 갱신(한국 시간)</p>'
-                + '<h2>이번 주 청약</h2>' + _tb(_tw) + '<h2>다음 주 청약</h2>' + _tb(_nw)
+                + '<h2>이번 주 청약</h2>' + _tb(_tw) + '<h2>다음 주 청약</h2>' + _tb(_nw) + (f'<h2>그 뒤 예정 ({len(_lt)}건)</h2>' + _tb(_lt) if _lt else '')
                 + (f'<ul class="list">{"".join(ap_card(a) for a in IP)}</ul>' if IP else '')
                 + '<h2>공모주 청약 방법</h2><ol><li>주관 증권사 계좌를 청약일 전에 만들어 둬(신규 계좌는 청약 제한이 있는 증권사도 있어).</li><li>청약일에 증권사 앱 「공모주 청약」에서 종목을 고르고 수량을 넣어. 증거금은 보통 청약 금액의 50%야.</li><li>균등 배정은 최소 수량만 넣어도 받을 수 있고, 비례 배정은 넣은 증거금에 비례해.</li><li>환불일에 남은 증거금이 돌아오고, 상장일부터 팔 수 있어.</li></ol>'
                 + '<p class="note">일반적인 절차 안내야. 종목마다 다르니 증권신고서와 주관사 안내를 기준으로 해. 투자 권유가 아니야.</p>'
