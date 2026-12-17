@@ -627,14 +627,17 @@ function deck3(){const D=C.deckOf(S),where=id=>['f','b','r'].find(k=>D[k].includ
   <div class="fboard">${row('f')}${row('b')}${row('r')}</div>
   <h4 class="h4">숙소 <span class="n">${rest.length}</span></h4><div class="mcs">${rest.map(u=>fc(u,`data-dks="${u.u}"`)).join('')||'<i class="none3">—</i>'}</div></div>`}
 SCR.deck=deck3;
+/* 兵種の絵＝cg/x_troop/<兵種の鍵>.webp（tools/build_assets.py）。まだ絵の無い兵種は近い絵。※配備で "cg/x_" を書き換えるので、道は必ず cg/x_ から書く */
+const TRFB={bug:'cg/x_npc/F05_insect_queen.webp',gun:'cg/x_troop/gob.webp',can:'cg/x_troop/orc.webp'},
+ trImg=k=>`<img class="tbg" src="cg/x_troop/${k}.webp" alt="" loading="lazy" onerror="this.onerror=null;this.src='${TRFB[k]||'cg/x_bg/BM_troop.webp'}'">`;
 function army3(){const ks=Object.keys(C.TROOP),own=ks.filter(k=>S.troops[k]>0),sp=C.specOf(S);
  return `<div class="dm3 ar3"><div class="dmh"><h1>부대</h1><span class="n">유지비 ${C.upkeep(S)} G/일</span><i class="sp"></i><button class="b3i on" data-pop="buy">충원</button></div>
   <div class="tcs">${own.map(x=>{const f=C.fullOf(S,x),L=C.foodOf(S)[x]||[],cap=C.stockCap(S,x),v=C.vetOf(S,x),h=C.heroPct(S,x);
-   return `<button class="tc ${f?'':'hungry'}" data-us="${x}"><span class="tnm">${C.TROOP[x].nm}</span><b class="tq n">${N(S.troops[x])}</b>
+   return `<button class="tc ${f?'':'hungry'}" data-us="${x}">${trImg(x)}<span class="tnm">${C.TROOP[x].nm}</span><b class="tq n">${N(S.troops[x])}</b>
     <span class="tm">${ic('feed',13)}${bar(Math.min(f,7),7,f?'k':'r')}<b class="n ${f?'':'r'}">${Math.round(C.larderOf(S,x))} / ${C.meatNeed(S,x)}kg</b></span>
     <span class="tl">${L.slice(0,6).map(u=>`<img src="${P(u.id)}" alt="">`).join('')}${Array.from({length:Math.max(0,Math.min(6,cap)-L.length)},()=>'<i></i>').join('')}<b class="n">${L.length} / ${cap}</b></span>
     <span class="tbn n">${C.tqOf(S,x)!==1?`<em class="${C.tqOf(S,x)>1?'g':'r'}">품질 ×${C.tqOf(S,x)}</em>`:''}<em class="${v?'k':''}">단련 +${v}%</em><em class="${h?'g':''}">영웅 +${h}%</em></span></button>`}).join('')}</div>
-  ${sp.length?`<h4 class="h4">떨어져 나온 개체 <span class="n">${sp.length}</span></h4><div class="tcs sp3">${sp.map(h=>`<button class="tc ${h.hero?'hero':'spec'}" ${h.hero?'disabled':`data-hp="${h.i}"`}><span class="tnm">${h.nm}</span><span class="tw">${C.TROOP[h.k].nm} · ${h.why}</span><span class="tbn n">${h.hero?`<em class="g">${h.from} · +${h.p}%</em>`:`<em class="r">${ic('fang',13)} 히로인을 먹인다</em>`}</span></button>`).join('')}</div>`:''}
+  ${sp.length?`<h4 class="h4">떨어져 나온 개체 <span class="n">${sp.length}</span></h4><div class="tcs sp3">${sp.map(h=>`<button class="tc ${h.hero?'hero':'spec'}" ${h.hero?'disabled':`data-hp="${h.i}"`}>${trImg(h.k)}<span class="tnm">${h.nm}</span><span class="tw">${C.TROOP[h.k].nm} · ${h.why}</span><span class="tbn n">${h.hero?`<em class="g">${h.from} · +${h.p}%</em>`:`<em class="r">${ic('fang',13)} 히로인을 먹인다</em>`}</span></button>`).join('')}</div>`:''}
  </div>${pop?popv():''}`}
 SCR.army=army3;
 function bind3e(on,res){

@@ -1044,3 +1044,16 @@ h1{font:700 24px/1.2 var(--serif);letter-spacing:.04em;background:linear-gradien
 
 .sx{width:34px!important;height:34px!important;border-radius:50%!important;border:1px solid #a88443!important;background:radial-gradient(circle at 50% 28%,#463626,#120e0b)!important;color:var(--gl2)!important;box-shadow:0 0 0 2px #000,0 4px 10px #000;display:grid;place-items:center;top:10px!important;right:10px!important}
 .q3.news h3::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,#6b5230,transparent)}
+
+/* 部隊・特殊個体の札：後ろに兵種の絵（12/17 ユーザー） */
+.tcs{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.tc{overflow:hidden;min-height:196px;align-content:end;padding:18px 20px 16px}
+.tc .tbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%;filter:brightness(.8) saturate(1.05);z-index:0;transition:transform .3s,filter .2s}
+.tc::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b080722 0,#0b0807aa 45%,#0b0807f2 100%);z-index:1}
+.tc>*:not(.tbg){position:relative;z-index:2}
+.tc:hover .tbg{transform:scale(1.05);filter:brightness(1) saturate(1.1)}
+.tc .tq{position:absolute!important;right:18px;top:14px;text-shadow:0 2px 8px #000}
+.tc .tnm{text-shadow:0 2px 6px #000}
+.tc.spec .tbg{filter:brightness(.6) saturate(.7) hue-rotate(-12deg)}
+.tc.hero .tbg{filter:brightness(.95) saturate(1.2)}
+.sp3 .tc{min-height:150px}
