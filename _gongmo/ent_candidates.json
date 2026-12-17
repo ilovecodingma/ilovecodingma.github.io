@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17 12:30",
+ "at": "2026-12-17 13:30",
  "nitems": 522,
  "cands": [
   {
@@ -182,6 +182,41 @@
    ]
   },
   {
+   "kw": "이유",
+   "nsrc": 6,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한겨레",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘나는솔로’ 20기 영호 “정숙과 예식장까지 잡았는데…” 결별 이유",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135217864/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "외고·연세대·대기업…‘꽃길’만 걷던 사람이 일부러 실패하는 이유",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1292261.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
+     "link": "https://www.hankyung.com/article/2026120360727"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "태연, ‘집순이’ 된 이유 있었네…“날조와 루머에 지쳐 스스로 고립”",
+     "link": "https://biz.heraldcorp.com/article/10970095"
+    }
+   ]
+  },
+  {
    "kw": "보고",
    "nsrc": 6,
    "srcs": [
@@ -260,8 +295,13 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 16,
+   "n": 17,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] EBS 선정 '21세기 최고의 한국소설' 1위에 '소년이 온다'",
+     "link": "https://www.yna.co.kr/view/AKR20261217098000005"
+    },
     {
      "src": "연합뉴스",
      "title": "올해 청소년 K-창작학교 우수작 12편 선정…온라인 생중계도",
@@ -276,11 +316,6 @@
      "src": "연합뉴스",
      "title": "'가능한 사랑', BBC 올해 최고의 영화 26편 선정",
      "link": "https://www.yna.co.kr/view/AKR20261212032100009"
-    },
-    {
-     "src": "한겨레",
-     "title": "영화 ‘가능한 사랑’, BBC 올해 최고의 영화 26편에 선정",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291712.html"
     }
    ]
   },
@@ -421,40 +456,6 @@
    ]
   },
   {
-   "kw": "이유",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "외고·연세대·대기업…‘꽃길’만 걷던 사람이 일부러 실패하는 이유",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1292261.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "태연, ‘집순이’ 된 이유 있었네…“날조와 루머에 지쳐 스스로 고립”",
-     "link": "https://biz.heraldcorp.com/article/10970095"
-    },
-    {
-     "src": "뉴시스",
-     "title": "12번 거절했다던 크리스 에반스, '어벤져스' 돌아온 진짜 이유",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912374"
-    }
-   ]
-  },
-  {
    "kw": "남편",
    "nsrc": 5,
    "srcs": [
@@ -591,7 +592,7 @@
    ]
   },
   {
-   "kw": "정재용",
+   "kw": "이하늘",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -625,7 +626,7 @@
    ]
   },
   {
-   "kw": "이하늘",
+   "kw": "정재용",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -1155,6 +1156,39 @@
    ]
   },
   {
+   "kw": "아파트",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "방미심위 10월 좋은 프로그램에 부산MBC '2050 초고층 아파트'",
+     "link": "https://www.yna.co.kr/view/AKR20261216164300017"
+    },
+    {
+     "src": "세계일보",
+     "title": "“실패한 사람들은 욕심이 있다”…김영철이 밝힌 청담동 아파트 마련 비결",
+     "link": "https://www.segye.com/newsView/20261217504731"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "김영철, 6억에 산 ‘강남 아파트’ 4배 폭등…“투자 안 해, 욕심 부리지 않았다”",
+     "link": "https://biz.heraldcorp.com/article/10972401"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김영철, 주식 안 하고도 청담동 아파트 마련 비결…\"욕심부리지 않았다\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912877"
+    }
+   ]
+  },
+  {
    "kw": "나영희",
    "nsrc": 4,
    "srcs": [
@@ -1316,39 +1350,6 @@
      "src": "조선일보",
      "title": "'모친상'인데 굳이? 한지일, 상복입은 나영희 사진→빈소영상 찍어 올렸다 '뭇매'[핫피플]",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/GI3TQZDBHA2WIM3BMQ2TEMRYMU/"
-    }
-   ]
-  },
-  {
-   "kw": "유재석",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "유재석, 15년 연속 올해를 빛낸 예능방송인…한국갤럽 조사",
-     "link": "https://www.yna.co.kr/view/AKR20261215123100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "유재석→이찬원·리센느, ‘2026 KBS 연예대상’ 시상자 출격",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135216211/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "유재석 ‘20년째’ 예능방송인·코미디언 1위…박나래 ‘톱10’서 빠지고 ‘이 사람’이 들었다",
-     "link": "https://biz.heraldcorp.com/article/10970199"
-    },
-    {
-     "src": "조선일보",
-     "title": "배두나, 중견 배우 되어 말투 바뀌었다···유재석 \"나도 모르는 내가 생겨\"('유퀴즈')",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/16/HA4WKOBXG5SWEYTFGUZDCNZXMU/"
     }
    ]
   }
