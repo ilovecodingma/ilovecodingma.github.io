@@ -1,10 +1,10 @@
 {
- "at": "2026-12-17 14:30",
- "nitems": 522,
+ "at": "2026-12-17 15:30",
+ "nitems": 523,
  "cands": [
   {
    "kw": "결혼",
-   "nsrc": 8,
+   "nsrc": 9,
    "srcs": [
     "SBS",
     "뉴시스",
@@ -13,9 +13,10 @@
     "연합뉴스",
     "조선일보",
     "한겨레",
-    "한국경제"
+    "한국경제",
+    "헤럴드경제"
    ],
-   "n": 19,
+   "n": 16,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -112,6 +113,42 @@
    ]
   },
   {
+   "kw": "둠스데이",
+   "nsrc": 7,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 13,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "더 크게 뭉친 '어벤져스'…영웅들이 맞은 절망의 날 '둠스데이'",
+     "link": "https://www.yna.co.kr/view/AKR20261215187600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이'·'듄 3' 오늘 개봉…208만명 예매",
+     "link": "https://www.yna.co.kr/view/AKR20261216017000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'듄3'-'둠스데이' 동시개봉 극장가 기대…\"주말새 1.3조원 예상\"",
+     "link": "https://www.yna.co.kr/view/AKR20261215021000075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[박스오피스] '폭설' 4주 연속 정상…'어벤져스: 둠스데이' 예매량 127만장",
+     "link": "https://www.yna.co.kr/view/AKR20261214035100005"
+    }
+   ]
+  },
+  {
    "kw": "선정",
    "nsrc": 6,
    "srcs": [
@@ -157,8 +194,13 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 13,
+   "n": 14,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "7년 만에 귀환한 어벤져스…신세계몰 마블 굿즈 매출 껑충",
+     "link": "https://www.yna.co.kr/view/AKR20261217099100030"
+    },
     {
      "src": "연합뉴스",
      "title": "더 크게 뭉친 '어벤져스'…영웅들이 맞은 절망의 날 '둠스데이'",
@@ -173,115 +215,6 @@
      "src": "연합뉴스",
      "title": "[박스오피스] '폭설' 4주 연속 정상…'어벤져스: 둠스데이' 예매량 127만장",
      "link": "https://www.yna.co.kr/view/AKR20261214035100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이', 사전 예매 100만장 돌파…올해 최다",
-     "link": "https://www.yna.co.kr/view/AKR20261212020400005"
-    }
-   ]
-  },
-  {
-   "kw": "둠스데이",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "더 크게 뭉친 '어벤져스'…영웅들이 맞은 절망의 날 '둠스데이'",
-     "link": "https://www.yna.co.kr/view/AKR20261215187600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이'·'듄 3' 오늘 개봉…208만명 예매",
-     "link": "https://www.yna.co.kr/view/AKR20261216017000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'듄3'-'둠스데이' 동시개봉 극장가 기대…\"주말새 1.3조원 예상\"",
-     "link": "https://www.yna.co.kr/view/AKR20261215021000075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[박스오피스] '폭설' 4주 연속 정상…'어벤져스: 둠스데이' 예매량 127만장",
-     "link": "https://www.yna.co.kr/view/AKR20261214035100005"
-    }
-   ]
-  },
-  {
-   "kw": "이유",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘나는솔로’ 20기 영호 “정숙과 예식장까지 잡았는데…” 결별 이유",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135217864/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "외고·연세대·대기업…‘꽃길’만 걷던 사람이 일부러 실패하는 이유",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1292261.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "태연, ‘집순이’ 된 이유 있었네…“날조와 루머에 지쳐 스스로 고립”",
-     "link": "https://biz.heraldcorp.com/article/10970095"
-    }
-   ]
-  },
-  {
-   "kw": "내년",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 22,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 아이들 미연, 내년 1월 생일 기념 첫 팬콘서트",
-     "link": "https://www.yna.co.kr/view/AKR20261217074700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "MC몽, 내년 1월 연인과 결혼…\"소중한 사람과 예쁘게 살겠다\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261216094551005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "MC몽, 내년 1월 여자친구와 비공개로 결혼",
-     "link": "https://www.yna.co.kr/view/AKR20261216094500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 김희애·노상현의 치명적 로맨스…'골드디거' 내년 1월 첫선",
-     "link": "https://www.yna.co.kr/view/AKR20261216051100005"
     }
    ]
   },
@@ -354,36 +287,36 @@
    ]
   },
   {
-   "kw": "전도연",
+   "kw": "발매",
    "nsrc": 5,
    "srcs": [
     "SBS",
     "뉴시스",
+    "동아일보",
     "연합뉴스",
-    "조선일보",
-    "한국경제"
+    "조선일보"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "'가능한 사랑' 전도연, 美팜스프링스국제영화제 공로상 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261217027000075"
+     "title": "아이유, 내년 1월 6집 발매…6년 만 정규앨범",
+     "link": "https://www.yna.co.kr/view/AKR20261215066100005"
     },
     {
-     "src": "한국경제",
-     "title": "전도연, 美 영화제서 공로상…\"세계서 가장 존경받는 배우\"",
-     "link": "https://www.hankyung.com/article/2026121754107"
+     "src": "연합뉴스",
+     "title": "GTA 6, '저스티스' 작곡 사운드트랙 앨범 발매…위켄드도 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261214067300017"
     },
     {
-     "src": "한국경제",
-     "title": "전도연, 또 '여우주연상' 받았다…'가능한 사랑' NYFCO 3관왕",
-     "link": "https://www.hankyung.com/article/2026121506557"
+     "src": "동아일보",
+     "title": "엠비오, 오늘(17일) 겨울 시즌송 ‘Bitter Winter’ 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135219072/1"
     },
     {
-     "src": "한국경제",
-     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
-     "link": "https://www.hankyung.com/article/2026120255271"
+     "src": "SBS",
+     "title": "아이유, 내년 1월 정규 6집 발매…월드투어로 글로벌 팬 만난다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893111&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -450,8 +383,8 @@
     },
     {
      "src": "뉴시스",
-     "title": "황재균, 이혼 언급에 숙연 \"유명 연예인 사로잡은 입담\"",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912765"
+     "title": "'이혼' 클라라, 순백의 드레스 다시 입었다…매혹적인 자태",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913274"
     }
    ]
   },
@@ -558,40 +491,6 @@
    ]
   },
   {
-   "kw": "아파트",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "방미심위 10월 좋은 프로그램에 부산MBC '2050 초고층 아파트'",
-     "link": "https://www.yna.co.kr/view/AKR20261216164300017"
-    },
-    {
-     "src": "세계일보",
-     "title": "“실패한 사람들은 욕심이 있다”…김영철이 밝힌 청담동 아파트 마련 비결",
-     "link": "https://www.segye.com/newsView/20261217504731"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "김영철, 6억에 산 ‘강남 아파트’ 4배 폭등…“투자 안 해, 욕심 부리지 않았다”",
-     "link": "https://biz.heraldcorp.com/article/10972401"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김영철, 주식 안 하고도 청담동 아파트 마련 비결…\"욕심부리지 않았다\"",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912877"
-    }
-   ]
-  },
-  {
    "kw": "아이유",
    "nsrc": 5,
    "srcs": [
@@ -626,79 +525,45 @@
    ]
   },
   {
-   "kw": "결국",
+   "kw": "이유",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
     "동아일보",
     "조선일보",
-    "한국경제",
-    "헤럴드경제"
+    "한겨레",
+    "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "강승윤, 결국 못 참고 무대 난입…스튜디오 술렁 (복면가왕)",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135216501/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "이서진 사고쳤다… 결국 “책임지고 그만둘 것” (비서진)",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135216432/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "나영희 모친상 빈소 영상 올렸다가…한지일 결국 사과",
-     "link": "https://www.hankyung.com/article/202612175605H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“가두는 건 아동학대”…황보라, 두 살 아들 ‘깜깜이 훈육’ 논란에 결국 삭제",
-     "link": "https://biz.heraldcorp.com/article/10972470"
-    }
-   ]
-  },
-  {
-   "kw": "위해",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "정호영·정지선·김희은·임태훈, 환아 위해 '산타셰프' 변신",
-     "link": "https://www.yna.co.kr/view/AKR20261217111100371"
-    },
-    {
-     "src": "동아일보",
-     "title": "차화연, 아들 위해 정치적 야심…’시고르 아모르’ 특별출연",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135217059/1"
+     "title": "‘나는솔로’ 20기 영호 “정숙과 예식장까지 잡았는데…” 결별 이유",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135217864/1"
     },
     {
      "src": "한겨레",
-     "title": "“관객 위해 광대가 되고 싶어요”…고상지의 유쾌한 크리스마스",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291728.html"
+     "title": "외고·연세대·대기업…‘꽃길’만 걷던 사람이 일부러 실패하는 이유",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1292261.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
+     "link": "https://www.hankyung.com/article/2026120360727"
     },
     {
      "src": "뉴시스",
-     "title": "'17세 연상' 미나와 이혼설 딛은 류필립 \"사랑 위해 부모도 끊어\"",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912291"
+     "title": "12번 거절했다던 크리스 에반스, '어벤져스' 돌아온 진짜 이유",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912374"
     }
    ]
   },
   {
-   "kw": "정재용",
+   "kw": "아파트",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
-    "동아일보",
+    "세계일보",
     "연합뉴스",
     "조선일보",
     "헤럴드경제"
@@ -707,57 +572,23 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "이하늘·정재용, 듀오 'DOC'로 새 출발…싱글 '보일러' 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261217079000005"
+     "title": "방미심위 10월 좋은 프로그램에 부산MBC '2050 초고층 아파트'",
+     "link": "https://www.yna.co.kr/view/AKR20261216164300017"
     },
     {
-     "src": "동아일보",
-     "title": "김창열 빠진 DJ DOC…이하늘·정재용 ‘DOC’로 8년 만에 컴백",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135216107/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "이하늘X정재용, 김창열 빼고 ‘DOC’로 새출발…신곡 ‘보일러’ 발표",
-     "link": "https://biz.heraldcorp.com/article/10972574"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이하늘·정재용, 'DOC'로 8년 만의 신곡…김창열은 빠졌다",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912523"
-    }
-   ]
-  },
-  {
-   "kw": "이하늘",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이하늘·정재용, 듀오 'DOC'로 새 출발…싱글 '보일러' 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261217079000005"
-    },
-    {
-     "src": "동아일보",
-     "title": "김창열 빠진 DJ DOC…이하늘·정재용 ‘DOC’로 8년 만에 컴백",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135216107/1"
+     "src": "세계일보",
+     "title": "“실패한 사람들은 욕심이 있다”…김영철이 밝힌 청담동 아파트 마련 비결",
+     "link": "https://www.segye.com/newsView/20261217504731"
     },
     {
      "src": "헤럴드경제",
-     "title": "이하늘X정재용, 김창열 빼고 ‘DOC’로 새출발…신곡 ‘보일러’ 발표",
-     "link": "https://biz.heraldcorp.com/article/10972574"
+     "title": "김영철, 6억에 산 ‘강남 아파트’ 4배 폭등…“투자 안 해, 욕심 부리지 않았다”",
+     "link": "https://biz.heraldcorp.com/article/10972401"
     },
     {
      "src": "뉴시스",
-     "title": "이하늘·정재용, 'DOC'로 8년 만의 신곡…김창열은 빠졌다",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912523"
+     "title": "김영철, 주식 안 하고도 청담동 아파트 마련 비결…\"욕심부리지 않았다\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912877"
     }
    ]
   },
@@ -796,6 +627,39 @@
    ]
   },
   {
+   "kw": "내년",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 20,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 아이들 미연, 내년 1월 생일 기념 첫 팬콘서트",
+     "link": "https://www.yna.co.kr/view/AKR20261217074700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "MC몽, 내년 1월 연인과 결혼…\"소중한 사람과 예쁘게 살겠다\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261216094551005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "MC몽, 내년 1월 여자친구와 비공개로 결혼",
+     "link": "https://www.yna.co.kr/view/AKR20261216094500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 김희애·노상현의 치명적 로맨스…'골드디거' 내년 1월 첫선",
+     "link": "https://www.yna.co.kr/view/AKR20261216051100005"
+    }
+   ]
+  },
+  {
    "kw": "이혜영",
    "nsrc": 4,
    "srcs": [
@@ -804,7 +668,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 15,
+   "n": 16,
    "headlines": [
     {
      "src": "헤럴드경제",
@@ -837,7 +701,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 14,
+   "n": 15,
    "headlines": [
     {
      "src": "헤럴드경제",
@@ -874,6 +738,11 @@
    "headlines": [
     {
      "src": "동아일보",
+     "title": "[공식] 노홍철·장성규, 우승 상금 5억 창업 오디션 MC 됐다",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135219034/1"
+    },
+    {
+     "src": "동아일보",
      "title": "[공식] 김우석·강나언, 공개열애 2년만에 결별 “좋은 동료로”",
      "link": "https://sports.donga.com/ent/article/all/20261217/135218020/1"
     },
@@ -886,11 +755,39 @@
      "src": "동아일보",
      "title": "[공식] 김경남, 재벌가 장남 됐다… ‘꽃은 미끼야’ 출연",
      "link": "https://sports.donga.com/ent/article/all/20261217/135216609/1"
-    },
+    }
+   ]
+  },
+  {
+   "kw": "서인영",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 11,
+   "headlines": [
     {
      "src": "동아일보",
-     "title": "[공식] 권상우, 아이오케이이엔엠과 전속계약…고현정과 한솥밥",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135216016/1"
+     "title": "‘26일 재혼’ 서인영, 이미 혼인신고… 결혼반지도 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135217120/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "결혼 앞둔 서인영, 이미 ‘법적 부부’…혼인신고 마치고 신혼집 비용 반반씩 부담",
+     "link": "https://biz.heraldcorp.com/article/10972864"
+    },
+    {
+     "src": "뉴시스",
+     "title": "결혼 앞둔 서인영 \"이미 혼인 신고…1캐럿 다이아 반지도\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912990"
+    },
+    {
+     "src": "뉴시스",
+     "title": "서인영 \"옛날엔 엄마 두 명인 것 짜증났다\"",
+     "link": "https://www.newsis.com/view/NISX20261216_0003912206"
     }
    ]
   },
@@ -924,39 +821,6 @@
      "src": "연합뉴스",
      "title": "BTS·빅뱅을 한눈에…고양시, 크리스마스 맞아 '고양콘 특별전'",
      "link": "https://www.yna.co.kr/view/AKR20261214069500060"
-    }
-   ]
-  },
-  {
-   "kw": "아들",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "차화연, 아들 위해 정치적 야심…’시고르 아모르’ 특별출연",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135217059/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "전인화, 아들 이렇게 잘생겼어?…장혁 닮은 외모 ‘깜짝’ (편스토랑)",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135216771/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "전인화♥유동근 아들, 장혁 닮은꼴…첫 동반 예능 출연 (편스토랑)",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135216727/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“가두는 건 아동학대”…황보라, 두 살 아들 ‘깜깜이 훈육’ 논란에 결국 삭제",
-     "link": "https://biz.heraldcorp.com/article/10972470"
     }
    ]
   },
@@ -1027,35 +891,134 @@
    ]
   },
   {
-   "kw": "발매",
+   "kw": "투어",
    "nsrc": 4,
    "srcs": [
-    "SBS",
-    "뉴시스",
     "연합뉴스",
-    "조선일보"
+    "조선일보",
+    "한겨레",
+    "한국경제"
    ],
    "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "아이유, 내년 1월 6집 발매…6년 만 정규앨범",
-     "link": "https://www.yna.co.kr/view/AKR20261215066100005"
+     "title": "[가요소식] 킥플립, 내달 서울서 첫 투어 '킥 오프 더 월' 시작",
+     "link": "https://www.yna.co.kr/view/AKR20261214155700005"
     },
     {
      "src": "연합뉴스",
-     "title": "GTA 6, '저스티스' 작곡 사운드트랙 앨범 발매…위켄드도 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261214067300017"
+     "title": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
+     "link": "https://www.yna.co.kr/view/AKR20261212041000005"
     },
     {
-     "src": "SBS",
-     "title": "아이유, 내년 1월 정규 6집 발매…월드투어로 글로벌 팬 만난다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893111&plink=RSSLINK&cooper=RSSREADER"
+     "src": "연합뉴스",
+     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
     },
     {
-     "src": "SBS",
-     "title": "주우재, 가수 데뷔한다…첫 미니앨범 '마이 시트' 발매",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892862&plink=RSSLINK&cooper=RSSREADER"
+     "src": "한겨레",
+     "title": "공연 1회당 약 166억 매출…BTS, 빌보드·폴스타 연말 투어 차트 1위",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291718.html"
+    }
+   ]
+  },
+  {
+   "kw": "아들",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "차화연, 아들 위해 정치적 야심…’시고르 아모르’ 특별출연",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135217059/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "전인화, 아들 이렇게 잘생겼어?…장혁 닮은 외모 ‘깜짝’ (편스토랑)",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135216771/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "전인화♥유동근 아들, 장혁 닮은꼴…첫 동반 예능 출연 (편스토랑)",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135216727/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“가두는 건 아동학대”…황보라, 두 살 아들 ‘깜깜이 훈육’ 논란에 결국 삭제",
+     "link": "https://biz.heraldcorp.com/article/10972470"
+    }
+   ]
+  },
+  {
+   "kw": "까지",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "H.O.T.부터 BTS·코르티스까지…K팝 아이돌 30년史 백과사전",
+     "link": "https://www.yna.co.kr/view/AKR20261217060800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘연애남매2’ 터졌다…시청자 37% 증가, 시즌1까지 역주행",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135218596/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "엠넷에 넷플릭스까지…다시 불붙는 걸그룹 탄생 프로젝트",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291698.html"
+    },
+    {
+     "src": "조선일보",
+     "title": "[SC이슈]'김부장'부터 '닥터X'까지…SBS 드라마, 올해도 웃었다",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/GBQTAZBQGYYWEN3CMMZDMNDDMQ/"
+    }
+   ]
+  },
+  {
+   "kw": "전도연",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 전도연, 美팜스프링스국제영화제 공로상 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261217027000075"
+    },
+    {
+     "src": "한국경제",
+     "title": "전도연, 美 영화제서 공로상…\"세계서 가장 존경받는 배우\"",
+     "link": "https://www.hankyung.com/article/2026121754107"
+    },
+    {
+     "src": "한국경제",
+     "title": "전도연, 또 '여우주연상' 받았다…'가능한 사랑' NYFCO 3관왕",
+     "link": "https://www.hankyung.com/article/2026121506557"
+    },
+    {
+     "src": "한국경제",
+     "title": "'가능한 사랑' 전도연, 亞 최초 뉴욕비평가협회 여우주연상",
+     "link": "https://www.hankyung.com/article/2026120255271"
     }
    ]
   },
@@ -1126,39 +1089,6 @@
    ]
   },
   {
-   "kw": "투어",
-   "nsrc": 4,
-   "srcs": [
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 킥플립, 내달 서울서 첫 투어 '킥 오프 더 월' 시작",
-     "link": "https://www.yna.co.kr/view/AKR20261214155700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
-     "link": "https://www.yna.co.kr/view/AKR20261212041000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
-    },
-    {
-     "src": "한겨레",
-     "title": "공연 1회당 약 166억 매출…BTS, 빌보드·폴스타 연말 투어 차트 1위",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291718.html"
-    }
-   ]
-  },
-  {
    "kw": "연말",
    "nsrc": 4,
    "srcs": [
@@ -1225,35 +1155,68 @@
    ]
   },
   {
-   "kw": "좋은",
+   "kw": "출격",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "유재석→이찬원·리센느, ‘2026 KBS 연예대상’ 시상자 출격",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135216211/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'코리안 몬스터' 류현진X'조선의 4번 타자' 이대호, '런닝맨' 동시 출격…오는 27일 방송",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893897&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "여성 셰프 3인방 출격…SBS 새 예능 '쓰리셰프'",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913431"
+    },
+    {
+     "src": "뉴시스",
+     "title": "효민, 선명한 복근 자랑…연말 '가요대전' 출격 준비",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913182"
+    }
+   ]
+  },
+  {
+   "kw": "데뷔",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
-    "동아일보",
     "연합뉴스",
-    "조선일보"
+    "조선일보",
+    "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "방미심위 10월 좋은 프로그램에 부산MBC '2050 초고층 아파트'",
-     "link": "https://www.yna.co.kr/view/AKR20261216164300017"
+     "title": "[방송소식] KBS 공채 코미디언 15명 선발…20일 '개그콘서트' 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261217035500005"
     },
     {
-     "src": "동아일보",
-     "title": "[공식] 김우석·강나언, 공개열애 2년만에 결별 “좋은 동료로”",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135218020/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김우석·강나언, 공개 열애 2년 만에 결별…\"좋은 동료로 남기로\"",
-     "link": "https://www.newsis.com/view/NISX20261217_0003913250"
+     "src": "한국경제",
+     "title": "'음악성 입증' ATRP 1호 걸그룹 나온다…\"내년 1월 데뷔\"",
+     "link": "https://www.hankyung.com/article/202612150197H"
     },
     {
      "src": "뉴시스",
-     "title": "부산MBC '초고층 아파트', 방미심위 이달의 좋은 프로그램 최우수상",
-     "link": "https://www.newsis.com/view/NISX20261216_0003912073"
+     "title": "2026년은 유해진의 해…데뷔 30년 만에 압도적 1위",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913324"
+    },
+    {
+     "src": "조선일보",
+     "title": "에이엔, 데뷔 첫해 한일 대형 무대 접수…日 'COUNTDOWN JAPAN'→'뮤직뱅크 재팬' 출격",
+     "link": "https://www.chosun.com/entertainments/music/2026/12/17/HAYDAMLCGJTGIOBSMFSWKNZUGM/"
     }
    ]
   },
@@ -1328,9 +1291,9 @@
    "nsrc": 4,
    "srcs": [
     "SBS",
-    "뉴시스",
     "연합뉴스",
-    "조선일보"
+    "조선일보",
+    "헤럴드경제"
    ],
    "n": 5,
    "headlines": [
@@ -1340,19 +1303,52 @@
      "link": "https://www.yna.co.kr/view/AKR20261214174100005"
     },
     {
+     "src": "헤럴드경제",
+     "title": "결혼 앞둔 서인영, 이미 ‘법적 부부’…혼인신고 마치고 신혼집 비용 반반씩 부담",
+     "link": "https://biz.heraldcorp.com/article/10972864"
+    },
+    {
      "src": "SBS",
      "title": "이다해♥세븐 부부, 생후 14일 된 딸 정식 공개…부모 쏙 빼닮은 인형 비주얼",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891938&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "뉴시스",
-     "title": "권상우·손태영 부부 경사 났다…첫째 아들 룩희 군 '뉴욕대 합격'",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911987"
-    },
-    {
      "src": "조선일보",
      "title": "듄: 파트3 ...“황홀한 영상미”vs.“사막서 부부 싸움” 엇갈린 평들",
      "link": "https://www.chosun.com/culture-life/culture_general/2026/12/17/EIP6XOQGZREHVN67EFDPL53X5Y/"
+    }
+   ]
+  },
+  {
+   "kw": "하정우",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
+    },
+    {
+     "src": "한겨레",
+     "title": "하정우·차정원 결혼 “과분한 사랑, 평생 보답하겠다”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291828.html"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'하정우 아내' 차정원, 결혼식 치르더니…\"공주님 놀이 끝\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912778"
+    },
+    {
+     "src": "뉴시스",
+     "title": "하정우, 결혼식서 빛난 17년 의리",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912699"
     }
    ]
   }
