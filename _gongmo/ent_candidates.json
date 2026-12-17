@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17 18:30",
+ "at": "2026-12-17 19:30",
  "nitems": 521,
  "cands": [
   {
@@ -76,6 +76,41 @@
    ]
   },
   {
+   "kw": "아이유",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "아이유, 내년 1월 6집 발매…6년 만 정규앨범",
+     "link": "https://www.yna.co.kr/view/AKR20261215066100005"
+    },
+    {
+     "src": "한겨레",
+     "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291868.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
+     "link": "https://www.hankyung.com/article/202612147881H"
+    },
+    {
+     "src": "한국경제",
+     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
+     "link": "https://www.hankyung.com/article/202612113787H"
+    }
+   ]
+  },
+  {
    "kw": "어벤져스",
    "nsrc": 5,
    "srcs": [
@@ -85,8 +120,13 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 11,
+   "n": 12,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 개봉 이틀째 100만 돌파…평가는 엇갈려",
+     "link": "https://www.yna.co.kr/view/AKR20261217180200005"
+    },
     {
      "src": "연합뉴스",
      "title": "7년 만에 귀환한 어벤져스…신세계몰 마블 굿즈 매출 껑충",
@@ -101,11 +141,40 @@
      "src": "연합뉴스",
      "title": "'어벤져스: 둠스데이'·'듄 3' 오늘 개봉…208만명 예매",
      "link": "https://www.yna.co.kr/view/AKR20261216017000005"
+    }
+   ]
+  },
+  {
+   "kw": "둠스데이",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 12,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 개봉 이틀째 100만 돌파…평가는 엇갈려",
+     "link": "https://www.yna.co.kr/view/AKR20261217180200005"
     },
     {
      "src": "연합뉴스",
-     "title": "[박스오피스] '폭설' 4주 연속 정상…'어벤져스: 둠스데이' 예매량 127만장",
-     "link": "https://www.yna.co.kr/view/AKR20261214035100005"
+     "title": "더 크게 뭉친 '어벤져스'…영웅들이 맞은 절망의 날 '둠스데이'",
+     "link": "https://www.yna.co.kr/view/AKR20261215187600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이'·'듄 3' 오늘 개봉…208만명 예매",
+     "link": "https://www.yna.co.kr/view/AKR20261216017000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'듄3'-'둠스데이' 동시개봉 극장가 기대…\"주말새 1.3조원 예상\"",
+     "link": "https://www.yna.co.kr/view/AKR20261215021000075"
     }
    ]
   },
@@ -144,40 +213,6 @@
    ]
   },
   {
-   "kw": "둠스데이",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "더 크게 뭉친 '어벤져스'…영웅들이 맞은 절망의 날 '둠스데이'",
-     "link": "https://www.yna.co.kr/view/AKR20261215187600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이'·'듄 3' 오늘 개봉…208만명 예매",
-     "link": "https://www.yna.co.kr/view/AKR20261216017000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'듄3'-'둠스데이' 동시개봉 극장가 기대…\"주말새 1.3조원 예상\"",
-     "link": "https://www.yna.co.kr/view/AKR20261215021000075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[박스오피스] '폭설' 4주 연속 정상…'어벤져스: 둠스데이' 예매량 127만장",
-     "link": "https://www.yna.co.kr/view/AKR20261214035100005"
-    }
-   ]
-  },
-  {
    "kw": "인사",
    "nsrc": 5,
    "srcs": [
@@ -208,6 +243,40 @@
      "src": "뉴시스",
      "title": "박주미, 아시아나항공에 작별 인사 \"감사한 선물이었다\"",
      "link": "https://www.newsis.com/view/NISX20261217_0003913397"
+    }
+   ]
+  },
+  {
+   "kw": "깜짝",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "딘, 새 싱글 '2:22' 깜짝 발표…서로 다른 면모 담아내",
+     "link": "https://www.yna.co.kr/view/AKR20261217175900005"
+    },
+    {
+     "src": "동아일보",
+     "title": "전인화, 아들 이렇게 잘생겼어?…장혁 닮은 외모 ‘깜짝’ (편스토랑)",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135216771/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
+     "link": "https://www.hankyung.com/article/2026120360937"
     }
    ]
   },
@@ -246,36 +315,70 @@
    ]
   },
   {
-   "kw": "아이유",
+   "kw": "위해",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
+    "동아일보",
     "연합뉴스",
-    "한겨레",
-    "한국경제"
+    "조선일보",
+    "한겨레"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "아이유, 내년 1월 6집 발매…6년 만 정규앨범",
-     "link": "https://www.yna.co.kr/view/AKR20261215066100005"
+     "title": "정호영·정지선·김희은·임태훈, 환아 위해 '산타셰프' 변신",
+     "link": "https://www.yna.co.kr/view/AKR20261217111100371"
+    },
+    {
+     "src": "동아일보",
+     "title": "차화연, 아들 위해 정치적 야심…’시고르 아모르’ 특별출연",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135217059/1"
     },
     {
      "src": "한겨레",
-     "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291868.html"
+     "title": "“관객 위해 광대가 되고 싶어요”…고상지의 유쾌한 크리스마스",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291728.html"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'17세 연상' 미나와 이혼설 딛은 류필립 \"사랑 위해 부모도 끊어\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912291"
+    }
+   ]
+  },
+  {
+   "kw": "보고",
+   "nsrc": 5,
+   "srcs": [
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "속초 국제 음식영화제 성황리 마무리…영화 보고 음식 맛보고",
+     "link": "https://www.yna.co.kr/view/AKR20261217050200062"
+    },
+    {
+     "src": "한겨레",
+     "title": "정직이 얼마나 빛나는 경쟁력인지…“AI커닝 보고 의욕 잃은” 고2에게 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1291729.html"
     },
     {
      "src": "한국경제",
-     "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
-     "link": "https://www.hankyung.com/article/202612147881H"
+     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
+     "link": "https://www.hankyung.com/article/202612150634H"
     },
     {
-     "src": "한국경제",
-     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
-     "link": "https://www.hankyung.com/article/202612113787H"
+     "src": "세계일보",
+     "title": "매튜 맥커너히 딸 “父 영화 ‘인터스텔라’ 보고 트라우마 생겼다”",
+     "link": "https://www.segye.com/newsView/20261216516747"
     }
    ]
   },
@@ -314,6 +417,40 @@
    ]
   },
   {
+   "kw": "이유",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘나는솔로’ 20기 영호 “정숙과 예식장까지 잡았는데…” 결별 이유",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135217864/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "외고·연세대·대기업…‘꽃길’만 걷던 사람이 일부러 실패하는 이유",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1292261.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
+     "link": "https://www.hankyung.com/article/2026120360727"
+    },
+    {
+     "src": "뉴시스",
+     "title": "12번 거절했다던 크리스 에반스, '어벤져스' 돌아온 진짜 이유",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912374"
+    }
+   ]
+  },
+  {
    "kw": "선정",
    "nsrc": 4,
    "srcs": [
@@ -322,7 +459,7 @@
     "동아일보",
     "연합뉴스"
    ],
-   "n": 15,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -409,6 +546,39 @@
      "src": "연합뉴스",
      "title": "BTS·빅뱅을 한눈에…고양시, 크리스마스 맞아 '고양콘 특별전'",
      "link": "https://www.yna.co.kr/view/AKR20261214069500060"
+    }
+   ]
+  },
+  {
+   "kw": "만원",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "월급 4만원 제빵사, 연매출 300억 빵집 일궜다 (이웃집 백만장자)",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135217436/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "뉴시스",
+     "title": "\"평생 바쳐야겠다 생각했는데\"…조혜련, 강호동 '1020만원 축의금' 반전 사연",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913557"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'이병헌♥' 이민정, '18만원' 크리스마스 케이크 공개",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912718"
     }
    ]
   },
@@ -512,35 +682,35 @@
    ]
   },
   {
-   "kw": "깜짝",
+   "kw": "드레스",
    "nsrc": 4,
    "srcs": [
-    "SBS",
+    "뉴시스",
     "동아일보",
-    "연합뉴스",
+    "조선일보",
     "한국경제"
    ],
-   "n": 5,
+   "n": 6,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "딘, 새 싱글 '2:22' 깜짝 발표…서로 다른 면모 담아내",
-     "link": "https://www.yna.co.kr/view/AKR20261217175900005"
-    },
-    {
      "src": "동아일보",
-     "title": "전인화, 아들 이렇게 잘생겼어?…장혁 닮은 외모 ‘깜짝’ (편스토랑)",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135216771/1"
+     "title": "클라라, 이혼 후 순백 드레스 자태…고혹미 폭발 [DA★]",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135218233/1"
     },
     {
      "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
+     "title": "드레스 입고 황후로…'K-로판' 연 신민아 \"묘했지만 재밌었죠\" [인터뷰+]",
+     "link": "https://www.hankyung.com/article/202611307919H"
     },
     {
-     "src": "한국경제",
-     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
-     "link": "https://www.hankyung.com/article/2026120360937"
+     "src": "뉴시스",
+     "title": "'이혼' 클라라, 순백의 드레스 다시 입었다…매혹적인 자태",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913274"
+    },
+    {
+     "src": "조선일보",
+     "title": "‘조각상이 걸어다니네’ 이다희, 환상적인 벨벳 드레스 자태",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/MVTDKZTFMZSDCZBYGBSGCZRSMI/"
     }
    ]
   },
@@ -578,39 +748,6 @@
    ]
   },
   {
-   "kw": "위해",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "정호영·정지선·김희은·임태훈, 환아 위해 '산타셰프' 변신",
-     "link": "https://www.yna.co.kr/view/AKR20261217111100371"
-    },
-    {
-     "src": "동아일보",
-     "title": "차화연, 아들 위해 정치적 야심…’시고르 아모르’ 특별출연",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135217059/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "“관객 위해 광대가 되고 싶어요”…고상지의 유쾌한 크리스마스",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291728.html"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'17세 연상' 미나와 이혼설 딛은 류필립 \"사랑 위해 부모도 끊어\"",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912291"
-    }
-   ]
-  },
-  {
    "kw": "최고의",
    "nsrc": 4,
    "srcs": [
@@ -640,39 +777,6 @@
      "src": "뉴시스",
      "title": "EBS, '21세기 최고의 한국소설 50' 공개…1위 '소년이 온다'",
      "link": "https://www.newsis.com/view/NISX20261217_0003913198"
-    }
-   ]
-  },
-  {
-   "kw": "이하늘",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이하늘·정재용, 듀오 'DOC'로 새 출발…싱글 '보일러' 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261217079000005"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "이하늘X정재용, 김창열 빼고 ‘DOC’로 새출발…신곡 ‘보일러’ 발표",
-     "link": "https://biz.heraldcorp.com/article/10972574"
-    },
-    {
-     "src": "SBS",
-     "title": "김창열 빠진 이하늘·정재용, 'DOC'로 새 출발…8년 만의 신곡 '보일러' 발매",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898070&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이하늘·정재용, 'DOC'로 8년 만의 신곡…김창열은 빠졌다",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912523"
     }
    ]
   },
@@ -710,35 +814,35 @@
    ]
   },
   {
-   "kw": "보고",
+   "kw": "이하늘",
    "nsrc": 4,
    "srcs": [
-    "세계일보",
+    "SBS",
+    "뉴시스",
     "연합뉴스",
-    "한겨레",
-    "한국경제"
+    "헤럴드경제"
    ],
    "n": 4,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "속초 국제 음식영화제 성황리 마무리…영화 보고 음식 맛보고",
-     "link": "https://www.yna.co.kr/view/AKR20261217050200062"
+     "title": "이하늘·정재용, 듀오 'DOC'로 새 출발…싱글 '보일러' 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261217079000005"
     },
     {
-     "src": "한겨레",
-     "title": "정직이 얼마나 빛나는 경쟁력인지…“AI커닝 보고 의욕 잃은” 고2에게 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1291729.html"
+     "src": "헤럴드경제",
+     "title": "이하늘X정재용, 김창열 빼고 ‘DOC’로 새출발…신곡 ‘보일러’ 발표",
+     "link": "https://biz.heraldcorp.com/article/10972574"
     },
     {
-     "src": "한국경제",
-     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
-     "link": "https://www.hankyung.com/article/202612150634H"
+     "src": "SBS",
+     "title": "김창열 빠진 이하늘·정재용, 'DOC'로 새 출발…8년 만의 신곡 '보일러' 발매",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898070&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "세계일보",
-     "title": "매튜 맥커너히 딸 “父 영화 ‘인터스텔라’ 보고 트라우마 생겼다”",
-     "link": "https://www.segye.com/newsView/20261216516747"
+     "src": "뉴시스",
+     "title": "이하늘·정재용, 'DOC'로 8년 만의 신곡…김창열은 빠졌다",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912523"
     }
    ]
   },
@@ -776,39 +880,6 @@
    ]
   },
   {
-   "kw": "좋은",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "방미심위 10월 좋은 프로그램에 부산MBC '2050 초고층 아파트'",
-     "link": "https://www.yna.co.kr/view/AKR20261216164300017"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 김우석·강나언, 공개열애 2년만에 결별 “좋은 동료로”",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135218020/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김우석·강나언, 공개 열애 2년 만에 결별…\"좋은 동료로 남기로\"",
-     "link": "https://www.newsis.com/view/NISX20261217_0003913250"
-    },
-    {
-     "src": "조선일보",
-     "title": "[공식]김우석♥강나언, 2년 열애 종지부…\"좋은 동료로 남기로\"",
-     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/17/MQ4DQZLGMFRDIYRWMUZWMOLCMQ/"
-    }
-   ]
-  },
-  {
    "kw": "아파트",
    "nsrc": 4,
    "srcs": [
@@ -838,6 +909,39 @@
      "src": "뉴시스",
      "title": "김영철, 주식 안 하고도 청담동 아파트 마련 비결…\"욕심부리지 않았다\"",
      "link": "https://www.newsis.com/view/NISX20261217_0003912877"
+    }
+   ]
+  },
+  {
+   "kw": "좋은",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "방미심위 10월 좋은 프로그램에 부산MBC '2050 초고층 아파트'",
+     "link": "https://www.yna.co.kr/view/AKR20261216164300017"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 김우석·강나언, 공개열애 2년만에 결별 “좋은 동료로”",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135218020/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김우석·강나언, 공개 열애 2년 만에 결별…\"좋은 동료로 남기로\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913250"
+    },
+    {
+     "src": "조선일보",
+     "title": "[공식]김우석♥강나언, 2년 열애 종지부…\"좋은 동료로 남기로\"",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/17/MQ4DQZLGMFRDIYRWMUZWMOLCMQ/"
     }
    ]
   },
@@ -908,35 +1012,35 @@
    ]
   },
   {
-   "kw": "드레스",
+   "kw": "김우석",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
     "동아일보",
-    "조선일보",
-    "한국경제"
+    "조선일보"
    ],
    "n": 4,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "클라라, 이혼 후 순백 드레스 자태…고혹미 폭발 [DA★]",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135218233/1"
+     "title": "[공식] 김우석·강나언, 공개열애 2년만에 결별 “좋은 동료로”",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135218020/1"
     },
     {
-     "src": "한국경제",
-     "title": "드레스 입고 황후로…'K-로판' 연 신민아 \"묘했지만 재밌었죠\" [인터뷰+]",
-     "link": "https://www.hankyung.com/article/202611307919H"
+     "src": "SBS",
+     "title": "군 복무도 버텼는데…김우석X강나언, 공개 열애 2년 만에 결별",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898061&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "'이혼' 클라라, 순백의 드레스 다시 입었다…매혹적인 자태",
-     "link": "https://www.newsis.com/view/NISX20261217_0003913274"
+     "title": "김우석·강나언, 공개 열애 2년 만에 결별…\"좋은 동료로 남기로\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913250"
     },
     {
      "src": "조선일보",
-     "title": "[포토] 이다희, 완벽한 드레스 자태",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/17/GZRTGOJTGM2DOY3FMZQWKMJTGM/"
+     "title": "[공식]김우석♥강나언, 2년 열애 종지부…\"좋은 동료로 남기로\"",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/17/MQ4DQZLGMFRDIYRWMUZWMOLCMQ/"
     }
    ]
   },
@@ -974,68 +1078,35 @@
    ]
   },
   {
-   "kw": "김우석",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[공식] 김우석·강나언, 공개열애 2년만에 결별 “좋은 동료로”",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135218020/1"
-    },
-    {
-     "src": "SBS",
-     "title": "군 복무도 버텼는데…김우석X강나언, 공개 열애 2년 만에 결별",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898061&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김우석·강나언, 공개 열애 2년 만에 결별…\"좋은 동료로 남기로\"",
-     "link": "https://www.newsis.com/view/NISX20261217_0003913250"
-    },
-    {
-     "src": "조선일보",
-     "title": "[공식]김우석♥강나언, 2년 열애 종지부…\"좋은 동료로 남기로\"",
-     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/17/MQ4DQZLGMFRDIYRWMUZWMOLCMQ/"
-    }
-   ]
-  },
-  {
-   "kw": "이유",
+   "kw": "입고",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
-    "동아일보",
+    "조선일보",
     "한겨레",
     "한국경제"
    ],
    "n": 4,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "‘나는솔로’ 20기 영호 “정숙과 예식장까지 잡았는데…” 결별 이유",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135217864/1"
-    },
-    {
      "src": "한겨레",
-     "title": "외고·연세대·대기업…‘꽃길’만 걷던 사람이 일부러 실패하는 이유",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1292261.html"
+     "title": "인당수 대신 성수동 빠진 심청이…VR·AI 입고 ‘몰입형 뮤지컬’로 재탄생",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1292122.html"
     },
     {
      "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
+     "title": "드레스 입고 황후로…'K-로판' 연 신민아 \"묘했지만 재밌었죠\" [인터뷰+]",
+     "link": "https://www.hankyung.com/article/202611307919H"
     },
     {
      "src": "뉴시스",
-     "title": "12번 거절했다던 크리스 에반스, '어벤져스' 돌아온 진짜 이유",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912374"
+     "title": "BTS 진, 피카츄 티셔츠 입고 과일 먹방…귀엽기까지 하네",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913793"
+    },
+    {
+     "src": "조선일보",
+     "title": "류수영 눈 감아..박하선, 속옷까지 보이는 파격 시스루 입고 '당당 행보'[Oh!쎈 이슈]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/G5SWEZJTGRRWCODGGI3WIZLGME/"
     }
    ]
   },
@@ -1069,6 +1140,39 @@
      "src": "뉴시스",
      "title": "한지일, 나영희 모친 빈소 공개 결국 사과…\"물의 일으켜 죄송\"",
      "link": "https://www.newsis.com/view/NISX20261217_0003912387"
+    }
+   ]
+  },
+  {
+   "kw": "결국",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "나영희 모친상 빈소 영상 올렸다가…한지일 결국 사과",
+     "link": "https://www.hankyung.com/article/202612175605H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“가두는 건 아동학대”…황보라, 두 살 아들 ‘깜깜이 훈육’ 논란에 결국 삭제",
+     "link": "https://biz.heraldcorp.com/article/10972470"
+    },
+    {
+     "src": "뉴시스",
+     "title": "한지일, 나영희 모친 빈소 공개 결국 사과…\"물의 일으켜 죄송\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912387"
+    },
+    {
+     "src": "조선일보",
+     "title": "'26학번' 하지원, 결국 종강 맞았다..\"잊지 못할 순간들\" 작별인사",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/GEZGGZJXMRSWCYLGMZSDANBYMY/"
     }
    ]
   },
@@ -1145,7 +1249,7 @@
     "동아일보",
     "조선일보"
    ],
-   "n": 9,
+   "n": 8,
    "headlines": [
     {
      "src": "동아일보",
@@ -1230,102 +1334,6 @@
      "src": "동아일보",
      "title": "엠비오, 오늘(17일) 겨울 시즌송 ‘Bitter Winter’ 발매",
      "link": "https://sports.donga.com/ent/article/all/20261217/135219072/1"
-    }
-   ]
-  },
-  {
-   "kw": "비주얼",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "비주얼·피지컬 합 미쳤다…엑소-카이세훈, 완성형 유닛의 정석 [신곡in가요]",
-     "link": "https://www.hankyung.com/article/202612012436H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'3년간 피부 시술 1억' 윤석민, 야구계 비주얼 4대 천왕",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912308"
-    },
-    {
-     "src": "조선일보",
-     "title": "[포토] 이세영, 여신 비주얼",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/17/MQZDCMTFGA4DQZLCHE4TQMRRGQ/"
-    },
-    {
-     "src": "조선일보",
-     "title": "[포토] 박성훈, 훈훈한 비주얼",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/17/GIZDMOBVHA2DSMLGMNSTKMTDGE/"
-    }
-   ]
-  },
-  {
-   "kw": "자태",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "클라라, 이혼 후 순백 드레스 자태…고혹미 폭발 [DA★]",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135218233/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'이혼' 클라라, 순백의 드레스 다시 입었다…매혹적인 자태",
-     "link": "https://www.newsis.com/view/NISX20261217_0003913274"
-    },
-    {
-     "src": "조선일보",
-     "title": "[포토] 수영, 우아한 자태",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/17/G4YGMMTGMQYWCYRWGIZWKOBSMI/"
-    },
-    {
-     "src": "조선일보",
-     "title": "[포토] 이다희, 여신 자태",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/17/MVRWGYJZGE4DEZDDMJSTENJQGE/"
-    }
-   ]
-  },
-  {
-   "kw": "만원",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "월급 4만원 제빵사, 연매출 300억 빵집 일궜다 (이웃집 백만장자)",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135217436/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"평생 바쳐야겠다 생각했는데\"…조혜련, 강호동 '1020만원 축의금' 반전 사연",
-     "link": "https://www.newsis.com/view/NISX20261217_0003913557"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'이병헌♥' 이민정, '18만원' 크리스마스 케이크 공개",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912718"
     }
    ]
   }

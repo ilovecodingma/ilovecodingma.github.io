@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-17 19:00",
+ "updated": "2026-12-17 20:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30876,6 +30876,71 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/inje-bingeo-festival-2027-schedule/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2027년 1월 1일부터 달라지는 것",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/what-changes-january-1-2027-checklist/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "연말연시 은행·증시 휴장 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/bank-hours-dec-31-jan-2-2027/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2027년 1분기 전기요금 연료비조정단가",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/electricity-rate-q1-2027-fuel-cost-adjustment/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2027년 1월 도시가스 요금",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/gas-rate-january-2027-city-gas/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2027년 1월 자동차세 연납",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/car-tax-annual-prepay-january-2027-discount/",
    "registered": "2026-12-17",
    "expires": ""
   },
