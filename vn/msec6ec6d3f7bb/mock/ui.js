@@ -407,7 +407,8 @@ function hub(){const u=jfind(jsel);if(!u){jsel=null;hfile=0;jstep='file'}
    {nm:'납품 주문',pp:'ord',img:NPCI('N04_broker'),st:(L=>`<b class="n">${L.filter(o=>o.done).length}</b> / ${L.length}`)(C.orderBoard(S).L)},
    {nm:'지상 습격',pp:'sor',img:BGI('BG36'),pos:'50% 25%',st:(S.sortieT||0)>now?'출격 중 '+C.left(S,S.sortieT):'출격 가능'}],
   b1:[{nm:'숙소',go:'dorm',ic:'bed',cls:'mine',st:faces(S.dorm,C.dormCap(S)),drop:x=>S.dorm.length>=C.dormCap(S)?{lock:'가득'}:{attr:'data-do="dorm"',val:S.dorm.length+' / '+C.dormCap(S)}},
-   {nm:'간수실',go:'room',ic:'fang',cls:'mine',st:`Lv <b class="n">${S.me.lv}</b>${(S.demons||[]).length?` · 마족 <b class="n">${S.demons.length}</b>`:''}`,tag:C.moonOn(S)?'보름밤':'',tc:'r'},
+   {nm:'간수실',go:'room',ic:'fang',cls:'mine',st:`Lv <b class="n">${S.me.lv}</b>${(S.demons||[]).length?` · 마족 <b class="n">${S.demons.length}</b>`:''}`,tag:S.me.lv>=5&&!C.moonOn(S)&&S.moonD<=3?'보름 D-'+S.moonD:'',tc:''},
+   ...(C.moonOn(S)?[{nm:'보름밤',pp:'moon::',img:mnHome(),pos:'50% 12%',cls:'mine moonT',st:(M=>`<b class="n ${M.got>=M.need?'k':'r'}">${N(M.got)}</b> / ${N(M.need)}`)(C.moonOf(S)),tag:(1-S.moonD)+' / 3',tc:'r'}]:[]),
    {nm:'병영',go:'army',img:BGI('BM_troop'),pos:'50% 30%',cls:'mine',st:`병력 <b class="n">${N(Object.values(S.troops).reduce((a,b)=>a+b,0))}</b>`,tag:hungry?'먹이 없음':spec?'특수 개체':'',tc:'r',drop:x=>({attr:'data-js="unit"',val:'먹이'})}],
   b2:[{nm:'주방',pp:'rm::11',img:NPCI(HEADIMG.cook),coop:C.coopOf(S,'cook'),st:faces(job('cook'),CFG.exits.cook.slots),drop:x=>full('cook')?{lock:'가득'}:{attr:'data-ex="cook"',val:G('cook')}},
    {nm:'도축장',pp:'rm::12',img:NPCI(HEADIMG.butcher),coop:C.coopOf(S,'butcher'),st:`시세 <b class="n ${S.market.meat<0?'r':'k'}">${sg(S.market.meat)}%</b>`,drop:x=>({attr:'data-js="meat"',val:G('meat')})},
@@ -427,7 +428,7 @@ function hub(){const u=jfind(jsel);if(!u){jsel=null;hfile=0;jstep='file'}
    <div class="sn"><i class="gr ${T(u).cl}"></i><b>${u.nm}</b><small>${T(u).nm}${u.ty?' · '+u.ty:''}</small></div>
    <div class="pth p4"><span>건강<b class="n">${Math.round(u.dur)}</b></span><span>정신<b class="n">${u.st.spi}</b></span><span>무게<b class="n">${C.weigh(u).kg}</b></span><span>체력<b class="n">${u.st.vit}</b></span></div>
    <div class="chips3">${C.traits(u).slice(0,u.insp?9:2).map(t=>`<span>${t}</span>`).join('')}</div>
-   <div class="sb"><button class="b3" data-hfile="1">${ic('file',17)}<span>기록</span></button><button class="b3" data-js="use">${ic('heart',17)}<span>범하기</span></button><button class="b3" data-jgift="1">${ic('gift',17)}<span>선물</span></button>${C.moonOn(S)?`<button class="b3" data-jmoon="1">${ic('crown',17)}<span>보름밤</span></button>`:''}<button class="b3 r" data-do="eat">${ic('fang',17)}<span>먹기</span></button></div></div>`
+   <div class="sb"><button class="b3" data-hfile="1">${ic('file',17)}<span>기록</span></button><button class="b3" data-js="use">${ic('heart',17)}<span>범하기</span></button><button class="b3" data-jgift="1">${ic('gift',17)}<span>선물</span></button>${C.moonOn(S)?`<button class="b3" data-mnopen="${u.u}">${ic('crown',17)}<span>보름밤</span></button>`:''}<button class="b3 r" data-do="eat">${ic('fang',17)}<span>먹기</span></button></div></div>`
   :`<div class="q3"><h3>의뢰 <span class="n">${Q.filter(x=>x.done).length} / ${Q.length}</span></h3>${Q.map(x=>`<button class="qr ${x.done?'done':''} ${x.main?'main':''}" data-pp="q::${x.id}"><small>${x.from}</small><b>${x.nm}</b><i class="qb"><i style="width:${x.have/x.need*100}%"></i></i><span class="n">${x.done?'완료':x.have+' / '+x.need}</span></button>`).join('')}</div>
    <div class="q3 news"><h3>소식</h3>${S.log.slice(0,5).map(l=>`<p class="${l.c||''}"><small class="n">${md(l.d)}</small>${l.t}</p>`).join('')}</div>`;
  return `<div class="home ${u?'picking':''}"><section class="dmap">
@@ -655,7 +656,7 @@ V3P.in=()=>{const L=(dp.L||[]).filter(x=>[...S.jail,...S.pen].some(y=>y.u===x.u)
 const BMBG={girl:'BM_girl',gear:'BM_gear',drug:'BM_drug',food:'BM_food',troop:'BM_troop',sell:'BM_market'};
 function bm3(){const B=C.bmOf(S,GD),cats={...C.BMCAT,sell:'판다'},L=B.L.filter(o=>o.c===bmc),J=[...S.jail,...S.pen].sort((a,b)=>C.value(b)-C.value(a));
  const gc=(img,cl,nm,val,attr,off)=>`<button class="mc bmc ${off?'off':''}" ${attr}><img src="${img}" alt="" loading="lazy"><i class="ct ${cl}"></i><span class="cn">${nm}</span><span class="cv n">${val}</span></button>`;
- return `<div class="bm3"><div class="bmh" style="background-image:url(${BGI(BMBG[bmc]||'BM_market')})"><div class="bmt"><h1>암시장</h1><span class="n">새 물건 D-${5-(S.day-1)%5}</span>${S.gateSold?`<span class="n r">다른 던전 +${Math.round((S.gateSold||0)/60*100)}%</span>`:''}</div>
+ return `<div class="bm3"><div class="bmh" style="background-image:url(${BGI(BMBG[bmc]||'BM_market')})"><div class="bmt"><h1>암시장</h1><span class="bmst" title="">${'◆'.repeat((B.st||0)+1)}${'◇'.repeat(4-(B.st||0))}</span><span class="n">새 물건 D-${5-(S.day-1)%5}</span>${S.gateSold?`<span class="n r">다른 던전 +${Math.round((S.gateSold||0)/60*100)}%</span>`:''}</div>
    <div class="bmtabs">${Object.entries(cats).map(([k,n])=>`<button class="${bmc===k?'on':''}" data-bmc="${k}">${n}<b class="n">${k==='sell'?J.length:B.L.filter(o=>o.c===k).length}</b></button>`).join('')}</div></div>
   <div class="bmb">${bmc==='sell'?`<div class="mcs">${J.map(u=>gc(jimg(u),T(u).cl,u.nm,N(C.bmSellQuote(S,u))+' G',`data-bmsell2="${u.u}"`)).join('')||'<i class="none3">—</i>'}</div>`
    :bmc==='girl'?`<div class="mcs big">${L.map(o=>{const c=gc(o.k==='pack'?mimg('bundle'):codeCG(o.id,['BM2_cageM'])||P(o.id),CFG.tier[o.t].cl,o.nm,N(o.g)+' G',`data-bmbuy="${o.i}"`,S.gold<o.g);return o.k==='pack'?c.replace(' alt=""',' alt=""'+mfb('bundle')):c}).join('')||'<i class="none3">—</i>'}</div>`
@@ -714,7 +715,7 @@ V3P.bulk=()=>{const B=C.bulkOf(S),W=C.bulkWants(S),Q=C.preqOf(S);let t=btier;if(
  const rk=t==='o'?'banq':'slave',q=Q[rk],rh=C.preqHave(S,rk),rimg=NPCI(t==='o'?'N02_assoc_chairman':'N04_broker'),rnm=C.PREQ[rk].nm;
  const req=rk==='banq'&&!S.pact?tl('disabled',rimg,rnm,[ln(`${ic('lock',12)} 밀약`)],'off'):!q?tl('disabled',rimg,rnm,[ln('요청 없음')],'off')
   :tl(rh>=q.n?`data-bpreq="${rk}"`:'disabled',rimg,rnm,[ln(`${H[q.lv].nm} ${N(rh)} / ${q.n}`),ybar(rh,q.n),ln(`${rk==='banq'?'+'+N(q.n*q.pay)+' G':'마리당 '+N(C.slavePay(S,t,q.lv))+' G'} · D-${Math.max(0,q.due-S.day)}`)],rh>=q.n?'ok':'off',q.n+'마리');
- const qn=C.quotaNeed(S),qd=S.quota.done,hT=Math.min(C.bulkHeads(S,t,'trib'),have),trib=t==='o'?'':tl(hT?'data-bdel="trib"':'disabled',NPCI('N01a_demon_lord'),'마왕성',[ln(`상납 ${N(qd)} / ${N(qn)}`),ybar(qd,qn),ln(`공격성 +${CFG.tier[t].trib} / 마리`)],hT?'':'off',hT?N(hT)+'마리':'');
+ const qn=C.quotaNeed(S),qd=S.quota.done,hT=Math.min(C.bulkHeads(S,t,'trib'),have),trib=t==='o'?'':tl(hT?'data-bdel="trib"':'disabled',(mscene('trib',t)||[])[0]||NPCI('N01a_demon_lord'),'마왕성',[ln(`상납 ${N(qd)} / ${N(qn)}`),ybar(qd,qn),ln(`공격성 +${CFG.tier[t].trib} / 마리`)],hT?'':'off',hT?N(hT)+'마리':'');
  const n1=Math.min(bqty,B[t]),n2=Math.min(bqty,Tm[1]),timg=t==='o'?BGI('MASS_pen'):(POOL3[t]&&POOL3[t][0]?jimg({id:POOL3[t][0].id}):BGI('MASS_pen'));
  const herd=tl(n1?'data-bherd="1"':'disabled',timg,H[1].nm,[ln(`익힌 ×${N(Tm[1])}`)],(n1?'':'off')+(t==='o'?'':' gz'),n1?N(n1)+'마리':'')+tl(n2?'data-bherd="2"':'disabled',timg,H[2].nm,[ln(`익힌 ×${N(Tm[2])}`)],(n2?'':'off')+(t==='o'?' p2':' gz'),n2?N(n2)+'마리':'');
  const grind=t!=='o'?'':tl(n?'data-bmass="grind"':'disabled',mimg('grind'),'분쇄기',[ln(`고블린 +${N(n*3)}`)],(n?'':'off')+' x',n?N(n)+'마리':'');
@@ -760,6 +761,9 @@ function rpane(u,g){const D=dests(u),all=[...D.dg,...D.as],R=ROUTES.routes.filte
 /* 囲いの絵。まだ届いていない絵は fb に落ちる */
 const MS={};ROUTES.mass.forEach(m=>MS[m.id]=m);
 const mimg=id=>{const m=MS[id];return m.npc?NPCI(m.npc):BGI(m.img)},mfb=id=>{const f=MS[id].fb;return f?` onerror="this.onerror=null;this.src='${f.startsWith('ev:')?EVI(f.slice(3)):BGI(f)}'"`:''};
+/* 囲いからまとめて出す時の場面：台帳の codes があれば、囲いにいる種類の中から その絵を全部持つ子を選ぶ（多い順・日で回す）。無ければ null＝今までの絵 */
+const mscene=(id,t)=>{const m=MS[id];if(!m||!m.codes)return null;const MX=C.penMix(S,GD,t),ids=Object.keys(MX).filter(k=>MX[k]>0).sort((a,b)=>MX[b]-MX[a]),o=ids.length?S.day%ids.length:0;
+ for(const h of [...ids.slice(o),...ids.slice(0,o)]){const L=m.codes.map(c=>codeCG(h,[c])).filter(Boolean);if(L.length===m.codes.length)return L}return null};
 const pwline=u=>{const s=u.st,sum=s.str+s.vit+s.mag+s.agi+s.spi,g=C.gearOf(u);return `<div class="pth p3"><span>능력 합<b class="n">${sum}</b></span><span>장비<b class="n">+${g}</b></span><span>전투력<b class="n k">${C.power(u)}</b></span></div>`};
 const xv3=L=>`<div class="xv3">${L.map(([n,v,c])=>`<span>${n}<b class="n ${c||''}">${v}</b></span>`).join('')}</div>`,R0=v=>Math.round(v||0);
 const jvals=u=>{const w=C.weigh(u);return `<div class="pth"><span>몸무게<b class="n">${w.kg} kg</b></span><span>살<b class="n k">${w.flesh} kg</b></span><span>지육<b class="n">${w.carcass} kg</b></span><span>정육<b class="n">${w.lean} kg</b></span></div>
@@ -787,15 +791,56 @@ function dfile3(u){const now=C.now(S),k=C.sellOrKeep(S,u),m=C.mateOf(S,u),g=C.go
   ${pwline(u)}<div class="f3g"><div>${gauge('근력',u.st.str,120,'')}${gauge('체력',u.st.vit,120,'')}${gauge('마력',u.st.mag,120,'')}</div><div>${gauge('민첩',u.st.agi,120,'')}${gauge('정신',u.st.spi,120,'')}${gauge('건강',u.dur,u.durMax,'k')}</div></div>
   <div class="tabs3 t3b">${[['grow','육성'],['use','이용'],['out','출하 · 처분']].map(([x,n])=>`<button class="${dtab===x?'on':''}" data-dtab="${x}">${n}</button>`).join('')}</div>
   ${extra}<div class="f3p"><div class="dgrid">${pane}</div></div>`}
+/* ── 満月（主人公の発情期）──
+   確 L903・設定§7-2：看守長Lv5から・30日に1回・満月の3夜・毎晩の必要量は月の強さで変わる・牢／囲い／宿舎の子か女魔族をあてがう・
+   受けられる量＝耐久×(1＋開発/400)・牢の子は量を超えると潰れる・宿舎の子は生き残れば好感＋15／服従＋10・女魔族は死なず忠誠＋12・足りないと暴走して在庫が死ぬ。
+   画面（案）：左＝選んだ子の「満月の窓の下」の絵・月の名前・何夜目・必要量。右＝選んだ順の列／場所ごとの候補。何匹でも選んでから まとめて あてがう */
+let mnsel=[],mntab='jail';
+const MNT=[['jail','감옥'],['pen','우리'],['dorm','숙소'],['demon','마족']],mnKey=p=>p.k==='p'?'p'+p.t+p.id:p.k+(p.u||p.id),
+ mnImg=id=>codeCG(id,['WM0_setup'])||jimg({id}),mnHome=()=>{const u=[...S.jail,...S.dorm].find(x=>codeCG(x.id,['WM0_setup']));return u?codeCG(u.id,['WM0_setup']):BGI('PL_jail')};
+function mnOpen(uid){mnsel=uid!=null&&[...S.jail,...S.pen,...S.dorm].some(x=>x.u===uid)?[{k:'u',u:uid}]:[];mntab=uid!=null&&S.dorm.some(x=>x.u===uid)?'dorm':'jail';carry=null;dp={t:'moon',s:'',a:''}}
+V3P.moon=()=>{if(!C.moonOn(S)){const d=S.moonD;return box3(`<div class="r3L"><img src="${mnHome()}" alt="" class="mnoff"></div><div class="r3R">${xbtn('data-pp=""')}<div class="mnh"><h1>보름밤</h1><span class="n">${S.me.lv<5?ic('lock',13)+' Lv 5':'D-'+d}</span></div></div>`,'room3 moon3')}
+ const M=C.moonOf(S),night=1-S.moonD,U=u=>[...S.jail,...S.pen,...S.dorm].find(x=>x.u===u),D=id=>(S.demons||[]).find(x=>x.id===id),B=C.bulkOf(S);
+ mnsel=mnsel.filter(p=>p.k==='u'?U(p.u):p.k==='d'?D(p.id)&&!M.who.includes(D(p.id).nm):B[p.t]>0);mnsel.forEach(p=>{if(p.k==='p')p.n=Math.min(p.n,B[p.t])});
+ const PL=C.moonPlan(S,mnsel),has=k=>mnsel.some(p=>mnKey(p)===k),last=mnsel[mnsel.length-1],lid=last?(last.k==='u'?U(last.u).id:last.k==='p'?last.id:null):null,
+  done=M.got>=M.need,full=PL.got>=M.need,pc=v=>Math.max(0,Math.min(100,v/M.need*100)),hn=id=>(GD.heroines.find(h=>h.id===id)||{}).name||id;
+ const card=(k,img,cl,nm,val,attr,die,cnt)=>`<button class="mc mnc ${has(k)?'sel':''} ${die?'die':''}" ${attr}><img src="${img}" alt="" loading="lazy"><i class="ct ${cl}"></i>${cnt?`<em class="eq n">${cnt}</em>`:''}<span class="cn">${nm}</span><span class="cv n">${val}</span></button>`;
+ const lack0=Math.max(0,M.need-PL.got),ucard=u=>{const cap=C.moonCap(u);return card('u'+u.u,mnImg(u.id),T(u).cl,u.nm,N(cap),`data-mnu="${u.u}"`,cap<=lack0&&!has('u'+u.u))};
+ const pens=C.BULKT.filter(t=>B[t]>0).flatMap(t=>{const MX=C.penMix(S,GD,t),cap=C.moonPenCap(S,t);return Object.keys(MX).sort((a,b)=>MX[b]-MX[a]).slice(0,8).map(id=>{const p=mnsel.find(x=>mnKey(x)==='p'+t+id);return card('p'+t+id,mnImg(id),CFG.tier[t].cl,hn(id),N(cap),`data-mnp="${t}:${id}"`,1,p?'×'+p.n:'')})}),
+  L={jail:S.jail.slice().sort((a,b)=>C.moonCap(b)-C.moonCap(a)).map(ucard),pen:[...S.pen.map(ucard),...pens],dorm:S.dorm.slice().sort((a,b)=>C.moonCap(b)-C.moonCap(a)).map(ucard),
+   demon:(S.demons||[]).filter(d=>!M.who.includes(d.nm)).map(d=>card('d'+d.id,BGI('BG42'),'Lg',d.nm,'충성 '+Math.round(d.loy),`data-mnd="${d.id}"`,0))},
+  cnt={jail:S.jail.length,pen:S.pen.length+C.BULKT.reduce((a,t)=>a+B[t],0),dorm:S.dorm.length,demon:(S.demons||[]).length};
+ const picks=mnsel.map((p,i)=>{const e=PL.L[i],id=p.k==='u'?U(p.u).id:p.k==='p'?p.id:null,nm=p.k==='u'?U(p.u).nm:p.k==='p'?hn(p.id)+' ×'+p.n:D(p.id).nm;
+  return `<button class="mnp ${e.dead?'die':e.use?'ok':'idle'}" data-mnx="${i}"><img src="${id?P(id):BGI('BG42')}" alt=""><em class="n">${i+1}</em><b>${nm}</b><span class="n">${e.use?'+'+N(e.use):'—'}</span>${e.dead?`<i class="r">${ic('fang',12)}${e.dead>1?' '+e.dead:''}</i>`:e.left!=null&&e.use?`<i class="k n">건강 ${e.left}</i>`:''}</button>`}).join('');
+ return box3(`<div class="r3L mnL"><img src="${lid&&codeCG(lid,['WM0_setup'])||mnHome()}" alt="" class="${lid&&codeCG(lid,['WM0_setup'])?'':'mnoff'}"><div class="r3n"><small>${C.moonNm(M.k)}</small><b>보름밤</b><div class="mnn">${[1,2,3].map(i=>`<i class="${i<night?'past':i===night?'now':''}"></i>`).join('')}<span class="n">${night} / 3</span></div></div></div>
+  <div class="r3R">${xbtn('data-pp=""')}
+   <div class="mnh"><h1>오늘 밤</h1><span class="n ${full?'k':'r'}">${N(PL.got)} / ${N(M.need)}</span>${!full&&mnsel.length?`<span class="n r">−${N(M.need-PL.got)}</span>`:''}</div>
+   <div class="mnb"><i class="g" style="width:${pc(M.got)}%"></i><i class="p" style="width:${pc(PL.got-M.got)}%"></i></div>
+   <div class="mnps">${picks||'<i class="none3">—</i>'}</div>
+   <div class="tabs3 t3b">${MNT.map(([k,n])=>`<button class="${mntab===k?'on':''}" data-mntab="${k}">${n}<b class="n">${N(cnt[k])}</b></button>`).join('')}</div>
+   <div class="mcs mnl">${done?'':L[mntab].join('')||'<i class="none3">—</i>'}</div>
+   <div class="row3 mng"><button class="btn m" data-mngo="1" ${mnsel.length&&!done?'':'disabled'}>${ic('crown',15)} ${done?'채웠다':'보낸다'}${mnsel.length&&!done?` <b class="n">${mnsel.reduce((a,p)=>a+(p.n||1),0)}</b>`:''}</button></div></div>`,'room3 moon3')};
 function bind3g(on,res){
- const done=(img,lb,t,chips)=>{cut={img,lb,t,l:[],res:chips};save();draw()};
+ on('[data-mnopen]',b=>{mnOpen(+b.dataset.mnopen);jsel=null;jstep='file';draw()});on('[data-mntab]',b=>{mntab=b.dataset.mntab;draw()});
+ const mtog=p=>{const k=mnKey(p),i=mnsel.findIndex(x=>mnKey(x)===k);if(i>=0)mnsel.splice(i,1);else mnsel.push(p);draw()};
+ on('[data-mnu]',b=>mtog({k:'u',u:+b.dataset.mnu}));on('[data-mnd]',b=>mtog({k:'d',id:b.dataset.mnd}));
+ on('[data-mnp]',b=>{const[t,id]=b.dataset.mnp.split(':'),p=mnsel.find(x=>mnKey(x)==='p'+t+id),mx=Math.min(C.bulkOf(S)[t],(C.penMix(S,GD,t)[id]||0));if(p){if(p.n<mx)p.n++;else mnsel.splice(mnsel.indexOf(p),1)}else if(mx>0)mnsel.push({k:'p',t,id,n:1});draw()});
+ on('[data-mnx]',b=>{mnsel.splice(+b.dataset.mnx,1);draw()});
+ on('[data-mngo]',()=>{const M0=C.moonOf(S),night=1-S.moonD,nm=C.moonNm(M0.k),seq=[];let dead=0,alive=0,aff=0,loy=0,n=0;
+  mnsel.forEach(p=>{const inD=p.k==='u'&&S.dorm.some(x=>x.u===p.u),r=p.k==='p'?C.moonBulk(S,GD,p.t,p.id,p.n):C.moonGive(S,p.k==='d'?p.id:p.u);if(!r.ok)return;n+=r.n||1;
+   if(r.demon){loy++;seq.push(BGI('BG42'));return}const d=p.k==='p'?r.dead:r.dead?1:0,a=(r.n||1)-d;dead+=d;alive+=a;if(inD&&!r.dead)aff++;
+   if(r.id){const s0=codeCG(r.id,['WM0_setup']),s1=d?codeCG(r.id,['WM7b']):codeCG(r.id,['WM8']);if(s0)seq.push(s0);if(s1)seq.push(s1);if(!s0&&!s1)seq.push(jimg({id:r.id}))}});
+  if(!n){draw();return}const M=C.moonOf(S);mnsel=[];dp=null;
+  cut={img:seq[0]||mnHome(),...(seq.length>1?{seq}:{}),lb:'보름밤',t:`${nm} · ${night} / 3`,l:[],res:[['오늘 밤',`${N(M.got)} / ${N(M.need)}`,M.got>=M.need?'k':'r'],...(alive?[['받아냄',N(alive),'k']]:[]),...(dead?[['버티지 못함',N(dead),'r']]:[]),...(aff?[['호감','+15','k'],['복종','+10','k']]:[]),...(loy?[['충성','+12','k']]:[])]};save();draw()});
+
+ const done=(img,lb,t,chips,seq)=>{cut={img,lb,t,l:[],res:chips,...(seq&&seq.length>1?{seq}:{})};save();draw()};
  on('[data-bqty]',b=>{bqty=b.dataset.bqty==='all'?1e9:+b.dataset.bqty;draw()});on('[data-btier]',b=>{btier=b.dataset.btier;draw()});
- on('[data-bmass]',b=>{const k=b.dataset.bmass,r=C.bulkMass(S,btier,k,bqty);if(!r.ok){res(r);return}
-  k==='grind'?done(EVI('t6grind_1_calf'),'분쇄기',`${YN[btier]} ${N(r.n)}마리`,[['고블린','+'+N(r.gob),'k']]):done(BGI('MASS_gas'),'집단 도축',`${YN[btier]} ${N(r.n)}마리`,[['자금','+'+N(r.g)+' G','k'],...(r.gob?[['고블린','+'+N(r.gob),'k']]:[])])});
- on('[data-bdel]',b=>{const k=b.dataset.bdel,r=C.bulkMass(S,btier,k);if(!r.ok){res(r);return}
-  k==='trib'?done(NPCI('N01a_demon_lord'),'상납 — 마왕성',`${YN[btier]} ${N(r.n)}마리`,[['상납','+'+N(r.n),'k'],['공격성','+'+N(r.a),'r'],['남은 마나','+'+N(r.mx),'k']]):k==='army'?done(BGI('GBR_mass'),'납품 — 병영',`${YN[btier]} ${N(r.n)}마리`,[['병영 고기','+'+N(r.kg)+' kg','k']]):done(BGI('MASS_bury'),'납품 — 비료밭',`${YN[btier]} ${N(r.n)}마리`,[['마력','+'+N(r.mana),'k'],...(r.crop?[['수확','+'+N(r.crop)+' G','k']]:[])])});
+ on('[data-bmass]',b=>{const k=b.dataset.bmass,sc=mscene(k,btier),r=C.bulkMass(S,btier,k,bqty);if(!r.ok){res(r);return}
+  k==='grind'?done(sc?sc[0]:mimg('grind'),'분쇄기',`${YN[btier]} ${N(r.n)}마리`,[['고블린','+'+N(r.gob),'k']],sc):done(BGI('MASS_gas'),'집단 도축',`${YN[btier]} ${N(r.n)}마리`,[['자금','+'+N(r.g)+' G','k'],...(r.gob?[['고블린','+'+N(r.gob),'k']]:[])])});
+ on('[data-bdel]',b=>{const k=b.dataset.bdel,sc=mscene(k,btier),r=C.bulkMass(S,btier,k);if(!r.ok){res(r);return}
+  k==='trib'?done(sc?sc[0]:NPCI('N01a_demon_lord'),'상납 — 마왕성',`${YN[btier]} ${N(r.n)}마리`,[['상납','+'+N(r.n),'k'],['공격성','+'+N(r.a),'r'],['남은 마나','+'+N(r.mx),'k']]):k==='army'?done(BGI('GBR_mass'),'납품 — 병영',`${YN[btier]} ${N(r.n)}마리`,[['병영 고기','+'+N(r.kg)+' kg','k']]):done(BGI('MASS_bury'),'납품 — 비료밭',`${YN[btier]} ${N(r.n)}마리`,[['마력','+'+N(r.mana),'k'],...(r.crop?[['수확','+'+N(r.crop)+' G','k']]:[])])});
  on('[data-bherd]',b=>{const r=C.herdTrain(S,btier,+b.dataset.bherd,bqty);if(!r.ok){res(r);return}done(BGI('MASS_pen'),'조교 — 가축 우리',`${r.nm} · ${YN[btier]} ${N(r.n)}마리`,[['익힌','+'+N(r.n-r.lost),'k'],...(r.lost?[['못 쓰게 됨','−'+r.lost,'r']]:[])])});
- on('[data-bpreq]',b=>{const k=b.dataset.bpreq,r=C.preqFill(S,k);if(!r.ok){res(r);return}done(k==='banq'?BGI('MASS_pen'):BGI('BM_girl'),'납품 — '+C.PREQ[k].nm,`${k==='banq'?'소모품':'범용'} ${r.n}마리`,[['자금','+'+N(r.g)+' G','k'],...(r.rel?[['관계','+'+r.rel,'k']]:[])])});
+ on('[data-bpreq]',b=>{const k=b.dataset.bpreq,sc=mscene(k,'o'),r=C.preqFill(S,k);if(!r.ok){res(r);return}done(k==='banq'?(sc?sc[0]:BGI('MASS_pen')):BGI('BM_girl'),'납품 — '+C.PREQ[k].nm,`${k==='banq'?'소모품':'범용'} ${r.n}마리`,[['자금','+'+N(r.g)+' G','k'],...(r.rel?[['관계','+'+r.rel,'k']]:[])])});
  on('[data-bpull]',b=>{const r=C.bulkPull(S,GD,b.dataset.bpull,b.dataset.id||undefined);if(r.ok)toast=r.u.nm+' → 감옥';res(r)});
  on('[data-bpeek]',()=>{bpeek=bpeek?0:1;draw()});on('[data-bsel]',b=>{pksel=b.dataset.bsel;draw()});
  on('[data-rt]',b=>{const r=RT[b.dataset.rt];res(sendEx3(r.ex,r))});
@@ -815,7 +860,7 @@ if(q.get('w')){S.gold=50000;[...S.jail].forEach(u=>{if(S.dorm.length<8)C.toDorm(
 if(modal==='settle'&&!S.last){C.send(S,S.jail[0].u,'rent');C.endDay(S,GD)}
 if(q.get('c')){const k='orc',L=S.stock[k];L.length=0;const hh=GD.heroines.find(x=>x.name&&x.cg&&x.cg.butcher&&x.cg.butcher.length);L.push({...JSON.parse(JSON.stringify(S.dorm[0])),u:9999,id:hh.id,nm:hh.name,t:'r1'});const r=C.eatNow(S,k,0,'cut');cut={img:cutCG(r.id,r.m),lb:C.KILL[r.m].nm,t:`${r.nm} → ${C.TROOP[k].nm}`,l:[`개목줄에 끌려 나온 ${r.nm} — ${C.KILL[r.m].note}.`,`고기 ${r.kg}kg · 단련 +${r.g}%`,...(r.give.length?['남은 부위: '+r.give.join(' · ')]:[])]}}
 if(q.get('j')){jsel=[...S.jail,...S.pen][0].u;jstep=q.get('j')==='1'?'file':q.get('j')}
-if(q.get('mo')){S.me.lv=+q.get('mo');S.moonD=0}if(q.get('ti')){S.title=+q.get('ti');S.troops.dog=9000;S.me.lv=6}if(q.get('evn')==='m')S.event={t:'month',i:0};else if(q.get('evn')){S.event=q.get('evn')==='f'?{t:'fdef',hk:'cook',pw:150}:{t:'envoy',i:+q.get('evn')}}if(q.get('yan')){while(S.dorm.length<2&&S.jail.length)C.toDorm(S,S.jail[0].u);if(S.dorm[1]){S.dorm[1].truth=3;S.dorm[1].aff=80}}if(q.get('ge')){const a=[...S.jail,...S.pen];C.smelt(S,a[0].u);C.smelt(S,a[1].u);if(S.jail[0])C.toDorm(S,S.jail[0].u)}
+if(q.get('mo')){S.me.lv=+q.get('mo');S.moonD=0}if(q.get('bms'))S.bmFix=+q.get('bms');if(q.get('ti')){S.title=+q.get('ti');S.troops.dog=9000;S.me.lv=6}if(q.get('evn')==='m')S.event={t:'month',i:0};else if(q.get('evn')){S.event=q.get('evn')==='f'?{t:'fdef',hk:'cook',pw:150}:{t:'envoy',i:+q.get('evn')}}if(q.get('yan')){while(S.dorm.length<2&&S.jail.length)C.toDorm(S,S.jail[0].u);if(S.dorm[1]){S.dorm[1].truth=3;S.dorm[1].aff=80}}if(q.get('ge')){const a=[...S.jail,...S.pen];C.smelt(S,a[0].u);C.smelt(S,a[1].u);if(S.jail[0])C.toDorm(S,S.jail[0].u)}
 if(q.get('bc'))bmc=q.get('bc');
 if(q.get('w')){C.bulkStart(S);C.penAdd(S,'o',120);C.penAdd(S,'r1',14);S.pcond.o=58;C.tameOf(S,'o')[1]=8;C.tameOf(S,'o')[2]=2;C.tameOf(S,'r1')[1]=5;C.preqOf(S).banq={n:6,lv:1,pay:60,due:S.day+5};S.preq.slave={n:5,lv:1,due:S.day+7}}if(q.get('rel')){S.pact=1;S.rel=+q.get('rel');S.relSeen=S.rel}if(q.get('np')){S.pact=0;S.rel=0}
 if(q.get('ov')){S.over=q.get('ov')==='2'?'작위전에서 간수장이 쓰러졌다.':'카르마가 가득 찼다 — 협회의 총공격. 마왕이 직접 나서 전부 죽이고 지상을 지배한다.'}

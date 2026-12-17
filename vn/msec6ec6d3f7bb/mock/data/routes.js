@@ -1,5 +1,6 @@
 /* 行き先の台帳（12/17）。
    ジャンルが増えたら routes か uses に1行足すだけで、牢の個人記録の札・部屋・送った時の場面に出る。
+   codes＝場面コード。genres.json にまだ無いコードも、ここに書けば tools/build_assets.py が拾ってくる（データ上は 'x' という入れ物に入る）。
    数（値段・日数・耐久）は core.js の CFG.exits[ex] にあり、ここは「どこへ・何という方式で・どの絵で」だけを持つ。
    src＝根拠（README の行／日付）。確＝ユーザー確定、案＝作家の割り振り（未確認）。
    tools/check_routes.js が「どこにも登録されていないジャンル」を出す。 */
@@ -48,7 +49,7 @@ const ROUTES={
  /* 行き先ではない使い道（場面を出す場所）。点検のために全部ここに書く */
  uses:[
   {id:'in',nm:'입고 · 신체검사',genres:['intake','capture'],codes:['KD']},
-  {id:'jail',nm:'감옥에 있는 모습 (밥 먹이기)',genres:['feeding'],codes:['ML1','ML2','ML3'],src:'確 12/17'},
+  {id:'jail',nm:'감옥에 있는 모습 (밥 먹이기)',genres:['feeding'],codes:['ML1','ML1_face','ML2','ML3'],src:'確 12/17'},
   {id:'body',nm:'물 · 관장',genres:['water_feed','enema']},
   {id:'moon',nm:'보름밤',genres:['fullmoon']},
   {id:'gift',nm:'선물',genres:['gift']},
@@ -61,11 +62,11 @@ const ROUTES={
  mass:[
   {id:'army',sec:'out',nm:'병영',img:'GBR_mass',src:'確 L632'},
   {id:'fert',sec:'out',nm:'비료밭',img:'MASS_bury',src:'確 12/17'},
-  {id:'banq',sec:'out',nm:'협회 연회',npc:'N02_assoc_chairman',src:'確 12/17・L935'},
+  {id:'banq',sec:'out',nm:'협회 연회',npc:'N02_assoc_chairman',codes:['ED_banquet'],src:'確 12/17・L935'},
   {id:'slave',sec:'out',nm:'노예 묶음',npc:'N04_broker',src:'確 L453'},
-  {id:'trib',sec:'out',nm:'마왕성',npc:'N01a_demon_lord',no:['o'],src:'確 12/17'},
+  {id:'trib',sec:'out',nm:'마왕성',npc:'N01a_demon_lord',no:['o'],codes:['TR_cage'],src:'確 12/17'},
   {id:'herd',sec:'do',nm:'조교',img:'MASS_pen',src:'確 12/17'},
-  {id:'grind',sec:'do',nm:'분쇄기',img:'MASS_grind',fb:'ev:t6grind_1_calf',only:['o'],src:'確 12/17・L433'},
+  {id:'grind',sec:'do',nm:'분쇄기',img:'MASS_grind',fb:'ev:t6grind_1_calf',only:['o'],codes:['GR_1_calf','GR_2_faint','GR_3_dead'],src:'確 12/17・L433'},
   {id:'kill',sec:'do',nm:'집단 도축',img:'MASS_gas',src:'確 L632'},
   {id:'pen',sec:'view',nm:'가축 우리',img:'MASS_pen',src:'確 12/17'},
   {id:'bundle',sec:'view',nm:'소모품 묶음 (암시장)',img:'MASS_bundle',fb:'MASS_pen',src:'確 12/17'}]
