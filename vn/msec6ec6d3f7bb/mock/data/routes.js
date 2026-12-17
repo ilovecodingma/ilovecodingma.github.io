@@ -1,0 +1,74 @@
+/* 行き先の台帳（12/17）。
+   ジャンルが増えたら routes か uses に1行足すだけで、牢の個人記録の札・部屋・送った時の場面に出る。
+   数（値段・日数・耐久）は core.js の CFG.exits[ex] にあり、ここは「どこへ・何という方式で・どの絵で」だけを持つ。
+   src＝根拠（README の行／日付）。確＝ユーザー確定、案＝作家の割り振り（未確認）。
+   tools/check_routes.js が「どこにも登録されていないジャンル」を出す。 */
+(function(root){
+const ROUTES={
+ /* 牢の個人記録のタブ */
+ groups:[{k:'meat',nm:'고기 · 가공'},{k:'lend',nm:'대여 · 노동'},{k:'sell',nm:'팔기 · 상납'},{k:'raise',nm:'키우기'}],
+ /* 場所。hk＝施設長（core HEADS の鍵）。札の絵が無い時はその顔を出す */
+ places:{
+  butcher:{nm:'도축장',hk:'butcher'},cook:{nm:'주방',hk:'cook'},lich:{nm:'정제소',hk:'lich'},smith:{nm:'제철소',hk:'smith'},army:{nm:'병영'},
+  farm:{nm:'농장',who:'벌레 여왕',hk:'queen'},lake:{nm:'지하 호수',who:'트롤 대장',hk:'troll'},work:{nm:'일터'},
+  assoc:{nm:'협회'},bm:{nm:'암시장'},castle:{nm:'마왕성'},dorm:{nm:'숙소'}},
+ /* 1匹ずつ送る行き先。ex＝core の出口（同じ ex の行は同じ決まりで動き、方式＝場所と場面だけが違う）。
+    codes＝場面コードの頭（先に探す）、genres＝ジャンル。no＝送れない等級 */
+ routes:[
+  {id:'meat',grp:'meat',place:'butcher',nm:'도축장',ex:'meat',genres:['butcher','prep','slaughter'],src:'確 L584⑦'},
+  {id:'cook',grp:'meat',place:'cook',nm:'주방',ex:'cook',genres:['goblin_cook','cook_misc','roast','skewer','spit_series'],src:'確 L584②'},
+  {id:'ext',grp:'meat',place:'lich',nm:'정제소',ex:'ext',genres:['liquor','juice'],src:'確 L584⑤・絵は仮（エキスの場面は未企画）'},
+  {id:'smelt',grp:'meat',place:'smith',nm:'제철소',ex:'smelt',codes:['FX2_in','FX2_before'],genres:['smelting'],src:'確 L584④'},
+  {id:'unit',grp:'meat',place:'army',nm:'병영',ex:'unit',genres:['monster_feed'],src:'確 L584③ 魔物の餌'},
+
+  /* 貸し出し：確 L584⑥「苗床・農場（虫・産卵・害虫・肥料・水槽・便所＝貸し出し）＝蟲の女王」、確 L629「数日出て戻る・戻る時に代金・耐久−25」。
+     方式ごとの差（日数・戻らない方式・産出）は未確定＝いまは全部同じ決まり */
+  {id:'bug',grp:'lend',place:'farm',nm:'벌레 · 산란',ex:'rent',m:1,genres:['bug_service','bugs'],src:'確 L584⑥'},
+  {id:'egg',grp:'lend',place:'farm',nm:'달걀',ex:'rent',m:1,genres:['egg'],src:'確 L584⑥'},
+  {id:'pest',grp:'lend',place:'farm',nm:'농장 해충 처리',ex:'rent',m:1,genres:['farm_pest'],src:'確 L584⑥'},
+  {id:'fert',grp:'lend',place:'farm',nm:'생체비료',ex:'rent',m:1,genres:['fertilizer'],src:'確 L584⑥'},
+  {id:'tank',grp:'lend',place:'farm',nm:'물통',ex:'rent',m:1,genres:['water_tank'],src:'確 L584⑥'},
+  {id:'latr',grp:'lend',place:'farm',nm:'변소',ex:'rent',m:1,genres:['latrine'],src:'確 L584⑥'},
+  {id:'plant',grp:'lend',place:'farm',nm:'식물 대여',ex:'rent',m:1,genres:['plant_rent'],need:1,src:'案・絵がまだ無い'},
+  {id:'fish',grp:'lend',place:'lake',nm:'낚시',ex:'rent',m:1,genres:['fishing'],src:'案（L584③ 魔物の巣・地底湖。貸し出しかどうか未確認）'},
+  {id:'teach',grp:'lend',place:'assoc',nm:'교재 대여',ex:'teach',genres:['textbook','assoc_toilet'],src:'確 L974 関係0'},
+  {id:'disp',grp:'lend',place:'work',nm:'노동',ex:'disp',genres:[],src:'案 企画_労働'},
+
+  {id:'bm',grp:'sell',place:'bm',nm:'암시장',ex:'bm',codes:['SK_trunk2_zip','SK_trunk1_stuff','SL2_market'],genres:['trunk_sale'],src:'確 12/10'},
+  {id:'auction',grp:'sell',place:'assoc',nm:'경매',ex:'auction',genres:['auction','trunk_sale','onahole','strangle'],src:'確 L974 関係30'},
+  {id:'organ',grp:'sell',place:'assoc',nm:'장기',ex:'organ',genres:['organ'],src:'確 L974 関係20'},
+  {id:'verdict',grp:'sell',place:'assoc',nm:'판결 전시회',ex:'verdict',codes:['SL2_dispMast','SL2_market'],genres:[],src:'確 L974 関係70'},
+  /* 上納：確 12/17 廃棄ではない・生きたまま・きれいに飾った檻・汎用一般以上（消耗品は不可） */
+  {id:'trib',grp:'sell',place:'castle',nm:'마왕성',ex:'trib',no:['o'],codes:['TR_cage'],genres:['gift'],src:'確 12/17'},
+  /* 研究所：確 L793「自分の兵＝研究所で生産した兵」、L216 種付け交換（回収不可・魔物馬とヘルハウンド）、L974 関係40 */
+  {id:'lab',grp:'sell',place:'assoc',nm:'연구소',ex:'lab',genres:['breeding'],src:'確 L793・L216'},
+
+  {id:'dorm',grp:'raise',place:'dorm',nm:'숙소',ex:'dorm',genres:[],src:'確'}],
+
+ /* 行き先ではない使い道（場面を出す場所）。点検のために全部ここに書く */
+ uses:[
+  {id:'in',nm:'입고 · 신체검사',genres:['intake','capture'],codes:['KD']},
+  {id:'jail',nm:'감옥에 있는 모습 (밥 먹이기)',genres:['feeding'],codes:['ML1','ML2','ML3'],src:'確 12/17'},
+  {id:'body',nm:'물 · 관장',genres:['water_feed','enema']},
+  {id:'moon',nm:'보름밤',genres:['fullmoon']},
+  {id:'gift',nm:'선물',genres:['gift']},
+  {id:'train',nm:'조교',genres:['torture','gk','pet','pet_after','tx','bug_service','bugs','egg','breeding']},
+  {id:'dorm',nm:'숙소',genres:['romance','profile']},
+  {id:'end',nm:'폐기 · 처형',genres:['disposal','execution','misc']},
+  {id:'bmlist',nm:'암시장 매물 (두건 · 우리 바닥 · 가격표)',genres:[],codes:['BM2_cageM'],src:'確 12/17 開発経由'}],
+
+ /* 囲いからまとめて出す行き先（数で動く）。img＝_bg の絵、fb＝その絵がまだ無い時の代わり。決まりは core.bulkMass／herdTrain／preqFill */
+ mass:[
+  {id:'army',sec:'out',nm:'병영',img:'GBR_mass',src:'確 L632'},
+  {id:'fert',sec:'out',nm:'비료밭',img:'MASS_bury',src:'確 12/17'},
+  {id:'banq',sec:'out',nm:'협회 연회',npc:'N02_assoc_chairman',src:'確 12/17・L935'},
+  {id:'slave',sec:'out',nm:'노예 묶음',npc:'N04_broker',src:'確 L453'},
+  {id:'trib',sec:'out',nm:'마왕성',npc:'N01a_demon_lord',no:['o'],src:'確 12/17'},
+  {id:'herd',sec:'do',nm:'조교',img:'MASS_pen',src:'確 12/17'},
+  {id:'grind',sec:'do',nm:'분쇄기',img:'MASS_grind',fb:'ev:t6grind_1_calf',only:['o'],src:'確 12/17・L433'},
+  {id:'kill',sec:'do',nm:'집단 도축',img:'MASS_gas',src:'確 L632'},
+  {id:'pen',sec:'view',nm:'가축 우리',img:'MASS_pen',src:'確 12/17'},
+  {id:'bundle',sec:'view',nm:'소모품 묶음 (암시장)',img:'MASS_bundle',fb:'MASS_pen',src:'確 12/17'}]
+};
+root.ROUTES=ROUTES;if(typeof module!=='undefined'&&module.exports)module.exports=ROUTES;
+})(typeof window!=='undefined'?window:globalThis);
