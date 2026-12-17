@@ -943,13 +943,26 @@ function bmDo(uid,mode){const u=[...S.jail,...S.pen].find(x=>x.u===uid);if(!u)re
 let rt=null,rtPh='dep',rtSel=null,rtSpd=1,rtSc='A',rtForm='line',rtDrag=null,rtRAF=0,rtLast=0,rtRes=null,rtV={s:1,rot:0},rtSpd0=null;
 const RTIM={},rtImg=k=>{if(RTB.KIND[k].hum)return null;if(!RTIM[k]){const i=new Image();i.src=`cg/x_troop/${k}.webp`;RTIM[k]=i}return RTIM[k]};
 const rtNm=k=>RTB.KIND[k].nm||(C.TROOP[k]||{}).nm||k;
-function rtNew(sc,form){rtSc=sc||rtSc;rtForm=form||rtForm;const D=RTB.DEMO;rt=RTB.make({own:D.own.map(o=>({...o})),foe:D.foe[rtSc].L.map(o=>({...o})),terr:D.terr,form:rtForm});rtPh='dep';rtSel=null;rtRes=null;rtSpd=1;rtLast=0}
+/* 将＝部隊に付けたヒロイン（確 12/17）。試作では 自分＝牢と宿舎のネームド3人、相手＝戦う姿の絵があるネームド。4人目は奥の指揮官 */
+const RTBT={doctor:1,generic_s3:1,hina:1,knight:1,koharu:1,lieutenant:1,miko2:1,nana:1,ninja:1,onmyo:1,priest:1,saint:1,sakura:1,sena:1,slayer:1,sling:1};
+let rtEvI=0,rtFl=[];const RTFC={},rtFace=id=>{if(!RTFC[id]){const i=new Image();i.src=`cg/${id}/_portrait.webp`;RTFC[id]=i}return RTFC[id]};
+function rtLdrs(){const mine=[...S.dorm,...S.jail].filter(u=>u.t==='b'||u.t==='g').slice(0,3).map(u=>({id:u.id,nm:u.nm})),has={};mine.forEach(x=>has[x.id]=1);
+ const foe=GD.heroines.filter(h=>h.tier==='ネームド'&&h.portrait&&!has[h.id]&&RTBT[h.id]).slice(0,4).map(h=>({id:h.id,nm:h.name}));return{mine,foe}}
+function rtNew(sc,form){rtSc=sc||rtSc;rtForm=form||rtForm;const D=RTB.DEMO,L=rtLdrs(),own=D.own.map(o=>({...o})),foe=D.foe[rtSc].L.map(o=>({...o}));
+ [1,2,0].forEach((si,i)=>{if(L.mine[i]&&own[si])own[si].ldr=L.mine[i]});[0,1,2].forEach((si,i)=>{if(L.foe[i]&&foe[si])foe[si].ldr=L.foe[i]});if(own[6])own[6].hero=1;
+ rt=RTB.make({own,foe,terr:D.terr,form:rtForm});rtPh='dep';rtSel=null;rtRes=null;rtSpd=1;rtLast=0;rtEvI=0;rtFl=[]}
+/* 戦闘中の CG：将が捕まった時（確 12/17「負けたヒロインは部隊の中で輪姦される場面が出る」）。絵は開発待ち＝今は近い場面で代用 */
+function rtCaptCut(e){const c=e.cap,by=rt.U.find(u=>u.id===e.by)||{},mine=by.side===0,codes=mine?(by.k==='hrs'?['SEQ_ZS_b0','SEQ_ZS_b']:by.k==='bug'?['SV6b_swarm','SV6c_belly','SV6d_anal']:['SEQ_HH_b05_prone','SEQ_HH_b06_anal','SEQ_HH_b11_fella']):['TM2_vag','TM3_anal','TM4_oral'];
+ const real=[1,2,3].map(i=>codeCG(c.id,['GR'+i+'_'+(mine?by.k:'hum')])).filter(Boolean),seq=real.length?real:codes.map(x=>codeCG(c.id,[x])).filter(Boolean);
+ cut={seq:seq.length>1?seq:null,img:seq[0]||codeCG(c.id,['KD10'])||codeCG(c.id,['KD8'])||P(c.id),lb:mine?'포획':'포로',t:c.nm,l:[`${rtNm(by.k)} 부대`]}}
+function rtEv(){for(;rtEvI<rt.ev.length;rtEvI++){const e=rt.ev[rtEvI];rtFl.push({x:e.x,y:e.y,t:rt.t,txt:(e.k==='capt'?(e.cap.side?'포획 ':'포로 '):'구출 ')+e.cap.nm,good:e.k==='capt'?e.cap.side===1:e.cap.side===0});if(e.k==='capt'){rtCaptCut(e);rtEvI++;rtLast=0;draw();return true}}return false}
 function rtResV(){const R=rtRes,row=(u,foe)=>`<div class="rtr ${u.dead?'dead':u.fled?'fled':''}">${rtImg(u.k)?`<img src="cg/x_troop/${u.k}.webp" alt="">`:`<i class="rtg">${RTB.GLY[RTB.KIND[u.k].cls]}</i>`}<b>${rtNm(u.k)}</b><span class="n">${u.n0} → ${u.n}</span><i class="rtbar ${foe?'f':''}"><i style="width:${Math.round(u.n/u.n0*100)}%"></i></i></div>`;
  return `<div class="rtres"><h1 class="${R.win?'win':'lose'}">${R.win?'승리':'패배'}</h1><div class="rtrc"><div>${R.own.map(u=>row(u)).join('')}</div><div>${R.foe.map(u=>row(u,1)).join('')}</div></div>
-  <div class="rtrf"><span class="n">${Math.floor(R.t/60)}:${String(R.t%60).padStart(2,'0')}</span>${R.cap?`<span class="n rtcap">포획 ${R.cap}</span>`:''}<span class="rtgap"></span><button class="btn m" data-rt="new">다시</button><button class="btn" data-go="army">닫기</button></div></div>`}
+  ${R.caps.length?`<div class="rtld">${R.caps.map(c=>{const s=c.side?(c.st==='lost'?['포획','ok']:c.st==='resc'?['알몸으로 후퇴','']:['후퇴','']):(c.st==='lost'?['끌려갔다','no']:c.st==='resc'?['구출 · 알몸','ok']:[Math.round(c.hp*100)+'%','']);return `<div class="rtl ${c.side?'f':''} ${s[1]}"><img src="${P(c.id)}" alt=""><b>${c.nm}</b><small>${s[0]}</small><i class="rtpip g${c.stage}"><i></i><i></i><i></i></i></div>`}).join('')}</div>`:''}
+  <div class="rtrf"><span class="n">${Math.floor(R.t/60)}:${String(R.t%60).padStart(2,'0')}</span>${R.cap?`<span class="n rtcap">포획 ${R.cap}</span>`:''}<span class="rtgap"></span><button class="btn" data-rt="new">다시</button>${R.win?`<button class="btn m" data-rt="sq">지휘관에게</button>`:`<button class="btn" data-go="army">닫기</button>`}</div></div>`}
 function rtb3(){if(!rt)rtNew('A');if(spd){rtSpd0=spd;spd=0}const D=RTB.DEMO;setTimeout(rtKick,0);setTimeout(rtSelDraw,0);
  const seg=(L,on,a)=>L.map(([k,n])=>`<button class="${on===k?'on':''}" data-rt="${a}:${k}">${n}</button>`).join('');
- return `<div class="rtb"><div class="rth"><h1>모의전</h1><div class="rtseg sc">${seg(Object.entries(D.foe).map(([k,v])=>[k,v.nm]),rtSc,'sc')}</div><span class="rtgap"></span>
+ return `<div class="rtb"><div class="rth"><h1>모의전</h1><div class="rtseg md"><button class="on">부대전</button><button data-rt="sq0">별동대전</button></div><div class="rtseg sc">${seg(Object.entries(D.foe).map(([k,v])=>[k,v.nm]),rtSc,'sc')}</div><span class="rtgap"></span>
    ${rtPh==='dep'?`<div class="rtseg">${seg([['line','일자'],['wedge','쐐기'],['wings','양익']],rtForm,'fm')}</div><button class="btn m" data-rt="go">개전</button>`:`<div class="rtseg spd">${seg([[0,'Ⅱ'],[1,'×1'],[2,'×2'],[4,'×4']],rtSpd,'sp')}</div><button class="btn" data-rt="skip">결과로</button>`}
    <button class="btn" data-rt="new">다시</button></div>
   <div class="rtw"><canvas id="rtc"></canvas><div id="rtsel" class="rtsel"></div>${rtPh==='end'&&rtRes?rtResV():''}</div></div>`}
@@ -960,7 +973,7 @@ function rtSelDraw(){const e=document.getElementById('rtsel');if(!e)return;const
 function rtKick(){if(!rtRAF)rtRAF=requestAnimationFrame(rtLoop)}
 function rtLoop(ts){rtRAF=0;const c=document.getElementById('rtc');if(!c||cur!=='rtb'||!rt){if(rtSpd0!=null&&cur!=='rtb'){spd=rtSpd0;rtSpd0=null}return}
  const dt=Math.min(.05,(ts-(rtLast||ts))/1000);rtLast=ts;
- if(rtPh==='run'){for(let n=rtSpd;n>0&&!rt.over;n--)RTB.step(rt,dt);if(rt.over){rtPh='end';rtRes=RTB.result(rt);rtSel=null;draw();return}
+ if(rtPh==='run'&&!cut){for(let n=rtSpd;n>0&&!rt.over;n--)RTB.step(rt,dt);if(rtEv())return;if(rt.over){rtPh='end';rtRes=RTB.result(rt);rtSel=null;draw();return}
   if(rtSel!=null){const u=rt.U.find(x=>x.id===rtSel);if(!u||!RTB.active(u)){rtSel=null;rtSelDraw()}}}
  rtPaint(c,ts);rtRAF=requestAnimationFrame(rtLoop)}
 function rtPaint(c,ts){const box=c.parentElement,cw=box.clientWidth,ah=Math.max(240,window.innerHeight-box.getBoundingClientRect().top-12),L=RTB.W,Hh=RTB.H,rot=cw<620?1:0;
@@ -995,14 +1008,19 @@ function rtPaint(c,ts){const box=c.parentElement,cw=box.clientWidth,ah=Math.max(
   if(!sel.side)U.forEach(e=>{if(!e.side||!RTB.active(e))return;const m=RTB.mult(sel.cls,e.cls);if(m===1)return;g.strokeStyle=m>1?'rgba(110,220,140,.9)':'rgba(235,90,70,.9)';g.lineWidth=2.2;g.beginPath();g.arc(e.x,e.y,RTB.rad(e)*1.25+6,0,7);g.stroke()})}
  /* 射撃 */
  rt.fx.forEach(f=>{const p=Math.min(1,(rt.t-f.t)/.3),q0=Math.max(0,p-.28),lx=a=>f.x1+(f.x2-f.x1)*a,ly=a=>f.y1+(f.y2-f.y1)*a;g.strokeStyle=f.side?'rgba(200,225,255,.9)':'rgba(255,220,140,.9)';g.lineWidth=f.big?2.6:1.3;g.beginPath();g.moveTo(lx(q0),ly(q0));g.lineTo(lx(p),ly(p));g.stroke();if(f.big&&p>=1){g.fillStyle='rgba(255,200,120,.35)';g.beginPath();g.arc(f.x2,f.y2,16,0,7);g.fill()}});
- /* 旗・頭数・士気（画面の向きのまま） */
+ /* 旗・頭数・士気（画面の向きのまま）。将がいる部隊は将の顔、捕虜を抱えた部隊は横に小さい顔 */
  scr();g.textAlign='center';g.textBaseline='middle';
- U.forEach(u=>{if(!RTB.alive(u))return;const[px,py]=P(u.x,u.y),r=RTB.rad(u)*s,by=Math.max(17,py-r*1.05-15),own=!u.side,col=own?'#e6c47a':'#8db6ee',im=rtImg(u.k),rout=u.st==='rout';
-  g.globalAlpha=rout?.5:1;g.save();g.beginPath();g.arc(px,by,13,0,7);g.closePath();g.fillStyle=own?'#2a1d10':'#14233a';g.fill();g.clip();
-  if(im&&im.complete&&im.naturalWidth){const sw=im.naturalWidth*.62;g.drawImage(im,im.naturalWidth*.19,im.naturalHeight*.1,sw,sw,px-13,by-13,26,26)}else{g.fillStyle=col;g.font='700 13px Pretendard,sans-serif';g.fillText(rout?'✕':RTB.GLY[u.cls],px,by+1)}
-  g.restore();g.strokeStyle=rout?'#ddd':col;g.lineWidth=2;g.beginPath();g.arc(px,by,13,0,7);g.stroke();
-  if(!rout){g.fillStyle='rgba(0,0,0,.65)';g.fillRect(px-15,by+16,30,4);const m=Math.max(0,Math.min(1,u.mor/100));g.fillStyle=m>.6?'#7fd08a':m>.3?'#e6c35c':'#e2553f';g.fillRect(px-15,by+16,30*m,4)}
-  g.font='700 12px Pretendard,sans-serif';g.lineWidth=3;g.strokeStyle='rgba(0,0,0,.75)';g.strokeText(u.n,px+26,by);g.fillStyle=rout?'#ddd':'#fff3d6';g.fillText(u.n,px+26,by);g.globalAlpha=1});
+ const face=(im,x,y,R)=>{if(im&&im.complete&&im.naturalWidth){const w=im.naturalWidth,sw=w*.42;g.drawImage(im,w*.29,im.naturalHeight*.02,sw,sw,x-R,y-R,R*2,R*2);return 1}return 0};
+ U.forEach(u=>{if(!RTB.alive(u))return;const[px,py]=P(u.x,u.y),r=RTB.rad(u)*s,own=!u.side,col=own?'#e6c47a':'#8db6ee',rout=u.st==='rout',ld=u.ldr&&u.ldr.st==='ok'?u.ldr:null,R=ld?17:13,by=Math.max(R+5,py-r*1.05-R-2),im=rtImg(u.k);
+  g.globalAlpha=rout?.5:1;g.save();g.beginPath();g.arc(px,by,R,0,7);g.closePath();g.fillStyle=own?'#2a1d10':'#14233a';g.fill();g.clip();
+  if(ld&&face(rtFace(ld.id),px,by,R)){}else if(im&&im.complete&&im.naturalWidth){const sw=im.naturalWidth*.62;g.drawImage(im,im.naturalWidth*.19,im.naturalHeight*.1,sw,sw,px-R,by-R,R*2,R*2)}else{g.fillStyle=col;g.font='700 13px Pretendard,sans-serif';g.fillText(rout?'✕':RTB.GLY[u.cls],px,by+1)}
+  g.restore();g.strokeStyle=rout?'#ddd':col;g.lineWidth=2;g.beginPath();g.arc(px,by,R,0,7);g.stroke();
+  if(ld){g.strokeStyle=own?'#fff0c0':'#e4efff';g.lineWidth=1;g.beginPath();g.arc(px,by,R+3,0,7);g.stroke();const gs=RTB.gear(u.n/u.n0);for(let i=0;i<3;i++){g.fillStyle=i<3-gs?(own?'#f5e2ab':'#cfe0fb'):'rgba(0,0,0,.6)';g.save();g.translate(px-9+i*9,by+R+13);g.rotate(Math.PI/4);g.fillRect(-2.6,-2.6,5.2,5.2);g.restore()}}
+  if(u.hero){g.fillStyle='#ffd35c';g.font='700 12px Pretendard,sans-serif';g.fillText('★',px-R-7,by-R+2)}
+  u.pris.forEach((p,i)=>{const x=px-R-12-i*18,y=by+6;g.save();g.beginPath();g.arc(x,y,9,0,7);g.closePath();g.fillStyle='#200';g.fill();g.clip();face(rtFace(p.id),x,y,9);g.restore();g.strokeStyle='#e2553f';g.lineWidth=2;g.beginPath();g.arc(x,y,9,0,7);g.stroke()});
+  if(!rout){g.fillStyle='rgba(0,0,0,.65)';g.fillRect(px-15,by+R+3,30,4);const m=Math.max(0,Math.min(1,u.mor/100));g.fillStyle=m>.6?'#7fd08a':m>.3?'#e6c35c':'#e2553f';g.fillRect(px-15,by+R+3,30*m,4)}
+  g.font='700 12px Pretendard,sans-serif';g.lineWidth=3;g.strokeStyle='rgba(0,0,0,.75)';g.strokeText(u.n,px+R+13,by);g.fillStyle=rout?'#ddd':'#fff3d6';g.fillText(u.n,px+R+13,by);g.globalAlpha=1});
+ rtFl=rtFl.filter(f=>rt.t-f.t<3);rtFl.forEach(f=>{const[px,py]=P(f.x,f.y),a=(rt.t-f.t)/3;g.globalAlpha=1-a*a;g.font='700 15px Hahmlet,serif';g.lineWidth=4;g.strokeStyle='rgba(0,0,0,.85)';g.strokeText(f.txt,px,py-30-a*26);g.fillStyle=f.good?'#a5ebb7':'#f3a99c';g.fillText(f.txt,px,py-30-a*26);g.globalAlpha=1});
  /* 上の帯：両軍の力の比と時間 */
  const pw=sd=>U.filter(u=>u.side===sd&&RTB.active(u)).reduce((a,u)=>a+RTB.power(u),0),p0=pw(0),p1=pw(1),cw2=rot?Hh*s:L*s,bw=Math.min(300,cw2*.5),bx=(cw2-bw)/2;
  g.fillStyle='rgba(0,0,0,.6)';g.fillRect(bx-2,8,bw+4,12);g.fillStyle='#d8b56c';g.fillRect(bx,10,bw*p0/(p0+p1||1),8);g.fillStyle='#7ea6e0';g.fillRect(bx+bw*p0/(p0+p1||1),10,bw*p1/(p0+p1||1),8);
@@ -1022,10 +1040,52 @@ if(typeof document!=='undefined'&&document.addEventListener){
  document.addEventListener('pointerup',()=>{if(!rtDrag||!rt)return;const d=rtDrag;rtDrag=null;if(rtPh==='run'&&d.mv>14){const p={x:d.x,y:d.y},en=rtAt(p,1);RTB.order(rt,d.id,en&&RTB.active(en)?{t:en.id}:p)}});
  document.addEventListener('click',e=>{const b=e.target&&e.target.closest&&e.target.closest('[data-rt]');if(!b||!rt)return;const[a,v]=b.dataset.rt.split(':');
   if(a==='hold'){const u=rt.U.find(x=>x.id===rtSel);if(u){RTB.order(rt,u.id,{hold:!u.hold});rtSelDraw()}return}
-  if(a==='sc')rtNew(v);else if(a==='fm'){if(rtPh==='dep')rtNew(rtSc,v)}else if(a==='new')rtNew(rtSc);else if(a==='go'){rtPh='run';rtLast=0}else if(a==='sp')rtSpd=+v;else if(a==='skip'){RTB.run(rt);rtPh='end';rtRes=RTB.result(rt);rtSel=null}
+  if(a==='sq'){sqNew(rtRes);cur='sqb'}else if(a==='sq0'){sqNew();cur='sqb'}else if(a==='sc')rtNew(v);else if(a==='fm'){if(rtPh==='dep')rtNew(rtSc,v)}else if(a==='new')rtNew(rtSc);else if(a==='go'){rtPh='run';rtLast=0}else if(a==='sp')rtSpd=+v;else if(a==='skip'){RTB.run(rt);rtPh='end';rtRes=RTB.result(rt);rtSel=null}
   draw()});
  /* 検査用：?rt=1&rts=B&rtf=wedge&rtgo=1&rtt=20&rtsel=3 */
- if(q.get('rt'))setTimeout(()=>{cut=null;dp=null;if(S.pro===1)S.pro=2;cur='rtb';rtNew(q.get('rts')||'A',q.get('rtf')||'line');if(q.get('rtgo')){rtPh='run';const T=+(q.get('rtt')||0);while(rt.t<T&&!rt.over)RTB.step(rt,.05);if(q.get('rtend')){RTB.run(rt);rtPh='end';rtRes=RTB.result(rt)}}if(q.get('rtsel'))rtSel=rt.U[+q.get('rtsel')].id;draw()},30)}
+ if(q.get('rt')||q.get('sq'))setTimeout(()=>{cut=null;dp=null;if(S.pro===1)S.pro=2;cur='rtb';rtNew(q.get('rts')||'A',q.get('rtf')||'line');if(q.get('rtgo')){rtPh='run';const T=+(q.get('rtt')||0);while(rt.t<T&&!rt.over)RTB.step(rt,.05);if(q.get('rtend')){RTB.run(rt);rtPh='end';rtRes=RTB.result(rt)}}if(q.get('rtsel'))rtSel=rt.U[+q.get('rtsel')].id;if(q.get('sq')){sqNew(q.get('rtend')?rtRes:null);cur='sqb';const T=+(q.get('sqt')||0);while(sq.t<T&&!sq.over)RTB.sqStep(sq,.05)}draw()},30)}
+
+/* ── 別働隊戦（特殊戦闘）：CG が土台。体力が減ると 装備破損 → 服が破れる → 倒れる（裸）。部隊戦の体力と装備の段をそのまま持ち込む（確 12/17） ──
+   絵の鍵：BT0_（装備あり）BT1_（装備破損）BT2_（服が破れる）BT3_（裸・倒れる）。届くまでは 戦う姿（cg/x_battle）と入荷の脱衣（KD5・KD8）で代用 */
+let sq=null,sqEvI=0,sqRAF=0,sqLast=0,sqFreeze=0;
+const SQULT={str:'일섬',vit:'철벽',mag:'폭렬',agi:'난무',spi:'치유'},SQBRK=['','장비 파손','옷이 찢어졌다','쓰러졌다'];
+function sqPic(f,stage){if(f.mon)return `cg/x_troop/hero_${f.k}.webp`;const id=f.hid,bt=RTBT[id]?`cg/x_battle/${id}.webp`:P(id),real=codeCG(id,['BT'+stage+'_']);if(real)return real;
+ return stage>=3?(codeCG(id,['KD8'])||codeCG(id,['KD10'])||bt):stage===2?(codeCG(id,['KD5'])||bt):bt}
+function sqF(id,nm,o){const u=[...S.dorm,...S.jail].find(x=>x.id===id),i=[...id].reduce((a,ch)=>a+ch.charCodeAt(0),0),st=u?u.st:{str:50+i%30,vit:45+i*7%35,mag:45+i*3%40,agi:45+i*5%35,spi:40+i*11%40};
+ const role=Object.keys(SQULT).reduce((a,k)=>st[k]>st[a]?k:a,'str');return{id,nm,hp0:Math.round(380+st.vit*7),atk:Math.round(16+Math.max(st.str,st.mag)*.5),iv:Math.max(1,Math.min(2.2,2.3-st.agi/90)),role,row:role==='mag'||role==='spi'?1:0,...o}}
+function sqNew(R){const L=rtLdrs(),C2=R&&R.caps,pick=s=>C2.filter(c=>c.side===s&&c.st!=='lost').map(c=>sqF(c.id,c.nm,{hpf:c.hp,st0:c.stage}));
+ const own=C2?pick(0):L.mine.map(m=>sqF(m.id,m.nm,{})),foe=C2?pick(1):L.foe.slice(0,2).map(m=>sqF(m.id,m.nm,{}));
+ own.push({id:'hero_orc',nm:'오크 영웅',mon:1,k:'orc',hp0:950,atk:50,iv:2,role:'str',row:0});
+ const b=L.foe[3]||GD.heroines.find(h=>h.id==='lieutenant')&&{id:'lieutenant',nm:'클레어 애시퍼드'}||L.foe[0];foe.unshift({...sqF(b.id,b.nm,{}),boss:1,hp0:1300,atk:56,row:1});
+ const G=GD.heroines.filter(h=>h.tier==='汎用'&&h.portrait&&!foe.some(f=>f.id===h.id));while(foe.length<3&&G.length){const h=G.shift();foe.push(sqF(h.id,h.name,{row:0}))}
+ sq=RTB.sqMake(own,foe);sqEvI=0;sqFreeze=0;sqLast=0}
+function sqResV(){const win=sq.over.win===0,card=f=>`<div class="sqr ${f.down?'dn':''}"><img src="${sqPic(f,f.stage)}" alt=""><b>${f.nm}</b><small>${f.side?(f.down?'포획':'도주'):(f.down?(win?'쓰러짐':'끌려갔다'):Math.round(f.hp/f.hp0*100)+'%')}</small></div>`;
+ return `<div class="rtres sqres"><h1 class="${win?'win':'lose'}">${win?'승리':'패배'}</h1><div class="sqrr">${sq.F.filter(f=>f.side===0).map(card).join('')}</div><div class="sqrr foe">${sq.F.filter(f=>f.side===1).map(card).join('')}</div>
+  <div class="rtrf"><span class="n">${Math.round(sq.t)}초</span><span class="rtgap"></span><button class="btn m" data-sqx="new">다시</button><button class="btn" data-go="rtb">부대전</button></div></div>`}
+function sqb3(){if(!sq)sqNew();if(spd){rtSpd0=spd;spd=0}setTimeout(sqKick,0);
+ const card=f=>`<button class="sqc ${f.side?'foe':'own'} ${f.mon?'mon':''} ${f.boss?'boss':''} r${f.row} s${f.stage} ${f.down?'down':''}" id="sq${f.id}" data-sq="${f.id}"><img src="${sqPic(f,f.stage)}" alt=""><i class="sqgl"></i><b>${f.nm}</b>${f.mon?'':'<span class="rtpip"><i></i><i></i><i></i></span>'}<i class="sqhp"><i></i></i><i class="sqg"><i></i></i></button>`;
+ const side=s=>sq.F.filter(f=>f.side===s).sort((a,b)=>s?a.row-b.row:b.row-a.row).map(card).join('');
+ const it=[['feed','비상식량','feed'],['shield','방패','lock'],['decoy','미끼','gift']].map(([k,n,i])=>`<button class="sqi ${sq.items[k]?'':'used'}" data-sqi="${k}">${ic(i)}<small>${n}</small></button>`).join('');
+ return `<div class="sqb" style="background-image:url(${BGI('BG41')})"><div class="rth"><h1>모의전</h1><div class="rtseg md"><button data-go="rtb">부대전</button><button class="on">별동대전</button></div><span class="rtgap"></span><div class="sqit">${it}</div><button class="btn" data-sqx="new">다시</button></div>
+  <div class="sqs"><div class="sqt own">${side(0)}</div><div class="sqm" id="sqm"></div><div class="sqt foe">${side(1)}</div></div>${sq.over?sqResV():''}</div>`}
+SCR.sqb=sqb3;
+function sqKick(){if(!sqRAF)sqRAF=requestAnimationFrame(sqLoop)}
+function sqLoop(ts){sqRAF=0;if(cur!=='sqb'||!sq||!document.getElementById('sqm')){if(rtSpd0!=null&&cur!=='sqb'&&cur!=='rtb'){spd=rtSpd0;rtSpd0=null}return}
+ const dt=Math.min(.05,(ts-(sqLast||ts))/1000);sqLast=ts;
+ if(!sq.over&&!cut&&ts>sqFreeze){RTB.sqStep(sq,dt);if(sq.over){sqFx(ts);const b=sq.F.find(f=>f.boss);if(sq.over.win===0&&b)cut={img:sqPic(b,3),lb:'포획',t:b.nm,l:['지휘관']};draw();return}}
+ sqFx(ts);sqRAF=requestAnimationFrame(sqLoop)}
+function sqFx(ts){const el=id=>document.getElementById('sq'+id),m=document.getElementById('sqm'),tmp=(e,c,ms)=>{if(!e)return;e.classList.add(c);setTimeout(()=>e.classList.remove(c),ms)},fl=(e,t,c)=>{if(!e)return;const d=document.createElement('em');d.className='sqd '+c;d.textContent=t;d.style.left=30+Math.random()*40+'%';e.appendChild(d);setTimeout(()=>d.remove(),800)};
+ const big=(f,txt,cls,ms)=>{if(m){m.innerHTML=`<div class="sqcut ${cls} ${f.side?'foe':'own'}"><img src="${sqPic(f,f.stage)}" alt=""><b>${txt}</b></div>`;setTimeout(()=>{if(m.firstChild&&m.firstChild.classList.contains(cls))m.innerHTML=''},ms+250)}sqFreeze=ts+ms};
+ for(;sqEvI<sq.ev.length;sqEvI++){const e=sq.ev[sqEvI],F=id=>sq.F.find(f=>f.id===id);
+  if(e.k==='hit'){tmp(el(e.a),'atk',170);tmp(el(e.b),'hit',200);fl(el(e.b),'-'+e.v,e.ult?'u':'')}
+  else if(e.k==='heal')fl(el(e.f),'+'+e.v,'h');
+  else if(e.k==='brk'||e.k==='down'){const f=F(e.f),c=el(e.f);if(c){const i=c.querySelector('img');if(i)i.src=sqPic(f,f.stage)}if(!f.mon)big(f,f.nm+' — '+SQBRK[f.stage],'brk',e.k==='down'?950:800)}
+  else if(e.k==='ult'){const f=F(e.f);big(f,SQULT[f.role],'ult',520)}}
+ sq.F.forEach(f=>{const c=el(f.id);if(!c)return;const h=c.querySelector('.sqhp>i'),g=c.querySelector('.sqg>i');if(h)h.style.width=Math.round(f.hp/f.hp0*100)+'%';if(g)g.style.width=Math.round(f.g)+'%';c.classList.toggle('rdy',f.g>=100&&!f.down);c.classList.toggle('down',f.down);c.classList.toggle('buf',f.buf>0);c.classList.toggle('grd',f.grd>0);c.classList.toggle('stun',f.stun>0);['s0','s1','s2','s3'].forEach((x,i)=>c.classList.toggle(x,f.stage===i))})}
+if(typeof document!=='undefined'&&document.addEventListener)document.addEventListener('click',e=>{const t=e.target&&e.target.closest?e.target:null;if(!t||!sq||cur!=='sqb')return;const c=t.closest('[data-sq]'),i=t.closest('[data-sqi]'),x=t.closest('[data-sqx]');
+ if(c){const f=sq.F.find(z=>z.id===+c.dataset.sq);if(f&&f.side===0)RTB.sqUlt(sq,f.id,true);return}
+ if(i){const k=i.dataset.sqi;if(!RTB.sqItem(sq,k))return;if(k==='feed'){const u=[...S.pen,...S.jail].find(z=>anyCG(z.id,['monster_feed']));if(u)cut={img:anyCG(u.id,['monster_feed']),lb:'비상식량',t:u.nm,l:['공격 +30%']}}draw();return}
+ if(x){sqNew();draw()}});
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}

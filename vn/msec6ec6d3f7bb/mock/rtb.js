@@ -22,7 +22,8 @@ const dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y),rad=u=>Math.min(46,12+Math.sqrt(Ma
 const alive=u=>u.st!=='dead'&&u.st!=='gone',active=u=>alive(u)&&u.st!=='rout';
 const adiff=(a,b)=>{let d=a-b;while(d>PI)d-=2*PI;while(d<-PI)d+=2*PI;return d};
 const power=u=>u.n*Math.sqrt(KIND[u.k].hp*KIND[u.k].atk)*u.q;
-function mk(side,i,o){const K=KIND[o.k];return{id:side*100+i,side,k:o.k,cls:K.cls,n:o.n,n0:o.n,q:o.q||1,x:o.x,y:o.y,fa:side?PI:0,mor:K.mor||100,st:'idle',tgt:null,ord:null,hold:!!o.hold,run:0,chT:0,brT:0,hpf:0,cap:0,inC:0,rp:0,ral:0,sc:0,hitF:0,hitR:0}}
+/* 将（ヒロイン）のいる部隊＝力 ×1.15・士気 +20。特殊個体のいる部隊＝力 ×1.1（案） */
+function mk(side,i,o){const K=KIND[o.k];return{id:side*100+i,side,k:o.k,cls:K.cls,n:o.n,n0:o.n,q:(o.q||1)*(o.ldr?1.15:1)*(o.hero?1.1:1),ldr:o.ldr?{...o.ldr,st:'ok',by:null,side}:null,hero:o.hero||0,pris:[],x:o.x,y:o.y,fa:side?PI:0,mor:(K.mor||100)+(o.ldr?20:0),mor0:(K.mor||100)+(o.ldr?20:0),st:'idle',tgt:null,ord:null,hold:!!o.hold,run:0,chT:0,brT:0,hpf:0,cap:0,inC:0,rp:0,ral:0,sc:0,hitF:0,hitR:0}}
 /* 型：line 横一列／wedge 楔／wings 両翼。前（歩・槍・重・巨・群）・後ろ（射・魔）・翼（騎・獣・飛）に分けて置く */
 function formation(L,type,side){const role=o=>{const c=KIND[o.k].cls;return c==='rg'||c==='mg'?'b':c==='cv'||c==='bs'||c==='fl'?'w':'f'};
  const F=L.filter(o=>role(o)==='f'),B=L.filter(o=>role(o)==='b'),Wg=L.filter(o=>role(o)==='w');
@@ -33,11 +34,15 @@ function formation(L,type,side){const role=o=>{const c=KIND[o.k].cls;return c===
  if(side)L.forEach(o=>o.x=W-o.x);return L}
 function make(cfg){const own=cfg.own.map(o=>({...o})),foe=cfg.foe.map(o=>({...o}));
  if(own.some(o=>o.x==null))formation(own,cfg.form||'line',0);if(foe.some(o=>o.x==null))formation(foe,cfg.fform||'line',1);
- return{t:0,U:[...own.map((o,i)=>mk(0,i,o)),...foe.map((o,i)=>mk(1,i,o))],terr:cfg.terr||[],over:null,fx:[],W,H}}
+ return{t:0,U:[...own.map((o,i)=>mk(0,i,o)),...foe.map((o,i)=>mk(1,i,o))],terr:cfg.terr||[],over:null,fx:[],ev:[],W,H}}
 const terrAt=(st,u,t)=>!KIND[u.k].fly&&st.terr.some(f=>f.t===t&&Math.hypot(u.x-f.x,u.y-f.y)<f.r);
 function pick(st,u){let b=null,bs=1e9;const fast=u.cls==='cv'||u.cls==='bs'||u.cls==='fl';
  for(const e of st.U){if(e.side===u.side||!active(e))continue;const m=mult(u.cls,e.cls);let s=dist(u,e)*(m>1?.7:m<1?1.35:1);if(fast&&(e.cls==='rg'||e.cls==='mg'))s*=.6;if(s<bs){bs=s;b=e}}return b}
 function order(st,id,o){const u=st.U.find(x=>x.id===id);if(!u||!active(u))return;if(o.hold!=null){u.hold=!!o.hold;return}u.ord=o.t!=null?{t:o.t}:{x:Math.max(20,Math.min(W-20,o.x)),y:Math.max(20,Math.min(H-20,o.y))};u.tgt=o.t!=null?o.t:null;u.hold=false}
+/* 確 12/17：部隊が負けると将（ヒロイン）は捕虜になる。捕まえた側の部隊が崩れればその場で救出、部隊戦に勝てば全員救出 */
+function broke(st,u){const U=st.U;if(u.pris.length){u.pris.forEach(p=>{p.st='resc';p.by=null;st.ev.push({k:'resc',cap:p,x:u.x,y:u.y,t:st.t})});u.pris=[]}
+ if(u.ldr&&u.ldr.st==='ok'){let h=null,hd=1e9;for(const e of U)if(e.side!==u.side&&active(e)){const d=dist(e,u)-(e.tgt===u.id?400:0);if(d<hd){hd=d;h=e}}
+  if(h){u.ldr.st='capt';u.ldr.by=h.id;h.pris.push(u.ldr);st.ev.push({k:'capt',cap:u.ldr,by:h.id,from:u.id,x:u.x,y:u.y,t:st.t})}}}
 function step(st,dt){if(st.over)return;st.t+=dt;const U=st.U,by=id=>U.find(x=>x.id===id);
  for(const u of U){u.hitF=0;u.hitR=0;u.dmg=0}
  /* 1) 目標と移動 */
@@ -82,20 +87,47 @@ function step(st,dt){if(st.over)return;st.t+=dt;const U=st.U,by=id=>U.find(x=>x.
  /* 3) 頭数・士気・敗走 */
  for(const u of U){if(!alive(u))continue;const K=KIND[u.k];
   if(u.dmg>0){const before=u.n;u.hpf+=u.dmg;const w=Math.floor(u.hpf);u.hpf-=w;u.n=Math.max(0,u.n-w);u.mor-=u.dmg/Math.max(4,before)*100*1.15}
-  if(u.n<=0){u.st='dead';continue}if(u.st==='rout')continue;
+  if(u.n<=0){u.st='dead';broke(st,u);continue}if(u.st==='rout')continue;
   if(u.hitF)u.mor-=3.5*dt;if(u.hitR)u.mor-=7*dt;
-  if(!u.dmg){let nd=1e9;for(const e of U)if(e.side!==u.side&&active(e))nd=Math.min(nd,dist(u,e));if(nd>160)u.mor=Math.min(K.mor||100,u.mor+3*dt)}
-  if(K.heal)for(const a of U)if(a.side===u.side&&active(a)&&a!==u&&dist(a,u)<150){a.mor=Math.min(KIND[a.k].mor||100,a.mor+4*dt);a.hpf-=a.n0*.004*dt;if(a.hpf<=-1&&a.n<a.n0){a.n++;a.hpf+=1}}
+  if(!u.dmg){let nd=1e9;for(const e of U)if(e.side!==u.side&&active(e))nd=Math.min(nd,dist(u,e));if(nd>160)u.mor=Math.min(u.mor0,u.mor+3*dt)}
+  if(K.heal)for(const a of U)if(a.side===u.side&&active(a)&&a!==u&&dist(a,u)<150){a.mor=Math.min(a.mor0,a.mor+4*dt);a.hpf-=a.n0*.004*dt;if(a.hpf<=-1&&a.n<a.n0){a.n++;a.hpf+=1}}
   if(K.nb)u.mor=Math.max(5,u.mor);
-  if(u.mor<=0||(u.n<u.n0*.12&&!K.nb)){u.st='rout';u.tgt=null;u.ord=null;u.mor=0;for(const a of U)if(a.side===u.side&&active(a)&&dist(a,u)<200)a.mor-=12}}
+  if(u.mor<=0||(u.n<u.n0*.12&&!K.nb)){u.st='rout';u.tgt=null;u.ord=null;u.mor=0;broke(st,u);for(const a of U)if(a.side===u.side&&active(a)&&dist(a,u)<200)a.mor-=12}}
  st.fx=st.fx.filter(f=>st.t-f.t<.45);
  const a0=U.some(u=>u.side===0&&active(u)),a1=U.some(u=>u.side===1&&active(u));
  if(!a0||!a1)st.over={win:a0?0:a1?1:-1};
  else if(st.t>240){const p=s=>U.filter(u=>u.side===s&&active(u)).reduce((x,u)=>x+power(u),0)/U.filter(u=>u.side===s).reduce((x,u)=>x+u.n0*Math.sqrt(KIND[u.k].hp*KIND[u.k].atk)*u.q,0);st.over={win:p(0)>=p(1)?0:1,time:1}}}
 /* 結果：敗走した頭数の7割は戻る（案） */
 function result(st){const side=s=>st.U.filter(u=>u.side===s).map(u=>{const fled=u.st==='rout'||u.st==='gone',back=u.st==='dead'?0:fled?Math.round(u.n*.7):u.n;return{id:u.id,k:u.k,n0:u.n0,n:back,fled,dead:u.st==='dead'||back<=0}});
- return{win:st.over?st.over.win===0:false,t:Math.round(st.t),own:side(0),foe:side(1),cap:Math.round(st.U.filter(u=>u.side===0).reduce((a,u)=>a+u.cap,0))}}
+ const caps=st.U.filter(u=>u.ldr).map(u=>{const c=u.ldr,won=st.over&&st.over.win===u.side,f=u.st==='dead'?0:u.n/u.n0;let s=c.st;if(s==='capt')s=won?'resc':'lost';return{id:c.id,nm:c.nm,side:u.side,k:u.k,st:s,hp:s==='ok'?Math.max(.15,f):.3,stage:s==='ok'?gear(f):3}});
+ return{win:st.over?st.over.win===0:false,t:Math.round(st.t),own:side(0),foe:side(1),caps,cap:Math.round(st.U.filter(u=>u.side===0).reduce((a,u)=>a+u.cap,0))}}
 /* 試作「모의전」の筋書き（自分の軍・地形・相手3つ） */
 const DEMO={"own":[{"k":"gob","n":120},{"k":"orc","n":80},{"k":"liz","n":70},{"k":"hrs","n":36},{"k":"hpy","n":40},{"k":"gun","n":50},{"k":"trl","n":12}],"terr":[{"t":"f","x":470,"y":120,"r":85},{"t":"h","x":570,"y":465,"r":95}],"foe":{"A":{"nm":"협회 토벌대","L":[{"k":"h_sw","n":60},{"k":"h_sw","n":60},{"k":"h_sp","n":55},{"k":"h_bw","n":50},{"k":"h_bw","n":40},{"k":"h_mg","n":20}]},"B":{"nm":"백은 기사단 · 성광 교회","L":[{"k":"h_sh","n":50},{"k":"h_sh","n":50},{"k":"h_sp","n":40},{"k":"h_cv","n":26},{"k":"h_cv","n":26},{"k":"h_bw","n":46},{"k":"h_pr","n":16}]},"C":{"nm":"금성 그룹 · 야타가라스","L":[{"k":"h_gn","n":36},{"k":"h_gn","n":36},{"k":"h_mc","n":6},{"k":"h_dr","n":32},{"k":"h_nj","n":28},{"k":"h_sw","n":50},{"k":"h_sh","n":26}]}}};
+/* 装備の段：体力（＝部隊の残り）66%を切ると装備破損、33%を切ると服が破れる。捕虜・救出は裸（3） */
+const gear=f=>f>.66?0:f>.33?1:2;
+/* ── 別働隊戦（特殊戦闘）──
+   敵の指揮官は後ろの結界の中。結界は名の無い兵を弾く＝入れるのは名のある者（ヒロイン・特殊個体）だけ。
+   寄りの実時間：各自が自動で打ち、奥義は溜まったら押す（押せば ×1.25）。体力が減ると 装備破損 → 服が破れる → 倒れる（裸）。 */
+function sqStage(f){if(f.mon)return 0;if(f.down)return 3;const r=f.hp/f.hp0;return Math.max(f.st0||0,gear(r))}
+function sqMake(own,foe){let n=0;const mk=(o,side)=>{const hp0=o.hp0||600,f={id:n++,side,hid:o.id,nm:o.nm,mon:o.mon||0,k:o.k,boss:o.boss||0,role:o.role||'str',row:o.row||0,hp0,hp:Math.max(1,Math.round(hp0*(o.hpf==null?1:o.hpf))),atk:o.atk||40,iv:o.iv||1.6,cd:.5+(n*.37)%1,g:0,gw:0,st0:o.st0||0,down:false,buf:0,grd:0,stun:0};f.stage=sqStage(f);return f};
+ return{t:0,F:[...own.map(o=>mk(o,0)),...foe.map(o=>mk(o,1))],ev:[],over:null,auto:true,shield:0,items:{feed:1,shield:1,decoy:1},seed:7}}
+const sqRnd=st=>(st.seed=st.seed*16807%2147483647)/2147483647;
+function sqTarget(st,f){const E=st.F.filter(e=>e.side!==f.side&&!e.down);if(!E.length)return null;const fr=E.filter(e=>e.row===0),bk=E.filter(e=>e.row===1),P=f.role==='mag'?E:f.role==='agi'&&bk.length?bk:fr.length?fr:E;return P.reduce((a,b)=>b.hp/b.hp0<a.hp/a.hp0?b:a)}
+function sqHit(st,a,b,v,ult){if(!b||b.down)return;if(st.F.some(x=>x.side===b.side&&!x.down&&x.grd>0))v*=.5;if(b.side===0&&st.shield>0)v*=.4;v=Math.max(1,Math.round(v));const s0=b.stage;b.hp=Math.max(0,b.hp-v);b.g=Math.min(100,b.g+12);st.ev.push({k:'hit',a:a.id,b:b.id,v,ult:ult||0});
+ if(b.hp<=0){b.down=true;b.stage=sqStage(b);st.ev.push({k:'down',f:b.id})}else{b.stage=sqStage(b);if(b.stage>s0)st.ev.push({k:'brk',f:b.id,stage:b.stage})}}
+function sqUlt(st,id,tap){const f=st.F.find(x=>x.id===id);if(!f||f.down||f.g<100||st.over)return false;f.g=0;f.gw=0;const m=tap?1.25:1,E=()=>st.F.filter(e=>e.side!==f.side&&!e.down),A=st.F.filter(e=>e.side===f.side&&!e.down);st.ev.push({k:'ult',f:f.id,role:f.role});
+ if(f.role==='mag')E().forEach(e=>sqHit(st,f,e,f.atk*1.3*m,1));else if(f.role==='vit')A.forEach(a=>a.grd=6*m);
+ else if(f.role==='spi')A.forEach(a=>{const v=Math.round(a.hp0*.2*m);a.hp=Math.min(a.hp0,a.hp+v);st.ev.push({k:'heal',f:a.id,v})});
+ else if(f.role==='agi')for(let i=0;i<4;i++){const e=E();if(e.length)sqHit(st,f,e[Math.floor(sqRnd(st)*e.length)],f.atk*.95*m,1)}
+ else sqHit(st,f,sqTarget(st,f),f.atk*3.2*m,1);return true}
+/* 持ち込み（確 12/16）：非常食＝味方の攻め +30%（12秒）と回復15%／盾＝受ける被害 −60%（8秒）／囮＝相手が4秒止まり奥義ゲージ −40 */
+function sqItem(st,k){if(!st.items[k]||st.over)return false;st.items[k]=0;const A=st.F.filter(f=>f.side===0&&!f.down);st.ev.push({k:'item',i:k});
+ if(k==='feed')A.forEach(a=>{a.buf=12;a.hp=Math.min(a.hp0,a.hp+Math.round(a.hp0*.15))});else if(k==='shield')st.shield=8;else st.F.forEach(f=>{if(f.side===1&&!f.down){f.stun=4;f.g=Math.max(0,f.g-40)}});return true}
+function sqStep(st,dt){if(st.over)return;st.t+=dt;if(st.shield>0)st.shield-=dt;
+ for(const f of st.F){if(f.down||st.over)continue;if(f.buf>0)f.buf-=dt;if(f.grd>0)f.grd-=dt;if(f.stun>0){f.stun-=dt;continue}
+  if(f.g>=100){f.gw+=dt;if(f.side===1?f.gw>1.2:(st.auto&&f.gw>2.5))sqUlt(st,f.id,false)}
+  f.cd-=dt;if(f.cd<=0){f.cd+=f.iv;const t=sqTarget(st,f);if(t){f.g=Math.min(100,f.g+24);sqHit(st,f,t,f.atk*(f.buf>0?1.3:1)*(.9+.2*sqRnd(st)))}}
+  const a0=st.F.some(x=>x.side===0&&!x.down),a1=st.F.some(x=>x.side===1&&!x.down);if(!a0||!a1)st.over={win:a0?0:1}}}
+function sqRun(st,max){while(!st.over&&st.t<(max||240))sqStep(st,.05);return st}
 function run(st,max){while(!st.over&&st.t<(max||300))step(st,.05);return result(st)}
-return{W,H,DEMO,CLS,GLY,STRONG,WEAK,KIND,mult,make,step,order,run,result,formation,rad,alive,active,power,dist}});
+return{W,H,DEMO,gear,sqMake,sqStep,sqUlt,sqItem,sqRun,sqStage,CLS,GLY,STRONG,WEAK,KIND,mult,make,step,order,run,result,formation,rad,alive,active,power,dist}});
