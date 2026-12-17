@@ -50,10 +50,14 @@ const ROUTES={
 
  /* 行き先ではない使い道（場面を出す場所）。点検のために全部ここに書く */
  uses:[
+  {id:'btl',nm:'별동대전 · 전투 자세 4단계 (장비 → 파손 → 찢김 → 쓰러짐)',genres:[],codes:['BT0_gear','BT1_broken','BT2_torn','BT3_down'],src:'確 12/17 ユーザー「体力が減ると装備が壊れ服が破れる」'},
+  {id:'sqcap',nm:'부대전 · 포로가 된 장수 (부대 안)',genres:[],codes:['GR1_hum','GR2_hum','GR3_hum','GR1_gob','GR2_gob','GR3_gob','GR1_orc','GR2_orc','GR3_orc','GR1_trl','GR2_trl','GR3_trl'],src:'確 12/17 ユーザー「負けたヒロインは部隊の中で輪姦される場面」'},
+  {id:'btitem',nm:'전투 중 소모품 (미끼)',genres:[],codes:['UI_bait'],src:'案 12/17'},
+  {id:'labor',nm:'강제 노역 (일터 6곳)',genres:[],codes:['LB_kitchen','LB_nest','LB_smelter','LB_seedbed','LB_butchery','LB_pen'],src:'確 12/17 ユーザー「労役を入れて」'},
   {id:'in',nm:'입고 · 신체검사',genres:['intake','capture'],codes:['KD']},
   {id:'jail',nm:'감옥에 있는 모습 (밥 먹이기)',genres:['feeding'],codes:['ML1','ML1_face','ML2','ML3'],src:'確 12/17'},
   {id:'body',nm:'물 · 관장',genres:['water_feed','enema']},
-  {id:'moon',nm:'보름밤',genres:['fullmoon']},
+  {id:'moon',nm:'보름밤 (25단계 전부)',genres:['fullmoon'],codes:['WM1_vag_pov','WM1b_vag_blood','WM1c_breast_crush','WM2_anal_pov','WM2b_anal_prolapse','WM2c_anal_prolapse','WM2d_prolapse_fuck','WM3_throat','WM3b_throat_choke','WM3x_dt_close','WM6_bite','WM7_goblin_drag','WM8_ds','WM8_m','WM8_m2','WM8_p','WM8b_hang_dry','WM9_back_choke','WM11_punch','WM11b_claw','WM12_slam','WM13_creampie'],src:'訂正 12/17 開発経由ユーザー「なぜ3カットなのか」＝genres.json fullmoon の25段階ぜんぶ'},
   {id:'gift',nm:'선물',genres:['gift']},
   {id:'train',nm:'조교',genres:['torture','gk','pet','pet_after','tx','bug_service','bugs','egg','breeding']},
   {id:'dorm',nm:'숙소',genres:['romance','profile']},

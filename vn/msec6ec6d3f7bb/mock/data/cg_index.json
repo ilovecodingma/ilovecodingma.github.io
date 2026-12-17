@@ -349,6 +349,49 @@
 ],
 "x": [
 "TR_cage",
+"BT0_gear",
+"BT1_broken",
+"BT2_torn",
+"BT3_down",
+"GR1_hum",
+"GR2_hum",
+"GR3_hum",
+"GR1_gob",
+"GR2_gob",
+"GR3_gob",
+"GR1_orc",
+"GR2_orc",
+"GR3_orc",
+"GR1_trl",
+"GR2_trl",
+"GR3_trl",
+"UI_bait",
+"LB_kitchen",
+"LB_nest",
+"LB_smelter",
+"LB_seedbed",
+"LB_butchery",
+"LB_pen",
+"WM1_vag_pov",
+"WM1b_vag_blood",
+"WM1c_breast_crush",
+"WM2_anal_pov",
+"WM2b_anal_prolapse",
+"WM2c_anal_prolapse",
+"WM2d_prolapse_fuck",
+"WM3_throat",
+"WM3b_throat_choke",
+"WM3x_dt_close",
+"WM6_bite",
+"WM7_goblin_drag",
+"WM8_ds",
+"WM8_m",
+"WM8_m2",
+"WM8b_hang_dry",
+"WM9_back_choke",
+"WM11b_claw",
+"WM12_slam",
+"WM13_creampie",
 "BM2_cageM"
 ]
 }
@@ -646,6 +689,25 @@
 ],
 "x": [
 "TR_cage",
+"WM1_vag_pov",
+"WM1b_vag_blood",
+"WM1c_breast_crush",
+"WM2_anal_pov",
+"WM2b_anal_prolapse",
+"WM2c_anal_prolapse",
+"WM2d_prolapse_fuck",
+"WM3_throat",
+"WM3b_throat_choke",
+"WM6_bite",
+"WM7_goblin_drag",
+"WM8_ds",
+"WM8_m",
+"WM8_m2",
+"WM8_p",
+"WM9_back_choke",
+"WM11b_claw",
+"WM12_slam",
+"WM13_creampie",
 "BM2_cageM"
 ]
 }
@@ -672,6 +734,7 @@
 ],
 "fullmoon": [
 "WM0_setup",
+"WM7b",
 "WM8"
 ],
 "gift": [
@@ -916,6 +979,24 @@
 ],
 "x": [
 "TR_cage",
+"WM1_vag_pov",
+"WM1b_vag_blood",
+"WM1c_breast_crush",
+"WM2_anal_pov",
+"WM2b_anal_prolapse",
+"WM2c_anal_prolapse",
+"WM2d_prolapse_fuck",
+"WM3_throat",
+"WM3b_throat_choke",
+"WM6_bite",
+"WM8_ds",
+"WM8_m",
+"WM8_m2",
+"WM9_back_choke",
+"WM11_punch",
+"WM11b_claw",
+"WM12_slam",
+"WM13_creampie",
 "BM2_cageM"
 ]
 }
@@ -1171,6 +1252,7 @@
 ],
 "x": [
 "TR_cage",
+"WM8_ds",
 "BM2_cageM"
 ]
 }
@@ -1191,6 +1273,7 @@
 "DP_hangH"
 ],
 "fullmoon": [
+"WM0_setup",
 "WM8"
 ],
 "gift": [
@@ -1459,6 +1542,7 @@
 ],
 "x": [
 "TR_cage",
+"WM8_ds",
 "BM2_cageM"
 ]
 }
@@ -1472,6 +1556,9 @@
 ],
 "execution": [
 "DP_hangH"
+],
+"fullmoon": [
+"WM0_setup"
 ],
 "gift": [
 "GF1_gift"
@@ -1629,6 +1716,9 @@
 "execution": [
 "DP_hangH"
 ],
+"fullmoon": [
+"WM0_setup"
+],
 "gift": [
 "GF1_gift"
 ],
@@ -1773,6 +1863,9 @@
 ],
 "execution": [
 "DP_hangH"
+],
+"fullmoon": [
+"WM0_setup"
 ],
 "gift": [
 "GF1_gift"
@@ -2409,6 +2502,7 @@
 ],
 "fullmoon": [
 "WM0_setup",
+"WM7b",
 "WM8"
 ],
 "gift": [
@@ -2661,6 +2755,7 @@
 ],
 "fullmoon": [
 "WM0_setup",
+"WM7b",
 "WM8"
 ],
 "gift": [
@@ -2894,6 +2989,7 @@
 ],
 "fullmoon": [
 "WM0_setup",
+"WM7b",
 "WM8"
 ],
 "gift": [
@@ -3191,7 +3287,8 @@
 "ML3"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b"
 ],
 "gift": [
 "GF1_gift"
@@ -3360,7 +3457,8 @@
 "ML3"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b"
 ],
 "gift": [
 "GF1_gift"
@@ -3526,7 +3624,8 @@
 "ML3"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b"
 ],
 "gift": [
 "GF1_gift"
@@ -3691,7 +3790,8 @@
 "ML3"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b"
 ],
 "gift": [
 "GF1_gift"
@@ -3919,7 +4019,8 @@
 "ML3"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b"
 ],
 "gift": [
 "GF1_gift"
@@ -4084,7 +4185,8 @@
 "ML3"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b"
 ],
 "gift": [
 "GF1_gift"
@@ -4241,7 +4343,8 @@
 "ML3"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b"
 ],
 "gift": [
 "GF1_gift"
@@ -4454,6 +4557,10 @@
 ],
 "enema": [
 "EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b"
 ],
 "gift": [
 "GF1_gift"
@@ -4868,6 +4975,10 @@
 "disposal": [
 "DS1_dead"
 ],
+"fullmoon": [
+"WM0_setup",
+"WM7b"
+],
 "smelting": [
 "FX0p_potion",
 "FX0h2_beads",
@@ -4946,6 +5057,10 @@
 "disposal": [
 "DS1_dead"
 ],
+"fullmoon": [
+"WM0_setup",
+"WM7b"
+],
 "smelting": [
 "FX0p_potion",
 "FX0h2_beads",
@@ -5021,6 +5136,10 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b"
 ],
 "smelting": [
 "FX0p_potion",
@@ -5452,13 +5571,16 @@
 "DS1_dead"
 ],
 "enema": [
-"EN0_enema"
+"EN0_enema",
+"EN1_bucket"
 ],
 "feeding": [
 "ML1"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -5490,13 +5612,16 @@
 "DS1_dead"
 ],
 "enema": [
-"EN0_enema"
+"EN0_enema",
+"EN1_bucket"
 ],
 "feeding": [
 "ML1"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -5528,13 +5653,16 @@
 "DS1_dead"
 ],
 "enema": [
-"EN0_enema"
+"EN0_enema",
+"EN1_bucket"
 ],
 "feeding": [
 "ML1"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -5566,13 +5694,16 @@
 "DS1_dead"
 ],
 "enema": [
-"EN0_enema"
+"EN0_enema",
+"EN1_bucket"
 ],
 "feeding": [
 "ML1"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -5604,13 +5735,16 @@
 "DS1_dead"
 ],
 "enema": [
-"EN0_enema"
+"EN0_enema",
+"EN1_bucket"
 ],
 "feeding": [
 "ML1"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -5642,13 +5776,16 @@
 "DS1_dead"
 ],
 "enema": [
-"EN0_enema"
+"EN0_enema",
+"EN1_bucket"
 ],
 "feeding": [
 "ML1"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -5680,13 +5817,16 @@
 "DS1_dead"
 ],
 "enema": [
-"EN0_enema"
+"EN0_enema",
+"EN1_bucket"
 ],
 "feeding": [
 "ML1"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -5718,13 +5858,16 @@
 "DS1_dead"
 ],
 "enema": [
-"EN0_enema"
+"EN0_enema",
+"EN1_bucket"
 ],
 "feeding": [
 "ML1"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -5756,13 +5899,16 @@
 "DS1_dead"
 ],
 "enema": [
-"EN0_enema"
+"EN0_enema",
+"EN1_bucket"
 ],
 "feeding": [
 "ML1"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -5791,10 +5937,13 @@
 "DS1_dead"
 ],
 "enema": [
-"EN0_enema"
+"EN0_enema",
+"EN1_bucket"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -5827,10 +5976,13 @@
 "DS1_dead"
 ],
 "enema": [
-"EN0_enema"
+"EN0_enema",
+"EN1_bucket"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -6009,6 +6161,10 @@
 "DP_hang",
 "DP_hangH"
 ],
+"fullmoon": [
+"WM0_setup",
+"WM7b"
+],
 "smelting": [
 "FX0p_potion"
 ],
@@ -6138,6 +6294,10 @@
 "disposal": [
 "DS1_dead"
 ],
+"fullmoon": [
+"WM0_setup",
+"WM7b"
+],
 "intake": [
 "KD0f_kneel",
 "KD10",
@@ -6253,6 +6413,10 @@
 ],
 "feeding": [
 "ML1"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b"
 ],
 "auction": [
 "SL2_cookA",
@@ -6389,7 +6553,8 @@
 "DP_hangH"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b"
 ],
 "auction": [
 "SL2_cookA",
@@ -6514,10 +6679,13 @@
 "DS1_dead"
 ],
 "enema": [
-"EN0_enema"
+"EN0_enema",
+"EN1_bucket"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -6539,10 +6707,13 @@
 "DS1_dead"
 ],
 "enema": [
-"EN0_enema"
+"EN0_enema",
+"EN1_bucket"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -6563,6 +6734,15 @@
 "disposal": [
 "DS1_dead"
 ],
+"enema": [
+"EN0_enema",
+"EN1_bucket"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
+],
 "auction": [
 "SL2_dispMast"
 ],
@@ -6581,6 +6761,15 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema",
+"EN1_bucket"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -6601,6 +6790,15 @@
 "disposal": [
 "DS1_dead"
 ],
+"enema": [
+"EN0_enema",
+"EN1_bucket"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
+],
 "auction": [
 "SL2_dispMast"
 ],
@@ -6619,6 +6817,15 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema",
+"EN1_bucket"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -6639,6 +6846,14 @@
 "disposal": [
 "DS1_dead"
 ],
+"enema": [
+"EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
+],
 "auction": [
 "SL2_dispMast"
 ],
@@ -6657,6 +6872,14 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -6677,6 +6900,14 @@
 "disposal": [
 "DS1_dead"
 ],
+"enema": [
+"EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
+],
 "auction": [
 "SL2_dispMast"
 ],
@@ -6695,6 +6926,14 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -6715,6 +6954,14 @@
 "disposal": [
 "DS1_dead"
 ],
+"enema": [
+"EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
+],
 "auction": [
 "SL2_dispMast"
 ],
@@ -6733,6 +6980,14 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -6753,6 +7008,14 @@
 "disposal": [
 "DS1_dead"
 ],
+"enema": [
+"EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
+],
 "auction": [
 "SL2_dispMast"
 ],
@@ -6771,6 +7034,14 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -6791,6 +7062,14 @@
 "disposal": [
 "DS1_dead"
 ],
+"enema": [
+"EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
+],
 "auction": [
 "SL2_dispMast"
 ],
@@ -6809,6 +7088,14 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -6829,6 +7116,14 @@
 "disposal": [
 "DS1_dead"
 ],
+"enema": [
+"EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
+],
 "auction": [
 "SL2_dispMast"
 ],
@@ -6847,6 +7142,14 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -6867,6 +7170,14 @@
 "disposal": [
 "DS1_dead"
 ],
+"enema": [
+"EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
+],
 "auction": [
 "SL2_dispMast"
 ],
@@ -6885,6 +7196,14 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_dispMast"
@@ -6907,6 +7226,10 @@
 ],
 "enema": [
 "EN0_enema"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b"
 ],
 "intake": [
 "KD10",
@@ -6944,6 +7267,10 @@
 "execution": [
 "DP_hang",
 "DP_hangH"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b"
 ],
 "intake": [
 "KD10"
@@ -6983,6 +7310,11 @@
 ],
 "execution": [
 "DP_hangH"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "intake": [
 "KD11"
@@ -8154,6 +8486,86 @@
 "x": [
 "TR_cage",
 "BM2_cageM"
+]
+}
+},
+"ayame": {
+"portrait": "cg/ayame/_portrait.webp",
+"hog": null,
+"genres": {
+"disposal": [
+"DS1_dead"
+],
+"enema": [
+"EN0_enema",
+"EN1_bucket",
+"EN2_weigh"
+],
+"feeding": [
+"ML1",
+"ML1_face",
+"ML2",
+"ML3"
+],
+"fullmoon": [
+"WM0_setup",
+"WM7b",
+"WM8"
+],
+"gift": [
+"GF1_gift"
+],
+"intake": [
+"KD0f_kneel",
+"KD10",
+"KD11",
+"KD12",
+"KD5",
+"KD8"
+],
+"smelting": [
+"FX0p_potion",
+"FX0h2_beads",
+"FX0b_sealed",
+"FX2_before",
+"FX2_in"
+],
+"water_feed": [
+"WT1",
+"WT1_water",
+"WT2_weigh",
+"WT2b_vomit"
+],
+"assoc_toilet": [
+"RT1d_lieL",
+"RT2_pee",
+"RT2b_scat"
+],
+"auction": [
+"SL1_wash",
+"SL2_cookA",
+"SL2_dispMast",
+"SL2_market",
+"SL2_ovenS1",
+"SL2_ovenS2",
+"SL2_ovenS3",
+"SL2_ovenS4",
+"SL2_ovenS5",
+"SL2_ovenS5R",
+"SL2_prep",
+"SL2_prepCooked",
+"SL2_tableR",
+"SL2_walk",
+"SL2_walkLine"
+],
+"onahole": [
+"SK_trunkX0_cut",
+"SK_trunkX1_stuff",
+"SK_trunkX2_zip"
+],
+"textbook": [
+"TM1_lecture",
+"TM2_vag"
 ]
 }
 }
