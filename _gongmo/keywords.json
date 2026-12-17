@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-17 10:00",
+ "updated": "2026-12-17 11:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30512,6 +30512,110 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/kovo-youth-elite-player-recruit-2027/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "카트라이더 재출시 CBT 신청",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/kartrider-relaunch-cbt-2026-apply/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "스타링크 위성 1000기 하강·한국 요금",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/starlink-1000-satellites-deorbit-korea-service/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2027 한국 경제성장률 전망",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/korea-economic-growth-rate-2027-outlook/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "나는솔로 35기 방송 시간·다시보기",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/i-am-solo-35-broadcast-time-replay/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "12월 겨울 빛축제 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/winter-light-festivals-december-2026/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "대법원장 탄핵 절차",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/chief-justice-impeachment-procedure-korea/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "메이플스토리 2026 겨울 업데이트 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/maplestory-winter-update-2026-schedule/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "폴리텍 2027 하이테크·전문기술과정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/polytech-hightech-2027-admission/",
    "registered": "2026-12-17",
    "expires": ""
   },
