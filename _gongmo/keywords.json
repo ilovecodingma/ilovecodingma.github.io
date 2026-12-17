@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-17 20:00",
+ "updated": "2026-12-17 21:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30941,6 +30941,32 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/car-tax-annual-prepay-january-2027-discount/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "삼성전자 4분기 배당 기준일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/samsung-electronics-dividend-q4-2026-record-date/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "연말 배당 기준일 확인법",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/year-end-dividend-record-date-change-2026-how-to/",
    "registered": "2026-12-17",
    "expires": ""
   },
