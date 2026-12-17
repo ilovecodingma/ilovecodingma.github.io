@@ -9,7 +9,8 @@ let spd=1,jstep='file',dp=null,wres=false,pop=null,usel=null,hpick=0,asel=null,c
 const P=id=>`cg/${id}/_portrait.webp`;
 const bar=(v,m,c,mk)=>`<div class="bar ${c||''}"><i style="width:${Math.max(0,Math.min(100,v/m*100))}%"></i>${mk||''}</div>`;
 const N=x=>Math.round(x).toLocaleString(),sg=x=>(x>0?'+':'')+N(x);
-const T=u=>CFG.tier[u.t];let dtab='grow',ctab=0,jsort='v',dsort='room';const jimg=u=>codeCG(u.id,['KD0f_kneel','KD5','KD8','KD10'])||anyCG(u.id,['intake'])||P(u.id);const hpw=(u,b,bg,close,img)=>`<div class="mdl" ${bg}><div class="mbox hp"><div class="hpL"><img src="${img}" alt=""><div class="hpN"><i class="gr ${T(u).cl}"></i>${u.nm}<small>${T(u).nm}${u.ty?' · '+u.ty:''}</small></div></div><div class="hpR">${b}<div class="pacts"><button class="btn" ${close}>닫기</button></div></div></div></div>`;const arow=(attr,nm,desc,val,cl)=>`<button class="arow" ${attr}><b class="${cl||''}">${nm}</b><small>${desc||''}</small><span class="n">${val||''}</span></button>`;const TORD={g:0,b:1,r3:2,r2:3,r1:4,o:5};
+const T=u=>CFG.tier[u.t];let dtab='grow',ctab=0,jsort='v',dsort='room';const JFEED={'굶기기':['ML1','ML2','ML3'],'보통':['ML2','ML3','ML1'],'많이 먹이기':['ML3','ML2','ML1']};
+const jimg=u=>codeCG(u.id,JFEED[(S&&C.feedLv(S,'jail')||{}).nm]||JFEED['보통'])||anyCG(u.id,['feeding'])||codeCG(u.id,['KD0f_kneel','KD5','KD8','KD10'])||anyCG(u.id,['intake'])||P(u.id);const hpw=(u,b,bg,close,img)=>`<div class="mdl" ${bg}><div class="mbox hp"><div class="hpL"><img src="${img}" alt=""><div class="hpN"><i class="gr ${T(u).cl}"></i>${u.nm}<small>${T(u).nm}${u.ty?' · '+u.ty:''}</small></div></div><div class="hpR">${b}<div class="pacts"><button class="btn" ${close}>닫기</button></div></div></div></div>`;const arow=(attr,nm,desc,val,cl)=>`<button class="arow" ${attr}><b class="${cl||''}">${nm}</b><small>${desc||''}</small><span class="n">${val||''}</span></button>`;const TORD={g:0,b:1,r3:2,r2:3,r1:4,o:5};
 const TABS=[['hub','던전',1],['jail','감옥',1],['dorm','숙소',1],['army','부대',1],['deck','전쟁',1]],SUB={bm:'hub',trade:'hub',items:'hub',log:'hub',room:'hub',train:'dorm',cond:'dorm',field:'deck',war:'deck'};
 const steps=()=>`<div class="steps">${[['deck','1 편성'],['field','2 배치'],['war','3 전투']].map(([k,t])=>`<button class="${cur===k?'on':''}" data-go="${k}">${t}</button>`).join('<i>→</i>')}</div>`;
 const md=d=>{const m=Math.floor((d-1)/30)%12+1,dd=(d-1)%30+1;return `${m}월 ${dd}일`};
@@ -276,7 +277,7 @@ const PLBG={hub:'BG40',jail:'BG40',dorm:'BG41',room:'BG41',army:'BG31',deck:'BG3
 let bgNow='';function setBg(){const k=(dp&&POPBG[dp.t])?'p_'+dp.t:cur,f=(dp&&POPBG[dp.t])||PLBG[cur]||'BG40';if(k===bgNow)return;bgNow=k;let a=document.getElementById('bgA'),b=document.getElementById('bgB');if(!a){for(const id of['bgA','bgB']){const e=document.createElement('div');e.id=id;e.className='plbg';document.body.prepend(e)}a=document.getElementById('bgA');b=document.getElementById('bgB')}
  const on=a.classList.contains('on')?b:a,off=on===a?b:a,pl=`cg/x_bg/PL_${cur}.webp`,src=`cg/x_bg/${f}.webp`;const im=new Image();im.onload=()=>{on.style.backgroundImage=`url(${pl})`};im.src=pl;on.style.backgroundImage=`url(${src})`;on.classList.add('on');off.classList.remove('on')}
 let lastUse=0;
-function draw(){if(S&&S.bulkOn==null)S.bulkOn=1;if(S&&S.pro===1&&cur!=='title'){S.pro=2;cut={img:'cg/x_bg/BG42.webp',lb:'서장',t:'간수장',l:C.LORD.pro}}if(S.event&&!dp&&!cut&&!S.over){dp={t:'ev',s:'',a:''};envIntro()}if(!cut&&!dp&&!S.over&&cur!=='title'){const st=C.relNews(S);if(st){cut={img:'cg/x_npc/'+st.img+'.webp',lb:'헌터 협회 · 관계 '+st.at,t:st.who,l:[st.open+' 개방']};save()}}setBg();if(cut&&cut.img&&cut.img.startsWith('cg/')&&!cut.img.includes('/_')){const m=cut.img.split('/');S.seen=S.seen||{};(S.seen[m[1]]=S.seen[m[1]]||{})[m[2]]=1}document.getElementById('top').innerHTML=top();
+function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(S&&S.pro===1&&cur!=='title'){S.pro=2;cut={img:'cg/x_bg/BG42.webp',lb:'서장',t:'간수장',l:C.LORD.pro}}if(S.event&&!dp&&!cut&&!S.over){dp={t:'ev',s:'',a:''};envIntro()}if(!cut&&!dp&&!S.over&&cur!=='title'){const st=C.relNews(S);if(st){cut={img:'cg/x_npc/'+st.img+'.webp',lb:'헌터 협회 · 관계 '+st.at,t:st.who,l:[st.open+' 개방']};save()}}setBg();if(cut&&cut.img&&cut.img.startsWith('cg/')&&!cut.img.includes('/_')){const m=cut.img.split('/');S.seen=S.seen||{};(S.seen[m[1]]=S.seen[m[1]]||{})[m[2]]=1}document.getElementById('top').innerHTML=top();
  document.getElementById('tabs').innerHTML=tabs3();
  const m=document.getElementById('main');m.innerHTML=SCR[cur]()+bus3()+(S.over?overv():modal==='settle'?settle():'')+(dp?dpv():'')+(cut?cutv():'')+(toast?`<div class="toast">${toast}</div>`:'');toast='';
  const on=(sel,fn)=>document.querySelectorAll(sel).forEach(b=>b.onclick=e=>fn(b,e));
@@ -384,7 +385,7 @@ function tabs3(){const bd={hub:S.jail.length||'',dorm:S.dorm.filter(u=>(u.busyT|
 
 /* ── 場面（絵の一枚）：絵は切らずに全部見せ、文は横の帯に ── */
 function cutv(){const Q=cut.seq&&cut.seq.length>1?cut.seq:null;if(Q){cut.i=cut.i||0;cut.img=Q[cut.i]}const img=cut.img||BGI('BG40'),last=!Q||cut.i>=Q.length-1;
- return `<div class="cut3 ${cut.img?'':'noimg'}" data-cut="1"><i class="cb" style="background-image:url(${img})"></i><div class="ci"><img src="${img}" alt=""></div>
+ return `<div class="cut3 ${cut.img?'':'noimg'}" data-cut="1"><i class="cb" style="background-image:url(${img})"></i><div class="ci"><img src="${img}" alt="">${cut.faces&&cut.faces.length?`<div class="cf3">${cut.faces.map(f=>`<img src="${f}" alt="">`).join('')}<b class="n">×${N(cut.fn)}</b></div>`:''}</div>
  <div class="cx"><span class="lb">${cut.lb||''}</span><h2>${cut.t||''}</h2>${(last||!Q?cut.l:cut.l.slice(0,1)).map(x=>`<p>${x}</p>`).join('')}${cut.res&&cut.res.length?`<div class="res3">${cut.res.map(([a,b,c])=>`<span><small>${a}</small><b class="n ${c||''}">${b}</b></span>`).join('')}</div>`:''}
  ${Q?`<div class="dots">${Q.map((_,i)=>`<i class="${i<=cut.i?'on':''}"></i>`).join('')}</div>`:''}<span class="nx">${last?ic('x',16):ic('next',16)}</span></div></div>`}
 
@@ -413,7 +414,6 @@ function hub(){const u=jfind(jsel);if(!u){jsel=null;hfile=0;jstep='file'}
    {nm:'정제소',pp:'rm::14',img:NPCI(HEADIMG.lich),coop:C.coopOf(S,'lich'),st:faces(job('ext'),CFG.exits.ext.slots),drop:x=>full('ext')?{lock:'가득'}:{attr:'data-ex="ext"',val:G('ext')}},
    {nm:'모판',pp:'rm::16',img:NPCI(HEADIMG.queen),coop:C.coopOf(S,'queen'),st:faces(S.out.filter(o=>!o.dorm).map(o=>o.u),0)||'비어 있음',drop:x=>({attr:'data-ex="rent"',val:G('rent')})},
    {nm:'제철소',pp:'rm::13',img:NPCI(HEADIMG.smith),coop:C.coopOf(S,'smith'),st:`장비 <b class="n">${S.items.filter(x=>x.k==='gear').length}</b>`,drop:x=>({attr:'data-smelt="1"',val:'장비'})},
-   {nm:'가축 우리',pp:'bulk::o',img:NPCI(HEADIMG.herd),coop:C.coopOf(S,'herd'),st:`<b class="n">${N(C.bulkOf(S).o)}</b>마리`},
    {nm:'노동',pp:'heads',ic:'pick',st:`<b class="n">${(S.disp||[]).length}</b>마리`,drop:x=>({attr:'data-jdisp="1"',val:'일당'})}],
   deep:[{nm:'게이트',pp:'gate',img:BGI('BG38'),pos:'50% 55%',st:`포로 <b class="n">${(S.alien||[]).length}/${C.alienCap(S)}</b>`},
    {nm:foe[1].split(' ')[0]+'령',pp:'rm::31',img:BGI('BG39'),pos:'50% 22%',cls:S.pending||S.raidD<=7?'warn':'',st:foe[S.stage===1?1:0],tag:S.pending?'습격':S.stage===1?'침공 가능':'D-'+S.raidD,tc:S.pending||S.raidD<=7?'r':''},
@@ -434,7 +434,8 @@ function hub(){const u=jfind(jsel);if(!u){jsel=null;hfile=0;jstep='file'}
   ${row('지상',F.top)}
   <div class="fl"><span class="fn">B1 감옥</span><div class="cor"><i class="cbg" style="background-image:url(${BGI('PL_jail')})"></i>
    <div class="corh"><b>감옥</b><span class="n">${S.jail.length} / ${CFG.jailCap}</span>${S.jail.length?`<span class="n r" title="하루 방치 손해">−${N(f.idle)} G/일</span>`:''}<i class="sp"></i><button class="hb3" data-pp="flv" title="먹이">${ic('feed',15)}${C.feedLv(S,'jail').nm}</button><button class="hb3" data-go="jail" title="명단">${ic('list',15)}명단</button></div>
-   <div class="cells ${list.length>14?'many':''}">${cells}</div>${stock3()}</div></div>
+   <div class="cells ${list.length>14?'many':''}">${cells}</div></div></div>
+  ${yard3(u)}
   ${row('',F.b1)}${row('B2 시설',F.b2)}${row('심부',F.deep)}
  </section><aside class="hs3">${side}<button class="reset3" id="reset">새 게임</button></aside></div>${u&&(hfile||jstep!=='file')?jpop(u):''}`}
 
@@ -535,6 +536,7 @@ function assoc3(){
  const u=jfind(jsel),r=S.rel,nx=LADDER.find(x=>x.at>r),cur0=[...LADDER].reverse().find(x=>x.at<=r)||LADDER[0],
   G=k=>N(C.price(S,u,k))+' G',vq=u&&C.verdictQuote(S,u),
   R=[{k:'teach',nm:'교재 대여',img:u&&anyCG(u.id,SENDCG.teach)||NPCI('N03_envoy'),attr:'data-ex="teach"',val:()=>G('teach'),st:'하루 · 돌아옴'},
+   {k:'banq',nm:'연회 · 소모품',img:BGI('MASS_pen'),pp:'bulk::o',st:(q=>q?`${C.HERD.o[q.lv].nm} ${C.preqHave(S,'banq')} / ${q.n} · D-${Math.max(0,q.due-S.day)}`:'요청 없음')(C.preqOf(S).banq),nosel:1},
    {k:'organ',nm:'장기',img:u&&anyCG(u.id,SENDCG.organ)||NPCI('N05_doctor'),attr:'data-ex="organ"',val:()=>G('organ'),st:'매수된 의사'},
    {k:'auction',nm:'VVIP 경매',img:u&&anyCG(u.id,['auction'])||NPCI('N04_broker'),attr:'data-ex="auction"',val:()=>G('auction'),st:'브로커'},
    {k:'lab',nm:'연구소',img:u&&anyCG(u.id,SENDCG.lab)||BGI('BG35'),attr:'data-ex="lab"',val:()=>'헬하운드 +3',st:`${C.slotsUsed(S,'lab')} / ${CFG.exits.lab.slots}`,full:C.slotsUsed(S,'lab')>=CFG.exits.lab.slots},
@@ -688,19 +690,51 @@ function bind3f(on,res){
 
 /* ===== v3-g：在庫（数で持つ子）・使い道ごとの値・欲しい数値 =====
    12/17 ユーザー：オレンジ・汎用は数百・数千になり得る資源／使い道ごとに見せる値を変える／使う側が欲しい数値を示す／戦闘力＝能力＋装備 */
-let bqty=10;const POOL3=C.pool(GD);
-function stock3(){const B=C.bulkOf(S),add=S.last&&S.last.bulk;
- return `<div class="stk3">${C.BULKT.map(t=>`<button class="stk ${B[t]?'':'zero'}" data-pp="bulk::${t}"><span class="sf">${(POOL3[t]||[]).slice(0,3).map(h=>`<img src="${P(h.id)}" alt="">`).join('')}</span><span class="sn">${CFG.tier[t].nm}</span><b class="n">×${N(B[t])}</b>${add&&add[t]?`<em class="n">+${add[t]}</em>`:''}</button>`).join('')}</div>`}
-const MASS3={fodder:['여물 솥','GBR_mass'],kill:['집단 도축','MASS_gas'],bury:['생매장','MASS_bury']};
-V3P.bulk=()=>{const t=dp.a,B=C.bulkOf(S),have=B[t],n=Math.min(bqty,have),T0=CFG.tier[t];if(!T0)return'';
- const q=k=>C.bulkQuote(S,t,k,n),qk=q('kill'),qf=q('fodder'),qb=q('bury');
- const act=(k,L,cls)=>`<button class="ea ${cls||''} ${n?'':'off'}" data-bmass="${k}"><img src="${BGI(MASS3[k][1])}" alt=""><b>${MASS3[k][0]}</b>${L.filter(Boolean).map(x=>`<span class="n">${x}</span>`).join('')}</button>`;
- return box3(`<div class="f3L"><img src="${BGI('GBR_mass')}" alt=""></div><div class="f3R">${xbtn('data-pp=""')}
-  <div class="f3h"><i class="gr ${T0.cl}"></i><h1>${T0.nm}</h1><b class="n f3v">×${N(have)}</b></div>
-  <div class="bfaces">${(POOL3[t]||[]).slice(0,14).map(h=>`<img src="${P(h.id)}" alt="" loading="lazy">`).join('')}</div>
-  <div class="bq"><small>몇 마리</small>${[1,10,50,100].map(v=>`<button class="${bqty===v?'on':''}" data-bqty="${v}">${v}</button>`).join('')}<button class="${bqty>=1e8?'on':''}" data-bqty="all">전부</button><b class="n">${N(n)}</b></div>
-  <div class="eas">${act('fodder',['병영 고기 +'+N(qf.kg)+' kg'])}${act('kill',['+'+N(qk.g)+' G',qk.gob?'고블린 +'+N(qk.gob):''],'ok')}${act('bury',['공포 +'+qb.fear+' · 복종 +'+qb.obe],'x')}</div>
-  <div class="row3"><button class="btn" data-bpull="${t}">1마리 꺼내기 → ${t==='o'?'우리':'감옥'}</button>${t==='o'&&S.pen.length?`<button class="btn" data-pp="rm::17">꺼낸 ${S.pen.length}마리</button>`:''}</div></div>`,'env3 bulk3')};
+let bqty=10,btier='o';const POOL3=C.pool(GD),YN={o:'소모품',r1:'범용 일반',r2:'범용 중급',r3:'범용 고급'},GENT=['r1','r2','r3'];
+/* 畜舎（12/17 ユーザー）：消耗品は分類しない＝捕まえて来る一枚だけ → 牢ではなく畜舎に縛っておく → 欲しい所へ納品。汎用も（牢からも）入れられ、ネームドは人物のまま繋げる。
+   頭数が多いほど健康が速く落ちる。調教は群れごとで、消耗品用と汎用用は別（使い道が違う） */
+const ybar=(v,m,c)=>`<i class="yb ${c||''}"><i style="width:${m?Math.min(100,v/m*100):0}%"></i></i>`;
+const ywant=(nm,v,m,un)=>`<span class="yw"><small>${nm}</small>${ybar(v,m)}<b class="n">${N(Math.round(v))} / ${N(m)}${un}</b></span>`;
+const hcl=c=>c<C.PENDIE?'r':c<70?'w':'k',tsum=t=>{const T=C.tameOf(S,t);return T[1]+T[2]};
+function yard3(u){const B=C.bulkOf(S),W=C.bulkWants(S),add=S.last&&S.last.bulk,gen=GENT.reduce((a,t)=>a+C.penN(S,t),0),Q=C.preqOf(S),can=!!u&&!S.pen.includes(u),co=C.penCond(S,'o'),rot=C.penRot(S);
+ return `<div class="fl fly"><span class="fn">우리</span><button class="yd3 ${u?(can?'drop':'dim'):''}" ${u?(can?`data-bput="${u.u}"`:'disabled'):'data-pp="bulk::o"'}>
+  <i class="ydi" style="background-image:url(${BGI('MASS_pen')})"></i><span class="ydn"><b>가축 우리</b>${pips(C.coopOf(S,'herd'))}</span>
+  <span class="ydc"><small>소모품</small><b class="n">×${N(C.penN(S,'o'))}</b>${add&&add.o?`<em class="n">+${add.o}</em>`:''}</span>
+  ${gen?`<span class="ydc"><small>범용</small><b class="n">×${N(gen)}</b></span>`:''}${S.pen.length?`<span class="ydc"><small>네임드</small><b class="n">×${S.pen.length}</b></span>`:''}
+  <span class="ydc yh"><small>건강 <i class="n r">−${rot}/일</i></small><b class="n ${hcl(co)}">${Math.round(co)}</b>${ybar(co,100,hcl(co))}</span><i class="sp"></i>
+  ${u?`<span class="rv n">${can?'묶어 둔다':''}</span>`:`<span class="ydw">${ywant('병영 고기',W.army.need-W.army.lack,W.army.need,' kg')}${ywant('비료밭 마력',W.fert.have,W.fert.need,'')}${Q.banq?ywant('협회 연회',C.preqHave(S,'banq'),Q.banq.n,''):''}${Q.slave?ywant('노예 묶음',C.preqHave(S,'slave'),Q.slave.n,''):''}</span>`}</button></div>`}
+/* 捕まえて来た一枚（専用の絵が来るまで：ゲートの絵＋顔の列） */
+function arrive3(n){const L=POOL3.o||[],o=S.day%Math.max(1,L.length),d=S.last&&S.last.pen&&S.last.pen.dead;cut={img:BGI('BG38'),lb:'포획',t:`소모품 ${N(n)}마리`,l:[],res:[['가축 우리','×'+N(C.penN(S,'o')),'k'],...(d?[['우리에서 죽음','−'+N(d),'r']]:[])],faces:[...L.slice(o),...L.slice(0,o)].slice(0,Math.min(n,7)).map(h=>P(h.id)),fn:n}}
+V3P.bulk=()=>{const B=C.bulkOf(S),W=C.bulkWants(S),Q=C.preqOf(S);let t=btier;if(!C.BULKKG[t]||(t!=='o'&&!C.penN(S,t)))t=btier='o';
+ const Tm=C.tameOf(S,t),H=C.herdOf(t),have=B[t],all=C.penN(S,t),n=Math.min(bqty,have),co=C.penCond(S,t),rot=C.penRot(S),qk=C.bulkQuote(S,t,'kill',n),hA=Math.min(C.bulkHeads(S,t,'army'),have),hF=Math.min(C.bulkHeads(S,t,'fert'),have);
+ const tl=(attr,img,nm,L,cls,cnt)=>`<button class="ea ${cls||''}" ${attr}><img src="${img}" alt="">${cnt?`<em class="eq n">${cnt}</em>`:''}<b>${nm}</b>${L.filter(Boolean).join('')}</button>`,ln=x=>`<span class="n">${x}</span>`;
+ const army=tl(hA?'data-bdel="army"':'disabled',BGI('GBR_mass'),'병영',[ln(`고기 ${N(W.army.need-W.army.lack)} / ${N(W.army.need)} kg`),ybar(W.army.need-W.army.lack,W.army.need),...W.army.units.filter(x=>x.lack>0).slice(0,2).map(x=>ln(`${C.TROOP[x.k].nm} ${x.have} / ${x.need}`))],hA?'':'off',hA?N(hA)+'마리':'');
+ const fert=tl(hF?'data-bdel="fert"':'disabled',BGI('MASS_bury'),'비료밭',[ln(`마력 ${N(W.fert.have)} / ${N(W.fert.need)}`),ybar(W.fert.have,W.fert.need),ln(`수확 +${N(C.FERT.pay)} G`)],hF?'':'off',hF?N(hF)+'마리':'');
+ const rk=t==='o'?'banq':'slave',q=Q[rk],rh=C.preqHave(S,rk),rimg=NPCI(t==='o'?'N02_assoc_chairman':'N04_broker'),rnm=C.PREQ[rk].nm;
+ const req=rk==='banq'&&!S.pact?tl('disabled',rimg,rnm,[ln(`${ic('lock',12)} 밀약`)],'off'):!q?tl('disabled',rimg,rnm,[ln('요청 없음')],'off')
+  :tl(rh>=q.n?`data-bpreq="${rk}"`:'disabled',rimg,rnm,[ln(`${H[q.lv].nm} ${N(rh)} / ${q.n}`),ybar(rh,q.n),ln(`${rk==='banq'?'+'+N(q.n*q.pay)+' G':'마리당 '+N(C.slavePay(S,t,q.lv))+' G'} · D-${Math.max(0,q.due-S.day)}`)],rh>=q.n?'ok':'off',q.n+'마리');
+ const n1=Math.min(bqty,B[t]),n2=Math.min(bqty,Tm[1]),timg=t==='o'?BGI('MASS_pen'):(POOL3[t]&&POOL3[t][0]?jimg({id:POOL3[t][0].id}):BGI('MASS_pen'));
+ const herd=tl(n1?'data-bherd="1"':'disabled',timg,H[1].nm,[ln(`익힌 ×${N(Tm[1])}`)],(n1?'':'off')+(t==='o'?'':' gz'),n1?N(n1)+'마리':'')+tl(n2?'data-bherd="2"':'disabled',timg,H[2].nm,[ln(`익힌 ×${N(Tm[2])}`)],(n2?'':'off')+(t==='o'?' p2':' gz'),n2?N(n2)+'마리':'');
+ const grind=t!=='o'?'':tl(n?'data-bmass="grind"':'disabled',EVI('t6grind_1_calf'),'분쇄기',[ln(`고블린 +${N(n*3)}`)],(n?'':'off')+' x',n?N(n)+'마리':'');
+ const kill=tl(n?'data-bmass="kill"':'disabled',BGI('MASS_gas'),'집단 도축',[ln(`+${N(qk.g)} G`),qk.gob?ln(`고블린 +${N(qk.gob)}`):''],(n?'':'off')+' x',n?N(n)+'마리':'');
+ const tabs=C.BULKT.filter(x=>x==='o'||C.penN(S,x));
+ return box3(`<div class="f3L"><img src="${BGI('MASS_pen')}" alt=""></div><div class="f3R">${xbtn('data-pp=""')}
+  <div class="f3h"><i class="gr ${CFG.tier[t].cl}"></i><h1>가축 우리</h1><small>${YN[t]}</small><b class="n f3v">×${N(all)}</b></div>
+  <div class="yhp"><small>건강</small>${ybar(co,100,hcl(co))}<b class="n ${hcl(co)}">${Math.round(co)}</b><span class="n r">−${rot} / 일</span><span class="n">살 ${C.bulkKg(S,t)} kg · 마력 ${C.bulkMana(S,t)}</span></div>
+  ${tabs.length>1?`<div class="tabs3 t3b">${tabs.map(x=>`<button class="${t===x?'on':''}" data-btier="${x}">${YN[x]} <span class="n">${N(C.penN(S,x))}</span></button>`).join('')}</div>`:''}
+  <h4 class="h4">납품</h4><div class="eas ey">${army}${fert}${req}</div>
+  <h4 class="h4">조교 · 처분<span class="bq">${[1,10,50,100].map(v=>`<button class="${bqty===v?'on':''}" data-bqty="${v}">${v}</button>`).join('')}<button class="${bqty>=1e8?'on':''}" data-bqty="all">전부</button></span></h4><div class="eas ey ${t==='o'?'e4':''}">${herd}${grind}${kill}</div>
+  <div class="row3"><button class="btn" data-bpull="${t}">1마리 → 감옥</button>${S.pen.slice(0,10).map(x=>`<button class="ypk" data-rpick="${x.u}" title="${x.nm}"><img src="${P(x.id)}" alt=""><i class="ct ${T(x).cl}"></i>${ybar(x.dur,x.durMax,hcl(100*x.dur/x.durMax))}</button>`).join('')}</div></div>`,'env3 bulk3')};
+/* 入荷の分類（確 12/16：身体検査→宿舎／牢／すぐ屠る）。汎用だけ「畜舎に縛っておく」を足す（案）。消耗品はここを通らない */
+V3P.in=()=>{const L=(dp.L||[]).filter(x=>[...S.jail,...S.pen].some(y=>y.u===x.u)&&!x.sorted),u=L[0];if(!u){dp=null;return ''}if(!u.insp)C.inspect(S,u.u);
+ const img=codeCG(u.id,['UH4_check','KD0f_kneel','KD5','KD8','KD10'])||anyCG(u.id,['intake'])||P(u.id),full=S.dorm.length>=C.dormCap(S),w=C.weigh(u),inPen=S.pen.includes(u),jfull=inPen&&S.jail.length>=CFG.jailCap,rest=L.slice(1);
+ const ch=(k,nm,im,val,cls,dis)=>`<button class="ea ${cls||''} ${dis?'off':''}" data-in3="${k}:${u.u}"><img src="${im}" alt=""><b>${nm}</b><span class="n">${val}</span></button>`;
+ return box3(`<div class="f3L"><img src="${img}" alt=""></div><div class="f3R"><div class="f3h"><i class="gr ${T(u).cl}"></i><h1>${u.nm}</h1><small>${T(u).nm}${u.ty?' · '+u.ty:''} · ${w.cm} cm · ${w.kg} kg</small><b class="n f3v">${N(C.value(u))}<small> G</small></b></div>
+  <div class="inq">${L.map((x,i)=>`<img class="${i?'':'on'}" src="${P(x.id)}" alt="">`).join('')}<span class="n">${L.length}</span><i class="sp"></i>${u.useN?'':`<button class="b3i" data-capuse="${u.u}">${ic('heart',15)}범하기</button>`}</div>
+  <div class="chips3 flat">${C.traits(u).map(t=>`<span>${t}</span>`).join('')}</div>
+  <div class="f3g"><div>${gauge('내구',u.dur,u.durMax,'k')}${gauge('지능',u.int,100,'')}${gauge('복종',u.obe,100,'g')}${gauge('수치',u.shame,100,'c')}</div><div>${[['근력','str'],['체력','vit'],['마력','mag'],['민첩','agi']].map(([n,i])=>gauge(n,u.st[i],100,'')).join('')}</div></div>
+  <div class="eas">${ch('dorm','숙소',P(u.id),S.dorm.length+' / '+C.dormCap(S),'ok',full)}${ch('jail','감옥',jimg(u),S.jail.length+' / '+CFG.jailCap,'',jfull)}${ch('yard','우리',BGI('MASS_pen'),'×'+N(C.penAll(S)))}${ch('meat','도축',anyCG(u.id,SENDCG.meat)||NPCI('F06_orc_butcher'),'+'+N(C.price(S,u,'meat'))+' G','x')}</div>
+  ${rest.length?`<div class="row3"><button class="btn" data-in3="all:0">나머지 ${rest.length}마리 → 감옥</button><button class="btn" data-in3="ally:0">전부 → 우리</button></div>`:''}</div>`,'env3 in3','')};
 /* 牢の個人記録：使い道ごとに値と送り先を分ける */
 const USE3={meat:['고기 · 처분',['meat','cook','ext','unit','smelt','trib']],body:['몸 팔기',['rent','bm','teach','auction','organ','lab','verdict']],raise:['키우기',['dorm','disp']]};
 const pwline=u=>{const s=u.st,sum=s.str+s.vit+s.mag+s.agi+s.spi,g=C.gearOf(u);return `<div class="pth"><span>능력 합<b class="n">${sum}</b></span><span>장비<b class="n">+${g}</b></span><span>전투력<b class="n k">${C.power(u)}</b></span></div>`};
@@ -709,7 +743,7 @@ function jfile3(u){if(!USE3[ftab]&&ftab!=='rec')ftab='meat';const w=C.weigh(u),D
   :ftab==='body'?`<div class="f3g"><div>${gauge('복종',u.obe,100,'g')}${gauge('수치',u.shame,100,'c')}${gauge('공포',u.fear,100,'r')}${gauge('지능',u.int,100,'')}</div><div>${Object.keys(PN).map(x=>gauge(PN[x],u.part[x],100,'w')).join('')}</div></div>`
   :ftab==='raise'?`${pwline(u)}<div class="f3g"><div>${gauge('근력',u.st.str,100,'')}${gauge('체력',u.st.vit,100,'')}${gauge('마력',u.st.mag,100,'')}</div><div>${gauge('민첩',u.st.agi,100,'')}${gauge('정신',u.st.spi,100,'')}${gauge('내구',u.dur,u.durMax,'k')}</div></div>`:'';
  const pane=ftab==='rec'?`<div class="rec3">${seen.map(f=>`<img src="cg/${u.id}/${f}" data-rec="cg/${u.id}/${f}" alt="" loading="lazy">`).join('')||'<i class="none3">—</i>'}</div>`
-  :`<div class="dgrid">${USE3[ftab][1].map(k=>all.find(d=>d.k===k)).filter(Boolean).map(d=>dtile(u,d)).join('')}</div>${ftab==='meat'?`<div class="row3">${u.insp?'':`<button class="btn" data-insp="1">신체검사</button>`}<button class="btn" data-js="body">물 · 관장</button></div>`:ftab==='body'&&(u.truth||0)<3?'<div class="row3"><button class="btn" data-paper="1">순직 기사</button></div>':''}`;
+  :`<div class="dgrid">${USE3[ftab][1].map(k=>all.find(d=>d.k===k)).filter(Boolean).map(d=>dtile(u,d)).join('')}</div>${ftab==='meat'?`<div class="row3">${u.insp?'':`<button class="btn" data-insp="1">신체검사</button>`}<button class="btn" data-js="body">물 · 관장</button>${S.pen.includes(u)?`<button class="btn" data-pout="${u.u}">감옥으로</button>`:`<button class="btn" data-bput="${u.u}">우리에 묶어 둔다</button>`}</div>`:ftab==='body'&&(u.truth||0)<3?'<div class="row3"><button class="btn" data-paper="1">순직 기사</button></div>':''}`;
  return box3(`<div class="f3L"><img src="${jimg(u)}" alt=""></div>
  <div class="f3R">${xbtn('data-js=""')}
   <div class="f3h"><i class="gr ${T(u).cl}"></i><h1>${u.nm}</h1><small>${T(u).nm}${u.ty?' · '+u.ty:''}</small><b class="n f3v">${N(C.value(u))}<small> G</small></b></div>
@@ -729,10 +763,22 @@ function dfile3(u){const now=C.now(S),k=C.sellOrKeep(S,u),m=C.mateOf(S,u),g=C.go
   <div class="tabs3 t3b">${[['grow','육성'],['use','이용'],['out','출하 · 처분']].map(([x,n])=>`<button class="${dtab===x?'on':''}" data-dtab="${x}">${n}</button>`).join('')}</div>
   ${vals}<div class="f3p"><div class="dgrid">${pane}</div></div>`}
 function bind3g(on,res){
- on('[data-bqty]',b=>{bqty=b.dataset.bqty==='all'?1e9:+b.dataset.bqty;draw()});
- on('[data-bmass]',b=>{const k=b.dataset.bmass,t=dp.a,r=C.bulkMass(S,t,k,bqty);if(!r.ok){res(r);return}
-  cut={img:BGI(MASS3[k][1]),lb:MASS3[k][0],t:`${CFG.tier[t].nm} ${N(r.n)}마리`,l:[],res:k==='kill'?[['자금','+'+N(r.g)+' G','k'],...(r.gob?[['고블린','+'+N(r.gob),'k']]:[])]:k==='fodder'?[['병영 고기','+'+N(r.kg)+' kg','k']]:[['공포','+'+r.fear,'r'],['복종','+'+r.obe,'k']]};save();draw()});
- on('[data-bpull]',b=>{const r=C.bulkPull(S,GD,b.dataset.bpull);if(r.ok)toast=r.u.nm;res(r)});
+ const done=(img,lb,t,chips)=>{cut={img,lb,t,l:[],res:chips};save();draw()};
+ on('[data-bqty]',b=>{bqty=b.dataset.bqty==='all'?1e9:+b.dataset.bqty;draw()});on('[data-btier]',b=>{btier=b.dataset.btier;draw()});
+ on('[data-bmass]',b=>{const k=b.dataset.bmass,r=C.bulkMass(S,btier,k,bqty);if(!r.ok){res(r);return}
+  k==='grind'?done(EVI('t6grind_1_calf'),'분쇄기',`${YN[btier]} ${N(r.n)}마리`,[['고블린','+'+N(r.gob),'k']]):done(BGI('MASS_gas'),'집단 도축',`${YN[btier]} ${N(r.n)}마리`,[['자금','+'+N(r.g)+' G','k'],...(r.gob?[['고블린','+'+N(r.gob),'k']]:[])])});
+ on('[data-bdel]',b=>{const k=b.dataset.bdel,r=C.bulkMass(S,btier,k);if(!r.ok){res(r);return}
+  k==='army'?done(BGI('GBR_mass'),'납품 — 병영',`${YN[btier]} ${N(r.n)}마리`,[['병영 고기','+'+N(r.kg)+' kg','k']]):done(BGI('MASS_bury'),'납품 — 비료밭',`${YN[btier]} ${N(r.n)}마리`,[['마력','+'+N(r.mana),'k'],...(r.crop?[['수확','+'+N(r.crop)+' G','k']]:[])])});
+ on('[data-bherd]',b=>{const r=C.herdTrain(S,btier,+b.dataset.bherd,bqty);if(!r.ok){res(r);return}done(BGI('MASS_pen'),'조교 — 가축 우리',`${r.nm} · ${YN[btier]} ${N(r.n)}마리`,[['익힌','+'+N(r.n-r.lost),'k'],...(r.lost?[['못 쓰게 됨','−'+r.lost,'r']]:[])])});
+ on('[data-bpreq]',b=>{const k=b.dataset.bpreq,r=C.preqFill(S,k);if(!r.ok){res(r);return}done(k==='banq'?BGI('MASS_pen'):BGI('BM_girl'),'납품 — '+C.PREQ[k].nm,`${k==='banq'?'소모품':'범용'} ${r.n}마리`,[['자금','+'+N(r.g)+' G','k'],...(r.rel?[['관계','+'+r.rel,'k']]:[])])});
+ on('[data-bpull]',b=>{const r=C.bulkPull(S,GD,b.dataset.bpull);if(r.ok)toast=r.u.nm+' → 감옥';res(r)});
+ on('[data-bput]',b=>{const r=C.bulkPut(S,+b.dataset.bput);if(r.ok){jsel=null;hfile=0;jstep='file';toast='우리에 묶어 뒀다'}res(r)});
+ on('[data-pout]',b=>{const r=C.penOut(S,+b.dataset.pout);if(r.ok)toast='감옥으로 옮겼다';res(r)});
+ on('[data-in3]',b=>{const[k,id]=b.dataset.in3.split(':'),L=(dp&&dp.L)||[],x=L.find(y=>y.u===+id),toJail=y=>{if(S.pen.some(z=>z.u===y.u))C.penOut(S,y.u)};
+  if(k==='all'){L.filter(y=>!y.sorted).forEach(y=>{toJail(y);y.sorted=1});dp=null}
+  else if(k==='ally'){L.filter(y=>!y.sorted).forEach(y=>{if(C.bulkPut(S,y.u).ok)y.sorted=1});dp=null}
+  else{if(x)x.sorted=1;if(k==='dorm')toast=(C.toDorm(S,+id).msg)||'숙소로 올렸다';else if(k==='jail'){if(x)toJail(x)}else if(k==='meat'){const r=C.send(S,+id,'meat');toast=r.ok?`도축 +${N(r.g)} G`:(r.msg||'')}else if(k==='yard'){const r=C.bulkPut(S,+id);toast=r.ok?'우리에 묶어 뒀다':(r.msg||'')}}save();draw()});
+ on('[data-sor]',b=>{const r=C.sortie(S,GD,b.dataset.sor);if(r.ok){dp=null;const g=r.got;cut={img:BGI('BG37'),lb:'지상 습격',t:r.nm,l:[],res:[['가축 우리','+'+N(r.bulk),'k'],['범용 · 네임드','+'+g.length,'k'],['병력','−'+N(r.lost),'r'],...(r.used?[['방패 · 미끼','−'+r.used,'r']]:[])],faces:r.bulk?(POOL3.o||[]).slice(0,Math.min(r.bulk,9)).map(h=>P(h.id)):null,fn:r.bulk};if(g.length)dp={t:'in',L:g}}res(r)});
 }
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
@@ -743,11 +789,12 @@ if(q.get('c')){const k='orc',L=S.stock[k];L.length=0;const hh=GD.heroines.find(x
 if(q.get('j')){jsel=[...S.jail,...S.pen][0].u;jstep=q.get('j')==='1'?'file':q.get('j')}
 if(q.get('mo')){S.me.lv=+q.get('mo');S.moonD=0}if(q.get('ti')){S.title=+q.get('ti');S.troops.dog=9000;S.me.lv=6}if(q.get('evn')==='m')S.event={t:'month',i:0};else if(q.get('evn')){S.event=q.get('evn')==='f'?{t:'fdef',hk:'cook',pw:150}:{t:'envoy',i:+q.get('evn')}}if(q.get('yan')){while(S.dorm.length<2&&S.jail.length)C.toDorm(S,S.jail[0].u);if(S.dorm[1]){S.dorm[1].truth=3;S.dorm[1].aff=80}}if(q.get('ge')){const a=[...S.jail,...S.pen];C.smelt(S,a[0].u);C.smelt(S,a[1].u);if(S.jail[0])C.toDorm(S,S.jail[0].u)}
 if(q.get('bc'))bmc=q.get('bc');
-if(q.get('w')){const B=C.bulkOf(S);B.o=137;B.r1=41;B.r2=12;B.r3=5}if(q.get('rel')){S.pact=1;S.rel=+q.get('rel');S.relSeen=S.rel}if(q.get('np')){S.pact=0;S.rel=0}
+if(q.get('w')){C.bulkStart(S);C.penAdd(S,'o',120);C.penAdd(S,'r1',14);S.pcond.o=58;C.tameOf(S,'o')[1]=8;C.tameOf(S,'o')[2]=2;C.tameOf(S,'r1')[1]=5;C.preqOf(S).banq={n:6,lv:1,pay:60,due:S.day+5};S.preq.slave={n:5,lv:1,due:S.day+7}}if(q.get('rel')){S.pact=1;S.rel=+q.get('rel');S.relSeen=S.rel}if(q.get('np')){S.pact=0;S.rel=0}
 if(q.get('ov')){S.over=q.get('ov')==='2'?'작위전에서 간수장이 쓰러졌다.':'카르마가 가득 찼다 — 협회의 총공격. 마왕이 직접 나서 전부 죽이고 지상을 지배한다.'}
 if(q.get('pp')){const[t,st,a]=q.get('pp').split(':');dp={t,s:st||'',a:a||''};if(t==='d'&&S.dorm[0])dsel=S.dorm[0].u;if(t==='in')dp.L=S.jail.slice(0,3);if(t==='dm'&&S.demons&&S.demons[0])dp.a=S.demons[0].id}
 if(q.get('p')){const p=q.get('p');pop=p==='hero'?{s:'hero',h:S.specials.find(h=>!h.hero).i}:{s:p,k:'orc'}}
 draw();
+if(q.get('arr')){arrive3(+q.get('arr'));dp={t:'in',L:(q.get('arr')>50?S.jail.filter(u=>u.t==='b'):S.jail.filter(u=>u.t!=='o')).slice(-3)};draw()}
 if(q.get('k'))for(const sel of q.get('k').split('|')){const e=document.querySelector(sel);if(!e){document.title='NOSEL '+sel;console.log('NOSEL',sel);break}e.click()}
-if(!q.get('t')&&!q.get('w'))setInterval(()=>{if(!spd||modal||cut||pop||dp||jsel||sc||S.B||S.pending||S.over)return;const d0=S.day,r=C.tick(S,GD,10*spd);if(S.day!==d0&&S.last&&S.last.in&&S.last.in.length){dp={t:'in',L:S.last.in};save();draw();return}const c=document.getElementById('clk');if(r.ev.length){toast=r.ev[r.ev.length-1];save();draw()}else if(c)c.textContent=C.clock(S);if(S.hm%60===0)save()},1000);
+if(!q.get('t')&&!q.get('w'))setInterval(()=>{if(!spd||modal||cut||pop||dp||jsel||sc||S.B||S.pending||S.over)return;const d0=S.day,r=C.tick(S,GD,10*spd);if(S.day!==d0&&S.last){const bk=S.last.bulk;if(bk&&bk.o)arrive3(bk.o);if(S.last.in&&S.last.in.length)dp={t:'in',L:S.last.in};if(cut||dp){save();draw();return}}const c=document.getElementById('clk');if(r.ev.length){toast=r.ev[r.ev.length-1];save();draw()}else if(c)c.textContent=C.clock(S);if(S.hm%60===0)save()},1000);
 })();
