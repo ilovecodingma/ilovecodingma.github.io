@@ -1,10 +1,10 @@
 {
- "at": "2026-12-18 04:30",
+ "at": "2026-12-18 05:30",
  "nitems": 523,
  "cands": [
   {
    "kw": "결혼",
-   "nsrc": 9,
+   "nsrc": 8,
    "srcs": [
     "SBS",
     "뉴시스",
@@ -12,11 +12,10 @@
     "세계일보",
     "연합뉴스",
     "조선일보",
-    "한겨레",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 15,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -42,17 +41,16 @@
   },
   {
    "kw": "사랑",
-   "nsrc": 7,
+   "nsrc": 6,
    "srcs": [
     "SBS",
     "뉴시스",
     "세계일보",
     "연합뉴스",
     "조선일보",
-    "한겨레",
     "한국경제"
    ],
-   "n": 14,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -146,6 +144,40 @@
    ]
   },
   {
+   "kw": "아들",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "차화연, 아들 위해 정치적 야심…’시고르 아모르’ 특별출연",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135217059/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "전인화, 아들 이렇게 잘생겼어?…장혁 닮은 외모 ‘깜짝’ (편스토랑)",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135216771/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "전인화♥유동근 아들, 장혁 닮은꼴…첫 동반 예능 출연 (편스토랑)",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135216727/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "28개월에 자폐 진단 받았던 아들, 재검 뒤 바뀐 반전…수학 상위 1.85%",
+     "link": "https://www.segye.com/newsView/20261208516239"
+    }
+   ]
+  },
+  {
    "kw": "깜짝",
    "nsrc": 5,
    "srcs": [
@@ -214,40 +246,6 @@
    ]
   },
   {
-   "kw": "아이유",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "아이유, 내년 1월 6집 발매…6년 만 정규앨범",
-     "link": "https://www.yna.co.kr/view/AKR20261215066100005"
-    },
-    {
-     "src": "한겨레",
-     "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291868.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
-     "link": "https://www.hankyung.com/article/202612147881H"
-    },
-    {
-     "src": "한국경제",
-     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
-     "link": "https://www.hankyung.com/article/202612113787H"
-    }
-   ]
-  },
-  {
    "kw": "이유",
    "nsrc": 5,
    "srcs": [
@@ -278,40 +276,6 @@
      "src": "뉴시스",
      "title": "12번 거절했다던 크리스 에반스, '어벤져스' 돌아온 진짜 이유",
      "link": "https://www.newsis.com/view/NISX20261217_0003912374"
-    }
-   ]
-  },
-  {
-   "kw": "평생",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
-    },
-    {
-     "src": "한겨레",
-     "title": "하정우·차정원 결혼 “과분한 사랑, 평생 보답하겠다”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291828.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"평생 바쳐야겠다 생각했는데\"…조혜련, 강호동 '1020만원 축의금' 반전 사연",
-     "link": "https://www.newsis.com/view/NISX20261217_0003913557"
     }
    ]
   },
@@ -382,6 +346,39 @@
    ]
   },
   {
+   "kw": "미스터트",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "미스터트롯4 \"임영웅·안성훈·김용빈 이을 육각형 인재 찾는다\"",
+     "link": "https://www.yna.co.kr/view/AKR20261214091400005"
+    },
+    {
+     "src": "동아일보",
+     "title": "박보검 닮은 트로트 가수 등장…‘미스터트롯4’ 오늘 첫방송",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135218085/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "설운도 \"형편없다\" 혹평 딛고…아들 이승현, '미스터트롯4' 올하트 '눈물'",
+     "link": "https://www.newsis.com/view/NISX20261218_0003914148"
+    },
+    {
+     "src": "조선일보",
+     "title": "'미스터트롯4' 리치, 첫 스승 박선주 호평에 화색 \"40대지만 여전한 음색·발성\"",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/MYYTCYRXHA4GIOJSMQYGIYJQHE/"
+    }
+   ]
+  },
+  {
    "kw": "여우주연",
    "nsrc": 4,
    "srcs": [
@@ -444,39 +441,6 @@
      "src": "SBS",
      "title": "사과 건네며 팩트 요구한 이상민, \"미안하단 말 받아들인다\" 화답한 이혜영…갈등 봉합될까",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898068&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "아들",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "차화연, 아들 위해 정치적 야심…’시고르 아모르’ 특별출연",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135217059/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "전인화, 아들 이렇게 잘생겼어?…장혁 닮은 외모 ‘깜짝’ (편스토랑)",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135216771/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "전인화♥유동근 아들, 장혁 닮은꼴…첫 동반 예능 출연 (편스토랑)",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135216727/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“가두는 건 아동학대”…황보라, 두 살 아들 ‘깜깜이 훈육’ 논란에 결국 삭제",
-     "link": "https://biz.heraldcorp.com/article/10972470"
     }
    ]
   },
@@ -613,6 +577,39 @@
    ]
   },
   {
+   "kw": "직접",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[K-People] 배우 정해균 \"연기는 스타일 아닌 체득…직접 부딪쳐야 알죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261214117800371"
+    },
+    {
+     "src": "한국경제",
+     "title": "비밀 모임 폭로했다가 유튜브 중단?…타일러, 직접 입 열었다",
+     "link": "https://www.hankyung.com/article/202612100928H"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
+     "link": "https://www.hankyung.com/article/2026120360727"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "운전 중 시뻘건 불길 발견·직접 진화한 남성, 장나라 친오빠였다",
+     "link": "https://biz.heraldcorp.com/article/10972824"
+    }
+   ]
+  },
+  {
    "kw": "출신",
    "nsrc": 4,
    "srcs": [
@@ -675,6 +672,39 @@
      "src": "뉴시스",
      "title": "박주미, 아시아나항공에 작별 인사 \"감사한 선물이었다\"",
      "link": "https://www.newsis.com/view/NISX20261217_0003913397"
+    }
+   ]
+  },
+  {
+   "kw": "고백",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
+     "link": "https://www.hankyung.com/article/202612036358H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘건강 이상설’ 한승연 “24시간 내내 괴로워…자다가 일어나 울기도” 고백",
+     "link": "https://biz.heraldcorp.com/article/10970860"
+    },
+    {
+     "src": "뉴시스",
+     "title": "47세 장윤정, 갱년기 고백 \"정신력으로 안 되더라\"",
+     "link": "https://www.newsis.com/view/NISX20261218_0003914147"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박웅 \"잠깐 손 놓은 사이 아내 낙상\"…故 장미자 사별 죄책감 고백",
+     "link": "https://www.newsis.com/view/NISX20261217_0003914103"
     }
    ]
   },
@@ -745,25 +775,25 @@
    ]
   },
   {
-   "kw": "예고",
+   "kw": "아이유",
    "nsrc": 4,
    "srcs": [
-    "동아일보",
-    "조선일보",
-    "한겨레",
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
     "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "‘엄마 대 엄마’, 배두나X조민수 ‘가족계획2’서 독극물 케미 예고",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135220447/1"
+     "src": "연합뉴스",
+     "title": "아이유, 내년 1월 6집 발매…6년 만 정규앨범",
+     "link": "https://www.yna.co.kr/view/AKR20261215066100005"
     },
     {
-     "src": "한겨레",
-     "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291868.html"
+     "src": "한국경제",
+     "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
+     "link": "https://www.hankyung.com/article/202612147881H"
     },
     {
      "src": "한국경제",
@@ -771,42 +801,9 @@
      "link": "https://www.hankyung.com/article/202612113787H"
     },
     {
-     "src": "한국경제",
-     "title": "온앤오프, 핑클 '화이트' 부른다…겨울 맞춤 리메이크 예고",
-     "link": "https://www.hankyung.com/article/202612023859H"
-    }
-   ]
-  },
-  {
-   "kw": "고백",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
-     "link": "https://www.hankyung.com/article/202612036358H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘건강 이상설’ 한승연 “24시간 내내 괴로워…자다가 일어나 울기도” 고백",
-     "link": "https://biz.heraldcorp.com/article/10970860"
-    },
-    {
-     "src": "뉴시스",
-     "title": "박웅 \"잠깐 손 놓은 사이 아내 낙상\"…故 장미자 사별 죄책감 고백",
-     "link": "https://www.newsis.com/view/NISX20261217_0003914103"
-    },
-    {
-     "src": "조선일보",
-     "title": "이세영, '강박증' 고백 \"옭아매는 것들 많아..고치려 노력\"(PDC)",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/MIYWCYJZMZQWGZLCMJSGKZLGGI/"
+     "src": "SBS",
+     "title": "아이유, 내년 1월 정규 6집 발매…월드투어로 글로벌 팬 만난다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893111&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -844,7 +841,7 @@
    ]
   },
   {
-   "kw": "정재용",
+   "kw": "이하늘",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -877,7 +874,7 @@
    ]
   },
   {
-   "kw": "이하늘",
+   "kw": "정재용",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1042,13 +1039,13 @@
    ]
   },
   {
-   "kw": "차정원",
+   "kw": "평생",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "연합뉴스",
     "조선일보",
-    "한겨레"
+    "한국경제"
    ],
    "n": 4,
    "headlines": [
@@ -1058,19 +1055,19 @@
      "link": "https://www.yna.co.kr/view/AKR20261213040700005"
     },
     {
-     "src": "한겨레",
-     "title": "하정우·차정원 결혼 “과분한 사랑, 평생 보답하겠다”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291828.html"
+     "src": "한국경제",
+     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
+     "link": "https://www.hankyung.com/article/2026120510567"
     },
     {
      "src": "뉴시스",
-     "title": "'하정우 아내' 차정원, 결혼식 치르더니…\"공주님 놀이 끝\"",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912778"
+     "title": "\"평생 바쳐야겠다 생각했는데\"…조혜련, 강호동 '1020만원 축의금' 반전 사연",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913557"
     },
     {
      "src": "조선일보",
-     "title": "결혼식 강제 공개 후···차정원, 손편지로 심경 전했다 \"속상\" [전문]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/GAYDQYJQMM4DMZJZGM3GMOBRGE/"
+     "title": "전인화 대단하네..아들 \"평생 母방귀 뀐 모습 본 적 없어(편스토랑)",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/MYYGENBVGZSGCZRVMI2TOZDGGM/"
     }
    ]
   },
@@ -1137,38 +1134,6 @@
      "src": "조선일보",
      "title": "하정우는 \"할많하않\"→결국 차정원도 \"속상하다\"..결혼식 강제 공개 후 의미심장[핫피플]",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/18/GUZTCMJYGQ4TOMTGMVSDONJRGQ/"
-    }
-   ]
-  },
-  {
-   "kw": "미스터트",
-   "nsrc": 3,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "미스터트롯4 \"임영웅·안성훈·김용빈 이을 육각형 인재 찾는다\"",
-     "link": "https://www.yna.co.kr/view/AKR20261214091400005"
-    },
-    {
-     "src": "동아일보",
-     "title": "박보검 닮은 트로트 가수 등장…‘미스터트롯4’ 오늘 첫방송",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135218085/1"
-    },
-    {
-     "src": "조선일보",
-     "title": "'미스터트롯4' 리치, 첫 스승 박선주 호평에 화색 \"40대지만 여전한 음색·발성\"",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/MYYTCYRXHA4GIOJSMQYGIYJQHE/"
-    },
-    {
-     "src": "조선일보",
-     "title": "가수 리치, '미스터트롯4' 1화부터 뒤집어 놨다···여전한 R&B 소울+",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/GZRGKMLFGFTGKOJSME4WENJSGY/"
     }
    ]
   },
@@ -1301,34 +1266,66 @@
    ]
   },
   {
-   "kw": "아시아나",
+   "kw": "하이브",
    "nsrc": 3,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "세계일보"
+    "연합뉴스"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
+     "src": "연합뉴스",
+     "title": "하이브-민희진 주주 간 계약해지 2심…중대 위반 vs 억지 해지",
+     "link": "https://www.yna.co.kr/view/AKR20261217155700004"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "미디어 아트로 변신한 K팝 응원봉…하이브 사옥에 팝업 전시",
+     "link": "https://www.yna.co.kr/view/AKR20261215080900005"
+    },
+    {
      "src": "동아일보",
-     "title": "“8년 함께했다” 박주미, 실제 승무원으로 오해받던 시절…아시아나항공에 작별 인사",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135220298/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "류이서, 16년 몸담은 아시아나에 마지막 인사 “잊지 말아주세요”",
-     "link": "https://www.segye.com/newsView/20261217506225"
+     "title": "하이브 ‘민, 뉴진스에 새 기획사 지분 제안’ 민희진 ‘탬퍼링 실체 없어’ 공방",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135221299/1"
     },
     {
      "src": "뉴시스",
-     "title": "아시아나 38년 마감·대한항공 출범…김혜수 '짝' 승무원 시절 재조명",
-     "link": "https://www.newsis.com/view/NISX20261217_0003913860"
+     "title": "하이브, 민희진 항소심서 새 증거 제시…\"전속계약 파기 종용 정황\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913630"
+    }
+   ]
+  },
+  {
+   "kw": "선정",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] EBS 선정 '21세기 최고의 한국소설' 1위에 '소년이 온다'",
+     "link": "https://www.yna.co.kr/view/AKR20261217098000005"
     },
     {
-     "src": "뉴시스",
-     "title": "박주미, 아시아나항공에 작별 인사 \"감사한 선물이었다\"",
-     "link": "https://www.newsis.com/view/NISX20261217_0003913397"
+     "src": "연합뉴스",
+     "title": "올해 청소년 K-창작학교 우수작 12편 선정…온라인 생중계도",
+     "link": "https://www.yna.co.kr/view/AKR20261215154000017"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 코르티스, 美 버라이어티 '라이징 스타' K팝 유일 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261214109000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "아이브 가을, 솔로곡으로 역량 입증…英 NME ‘최고의 노래 50선’ 선정",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135218447/1"
     }
    ]
   }
