@@ -806,9 +806,9 @@ function dfile3(u){const now=C.now(S),k=C.sellOrKeep(S,u),m=C.mateOf(S,u),g=C.go
 let mnsel=[],mntab='jail';
 /* 訂正 12/17（開発経由ユーザー「なぜ3カットなのか」）：満月の夜の場面は3枚ではなく genres.json fullmoon の25段階。持っている段を順に全部見せる。
    夜の段（窓の下 → 膣 → 肛門・脱肛 → 喉 → 噛む → 絞める → 殴る・引っ掻く → 叩きつける → 中出し）＋終わり（潰れた子＝ゴブリンが引きずり出す／生き残った子＝朝の物干し）。
-   終わり（開発のプロンプト基準の事実 12/17）：生きている＝WM7b（逆さ吊り）・WM8（事後、外に縛られたまま）／死んだ＝WM7_goblin_drag（ゴブリンが引きずる）→ 物干しに吊るされた姿 1枚（WM8b_hang_dry・_ds・_m・_m2・_p は同じ場面で脱腸の大きさだけ違う＝持っている物を1枚）。どの終わりを使うかはユーザー未確定【案】 */
+   終わり（開発のプロンプト基準の事実 12/17）：【訂正 12/17 開発・ユーザー確認】生きている＝WM8（事後、外に縛られたまま）／死んだ＝WM7_goblin_drag（ゴブリンが引きずる）→ WM7b（逆さにされ脱腸で死ぬ・白目の死に顔）→ 物干しに吊るされた姿 1枚（WM8b_hang_dry・_ds・_m・_m2・_p は同じ場面で脱腸の大きさだけ違う＝持っている物を1枚）。どの終わりを使うかはユーザー未確定【案】 */
 const MNACT=['WM0_setup','WM1_vag_pov','WM1b_vag_blood','WM1c_breast_crush','WM2_anal_pov','WM2b_anal_prolapse','WM2c_anal_prolapse','WM2d_prolapse_fuck','WM3_throat','WM3b_throat_choke','WM3x_dt_close','WM6_bite','WM9_back_choke','WM11_punch','WM11b_claw','WM12_slam','WM13_creampie'],
- MNEND=[['WM7b','WM8'],['WM7_goblin_drag']],MNHANG=['WM8b_hang_dry','WM8_ds','WM8_m','WM8_m2','WM8_p'];
+ /* 再訂正 12/17 開発：終わりは一本道（生き残りの絵は無い）。WM8 も物干しに吊られた脱腸の姿 */MNEND=[[],['WM7_goblin_drag','WM7b']],MNHANG=['WM8','WM8b_hang_dry','WM8_ds','WM8_m','WM8_m2','WM8_p'];
 const mnHas=(id,c)=>{const h=GD.heroines.find(x=>x.id===id);return h&&h.cg&&Object.values(h.cg).some(L=>L.includes(c))?`cg/${id}/${c}.webp`:null},
  mnSeq=(id,dead)=>{const L=[...MNACT,...MNEND[dead?1:0]].map(c=>mnHas(id,c)).filter(Boolean);if(dead){const h=MNHANG.map(c=>mnHas(id,c)).find(Boolean);if(h)L.push(h)}return L};
 const MNT=[['jail','감옥'],['pen','우리'],['dorm','숙소'],['demon','마족']],mnKey=p=>p.k==='p'?'p'+p.t+p.id:p.k+(p.u||p.id),
