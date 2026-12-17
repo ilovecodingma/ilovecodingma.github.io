@@ -7,13 +7,13 @@ const CFG={
  types:['검','창','방패','활','술','유','패'],
  /* 出口：mult=値に掛ける率、drop=1回流すと相場が下がる%、keep=戻るか */
  exits:{
-  rent:{nm:'대여',to:'마물 둥지 · 모판',mult:.12,drop:3,keep:1,wear:25,note:'내구 −25 · 내일 돌아옴'},
-  auction:{nm:'경매',to:'협회 · VVIP',mult:.8,drop:10,karma:1,note:'카르마 +1 · 돌아오지 않음'},
-  organ:{nm:'장기',to:'매수된 의사',mult:.55,drop:6,karma:.5,note:'카르마 +0.5 · 돌아오지 않음'},
+  rent:{nm:'대여',to:'마물 둥지 · 모판',mult:.12,drop:3,keep:1,wear:25,note:'협회에 하루 빌려줍니다. 내구 −25, 다음 날 돌아옵니다'},
+  auction:{nm:'경매',to:'협회 · VVIP',mult:.8,drop:10,karma:1,note:'협회 VVIP 경매에 내놓습니다. 카르마 +1, 돌아오지 않습니다'},
+  organ:{nm:'장기',to:'매수된 의사',mult:.55,drop:6,karma:.5,note:'장기를 떼어 의사에게 팝니다. 카르마 +0.5, 돌아오지 않습니다'},
   meat:{nm:'고기',to:'도축장',mult:.4,drop:5,note:'돌아오지 않음'},
-  cook:{nm:'요리',to:'주방 (3일)',mult:.75,drop:4,days:3,slots:2,note:'3일 뒤 요리 1접시 (팔거나 먹인다)'},
-  ext:{nm:'엑기스',to:'엑기스 정제소 (2일)',mult:.55,drop:4,days:2,slots:2,note:'2일 뒤 엑기스 1병 (팔거나 먹인다)'},
-  lab:{nm:'연구소',to:'협회 연구소 (7일)',mult:0,drop:0,days:7,slots:2,note:'7일 뒤 헬하운드 +3'}},
+  cook:{nm:'요리',to:'주방 (3일)',mult:.75,drop:4,days:3,slots:2,note:'3일 뒤 요리 1접시가 됩니다 (판매하거나 숙소 히로인에게 먹일 수 있습니다)'},
+  ext:{nm:'엑기스',to:'엑기스 정제소 (2일)',mult:.55,drop:4,days:2,slots:2,note:'2일 뒤 엑기스 1병이 됩니다 (판매하거나 숙소 히로인에게 먹일 수 있습니다)'},
+  lab:{nm:'연구소',to:'협회 연구소 (7일)',mult:0,drop:0,days:7,slots:2,note:'연구소에 넘깁니다. 7일 뒤 헬하운드 3마리를 받습니다'}},
  marketRecover:2,marketMax:15,marketMin:-60,
  quota:[6,10,14,20,26,32],quotaLatePenalty:7,
  titles:['간수장','남작','자작','백작','후작','공작','마왕성'],
@@ -67,8 +67,8 @@ function jobsDue(S,ev){S.jobs=S.jobs.filter(j=>{if((j.end!=null?j.end:(j.done-1)
 function tick(S,GD,mins){const ev=[];if(S.over||S.pending||S.B)return{ev,stop:1};let rest=mins,last=null;while(rest>0&&!S.over&&!S.pending){const step=Math.min(rest,1440-S.hm);bodyTick(S,S.hm,S.hm+step);S.hm+=step;rest-=step;if(S.hm>=1440){S.hm=0;last=dayRoll(S,GD);[...last.done,...last.notes,...(last.fed||[])].forEach(t=>ev.push(t));if(last.in&&last.in.length)ev.push(`입하 ${last.in.length}마리`)}jobsDue(S,ev)}
  questCheck(S,ev);return{ev,last}}
 function endDay(S,GD){if(S.over)return null;if(S.pending||S.B)return{blocked:1};const r=tick(S,GD,1440);return r.last||S.last}
-function send(S,uid,ex){if(S.over)return{ok:0,msg:'끝난 판이다'};const E=CFG.exits[ex],u=find(S,uid);if(!u)return{ok:0,msg:'없음'};
- if(E.slots&&slotsUsed(S,ex)>=E.slots)return{ok:0,msg:E.nm+' 칸이 찼다'};
+function send(S,uid,ex){if(S.over)return{ok:0,msg:'게임이 이미 끝났습니다'};const E=CFG.exits[ex],u=find(S,uid);if(!u)return{ok:0,msg:'없음'};
+ if(E.slots&&slotsUsed(S,ex)>=E.slots)return{ok:0,msg:E.nm+'에 빈자리가 없습니다'};
  const g=price(S,u,ex);if(ex==='rent')u.lentN=(u.lentN||0)+1;take(S,uid);dexAdd(S,u.id,ex);S.market[ex]=Math.max(CFG.marketMin,S.market[ex]-E.drop);
  if(E.karma)S.karma=Math.min(100,S.karma+E.karma);
  bump(S,ex);if(ex==='rent'){S.gold+=g;S.out.push({u,back:S.day+1});addLog(S,`${u.nm} 대여 +${g}G`)}
@@ -81,8 +81,8 @@ const TRIBX=.2,TRIBHOST=10,DUELG=3000,DUELHOST=15,GRANTN=3;
 function duelOk(S){return !!(S.quota.ok||S.quota.done>=quotaNeed(S))}
 function eat(S,uid){const u=take(S,uid);if(!u)return{ok:0};const x=Math.round(value(u)*.5*(1+sk(S,'glut')*.15)*(moonOn(S)?1+sk(S,'raw')*.5:1));S.me.exp+=x;dexAdd(S,u.id,'eat');let up=0;while(S.me.exp>=need(S.me.lv)){S.me.exp-=need(S.me.lv);S.me.lv++;up++;S.troops.wlf=(S.troops.wlf||0)+2+sk(S,'pack')}if(sk(S,'taste')&&rng(S)<sk(S,'taste')*.3){const ks=Object.keys(MEST);meOf(S).st[ks[ri(S,0,ks.length-1)]]++}if((u.t==='b'||u.t==='g')&&BLOOD[u.ty]){S.me.blood=S.me.blood||[];if(!S.me.blood.includes(BLOOD[u.ty])){S.me.blood.push(BLOOD[u.ty]);addLog(S,`피의 기억 — 「${BLOOD[u.ty]}」을(를) 익혔다`)}}const tk=['str','vit','mag','agi','spi'].sort((a,b)=>u.st[b]-u.st[a])[0],tg=Math.max(1,Math.round(u.st[tk]*.05));meOf(S).st[tk]+=tg;addLog(S,`${u.nm}을(를) 먹었다 · 경험치 +${x} · ${MEST[tk]} +${tg}${up?' · 레벨 '+S.me.lv:''}`);return{ok:1,x,up,tk,tg}}
 const need=lv=>Math.round(120*Math.pow(lv,1.6));
-function toDorm(S,uid){if(S.dorm.length>=dormCap(S))return{ok:0,msg:'숙소가 찼다'};const u=take(S,uid);if(!u)return{ok:0};u.pen=0;S.dorm.push(u);addLog(S,`${u.nm}을(를) 숙소로 올렸다`);return{ok:1}}
-function toJail(S,uid){const i=S.dorm.findIndex(u=>u.u===uid);if(i<0)return{ok:0};if(S.jail.length>=CFG.jailCap)return{ok:0,msg:'감옥이 찼다'};const u=S.dorm.splice(i,1)[0];u.entry=0;u.aff=0;u.broken=1;u.int=Math.min(u.int,20);S.jail.push(u);addLog(S,`${u.nm}을(를) 감옥으로 내렸다 — 정신 붕괴`,'r');return{ok:1}}
+function toDorm(S,uid){if(S.dorm.length>=dormCap(S))return{ok:0,msg:'숙소에 빈자리가 없습니다'};const u=take(S,uid);if(!u)return{ok:0};u.pen=0;S.dorm.push(u);addLog(S,`${u.nm}을(를) 숙소로 올렸다`);return{ok:1}}
+function toJail(S,uid){const i=S.dorm.findIndex(u=>u.u===uid);if(i<0)return{ok:0};if(S.jail.length>=CFG.jailCap)return{ok:0,msg:'감옥에 빈자리가 없습니다'};const u=S.dorm.splice(i,1)[0];u.entry=0;u.aff=0;u.broken=1;u.int=Math.min(u.int,20);S.jail.push(u);addLog(S,`${u.nm}을(를) 감옥으로 내렸다 — 정신 붕괴`,'r');return{ok:1}}
 function setEntry(S,uid){const u=S.dorm.find(u=>u.u===uid);if(!u)return{ok:0};if(!u.entry&&S.dorm.filter(x=>x.entry).length>=5)return{ok:0,msg:'엔트리는 5마리까지'};u.entry=u.entry?0:1;return{ok:1}}
 function idleLoss(S){return S.jail.reduce((a,u)=>{const v=value(u),w={...u,int:Math.max(0,u.int-CFG.idleInt)};return a+(v-value(w))+CFG.jailFeed},0)}
 function forecast(S){return{rentBack:S.out.length,jobs:S.jobs.filter(j=>j.done===S.day+1&&j.g).length,upkeep:S.dorm.length*CFG.dormUpkeep,idle:idleLoss(S)}}
@@ -105,11 +105,11 @@ function dayRoll(S,GD){const R={day:S.day,back:[],dead:[],done:[],gold0:S.gold,i
  if(S.gold<0){R.notes.push(`유지비를 못 냈다 (${S.gold}G) — 숙소 전원 내구 −10 · 호감 −5`);S.dorm.forEach(u=>{u.dur=Math.max(1,u.dur-10);u.aff=Math.max(0,u.aff-5)});S.gold=0}R.gold=S.gold-R.gold0;R.notes.forEach(n=>addLog(S,n,'r'));check(S);S.last=R;return R}
 
 /* ── 依頼（既定：協会の依頼／ダンジョン＝施設長の依頼。レベルデザイン §5 を下敷き、中身は案）。主の依頼を全部果たすと次のシナリオ（先鋒将の襲来）が2日後に開く。果たさなくても刻限（raidD）で来る ── */
-const QDEF=[{id:'q1',from:'던전 · 요리장',main:1,nm:t=>`${2+t}마리를 조리하거나 병영 먹이로 넣는다`,need:t=>2+t,get:S=>(S.cnt.cook||0)+(S.cnt.fed||0),rw:'엑기스 2병',give:S=>{for(let i=0;i<2;i++)S.items.push({i:S.uid++,k:'ext',nm:'엑기스',st:'vit',gain:2,g:60,t:'o'})}},
- {id:'q2',from:'협회',main:1,nm:t=>`${1+t}마리를 협회 대여로 돌린다`,need:t=>1+t,get:S=>S.cnt.rent||0,rw:'500G · 관계 +3',give:S=>{S.gold+=500;S.rel=Math.min(100,S.rel+3)}},
- {id:'q3',from:'던전 · 간수 부관',main:1,nm:t=>`숙소 ${3+t}마리를 순종(복종 50)까지 조련한다`,need:t=>3+t,get:S=>S.dorm.filter(u=>u.obe>=50).length,rw:'술 2병',give:S=>{for(let i=0;i<2;i++)S.items.push({i:S.uid++,k:'liq',nm:'술',g:60})}},
- {id:'q4',from:'협회',main:0,nm:t=>`고기로 ${3+t}마리를 판다`,need:t=>3+t,get:S=>S.cnt.meat||0,rw:'800G',give:S=>{S.gold+=800}},
- {id:'q5',from:'던전 · 병영',main:0,nm:t=>`부대 하나를 단련 +5%까지 먹인다`,need:t=>5,get:S=>Math.floor(Math.max(0,...Object.values(S.vet||{}))),rw:'고블린 +50',give:S=>{S.troops.gob=(S.troops.gob||0)+50}}];
+const QDEF=[{id:'q1',from:'던전 · 요리장',main:1,nm:t=>`히로인 ${2+t}마리를 요리로 보내거나 병영 먹이로 넣기`,need:t=>2+t,get:S=>(S.cnt.cook||0)+(S.cnt.fed||0),rw:'엑기스 2병',give:S=>{for(let i=0;i<2;i++)S.items.push({i:S.uid++,k:'ext',nm:'엑기스',st:'vit',gain:2,g:60,t:'o'})}},
+ {id:'q2',from:'협회',main:1,nm:t=>`히로인 ${1+t}마리를 협회에 대여하기`,need:t=>1+t,get:S=>S.cnt.rent||0,rw:'500G · 관계 +3',give:S=>{S.gold+=500;S.rel=Math.min(100,S.rel+3)}},
+ {id:'q3',from:'던전 · 간수 부관',main:1,nm:t=>`숙소 히로인 ${3+t}마리를 순종(복종 50)까지 조련하기`,need:t=>3+t,get:S=>S.dorm.filter(u=>u.obe>=50).length,rw:'술 2병',give:S=>{for(let i=0;i<2;i++)S.items.push({i:S.uid++,k:'liq',nm:'술',g:60})}},
+ {id:'q4',from:'협회',main:0,nm:t=>`히로인 ${3+t}마리를 고기로 판매하기`,need:t=>3+t,get:S=>S.cnt.meat||0,rw:'800G',give:S=>{S.gold+=800}},
+ {id:'q5',from:'던전 · 병영',main:0,nm:t=>`부대 하나를 먹여서 단련 +5% 달성하기`,need:t=>5,get:S=>Math.floor(Math.max(0,...Object.values(S.vet||{}))),rw:'고블린 +50',give:S=>{S.troops.gob=(S.troops.gob||0)+50}}];
 function quests(S){S.cnt=S.cnt||{};if(!S.quests||S.quests.t!==S.title)S.quests={t:S.title,done:{},opened:0};return QDEF.map(q=>({id:q.id,from:q.from,main:q.main,nm:q.nm(S.title),need:q.need(S.title),have:Math.min(q.need(S.title),q.get(S)),rw:q.rw,done:!!S.quests.done[q.id]}))}
 function questCheck(S,ev){const Q=quests(S);QDEF.forEach((q,i)=>{if(!S.quests.done[q.id]&&Q[i].have>=Q[i].need){S.quests.done[q.id]=1;q.give(S);const t=`의뢰 완료 (${q.from}) — ${q.rw}`;addLog(S,t);ev&&ev.push(t)}});
  if(!S.quests.opened&&S.stage===0&&S.title<5&&QDEF.filter(q=>q.main).every(q=>S.quests.done[q.id])){S.quests.opened=1;if(S.raidD>2)S.raidD=2;const t=`주 의뢰를 다 마쳤다 — ${CFG.foes[S.title][0]}이(가) 움직인다 (이틀 뒤)`;addLog(S,t,'r');ev&&ev.push(t)}}
@@ -120,11 +120,11 @@ const dormU=(S,uid)=>S.dorm.find(u=>u.u===uid);
 /* 訓練費＝肉価格×1%×(1＋訓練値/10)（設定_育成） */
 function trainCost(u,k){const T=TRAIN[k],v=T.st?u.st[T.st]:u.part[T.pt];return Math.max(1,Math.round(value(u)*.005*(1+v/50)))}
 /* 拡張（確）：膣・肛門の上限100→150、費用＝値×4% */
-function extend(S,uid,pt){const u=dormU(S,uid);if(!u||!['vag','anal'].includes(pt))return{ok:0};if((u.ext||{})[pt])return{ok:0,msg:'이미 넓혔다'};if(u.part[pt]<100)return{ok:0,msg:'개발 100부터'};const c=Math.max(1,Math.round(value(u)*.04));if(S.gold<c)return{ok:0,msg:`${c} G가 없다`};S.gold-=c;u.ext=u.ext||{};u.ext[pt]=1;u.dur=Math.max(1,u.dur-5);addLog(S,`${u.nm} ${pt==='vag'?'질':'항문'} 확장 — 상한 150`);return{ok:1,nm:u.nm,id:u.id}}
+function extend(S,uid,pt){const u=dormU(S,uid);if(!u||!['vag','anal'].includes(pt))return{ok:0};if((u.ext||{})[pt])return{ok:0,msg:'이미 확장했습니다'};if(u.part[pt]<100)return{ok:0,msg:'개발 100부터'};const c=Math.max(1,Math.round(value(u)*.04));if(S.gold<c)return{ok:0,msg:`자금이 부족합니다 (필요: ${c} G)`};S.gold-=c;u.ext=u.ext||{};u.ext[pt]=1;u.dur=Math.max(1,u.dur-5);addLog(S,`${u.nm} ${pt==='vag'?'질':'항문'} 확장 — 상한 150`);return{ok:1,nm:u.nm,id:u.id}}
 function trainPrev(u,k){const T=TRAIN[k];if(T.st){const v=u.st[T.st];return{gain:Math.max(0,Math.round(3.5*(1-v/CFG.cap[u.t])*(T.slow||1))),cap:CFG.cap[u.t],wear:0,durUp:T.st==='vit'?5:T.st==='str'?2:0,stone:T.stone?1:0}}const v=u.part[T.pt];return{gain:Math.max(2,Math.round(9*(1-v/110)*((T.pt==='breast'&&(u.tr||[]).includes('거유'))?1.25:1))),wear:0,cost:0,shame:-3}}
-function act(S,u){if(S.over)return'끝난 판이다';if(!u)return'없음';if((u.busyT||0)>now(S))return`아직 ${left(S,u.busyT)} 남았다`;return''}
-function train(S,uid,k){const u=dormU(S,uid),e=act(S,u);if(e)return{ok:0,msg:e};if(k==='str'||k==='vit'){bodyOf(u);u.bd.f+=.15}const T=TRAIN[k],p=trainPrev(u,k),tc=trainCost(u,k);if(S.gold<tc)return{ok:0,msg:`훈련비 ${tc} G가 없다`};const stn=T.stone?S.items.find(x=>x.k==='stone'):null;if(T.stone&&!stn)return{ok:0,msg:'마석이 없다 — 거래에서 산다'};
- if(stn)dropItem(S,stn.i);u.trainN=(u.trainN||0)+1;u.busyT=now(S)+DUR.train;bump(S,'train');if(p.durUp){u.durMax=Math.min(200,u.durMax+p.durUp);u.dur=Math.min(u.durMax,u.dur+p.durUp)}if(T.pt==='vag'&&u.tr)u.tr=u.tr.filter(t=>t!=='처녀');if(T.st&&p.gain<=0)return{ok:0,msg:'이 등급은 더 안 오른다'};S.gold-=tc;if(k==='str'){u.trn=(u.trn||0)+1;if(u.trn>=10&&!u.tr.includes('단련된 몸'))u.tr.push('단련된 몸')}if(T.st)u.st[T.st]=Math.min(p.cap,u.st[T.st]+p.gain);else{u.part[T.pt]=Math.min((u.ext||{})[T.pt]?150:100,u.part[T.pt]+p.gain);u.shame=Math.max(0,u.shame-3)}addLog(S,`${u.nm} ${T.nm} ${T.st?'훈련':'개발'} +${p.gain}`);return{ok:1,...p}}
+function act(S,u){if(S.over)return'게임이 이미 끝났습니다';if(!u)return'없음';if((u.busyT||0)>now(S))return`다른 일을 하는 중입니다 (${left(S,u.busyT)} 남음)`;return''}
+function train(S,uid,k){const u=dormU(S,uid),e=act(S,u);if(e)return{ok:0,msg:e};if(k==='str'||k==='vit'){bodyOf(u);u.bd.f+=.15}const T=TRAIN[k],p=trainPrev(u,k),tc=trainCost(u,k);if(S.gold<tc)return{ok:0,msg:`훈련비가 부족합니다 (필요: ${tc} G)`};const stn=T.stone?S.items.find(x=>x.k==='stone'):null;if(T.stone&&!stn)return{ok:0,msg:'마석이 없습니다. 거래 화면에서 구매할 수 있습니다'};
+ if(stn)dropItem(S,stn.i);u.trainN=(u.trainN||0)+1;u.busyT=now(S)+DUR.train;bump(S,'train');if(p.durUp){u.durMax=Math.min(200,u.durMax+p.durUp);u.dur=Math.min(u.durMax,u.dur+p.durUp)}if(T.pt==='vag'&&u.tr)u.tr=u.tr.filter(t=>t!=='처녀');if(T.st&&p.gain<=0)return{ok:0,msg:'이 등급의 훈련 상한에 도달했습니다'};S.gold-=tc;if(k==='str'){u.trn=(u.trn||0)+1;if(u.trn>=10&&!u.tr.includes('단련된 몸'))u.tr.push('단련된 몸')}if(T.st)u.st[T.st]=Math.min(p.cap,u.st[T.st]+p.gain);else{u.part[T.pt]=Math.min((u.ext||{})[T.pt]?150:100,u.part[T.pt]+p.gain);u.shame=Math.max(0,u.shame-3)}addLog(S,`${u.nm} ${T.nm} ${T.st?'훈련':'개발'} +${p.gain}`);return{ok:1,...p}}
 /* 調教＝場面（ノベル）で進め、終わりに値を当てる。種類は既定の9種（設定_育成とステータス §1-4b B）。
    選び方3つ：0=人として扱う寄り 1=物として扱う 2=魔物・恐怖に任せる。d=[服従,羞恥,恐怖,憎しみ,好感,知能] */
 const COEF={o:1,r1:1.5,r2:1.5,r3:1.5,b:2,g:3};
@@ -155,7 +155,7 @@ const COND={
   ch:[{t:'틀려도 끝까지 기다려 준다',tone:'사람 대우',d:[2,0,-2,0,3,4]},{t:'틀릴 때마다 처음부터 다시 시킨다',tone:'엄하게',d:[4,0,2,0,0,3]},{t:'손님 앞에 세워 놓고 실전으로 가르친다',tone:'가혹하게',d:[3,-6,4,0,-2,2]}]},
  drill:{nm:'훈육',sub:'명령과 상 · 벌. 모든 것의 바탕',cg:['feeding','intake'],scene:['"꿇어." 숙소 바닥에 급식 그릇을 내려놓는다.','명령을 들을 때까지, 그릇에는 손을 못 댄다.'],
   ch:[{t:'할 때까지 말없이 기다린다',tone:'사람 대우',base:.7,d:[0,0,-1,0,2,0]},{t:'못 하면 오늘 급식은 없다',tone:'엄하게',base:1,d:[0,0,3,0,-1,0]},{t:'들을 때까지 마물에게 맡긴다',tone:'가혹하게',base:1.3,d:[0,-3,9,0,-4,0]}]},
- fear:{nm:'공포 심기',sub:'본보기. 눈앞에서 다른 아이를 처분한다',cg:['intake'],need:(u,S)=>S.pen.length+S.jail.length?'':'본보기로 쓸 아이가 없다',victim:1,scene:['가축 우리에서 한 마리를 끌고 온다. 문을 닫지 않는다.','"잘 봐 둬. 말을 안 들으면 다음은 너다."'],
+ fear:{nm:'공포 심기',sub:'본보기. 눈앞에서 다른 아이를 처분한다',cg:['intake'],need:(u,S)=>S.pen.length+S.jail.length?'':'본보기로 쓸 히로인이 가축 우리에 없습니다',victim:1,scene:['가축 우리에서 한 마리를 끌고 온다. 문을 닫지 않는다.','"잘 봐 둬. 말을 안 들으면 다음은 너다."'],
   ch:[{t:'눈을 가려 주고 소리만 듣게 한다',tone:'덜 가혹하게',base:1,d:[0,0,8,0,1,0]},{t:'끝까지 눈을 뜨고 보게 한다',tone:'엄하게',base:1.5,d:[0,0,15,0,-3,0]},{t:'뒤처리를 제 손으로 돕게 한다',tone:'가혹하게',base:1.8,d:[0,-4,20,0,-6,-1]}]},
  shame:{nm:'수치 벗기기',sub:'사람들 앞에 세운다',cg:['intake'],scene:['목줄만 채워 시설 복도로 데리고 나간다.','고블린들이 일손을 멈추고 쳐다본다.'],
   ch:[{t:'내 뒤에 바짝 붙어 걷게 한다',tone:'사람 대우',d:[2,-8,0,0,3,0]},{t:'혼자 한 바퀴 돌고 오게 한다',tone:'엄하게',d:[3,-15,3,0,-2,0]},{t:'연회장 한가운데 거울 앞에 세워 둔다',tone:'가혹하게',d:[4,-24,6,0,-5,0]}]},
@@ -163,11 +163,11 @@ const COND={
   ch:[{t:'이름을 불러 주고 같이 밥을 먹는다',tone:'사람 대우',d:[5,0,-6,0,8,1]},{t:'상처에 약을 발라 준다. 말은 하지 않는다',tone:'담담하게',d:[4,0,-4,0,6,0]},{t:'감옥 쪽 창을 열어 두고 머리를 쓰다듬는다',tone:'대비를 보여 준다',d:[7,0,3,0,7,0]}]},
  truth:{nm:'진실 보여 주기',sub:'뉴스 · 자기 추도식 · 팔려 온 기록',cg:['intake'],scene:['숙소의 화면을 켠다. 협회 회장이 검은 옷을 입고 서 있다.','"…던전에서 순직한 우리 헌터들을 기리며." 명단에 이 아이의 이름이 있다.'],
   ch:[{t:'끄고 싶으면 끄라고 리모컨을 쥐여 준다',tone:'사람 대우',d:[8,0,0,14,3,0]},{t:'끝까지 보게 한다',tone:'엄하게',d:[10,0,2,20,1,0]},{t:'팔려 온 계약서에 찍힌 협회 도장까지 보여 준다',tone:'가혹하게',d:[12,0,4,28,0,0]}]},
- name:{nm:'이름 빼앗기',sub:'번호로 부른다 · 헌터증을 눈앞에서 꺾는다',cg:['intake'],need:u=>u.noname?'이미 번호로 부르고 있다':'',scene:['헌터증을 책상 위에 올려놓는다.','"오늘부터 너는 이름이 없다. 재고 번호로 부른다."'],flag:'noname',
+ name:{nm:'이름 빼앗기',sub:'번호로 부른다 · 헌터증을 눈앞에서 꺾는다',cg:['intake'],need:u=>u.noname?'이미 이름을 빼앗았습니다':'',scene:['헌터증을 책상 위에 올려놓는다.','"오늘부터 너는 이름이 없다. 재고 번호로 부른다."'],flag:'noname',
   ch:[{t:'헌터증은 내가 맡아 두겠다고 한다',tone:'덜 가혹하게',base:.8,d:[0,-3,2,0,-1,0]},{t:'눈앞에서 꺾는다',tone:'엄하게',base:1.25,d:[0,-5,4,0,-4,0]},{t:'제 손으로 꺾게 한다',tone:'가혹하게',base:1.5,d:[0,-5,6,4,-6,0]}]},
  erase:{nm:'인격 지우기',sub:'재우지 않는다 · 약 · 암실. 되돌릴 수 없다',cg:['intake'],cost:300,danger:1,scene:['암실 문을 연다. 약병 하나를 꺼낸다.','이 방에서 나올 때는 명령에만 반응하는 물건이 되어 있다. 되돌릴 수 없다.'],
   ch:[{t:'그만둔다',tone:'돌아간다',cancel:1,d:[0,0,0,0,0,0]},{t:'약을 먹이고 문을 잠근다',tone:'되돌릴 수 없다',erase:1,d:[0,0,0,0,0,0]}]},
- loyal:{nm:'충성 마무리',sub:'목줄을 풀고, 달아날지 남을지 고르게 한다',cg:['gift','intake'],need:u=>u.loyal?'이미 끝났다':u.obe<80||u.aff<60?'복종 80 · 호감 60부터':'',scene:['게이트로 이어지는 계단 앞에서 목줄을 푼다.','"가도 된다. 쫓지 않는다."'],
+ loyal:{nm:'충성 마무리',sub:'목줄을 풀고, 달아날지 남을지 고르게 한다',cg:['gift','intake'],need:u=>u.loyal?'이미 완료했습니다':u.obe<80||u.aff<60?'복종 80 · 호감 60부터':'',scene:['게이트로 이어지는 계단 앞에서 목줄을 푼다.','"가도 된다. 쫓지 않는다."'],
   ch:[{t:'등을 돌리고 기다린다',tone:'사람 대우',loyal:1,d:[0,0,-10,0,10,0]},{t:'지켜본다',tone:'담담하게',loyal:1,d:[0,0,0,0,5,0]}]}};
 /* 気質ごとの返し（選び方 0/1/2） */
 const REACT={순종:['"…네. 해 볼게요." 시키는 대로 하고는, 칭찬을 기다리는 눈으로 올려다본다.','"네." 망설임 없이 따른다. 손끝만 조금 떨린다.','"네, 네…!" 울면서도 한 번도 거스르지 않는다.'],
@@ -185,7 +185,7 @@ const NOVEL={sakura:['숙소에서도 손을 앞으로 내밀고 묶이기를 �
  shizuku:['숙소에서 간수장이 다가올 때마다 사과한다.','간수장이 머리를 감겨 준다. 처음으로 사과하지 않고 말한다. "…고맙, 습니다."','머리를 간수장에게만 만지게 한다.','"죄송하다고 말하지 않아도 되는 곳은, 여기뿐이에요."']};
 const temper=u=>(u.tr||[]).find(t=>REACT[t])||'순종';
 const has=(u,t)=>(u.tr||[]).includes(t);
-function condBlock(S,u,k){const c=COND[k];if(u.empty)return'텅 빈 아이에게는 통하지 않는다';if(c.cost&&S.gold<c.cost)return`약값 ${c.cost}G이 없다`;return(c.need&&c.need(u,S))||''}
+function condBlock(S,u,k){const c=COND[k];if(u.empty)return'인격을 지운 히로인에게는 효과가 없습니다';if(c.cost&&S.gold<c.cost)return`약값이 부족합니다 (필요: ${c.cost} G)`;return(c.need&&c.need(u,S))||''}
 function condCost(S,u,k){return COND[k].cost||Math.max(1,Math.round(price(S,u,'meat')*.02*(1-sk(S,'tame')*.1)))}
 /* 選び方 ci での最終の増減 [服従,羞恥,恐怖,憎しみ,好感,知能] */
 function condCalc(S,u,k,ci){const c=COND[k],ch=c.ch[ci],d=ch.d.slice();if(ch.base)d[0]+=Math.round(20*ch.base/COEF[u.t]);
@@ -202,7 +202,7 @@ function cond(S,uid,k,ci){const u=dormU(S,uid),e=act(S,u)||condBlock(S,u,k);if(e
   if(k==='name'&&has(u,'유명인')){R.notes.push('「유명인」 값이 옅어졌다 (경매 −20%)');u.faded=1}}
  STAGE.forEach(([th,nm,line])=>{if(b.obe<th&&u.obe>=th)R.stage={nm,line}});
  if(k==='depend'&&NOVEL[u.id]){const i=[20,40,60,80].findIndex(th=>b.aff<th&&u.aff>=th);if(i>=0)R.novel=NOVEL[u.id][i]}
- if(u.fear>60)R.notes.push('공포 60 초과 — 전투에서 사기가 흔들리고, 호감이 반만 오른다');if(u.hate>=40&&b.hate<40)R.notes.push('협회 증오 40 — 협회 접대에 내보내면 사고가 난다 · 호감은 1.5배로 오른다');
+ if(u.fear>60)R.notes.push('공포 60 초과 — 전투에서 사기가 떨어지고 호감이 절반만 오릅니다');if(u.hate>=40&&b.hate<40)R.notes.push('협회 증오 40 이상 — 협회 접대에 보내면 사고가 납니다. 대신 호감은 1.5배로 오릅니다');
  R.after={obe:u.obe,shame:u.shame,fear:u.fear,hate:u.hate,aff:u.aff,int:u.int};addLog(S,`${u.nm} 조련 「${c.nm}」 — ${ch.t}`);return R}
 function condLine(u,k,ci){return REACT[temper(u)][Math.min(2,ci)]}
 function talk(S,uid){return cond(S,uid,'depend',1)}
@@ -222,15 +222,15 @@ function makeItem(S,j){const u=j.u,[k,v]=topStat(u),hi=CFG.tier[u.t].base>=900?1
 function item(S,id){return S.items.find(x=>x.i===id)}
 function dropItem(S,id){const i=S.items.findIndex(x=>x.i===id);return i<0?null:S.items.splice(i,1)[0]}
 function sellItem(S,id){const it=dropItem(S,id);if(!it)return{ok:0};S.gold+=it.g;addLog(S,`${it.nm} 판매 +${it.g}G`);return{ok:1,g:it.g}}
-function buyStone(S){if(S.gold<CFG.stonePrice)return{ok:0,msg:'돈이 모자란다'};S.gold-=CFG.stonePrice;S.items.push({i:S.uid++,k:'stone',nm:'마석',g:Math.round(CFG.stonePrice*.5)});return{ok:1}}
-function feed(S,dUid,id,tell){const d=dormU(S,dUid),it=item(S,id);if(!d||!it||!it.st)return{ok:0,msg:'없음'};if(d.fed===S.day)return{ok:0,msg:'오늘은 이미 먹였다'};dropItem(S,id);d.fed=S.day;bodyOf(d);d.bd.stom+=it.k==='dish'?.4:.1;if(it.k==='dish')d.bd.f+=.2;d.st[it.st]=Math.min(120,d.st[it.st]+it.gain);
+function buyStone(S){if(S.gold<CFG.stonePrice)return{ok:0,msg:'자금이 부족합니다'};S.gold-=CFG.stonePrice;S.items.push({i:S.uid++,k:'stone',nm:'마석',g:Math.round(CFG.stonePrice*.5)});return{ok:1}}
+function feed(S,dUid,id,tell){const d=dormU(S,dUid),it=item(S,id);if(!d||!it||!it.st)return{ok:0,msg:'없음'};if(d.fed===S.day)return{ok:0,msg:'오늘은 이미 먹였습니다'};dropItem(S,id);d.fed=S.day;bodyOf(d);d.bd.stom+=it.k==='dish'?.4:.1;if(it.k==='dish')d.bd.f+=.2;d.st[it.st]=Math.min(120,d.st[it.st]+it.gain);
  let a=0,note='';if(it.k==='dish'){if(tell){a=d.obe>=70?-1:-6;d.obe=Math.min(100,d.obe+3);d.acc=Math.min(100,(d.acc||0)+8);note=' · 무엇인지 알렸다'}else if(rng(S)<.1){a=-10;d.fear=Math.min(100,d.fear+10);note=' · 눈치챘다'}d.aff=Math.max(0,d.aff+a)}
  addLog(S,`${d.nm}에게 ${it.nm}을(를) 먹였다 · ${SNM[it.st]} +${it.gain}${note}${a?' (호감 '+a+')':''}`);return{ok:1,k:it.st,gain:it.gain,a}}
 function power(u){const s=u.st;return Math.round((s.str+s.vit+s.mag+s.agi+s.spi+gearOf(u))*(1+(u.obe>=80?.25:u.obe>=50?.1:0)+u.aff/100)*(u.empty||u.broken?0:1)*(u.fear>60?.8:1))}
 /* 高級貸し出し＝魔族の宴か協会の接待。オレンジは受け取ってもらえない */
-const LEND={banquet:{nm:'마족 연회',mult:1,note:'귀족의 적의가 누그러진다 — 습격 +1일 (달에 5번까지)'},assoc:{nm:'협회 접대',mult:1.3,note:'관계 +1 · 카르마 +0.5 · 협회 증오 40부터는 사고'}};
+const LEND={banquet:{nm:'마족 연회',mult:1,note:'귀족 적의가 낮아지고 습격이 하루 늦춰집니다 (한 달에 5번까지)'},assoc:{nm:'협회 접대',mult:1.3,note:'협회 관계 +1, 카르마 +0.5. 협회 증오가 40 이상이면 사고가 납니다'}};
 function lendPrice(S,u,w){const pt=(u.part.mouth+u.part.breast+u.part.vag+u.part.anal)/4;return Math.round(value(u)*.3*(1+pt/50)*(1+(100-u.shame)/300)*(1+S.market.rent/100)*LEND[w||'banquet'].mult*(has(u,'처녀')?1.2:1)*(has(u,'거유')?1.1:1)*(traits(u).some(t=>t.startsWith('명기'))?1.5:1)*(u.int>=70?1:.7))}
-function lend(S,uid,w){w=w||'banquet';const i=S.dorm.findIndex(u=>u.u===uid);if(i<0)return{ok:0};const u=S.dorm[i];if(u.t==='o')return{ok:0,msg:'주황은 연회 · 접대에 안 받는다'};if((u.busyT||0)>now(S))return{ok:0,msg:`아직 ${left(S,u.busyT)} 남았다`};if(u.dur<=30)return{ok:0,msg:'내구가 모자란다 — 체력 훈련으로 올린다'};
+function lend(S,uid,w){w=w||'banquet';const i=S.dorm.findIndex(u=>u.u===uid);if(i<0)return{ok:0};const u=S.dorm[i];if(u.t==='o')return{ok:0,msg:'주황 등급은 연회와 접대에 보낼 수 없습니다'};if((u.busyT||0)>now(S))return{ok:0,msg:`다른 일을 하는 중입니다 (${left(S,u.busyT)} 남음)`};if(u.dur<=30)return{ok:0,msg:'내구가 부족합니다. 체력 훈련으로 올릴 수 있습니다'};
  let g=lendPrice(S,u,w),bad=0;u.lentN=(u.lentN||0)+1;S.dorm.splice(i,1);u.aff=Math.max(0,u.aff-4);u.used=1;if(u.tr)u.tr=u.tr.filter(t=>t!=='처녀');u.dur=Math.max(1,u.dur-Math.round(25*(1-Math.max(u.part.mouth,u.part.breast,u.part.vag,u.part.anal)/200)*(has(u,'튼튼')?.8:has(u,'허약')?1.2:1)));S.market.rent=Math.max(CFG.marketMin,S.market.rent-2);
  if(w==='assoc'){const acc=ACC[u.truth||0];if(u.hate>=40||(acc&&rng(S)<acc)){bad=1;S.karma=Math.min(100,S.karma+1);g=0;S.rel=Math.max(0,S.rel-5);addLog(S,`${u.nm} 협회 접대에서 사고 — 관계 −5`,'r')}else{S.rel=Math.min(100,S.rel+1+sk(S,'tie'));S.karma=Math.min(100,S.karma+.5)}u.truth=Math.min(3,(u.truth||0)+1)}
  else{const m=Math.floor((S.day-1)/30);if(S.bqM!==m){S.bqM=m;S.bqN=0}if(S.bqN<5){S.bqN++;S.raidD++}hostAdd(S,-2)}
@@ -246,43 +246,43 @@ const fill=(o,t,x0,x1,y0,y1)=>{for(let x=x0;x<=x1;x++)for(let y=y0;y<=y1;y++)o[x
 const MAPS={
  jail:{nm:'감옥 구역',kind:'방어',hint:'던전 지도의 B1 그대로. 들어오는 길은 지상 계단(북)과 시설 통로(남) 둘',
   ter:(()=>{const o={};fill(o,'감옥',0,2,0,1);fill(o,'훈련실',4,5,0,0);fill(o,'벽',3,3,0,0);fill(o,'벽',0,5,2,2);fill(o,'문',3,3,2,2);fill(o,'숙소',0,2,3,4);fill(o,'조련실',4,5,5,5);fill(o,'간수실',0,1,5,5);fill(o,'문',6,6,1,1);fill(o,'문',6,6,4,4);fill(o,'벽',6,6,0,0);fill(o,'벽',6,6,2,3);fill(o,'벽',6,6,5,5);fill(o,'계단',9,9,0,1);fill(o,'통로',9,9,4,5);return o})(),
-  zoneX:6,block:['벽'],bonus:{문:1.5,훈련실:1.1,간수실:1.25},lanes:['북쪽 — 감옥 · 훈련실','남쪽 — 숙소 · 조련실 · 간수실'],lose:['감옥 재고를 끌려간다','숙소 아이를 빼앗긴다'],
-  en:[[8,1,'창병',700,1.2],[9,0,'사수',300,1.5],[8,4,'기병',400,2.4]],boss:[9,5],legend:'문 = 지키는 쪽 ×1.5 (길목) / 간수실 ×1.25 / 벽은 지나갈 수 없다'},
- web:{nm:'실의 성',kind:'공격',hint:'거미줄이 길을 덮었다. 줄 위에서는 기병과 짐승이 느리다',
+  zoneX:6,block:['벽'],bonus:{문:1.5,훈련실:1.1,간수실:1.25},lanes:['북쪽 — 감옥 · 훈련실','남쪽 — 숙소 · 조련실 · 간수실'],lose:['감옥의 히로인을 빼앗깁니다','숙소의 히로인을 빼앗깁니다'],
+  en:[[8,1,'창병',700,1.2],[9,0,'사수',300,1.5],[8,4,'기병',400,2.4]],boss:[9,5],legend:'문: 지키는 쪽 전력 ×1.5 / 간수실: ×1.25 / 벽: 지나갈 수 없음'},
+ web:{nm:'실의 성',kind:'공격',hint:'거미줄이 길을 덮고 있습니다. 거미줄 위에서는 기병과 짐승의 전력이 떨어집니다',
   ter:(()=>{const o={};fill(o,'벽',4,4,2,3);fill(o,'거미줄',4,6,0,1);fill(o,'거미줄',5,6,4,5);fill(o,'고지',1,2,5,5);fill(o,'본진',9,9,2,3);return o})(),
   zoneX:3,block:['벽'],bonus:{고지:1.25,거미줄:.7},lanes:['위쪽 길 (거미줄)','아래쪽 길 (거미줄)'],lose:['—','—'],
   en:[[6,0,'사수',500,1.5],[7,1,'창병',800,1.2],[6,4,'창병',700,1.2],[7,5,'기병',300,2.4]],boss:[9,2],legend:'거미줄 = ×0.7 / 고지 = ×1.25'},
- stone:{nm:'돌의 정원',kind:'공격',hint:'본진에서 곧게 보이는 줄에 서면 돌이 된다. 석상 뒤에 숨는다',
+ stone:{nm:'돌의 정원',kind:'공격',hint:'적 본진과 일직선인 칸에 서면 석화됩니다. 석상 뒤에 배치하면 막을 수 있습니다',
   ter:(()=>{const o={};fill(o,'석상',3,3,1,1);fill(o,'석상',3,3,4,4);fill(o,'석상',2,2,2,3);fill(o,'시선',0,1,2,3);fill(o,'숲',0,1,0,0);fill(o,'본진',9,9,2,3);return o})(),
   zoneX:3,block:[],bonus:{석상:1.3,시선:.6,숲:1.25},lanes:['위쪽 뜰','아래쪽 뜰'],lose:['—','—'],
   en:[[6,1,'창병',1000,1.2],[7,0,'사수',600,1.5],[6,4,'기병',600,2.4],[7,5,'사수',500,1.5]],boss:[9,2],legend:'석상 뒤 = ×1.3 / 시선이 닿는 줄 = ×0.6'},
- night:{nm:'밤의 성',kind:'공격',hint:'길이 셋. 벌의 탑을 먼저 무너뜨리지 않으면 적이 계속 불어난다',
+ night:{nm:'밤의 성',kind:'공격',hint:'길이 세 갈래입니다. 벌의 탑을 먼저 무너뜨리지 않으면 적이 계속 늘어납니다',
   ter:(()=>{const o={};fill(o,'해자',4,4,0,5);fill(o,'다리',4,4,0,0);fill(o,'다리',4,4,2,3);fill(o,'다리',4,4,5,5);fill(o,'탑',2,2,0,0);fill(o,'탑',2,2,5,5);fill(o,'본진',9,9,2,3);return o})(),
   zoneX:3,block:['해자'],bonus:{탑:1.3,다리:.85},lanes:['위쪽 다리 · 벌의 탑','아래쪽 다리'],lose:['—','—'],
-  en:[[6,0,'사수',900,1.5],[6,2,'기병',700,2.4],[7,3,'창병',1100,1.2],[6,5,'사수',700,1.5]],boss:[9,2],legend:'탑 = ×1.3 / 다리 위 = ×0.85 / 해자는 다리로만 건넌다'},
- crater:{nm:'용의 화구',kind:'공격',hint:'용암이 길을 좁힌다. 바위 턱에 서야 버틴다',
+  en:[[6,0,'사수',900,1.5],[6,2,'기병',700,2.4],[7,3,'창병',1100,1.2],[6,5,'사수',700,1.5]],boss:[9,2],legend:'탑: ×1.3 / 다리 위: ×0.85 / 해자는 다리로만 건널 수 있음'},
+ crater:{nm:'용의 화구',kind:'공격',hint:'용암 때문에 길이 좁습니다. 바위 턱에 배치하면 유리합니다',
   ter:(()=>{const o={};fill(o,'용암',3,5,2,3);fill(o,'용암',6,6,0,0);fill(o,'바위 턱',1,2,0,1);fill(o,'바위 턱',1,2,4,5);fill(o,'잿길',3,3,0,1);fill(o,'잿길',3,3,4,5);fill(o,'본진',9,9,2,3);return o})(),
   zoneX:3,block:['용암'],bonus:{'바위 턱':1.25,잿길:.8},lanes:['위쪽 잿길','아래쪽 잿길'],lose:['—','—'],
-  en:[[6,1,'기병',900,2.4],[7,0,'사수',800,1.5],[6,4,'창병',1400,1.2],[7,5,'기병',700,2.4]],boss:[9,2],legend:'바위 턱 = ×1.25 / 잿길 = ×0.8 / 용암은 지나갈 수 없다'},
+  en:[[6,1,'기병',900,2.4],[7,0,'사수',800,1.5],[6,4,'창병',1400,1.2],[7,5,'기병',700,2.4]],boss:[9,2],legend:'바위 턱: ×1.25 / 잿길: ×0.8 / 용암: 지나갈 수 없음'},
  fief:{nm:'영지 어귀',kind:'공격',hint:'강이 가로막고 있다. 건널 곳은 다리와 여울 둘뿐',
   ter:(()=>{const o={};fill(o,'강',4,5,0,5);fill(o,'다리',4,5,1,1);fill(o,'여울',4,5,4,4);fill(o,'고지',1,2,0,0);fill(o,'숲',2,2,4,5);fill(o,'본진',9,9,2,3);return o})(),
   zoneX:3,block:['강'],bonus:{숲:1.25,고지:1.25,여울:.7},lanes:['위쪽 길 (다리)','아래쪽 길 (여울)'],lose:['—','—'],
-  en:[[6,1,'창병',900,1.2],[7,1,'사수',400,1.5],[6,4,'기병',500,2.4],[7,3,'창병',500,1.2]],boss:[9,2],legend:'숲 · 고지 = 전력 ×1.25 / 여울 = ×0.7 / 강은 다리와 여울로만 건넌다'}};
+  en:[[6,1,'창병',900,1.2],[7,1,'사수',400,1.5],[6,4,'기병',500,2.4],[7,3,'창병',500,1.2]],boss:[9,2],legend:'숲 · 고지: 전력 ×1.25 / 여울: ×0.7 / 강은 다리와 여울로만 건널 수 있음'}};
 const ENM={창병:'창병',사수:'석궁',기병:'기병'};
 function warInfo(S){const def=S.stage===0,t=Math.min(S.title,4),foe=CFG.foes[t][def?0:1],sc=(1+t*.9)*(def?.45:1);return{def,map:def?'jail':['web','fief','stone','night','crater'][t],foe,scale:sc}}
 function enemies(S){const w=warInfo(S),M=MAPS[w.map];return M.en.map(([x,y,ty,n,p])=>({x,y,ty,nm:ENM[ty],n:Math.round(n*w.scale),p}))}
 function canPlace(S,x,y){const M=MAPS[warInfo(S).map],t=M.ter[x+','+y];return x<=M.zoneX&&!M.block.includes(t)}
-function place(S,k,x,y){const pl=S.place=S.place||{};if(k!=='sq'&&!(S.troops[k]>0))return{ok:0,msg:'그 병력이 없다'};if(!canPlace(S,x,y))return{ok:0,msg:'거기에는 못 놓는다'};if(pl[k]&&pl[k][0]===x&&pl[k][1]===y)delete pl[k];else pl[k]=[x,y];return{ok:1}}
+function place(S,k,x,y){const pl=S.place=S.place||{};if(k!=='sq'&&!(S.troops[k]>0))return{ok:0,msg:'해당 병력이 없습니다'};if(!canPlace(S,x,y))return{ok:0,msg:'그 칸에는 배치할 수 없습니다'};if(pl[k]&&pl[k][0]===x&&pl[k][1]===y)delete pl[k];else pl[k]=[x,y];return{ok:1}}
 function lanes(S){const w=warInfo(S),M=MAPS[w.map],pl=S.place||{},en=enemies(S),half=y=>y<=2?0:1,cm=1+commander(S)/200,out=[];
  for(const h of[0,1]){const E=en.filter(e=>half(e.y)===h);let ev=E.reduce((a,e)=>a+e.n*e.p,0),mv=0;
   Object.keys(TROOP).forEach(k=>{if(!pl[k]||!(S.troops[k]>0)||half(pl[k][1])!==h)return;const T=TROOP[k];let m=S.troops[k]*T.p,best=1;E.forEach(e=>{const a=(AFF[T.ty]||{})[e.ty];if(a&&a!==1)best=best===1?a:Math.max(best,a)});const b=M.bonus[M.ter[pl[k].join(',')]];if(b)m*=b;mv+=m*best*cm*(1+vetOf(S,k)/100)*(1+heroPct(S,k)/100)*(1+foodBonus(S,k)/100)*(liqOf(S)[k]?1.1:1)*(carryOf(S).shield&&(S.troops.orc>0||S.troops.trl>0)?1.15:1)});
   if(w.def){mv+=allyPower(S)/2;mv*=1+sk(S,'tact')*.05;if(seatOn(S,'staff'))ev*=.9}const r=ev?mv/ev:9;out.push({mine:Math.round(mv),enemy:Math.round(ev),r,v:r>=1.5?'완승':r>=1?'우세':r>=.7?'열세':'붕괴'})}return out}
 function commander(S){const d=(S.demons||[]).find(x=>x.seat==='front');return d?d.loy:0}
-function buyTroop(S,k,n){const T=TROOP[k],c=T.g*n;if(T.lv)return{ok:0,msg:'살 수 없다 — 간수장 레벨이 오르면 늘어난다'};if(!T.g)return{ok:0,msg:'살 수 없다 — 연구소에서 나온다'};if(T.modern&&S.title<1)return{ok:0,msg:'남작부터 — 제철소에서 만든다'};if(S.gold<c)return{ok:0,msg:'돈이 모자란다'};S.gold-=c;S.troops[k]=(S.troops[k]||0)+n;return{ok:1}}
+function buyTroop(S,k,n){const T=TROOP[k],c=T.g*n;if(T.lv)return{ok:0,msg:'구매 한도에 도달했습니다. 간수장 레벨이 오르면 한도가 늘어납니다'};if(!T.g)return{ok:0,msg:'구매할 수 없는 병종입니다. 연구소에서 생산됩니다'};if(T.modern&&S.title<1)return{ok:0,msg:'남작 작위부터 사용할 수 있습니다. 제철소에서 만듭니다'};if(S.gold<c)return{ok:0,msg:'자금이 부족합니다'};S.gold-=c;S.troops[k]=(S.troops[k]||0)+n;return{ok:1}}
 /* 編成 */
 /* 持ち込み（既定：企画_戦闘 §1・企画_兵力と編成 §57）：牢・家畜小屋の消耗品を 非常食／盾／囮 として連れて行く */
-const CARRY={ration:{nm:'비상식량',note:'싸움 중에 병사(마물)에게 먹인다 — 병사의 엄호 공격 3턴 · 적 예비 −1'},shield:{nm:'방패',note:'오크 · 트롤이 몸에 단다 — 본대 전력 +15% · 전투에서 한 번 대신 맞고 죽는다'},bait:{nm:'미끼',note:'물러날 때 남겨 두고 간다 — 감옥 재고를 안 빼앗긴다'}};
-function setCarry(S,k,uid){const c=S.carry=S.carry||{};for(const x in c)if(c[x]===uid)c[x]=null;if(uid&&c[k]!==uid&&reserved(S).has(uid))return{ok:0,msg:'이미 다른 데 쓰기로 했다'};if(uid&&!find(S,uid))return{ok:0,msg:'감옥 · 가축 우리의 아이만'};c[k]=c[k]===uid?null:uid;return{ok:1}}
+const CARRY={ration:{nm:'비상식량',note:'전투 중에 병사(마물)에게 먹입니다. 3턴 동안 병사가 엄호 공격을 하고 적 예비대가 1 줄어듭니다'},shield:{nm:'방패',note:'오크나 트롤이 방패로 답니다. 본대 전력 +15%, 전투에서 공격을 한 번 대신 맞고 죽습니다'},bait:{nm:'미끼',note:'후퇴할 때 미끼로 남겨 둡니다. 감옥의 히로인을 빼앗기지 않습니다'}};
+function setCarry(S,k,uid){const c=S.carry=S.carry||{};for(const x in c)if(c[x]===uid)c[x]=null;if(uid&&c[k]!==uid&&reserved(S).has(uid))return{ok:0,msg:'이미 다른 용도로 지정된 히로인입니다'};if(uid&&!find(S,uid))return{ok:0,msg:'감옥 · 가축 우리의 아이만'};c[k]=c[k]===uid?null:uid;return{ok:1}}
 function carryOf(S){const c=S.carry=S.carry||{};for(const k in c)if(c[k]&&!find(S,c[k]))c[k]=null;return c}
 /* 兵の食糧：開戦前に消耗品を兵種ごとに食わせておく（その戦いだけ戦力＋、上限＋30%）。開戦で消える */
 const FOODPCT={o:3,r1:6,r2:10,r3:15,b:30,g:30};
@@ -309,7 +309,7 @@ function weigh(u){const B=bodyOf(u),w=B.w,b=u.bd,r1=x=>Math.round(x*10)/10;
  w.bleed=r1(w.blood*.55);w.emptyKg=r1(w.kg-b.dung-b.wg);w.bledKg=r1(w.kg-w.bleed);w.carcass=r1(w.flesh+w.bone+rest*.5+w.blood-w.bleed);w.lean=w.flesh;return w}
 /* 時間：食べる→胃→腸→出す、水は抜ける、置き場所で肉が増減する */
 const BODYDAY={jail:-.12,pen:.10,dorm:0,stock:-.05},MEAL={jail:.3,pen:.55,dorm:.5,stock:.2};
-const FEEDLV=[{nm:'굶긴다',cost:0,meal:0,day:{jail:-.25,pen:-.12}},{nm:'보통',cost:1,meal:1,day:{jail:-.12,pen:.10}},{nm:'많이 먹인다',cost:3,meal:1.8,day:{jail:.06,pen:.22}}];
+const FEEDLV=[{nm:'굶기기',cost:0,meal:0,day:{jail:-.25,pen:-.12}},{nm:'보통',cost:1,meal:1,day:{jail:-.12,pen:.10}},{nm:'많이 먹이기',cost:3,meal:1.8,day:{jail:.06,pen:.22}}];
 const feedLv=(S,w)=>FEEDLV[(S.feedLv&&S.feedLv[w]!=null)?S.feedLv[w]:1];
 function setFeedLv(S,w,n){S.feedLv=S.feedLv||{jail:1,pen:1};S.feedLv[w]=Math.max(0,Math.min(2,n));return{ok:1}}
 const feedCost=S=>Math.round((S.jail.length*CFG.jailFeed*feedLv(S,'jail').cost+S.pen.length*CFG.penFeed*feedLv(S,'pen').cost)*(1-sk(S,'keep')*.1));
@@ -321,14 +321,14 @@ function bodyStep(u,where,h,meals,L){const B=bodyOf(u),b=u.bd;
 function bodyTick(S,m0,m1){const h=Math.floor(m1/60)-Math.floor(m0/60);const meals=[480,1080].filter(t=>m0<t&&m1>=t).length;if(h<=0&&!meals)return;
  S.jail.forEach(u=>bodyStep(u,'jail',h,meals,feedLv(S,'jail')));S.pen.forEach(u=>bodyStep(u,'pen',h,meals,feedLv(S,'pen')));S.dorm.forEach(u=>bodyStep(u,'dorm',h,meals));Object.values(S.stock||{}).forEach(L=>L.forEach(u=>bodyStep(u,'stock',h,meals)))}
 /* 行動：水（胃）・水（腸）・限界まで・浣腸 */
-const BODYACT={water:{nm:'물을 먹인다',note:'위가 찰 때까지 · 1시간에 4분의 1씩 빠진다'},waterg:{nm:'장에 물을 넣는다',note:'항문으로 · 1시간에 40%씩 샌다',burst:3},max:{nm:'한계까지 넣는다',note:'배가 터지기 직전까지',burst:15},enema:{nm:'관장으로 비운다',note:'배설물과 장의 물을 뺀다'}};
+const BODYACT={water:{nm:'물 먹이기',note:'위가 찰 때까지 먹입니다. 1시간마다 25%씩 빠집니다'},waterg:{nm:'장에 물 넣기',note:'항문으로 넣습니다. 1시간마다 40%씩 샙니다',burst:3},max:{nm:'한계까지 물 넣기',note:'배가 터지기 직전까지 물을 넣습니다',burst:15},enema:{nm:'관장으로 비우기',note:'배설물과 장에 넣은 물을 뺍니다'}};
 function bodyAct(S,uid,k){const u=find(S,uid);if(!u)return{ok:0,msg:'없음'};const B=bodyOf(u),b=u.bd,A=BODYACT[k],weak=(u.tr||[]).includes('허약');
  const over=k!=='enema'&&b.w+b.wg>=B.wmax*.95,p=(A.burst||0)*(weak?2:1)+(over?40:0);
  if(p&&ri(S,1,100)<=p){u.burst=1;b.w=B.stomCap;b.wg=B.gutCap;addLog(S,`${u.nm} — 물을 넣다가 숨이 끊겼다`,'r');return{ok:1,burst:1,nm:u.nm,id:u.id,k}}
  if(k==='water')b.w=Math.max(b.w,B.stomCap);else if(k==='waterg')b.wg=Math.max(b.wg,B.gutCap);else if(k==='max'){b.w=Math.max(b.w,B.stomCap);b.wg=Math.max(b.wg,B.wmax-B.stomCap)}else{b.dung=0;b.wg=0}
  return{ok:1,nm:u.nm,id:u.id,k,kg:weigh(u).kg}}
 /* 売る形：生体（量った重さ）／放血／枝肉／正肉。加工して売ると水は効かない（ばれない）が単価が上がる */
-const MEATFORM={live:{nm:'산 채로 단다',note:'지금 무게 그대로 · 물이 통한다',unit:1},bled:{nm:'방혈해서',note:'피를 뺀 무게 · 단가 ×1.12',unit:1.12},carcass:{nm:'지육으로',note:'내장 · 내용물을 뺀 무게 · 단가 ×1.36',unit:1.36},lean:{nm:'정육으로',note:'살만 · 단가 ×1.8',unit:1.8}};
+const MEATFORM={live:{nm:'산 채로 계량',note:'지금 무게 그대로 답니다. 넣은 물도 무게에 포함됩니다',unit:1},bled:{nm:'방혈해서',note:'피를 뺀 무게로 답니다. 단가 ×1.12',unit:1.12},carcass:{nm:'지육으로',note:'내장과 내용물을 뺀 무게로 답니다. 단가 ×1.36',unit:1.36},lean:{nm:'정육으로',note:'살코기만 답니다. 단가 ×1.8',unit:1.8}};
 const favOf=(S,k)=>(S.fav&&S.fav[k])||0,favAdd=(S,k,n)=>{S.fav=S.fav||{};S.fav[k]=Math.max(-50,Math.min(50,favOf(S,k)+n))};
 function meatQuote(S,u,form){form=form||'live';const w=weigh(u),b=u.bd,B=bodyOf(u),F=MEATFORM[form],base=price(S,u,'meat')*(1+favOf(S,'butcher')/200),live=form==='live',wet=form==='live'||form==='bled',clean=b.dung<.1&&w.water<.1,det=wet?Math.min(90,Math.round(70*(b.w+b.wg)/B.wmax)):0;
  const kg=form==='bled'?w.bledKg:form==='carcass'?w.carcass:form==='lean'?w.lean:w.kg;
@@ -357,9 +357,9 @@ const larderOf=(S,k)=>((S.larder=S.larder||{})[k]||0),daily=(S,k)=>Math.max(.1,m
 function eatPlan(S,k){const n=meatNeed(S,k),out=[];let m=larderOf(S,k);[...(foodOf(S)[k]||[])].sort((a,b)=>value(a)-value(b)).forEach(u=>{if(m<n){out.push(u);m+=meat(u,k)}});return out}
 function meatHave(S,k){return Math.round(larderOf(S,k)+eatPlan(S,k).reduce((a,u)=>a+meat(u,k),0))}
 function foodBonus(S,k){const n=meatNeed(S,k);return n?Math.round(30*Math.min(1,meatHave(S,k)/n)):0}
-function feedTroop(S,k,uid){const F=foodOf(S),L=F[k]=F[k]||[];if(!(S.troops[k]>0))return{ok:0,msg:'그 부대가 없다'};
- if(uid==null){const u=L.pop();if(!u)return{ok:0,msg:'딸린 아이가 없다'};(u.t==='o'?S.pen:S.jail).push(u);return{ok:1,nm:u.nm}}
- if(L.length>=stockCap(S,k))return{ok:0,msg:`이 부대는 ${stockCap(S,k)}마리까지 끌고 다닌다`};const r=reserved(S),v=uid?find(S,uid):[...S.pen,...S.jail].filter(u=>!r.has(u.u)).sort((a,b)=>value(a)-value(b))[0];if(!v||r.has(v.u))return{ok:0,msg:'보낼 아이가 없다'};take(S,v.u);L.push(v);return{ok:1,nm:v.nm}}
+function feedTroop(S,k,uid){const F=foodOf(S),L=F[k]=F[k]||[];if(!(S.troops[k]>0))return{ok:0,msg:'해당 부대가 없습니다'};
+ if(uid==null){const u=L.pop();if(!u)return{ok:0,msg:'병영에 넣어 둔 히로인이 없습니다'};(u.t==='o'?S.pen:S.jail).push(u);return{ok:1,nm:u.nm}}
+ if(L.length>=stockCap(S,k))return{ok:0,msg:`이 부대의 병영에는 ${stockCap(S,k)}마리까지 넣을 수 있습니다`};const r=reserved(S),v=uid?find(S,uid):[...S.pen,...S.jail].filter(u=>!r.has(u.u)).sort((a,b)=>value(a)-value(b))[0];if(!v||r.has(v.u))return{ok:0,msg:'보낼 수 있는 히로인이 없습니다'};take(S,v.u);L.push(v);return{ok:1,nm:v.nm}}
 /* 兵の維持費（1日）＝頭数×食う量×0.1G。ヒロインを食わせると、その部隊は満腹の日数だけ維持費0、鍛え（恒久の戦力＋、20%まで）が少し上がる */
 const vetOf=(S,k)=>((S.vet=S.vet||{})[k]||0),fullOf=(S,k)=>larderOf(S,k)>0?Math.ceil(larderOf(S,k)/daily(S,k)):0;
 function troopCost(S,k){return fullOf(S,k)>0?0:Math.ceil((S.troops[k]||0)*EAT[k]*.1)}
@@ -371,12 +371,12 @@ const VETM={o:1,r1:2,r2:3,r3:4,b:10,g:20},SPECP={o:.005,r1:.02,r2:.04,r3:.07,b:.
    そこへ汎用以上（ネームドなら尚良い）を投げ与えると、食って英雄になる。英雄＝同じ兵種の部隊の戦力＋（食った子の等級で 8〜25%） */
 const specOf=(S,k)=>(S.specials=S.specials||[]).filter(h=>!k||h.k===k),heroesOf=(S,k)=>specOf(S,k).filter(h=>h.hero),heroPct=(S,k)=>heroesOf(S,k).reduce((a,h)=>a+h.p,0);
 function spawnSpec(S,k,why){if(specOf(S,k).length>=3)return null;const h={i:S.uid++,k,nm:TROOP[k].nm.split(' ')[0]+' 특수 개체',why,day:S.day,hero:0,p:0};S.specials.push(h);if(S.troops[k]>0)S.troops[k]--;addLog(S,`${TROOP[k].nm}에서 특수 개체가 나왔다 (${why}) — 따로 떼어 둔다`);return h}
-function feedSpec(S,i,uid){const h=specOf(S).find(x=>x.i===i);if(!h)return{ok:0};if(h.hero)return{ok:0,msg:'이미 영웅이다'};let v=null,L=null;for(const X of[S.jail,S.pen,...Object.values(foodOf(S))]){const u=X.find(z=>z.u===uid);if(u){v=u;L=X}}if(!v)return{ok:0,msg:'던져 줄 아이를 고른다'};L.splice(L.indexOf(v),1);
+function feedSpec(S,i,uid){const h=specOf(S).find(x=>x.i===i);if(!h)return{ok:0};if(h.hero)return{ok:0,msg:'이미 영웅 개체입니다'};let v=null,L=null;for(const X of[S.jail,S.pen,...Object.values(foodOf(S))]){const u=X.find(z=>z.u===uid);if(u){v=u;L=X}}if(!v)return{ok:0,msg:'먹일 히로인을 골라 주세요'};L.splice(L.indexOf(v),1);
  if(v.t==='o'){addLog(S,`${h.nm}에게 ${v.nm}을(를) 던져 줬다 — 먹었지만 달라지지 않았다`);return{ok:1,hero:0,id:v.id,msg:'주황으로는 모자란다 — 범용 이상을 던져 준다'}}
  h.hero=1;h.p=HEROB[v.t];h.from=v.nm;h.nm=TROOP[h.k].nm.split(' ')[0]+' 영웅';h.heroDay=S.day;addLog(S,`${v.nm}을(를) 먹고 영웅이 됐다 — ${TROOP[h.k].nm} +${h.p}%`);return{ok:1,hero:1,p:h.p,id:v.id}}
 /* 屠り方（案）：alive=生きたまま放り込む／whole=絞め殺して丸ごと／bleed=血を抜いて（血は樽で血を飲む部隊へ）／cut=完全に解体（食わない部位は、それを食う他の部隊へ回る）
    兵種ごとに好み：好き＝肉×1.2・鍛え×1.5、嫌い＝肉×0.8・鍛え×0.7 */
-const KILL={alive:{nm:'산 채로',note:'개목줄째 그냥 넣어 준다'},whole:{nm:'교살 · 통째로',note:'목 졸라 죽여 통째로 준다'},hang:{nm:'목 매달기',note:'목을 매달아 높은 나무에 걸어 둔다'},bleed:{nm:'방혈',note:'피를 뽑아 통에 받는다 · 그만큼 가벼워진다 · 피는 피 마시는 부대로'},cut:{nm:'토막',note:'완전히 토막 낸다 · 안 먹는 부위는 그걸 먹는 부대로'}};
+const KILL={alive:{nm:'산 채로',note:'산 채로 병영에 넣어 줍니다'},whole:{nm:'교살 · 통째로',note:'목 졸라 죽인 뒤 통째로 줍니다'},hang:{nm:'목 매달기',note:'목을 매달아 걸어 둡니다'},bleed:{nm:'방혈',note:'피를 뽑아 따로 받습니다. 고기는 그만큼 가벼워지고, 피는 피를 마시는 부대로 갑니다'},cut:{nm:'토막',note:'부위별로 토막 냅니다. 이 부대가 먹지 않는 부위는 그 부위를 먹는 부대로 갑니다'}};
 /* 【確】12/16 ユーザー：ハーピー＝首を吊って高い木に掛けたもの／ゴブリン＝放血したもの／ハウンド＝完全に解体したもの／トロル＝骨ごと、そのまま入れると生きたまま即食う／ナーガ＝入れるとすぐ丸呑み。ほか（オーク・馬・虫・銃兵・砲兵と「嫌い」）は案 */
 const PREF={liz:{like:'whole',hate:'cut'},min:{like:'alive',hate:'bleed'},wlf:{like:'alive',hate:'hang',now:'산 채로 물어뜯는다'},gob:{like:'bleed',hate:'whole'},gun:{like:'bleed',hate:'alive'},dog:{like:'cut',hate:'hang'},trl:{like:'alive',hate:'cut',now:'뼈째 그 자리에서 먹어 치운다'},nga:{like:'alive',hate:'cut',now:'넣자마자 통째로 삼킨다'},hpy:{like:'hang',hate:'cut'},
  orc:{like:'whole',hate:'bleed'},can:{like:'whole',hate:'alive'},hrs:{like:'bleed',hate:'alive'},bug:{like:'alive',hate:'bleed'}};
@@ -390,17 +390,17 @@ function digest(S,k,u,m){m=m||'alive';const n=meatNeed(S,k)||1,w=weigh(u),pm=pre
  rest.forEach(p=>{const eaters=Object.keys(TROOP).filter(x=>x!==k&&S.troops[x]>0&&DIET[x].includes(p));if(!eaters.length){waste+=w[p];return}eaters.forEach(x=>{const a=Math.round(w[p]*MANA[u.t]/eaters.length*10)/10;S.larder[x]=Math.round((larderOf(S,x)+a)*10)/10;give.push(`${PARTS[p][0]} ${a}kg → ${TROOP[x].nm}`)})});
  if(m!=='cut')Object.keys(PARTS).forEach(p=>{if(!mine.includes(p)&&!rest.includes(p))waste+=w[p]});
  return{g,kg,m,pm,give,waste:Math.round(waste*10)/10,spec:null}}
-function eatNow(S,k,hungry,m){const L=foodOf(S)[k]||[];if(!L.length)return{ok:0,msg:'병영에 소모품이 없다'};m=hungry?'alive':(KILL[m]?m:PREF[k].like);const u=[...L].sort((a,b)=>value(a)-value(b))[0];L.splice(L.indexOf(u),1);const d=digest(S,k,u,m);
+function eatNow(S,k,hungry,m){const L=foodOf(S)[k]||[];if(!L.length)return{ok:0,msg:'병영에 넣어 둔 소모품이 없습니다'};m=hungry?'alive':(KILL[m]?m:PREF[k].like);const u=[...L].sort((a,b)=>value(a)-value(b))[0];L.splice(L.indexOf(u),1);const d=digest(S,k,u,m);
  addLog(S,hungry?`${TROOP[k].nm}이(가) 배가 고파 ${u.nm}을(를) 산 채로 잡아먹었다 · 고기 ${d.kg}kg · 단련 +${d.g}%`:`${u.nm} — ${KILL[m].nm} → ${TROOP[k].nm} · ${d.kg}kg${d.pm>1?' (좋아함)':d.pm<1?' (싫어함)':''} · 단련 +${d.g}%${d.give.length?' · '+d.give.join(', '):''}`);return{ok:1,nm:u.nm,id:u.id,u:u.u,kg:d.kg,g:d.g,m,pm:d.pm,give:d.give,waste:d.waste,now:m==='alive'&&PREF[k].now||''}}
 /* 絶えず投げ与える：部隊ごとに既定でオン。満腹が切れた日に、付いている子を1匹ずつ自動で食う。オフ＝戦いの時だけ食う */
 const autoOf=()=>true; /* 12/16 ユーザー：切り替えは無し。兵営に入れておけば兵が勝手に食う */
 function setAuto(S,k){S.auto=S.auto||{};S.auto[k]=!autoOf(S,k);return{ok:1}}
 function liqOf(S){const L=S.liq=S.liq||{};for(const k in L)if(!S.items.some(x=>x.i===L[k]))delete L[k];return L}
-function setLiq(S,k){const L=liqOf(S);if(L[k]){delete L[k];return{ok:1}}if(k!=='sq'&&!(S.troops[k]>0))return{ok:0,msg:'그 부대가 없다'};const used=Object.values(L),it=S.items.find(x=>x.k==='liq'&&!used.includes(x.i));if(!it)return{ok:0,msg:'남은 술이 없다 — 아이템에서 구한다'};L[k]=it.i;return{ok:1}}
-function buyLiquor(S){if(S.gold<120)return{ok:0,msg:'돈이 모자란다'};S.gold-=120;S.items.push({i:S.uid++,k:'liq',nm:'술',g:60});return{ok:1}}
+function setLiq(S,k){const L=liqOf(S);if(L[k]){delete L[k];return{ok:1}}if(k!=='sq'&&!(S.troops[k]>0))return{ok:0,msg:'해당 부대가 없습니다'};const used=Object.values(L),it=S.items.find(x=>x.k==='liq'&&!used.includes(x.i));if(!it)return{ok:0,msg:'보유한 술이 없습니다'};L[k]=it.i;return{ok:1}}
+function buyLiquor(S){if(S.gold<120)return{ok:0,msg:'자금이 부족합니다'};S.gold-=120;S.items.push({i:S.uid++,k:'liq',nm:'술',g:60});return{ok:1}}
 function setLead(S,row){deckOf(S).lead=row==='b'?'b':'f';return{ok:1}}
 function deckOf(S){const D=S.deck=S.deck||{f:[],b:[],r:[]};D.lead=D.lead||'f';for(const k of['f','b','r'])D[k]=D[k].filter(id=>S.dorm.some(u=>u.u===id));return D}
-function setSlot(S,uid,slot){const D=deckOf(S);for(const k of['f','b','r'])D[k]=D[k].filter(x=>x!==uid);if(!slot)return{ok:1};const cap={f:2,b:3,r:5}[slot];if(D[slot].length>=cap)return{ok:0,msg:'그 줄은 찼다'};const u=dormU(S,uid);if(!u||u.empty)return{ok:0,msg:'텅 빈 아이는 싸우지 못한다'};D[slot].push(uid);return{ok:1}}
+function setSlot(S,uid,slot){const D=deckOf(S);for(const k of['f','b','r'])D[k]=D[k].filter(x=>x!==uid);if(!slot)return{ok:1};const cap={f:2,b:3,r:5}[slot];if(D[slot].length>=cap)return{ok:0,msg:'그 줄에는 빈자리가 없습니다'};const u=dormU(S,uid);if(!u||u.empty)return{ok:0,msg:'인격을 지운 히로인은 전투에 나갈 수 없습니다'};D[slot].push(uid);return{ok:1}}
 function synergy(us){const c={};us.forEach(u=>c[u.ty]=(c[u.ty]||0)+1);return c}
 const SYN={방패:'받는 피해 −15%',검:'공격 +15%',창:'공격 +10% · 방어 무시',활:'뒷줄 공격 +15%',술:'약점 피해 +25%',유:'턴 끝 전원 회복 5%',패:'사기 +5/턴'};
 /* カード戦 */
@@ -414,14 +414,14 @@ function startBattle(S){if(S.B)return{ok:0,msg:'이미 싸우는 중'};const D=d
 function field(B){return[...B.f,...B.b,B.lead].filter(x=>!x.ko)}
 const rowOf=(B,r)=>field(B).filter(x=>x.row===r);
 function intent(S){const B=S.B,p=B.turn%4,a=B.boss.atk,fr=rowOf(B,'f'),tg=(fr.length?fr:rowOf(B,'b'));const t=tg.length?tg[Math.floor(rng(S)*tg.length)]:null;
- B.intent=B.boss.brk?{k:'brk',t:'무너져 있다 — 이번 턴은 움직이지 못한다'}:p===0?{k:'heavy',dmg:a*2,to:t&&t.u,t:`강공 → ${t?t.nm:'간수장'} · ${a*2}`}:p===2?{k:'all',dmg:Math.round(a*.6),t:`전체 공격 · 각 ${Math.round(a*.6)}`}:p===3?{k:'sp',dmg:Math.round(a*.5),to:t&&t.u,t:B.boss.sp}:{k:'hit',dmg:a,to:t&&t.u,t:`공격 → ${t?t.nm:'간수장'} · ${a}`}}
+ B.intent=B.boss.brk?{k:'brk',t:'무너진 상태라 이번 턴에는 행동할 수 없습니다'}:p===0?{k:'heavy',dmg:a*2,to:t&&t.u,t:`강공 → ${t?t.nm:'간수장'} · ${a*2}`}:p===2?{k:'all',dmg:Math.round(a*.6),t:`전체 공격 · 각 ${Math.round(a*.6)}`}:p===3?{k:'sp',dmg:Math.round(a*.5),to:t&&t.u,t:B.boss.sp}:{k:'hit',dmg:a,to:t&&t.u,t:`공격 → ${t?t.nm:'간수장'} · ${a}`}}
 const bo_res=B=>B.boss.res;
-function order(S,k,arg){const B=S.B;if(!B||B.over)return{ok:0};if(B.orders<=0)return{ok:0,msg:'이번 턴 명령을 다 썼다'};const all=[...B.f,...B.b,...B.r],x=all.find(z=>z.u===arg);
- if(k==='swap'){const out=field(B).filter(z=>!z.lead).sort((a,b)=>a.hp/a.max-b.hp/b.max)[0]||[...B.f,...B.b][0],inn=x&&x.row==='r'&&!x.ko?x:null;if(!inn||!out)return{ok:0,msg:'교대할 예비가 없다'};const L=out.row==='f'?B.f:B.b;L[L.indexOf(out)]=inn;B.r[B.r.indexOf(inn)]=out;inn.row=out.row;out.row='r';inn.wait=1;B.log.push(`교대: ${out.nm} ↔ ${inn.nm}`)}
+function order(S,k,arg){const B=S.B;if(!B||B.over)return{ok:0};if(B.orders<=0)return{ok:0,msg:'이번 턴의 명령 횟수를 모두 사용했습니다'};const all=[...B.f,...B.b,...B.r],x=all.find(z=>z.u===arg);
+ if(k==='swap'){const out=field(B).filter(z=>!z.lead).sort((a,b)=>a.hp/a.max-b.hp/b.max)[0]||[...B.f,...B.b][0],inn=x&&x.row==='r'&&!x.ko?x:null;if(!inn||!out)return{ok:0,msg:'교대할 예비 인원이 없습니다'};const L=out.row==='f'?B.f:B.b;L[L.indexOf(out)]=inn;B.r[B.r.indexOf(inn)]=out;inn.row=out.row;out.row='r';inn.wait=1;B.log.push(`교대: ${out.nm} ↔ ${inn.nm}`)}
  else if(k==='focus'){B.focus=1;B.log.push('집중: 이번 턴 전원 공격 +20%')}
- else if(k==='liquor'){if(!B.liq)return{ok:0,msg:'별동대가 실은 술이 없다'};B.liq--;B.buff=2;field(B).forEach(z=>z.mor=Math.min(100,z.mor+10));B.log.push('술: 2턴 공격 +15% · 사기 +10')}
- else if(k==='ration'){const v=B.carry.ration&&find(S,B.carry.ration);if(!v)return{ok:0,msg:'데려온 비상식량이 없다 — 편성에서 고른다'};take(S,v.u);B.carry.ration=null;S.carry.ration=null;B.support=3;if(bo_res(B)>0)B.boss.res--;B.log.push(`비상식량: 개목줄에 매어 둔 ${v.nm}을(를) 병사들 앞에 끌어내 먹였다 — 엄호 공격 3턴 · 적 예비 −1`)}
- else if(k==='shield'){if(!x||x.ko||x.row==='r')return{ok:0,msg:'방패로 쓸 아이를 고른다'};B.guard=x.u;B.log.push(`방패: ${x.nm}이(가) 이번 턴 공격을 대신 받는다`)}
+ else if(k==='liquor'){if(!B.liq)return{ok:0,msg:'별동대가 가져온 술이 없습니다'};B.liq--;B.buff=2;field(B).forEach(z=>z.mor=Math.min(100,z.mor+10));B.log.push('술: 2턴 공격 +15% · 사기 +10')}
+ else if(k==='ration'){const v=B.carry.ration&&find(S,B.carry.ration);if(!v)return{ok:0,msg:'데려온 비상식량이 없습니다. 편성 화면에서 지정할 수 있습니다'};take(S,v.u);B.carry.ration=null;S.carry.ration=null;B.support=3;if(bo_res(B)>0)B.boss.res--;B.log.push(`비상식량: 개목줄에 매어 둔 ${v.nm}을(를) 병사들 앞에 끌어내 먹였다 — 엄호 공격 3턴 · 적 예비 −1`)}
+ else if(k==='shield'){if(!x||x.ko||x.row==='r')return{ok:0,msg:'방패로 쓸 히로인을 골라 주세요'};B.guard=x.u;B.log.push(`방패: ${x.nm}이(가) 이번 턴 공격을 대신 받는다`)}
  else if(k==='retreat'){B.over='retreat';finish(S);return{ok:1}}else return{ok:0};
  B.orders--;return{ok:1}}
 function turn(S){const B=S.B;if(!B||B.over)return{ok:0};const fs=field(B).filter(z=>!z.lead),syn=synergy(fs),bo=B.boss;
@@ -443,13 +443,13 @@ function finish(S){if(S.B.over!=='dead')Object.keys(TROOP).forEach(k=>{if((S.pla
  if(B.over==='win'){S.me.exp+=200*(S.title+1);if(B.def){S.stage=1;S.pending=0;S.raidD=0;S.demons=S.demons||[];S.demons.push({id:'d'+S.title+'a',nm:B.foe,loy:0,seat:null});R.lines.push(`${B.foe}을(를) 사로잡았다 — 간수실로`,`이제 ${CFG.foes[Math.min(S.title,4)][1]}의 영지로 쳐들어갈 수 있다`)}
   else{S.demons.push({id:'d'+S.title+'b',nm:B.foe,loy:50,seat:null,noble:1});const dk=duelOk(S);S.title++;hostAdd(S,10);S.stage=0;S.raidD=30;S.cnt={};R.lines.push(`${B.foe}을(를) 꺾었다 — 직속으로 들어온다 (충성 50)`,`작위: ${CFG.titles[S.title]}`);if(dk){const g=DUELG*S.title,n=30*S.title;S.gold+=g;S.troops.orc=(S.troops.orc||0)+n;R.lines.push(`허가받은 결투 — 진 쪽의 것을 물려받았다: +${g} G · 병사 ${n}`)}else{hostAdd(S,DUELHOST);R.lines.push(`허가 없는 싸움 — 물려받은 것이 없다 · 남은 귀족의 적의 +${DUELHOST}`)}}}
  else if(B.over==='dead'){S.over='작위전에서 간수장이 쓰러졌다.';R.lines.push(S.over)}
- else{/* 撤退 */const bt=B.carry.bait&&find(S,B.carry.bait);if(bt){take(S,bt.u);S.carry.bait=null;if(B.def){S.raidD=10;S.pending=0}R.lines.push(`물러났다 — 미끼로 ${bt.nm}을(를) 남겨 두고 왔다. 빼앗긴 재고는 없다`)}else if(B.def){const n=Math.min(S.jail.length,3+S.title*2);const lost=S.jail.splice(0,n).map(u=>u.nm);S.raidD=10;S.pending=0;R.lines.push(`물러났다 — 감옥 재고 ${n}마리를 끌려갔다`,'열흘 뒤 다시 온다')}else R.lines.push('물러났다 — 다시 준비해 쳐들어간다')}
- addLog(S,`${B.foe}전: ${({win:'이겼다',dead:'졌다',retreat:'물러났다'})[B.over]}`,B.over==='win'?'':'r')}
+ else{/* 撤退 */const bt=B.carry.bait&&find(S,B.carry.bait);if(bt){take(S,bt.u);S.carry.bait=null;if(B.def){S.raidD=10;S.pending=0}R.lines.push(`물러났다 — 미끼로 ${bt.nm}을(를) 남겨 두고 왔다. 빼앗긴 재고는 없다`)}else if(B.def){const n=Math.min(S.jail.length,3+S.title*2);const lost=S.jail.splice(0,n).map(u=>u.nm);S.raidD=10;S.pending=0;R.lines.push(`물러났다 — 감옥 재고 ${n}마리를 끌려갔다`,'10일 뒤 다시 쳐들어옵니다')}else R.lines.push('물러났다 — 다시 준비해 쳐들어간다')}
+ addLog(S,`${B.foe}전: ${({win:'승리',dead:'패배',retreat:'후퇴'})[B.over]}`,B.over==='win'?'':'r')}
 function endBattle(S){S.B=null;S.place={}}
 /* 看守室：魔族 */
-function night(S,id){const d=(S.demons||[]).find(x=>x.id===id);if(!d)return{ok:0};if((d.nightT||0)>now(S))return{ok:0,msg:`아직 ${left(S,d.nightT)} 남았다`};d.nightT=now(S)+DUR.night;d.nightD=S.day;const g=4;d.loy=Math.min(100,d.loy+g);addLog(S,`${d.nm}와(과) 밤을 보냈다 · 충성 +${g}`);return{ok:1,g,lead:d.loy<50?'저쪽이 주도하려 든다':d.loy<80?'엇비슷하다':'간수장이 위다'}}
+function night(S,id){const d=(S.demons||[]).find(x=>x.id===id);if(!d)return{ok:0};if((d.nightT||0)>now(S))return{ok:0,msg:`아직 부를 수 없습니다 (${left(S,d.nightT)} 남음)`};d.nightT=now(S)+DUR.night;d.nightD=S.day;const g=4;d.loy=Math.min(100,d.loy+g);addLog(S,`${d.nm}와(과) 밤을 보냈다 · 충성 +${g}`);return{ok:1,g,lead:d.loy<50?'마족이 주도하려 합니다':d.loy<80?'주도권이 비슷합니다':'간수장이 주도합니다'}}
 function bestow(S,id,uid){const d=(S.demons||[]).find(x=>x.id===id),i=S.dorm.findIndex(u=>u.u===uid);if(!d||i<0)return{ok:0};const u=S.dorm[i],base={o:1,r1:2,r2:3,r3:5,b:10,g:20}[u.t],m=u.t==='g'?5:u.entry||u.aff>=80?4:u.t==='b'?3:2,g=base*m;S.dorm.splice(i,1);d.loy=Math.min(100,d.loy+g);d.gift=(d.gift||0)+1;addLog(S,`${u.nm}을(를) ${d.nm}에게 하사했다 · 충성 +${g}`);return{ok:1,g}}
-function seat(S,id,s){(S.demons||[]).forEach(d=>{if(d.seat===s)d.seat=null});const d=(S.demons||[]).find(x=>x.id===id);if(!d)return{ok:0};if(d.loy<20)return{ok:0,msg:'충성 20부터 — 아직 따르지 않는다'};d.seat=d.seat===s?null:s;return{ok:1}}
+function seat(S,id,s){(S.demons||[]).forEach(d=>{if(d.seat===s)d.seat=null});const d=(S.demons||[]).find(x=>x.id===id);if(!d)return{ok:0};if(d.loy<20)return{ok:0,msg:'충성 20 이상이어야 합니다'};d.seat=d.seat===s?null:s;return{ok:1}}
 const loyStage=l=>l>=100?'반려':l>=80?'부하':l>=50?'인정함':l>=20?'값을 재 봄':'패장';
 /* ══ 企画にあって未実装だった分（12/16）。数値はすべて案 ══ */
 /* 宿舎の席：看守長8 → 男爵15 → 伯爵25（確：席数） */
@@ -457,14 +457,14 @@ function dormCap(S){return S.title>=3?25:S.title>=1?15:8}
 /* 看守長の能力 7つ（設定_主人公）。Lvごとに能力点5 */
 const MEST={str:'근력',vit:'체력',mag:'마력',agi:'민첩',spi:'정신',lead:'통솔',talk:'화술'};
 function meOf(S){const m=S.me;if(!m.st){m.st={};Object.keys(MEST).forEach(k=>m.st[k]=10);m.pt=0;m.ptLv=1}if(m.lv>m.ptLv){m.pt+=(m.lv-m.ptLv)*5;m.ptLv=m.lv}return m}
-function meSpend(S,k){const m=meOf(S);if(!MEST[k]||m.pt<=0)return{ok:0,msg:'능력점이 없다'};m.pt--;m.st[k]++;return{ok:1}}
+function meSpend(S,k){const m=meOf(S);if(!MEST[k]||m.pt<=0)return{ok:0,msg:'남은 능력 점수가 없습니다'};m.pt--;m.st[k]++;return{ok:1}}
 function sortieCap(S){return 50+meOf(S).st.lead*5+sk(S,'van')*10}
 /* 施設長の協力度 0〜100（企画_施設長との関係 §2・§8c）。贈り物＝合計点と合格点（確）、中身は案 */
 const HEADS={cook:{nm:'요리장',at:'주방',pass:50,ex:'cook'},troll:{nm:'트롤 대장',at:'마물 둥지',pass:50},smith:{nm:'대장장',at:'제철소',pass:55,ex:'smelt'},lich:{nm:'리치',at:'엑기스 정제소',pass:60,ex:'ext'},queen:{nm:'벌레 여왕',at:'모판',pass:40,ex:'rent'},butcher:{nm:'도축장',at:'도축장',pass:45,ex:'meat'},herd:{nm:'가축지기',at:'가축 우리',pass:35}};
 function coopOf(S,k){S.coop=S.coop||{};if((S.demons||[]).some(d=>d.head===k))return 100;return S.coop[k]==null?30:S.coop[k]}
 /* 任命（確）：忠誠80の女魔族を施設長に据える。元の魔物は下で働く＝その施設は常に共犯 */
-function appoint(S,k,id){const d=(S.demons||[]).find(x=>x.id===id);if(!d||!HEADS[k])return{ok:0};if(d.loy<80)return{ok:0,msg:'충성 80부터 맡길 수 있다'};(S.demons||[]).forEach(x=>{if(x.head===k)x.head=null});d.head=d.head===k?null:k;d.seat=null;addLog(S,`${d.nm}을(를) ${HEADS[k].nm} 자리에 앉혔다`);return{ok:1,nm:d.nm}}
-function ransomPay(S,i){const L=S.ransom||[],r=L[i];if(!r)return{ok:0};if(S.gold<r.g)return{ok:0,msg:'자금이 모자라다'};if(S.dorm.length>=dormCap(S))return{ok:0,msg:'숙소가 찼다'};S.gold-=r.g;S.dorm.push(r.u);L.splice(i,1);addLog(S,`${r.u.nm}을(를) 몸값 ${r.g} G에 되찾았다`);return{ok:1,nm:r.u.nm,id:r.u.id}}
+function appoint(S,k,id){const d=(S.demons||[]).find(x=>x.id===id);if(!d||!HEADS[k])return{ok:0};if(d.loy<80)return{ok:0,msg:'충성 80 이상이어야 맡길 수 있습니다'};(S.demons||[]).forEach(x=>{if(x.head===k)x.head=null});d.head=d.head===k?null:k;d.seat=null;addLog(S,`${d.nm}을(를) ${HEADS[k].nm} 자리에 앉혔다`);return{ok:1,nm:d.nm}}
+function ransomPay(S,i){const L=S.ransom||[],r=L[i];if(!r)return{ok:0};if(S.gold<r.g)return{ok:0,msg:'자금이 부족합니다'};if(S.dorm.length>=dormCap(S))return{ok:0,msg:'숙소에 빈자리가 없습니다'};S.gold-=r.g;S.dorm.push(r.u);L.splice(i,1);addLog(S,`${r.u.nm}을(를) 몸값 ${r.g} G에 되찾았다`);return{ok:1,nm:r.u.nm,id:r.u.id}}
 function ransomDay(S){S.ransom=(S.ransom||[]).filter(r=>{if(S.day>r.d){addLog(S,`${r.u.nm} — 몸값 기한이 지났다. 돌아오지 않는다`,'r');return false}return true})}
 function coopAdd(S,k,n){S.coop=S.coop||{};S.coop[k]=Math.max(0,Math.min(100,coopOf(S,k)+n))}
 const coopStage=c=>c>=80?'공범':c>=60?'한패':c>=40?'보통':c>=20?'냉담':'적의';
@@ -479,12 +479,12 @@ function giftScore(S,u,hk){const H=HEADS[hk],L=[],add=(n,t)=>{if(n)L.push([t,n])
   butcher:()=>{add(h('살집')?15:0,'살집');add(h('거유')?15:0,'거유');add(h('장신')?10:0,'장신');add(h('유명인')?15:0,'유명인');add(h('가녀림')?-15:0,'가녀림');add(h('소형')?-10:0,'소형')},
   herd:()=>{add(Math.min(20,Math.round(u.obe/5)),'조련');add(u.int>=40&&u.int<70?5:0,'지능 중간');add(h('순종')?15:0,'순종');add(h('울보')?5:0,'울보');add(h('다산')?10:0,'다산');add(h('소형')?5:0,'소형');add(u.t==='r3'?-20:0,'고급은 부담');add(h('반항')?-20:0,'반항');add(h('꿋꿋')?-10:0,'꿋꿋')}};
  T[hk]();add(sk(S,'eye')*3,'감식안');S.giftM=S.giftM||{};const m=Math.floor((S.day-1)/30),n=S.giftM[hk]&&S.giftM[hk].m===m?S.giftM[hk].n:0,pass=H.pass+n*10+(feastOn(S,hk)?10:0),score=L.reduce((a,x)=>a+x[1],0);return{score,pass,ok:score>=pass,L,n,dev,sum}}
-function gift(S,uid,hk){const u=find(S,uid)||S.dorm.find(x=>x.u===uid);if(!u||!HEADS[hk])return{ok:0,msg:'없음'};if(u.t==='b'||u.t==='g')return{ok:0,msg:'시설장은 주황 · 빨강만 받는다 — 파랑 · 금은 마왕 몫이다'};
+function gift(S,uid,hk){const u=find(S,uid)||S.dorm.find(x=>x.u===uid);if(!u||!HEADS[hk])return{ok:0,msg:'없음'};if(u.t==='b'||u.t==='g')return{ok:0,msg:'시설장에게는 주황 · 빨강 등급만 선물할 수 있습니다'};
  const q=giftScore(S,u,hk),H=HEADS[hk],m=Math.floor((S.day-1)/30);if(!take(S,uid)){const i=S.dorm.indexOf(u);if(i>=0)S.dorm.splice(i,1)}S.giftM[hk]={m,n:q.n+1,feast:feastOn(S,hk)||(S.giftM[hk]&&S.giftM[hk].m===m&&S.giftM[hk].feast)};let d,back='';dexAdd(S,u.id,'gift');const fx=feastOn(S,hk)?2:1;
  if(q.ok){d=Math.min(12,4+Math.floor((q.score-q.pass)/10))*fx;coopAdd(S,hk,d);if(rng(S)<(q.score-q.pass)*.02+(fx>1?.3:0))back=returnGift(S,hk);addLog(S,`${H.nm}에게 ${u.nm}을(를) 보냈다 — 합격 (${q.score}/${q.pass}) · 협력 +${d}`)}
  else{d=-Math.min(8,2+Math.floor((q.pass-q.score)/10));coopAdd(S,hk,d);addLog(S,`${H.nm}에게 ${u.nm}을(를) 보냈다 — 불합격 (${q.score}/${q.pass}) · 그 자리에서 먹혔다 · 협력 ${d}`,'r')}
  return{ok:1,pass:q.ok,d,score:q.score,need:q.pass,nm:u.nm,id:u.id,back}}
-function bribe(S,hk){const c=100+coopOf(S,hk)*5;if(S.gold<c)return{ok:0,msg:`뇌물 ${c}G이 없다`};S.gold-=c;coopAdd(S,hk,5);addLog(S,`${HEADS[hk].nm}에게 뇌물 −${c}G · 협력 +5`);return{ok:1,c}}
+function bribe(S,hk){const c=100+coopOf(S,hk)*5;if(S.gold<c)return{ok:0,msg:`뇌물 비용이 부족합니다 (필요: ${c} G)`};S.gold-=c;coopAdd(S,hk,5);addLog(S,`${HEADS[hk].nm}에게 뇌물 −${c}G · 협력 +5`);return{ok:1,c}}
 const bribeCost=(S,hk)=>100+coopOf(S,hk)*5;
 /* 牢が攻められた時に来る施設長の私兵（協力度60〜＝3割、80〜＝半分）。戦力に足す数 */
 function allyPower(S){return Object.keys(HEADS).reduce((a,k)=>{const c=coopOf(S,k);return a+(c>=80?60:c>=60?35:0)},0)}
@@ -494,8 +494,8 @@ function moonBase(S){const l=S.me.lv;return l>=30?1000:l>=20?500:l>=10?250:100}
 function moonOf(S){if(!S.moon||S.moon.d!==S.day){const r=rng(S),k=r<.25?.5:r<.7?1:r<.9?1.6:r<.98?1.2:3,sp=Math.min(.5,meOf(S).st.spi/400);S.moon={d:S.day,need:Math.round(moonBase(S)*k*(.8+rng(S)*.4)*(1-sp)*(1-sk(S,'moon')*.1)),got:0,who:[],k}}return S.moon}
 const moonNm=k=>k<=.5?'흐린 달':k>=3?'붉은 달':k>=1.6?'밝은 달':'보름달';
 function moonCap(u){return Math.round(u.dur*(1+(u.part.mouth+u.part.breast+u.part.vag+u.part.anal)/400))}
-function moonGive(S,uid){if(!moonOn(S))return{ok:0,msg:'보름이 아니다'};const M=moonOf(S),lackN=M.need-M.got;if(lackN<=0)return{ok:0,msg:'오늘 밤은 이미 찼다'};
- const d=(S.demons||[]).find(x=>x.id===uid);if(d){if(M.who.includes(d.nm))return{ok:0,msg:'오늘 밤은 이미 불렀다'};M.got+=Math.round(M.need*.6);d.loy=Math.min(100,d.loy+12);M.who.push(d.nm);addLog(S,`보름밤 — ${d.nm}와(과) 보냈다 · 충성 +12`);return{ok:1,nm:d.nm,demon:1}}
+function moonGive(S,uid){if(!moonOn(S))return{ok:0,msg:'보름밤이 아닙니다'};const M=moonOf(S),lackN=M.need-M.got;if(lackN<=0)return{ok:0,msg:'오늘 밤 필요한 양은 이미 채웠습니다'};
+ const d=(S.demons||[]).find(x=>x.id===uid);if(d){if(M.who.includes(d.nm))return{ok:0,msg:'오늘 밤에는 이미 불렀습니다'};M.got+=Math.round(M.need*.6);d.loy=Math.min(100,d.loy+12);M.who.push(d.nm);addLog(S,`보름밤 — ${d.nm}와(과) 보냈다 · 충성 +12`);return{ok:1,nm:d.nm,demon:1}}
  const inDorm=S.dorm.find(x=>x.u===uid),u=inDorm||find(S,uid);if(!u)return{ok:0,msg:'없음'};const cap=moonCap(u),use=Math.min(cap,lackN);M.got+=use;M.who.push(u.nm);dexAdd(S,u.id,'moon');u.used=1;if(u.tr)u.tr=u.tr.filter(t=>t!=='처녀');
  u.dur=Math.max(0,Math.round(u.dur*(1-use/cap)));if(u.dur<=0){if(inDorm)S.dorm.splice(S.dorm.indexOf(u),1);else take(S,uid);addLog(S,`보름밤 — ${u.nm}은(는) 버티지 못했다`,'r');return{ok:1,nm:u.nm,id:u.id,dead:1,use}}
  if(inDorm){u.aff=Math.min(100,u.aff+15);u.obe=Math.min(100,u.obe+10)}if(!has(u,'늑대의 냄새'))(u.tr=u.tr||[]).push('늑대의 냄새');addLog(S,`보름밤 — ${u.nm}이(가) 받아냈다 (${use})`);return{ok:1,nm:u.nm,id:u.id,use}}
@@ -519,7 +519,7 @@ function envoy(S,ch){const e=S.event;if(!e||e.t!=='envoy')return{ok:0};const E=E
 const REGION={port:{nm:'항구 창고가',g:'비색의 송곳니',en:'창병',pw:60,k:.5,tier:[50,35,12,3,0]},plant:{nm:'공장 지대',g:'금성 중공',en:'사수',pw:120,k:.5,tier:[40,38,17,5,0]},univ:{nm:'대학가',g:'금성 중공',en:'사수',pw:220,k:1,tier:[25,40,25,9,1]},night:{nm:'환락가',g:'야타가라스',en:'기병',pw:350,k:1,tier:[20,35,30,13,2]},office:{nm:'업무 지구',g:'백은 · 성광',en:'창병',pw:600,k:1.5,tier:[10,30,35,20,5]},branch:{nm:'협회 지부 앞',g:'백은 · 협회',en:'기병',pw:1000,k:4,tier:[0,20,40,30,10]}};
 function sortiePlan(S){const cap=sortieCap(S);let left=cap;const P={};Object.keys(TROOP).sort((a,b)=>TROOP[b].p-TROOP[a].p).forEach(k=>{const n=Math.min(left,S.troops[k]||0);if(n>0){P[k]=n;left-=n}});return{P,n:cap-left,cap}}
 function sortieQuote(S,rk){const R=REGION[rk],{P,n,cap}=sortiePlan(S);let pw=0;for(const k in P)pw+=P[k]*TROOP[k].p*((AFF[TROOP[k].ty]||{})[R.en]||1);pw*=1+(S.me.blood||[]).length*.02;const foe=Math.round(R.pw*(1+(S.day-1)/90)*(1+guildOf(S,R.g)/40)*(regOpen(S,rk)?1:2.5)),r=pw/Math.max(1,foe),loss=r>=1.5?.03:r>=1?.08:r>=.7?.15:.3,cm=(r>=1.5?1.4:r>=1?1:r>=.7?.5:0)*(1+sk(S,'hunt')*.1);return{P,n,cap,pw:Math.round(pw),foe,r,loss,cm,cap0:Math.round(n/36*cm)}}
-function sortie(S,GD,rk){const R=REGION[rk];if(!R)return{ok:0};if((S.sortieT||0)>now(S))return{ok:0,msg:`부대가 아직 돌아오지 않았다 — ${left(S,S.sortieT)}`};const q=sortieQuote(S,rk);if(!q.n)return{ok:0,msg:'보낼 병력이 없다'};
+function sortie(S,GD,rk){const R=REGION[rk];if(!R)return{ok:0};if((S.sortieT||0)>now(S))return{ok:0,msg:`부대가 아직 복귀하지 않았습니다 (${left(S,S.sortieT)} 남음)`};const q=sortieQuote(S,rk);if(!q.n)return{ok:0,msg:'보낼 병력이 없습니다'};
  S.sortieT=now(S)+360;let lost=0;for(const k in q.P){const d=Math.round(q.P[k]*q.loss*(.7+rng(S)*.6));S.troops[k]-=d;lost+=d}const Pp=pool(GD),got=[],ks=['o','r1','r2','r3','b'];
  for(let i=0;i<q.cap0;i++){let r=rng(S)*100,t='o';for(let j=0;j<5;j++){if(r<R.tier[j]){t=ks[j];break}r-=R.tier[j]}if(t==='b'){const free=(Pp.b||[]).filter(h=>!S.taken[h.id]);if(!free.length)t='r3'}let list=Pp[t]||Pp.r1;if(t==='b')list=list.filter(h=>!S.taken[h.id]);const h=list[ri(S,0,list.length-1)],u=makeUnit(S,h);
   if(t==='o'&&S.pen.length<CFG.penCap){u.pen=1;S.pen.push(u);got.push(u)}else if(t!=='o'&&S.jail.length<CFG.jailCap){S.jail.push(u);got.push(u);if(t==='b')S.taken[h.id]=1}}
@@ -530,7 +530,7 @@ function smelt(S,uid){const u=find(S,uid);if(!u)return{ok:0,msg:'없음'};const 
  take(S,uid);bump(S,'smelt');dexAdd(S,u.id,'smelt');const it={i:S.uid++,k:'gear',sl,v,nm:named?`${u.nm}의 ${GSLOT[sl]}`:`${SNM[hi]||hi} ${GSLOT[sl]}`,g:v*12,named,from:u.nm,up:0};S.items.push(it);coopAdd(S,'smith',1);addLog(S,`${u.nm}을(를) 용광로에 넣었다 → ${it.nm} (+${v})`);return{ok:1,it,nm:u.nm,id:u.id}}
 function equip(S,uid,iid){const u=S.dorm.find(x=>x.u===uid),i=S.items.findIndex(x=>x.i===iid);if(!u||i<0)return{ok:0};const it=S.items[i];if(it.k!=='gear')return{ok:0};u.gear=u.gear||{};S.items.splice(i,1);if(u.gear[it.sl])S.items.push(u.gear[it.sl]);u.gear[it.sl]=it;return{ok:1}}
 function unequip(S,uid,sl){const u=S.dorm.find(x=>x.u===uid);if(!u||!u.gear||!u.gear[sl])return{ok:0};S.items.push(u.gear[sl]);delete u.gear[sl];return{ok:1}}
-function reforge(S,iid){const it=S.items.find(x=>x.i===iid)||S.dorm.flatMap(u=>Object.values(u.gear||{})).find(x=>x.i===iid);if(!it||it.k!=='gear')return{ok:0};if(it.up>=10)return{ok:0,msg:'더는 못 벼린다 (+10)'};const c=S.freeForge?0:1000*(it.up+1);if(S.gold<c)return{ok:0,msg:`벼리는 값 ${c}G이 없다`};if(S.freeForge)S.freeForge--;S.gold-=c;it.up++;const d=Math.max(1,Math.round(it.v/10));it.v+=d;it.g=it.v*12;return{ok:1,c,d}}
+function reforge(S,iid){const it=S.items.find(x=>x.i===iid)||S.dorm.flatMap(u=>Object.values(u.gear||{})).find(x=>x.i===iid);if(!it||it.k!=='gear')return{ok:0};if(it.up>=10)return{ok:0,msg:'더는 못 벼린다 (+10)'};const c=S.freeForge?0:1000*(it.up+1);if(S.gold<c)return{ok:0,msg:`강화 비용이 부족합니다 (필요: ${c} G)`};if(S.freeForge)S.freeForge--;S.gold-=c;it.up++;const d=Math.max(1,Math.round(it.v/10));it.v+=d;it.g=it.v*12;return{ok:1,c,d}}
 const gearOf=u=>Object.values(u.gear||{}).reduce((a,x)=>a+x.v,0);
 /* 宿舎＝陳列棚：1匹ごとの今の値打ち4つ（確） */
 function worth(S,u){const base={o:1,r1:2,r2:3,r3:5,b:10,g:20}[u.t],m=u.t==='g'?5:u.entry||u.aff>=80?4:u.t==='b'?3:2;return{power:power(u),lend:u.t==='o'?0:lendPrice(S,u,'banquet'),bestow:base*m,trib:CFG.tier[u.t].trib}}
@@ -538,12 +538,12 @@ function worth(S,u){const base={o:1,r1:2,r2:3,r3:5,b:10,g:20}[u.t],m=u.t==='g'?5
 function mateOf(S,u){const i=S.dorm.indexOf(u);return i<0?null:S.dorm[i%2?i-1:i+1]||null}
 const washed=u=>(u.truth||0)>=2&&u.aff>=60;
 function yanRate(S,u){const m=mateOf(S,u);if(!m||!washed(m))return 0;return Math.min(.9,.2+(m.t===u.t?.2:0)+Math.max(0,(m.truth||0)-(u.truth||0))*.1+(m.yan?.2:0))}
-function twoOne(S,uid){const u=S.dorm.find(x=>x.u===uid),m=u&&mateOf(S,u);if(!m)return{ok:0,msg:'같은 방 아이가 없다'};if((u.busyT||0)>now(S)||(m.busyT||0)>now(S))return{ok:0,msg:'둘 다 비어 있어야 한다'};const p=yanRate(S,u);u.busyT=m.busyT=now(S)+DUR.cond;u.aff=Math.min(100,u.aff+6);m.aff=Math.min(100,m.aff+6);
+function twoOne(S,uid){const u=S.dorm.find(x=>x.u===uid),m=u&&mateOf(S,u);if(!m)return{ok:0,msg:'같은 방을 쓰는 히로인이 없습니다'};if((u.busyT||0)>now(S)||(m.busyT||0)>now(S))return{ok:0,msg:'두 히로인 모두 대기 중이어야 합니다'};const p=yanRate(S,u);u.busyT=m.busyT=now(S)+DUR.cond;u.aff=Math.min(100,u.aff+6);m.aff=Math.min(100,m.aff+6);
  if(p&&rng(S)<p){S.dorm.splice(S.dorm.indexOf(u),1);m.aff=100;m.yan=1;addLog(S,`${m.nm}이(가) 같은 방 ${u.nm}을(를) 죽였다`,'r');return{ok:1,kill:1,nm:u.nm,id:u.id,by:m.nm}}addLog(S,`${u.nm} · ${m.nm} — 둘을 함께 불렀다 · 호감 +6`);return{ok:1,nm:u.nm,by:m.nm}}
 /* 施設の防衛（確：自動で守る。プレイヤーは支援を送るだけ）。30日目から20日ごと（案） */
 function fdefDay(S){if(S.event||S.pending||S.day<30||S.day%20!==10)return;const ks=Object.keys(HEADS);S.event={t:'fdef',hk:ks[ri(S,0,ks.length-1)],pw:Math.round(120*(1+S.day/60))}}
 function fdef(S,ch){const e=S.event;if(!e||e.t!=='fdef')return{ok:0};S.event=null;const H=HEADS[e.hk];if(ch!=='send'){coopAdd(S,e.hk,-5);addLog(S,`${H.at} 습격 — 지원을 보내지 않았다 · 협력 −5`,'r');return{ok:1,line:`${H.nm} 협력 −5`}}
- const mine=Object.keys(TROOP).reduce((a,k)=>a+(S.troops[k]||0)*TROOP[k].p,0)*.3*(seatOn(S,'home')?1.5:1),win=mine>=e.pw;let lost=0;Object.keys(TROOP).forEach(k=>{if(!(S.troops[k]>0))return;const d=Math.round(S.troops[k]*.3*(win?.05:.15));S.troops[k]-=d;lost+=d});coopAdd(S,e.hk,win?8:3);addLog(S,`${H.at} 지원 — ${win?'막았다':'뚫렸다'} · 병력 −${lost} · 협력 +${win?8:3}`,win?'':'r');return{ok:1,win,line:`${H.at} — ${win?'막았다':'뚫렸다'} · 병력 −${lost} · ${H.nm} 협력 +${win?8:3}`}}
+ const mine=Object.keys(TROOP).reduce((a,k)=>a+(S.troops[k]||0)*TROOP[k].p,0)*.3*(seatOn(S,'home')?1.5:1),win=mine>=e.pw;let lost=0;Object.keys(TROOP).forEach(k=>{if(!(S.troops[k]>0))return;const d=Math.round(S.troops[k]*.3*(win?.05:.15));S.troops[k]-=d;lost+=d});coopAdd(S,e.hk,win?8:3);addLog(S,`${H.at} 지원 — ${win?'방어 성공':'돌파당함'} · 병력 −${lost} · 협력 +${win?8:3}`,win?'':'r');return{ok:1,win,line:`${H.at} — ${win?'방어 성공':'돌파당함'} · 병력 −${lost} · ${H.nm} 협력 +${win?8:3}`}}
 const guildOf=(S,g)=>(S.guild&&S.guild[g])||0;
 /* ══ 企画の残り（12/16 その3）。数値はすべて案 ══ */
 /* 看守長のスキル 5系統×3つ×3段（設定_主人公）。Lvごとに1点 */
@@ -554,36 +554,36 @@ const SKILL={hunt:['인랑','추격','습격에서 잡는 수 +10%'],moon:['인�
  van:['지휘','진두','습격에 데려가는 병력 +10'],supply:['지휘','병참','부대 유지비 −5%'],tact:['지휘','전술','방어전 본대 전력 +5%']};
 function sk(S,k){return(S.me.sk&&S.me.sk[k])||0}
 function skPt(S){const m=S.me;m.sk=m.sk||{};return Math.max(0,m.lv-1-Object.values(m.sk).reduce((a,b)=>a+b,0))}
-function skUp(S,k){if(!SKILL[k])return{ok:0};if(skPt(S)<=0)return{ok:0,msg:'스킬 점수가 없다'};if(sk(S,k)>=3)return{ok:0,msg:'3단계까지'};S.me.sk[k]=sk(S,k)+1;return{ok:1}}
+function skUp(S,k){if(!SKILL[k])return{ok:0};if(skPt(S)<=0)return{ok:0,msg:'남은 스킬 점수가 없습니다'};if(sk(S,k)>=3)return{ok:0,msg:'3단계까지'};S.me.sk[k]=sk(S,k)+1;return{ok:1}}
 const BLOOD={방패:'철의 가죽',검:'일섬',활:'먼 눈',술:'식 먹기',유:'낫는 몸',패:'그림자 걸음',창:'꿰는 송곳니'};
 /* 三階級と高級貸し出し5種（企画_派遣の三階級）。芸妓＝宿舎・知能70以上・服従50以上 */
 function rankOf(S,u){return S.dorm.includes(u)?(u.int>=70&&u.obe>=50?'예기':'창기'):'창기'}
 const HILEND={pick:{nm:'하룻밤 지명',m:.10,days:1,wear:5},soiree:{nm:'야회 동반',m:.25,days:3,wear:10},excl:{nm:'전속 계약',m:.05,days:30,wear:1,daily:1},bid:{nm:'지명 경매',m:.40,days:1,wear:30},debut:{nm:'선보임',m:.60,days:1,wear:5,once:1}};
 function hiQuote(S,u,k){const H=HILEND[k],gk=rankOf(S,u)==='예기';return Math.round(value(u)*H.m*(gk?1:.4)*(1+(u.pop||0)/100)*(u.deb&&k!=='debut'?1.2:1)*(u.erased?.8:1))}
-function hiLend(S,uid,k){const H=HILEND[k],i=S.dorm.findIndex(u=>u.u===uid);if(i<0||!H)return{ok:0};const u=S.dorm[i];if(u.t==='o')return{ok:0,msg:'주황은 안 받는다'};if((u.busyT||0)>now(S))return{ok:0,msg:`아직 ${left(S,u.busyT)} 남았다`};if(H.once&&u.deb)return{ok:0,msg:'선보임은 한 번뿐이다'};
+function hiLend(S,uid,k){const H=HILEND[k],i=S.dorm.findIndex(u=>u.u===uid);if(i<0||!H)return{ok:0};const u=S.dorm[i];if(u.t==='o')return{ok:0,msg:'주황 등급은 보낼 수 없습니다'};if((u.busyT||0)>now(S))return{ok:0,msg:`다른 일을 하는 중입니다 (${left(S,u.busyT)} 남음)`};if(H.once&&u.deb)return{ok:0,msg:'선보임은 한 번만 할 수 있습니다'};
  const g=hiQuote(S,u,k);u.lentN=(u.lentN||0)+1;S.dorm.splice(i,1);u.used=1;if(u.tr)u.tr=u.tr.filter(t=>t!=='처녀');if(H.once)u.deb=1;u.pop=Math.min(50,(u.pop||0)+3);u.entry=H.days>3?0:u.entry;if(!H.daily){S.gold+=g;u.dur=Math.max(1,u.dur-H.wear)}S.out.push({u,back:S.day+H.days,dorm:1,daily:H.daily?g:0,wear:H.daily?H.wear:0});addLog(S,`${u.nm} ${H.nm} ${H.daily?`— ${H.days}일 동안 하루 +${g}G`:`+${g}G`}`);return{ok:1,g,nm:u.nm,id:u.id,days:H.days,daily:H.daily}}
 function outDaily(S,R){let g=0;S.out.forEach(o=>{if(o.daily){g+=o.daily;o.u.dur=Math.max(1,o.u.dur-o.wear)}});if(g){S.gold+=g;R.notes.push(`전속 계약 수입 +${g}G`)}}
 /* 派遣（企画_施設と派遣）と施設Lv。牢の子を施設に預け、毎日稼ぐ。耐久が尽きたら終わり。派遣中は牢の枠が空く */
 function facLv(S,hk){S.flv=S.flv||{};return S.flv[hk]||1}
 const facCost=(S,hk)=>500*facLv(S,hk);
-function facUp(S,hk){if(facLv(S,hk)>=10)return{ok:0,msg:'시설 레벨은 10까지'};const c=facCost(S,hk);if(S.gold<c)return{ok:0,msg:`확장 값 ${c}G이 없다`};S.gold-=c;S.flv[hk]=facLv(S,hk)+1;addLog(S,`${HEADS[hk].at} 확장 → Lv ${S.flv[hk]} · −${c}G`);return{ok:1,c}}
+function facUp(S,hk){if(facLv(S,hk)>=10)return{ok:0,msg:'시설 레벨은 10까지'};const c=facCost(S,hk);if(S.gold<c)return{ok:0,msg:`확장 비용이 부족합니다 (필요: ${c} G)`};S.gold-=c;S.flv[hk]=facLv(S,hk)+1;addLog(S,`${HEADS[hk].at} 확장 → Lv ${S.flv[hk]} · −${c}G`);return{ok:1,c}}
 const dispCap=(S,hk)=>2+Math.floor(facLv(S,hk)/2);
 const DISP={cook:['주방 잡일',.03,4],troll:['둥지 시중',.035,6],smith:['광석 나르기',.03,6],queen:['알 품기',.04,5],butcher:['도축장 걸이',.03,4],herd:['젖 짜이기 · 수레',.02,2]};
 function dispOf(S,hk){return(S.disp||[]).filter(d=>d.hk===hk)}
 /* 労働（案 12/16 企画_労働）：金ではなく物を出す。仕事ごとに要る体が違う */
-const WORK={cook:{st:'agi',out:'조리가 하루 빨라진다'},troll:{st:'vit',out:'병력 유지비 −'},smith:{st:'str',out:'광석 (300마다 장비 1개)'},queen:{st:'dur',out:'벌레 병사'},butcher:{st:'spi',out:'도축 값 +5% · 감옥 복종 +'},herd:{st:'str',out:'젖 (먹이 값 · 숙소 유지비 −)'}};
+const WORK={cook:{st:'agi',out:'조리 기간이 하루 줄어듭니다'},troll:{st:'vit',out:'병력 유지비 −'},smith:{st:'str',out:'광석 (300마다 장비 1개)'},queen:{st:'dur',out:'벌레 병사'},butcher:{st:'spi',out:'도축 값 +5% · 감옥 복종 +'},herd:{st:'str',out:'젖 (먹이 값 · 숙소 유지비 −)'}};
 function apt(u,hk){const k=WORK[hk].st,v=k==='dur'?u.durMax/2:(u.st[k]||0),m=Math.max(.5,Math.min(2,v/50));return hk==='herd'&&has(u,'거유')?Math.max(m,1.5):m}
 /* 確 12/16：働いている途中で魔物に食われる。看守長の間は約40%。爵位を得た後は施設ごとに餌用ヒロインを入れておける（満腹度）。食われたら施設が肉の半値を補償（数は案） */
 const EATP=.4,FEEDCAP=3,FULLDAY=15,FULLV={o:30,r1:45,r2:60,r3:80,b:100,g:100};
 const fullAt=(S,hk)=>((S.full=S.full||{})[hk]||0),feedAt=(S,hk)=>((S.feedH=S.feedH||{})[hk]=S.feedH[hk]||[]);
 function eatRisk(S,hk){if(S.title<1)return EATP;const f=fullAt(S,hk);return f>=50?0:EATP*(1-f/50)}
 function wageOf(S,u,hk){if(u.t==='o')return DISP[hk][1]>=.035?3:2;return Math.max(1,Math.round(value(u)*DISP[hk][1]*coopMult(coopOf(S,hk))))}
-function feedPut(S,uid,hk){if(!DISP[hk])return{ok:0};if(S.title<1)return{ok:0,msg:'작위를 얻은 뒤에 먹이를 넣어 둘 수 있다'};if(feedAt(S,hk).length>=FEEDCAP)return{ok:0,msg:'먹이 칸이 찼다'};const u=take(S,uid);if(!u)return{ok:0,msg:'없음'};feedAt(S,hk).push(u);dexAdd(S,u.id,'feed');addLog(S,`${u.nm} → ${HEADS[hk].at}에 먹이로 넣어 두었다`);return{ok:1,nm:u.nm,id:u.id}}
+function feedPut(S,uid,hk){if(!DISP[hk])return{ok:0};if(S.title<1)return{ok:0,msg:'작위를 얻은 뒤부터 시설에 먹이를 넣어 둘 수 있습니다'};if(feedAt(S,hk).length>=FEEDCAP)return{ok:0,msg:'먹이 칸에 빈자리가 없습니다'};const u=take(S,uid);if(!u)return{ok:0,msg:'없음'};feedAt(S,hk).push(u);dexAdd(S,u.id,'feed');addLog(S,`${u.nm} → ${HEADS[hk].at}에 먹이로 넣어 두었다`);return{ok:1,nm:u.nm,id:u.id}}
 function feedDay(S,R){S.full=S.full||{};if(S.title<1)return;Object.keys(DISP).forEach(hk=>{S.full[hk]=Math.max(0,fullAt(S,hk)-FULLDAY);const L=feedAt(S,hk);if(S.full[hk]<50&&L.length){const u=L.shift();S.full[hk]=Math.min(100,S.full[hk]+FULLV[u.t]);R.notes.push(`${HEADS[hk].at} — 먹이로 넣어 둔 ${u.nm}을(를) 먹었다 (포만도 ${S.full[hk]})`)}})}
 function dispOut(S,u,hk){const y=dispYield(S,u,hk);return hk==='queen'?`벌레 ${Math.max(1,Math.round(y/2))}/일`:hk==='smith'?`광석 ${y}/일`:hk==='troll'||hk==='herd'?`−${y} G/일`:WORK[hk].out}
 function dispYield(S,u,hk){return Math.max(1,Math.round(apt(u,hk)*value(u)*DISP[hk][1]*coopMult(coopOf(S,hk))*(1+(facLv(S,hk)-1)*.05)*(1+Math.min(20,u.hab&&u.hab[hk]||0)/100)))}
-function dispatch(S,uid,hk){const u=find(S,uid);if(!u||!DISP[hk])return{ok:0,msg:'없음'};if(dispOf(S,hk).length>=dispCap(S,hk))return{ok:0,msg:`${HEADS[hk].at} 파견 칸이 찼다 — 시설을 확장한다`};take(S,uid);dexAdd(S,u.id,'disp');S.disp=S.disp||[];S.disp.push({u,hk,d0:S.day});addLog(S,`${u.nm} → ${HEADS[hk].at} 파견 (${DISP[hk][0]})`);return{ok:1,nm:u.nm,id:u.id}}
-function recall(S,uid){const i=(S.disp||[]).findIndex(d=>d.u.u===uid);if(i<0)return{ok:0};const d=S.disp[i];if(S.jail.length>=CFG.jailCap&&!d.u.pen)return{ok:0,msg:'감옥이 찼다'};S.disp.splice(i,1);(d.u.pen?S.pen:S.jail).push(d.u);return{ok:1}}
+function dispatch(S,uid,hk){const u=find(S,uid);if(!u||!DISP[hk])return{ok:0,msg:'없음'};if(dispOf(S,hk).length>=dispCap(S,hk))return{ok:0,msg:`${HEADS[hk].at}의 노동 칸에 빈자리가 없습니다. 시설을 확장하면 늘어납니다`};take(S,uid);dexAdd(S,u.id,'disp');S.disp=S.disp||[];S.disp.push({u,hk,d0:S.day});addLog(S,`${u.nm} → ${HEADS[hk].at} 파견 (${DISP[hk][0]})`);return{ok:1,nm:u.nm,id:u.id}}
+function recall(S,uid){const i=(S.disp||[]).findIndex(d=>d.u.u===uid);if(i<0)return{ok:0};const d=S.disp[i];if(S.jail.length>=CFG.jailCap&&!d.u.pen)return{ok:0,msg:'감옥에 빈자리가 없습니다'};S.disp.splice(i,1);(d.u.pen?S.pen:S.jail).push(d.u);return{ok:1}}
 function dispDay(S,R){feedDay(S,R);let save=0,bug=0,ore=0,dead=[];const up=upkeep(S),fd=S.dorm.length*CFG.dormUpkeep+(S.jail.length+S.pen.length)*CFG.jailFeed;let sT=0,sH=0,wage=0;S.disp=(S.disp||[]).filter(d=>{if(!DISP[d.hk]){(d.u.pen?S.pen:S.jail).push(d.u);return false}const y=dispYield(S,d.u,d.hk);wage+=wageOf(S,d.u,d.hk);if(d.hk==='troll')sT+=y;else if(d.hk==='herd'){sH+=y;d.u.part.breast=Math.min(150,d.u.part.breast+.5)}else if(d.hk==='queen')bug+=Math.max(1,Math.round(y/2));else if(d.hk==='smith')ore+=y;else if(d.hk==='cook')S.jobs.forEach(j=>{if(j.ex==='cook'&&!j.help){j.help=1;if(j.end!=null)j.end-=1440;else j.done-=1}});else if(d.hk==='butcher')S.jail.forEach(x=>x.obe=Math.min(100,x.obe+.2));d.u.dur-=DISP[d.hk][2];d.u.used=1;d.u.hab=d.u.hab||{};d.u.hab[d.hk]=(d.u.hab[d.hk]||0)+1;d.earn=(d.earn||0)+y;if(d.u.dur<=0){dead.push(d.u.nm);return false}if(rng(S)<eatRisk(S,d.hk)){const g=Math.round(price(S,d.u,'meat')*.5);S.gold+=g;S.full[d.hk]=Math.min(100,fullAt(S,d.hk)+FULLV[d.u.t]);dexAdd(S,d.u.id,'eaten');R.notes.push(`${d.u.nm} — ${HEADS[d.hk].at}에서 일하다가 먹혔다 · 보상금 +${g} G (고기 반값)`);return false}return true});if(wage){S.gold+=wage;R.notes.push(`노동 일당 +${wage} G`)}save=Math.min(sT,up)+Math.min(sH,fd);if(save){S.gold+=save;R.notes.push(`노동 — 유지비 · 먹이 값 −${save} G`)}if(bug){S.troops.bug=(S.troops.bug||0)+bug;R.notes.push(`노동 — 모판에서 벌레 병사 +${bug}`)}if(ore){S.ore=(S.ore||0)+ore;while(S.ore>=300){S.ore-=300;const K=Object.keys(GSLOT),sl=K[S.uid%K.length],v=8+S.title*4,it={i:S.uid++,k:'gear',sl,v,nm:`광석 ${GSLOT[sl]}`,g:v*12,up:0};S.items.push(it);R.notes.push(`노동 — 광석이 모여 ${it.nm} (+${v})을(를) 벼렸다`)}}if(dead.length)R.notes.push(`일터에서 내구가 다했다 — ${dead.join(' · ')} · 네펜데스로 넘겼다`)}
 /* 判決の展示会（企画_派遣の三階級 §3）。客の札で生か死か */
 function verdictQuote(S,u){const p=Math.min(.9,.3+(has(u,'유명인')?.3:0)+(u.t==='b'||u.t==='g'?.15:0)+(u.shown||0)*.1);return{p,die:Math.round(value(u)*1.5*(1+(u.shown||0)*.1)),live:Math.round(value(u)*.15)}}
@@ -592,9 +592,9 @@ function verdict(S,uid){if(S.showD===S.day)return{ok:0,msg:'전시회는 하루�
 const ALIEN=['서큐버스','아라크네','라미아','인어','설녀','하피 처녀','오니 아가씨'];
 const alienCap=S=>S.title>=3?6:S.title>=1?4:2;
 function gateQuote(S){const n=S.gateN||0,pw=Math.round(350*(1+n*.45)*(1+(S.gateSold||0)/60)),mine=Math.round(Object.keys(TROOP).reduce((a,k)=>a+(S.troops[k]||0)*TROOP[k].p,0)*.5);return{pw,mine,win:mine>=pw,loot:400*(n+1)}}
-function gateRaid(S){if(S.gateD===S.day)return{ok:0,msg:'게이트는 하루에 한 번 열린다'};const q=gateQuote(S);S.gateD=S.day;let lost=0;Object.keys(TROOP).forEach(k=>{if(!(S.troops[k]>0))return;const d=Math.round(S.troops[k]*.5*(q.win?.08:.25));S.troops[k]-=d;lost+=d});
+function gateRaid(S){if(S.gateD===S.day)return{ok:0,msg:'게이트는 하루에 한 번만 이용할 수 있습니다'};const q=gateQuote(S);S.gateD=S.day;let lost=0;Object.keys(TROOP).forEach(k=>{if(!(S.troops[k]>0))return;const d=Math.round(S.troops[k]*.5*(q.win?.08:.25));S.troops[k]-=d;lost+=d});
  if(!q.win){addLog(S,`게이트 침공 — 밀려났다 · 병력 −${lost}`,'r');return{ok:1,win:0,lost}}S.gateN=(S.gateN||0)+1;S.gold+=q.loot;S.alien=S.alien||[];let cap=null;if(S.alien.length<alienCap(S)){cap={i:S.uid++,nm:ALIEN[ri(S,0,ALIEN.length-1)],obe:0,d0:S.day};S.alien.push(cap)}addLog(S,`게이트 침공 — 이겼다 · +${q.loot}G · 병력 −${lost}${cap?` · ${cap.nm}을(를) 사로잡았다`:''}`);return{ok:1,win:1,lost,loot:q.loot,cap}}
-function alienTame(S,i){const a=(S.alien||[]).find(x=>x.i===i);if(!a)return{ok:0};if(a.tD===S.day)return{ok:0,msg:'오늘은 이미 조련했다'};a.tD=S.day;a.obe=Math.min(100,a.obe+12);return{ok:1,nm:a.nm,obe:a.obe}}
+function alienTame(S,i){const a=(S.alien||[]).find(x=>x.i===i);if(!a)return{ok:0};if(a.tD===S.day)return{ok:0,msg:'오늘은 이미 조련했습니다'};a.tD=S.day;a.obe=Math.min(100,a.obe+12);return{ok:1,nm:a.nm,obe:a.obe}}
 function alienSend(S,i){const k=(S.alien||[]).findIndex(x=>x.i===i);if(k<0)return{ok:0};const a=S.alien.splice(k,1)[0],d=5+Math.round(a.obe*.15);S.aggr=Math.max(0,S.aggr-d);addLog(S,`${a.nm}을(를) 마왕 전속으로 보냈다 · 공격성 −${d}`);return{ok:1,d,nm:a.nm}}
 /* 魔王城 5階（確：公爵の次・負け＝ゲームオーバー・勝てば真エンド。買った兵は魔王の物なので使えない＝研究所の兵とエントリーと看守長だけ） */
 const OWN=['dog','hrs','wlf'];
@@ -604,20 +604,20 @@ const conqCap=u=>Math.min(100,20+(u.dormD||0)*.5);
 function conq(u){if(u.empty||u.broken)return 0;return Math.round(Math.max(0,Math.min(u.int,conqCap(u),u.obe*.5+u.aff*.3+(u.hate||0)*.2)))}
 const conqNm=c=>c>=80?'마음까지 떨어졌다':c>=50?'말을 듣는다':'몸뿐';
 function castleQuote(S){const f=S.castle||0,own=OWN.reduce((a,k)=>a+(S.troops[k]||0)*TROOP[k].p*(1+vetOf(S,k)/100),0),E=S.dorm.filter(u=>u.entry),won=E.filter(u=>conq(u)>=80).length,deck=Math.round(E.reduce((a,u)=>{const c=conq(u);return a+power(u)*(c>=80?2:c>=50?1:f>=2?0:.5)},0)*comboOf(S).m),me=S.me.lv*40+Object.values(meOf(S).st).reduce((a,b)=>a+b,0)*3,ally=Object.keys(HEADS).filter(k=>coopOf(S,k)>=80).length*150,dem=(S.demons||[]).filter(d=>d.loy>=80).length*200;return{f,own:Math.round(own),deck,me,ally,dem,won,mine:Math.round(own+deck+me+ally+dem),pw:Math.round(1800*(1+f*.6)*(1-Math.min(5,won)*.06))}}
-function castle(S){if(S.title<5)return{ok:0,msg:'공작을 꺾어야 마왕성 문이 열린다'};const q=castleQuote(S),wc=warChest(q.f);if(S.gold<wc)return{ok:0,msg:`군자금 ${wc} G가 있어야 이 층에 오른다`};S.gold-=wc;if(q.mine<q.pw){S.over=`마왕성 ${q.f+1}층에서 쓰러졌다.`;addLog(S,S.over,'r');return{ok:1,win:0}}S.castle=q.f+1;OWN.forEach(k=>{if(S.troops[k]>0)S.troops[k]=Math.round(S.troops[k]*.85)});if(S.castle>=5){S.over='마왕을 쓰러뜨렸다 — 이제 간수장이 마왕이다. 협회의 사자가 다시 찾아와 고개를 숙인다. 「변함없는 거래를 부탁드립니다.」';S.won=1;addLog(S,'마왕을 쓰러뜨렸다')}else addLog(S,`마왕성 ${S.castle}층을 넘었다`);return{ok:1,win:1,f:S.castle}}
+function castle(S){if(S.title<5)return{ok:0,msg:'공작을 꺾어야 마왕성에 들어갈 수 있습니다'};const q=castleQuote(S),wc=warChest(q.f);if(S.gold<wc)return{ok:0,msg:`이 층에 오르려면 군자금 ${wc} G가 필요합니다`};S.gold-=wc;if(q.mine<q.pw){S.over=`마왕성 ${q.f+1}층에서 쓰러졌다.`;addLog(S,S.over,'r');return{ok:1,win:0}}S.castle=q.f+1;OWN.forEach(k=>{if(S.troops[k]>0)S.troops[k]=Math.round(S.troops[k]*.85)});if(S.castle>=5){S.over='마왕을 쓰러뜨렸다 — 이제 간수장이 마왕이다. 협회의 사자가 다시 찾아와 고개를 숙인다. 「변함없는 거래를 부탁드립니다.」';S.won=1;addLog(S,'마왕을 쓰러뜨렸다')}else addLog(S,`마왕성 ${S.castle}층을 넘었다`);return{ok:1,win:1,f:S.castle}}
 /* 貴族の敵意 0〜100（設定_世界と勢力 §さらに改定）。30＝嫌がらせ、50〜＝襲来が早まる。宴・贈り物で下がる */
 function hostAdd(S,n){S.host=Math.max(0,Math.min(100,(S.host||0)+n))}
 function hostDay(S,R){if(S.day%3===0)hostAdd(S,1);const h=S.host||0;if(h>=30&&S.day%10===0&&S.jail.length){const n=Math.min(S.jail.length,h>=70?3:1),L=S.jail.splice(0,n).map(u=>u.nm);R.notes.push(`귀족의 심술 — 감옥 재고 ${n}마리를 가져갔다 (${L.join(' · ')})`)}if(h>=50&&S.stage===0&&S.raidD>1&&S.day%2===0)S.raidD--}
-function nobleGift(S,uid){const i=S.dorm.findIndex(u=>u.u===uid);if(i<0)return{ok:0,msg:'숙소 아이만 보낼 수 있다'};const u=S.dorm[i],sc=Math.round({o:0,r1:5,r2:10,r3:20,b:40,g:60}[u.t]+u.obe/5+u.aff/5+(has(u,'처녀')?10:0)+(has(u,'유명인')?10:0)-(u.used?10:0)),need=55+S.title*10,ok=sc>=need;S.dorm.splice(i,1);if(ok){hostAdd(S,-20);if(S.stage===0)S.raidD+=5;addLog(S,`${u.nm}을(를) 귀족에게 선물했다 — 받아들였다 (${sc}/${need}) · 적의 −20 · 습격 +5일`)}else{hostAdd(S,5);addLog(S,`${u.nm}을(를) 귀족에게 선물했다 — 퇴짜 (${sc}/${need}) · 그 자리에서 버려졌다 · 적의 +5`,'r')}return{ok:1,pass:ok,sc,need,nm:u.nm,id:u.id}}
+function nobleGift(S,uid){const i=S.dorm.findIndex(u=>u.u===uid);if(i<0)return{ok:0,msg:'숙소에 있는 히로인만 보낼 수 있습니다'};const u=S.dorm[i],sc=Math.round({o:0,r1:5,r2:10,r3:20,b:40,g:60}[u.t]+u.obe/5+u.aff/5+(has(u,'처녀')?10:0)+(has(u,'유명인')?10:0)-(u.used?10:0)),need=55+S.title*10,ok=sc>=need;S.dorm.splice(i,1);if(ok){hostAdd(S,-20);if(S.stage===0)S.raidD+=5;addLog(S,`${u.nm}을(를) 귀족에게 선물했다 — 받아들였다 (${sc}/${need}) · 적의 −20 · 습격 +5일`)}else{hostAdd(S,5);addLog(S,`${u.nm}을(를) 귀족에게 선물했다 — 퇴짜 (${sc}/${need}) · 그 자리에서 버려졌다 · 적의 +5`,'r')}return{ok:1,pass:ok,sc,need,nm:u.nm,id:u.id}}
 /* 司令官の席4つ（企画_地図 §2）：前線＝本隊の倍率／後方＝維持費−15%／留守＝施設の防衛×1.5／参謀＝守る時の相手−10% */
 const SEATS={front:['전선','본대 전력 × (1 + 충성/200)'],rear:['후방','부대 유지비 −15%'],home:['유수','시설 방위에 보내는 전력 ×1.5'],staff:['참모','방어전에서 상대 전력 −10%']};
 const seatOn=(S,s)=>(S.demons||[]).some(d=>d.seat===s);
 /* 月の事件（企画_長期コンテンツ）。毎月15日に1つ */
-const MONTH=[{k:'broker',nm:'브로커',t:'암시장 브로커가 네임드 하나를 들고 왔다.',yes:'산다 (4,000 G)',no:'돌려보낸다'},{k:'organ',nm:'장기 의뢰',t:'매수된 의사가 급히 한 마리를 찾는다. 등급은 가리지 않는다.',yes:'하나 내준다 (+2,000 G)',no:'거절한다'},{k:'men',nm:'남자 헌터 혼입',t:'이번 토벌대에 남자 헌터가 섞였다. 쓸 데가 없다.',yes:'전부 병영 먹이로 (고블린 +30)',no:'그냥 묻는다'},{k:'buyer',nm:'다른 던전의 매입',t:'다른 던전의 사자가 주황 다섯을 한꺼번에 사겠다고 한다.',yes:'판다 (+600 G)',no:'거절한다'}];
+const MONTH=[{k:'broker',nm:'브로커',t:'암시장 브로커가 네임드 하나를 들고 왔다.',yes:'산다 (4,000 G)',no:'돌려보내기'},{k:'organ',nm:'장기 의뢰',t:'매수된 의사가 급히 한 마리를 찾는다. 등급은 가리지 않는다.',yes:'하나 내준다 (+2,000 G)',no:'거절'},{k:'men',nm:'남자 헌터 혼입',t:'이번 토벌대에 남자 헌터가 섞였다. 쓸 데가 없다.',yes:'전부 병영 먹이로 (고블린 +30)',no:'묻어 버리기'},{k:'buyer',nm:'다른 던전의 매입',t:'다른 던전의 사자가 주황 다섯을 한꺼번에 사겠다고 한다.',yes:'판다 (+600 G)',no:'거절'}];
 function monthDay(S){if(S.event||S.pending||(S.day-1)%30!==14)return;S.event={t:'month',i:ri(S,0,MONTH.length-1)}}
 function monthEv(S,GD,ch){const e=S.event;if(!e||e.t!=='month')return{ok:0};const M=MONTH[e.i];S.event=null;if(ch!=='yes'){addLog(S,`${M.nm} — 넘겼다`);return{ok:1,line:'넘겼다'}}
- if(M.k==='broker'){if(S.gold<4000)return{ok:1,line:'돈이 모자라 못 샀다'};const free=(pool(GD).b||[]).filter(h=>!S.taken[h.id]);if(!free.length||S.jail.length>=CFG.jailCap)return{ok:1,line:'받을 자리가 없다'};const h=free[ri(S,0,free.length-1)];S.gold-=4000;S.taken[h.id]=1;S.jail.push(makeUnit(S,h));addLog(S,`브로커에게서 ${h.name}을(를) 샀다 −4000G`);return{ok:1,line:`${h.name}이(가) 감옥에 들어왔다`}}
- if(M.k==='organ'){const u=[...S.pen,...S.jail].sort((a,b)=>value(a)-value(b))[0];if(!u)return{ok:1,line:'내줄 아이가 없다'};take(S,u.u);S.gold+=2000;S.karma=Math.min(100,S.karma+.5);dexAdd(S,u.id,'organ');addLog(S,`장기 의뢰 — ${u.nm} +2000G`);return{ok:1,line:`${u.nm}을(를) 내줬다 +2,000 G`}}
+ if(M.k==='broker'){if(S.gold<4000)return{ok:1,line:'자금이 부족해 구매하지 못했습니다'};const free=(pool(GD).b||[]).filter(h=>!S.taken[h.id]);if(!free.length||S.jail.length>=CFG.jailCap)return{ok:1,line:'받을 빈자리가 없습니다'};const h=free[ri(S,0,free.length-1)];S.gold-=4000;S.taken[h.id]=1;S.jail.push(makeUnit(S,h));addLog(S,`브로커에게서 ${h.name}을(를) 샀다 −4000G`);return{ok:1,line:`${h.name}이(가) 감옥에 들어왔다`}}
+ if(M.k==='organ'){const u=[...S.pen,...S.jail].sort((a,b)=>value(a)-value(b))[0];if(!u)return{ok:1,line:'넘길 히로인이 없습니다'};take(S,u.u);S.gold+=2000;S.karma=Math.min(100,S.karma+.5);dexAdd(S,u.id,'organ');addLog(S,`장기 의뢰 — ${u.nm} +2000G`);return{ok:1,line:`${u.nm}을(를) 내줬다 +2,000 G`}}
  if(M.k==='men'){S.troops.gob=(S.troops.gob||0)+30;addLog(S,'남자 헌터를 병영에 넘겼다 · 고블린 +30');return{ok:1,line:'고블린 +30'}}
  const n=Math.min(5,S.pen.length);S.pen.splice(0,n);S.gold+=n*120;S.gateSold=(S.gateSold||0)+n;addLog(S,`다른 던전에 주황 ${n}마리를 팔았다 +${n*120}G`);return{ok:1,line:`주황 ${n}마리 +${n*120} G`}}
 /* 図鑑：その子に何をしたかの記録（企画_長期コンテンツ） */
@@ -629,20 +629,20 @@ const feastOn=(S,hk)=>((S.day-1)%30)+1===FEAST[hk];
 function returnGift(S,hk){const mk=(k,nm,o)=>S.items.push({i:S.uid++,k,nm,g:60,...o});if(hk==='cook'){mk('dish','요리장의 요리',{st:'vit',gain:3,t:'r2'});return'요리 한 접시'}if(hk==='lich'){mk('ext','리치의 엑기스',{st:'mag',gain:3,t:'r2'});return'엑기스 한 병'}if(hk==='troll'){S.troops.trl=(S.troops.trl||0)+2;return'트롤 +2'}if(hk==='smith'){S.freeForge=(S.freeForge||0)+1;return'벼림 한 번 공짜'}if(hk==='queen'){S.troops.bug=(S.troops.bug||0)+40;return'벌레 +40'}if(hk==='butcher'){S.gold+=300;return'300 G'}mk('liq','가축지기의 술',{});return'술 한 병'}
 const SPECIAL={cook:{nm:'살집 셋',n:3,f:u=>has(u,'살집'),d:25},troll:{nm:'내구 60 이상 열',n:10,f:u=>u.dur>=60,d:15},smith:{nm:'고마나 둘',n:2,f:u=>has(u,'고마나'),d:25},lich:{nm:'지능 40 이상 다섯',n:5,f:u=>u.int>=40,d:30},queen:{nm:'다산 둘',n:2,f:u=>has(u,'다산'),d:30},butcher:{nm:'거유나 장신 셋',n:3,f:u=>has(u,'거유')||has(u,'장신'),d:20},herd:{nm:'순종 둘',n:2,f:u=>has(u,'순종'),d:20}};
 function specialHave(S,hk){const X=SPECIAL[hk];return[...S.pen,...S.jail].filter(u=>u.t!=='b'&&u.t!=='g'&&X.f(u)).slice(0,X.n)}
-function special(S,hk){const X=SPECIAL[hk];S.spDone=S.spDone||{};if(S.spDone[hk])return{ok:0,msg:'특별 공물은 한 번뿐이다'};const L=specialHave(S,hk);if(L.length<X.n)return{ok:0,msg:`${X.nm} — ${L.length}/${X.n}마리뿐이다`};L.forEach(u=>take(S,u.u));S.spDone[hk]=1;coopAdd(S,hk,X.d);addLog(S,`${HEADS[hk].nm}에게 특별 공물 (${X.nm}) · 협력 +${X.d}`);return{ok:1,d:X.d,n:X.n}}
+function special(S,hk){const X=SPECIAL[hk];S.spDone=S.spDone||{};if(S.spDone[hk])return{ok:0,msg:'특별 공물은 한 번만 바칠 수 있습니다'};const L=specialHave(S,hk);if(L.length<X.n)return{ok:0,msg:`${X.nm} — 조건에 맞는 히로인이 부족합니다 (${L.length}/${X.n}마리)`};L.forEach(u=>take(S,u.u));S.spDone[hk]=1;coopAdd(S,hk,X.d);addLog(S,`${HEADS[hk].nm}에게 특별 공물 (${X.nm}) · 협력 +${X.d}`);return{ok:1,d:X.d,n:X.n}}
 function feastDay(S,R){Object.keys(FEAST).forEach(hk=>{if(((S.day-2)%30)+1===FEAST[hk]){const m=Math.floor((S.day-2)/30);if(!(S.giftM&&S.giftM[hk]&&S.giftM[hk].m===m&&S.giftM[hk].feast)){coopAdd(S,hk,-5);R.notes.push(`${HEADS[hk].nm}의 축일을 그냥 넘겼다 · 협력 −5`)}}})}
 /* 闇市（確：買う・売るがある／他ダンジョンに売るほどその相手が育つ。品ぞろえ・値は案）。5日ごとに入れ替わる */
 const BMCAT={girl:'아이',gear:'장비',drug:'약',food:'먹을 것 · 술',troop:'병력'};
 function bmOf(S,GD){const k=Math.floor((S.day-1)/5);if(S.bm&&S.bm.k===k)return S.bm;const P=pool(GD),L=[],hi=S.title>=2,o=(c,kk,nm,g,note,x)=>L.push({i:S.uid++,c,k:kk,nm,g,note,...x}),
- girl=(t,m)=>{let list=(P[t]||[]).filter(h=>t!=='b'||!S.taken[h.id]);if(!list.length)return;const h=list[ri(S,0,list.length-1)];if(L.some(x=>x.id===h.id))return;o('girl','girl',h.name,Math.round(CFG.tier[t].base*m),CFG.tier[t].nm+' · 감옥으로 들어온다',{id:h.id,t})};
+ girl=(t,m)=>{let list=(P[t]||[]).filter(h=>t!=='b'||!S.taken[h.id]);if(!list.length)return;const h=list[ri(S,0,list.length-1)];if(L.some(x=>x.id===h.id))return;o('girl','girl',h.name,Math.round(CFG.tier[t].base*m),CFG.tier[t].nm+' · 감옥으로 들어옵니다',{id:h.id,t})};
  girl('r2',1.8);girl('r2',1.8);girl('r3',1.8);girl('r3',1.8);girl('b',hi?1.6:2.4);if(S.title>=4)girl('g',1.5);
  ['w','a','c'].forEach(sl=>{const v=18+ri(S,0,12)+S.title*8;o('gear','gear',`암시장 ${GSLOT[sl]}`,v*90,`${GSLOT[sl]} +${v}`,{sl,v})});
- o('drug','heal','회복약',1200,'내구 +30 — 내구를 되돌리는 단 하나의 길');o('drug','heal','회복약',1200,'내구 +30 — 내구를 되돌리는 단 하나의 길');o('drug','condbuff','조련약',900,'다음 조련 3번의 복종 효과 1.5배');o('drug','intkeep','멍약',1050,'7일 동안 감옥 아이의 지능이 깎이지 않는다');o('drug','tdrug','다산약',1800,'숙소 아이에게 먹이면 특성 「다산」',{tr:'다산'});o('drug','tdrug','착유약',1800,'숙소 아이에게 먹이면 특성 「거유」',{tr:'거유'});o('drug','reset','되돌림 약',200*S.me.lv,'간수장의 능력 · 스킬 점수를 전부 돌려받는다');
- o('food','stone','마석',Math.round(CFG.stonePrice*.9),'마력 훈련 1회');o('food','stone','마석',Math.round(CFG.stonePrice*.9),'마력 훈련 1회');o('food','liq','술',110,'부대에 싣는다 · 전력 +10%');o('food','liq','술',110,'부대에 싣는다 · 전력 +10%');const st=['str','vit','mag','agi','spi'][ri(S,0,4)];o('food','dish','암시장 요리',1500,`${SNM[st]} +3`,{st,gain:3,t:'r3'});o('food','ext','암시장 엑기스',1140,`${SNM[st]} +2`,{st,gain:2,t:'r2'});
+ o('drug','heal','회복약',1200,'내구 +30 — 내구를 되돌리는 단 하나의 길');o('drug','heal','회복약',1200,'내구 +30 — 내구를 되돌리는 단 하나의 길');o('drug','condbuff','조련약',900,'다음 조련 3번의 복종 효과 1.5배');o('drug','intkeep','멍약',1050,'7일 동안 감옥에 있는 히로인의 지능이 떨어지지 않습니다');o('drug','tdrug','다산약',1800,'숙소 아이에게 먹이면 특성 「다산」',{tr:'다산'});o('drug','tdrug','착유약',1800,'숙소 아이에게 먹이면 특성 「거유」',{tr:'거유'});o('drug','reset','되돌림 약',200*S.me.lv,'간수장의 능력 점수와 스킬 점수를 모두 돌려받습니다');
+ o('food','stone','마석',Math.round(CFG.stonePrice*.9),'마력 훈련 1회');o('food','stone','마석',Math.round(CFG.stonePrice*.9),'마력 훈련 1회');o('food','liq','술',110,'부대에 실으면 전투에서 전력이 10% 오릅니다');o('food','liq','술',110,'부대에 실으면 전투에서 전력이 10% 오릅니다');const st=['str','vit','mag','agi','spi'][ri(S,0,4)];o('food','dish','암시장 요리',1500,`${SNM[st]} +3`,{st,gain:3,t:'r3'});o('food','ext','암시장 엑기스',1140,`${SNM[st]} +2`,{st,gain:2,t:'r2'});
  o('troop','troop','고블린 용병 50',450,'고블린 +50',{tk:'gob',n:50});o('troop','troop','오크 용병 20',520,'오크 +20',{tk:'orc',n:20});o('troop','troop','리자드맨 20',260,'리자드맨 +20',{tk:'liz',n:20});if(S.title>=1)o('troop','troop','밀수 총병 10',900,'총병 +10',{tk:'gun',n:10});
  return S.bm={k,L}}
-function bmBuy(S,GD,i){const B=bmOf(S,GD),x=B.L.findIndex(o=>o.i===i);if(x<0)return{ok:0,msg:'이미 팔렸다'};const o=B.L[x];if(S.gold<o.g)return{ok:0,msg:`${o.g}G이 없다`};
- if(o.k==='girl'){if(S.jail.length>=CFG.jailCap)return{ok:0,msg:'감옥이 찼다'};const h=GD.heroines.find(h=>h.id===o.id);if(o.t==='b'||o.t==='g'){if(S.taken[h.id])return{ok:0,msg:'이미 가진 아이다'};S.taken[h.id]=1}S.jail.push(makeUnit(S,h));dexAdd(S,h.id,'in')}
+function bmBuy(S,GD,i){const B=bmOf(S,GD),x=B.L.findIndex(o=>o.i===i);if(x<0)return{ok:0,msg:'이미 판매된 물건입니다'};const o=B.L[x];if(S.gold<o.g)return{ok:0,msg:`자금이 부족합니다 (필요: ${o.g} G)`};
+ if(o.k==='girl'){if(S.jail.length>=CFG.jailCap)return{ok:0,msg:'감옥에 빈자리가 없습니다'};const h=GD.heroines.find(h=>h.id===o.id);if(o.t==='b'||o.t==='g'){if(S.taken[h.id])return{ok:0,msg:'이미 보유한 히로인입니다'};S.taken[h.id]=1}S.jail.push(makeUnit(S,h));dexAdd(S,h.id,'in')}
  else if(o.k==='gear')S.items.push({i:o.i,k:'gear',sl:o.sl,v:o.v,nm:o.nm,g:o.v*12,up:0});else if(o.k==='heal'||o.k==='tdrug')S.items.push({i:o.i,k:o.k,nm:o.nm,g:Math.round(o.g/2),tr:o.tr});
  else if(o.k==='condbuff')S.condBuff=(S.condBuff||0)+3;else if(o.k==='intkeep')S.intKeep=Math.max(S.intKeep||0,S.day)+7;
  else if(o.k==='stone')S.items.push({i:o.i,k:'stone',nm:'마석',g:Math.round(CFG.stonePrice/2)});else if(o.k==='liq')S.items.push({i:o.i,k:'liq',nm:'술',g:60});else if(o.k==='dish'||o.k==='ext')S.items.push({i:o.i,k:o.k,nm:o.nm,st:o.st,gain:o.gain,g:Math.round(o.g/2),t:o.t});
@@ -662,13 +662,13 @@ function useHer(S,uid,k){const U=USE[k],u=S.dorm.find(x=>x.u===uid)||find(S,uid)
  if(u.dur<=0){for(const L of[S.jail,S.pen,S.dorm]){const i=L.indexOf(u);if(i>=0)L.splice(i,1)}addLog(S,`${u.nm}을(를) 범하다가 죽였다 (${u.useN}번째)`);return{ok:1,nm:u.nm,id:u.id,k,virgin:p.virgin,n:u.useN,dead:1,made:[]}}
  addLog(S,`${u.nm}을(를) 범했다 (${U.nm})${p.virgin?' · 처녀를 가졌다':''}`);return{ok:1,nm:u.nm,id:u.id,k,virgin:p.virgin,n:u.useN,dur:u.dur,int:u.int,made:[]}}
 /* 入荷時の身体検査：1匹に1回。羞恥−・恐怖＋ */
-function inspect(S,uid){const u=find(S,uid);if(!u)return{ok:0,msg:'없음'};if(u.insp)return{ok:0,msg:'이미 검사했다'};u.insp=1;u.shame=Math.max(0,u.shame-10);u.fear=Math.min(100,u.fear+3);dexAdd(S,u.id,'insp');addLog(S,`${u.nm} 신체검사 — ${traits(u).join(' · ')}`);return{ok:1,nm:u.nm,id:u.id,tr:traits(u)}}
+function inspect(S,uid){const u=find(S,uid);if(!u)return{ok:0,msg:'없음'};if(u.insp)return{ok:0,msg:'이미 신체검사를 마쳤습니다'};u.insp=1;u.shame=Math.max(0,u.shame-10);u.fear=Math.min(100,u.fear+3);dexAdd(S,u.id,'insp');addLog(S,`${u.nm} 신체검사 — ${traits(u).join(' · ')}`);return{ok:1,nm:u.nm,id:u.id,tr:traits(u)}}
 /* 異種族の捕虜を犯す（確：資源化できない） */
-function alienUse(S,i){const a=(S.alien||[]).find(x=>x.i===i);if(!a)return{ok:0};if(a.uD===S.day)return{ok:0,msg:'오늘은 이미 범했다'};a.uD=S.day;a.n=(a.n||0)+1;a.obe=Math.min(100,a.obe+8);return{ok:1,nm:a.nm,obe:a.obe,n:a.n}}
+function alienUse(S,i){const a=(S.alien||[]).find(x=>x.i===i);if(!a)return{ok:0};if(a.uD===S.day)return{ok:0,msg:'오늘은 이미 범했습니다'};a.uD=S.day;a.n=(a.n||0)+1;a.obe=Math.min(100,a.obe+8);return{ok:1,nm:a.nm,obe:a.obe,n:a.n}}
 /* 犯している途中でそのまま食う（確：性的にやって、そのまま食うこともある。ヒロインは好きにするもの）。経験値＋20%は案 */
 function useEat(S,uid){const u=find(S,uid);if(!u)return{ok:0,msg:'없음'};const virgin=has(u,'처녀'),nm=u.nm,id=u.id;u.useN=(u.useN||0)+1;bump(S,'use');dexAdd(S,id,'use');const b=Math.round(value(u)*.1);const r=eat(S,uid);if(!r.ok)return r;S.me.exp+=b;addLog(S,`${nm}을(를) 범하다가 그대로 먹었다`);return{ok:1,nm,id,virgin,x:r.x+b,up:r.up}}
 /* 絶対服従（服従80〜）の子は命令ひとつで死ぬ */
-function orderDie(S,uid){const u=S.dorm.find(x=>x.u===uid);if(!u)return{ok:0};if(u.obe<80)return{ok:0,msg:'절대복종(복종 80)이 아니면 듣지 않는다'};S.dorm.splice(S.dorm.indexOf(u),1);dexAdd(S,u.id,'die');addLog(S,`${u.nm} — 「죽어」 한마디에 스스로 죽었다`);return{ok:1,nm:u.nm,id:u.id}}
+function orderDie(S,uid){const u=S.dorm.find(x=>x.u===uid);if(!u)return{ok:0};if(u.obe<80)return{ok:0,msg:'절대복종(복종 80 이상)이어야 명령을 따릅니다'};S.dorm.splice(S.dorm.indexOf(u),1);dexAdd(S,u.id,'die');addLog(S,`${u.nm} — 「죽어」 한마디에 스스로 죽었다`);return{ok:1,nm:u.nm,id:u.id}}
 /* ===== 12/16 機能表の × を埋める（確の物から）。数は案 ===== */
 /* ペア（確）：片方を残して使うと ×1.5 */
 const PAIR=[['saint','priest','주종'],['slayer','rin','선후배'],['sena','hina','연인']];
@@ -692,26 +692,26 @@ function barter(S,hk,uid){const B=BARTER[hk],u=find(S,uid);if(!B||!u)return{ok:0
 /* 新聞を見せる（確）：牢の子の英雄消しは看守長が選ぶ */
 function showPaper(S,uid){const u=find(S,uid);if(!u)return{ok:0};if((u.truth||0)>=3)return{ok:0,msg:'이미 다 안다'};u.truth=(u.truth||0)+1;u.hate=Math.min(100,(u.hate||0)+12);u.int=Math.max(0,u.int-1);return{ok:1,nm:u.nm,id:u.id,tr:TRUTH[u.truth]}}
 /* 領地（確）：下級貴族に任命＝毎月の上がり */
-function fiefSet(S,id){const d=(S.demons||[]).find(x=>x.id===id);if(!d)return{ok:0};if(d.loy<80)return{ok:0,msg:'충성 80부터 맡길 수 있다'};const cap=S.title,n=(S.demons||[]).filter(x=>x.fief).length;if(!d.fief&&n>=cap)return{ok:0,msg:`영지는 작위만큼 — 지금 ${cap}곳`};d.fief=d.fief?0:1;d.seat=null;d.head=null;addLog(S,`${d.nm}에게 영지를 ${d.fief?'맡겼다':'거뒀다'}`);return{ok:1,nm:d.nm}}
+function fiefSet(S,id){const d=(S.demons||[]).find(x=>x.id===id);if(!d)return{ok:0};if(d.loy<80)return{ok:0,msg:'충성 80 이상이어야 맡길 수 있습니다'};const cap=S.title,n=(S.demons||[]).filter(x=>x.fief).length;if(!d.fief&&n>=cap)return{ok:0,msg:`영지는 작위만큼 — 지금 ${cap}곳`};d.fief=d.fief?0:1;d.seat=null;d.head=null;addLog(S,`${d.nm}에게 영지를 ${d.fief?'맡김':'회수함'}`);return{ok:1,nm:d.nm}}
 function fiefDay(S){if(S.day%30!==0)return;const n=(S.demons||[]).filter(x=>x.fief).length;if(n){const g=n*250*Math.max(1,S.title);S.gold+=g;addLog(S,`영지 ${n}곳의 수입 +${g} G`)}}
 /* 魔王の声（確：姿は見せない、声だけ。調子は「錠剤の補充」） */
 const LORD={trib:['「…받았다.」','「다음.」','「모자라다. 더 가져와라.」'],short:'「이번 달 몫이, 모자라구나.」',full:'「이번 달 몫은 찼다. 다음 달도.」',pro:['마왕성의 옥좌. 모습은 보이지 않고 목소리만 내려온다.','「매달, 정해진 양을 바쳐라.」','「곁에서 강해져서, 복수해 보거라.」','S급 헌터였던 나는 브레이크 때 혼자 남아 마왕에게 졌고, 늑대인간이 되어 이 감옥을 맡았다.','첫 토벌대가 왔다. 물어뜯어 흩어 놓았고, 살아남은 것들이 감옥에 들어왔다. 그중 하나가 사쿠라다.']};
 /* ===== 大会（確 12/16：「ヒロイン調理大会やオナホ大会のように、仕込んで納品して金を稼ぐイベントが要る」）。10日ごと・種目は順番。数は案 =====
    金は稼ぎにくい世界で、大きく稼げるのは大会。そのために育てる・仕込む。出した子は戻らない種目と戻る種目がある */
 const CONTEST={
- cook:{nm:'히로인 조리 대회',at:'주방 · 요리장 주최',gone:1,prize:[2400,1000,400,60],note:'통째로 내놓는다 — 돌아오지 않는다',f:(S,u)=>{const w=weigh(u);return[['살집 · 무게',Math.round(Math.min(40,(w.kg-45)*1.6))],['내구(신선도)',Math.round(u.dur/u.durMax*25)],['안 쓴 몸(대여·범함 적음)',Math.round(wornOf(u)*15)],['손질(안 비움 −)',u.bd&&u.bd.dung>.5?-10:5],['요리장 협력',Math.round(coopOf(S,'cook')*.15)]]}},
- ona:{nm:'오나홀 대회',at:'암시장 · 브로커 주최',gone:1,prize:[2800,1200,450,60],note:'가공해서 납품한다 — 돌아오지 않는다',f:(S,u)=>[['질 개발',Math.round(u.part.vag*.3)],['항문 개발',Math.round(u.part.anal*.25)],['입 개발',Math.round(u.part.mouth*.15)],['명기',traits(u).filter(t=>t.startsWith('명기')).length*8],['복종(안 문다)',Math.round(u.obe*.15)]]},
- serve:{nm:'봉사 경연',at:'마족 연회장',gone:0,prize:[1500,650,250,40],note:'하룻밤 내보낸다 — 내구 −20, 돌아온다',f:(S,u)=>[['입 개발',Math.round(u.part.mouth*.3)],['가슴 개발',Math.round(u.part.breast*.25)],['복종',Math.round(u.obe*.25)],['지능(말귀)',Math.round(u.int*.1)],['공포(굳는다 −)',-Math.round(u.fear*.1)]]},
- show:{nm:'품평회',at:'협회 지하 · VVIP',gone:0,assoc:1,prize:[2000,850,300,50],note:'무대에 세운다 — 돌아온다 · 카르마 +3',f:(S,u)=>[['등급',({o:0,r1:6,r2:12,r3:20,b:32,g:45})[u.t]],['능력 평균',Math.round((u.st.str+u.st.vit+u.st.mag+u.st.agi+u.st.spi)/5*.3)],['내구',Math.round(u.dur/u.durMax*15)],['처녀',has(u,'처녀')?10:0],['수치심(볼거리)',Math.round(u.shame*.1)]]}};
+ cook:{nm:'히로인 조리 대회',at:'주방 · 요리장 주최',gone:1,prize:[2400,1000,400,60],note:'통째로 요리해 납품합니다. 돌아오지 않습니다',f:(S,u)=>{const w=weigh(u);return[['살집 · 무게',Math.round(Math.min(40,(w.kg-45)*1.6))],['내구(신선도)',Math.round(u.dur/u.durMax*25)],['안 쓴 몸(대여·범함 적음)',Math.round(wornOf(u)*15)],['손질(안 비움 −)',u.bd&&u.bd.dung>.5?-10:5],['요리장 협력',Math.round(coopOf(S,'cook')*.15)]]}},
+ ona:{nm:'오나홀 대회',at:'암시장 · 브로커 주최',gone:1,prize:[2800,1200,450,60],note:'가공해서 납품합니다. 돌아오지 않습니다',f:(S,u)=>[['질 개발',Math.round(u.part.vag*.3)],['항문 개발',Math.round(u.part.anal*.25)],['입 개발',Math.round(u.part.mouth*.15)],['명기',traits(u).filter(t=>t.startsWith('명기')).length*8],['복종(안 문다)',Math.round(u.obe*.15)]]},
+ serve:{nm:'봉사 경연',at:'마족 연회장',gone:0,prize:[1500,650,250,40],note:'하룻밤 내보냅니다. 내구 −20, 다음 날 돌아옵니다',f:(S,u)=>[['입 개발',Math.round(u.part.mouth*.3)],['가슴 개발',Math.round(u.part.breast*.25)],['복종',Math.round(u.obe*.25)],['지능(말귀)',Math.round(u.int*.1)],['공포(굳는다 −)',-Math.round(u.fear*.1)]]},
+ show:{nm:'품평회',at:'협회 지하 · VVIP',gone:0,assoc:1,prize:[2000,850,300,50],note:'무대에 세웁니다. 돌아옵니다 · 카르마 +3',f:(S,u)=>[['등급',({o:0,r1:6,r2:12,r3:20,b:32,g:45})[u.t]],['능력 평균',Math.round((u.st.str+u.st.vit+u.st.mag+u.st.agi+u.st.spi)/5*.3)],['내구',Math.round(u.dur/u.durMax*15)],['처녀',has(u,'처녀')?10:0],['수치심(볼거리)',Math.round(u.shame*.1)]]}};
 /* 12/16 追加の種目（確：「名器大会など多様な大会を」）。10日ごとに3種目が同時に開く。1種目に1匹 */
 Object.assign(CONTEST,{
- meiki:{nm:'명기 대회',at:'마족 연회장 · 귀족 심사',gone:0,prize:[3200,1300,500,60],note:'심사대에 올린다 — 내구 −20, 돌아온다 · 우승하면 인기 +1',f:(S,u)=>[['가장 잘 든 곳',Math.round(Math.max(u.part.vag,u.part.anal,u.part.mouth)*.3)],['명기',traits(u).filter(t=>t.startsWith('명기')).length*15],['넓힘(상한 150)',Object.keys(u.ext||{}).length*6],['복종',Math.round(u.obe*.12)],['내구',Math.round(u.dur/u.durMax*10)]]},
- milk:{nm:'착유 대회',at:'가축 우리 · 가축지기 주최',gone:0,prize:[1400,600,220,40],note:'하루 짠다 — 내구 −20, 돌아온다',f:(S,u)=>[['가슴 개발',Math.round(u.part.breast*.35)],['거유',has(u,'거유')?18:0],['살집',Math.round(Math.min(20,(weigh(u).kg-48)*.8))],['체력',Math.round(u.st.vit*.2)],['가축지기 협력',Math.round(coopOf(S,'herd')*.1)]]},
- endure:{nm:'버티기 대회',at:'마물 둥지 · 트롤 대장 주최',gone:0,prize:[1600,700,260,40],note:'트롤 병사들 앞에 세운다 — 내구 −40, 돌아온다',wear:40,f:(S,u)=>[['내구',Math.round(u.dur*.3)],['체력',Math.round(u.st.vit*.35)],['튼튼',has(u,'튼튼')?12:has(u,'허약')?-12:0],['공포(먼저 기절 −)',-Math.round(u.fear*.12)]]},
- breed:{nm:'다산 품평',at:'모판 · 벌레 여왕 주최',gone:1,prize:[1800,800,300,50],note:'모판에 넘긴다 — 돌아오지 않는다',f:(S,u)=>[['다산',has(u,'다산')?25:0],['체력',Math.round(u.st.vit*.3)],['내구',Math.round(u.dur/u.durMax*20)],['살집',Math.round(Math.min(15,(weigh(u).kg-48)*.6))],['여왕 협력',Math.round(coopOf(S,'queen')*.12)]]},
- pig:{nm:'통구이 담음새 품평',at:'주방 · 요리사 주최',gone:1,prize:[1500,650,250,50],note:'식사는 눈으로도 먹는다 — 구워서 상에 올린다 · 돌아오지 않는다',f:(S,u)=>[['등급(얼굴·몸)',({o:0,r1:8,r2:16,r3:26,b:38,g:50})[u.t]],['싱싱함',Math.round(25*u.dur/u.durMax)],['덜 쓴 몸',Math.round(wornOf(u)*15)],['속을 비웠다',u.bd&&u.bd.dung<=.2?10:0],['주방 협력',Math.round(coopOf(S,'cook')/10)]]},
- doll:{nm:'인형 대회',at:'암시장 · 수집가 심사',gone:1,prize:[2200,900,350,60],note:'상자에 담아 넘긴다 — 돌아오지 않는다',f:(S,u)=>[['복종',Math.round(u.obe*.35)],['비어 있음(지능 낮음)',Math.round((100-u.int)*.25)],['수치심 없음',Math.round((100-u.shame)*.15)],['내구',Math.round(u.dur/u.durMax*12)]]}});
-CONTEST.mast={nm:'자위 대회 — 연회의 막을 올린다',at:'마족 연회장',gone:1,lastRoast:1,aucM:[2.5,1.8,1.3],prize:[0,0,0,150],note:'무대에서 겨룬다 — 꼴찌는 그 자리에서 오븐에 구워 연회의 첫 접시가 된다 (보상 150 G) · 나머지는 그 자리에서 경매로 팔려 간다 (1등 경매가 ×2.5 · 2등 ×1.8 · 3등 ×1.3) · 아무도 돌아오지 않는다',f:(S,u)=>[['자위 가르치기',Math.min(40,lsN(u,'mast')*8)],['질 개발',Math.round(u.part.vag*.2)],['가슴 개발',Math.round(u.part.breast*.15)],['수치심 없음',Math.round((100-u.shame)*.15)],['등급(얼굴)',({o:0,r1:3,r2:6,r3:10,b:16,g:22})[u.t]],['공포(굳는다 −)',-Math.round(u.fear*.1)]]};
+ meiki:{nm:'명기 대회',at:'마족 연회장 · 귀족 심사',gone:0,prize:[3200,1300,500,60],note:'심사대에 올립니다. 내구 −20, 돌아옵니다 · 우승하면 인기 +1',f:(S,u)=>[['가장 잘 든 곳',Math.round(Math.max(u.part.vag,u.part.anal,u.part.mouth)*.3)],['명기',traits(u).filter(t=>t.startsWith('명기')).length*15],['넓힘(상한 150)',Object.keys(u.ext||{}).length*6],['복종',Math.round(u.obe*.12)],['내구',Math.round(u.dur/u.durMax*10)]]},
+ milk:{nm:'착유 대회',at:'가축 우리 · 가축지기 주최',gone:0,prize:[1400,600,220,40],note:'하루 동안 젖을 짭니다. 내구 −20, 돌아옵니다',f:(S,u)=>[['가슴 개발',Math.round(u.part.breast*.35)],['거유',has(u,'거유')?18:0],['살집',Math.round(Math.min(20,(weigh(u).kg-48)*.8))],['체력',Math.round(u.st.vit*.2)],['가축지기 협력',Math.round(coopOf(S,'herd')*.1)]]},
+ endure:{nm:'버티기 대회',at:'마물 둥지 · 트롤 대장 주최',gone:0,prize:[1600,700,260,40],note:'트롤 병사들을 상대로 버팁니다. 내구 −40, 돌아옵니다',wear:40,f:(S,u)=>[['내구',Math.round(u.dur*.3)],['체력',Math.round(u.st.vit*.35)],['튼튼',has(u,'튼튼')?12:has(u,'허약')?-12:0],['공포(먼저 기절 −)',-Math.round(u.fear*.12)]]},
+ breed:{nm:'다산 품평',at:'모판 · 벌레 여왕 주최',gone:1,prize:[1800,800,300,50],note:'벌레 모판에 넘깁니다. 돌아오지 않습니다',f:(S,u)=>[['다산',has(u,'다산')?25:0],['체력',Math.round(u.st.vit*.3)],['내구',Math.round(u.dur/u.durMax*20)],['살집',Math.round(Math.min(15,(weigh(u).kg-48)*.6))],['여왕 협력',Math.round(coopOf(S,'queen')*.12)]]},
+ pig:{nm:'통구이 담음새 품평',at:'주방 · 요리사 주최',gone:1,prize:[1500,650,250,50],note:'구워서 연회 상에 올립니다. 돌아오지 않습니다',f:(S,u)=>[['등급(얼굴·몸)',({o:0,r1:8,r2:16,r3:26,b:38,g:50})[u.t]],['싱싱함',Math.round(25*u.dur/u.durMax)],['덜 쓴 몸',Math.round(wornOf(u)*15)],['속을 비웠다',u.bd&&u.bd.dung<=.2?10:0],['주방 협력',Math.round(coopOf(S,'cook')/10)]]},
+ doll:{nm:'인형 대회',at:'암시장 · 수집가 심사',gone:1,prize:[2200,900,350,60],note:'상자에 담아 넘깁니다. 돌아오지 않습니다',f:(S,u)=>[['복종',Math.round(u.obe*.35)],['비어 있음(지능 낮음)',Math.round((100-u.int)*.25)],['수치심 없음',Math.round((100-u.shame)*.15)],['내구',Math.round(u.dur/u.durMax*12)]]}});
+CONTEST.mast={nm:'자위 대회 (연회 개막 행사)',at:'마족 연회장',gone:1,lastRoast:1,aucM:[2.5,1.8,1.3],prize:[0,0,0,150],note:'무대에서 자위 솜씨를 겨룹니다. 꼴찌는 그 자리에서 오븐에 구워져 연회의 첫 접시가 됩니다 (보상 150 G). 나머지는 경매로 팔립니다 (1등 경매가 ×2.5, 2등 ×1.8, 3등 ×1.3). 출전한 히로인은 돌아오지 않습니다',f:(S,u)=>[['자위 가르치기',Math.min(40,lsN(u,'mast')*8)],['질 개발',Math.round(u.part.vag*.2)],['가슴 개발',Math.round(u.part.breast*.15)],['수치심 없음',Math.round((100-u.shame)*.15)],['등급(얼굴)',({o:0,r1:3,r2:6,r3:10,b:16,g:22})[u.t]],['공포(굳는다 −)',-Math.round(u.fear*.1)]]};
 const CPOOL=['cook','ona','serve','show','meiki','milk','endure','breed','pig','doll','mast','serve'];
 const conIdx=S=>Math.floor((S.day-1)/10);
 function contestList(S){const n=conIdx(S);return[0,1,2].map(i=>CPOOL[(n*3+i)%CPOOL.length])}
@@ -720,7 +720,7 @@ const contestOn=S=>S.day%10===0;
 const contestDone=(S,k)=>!!(S.conDone&&S.conDone.d===S.day&&S.conDone[k]);
 function contestScore(S,u,k){const L=CONTEST[k||contestNow(S)].f(S,u);return{L,score:Math.max(0,L.reduce((a,x)=>a+x[1],0))}}
 const contestBar=S=>Math.round(38+S.day/8);
-function contestEnter(S,uid,k){k=k||contestNow(S);const X=CONTEST[k];if(!X||!contestList(S).includes(k))return{ok:0,msg:'이번에 열리는 종목이 아니다'};if(!contestOn(S))return{ok:0,msg:`대회는 ${10-S.day%10}일 뒤다`};if(contestDone(S,k))return{ok:0,msg:'이 종목은 이미 냈다'};const inD=S.dorm.find(x=>x.u===uid),u=inD||find(S,uid);if(!u)return{ok:0,msg:'없음'};const q=contestScore(S,u,k),b=contestBar(S),R=[b+rng(S)*22,b-8+rng(S)*22,b-16+rng(S)*22].sort((a,b)=>b-a).map(Math.round),rank=R.filter(r=>r>q.score).length,g=X.aucM&&rank<3?Math.round(price(S,u,'auction')*X.aucM[rank]):X.prize[rank];
+function contestEnter(S,uid,k){k=k||contestNow(S);const X=CONTEST[k];if(!X||!contestList(S).includes(k))return{ok:0,msg:'이번 대회에 열리는 종목이 아닙니다'};if(!contestOn(S))return{ok:0,msg:`대회는 ${10-S.day%10}일 뒤에 열립니다`};if(contestDone(S,k))return{ok:0,msg:'이 종목에는 이미 출전시켰습니다'};const inD=S.dorm.find(x=>x.u===uid),u=inD||find(S,uid);if(!u)return{ok:0,msg:'없음'};const q=contestScore(S,u,k),b=contestBar(S),R=[b+rng(S)*22,b-8+rng(S)*22,b-16+rng(S)*22].sort((a,b)=>b-a).map(Math.round),rank=R.filter(r=>r>q.score).length,g=X.aucM&&rank<3?Math.round(price(S,u,'auction')*X.aucM[rank]):X.prize[rank];
  if(!S.conDone||S.conDone.d!==S.day)S.conDone={d:S.day};S.conDone[k]=1;S.gold+=g;S.conWin=S.conWin||{};if(rank===0)S.conWin[k]=(S.conWin[k]||0)+1;if(X.assoc)S.karma=Math.min(100,S.karma+3);dexAdd(S,u.id,'con');let w='';const roast=X.lastRoast&&rank===3;
  if(X.gone||roast){if(inD)S.dorm.splice(S.dorm.indexOf(u),1);else take(S,uid);w=tagAdd(S,u,X.nm)}else{u.dur=Math.max(1,u.dur-(X.wear||20));u.shame=Math.max(0,u.shame-8);if(rank===0)u.pop=(u.pop||0)+1}
  addLog(S,roast?`${X.nm} — ${u.nm} 꼴찌 · 오븐에 구워 연회의 첫 접시가 되었다 · +${g} G`:`${X.nm} — ${u.nm} ${rank<3?(rank+1)+'등':'등외'}${X.aucM?' · 경매로 팔려 갔다':''} · +${g} G`);return{ok:1,k,nm:u.nm,id:u.id,rank,g,score:q.score,R,w,gone:X.gone||roast,roast}}
@@ -730,24 +730,24 @@ const ORDER={
  geiki:{nm:'야회용 예기',who:'마족 귀족',n:1,note:'지능 70 · 복종 50',t:(S,u)=>u.int>=70&&u.obe>=50,pay:(S,L)=>2000+Math.round(L.reduce((a,u)=>a+value(u),0)*.4)},
  virgin:{nm:'처녀 납품',who:'협회 VVIP',n:1,assoc:1,note:'처녀 · 수치심 60 이상',t:(S,u)=>has(u,'처녀')&&u.shame>=60,pay:(S,L)=>900+Math.round(L.reduce((a,u)=>a+value(u),0)*1.2)},
  meiki:{nm:'명기 한 점',who:'수집가',n:1,note:'명기 특성',t:(S,u)=>traits(u).some(x=>x.startsWith('명기')),pay:(S,L)=>3500},
- slave:{nm:'저품질 노예 묶음',who:'암시장 브로커',n:5,note:'아무나 다섯 마리 — 묶어서 넘긴다',t:()=>true,pay:(S,L)=>250+Math.round(L.reduce((a,u)=>a+value(u),0)*.25)},
+ slave:{nm:'저품질 노예 묶음',who:'암시장 브로커',n:5,note:'등급 무관 5마리를 묶음으로 납품합니다',t:()=>true,pay:(S,L)=>250+Math.round(L.reduce((a,u)=>a+value(u),0)*.25)},
  mine:{nm:'광산 노역',who:'대장장',n:3,note:'내구 80 이상 셋',t:(S,u)=>u.dur>=80,pay:(S,L)=>700},
- test:{nm:'실험체',who:'리치',n:2,note:'아무나 둘 — 지능이 높을수록 값을 더 친다',t:()=>true,pay:(S,L)=>120+Math.round(L.reduce((a,u)=>a+u.int,0)*3)},
- fat:{nm:'연회 통구이 주문',who:'요리장',n:2,note:'싱싱하고(내구 80% 이상) 속을 비운 아이 둘 — 상에 통째로 올린다',t:(S,u)=>u.dur>=u.durMax*.8&&u.bd&&u.bd.dung<=.2,pay:(S,L)=>Math.round(L.reduce((a,u)=>a+value(u)*.6+250,0))},
+ test:{nm:'실험체',who:'리치',n:2,note:'등급 무관 2마리 — 지능이 높을수록 값이 오릅니다',t:()=>true,pay:(S,L)=>120+Math.round(L.reduce((a,u)=>a+u.int,0)*3)},
+ fat:{nm:'연회 통구이 주문',who:'요리장',n:2,note:'내구 80% 이상이고 속을 비운 히로인 2마리 — 통째로 상에 올립니다',t:(S,u)=>u.dur>=u.durMax*.8&&u.bd&&u.bd.dung<=.2,pay:(S,L)=>Math.round(L.reduce((a,u)=>a+value(u)*.6+250,0))},
  toilet:{nm:'변기용',who:'협회 지부',n:2,assoc:1,note:'복종 30 이상 둘 — 망가져도 되는 것',t:(S,u)=>u.obe>=30,pay:(S,L)=>500},
  broken:{nm:'망가진 것 처분',who:'가축지기',n:3,note:'지능 40 이하 셋 — 사료로',t:(S,u)=>u.int<=40,pay:(S,L)=>240}};
 const OKEYS=Object.keys(ORDER);
 function orderBoard(S){const w=Math.floor((S.day-1)/7);if(S.ord&&S.ord.w===w)return S.ord;const L=[],used={};while(L.length<3){const k=OKEYS[ri(S,0,OKEYS.length-1)];if(used[k])continue;used[k]=1;L.push({k,done:0})}if(!L.some(o=>o.k==='slave'||o.k==='test'))L[2]={k:'slave',done:0};S.ord={w,L};return S.ord}
 function orderPick(S,k){const O=ORDER[k],fine=['vvip','geiki','meiki','virgin'].includes(k),A=[...S.jail,...S.pen,...(fine?S.dorm:[])].filter(u=>!u.entry&&O.t(S,u)).sort((a,b)=>value(a)-value(b));return{have:A.length,L:A.slice(0,O.n),ok:A.length>=O.n}}
-function orderFill(S,i){const B=orderBoard(S),o=B.L[i];if(!o)return{ok:0};if(o.done)return{ok:0,msg:'이미 납품했다'};const O=ORDER[o.k],p=orderPick(S,o.k);if(!p.ok)return{ok:0,msg:`조건에 맞는 아이가 ${p.have}/${O.n}마리뿐이다`};const g=O.pay(S,p.L);p.L.forEach(u=>{const d=S.dorm.indexOf(u);if(d>=0)S.dorm.splice(d,1);else take(S,u.u);dexAdd(S,u.id,'ord');tagAdd(S,u,O.nm)});S.gold+=g;o.done=1;if(O.assoc)S.karma=Math.min(100,S.karma+2*O.n);S.ordN=(S.ordN||0)+1;addLog(S,`납품 — ${O.nm} (${O.who}) · ${p.L.map(u=>u.nm).join(' · ')} · +${g} G`);return{ok:1,k:o.k,g,L:p.L.map(u=>({nm:u.nm,id:u.id}))}}
+function orderFill(S,i){const B=orderBoard(S),o=B.L[i];if(!o)return{ok:0};if(o.done)return{ok:0,msg:'이미 납품한 주문입니다'};const O=ORDER[o.k],p=orderPick(S,o.k);if(!p.ok)return{ok:0,msg:`조건에 맞는 히로인이 부족합니다 (${p.have}/${O.n}마리)`};const g=O.pay(S,p.L);p.L.forEach(u=>{const d=S.dorm.indexOf(u);if(d>=0)S.dorm.splice(d,1);else take(S,u.u);dexAdd(S,u.id,'ord');tagAdd(S,u,O.nm)});S.gold+=g;o.done=1;if(O.assoc)S.karma=Math.min(100,S.karma+2*O.n);S.ordN=(S.ordN||0)+1;addLog(S,`납품 — ${O.nm} (${O.who}) · ${p.L.map(u=>u.nm).join(' · ')} · +${g} G`);return{ok:1,k:o.k,g,L:p.L.map(u=>({nm:u.nm,id:u.id}))}}
 /* ===== 出荷（宿舎で仕上げた子を売る）。原材料の値ではなく、仕込んだ分が値になる。SALE は掛けない ===== */
 const pavg=u=>(u.part.mouth+u.part.breast+u.part.vag+u.part.anal)/4;
 const brN=(u,k)=>(u.breed||{})[k]||0,lsN=(u,k)=>(u.lesson||{})[k]||0;
 const SHIP={
  courtesan:{nm:'VVIP 장난감',to:'협회 VVIP',assoc:1,need:'네임드 이상: 지능 70 · 복종 50 / 범용 · 소모품(개 마운트 인형): 복종 50 · 개 교배 훈련 3번',ok:(S,u)=>(u.t==='b'||u.t==='g')?(u.int>=70&&u.obe>=50):(u.obe>=50&&brN(u,'dog')>=3),f:(S,u)=>[['바탕 값',value(u)],['복종',Math.round(value(u)*u.obe/300)],['부위 개발',Math.round(value(u)*pavg(u)/150)],['명기',Math.round(value(u)*.5*traits(u).filter(t=>t.startsWith('명기')).length)],['인기',Math.round(value(u)*.2*(u.pop||0))],['개 교배 훈련',(u.t==='b'||u.t==='g')?0:Math.round(value(u)*.2*Math.min(5,brN(u,'dog')))]]},
  beast:{nm:'이종 교배 쇼용',to:'연회 · 다른 던전의 흥행주',need:'한 종족과 교배 훈련 3번 · 복종 40',ok:(S,u)=>u.obe>=40&&Object.values(u.breed||{}).some(n=>n>=3),f:(S,u)=>[['바탕 값',value(u)],['익힌 종족 수',Math.round(value(u)*.35*Object.keys(u.breed||{}).length)],['횟수',Math.round(value(u)*.03*Math.min(30,Object.values(u.breed||{}).reduce((a,b)=>a+b,0)))]]},
- stuffed:{nm:'박제용',to:'귀족의 수집실 (돌아오지 않는다)',need:'박제용 가꾸기 3번 · 내구 80% 이상(흠 없는 몸)',ok:(S,u)=>lsN(u,'groom')>=3&&u.dur>=u.durMax*.8,after:'가장 고운 자세로 굳혀져 수집실 유리장에 들어갔다.',f:(S,u)=>[['바탕 값',value(u)],['가꾸기',Math.round(value(u)*.3*Math.min(8,lsN(u,'groom')))],['안 쓴 몸',Math.round(value(u)*.5*wornOf(u))],['얼굴(등급)',Math.round(value(u)*({o:0,r1:.1,r2:.2,r3:.4,b:.8,g:1.2})[u.t])],['자세 굳히기',u.posed?Math.round(value(u)*.2):0]]},
- choke:{nm:'교살 쇼용',to:'헌터 협회가 연회용으로 비싸게 사 간다 (돌아오지 않는다)',assoc:1,spare:0,after:'무대에서 예쁘게 자위를 해 보인 뒤 목이 졸렸다. 손님이 「살려 줘라」 하면 살 수 있었다 — 아무도 말하지 않았다.',need:'교살 연습 3번 · 복종 50 · 무대에서 자위를 해 보이고 목 졸린다. 손님이 살려 주라고 하면 산다',ok:(S,u)=>u.obe>=50&&lsN(u,'choke')>=3,f:(S,u)=>[['바탕 값',value(u)],['협회 매입 웃돈',value(u)],['교살 연습',Math.round(value(u)*.3*Math.min(8,lsN(u,'choke')))],['얼굴(등급)',Math.round(value(u)*({o:0,r1:.1,r2:.2,r3:.4,b:.8,g:1.2})[u.t])],['자위 솜씨(막을 올린다)',Math.round(value(u)*.1*Math.min(5,lsN(u,'mast')))]]},
+ stuffed:{nm:'박제용',to:'귀족의 수집실 (돌아오지 않습니다)',need:'박제용 가꾸기 3번 · 내구 80% 이상(흠 없는 몸)',ok:(S,u)=>lsN(u,'groom')>=3&&u.dur>=u.durMax*.8,after:'가장 고운 자세로 굳혀져 수집실 유리장에 들어갔다.',f:(S,u)=>[['바탕 값',value(u)],['가꾸기',Math.round(value(u)*.3*Math.min(8,lsN(u,'groom')))],['안 쓴 몸',Math.round(value(u)*.5*wornOf(u))],['얼굴(등급)',Math.round(value(u)*({o:0,r1:.1,r2:.2,r3:.4,b:.8,g:1.2})[u.t])],['자세 굳히기',u.posed?Math.round(value(u)*.2):0]]},
+ choke:{nm:'교살 쇼용',to:'헌터 협회 (연회용으로 비싸게 매입합니다. 돌아오지 않습니다)',assoc:1,spare:0,after:'무대에서 예쁘게 자위를 해 보인 뒤 목이 졸렸다. 손님이 「살려 줘라」 하면 살 수 있었다 — 아무도 말하지 않았다.',need:'교살 연습 3회 · 복종 50. 무대에서 자위를 해 보인 뒤 목이 졸립니다. 손님이 살려 주라고 하면 삽니다',ok:(S,u)=>u.obe>=50&&lsN(u,'choke')>=3,f:(S,u)=>[['바탕 값',value(u)],['협회 매입 웃돈',value(u)],['교살 연습',Math.round(value(u)*.3*Math.min(8,lsN(u,'choke')))],['얼굴(등급)',Math.round(value(u)*({o:0,r1:.1,r2:.2,r3:.4,b:.8,g:1.2})[u.t])],['자위 솜씨',Math.round(value(u)*.1*Math.min(5,lsN(u,'mast')))]]},
  pet:{nm:'애완용',to:'마족 귀족',need:'호감 40 · 복종 50',ok:(S,u)=>u.aff>=40&&u.obe>=50,f:(S,u)=>[['바탕 값',value(u)],['호감',Math.round(value(u)*u.aff/80)],['복종',Math.round(value(u)*u.obe/150)],['정신 정복',Math.round(value(u)*conq(u)/100)]]},
  gladiator:{nm:'투기 노예',to:'다른 던전의 투기장',need:'전투력 200',ok:(S,u)=>power(u)>=200,f:(S,u)=>[['바탕 값',value(u)],['전투력',Math.round(value(u)*Math.min(1.5,power(u)/400))],['장비째',gearOf(u)*20]]},
  broodmare:{nm:'씨받이',to:'교배장 · 가축지기',need:'체력 50 · 내구 100',ok:(S,u)=>u.st.vit>=50&&u.dur>=100,f:(S,u)=>[['바탕 값',value(u)],['체력',Math.round(value(u)*u.st.vit/100)],['다산',has(u,'다산')?Math.round(value(u)*.8):0]]},
@@ -759,7 +759,7 @@ const shipNm=(u,k)=>k==='courtesan'?topNm(u):SHIP[k].nm;
 /* 確 12/16：太らせると不細工になる。肉・料理の値は上がるが、見せる・抱く用途の値は下がる（58kgを超えた1kgごとに−4%、下限−60%）。絵は太らせない */
 const looksOf=u=>{const kg=weigh(u).kg;return kg<=58?1:Math.max(.4,1-(kg-58)*.04)};
 function shipQuote(S,u,k){const X=SHIP[k],L=X.f(S,u).filter(x=>x[1]),g=Math.round(L.reduce((a,x)=>a+x[1],0)*(1+S.market.auction/200));return{ok:X.ok(S,u),L,g}}
-function ship(S,uid,k){const X=SHIP[k],u=S.dorm.find(x=>x.u===uid);if(!X||!u)return{ok:0,msg:'숙소 아이만 출하한다'};const q=shipQuote(S,u,k);if(!q.ok)return{ok:0,msg:'조건: '+X.need};if(X.after)addLog(S,`${u.nm} — ${X.after}`);S.dorm.splice(S.dorm.indexOf(u),1);S.gold+=q.g;if(X.assoc)S.karma=Math.min(100,S.karma+3);S.market.auction=Math.max(CFG.marketMin,S.market.auction-6);dexAdd(S,u.id,'ship');S.shipN=(S.shipN||0)+1;const w=tagAdd(S,u,shipNm(u,k)+'로 출하');const m=mateOf(S,u);addLog(S,`${u.nm} → ${X.to} (${shipNm(u,k)}) · +${q.g} G${k==='courtesan'&&u.t!=='b'&&u.t!=='g'?' · VIP의 개가 올라탄 뒤 그대로 먹혔다':''}`);return{ok:1,nm:u.nm,id:u.id,g:q.g,k,w,pn:shipNm(u,k)}}
+function ship(S,uid,k){const X=SHIP[k],u=S.dorm.find(x=>x.u===uid);if(!X||!u)return{ok:0,msg:'숙소에 있는 히로인만 출하할 수 있습니다'};const q=shipQuote(S,u,k);if(!q.ok)return{ok:0,msg:'조건: '+X.need};if(X.after)addLog(S,`${u.nm} — ${X.after}`);S.dorm.splice(S.dorm.indexOf(u),1);S.gold+=q.g;if(X.assoc)S.karma=Math.min(100,S.karma+3);S.market.auction=Math.max(CFG.marketMin,S.market.auction-6);dexAdd(S,u.id,'ship');S.shipN=(S.shipN||0)+1;const w=tagAdd(S,u,shipNm(u,k)+'로 출하');const m=mateOf(S,u);addLog(S,`${u.nm} → ${X.to} (${shipNm(u,k)}) · +${q.g} G${k==='courtesan'&&u.t!=='b'&&u.t!=='g'?' · VIP의 개가 올라탄 뒤 그대로 먹혔다':''}`);return{ok:1,nm:u.nm,id:u.id,g:q.g,k,w,pn:shipNm(u,k)}}
 /* 魔王城の軍資金：一階ごとに補給の金が要る（金の価値を光らせる）。8000×階 */
 const warChest=f=>8000*(f+1);
 /* 経営育成の三つの道（確 12/16）：入荷してすぐ屠る＝底値／貸して使い潰す／よく育てて高く売る。稼いだ金でエントリーを強くする */
@@ -772,13 +772,13 @@ function paths(S,u){const meat=price(S,u,'meat'),cook=price(S,u,'cook');
  return{meat,cook,rent:{n,g:rent,after,total:rent+after},ship:best?{...best,days,cost:days*CFG.dormUpkeep+Math.round(trainCost(u,'vag')*days*.7)}:null}}
 /* 稼いだ金でエントリーを強くする（確）：特訓＝金を払って能力を等級の上限を超えて伸ばす。回ごとに高くなる */
 const boostCost=u=>Math.round(600*Math.pow(1.35,u.boost||0));
-function boost(S,uid){const u=S.dorm.find(x=>x.u===uid);if(!u)return{ok:0};const c=boostCost(u);if(S.gold<c)return{ok:0,msg:`${c} G가 없다`};S.gold-=c;u.boost=(u.boost||0)+1;const ks=Object.keys(u.st).sort((a,b)=>u.st[b]-u.st[a]).slice(0,2);ks.forEach(k=>u.st[k]=Math.min(200,u.st[k]+5));u.durMax=Math.min(250,u.durMax+5);u.dur=Math.min(u.durMax,u.dur+5);addLog(S,`${u.nm} 특훈 ${u.boost}회 · −${c} G`);return{ok:1,nm:u.nm,c,ks}}
+function boost(S,uid){const u=S.dorm.find(x=>x.u===uid);if(!u)return{ok:0};const c=boostCost(u);if(S.gold<c)return{ok:0,msg:`자금이 부족합니다 (필요: ${c} G)`};S.gold-=c;u.boost=(u.boost||0)+1;const ks=Object.keys(u.st).sort((a,b)=>u.st[b]-u.st[a]).slice(0,2);ks.forEach(k=>u.st[k]=Math.min(200,u.st[k]+5));u.durMax=Math.min(250,u.durMax+5);u.dur=Math.min(u.durMax,u.dur+5);addLog(S,`${u.nm} 특훈 ${u.boost}회 · −${c} G`);return{ok:1,nm:u.nm,c,ks}}
 /* ===== 仕込みの目標（案）：宿舎の子を何にするか先に決め、足りない物を表で見せる ===== */
 const GOAL={courtesan:{need:u=>[['지능',u.int,70],['복종',u.obe,50],['부위 개발 평균',pavg(u),80]]},
  pet:{nm:'애완용',need:u=>[['호감',u.aff,40],['복종',u.obe,50],['정신 정복',conq(u),60]]},
  gladiator:{nm:'투기 노예',need:u=>[['전투력',power(u),200]]},
  broodmare:{nm:'씨받이',need:u=>[['체력',u.st.vit,50],['내구',u.dur,100]]},
- entry:{nm:'엔트리 (남긴다)',need:u=>[['정신 정복',conq(u),80],['복종',u.obe,80],['전투력',power(u),300]]}};
+ entry:{nm:'엔트리 (보유)',need:u=>[['정신 정복',conq(u),80],['복종',u.obe,80],['전투력',power(u),300]]}};
 const goalNm=(u,k)=>k==='courtesan'?topNm(u):GOAL[k].nm;
 function setGoal(S,uid,k){const u=S.dorm.find(x=>x.u===uid);if(!u||!GOAL[k])return{ok:0};u.goal=k;return{ok:1}}
 function goalCheck(S,u){const k=u.goal;if(!k||!GOAL[k])return null;const L=GOAL[k].need(u).map(([n,c,t])=>({n,c:Math.round(c),t,ok:c>=t})),left=L.filter(x=>!x.ok).reduce((a,x)=>a+(x.t-x.c),0);return{k,nm:goalNm(u,k),L,done:L.every(x=>x.ok),days:Math.ceil(left/6),g:k==='entry'?0:shipQuote(S,u,k).g}}
