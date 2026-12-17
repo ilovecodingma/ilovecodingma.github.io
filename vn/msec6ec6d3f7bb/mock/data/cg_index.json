@@ -366,12 +366,17 @@
 "GR2_trl",
 "GR3_trl",
 "UI_bait",
+"UI_shield2",
+"RS1_rescued2",
 "LB_kitchen",
 "LB_nest",
 "LB_smelter",
 "LB_seedbed",
 "LB_butchery",
 "LB_pen",
+"LB_camp",
+"LB_supply",
+"LB_delivery",
 "WM1_vag_pov",
 "WM1b_vag_blood",
 "WM1c_breast_crush",
@@ -389,6 +394,7 @@
 "WM8_m2",
 "WM8b_hang_dry",
 "WM9_back_choke",
+"WM11_punch",
 "WM11b_claw",
 "WM12_slam",
 "WM13_creampie",
@@ -1023,6 +1029,7 @@
 ],
 "fullmoon": [
 "WM0_setup",
+"WM7b",
 "WM8"
 ],
 "gift": [
@@ -1252,6 +1259,7 @@
 ],
 "x": [
 "TR_cage",
+"WM2b_anal_prolapse",
 "WM8_ds",
 "BM2_cageM"
 ]
@@ -1274,6 +1282,7 @@
 ],
 "fullmoon": [
 "WM0_setup",
+"WM7b",
 "WM8"
 ],
 "gift": [
@@ -1542,6 +1551,7 @@
 ],
 "x": [
 "TR_cage",
+"WM2b_anal_prolapse",
 "WM8_ds",
 "BM2_cageM"
 ]
@@ -1558,7 +1568,9 @@
 "DP_hangH"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "gift": [
 "GF1_gift"
@@ -1702,6 +1714,7 @@
 ],
 "x": [
 "TR_cage",
+"WM2b_anal_prolapse",
 "BM2_cageM"
 ]
 }
@@ -1717,7 +1730,9 @@
 "DP_hangH"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "gift": [
 "GF1_gift"
@@ -1850,6 +1865,7 @@
 ],
 "x": [
 "TR_cage",
+"WM2b_anal_prolapse",
 "BM2_cageM"
 ]
 }
@@ -1865,7 +1881,9 @@
 "DP_hangH"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "gift": [
 "GF1_gift"
@@ -2017,6 +2035,7 @@
 ],
 "x": [
 "TR_cage",
+"WM2b_anal_prolapse",
 "BM2_cageM"
 ]
 }
@@ -2037,7 +2056,9 @@
 "ML3"
 ],
 "fullmoon": [
-"WM0_setup"
+"WM0_setup",
+"WM7b",
+"WM8"
 ],
 "gift": [
 "GF1_gift"
@@ -2245,6 +2266,7 @@
 ],
 "x": [
 "TR_cage",
+"WM2b_anal_prolapse",
 "BM2_cageM"
 ]
 }
@@ -2476,6 +2498,7 @@
 ],
 "x": [
 "TR_cage",
+"WM2b_anal_prolapse",
 "BM2_cageM"
 ]
 }
@@ -2727,6 +2750,7 @@
 ],
 "x": [
 "TR_cage",
+"WM2b_anal_prolapse",
 "BM2_cageM",
 "ED_banquet",
 "GR_1_calf"
@@ -2961,6 +2985,7 @@
 ],
 "x": [
 "TR_cage",
+"WM2b_anal_prolapse",
 "BM2_cageM",
 "ED_banquet",
 "GR_1_calf"
@@ -3263,6 +3288,7 @@
 ],
 "x": [
 "TR_cage",
+"WM2b_anal_prolapse",
 "BM2_cageM",
 "ED_banquet",
 "GR_1_calf",
@@ -3288,7 +3314,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "gift": [
 "GF1_gift"
@@ -3436,6 +3463,7 @@
 ],
 "x": [
 "TR_cage",
+"WM2b_anal_prolapse",
 "BM2_cageM",
 "ED_banquet"
 ]
@@ -3458,7 +3486,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "gift": [
 "GF1_gift"
@@ -3603,6 +3632,7 @@
 ],
 "x": [
 "TR_cage",
+"WM2b_anal_prolapse",
 "BM2_cageM",
 "ED_banquet"
 ]
@@ -3625,7 +3655,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "gift": [
 "GF1_gift"
@@ -3769,6 +3800,7 @@
 ],
 "x": [
 "TR_cage",
+"WM2b_anal_prolapse",
 "BM2_cageM",
 "ED_banquet"
 ]
@@ -3791,7 +3823,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "gift": [
 "GF1_gift"
@@ -3998,6 +4031,7 @@
 ],
 "x": [
 "TR_cage",
+"WM2b_anal_prolapse",
 "BM2_cageM",
 "ED_banquet"
 ]
@@ -4020,7 +4054,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "gift": [
 "GF1_gift"
@@ -4186,7 +4221,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "gift": [
 "GF1_gift"
@@ -4344,7 +4380,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "gift": [
 "GF1_gift"
@@ -4560,7 +4597,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "gift": [
 "GF1_gift"
@@ -4977,7 +5015,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "smelting": [
 "FX0p_potion",
@@ -5059,7 +5098,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "smelting": [
 "FX0p_potion",
@@ -5139,7 +5179,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "smelting": [
 "FX0p_potion",
@@ -6163,7 +6204,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "smelting": [
 "FX0p_potion"
@@ -6296,7 +6338,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "intake": [
 "KD0f_kneel",
@@ -6416,7 +6459,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_cookA",
@@ -6554,7 +6598,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "auction": [
 "SL2_cookA",
@@ -7229,7 +7274,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "intake": [
 "KD10",
@@ -7270,7 +7316,8 @@
 ],
 "fullmoon": [
 "WM0_setup",
-"WM7b"
+"WM7b",
+"WM8"
 ],
 "intake": [
 "KD10"
@@ -8565,7 +8612,15 @@
 ],
 "textbook": [
 "TM1_lecture",
-"TM2_vag"
+"TM2_vag",
+"TM3_anal",
+"TM4_oral",
+"TM5_magic",
+"TM6_birth",
+"TM7_after"
+],
+"bugs": [
+"OV1c_bug"
 ]
 }
 }

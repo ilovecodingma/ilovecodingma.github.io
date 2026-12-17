@@ -52,8 +52,8 @@ const ROUTES={
  uses:[
   {id:'btl',nm:'별동대전 · 전투 자세 4단계 (장비 → 파손 → 찢김 → 쓰러짐)',genres:[],codes:['BT0_gear','BT1_broken','BT2_torn','BT3_down'],src:'確 12/17 ユーザー「体力が減ると装備が壊れ服が破れる」'},
   {id:'sqcap',nm:'부대전 · 포로가 된 장수 (부대 안)',genres:[],codes:['GR1_hum','GR2_hum','GR3_hum','GR1_gob','GR2_gob','GR3_gob','GR1_orc','GR2_orc','GR3_orc','GR1_trl','GR2_trl','GR3_trl'],src:'確 12/17 ユーザー「負けたヒロインは部隊の中で輪姦される場面」'},
-  {id:'btitem',nm:'전투 중 소모품 (미끼)',genres:[],codes:['UI_bait'],src:'案 12/17'},
-  {id:'labor',nm:'강제 노역 (일터 6곳)',genres:[],codes:['LB_kitchen','LB_nest','LB_smelter','LB_seedbed','LB_butchery','LB_pen'],src:'確 12/17 ユーザー「労役を入れて」'},
+  {id:'btitem',nm:'전투 중 소모품 (미끼)',genres:[],codes:['UI_bait','UI_shield2','RS1_rescued2'],src:'案 12/17'},
+  {id:'labor',nm:'강제 노역 (일터 9곳)',genres:[],codes:['LB_kitchen','LB_nest','LB_smelter','LB_seedbed','LB_butchery','LB_pen','LB_camp','LB_supply','LB_delivery'],src:'確 12/17 ユーザー「労役を入れて」'},
   {id:'in',nm:'입고 · 신체검사',genres:['intake','capture'],codes:['KD']},
   {id:'jail',nm:'감옥에 있는 모습 (밥 먹이기)',genres:['feeding'],codes:['ML1','ML1_face','ML2','ML3'],src:'確 12/17'},
   {id:'body',nm:'물 · 관장',genres:['water_feed','enema']},

@@ -1178,7 +1178,7 @@ if(typeof document!=='undefined'&&document.addEventListener){
    絵：開発のサクラ労役6枚（LB_*）。他のヒロインの絵が来たら codeCG がその子の絵を先に拾う。新しい3か所は近い背景で仮置き。
    仕事場を足す＝core の DISP か WORKX に1行＋ここの WKS に鍵を1つ。ギルドを足す＝core の GUILDS・REGG に1行＋ここの GCOL に色を1つ。 */
 const WKS=['cook','troll','smith','queen','butcher','herd','fort','supply','nurse'];
-const WKCODE={cook:'LB_kitchen',troll:'LB_nest',smith:'LB_smelter',queen:'LB_seedbed',butcher:'LB_butchery',herd:'LB_pen'};
+const WKCODE={cook:'LB_kitchen',troll:'LB_nest',smith:'LB_smelter',queen:'LB_seedbed',butcher:'LB_butchery',herd:'LB_pen',fort:'LB_camp',supply:'LB_supply',nurse:'LB_delivery'};
 const WKST={str:'근력',vit:'체력',mag:'마력',agi:'민첩',spi:'정신',dur:'내구'};
 let wkSel=null;
 const wkSt=hk=>(C.WORK[hk]||C.WORKX[hk]).st,wkWear=hk=>C.WORKX[hk]?C.WORKX[hk].wear:C.DISP[hk][2];
