@@ -1075,7 +1075,7 @@ function sqLoop(ts){sqRAF=0;if(cur!=='sqb'||!sq||!document.getElementById('sqm')
  if(!sq.over&&!cut&&ts>sqFreeze){RTB.sqStep(sq,dt);if(sq.over){sqFx(ts);const b=sq.F.find(f=>f.boss);if(sq.over.win===0&&b)cut={img:sqPic(b,3),lb:'포획',t:b.nm,l:['지휘관']};draw();return}}
  sqFx(ts);sqRAF=requestAnimationFrame(sqLoop)}
 function sqFx(ts){const el=id=>document.getElementById('sq'+id),m=document.getElementById('sqm'),tmp=(e,c,ms)=>{if(!e)return;e.classList.add(c);setTimeout(()=>e.classList.remove(c),ms)},fl=(e,t,c)=>{if(!e)return;const d=document.createElement('em');d.className='sqd '+c;d.textContent=t;d.style.left=30+Math.random()*40+'%';e.appendChild(d);setTimeout(()=>d.remove(),800)};
- const big=(f,txt,cls,ms)=>{if(m){m.innerHTML=`<div class="sqcut ${cls} ${f.side?'foe':'own'}"><img src="${sqPic(f,f.stage)}" alt=""><b>${txt}</b></div>`;setTimeout(()=>{if(m.firstChild&&m.firstChild.classList.contains(cls))m.innerHTML=''},ms+250)}sqFreeze=ts+ms};
+ const big=(f,txt,cls,ms)=>{if(sq.over)return;if(m){m.innerHTML=`<div class="sqcut ${cls} ${f.side?'foe':'own'}"><img src="${sqPic(f,f.stage)}" alt=""><b>${txt}</b></div>`;setTimeout(()=>{if(m.firstChild&&m.firstChild.classList.contains(cls))m.innerHTML=''},ms+250)}sqFreeze=ts+ms};
  for(;sqEvI<sq.ev.length;sqEvI++){const e=sq.ev[sqEvI],F=id=>sq.F.find(f=>f.id===id);
   if(e.k==='hit'){tmp(el(e.a),'atk',170);tmp(el(e.b),'hit',200);fl(el(e.b),'-'+e.v,e.ult?'u':'')}
   else if(e.k==='heal')fl(el(e.f),'+'+e.v,'h');
