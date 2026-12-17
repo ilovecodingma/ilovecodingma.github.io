@@ -859,7 +859,7 @@ function bind3g(on,res){
    確 12/17：産ませる兵は自分で選ぶ（兵種はこれからも増える＝core LABKIND に1行）／消耗品も母体にできるが弱い母体からは低品質の兵／関係が良いほど台が増える／兵には維持費。
    画面（案）：左＝選んだ母体の絵。右＝台（埋まり方）→ 産ませる兵 → 母体の候補（頭数と質が札に出る）→ 見積もりの札 →「넘긴다」。 */
 let labu=null,labk='dog';
-const LABIMG={dog:'MS_dog',hrs:'MS_hrs'},labPic=u=>anyCG(u.id,SENDCG.lab)||jimg(u),labQc=q=>q>=1.2?'g':q<.9?'r':'k';
+const LABIMG={dog:'MS_dog',hrs:'MS_hrs'},LABCG={dog:'HH',hrs:'ZS'},labCG=(id,k,s)=>codeCG(id,[`SEQ_${LABCG[k]||'HH'}_${s}`])||codeCG(id,[`SEQ_HH_${s}`])||codeCG(id,[`SEQ_ZS_${s}`]),labPic=u=>labCG(u.id,labk,'07_todeliv')||anyCG(u.id,SENDCG.lab)||jimg(u),labQc=q=>q>=1.2?'g':q<.9?'r':'k';
 function labOpen(uid){labu=uid!=null&&[...S.jail,...S.pen].some(x=>x.u===uid)?uid:null;carry=null;dp={t:'lab',s:'',a:''}}
 V3P.lab=()=>{const lock=C.aLock(S,'lab'),L=C.labOf(S),cap=C.labSlots(S),full=L.length>=cap,KS=Object.keys(C.LABKIND);if(!KS.includes(labk))labk=KS[0];
  const cand=[...S.jail,...S.pen].filter(x=>!C.reserved(S).has(x.u)).sort((a,b)=>{const A=C.labQuote(S,a),B=C.labQuote(S,b);return B.q*B.n*(B.max||9)-A.q*A.n*(A.max||9)}),u=cand.find(x=>x.u===labu)||null;if(!u)labu=null;
@@ -880,9 +880,13 @@ function bind3h(on,res){
  on('[data-labopen]',b=>{labOpen(+b.dataset.labopen);jsel=null;jstep='file';draw()});
  on('[data-labk]',b=>{labk=b.dataset.labk;draw()});
  on('[data-labu]',b=>{const id=+b.dataset.labu;labu=labu===id?null:id;draw()});
- on('[data-labgo]',()=>{const u=[...S.jail,...S.pen].find(x=>x.u===labu);if(!u)return;const sq=seqCG(u.id,SENDCG.lab,u.u),im=labPic(u),r=C.labPut(S,labu,labk);if(!r.ok){res(r);return}
+ on('[data-labgo]',()=>{const u=[...S.jail,...S.pen].find(x=>x.u===labu);if(!u)return;const im=labPic(u),sq=labCG(u.id,labk,'07_todeliv')?null:seqCG(u.id,SENDCG.lab,u.u),r=C.labPut(S,labu,labk);if(!r.ok){res(r);return}
   C.tagAdd(S,u,'연구소');labu=null;dp=null;
   cut={img:im,...(sq&&sq.length>1?{seq:sq}:{}),lb:'연구소 · '+C.LABKIND[r.kind].nm,t:r.nm,l:[],res:[[C.LABKIND[r.kind].nm,`+${r.q.n} / 14일`,'k'],['출산',r.q.max?r.q.max+'회':'∞',''],['품질','×'+r.q.q,labQc(r.q.q)],...(C.ARELUP.lab&&S.pact?[['관계','+'+C.ARELUP.lab,'k']]:[])]};save();draw()})}
+
+/* 出産の知らせ：日が替わった時に1場面（産んだ兵種の絵。母体が持たなかった時は倒れた絵） */
+function labNews(){const L=S.last&&S.last.lab;if(!L||!L.length)return null;const b=L.find(x=>x.dead)||L[0],im=b.dead&&labCG(b.id,b.kind,'b7_faint')||labCG(b.id,b.kind,'08_birth1');if(!im)return null;
+ return{img:im,lb:'연구소 · '+C.LABKIND[b.kind].nm,t:b.nm,l:[],res:[[C.LABKIND[b.kind].nm,'+'+L.filter(x=>x.kind===b.kind).reduce((a,x)=>a+x.n,0),'k'],['품질','×'+b.q,labQc(b.q)],b.dead?['모체','버티지 못함','r']:['출산',b.i+(b.max?' / '+b.max:''),''],...(b.hero?[['영웅 개체','+1','g']]:[])]}}
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
@@ -890,7 +894,7 @@ if(q.get('w')){S.gold=50000;[...S.jail].forEach(u=>{if(S.dorm.length<8)C.toDorm(
 if(modal==='settle'&&!S.last){C.send(S,S.jail[0].u,'rent');C.endDay(S,GD)}
 if(q.get('c')){const k='orc',L=S.stock[k];L.length=0;const hh=GD.heroines.find(x=>x.name&&x.cg&&x.cg.butcher&&x.cg.butcher.length);L.push({...JSON.parse(JSON.stringify(S.dorm[0])),u:9999,id:hh.id,nm:hh.name,t:'r1'});const r=C.eatNow(S,k,0,'cut');cut={img:cutCG(r.id,r.m),lb:C.KILL[r.m].nm,t:`${r.nm} → ${C.TROOP[k].nm}`,l:[`개목줄에 끌려 나온 ${r.nm} — ${C.KILL[r.m].note}.`,`고기 ${r.kg}kg · 단련 +${r.g}%`,...(r.give.length?['남은 부위: '+r.give.join(' · ')]:[])]}}
 if(q.get('j')){jsel=[...S.jail,...S.pen][0].u;jstep=q.get('j')==='1'?'file':q.get('j')}
-if(q.get('mo')){S.me.lv=+q.get('mo');S.moonD=0}if(q.get('bms'))S.bmFix=+q.get('bms');if(q.get('ti')){S.title=+q.get('ti');S.troops.dog=9000;S.me.lv=6}if(q.get('evn')==='m')S.event={t:'month',i:0};else if(q.get('evn')){S.event=q.get('evn')==='f'?{t:'fdef',hk:'cook',pw:150}:{t:'envoy',i:+q.get('evn')}}if(q.get('yan')){while(S.dorm.length<2&&S.jail.length)C.toDorm(S,S.jail[0].u);if(S.dorm[1]){S.dorm[1].truth=3;S.dorm[1].aff=80}}if(q.get('ge')){const a=[...S.jail,...S.pen];C.smelt(S,a[0].u);C.smelt(S,a[1].u);if(S.jail[0])C.toDorm(S,S.jail[0].u)}
+if(q.get('mo')){S.me.lv=+q.get('mo');S.moonD=0}if(q.get('bms'))S.bmFix=+q.get('bms');if(q.get('lb')){const m=S.jail.find(u=>codeCG(u.id,['SEQ_HH_08_birth1']))||S.jail[0];C.labPut(S,m.u,'dog');S.lab[0].next=S.day+1;S.raidD=99;S.pending=0;C.endDay(S,GD);const ln=labNews();if(ln)cut=ln}if(q.get('ti')){S.title=+q.get('ti');S.troops.dog=9000;S.me.lv=6}if(q.get('evn')==='m')S.event={t:'month',i:0};else if(q.get('evn')){S.event=q.get('evn')==='f'?{t:'fdef',hk:'cook',pw:150}:{t:'envoy',i:+q.get('evn')}}if(q.get('yan')){while(S.dorm.length<2&&S.jail.length)C.toDorm(S,S.jail[0].u);if(S.dorm[1]){S.dorm[1].truth=3;S.dorm[1].aff=80}}if(q.get('ge')){const a=[...S.jail,...S.pen];C.smelt(S,a[0].u);C.smelt(S,a[1].u);if(S.jail[0])C.toDorm(S,S.jail[0].u)}
 if(q.get('bc'))bmc=q.get('bc');
 if(q.get('w')){C.bulkStart(S);C.penAdd(S,'o',120);C.penAdd(S,'r1',14);S.pcond.o=58;C.tameOf(S,'o')[1]=8;C.tameOf(S,'o')[2]=2;C.tameOf(S,'r1')[1]=5;C.preqOf(S).banq={n:6,lv:1,pay:60,due:S.day+5};S.preq.slave={n:5,lv:1,due:S.day+7}}if(q.get('rel')){S.pact=1;S.rel=+q.get('rel');S.relSeen=S.rel}if(q.get('np')){S.pact=0;S.rel=0}
 if(q.get('ov')){S.over=q.get('ov')==='2'?'작위전에서 간수장이 쓰러졌다.':'카르마가 가득 찼다 — 협회의 총공격. 마왕이 직접 나서 전부 죽이고 지상을 지배한다.'}
@@ -899,5 +903,5 @@ if(q.get('p')){const p=q.get('p');pop=p==='hero'?{s:'hero',h:S.specials.find(h=>
 draw();
 if(q.get('arr')){arrive3(+q.get('arr')>50?0:+q.get('arr'),3);dp={t:'in',L:(q.get('arr')>50?S.jail.filter(u=>u.t==='b'):S.jail.filter(u=>u.t!=='o')).slice(-3)};draw()}
 if(q.get('k'))for(const sel of q.get('k').split('|')){const e=document.querySelector(sel);if(!e){document.title='NOSEL '+sel;console.log('NOSEL',sel);break}e.click()}
-if(!q.get('t')&&!q.get('w'))setInterval(()=>{if(!spd||modal||cut||pop||dp||jsel||sc||S.B||S.pending||S.over)return;const d0=S.day,f0=S.fly&&S.fly.d===S.day?S.fly.n:0,r=C.tick(S,GD,10*spd);if(S.day!==d0&&S.last){const bk=S.last.bulk,g=bk?bk.r1+bk.r2+bk.r3:0;if(g)arrive3(0,g);if(S.last.in&&S.last.in.length)dp={t:'in',L:S.last.in};if(cut||dp){save();draw();return}}else if(S.fly&&S.fly.d===S.day&&S.fly.n>f0&&S.flyCut!==S.day){S.flyCut=S.day;arrive3(S.fly.n-f0,0);save();draw();return}const c=document.getElementById('clk');if(r.ev.length){toast=r.ev[r.ev.length-1];save();draw()}else if(c)c.textContent=C.clock(S);if(S.hm%60===0)save()},1000);
+if(!q.get('t')&&!q.get('w'))setInterval(()=>{if(!spd||modal||cut||pop||dp||jsel||sc||S.B||S.pending||S.over)return;const d0=S.day,f0=S.fly&&S.fly.d===S.day?S.fly.n:0,r=C.tick(S,GD,10*spd);if(S.day!==d0&&S.last){const bk=S.last.bulk,g=bk?bk.r1+bk.r2+bk.r3:0;if(g)arrive3(0,g);if(S.last.in&&S.last.in.length)dp={t:'in',L:S.last.in};{const ln=!cut&&labNews();if(ln)cut=ln}if(cut||dp){save();draw();return}}else if(S.fly&&S.fly.d===S.day&&S.fly.n>f0&&S.flyCut!==S.day){S.flyCut=S.day;arrive3(S.fly.n-f0,0);save();draw();return}const c=document.getElementById('clk');if(r.ev.length){toast=r.ev[r.ev.length-1];save();draw()}else if(c)c.textContent=C.clock(S);if(S.hm%60===0)save()},1000);
 })();

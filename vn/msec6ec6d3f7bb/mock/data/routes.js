@@ -56,7 +56,8 @@ const ROUTES={
   {id:'train',nm:'조교',genres:['torture','gk','pet','pet_after','tx','bug_service','bugs','egg','breeding']},
   {id:'dorm',nm:'숙소',genres:['romance','profile']},
   {id:'end',nm:'폐기 · 처형',genres:['disposal','execution','misc']},
-  {id:'bmlist',nm:'암시장 매물 (두건 · 우리 바닥 · 가격표)',genres:[],codes:['BM2_cageM'],src:'確 12/17 開発経由'}],
+  {id:'bmlist',nm:'암시장 매물 (두건 · 우리 바닥 · 가격표)',genres:[],codes:['BM2_cageM'],src:'確 12/17 開発経由'},
+  {id:'lab',nm:'연구소 (분만대 고정 · 출산 · 모체가 버티지 못함)',genres:['breeding'],codes:['SEQ_HH_07_todeliv','SEQ_ZS_07_todeliv','SEQ_HH_08_birth1','SEQ_ZS_08_birth1','SEQ_HH_b7_faint','SEQ_ZS_b7_faint'],src:'12/17 開発：HH＝ヘルハウンド・ZS＝魔物の馬。場所は交配場の背景（研究所専用の絵は無い）'}],
 
  /* 囲いからまとめて出す行き先（数で動く）。img＝_bg の絵、fb＝その絵がまだ無い時の代わり。決まりは core.bulkMass／herdTrain／preqFill */
  mass:[
