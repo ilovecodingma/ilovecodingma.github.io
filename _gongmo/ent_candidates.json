@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17 13:30",
+ "at": "2026-12-17 14:30",
  "nitems": 522,
  "cands": [
   {
@@ -112,6 +112,41 @@
    ]
   },
   {
+   "kw": "선정",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 19,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] EBS 선정 '21세기 최고의 한국소설' 1위에 '소년이 온다'",
+     "link": "https://www.yna.co.kr/view/AKR20261217098000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "올해 청소년 K-창작학교 우수작 12편 선정…온라인 생중계도",
+     "link": "https://www.yna.co.kr/view/AKR20261215154000017"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 코르티스, 美 버라이어티 '라이징 스타' K팝 유일 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261214109000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', BBC 올해 최고의 영화 26편 선정",
+     "link": "https://www.yna.co.kr/view/AKR20261212032100009"
+    }
+   ]
+  },
+  {
    "kw": "어벤져스",
    "nsrc": 6,
    "srcs": [
@@ -217,41 +252,6 @@
    ]
   },
   {
-   "kw": "보고",
-   "nsrc": 6,
-   "srcs": [
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "속초 국제 음식영화제 성황리 마무리…영화 보고 음식 맛보고",
-     "link": "https://www.yna.co.kr/view/AKR20261217050200062"
-    },
-    {
-     "src": "동아일보",
-     "title": "김준호 “♥김지민, 내 뱃살 보고 바람 못 피우겠다고”",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135215864/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "정직이 얼마나 빛나는 경쟁력인지…“AI커닝 보고 의욕 잃은” 고2에게 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1291729.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
-     "link": "https://www.hankyung.com/article/202612150634H"
-    }
-   ]
-  },
-  {
    "kw": "내년",
    "nsrc": 5,
    "srcs": [
@@ -286,16 +286,16 @@
    ]
   },
   {
-   "kw": "선정",
+   "kw": "최고의",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
+    "동아일보",
     "연합뉴스",
     "조선일보",
     "한겨레"
    ],
-   "n": 17,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -304,18 +304,18 @@
     },
     {
      "src": "연합뉴스",
-     "title": "올해 청소년 K-창작학교 우수작 12편 선정…온라인 생중계도",
-     "link": "https://www.yna.co.kr/view/AKR20261215154000017"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 코르티스, 美 버라이어티 '라이징 스타' K팝 유일 선정",
-     "link": "https://www.yna.co.kr/view/AKR20261214109000005"
-    },
-    {
-     "src": "연합뉴스",
      "title": "'가능한 사랑', BBC 올해 최고의 영화 26편 선정",
      "link": "https://www.yna.co.kr/view/AKR20261212032100009"
+    },
+    {
+     "src": "동아일보",
+     "title": "아이브 가을, 솔로곡으로 역량 입증…英 NME ‘최고의 노래 50선’ 선정",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135218447/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "‘듄 3’ 최고의 시각적 황홀함, 아쉬운 ‘할리우드식 엔딩’",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291966.html"
     }
    ]
   },
@@ -422,70 +422,104 @@
    ]
   },
   {
-   "kw": "결국",
+   "kw": "이혼",
    "nsrc": 5,
    "srcs": [
+    "SBS",
     "뉴시스",
     "동아일보",
     "조선일보",
-    "한국경제",
     "헤럴드경제"
    ],
    "n": 7,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "강승윤, 결국 못 참고 무대 난입…스튜디오 술렁 (복면가왕)",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135216501/1"
+     "title": "클라라, 이혼 후 순백 드레스 자태…고혹미 폭발 [DA★]",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135218233/1"
     },
     {
-     "src": "동아일보",
-     "title": "이서진 사고쳤다… 결국 “책임지고 그만둘 것” (비서진)",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135216432/1"
+     "src": "헤럴드경제",
+     "title": "요즘 이혼 상담 1위는 불륜 아닌 ‘이것’…양나래 “위자료조차 못 줘”",
+     "link": "https://biz.heraldcorp.com/article/10971452"
     },
     {
-     "src": "동아일보",
-     "title": "폭행 부인하던 남편, 결국 멱살 잡은 사실 인정 (이혼숙려캠프)",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135215897/1"
+     "src": "SBS",
+     "title": "이혜영 \"사과받고 싶다\" vs 이상민 \"모든 채무 내가 갚아\"…이혼 21년 만에 터진 진실공방",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894314&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "황재균, 이혼 언급에 숙연 \"유명 연예인 사로잡은 입담\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912765"
+    }
+   ]
+  },
+  {
+   "kw": "사과",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한겨레",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "“AI 번역, 뼈아픈 오만”…글항아리 대표, “실험” 표현도 사과",
+     "link": "https://www.hani.co.kr/arti/culture/book/1291770.html"
     },
     {
      "src": "한국경제",
      "title": "나영희 모친상 빈소 영상 올렸다가…한지일 결국 사과",
      "link": "https://www.hankyung.com/article/202612175605H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "이혜영 “‘이상민 40억 빚’ 사실이다” 재반박…“사과 의사 없다고 받아들이겠다”",
+     "link": "https://biz.heraldcorp.com/article/10970258"
+    },
+    {
+     "src": "뉴시스",
+     "title": "한지일, 나영희 모친 빈소 공개 결국 사과…\"물의 일으켜 죄송\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912387"
     }
    ]
   },
   {
-   "kw": "남편",
+   "kw": "보고",
    "nsrc": 5,
    "srcs": [
-    "뉴시스",
-    "동아일보",
+    "세계일보",
     "연합뉴스",
     "조선일보",
-    "헤럴드경제"
+    "한겨레",
+    "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[가요소식] 김남지, 암 투병 남편 향한 신곡 '당신이 나의 행복'",
-     "link": "https://www.yna.co.kr/view/AKR20261217088100005"
+     "title": "속초 국제 음식영화제 성황리 마무리…영화 보고 음식 맛보고",
+     "link": "https://www.yna.co.kr/view/AKR20261217050200062"
     },
     {
-     "src": "동아일보",
-     "title": "폭행 부인하던 남편, 결국 멱살 잡은 사실 인정 (이혼숙려캠프)",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135215897/1"
+     "src": "한겨레",
+     "title": "정직이 얼마나 빛나는 경쟁력인지…“AI커닝 보고 의욕 잃은” 고2에게 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1291729.html"
     },
     {
-     "src": "헤럴드경제",
-     "title": "‘물어보살’ 의식불명 아내 끝내 별세…남편 “아내 대신해 딸 잘 키우겠다”",
-     "link": "https://biz.heraldcorp.com/article/10971649"
+     "src": "한국경제",
+     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
+     "link": "https://www.hankyung.com/article/202612150634H"
     },
     {
-     "src": "뉴시스",
-     "title": "'물어보살' 의식불명 아내 끝내 별세…남편 \"딸 잘 키우며 살 것\"",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911733"
+     "src": "세계일보",
+     "title": "매튜 맥커너히 딸 “父 영화 ‘인터스텔라’ 보고 트라우마 생겼다”",
+     "link": "https://www.segye.com/newsView/20261216516747"
     }
    ]
   },
@@ -524,6 +558,40 @@
    ]
   },
   {
+   "kw": "아파트",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "방미심위 10월 좋은 프로그램에 부산MBC '2050 초고층 아파트'",
+     "link": "https://www.yna.co.kr/view/AKR20261216164300017"
+    },
+    {
+     "src": "세계일보",
+     "title": "“실패한 사람들은 욕심이 있다”…김영철이 밝힌 청담동 아파트 마련 비결",
+     "link": "https://www.segye.com/newsView/20261217504731"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "김영철, 6억에 산 ‘강남 아파트’ 4배 폭등…“투자 안 해, 욕심 부리지 않았다”",
+     "link": "https://biz.heraldcorp.com/article/10972401"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김영철, 주식 안 하고도 청담동 아파트 마련 비결…\"욕심부리지 않았다\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912877"
+    }
+   ]
+  },
+  {
    "kw": "아이유",
    "nsrc": 5,
    "srcs": [
@@ -558,21 +626,26 @@
    ]
   },
   {
-   "kw": "사과",
+   "kw": "결국",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
+    "동아일보",
     "조선일보",
-    "한겨레",
     "한국경제",
     "헤럴드경제"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "한겨레",
-     "title": "“AI 번역, 뼈아픈 오만”…글항아리 대표, “실험” 표현도 사과",
-     "link": "https://www.hani.co.kr/arti/culture/book/1291770.html"
+     "src": "동아일보",
+     "title": "강승윤, 결국 못 참고 무대 난입…스튜디오 술렁 (복면가왕)",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135216501/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "이서진 사고쳤다… 결국 “책임지고 그만둘 것” (비서진)",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135216432/1"
     },
     {
      "src": "한국경제",
@@ -581,18 +654,47 @@
     },
     {
      "src": "헤럴드경제",
-     "title": "이혜영 “‘이상민 40억 빚’ 사실이다” 재반박…“사과 의사 없다고 받아들이겠다”",
-     "link": "https://biz.heraldcorp.com/article/10970258"
-    },
-    {
-     "src": "뉴시스",
-     "title": "한지일, 나영희 모친 빈소 공개 결국 사과…\"물의 일으켜 죄송\"",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912387"
+     "title": "“가두는 건 아동학대”…황보라, 두 살 아들 ‘깜깜이 훈육’ 논란에 결국 삭제",
+     "link": "https://biz.heraldcorp.com/article/10972470"
     }
    ]
   },
   {
-   "kw": "이하늘",
+   "kw": "위해",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "정호영·정지선·김희은·임태훈, 환아 위해 '산타셰프' 변신",
+     "link": "https://www.yna.co.kr/view/AKR20261217111100371"
+    },
+    {
+     "src": "동아일보",
+     "title": "차화연, 아들 위해 정치적 야심…’시고르 아모르’ 특별출연",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135217059/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "“관객 위해 광대가 되고 싶어요”…고상지의 유쾌한 크리스마스",
+     "link": "https://www.hani.co.kr/arti/culture/music/1291728.html"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'17세 연상' 미나와 이혼설 딛은 류필립 \"사랑 위해 부모도 끊어\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912291"
+    }
+   ]
+  },
+  {
+   "kw": "정재용",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -626,7 +728,7 @@
    ]
   },
   {
-   "kw": "정재용",
+   "kw": "이하늘",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -702,7 +804,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 17,
+   "n": 15,
    "headlines": [
     {
      "src": "헤럴드경제",
@@ -735,7 +837,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 16,
+   "n": 14,
    "headlines": [
     {
      "src": "헤럴드경제",
@@ -768,8 +870,13 @@
     "동아일보",
     "조선일보"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[공식] 김우석·강나언, 공개열애 2년만에 결별 “좋은 동료로”",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135218020/1"
+    },
     {
      "src": "동아일보",
      "title": "[공식] 진영, 초능력 지닌 목욕탕 알바생 된다…‘을앗차차’ 캐스팅",
@@ -784,11 +891,6 @@
      "src": "동아일보",
      "title": "[공식] 권상우, 아이오케이이엔엠과 전속계약…고현정과 한솥밥",
      "link": "https://sports.donga.com/ent/article/all/20261217/135216016/1"
-    },
-    {
-     "src": "SBS",
-     "title": "뉴이스트 출신 김종현♥에이프릴 출신 이현주, 열애 공식 인정…동거설엔 \"사실 아냐, 법적 조치 검토\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893215&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -958,68 +1060,35 @@
    ]
   },
   {
-   "kw": "깜짝",
+   "kw": "나영희",
    "nsrc": 4,
    "srcs": [
-    "SBS",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "전인화, 아들 이렇게 잘생겼어?…장혁 닮은 외모 ‘깜짝’ (편스토랑)",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135216771/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
-     "link": "https://www.hankyung.com/article/2026120360937"
-    },
-    {
-     "src": "SBS",
-     "title": "MC몽, 내년 1월 결혼 깜짝 발표…\"힘든 시기에 위로가 되어준 사람\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897160&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "넷플릭스",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
+    "뉴시스",
     "연합뉴스",
-    "한겨레",
+    "조선일보",
     "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "수지와 다섯 후궁의 궁중 판타지…넷플릭스 '하렘의 남자들'",
-     "link": "https://www.yna.co.kr/view/AKR20261216053800005"
+     "title": "[부고] 나영희(배우)씨 모친상",
+     "link": "https://www.yna.co.kr/view/AKR20261215179200005"
     },
     {
-     "src": "연합뉴스",
-     "title": "넷플릭스, 월드컵 중계권 확보…유료 OTT '시청 장벽' 논란",
-     "link": "https://www.yna.co.kr/view/AKR20261212005500075"
+     "src": "한국경제",
+     "title": "나영희 모친상 빈소 영상 올렸다가…한지일 결국 사과",
+     "link": "https://www.hankyung.com/article/202612175605H"
     },
     {
-     "src": "동아일보",
-     "title": "김우빈 통했다…‘기프트’ 넷플릭스 비영어 쇼 4위",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135215939/1"
+     "src": "뉴시스",
+     "title": "한지일, 나영희 모친 빈소 공개 결국 사과…\"물의 일으켜 죄송\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912387"
     },
     {
-     "src": "한겨레",
-     "title": "엠넷에 넷플릭스까지…다시 불붙는 걸그룹 탄생 프로젝트",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291698.html"
+     "src": "뉴시스",
+     "title": "나영희 모친상 빈소 SNS 공개 두고 설왕설래",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912335"
     }
    ]
   },
@@ -1057,39 +1126,6 @@
    ]
   },
   {
-   "kw": "부부",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "배성재·김다영 부부 득남…\"육아휴직 없이 더 열심히 일할 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261214174100005"
-    },
-    {
-     "src": "SBS",
-     "title": "이다해♥세븐 부부, 생후 14일 된 딸 정식 공개…부모 쏙 빼닮은 인형 비주얼",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891938&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "권상우·손태영 부부 경사 났다…첫째 아들 룩희 군 '뉴욕대 합격'",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911987"
-    },
-    {
-     "src": "뉴시스",
-     "title": "13기 옥순 결혼 선언…미스터 조와 부부 됐다",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911843"
-    }
-   ]
-  },
-  {
    "kw": "투어",
    "nsrc": 4,
    "srcs": [
@@ -1123,46 +1159,79 @@
    ]
   },
   {
-   "kw": "이혼",
+   "kw": "연말",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "조선일보",
-    "헤럴드경제"
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "헤럴드경제",
-     "title": "요즘 이혼 상담 1위는 불륜 아닌 ‘이것’…양나래 “위자료조차 못 줘”",
-     "link": "https://biz.heraldcorp.com/article/10971452"
+     "src": "연합뉴스",
+     "title": "5인조 보이드태그, 연말 첫 싱글…'우영우' 제작사 K팝 그룹 첫선",
+     "link": "https://www.yna.co.kr/view/AKR20261214056500005"
     },
     {
-     "src": "SBS",
-     "title": "이혜영 \"사과받고 싶다\" vs 이상민 \"모든 채무 내가 갚아\"…이혼 21년 만에 터진 진실공방",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894314&plink=RSSLINK&cooper=RSSREADER"
+     "src": "연합뉴스",
+     "title": "[가요소식]브랜뉴뮤직 가수들 연말 싱글…범키·전웅 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261214018900005"
     },
     {
-     "src": "뉴시스",
-     "title": "황재균, 이혼 언급에 숙연 \"유명 연예인 사로잡은 입담\"",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912765"
+     "src": "연합뉴스",
+     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
     },
     {
-     "src": "뉴시스",
-     "title": "'지연과 이혼' 황재균, 2년 만의 핑크빛?",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912292"
+     "src": "한겨레",
+     "title": "공연 1회당 약 166억 매출…BTS, 빌보드·폴스타 연말 투어 차트 1위",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291718.html"
     }
    ]
   },
   {
-   "kw": "아파트",
+   "kw": "깜짝",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "전인화, 아들 이렇게 잘생겼어?…장혁 닮은 외모 ‘깜짝’ (편스토랑)",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135216771/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
+     "link": "https://www.hankyung.com/article/2026120360937"
+    },
+    {
+     "src": "SBS",
+     "title": "MC몽, 내년 1월 결혼 깜짝 발표…\"힘든 시기에 위로가 되어준 사람\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897160&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "좋은",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
-    "세계일보",
+    "동아일보",
     "연합뉴스",
-    "헤럴드경제"
+    "조선일보"
    ],
    "n": 5,
    "headlines": [
@@ -1172,24 +1241,24 @@
      "link": "https://www.yna.co.kr/view/AKR20261216164300017"
     },
     {
-     "src": "세계일보",
-     "title": "“실패한 사람들은 욕심이 있다”…김영철이 밝힌 청담동 아파트 마련 비결",
-     "link": "https://www.segye.com/newsView/20261217504731"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "김영철, 6억에 산 ‘강남 아파트’ 4배 폭등…“투자 안 해, 욕심 부리지 않았다”",
-     "link": "https://biz.heraldcorp.com/article/10972401"
+     "src": "동아일보",
+     "title": "[공식] 김우석·강나언, 공개열애 2년만에 결별 “좋은 동료로”",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135218020/1"
     },
     {
      "src": "뉴시스",
-     "title": "김영철, 주식 안 하고도 청담동 아파트 마련 비결…\"욕심부리지 않았다\"",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912877"
+     "title": "김우석·강나언, 공개 열애 2년 만에 결별…\"좋은 동료로 남기로\"",
+     "link": "https://www.newsis.com/view/NISX20261217_0003913250"
+    },
+    {
+     "src": "뉴시스",
+     "title": "부산MBC '초고층 아파트', 방미심위 이달의 좋은 프로그램 최우수상",
+     "link": "https://www.newsis.com/view/NISX20261216_0003912073"
     }
    ]
   },
   {
-   "kw": "나영희",
+   "kw": "모친상",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1211,13 +1280,13 @@
     },
     {
      "src": "뉴시스",
-     "title": "한지일, 나영희 모친 빈소 공개 결국 사과…\"물의 일으켜 죄송\"",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912387"
-    },
-    {
-     "src": "뉴시스",
      "title": "나영희 모친상 빈소 SNS 공개 두고 설왕설래",
      "link": "https://www.newsis.com/view/NISX20261217_0003912335"
+    },
+    {
+     "src": "조선일보",
+     "title": "'모친상' 나영희 상주 모습 공개한 한지일, \"물의 의으켜 죄송하다\" 사과",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/MVTDKZLFG5RTEZTDGBTGIMRXGY/"
     }
    ]
   },
@@ -1255,101 +1324,35 @@
    ]
   },
   {
-   "kw": "하정우",
+   "kw": "부부",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
     "연합뉴스",
-    "조선일보",
-    "한겨레"
+    "조선일보"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "하정우·차정원 오늘 결혼…\"과분한 사랑 평생 돌려드릴 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261213040700005"
+     "title": "배성재·김다영 부부 득남…\"육아휴직 없이 더 열심히 일할 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261214174100005"
     },
     {
-     "src": "한겨레",
-     "title": "하정우·차정원 결혼 “과분한 사랑, 평생 보답하겠다”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291828.html"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'하정우 아내' 차정원, 결혼식 치르더니…\"공주님 놀이 끝\"",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912778"
+     "src": "SBS",
+     "title": "이다해♥세븐 부부, 생후 14일 된 딸 정식 공개…부모 쏙 빼닮은 인형 비주얼",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891938&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "하정우, 결혼식서 빛난 17년 의리",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912699"
-    }
-   ]
-  },
-  {
-   "kw": "됐다",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'자칭 연희동 홍보대사' 전소미, 서대문구 홍보대사 됐다",
-     "link": "https://www.yna.co.kr/view/AKR20261216052900004"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 김경남, 재벌가 장남 됐다… ‘꽃은 미끼야’ 출연",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135216609/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "13기 옥순 결혼 선언…미스터 조와 부부 됐다",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911843"
+     "title": "권상우·손태영 부부 경사 났다…첫째 아들 룩희 군 '뉴욕대 합격'",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911987"
     },
     {
      "src": "조선일보",
-     "title": "[공식] 권상우, 고현정과 한식구 됐다..子뉴욕대 보내고 또 '겹경사'",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/MZRDCMJZGU4DGNTGG4ZTKNRWMI/"
-    }
-   ]
-  },
-  {
-   "kw": "모친상",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[부고] 나영희(배우)씨 모친상",
-     "link": "https://www.yna.co.kr/view/AKR20261215179200005"
-    },
-    {
-     "src": "한국경제",
-     "title": "나영희 모친상 빈소 영상 올렸다가…한지일 결국 사과",
-     "link": "https://www.hankyung.com/article/202612175605H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "나영희 모친상 빈소 SNS 공개 두고 설왕설래",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912335"
-    },
-    {
-     "src": "조선일보",
-     "title": "'모친상'인데 굳이? 한지일, 상복입은 나영희 사진→빈소영상 찍어 올렸다 '뭇매'[핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/GI3TQZDBHA2WIM3BMQ2TEMRYMU/"
+     "title": "듄: 파트3 ...“황홀한 영상미”vs.“사막서 부부 싸움” 엇갈린 평들",
+     "link": "https://www.chosun.com/culture-life/culture_general/2026/12/17/EIP6XOQGZREHVN67EFDPL53X5Y/"
     }
    ]
   }

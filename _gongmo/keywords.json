@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-17 14:00",
+ "updated": "2026-12-17 15:04",
  "items": [
   {
    "query": "내일 날씨",
@@ -30707,6 +30707,58 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/boston-dynamics-atlas-hyundai-factory-2027/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2025 신혼부부통계 요약",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/newlywed-statistics-2025-housing-children-income/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "두번째 시그널 방송시간·시청률",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/second-signal-broadcast-time-ott-ratings/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2026년 12월 정기예금 금리 비교",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/bank-deposit-rates-december-2026-comparison/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2026 명인전 신진서 결과·일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/myeongin-baduk-2026-shin-jin-seo-schedule/",
    "registered": "2026-12-17",
    "expires": ""
   },
