@@ -876,6 +876,82 @@ tr[data-j]{cursor:pointer}
 .lab3 .r3c{display:flex;gap:8px;align-items:baseline;margin-top:6px}.lab3 .r3c span{font-size:11px;color:var(--tx2)}
 @media(max-width:720px){.lbk{min-width:128px;padding:7px 40px 7px 10px}.lab3 .mng{gap:10px;flex-wrap:wrap}.lbq b{font-size:15px}.lbd{width:98px}}
 
+/* v3-h：臓器の依頼・闇市の売り方（金縁の見た目に合わせる） */
+.at.req{border-color:var(--gl);box-shadow:inset 0 0 0 1px #d8b56c66,0 0 24px #d8b56c40;animation:reqp 1.8s ease-in-out infinite}
+.at.req .ai{opacity:.95}
+.at .as .gr{margin-right:5px}.at .as b{color:var(--gl2,#f5e2ab);font-weight:700}
+.atag{position:absolute;z-index:3;top:8px;right:8px;padding:3px 9px;border-radius:11px;border:1px solid #ffb9aa;background:linear-gradient(180deg,#e5493d,#96211a);color:#fff;font-style:normal;font-size:11px;font-weight:700;box-shadow:0 0 12px #e5493d88}
+@keyframes reqp{50%{box-shadow:inset 0 0 0 1px #f5e2ab,0 0 34px #d8b56c88}}
+.orq{display:flex;gap:26px;align-items:flex-end;flex:0 0 auto;padding:12px 16px;border:1px solid #5e4a2a;border-radius:4px;background:linear-gradient(180deg,#1c1510,#110d0a)}
+.orq .lbq b{display:flex;align-items:center;gap:6px;font-size:19px;font-weight:700}
+.orw{flex:1 1 auto;display:grid;place-content:center;justify-items:center;gap:6px;color:var(--tx2)}
+.orw b{font:800 56px/1 var(--sans,inherit);color:var(--gl2,#f5e2ab)}.orw span{font-size:13px;letter-spacing:.14em}
+.mc.lbc.low{filter:saturate(.55) brightness(.8)}.mc.lbc.low.sel{filter:none}
+.mc.lbc .eq.n{color:#ffb9aa;border:1px solid #96211a;border-radius:9px}
+.org3 .mng .btn b{margin-left:4px}
+.bmos{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.bmo{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:4px;min-height:260px;padding:18px 20px;text-align:left;border:1px solid #6b5230;border-radius:4px;background:#0b0807;box-shadow:0 0 0 1px #000,inset 0 0 0 1px #d8b56c22;transition:transform .12s,border-color .12s,box-shadow .12s}
+.bmo .bmi{position:absolute;inset:0;background-size:cover;background-position:50% 18%;transition:transform .3s}
+.bmo .bmi.gen{filter:grayscale(1) brightness(.45)}
+.bmo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0b080700 35%,#0b0807f2 100%)}
+.bmo>*:not(.bmi){position:relative;z-index:2}
+.bmo b{font:800 24px/1.2 var(--serif,serif);color:#fff3d6;text-shadow:0 2px 6px #000}
+.bmo .bmv{font-size:26px;font-weight:800;color:var(--gl2,#f5e2ab);text-shadow:0 2px 8px #000}
+.bmo.ona{border-color:#96211a}.bmo.ona .bmv{color:#ffcf9a}
+.bmo:hover{transform:translateY(-4px);border-color:#f5e2ab;box-shadow:0 0 0 1px #000,0 0 26px #d8b56c77,0 12px 22px #000}
+.bmo:hover .bmi{transform:scale(1.04)}
+.bmd{display:flex;align-items:center;gap:8px;width:100%;font-size:11px;color:var(--tx2)}
+.bmd .bmg{flex:1 1 auto;height:6px;border-radius:3px;background:#000a;box-shadow:inset 0 1px 2px #000,0 0 0 1px #5e4a2a;overflow:hidden}
+.bmd .bmg i{display:block;height:100%;background:linear-gradient(90deg,#96211a,#e5493d)}
+.bmd em{font-style:normal;color:var(--tx)}
+@media(max-width:720px){.bmos{grid-template-columns:1fr 1fr;gap:10px}.bmo{min-height:180px;padding:12px}.bmo b{font-size:18px}.bmo .bmv{font-size:20px}.orq{gap:16px;padding:9px 11px}.orq .lbq b{font-size:15px}.orw b{font-size:42px}}
+.at.req .an{padding-right:52px}.at.req .as{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* v3-j 実時間の本隊戦（試作「모의전」）。企画_リアルタイム戦闘.md */
+.rtb{display:grid;grid-template-rows:auto 1fr;gap:10px;padding:14px 20px 10px;min-height:0}
+.rth{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.rth h1{margin:0 6px 0 0}
+.rtgap{flex:1}
+.rtseg{display:inline-flex;border:1px solid #6b5a34;border-radius:999px;overflow:hidden;background:#0d0a08;box-shadow:inset 0 1px 0 #0008}
+.rtseg button{padding:8px 15px;font:600 13px var(--sans);color:#b9ad98;background:none;border:0;cursor:pointer;white-space:nowrap}
+.rtseg button+button{border-left:1px solid #3a2f1c}
+.rtseg button.on{background:linear-gradient(180deg,#ecd397,#b98f43);color:#201507}
+.rtseg button:hover:not(.on){color:#f5e2ab}
+.rtw{position:relative;display:grid;justify-items:center;align-content:start;min-height:0}
+#rtc{display:block;border-radius:4px;box-shadow:0 0 0 1px #6b5a34,0 0 0 4px #120d09,0 0 0 5px #3d321f,0 18px 40px #000a;touch-action:none;cursor:crosshair;background:#1b1812}
+.rtsel{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);display:none;align-items:center;gap:10px;padding:8px 10px 8px 16px;background:#120d09f2;border:1px solid #8a7340;border-radius:999px;font:600 14px var(--sans);white-space:nowrap;box-shadow:0 8px 24px #000a}
+.rtsel.on{display:flex}
+.rtsel.foe{border-color:#5b7fb8;padding-right:16px}
+.rtsel b{font-family:var(--serif);font-size:15px;color:#f5e2ab}
+.rtsel.foe b{color:#cfe0fb}
+.rtcl{color:#b9ad98;font-size:12px}
+.rtg{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;font:700 11px var(--sans);font-style:normal;background:#2a2118;color:#e9dcc0;border:1px solid #5a4a2c}
+.rtst{display:inline-flex;gap:3px}
+.rtst.ok .rtg{border-color:#5fbf7a;color:#a5ebb7;background:#12301c}
+.rtst.no .rtg{border-color:#c5503f;color:#f3a99c;background:#381511}
+.rtsel button{padding:6px 14px;border-radius:999px;border:1px solid #8a7340;background:#241a0e;color:#f5e2ab;font:600 13px var(--sans);cursor:pointer}
+.rtsel button.on{background:linear-gradient(180deg,#ecd397,#b98f43);color:#201507}
+.rtres{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:min(760px,94%);padding:28px 34px 24px;background:linear-gradient(180deg,#1f1811f7,#120d09fa);box-shadow:0 30px 80px #000d;animation:rtpop .25s ease-out}
+@keyframes rtpop{from{opacity:0;transform:translate(-50%,-46%) scale(.96)}}
+.rtres::after{content:"";position:absolute;inset:0;border:14px solid transparent;border-image:var(--frame) 24 / 14px;pointer-events:none}
+.rtres h1{text-align:center;font-size:36px;margin:0 0 16px;letter-spacing:.2em}
+.rtres h1.lose{background:linear-gradient(180deg,#f0a093,#b23a2c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rtrc{display:grid;grid-template-columns:1fr 1fr;gap:0 30px}
+.rtr{display:grid;grid-template-columns:36px 1fr auto;grid-template-rows:auto 5px;gap:4px 10px;align-items:center;padding:6px 0}
+.rtr img,.rtr>.rtg{width:36px;height:36px;border-radius:50%;object-fit:cover;object-position:50% 18%;grid-row:1/3;border:1px solid #6b5a34;font-size:14px}
+.rtr b{font:600 14px var(--sans);color:#efe4cc}
+.rtr .n{font-size:14px;color:#f5e2ab}
+.rtbar{grid-column:2/4;height:5px;background:#000a;border-radius:3px;overflow:hidden;display:block}
+.rtbar>i{display:block;height:100%;background:linear-gradient(90deg,#b98f43,#ecd397)}
+.rtbar.f>i{background:linear-gradient(90deg,#4f79b8,#9cc0f2)}
+.rtr.fled b,.rtr.fled .n{color:#a99f8c}
+.rtr.dead{opacity:.45}
+.rtrf{display:flex;align-items:center;gap:14px;margin-top:18px}
+.rtrf .n{font-size:15px;color:#b9ad98}
+.rtrf .rtcap{color:#a5ebb7}
+@media(max-width:720px){.rtb{padding:8px 8px 6px;gap:8px}.rth{gap:6px}.rth h1{display:none}.rtseg button{padding:7px 9px;font-size:12px}.rtseg.sc button:not(.on){display:none}.rth .btn{padding:7px 10px;font-size:12px}
+ .rtres{padding:20px 20px 16px}.rtres h1{font-size:28px}.rtrc{grid-template-columns:1fr;gap:0}.rtr{padding:3px 0}.rtr img,.rtr>.rtg{width:28px;height:28px}.rtsel{bottom:8px;gap:6px;font-size:12px;padding:6px 8px 6px 12px}}
+
 /* ===== v3-z：見た目の作り直し（12/17 ユーザー確：2D のまま HUD だけ取り替える。参考＝Against the Storm・Darkest Dungeon）=====
    旧方針「冷たい帳簿風・細い罫線・等幅の数字」をやめる。型：①暗い革色の板に金の二重縁と角飾り ②見出しは明朝体の金文字＋菱形 ③主ボタンは赤い漆に金縁 ④丸い金輪のアイコンボタン
    ⑤絵は明るく大きく、名前は絵の下の銘板 ⑥数字は太いゴシック ⑦溝のあるゲージ。色と書体はここの :root だけで替えられる。 */

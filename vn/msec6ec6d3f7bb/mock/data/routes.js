@@ -35,9 +35,11 @@ const ROUTES={
   {id:'teach',grp:'lend',place:'assoc',nm:'교재 대여',ex:'teach',genres:['textbook','assoc_toilet'],src:'確 L974 関係0'},
   {id:'disp',grp:'lend',place:'work',nm:'노동',ex:'disp',genres:[],src:'案 企画_労働'},
 
-  {id:'bm',grp:'sell',place:'bm',nm:'암시장',ex:'bm',codes:['SK_trunk2_zip','SK_trunk1_stuff','SL2_market'],genres:['trunk_sale'],src:'確 12/10'},
-  {id:'auction',grp:'sell',place:'assoc',nm:'경매',ex:'auction',genres:['auction','trunk_sale','onahole','strangle'],src:'確 L974 関係30'},
-  {id:'organ',grp:'sell',place:'assoc',nm:'장기',ex:'organ',genres:['organ'],src:'確 L974 関係20'},
+  /* 闇市：売る時に「そのまま梱包／オナホに加工して」を選ぶ（確 12/10・12/17）。梱包＝SK_trunk0a〜2、加工＝SK_trunkX0〜X2 */
+  {id:'bm',grp:'sell',place:'bm',nm:'암시장',ex:'bm',codes:['SK_trunk2_zip','SK_trunk1_stuff','SL2_market','SK_trunk0a_hole','SK_trunk0b_mouth','SK_trunk0c_eye','SK_trunk0e_hose','SK_trunkX0_cut','SK_trunkX1_stuff','SK_trunkX2_zip'],genres:['trunk_sale','onahole'],src:'確 12/10・12/17'},
+  {id:'auction',grp:'sell',place:'assoc',nm:'경매',ex:'auction',genres:['auction'],src:'確 L974 関係30・絵は競売のものだけ（12/17）'},
+  /* 臓器：依頼が来ている時だけ（確 12/10・12/17）。涙ぐむ→証拠写真→え？→絶叫→死亡 */
+  {id:'organ',grp:'sell',place:'assoc',nm:'장기 의뢰',ex:'organ',codes:['SK_org1_teary','SK_org2_photo','SK_org3_what','SK_org4_scream','SK_org5_dead'],genres:['organ'],src:'確 L974 関係20・依頼制 12/17'},
   {id:'verdict',grp:'sell',place:'assoc',nm:'판결 전시회',ex:'verdict',codes:['SL2_dispMast','SL2_market'],genres:[],src:'確 L974 関係70'},
   /* 上納：確 12/17 廃棄ではない・生きたまま・きれいに飾った檻・汎用一般以上（消耗品は不可） */
   {id:'trib',grp:'sell',place:'castle',nm:'마왕성',ex:'trib',no:['o'],codes:['TR_cage'],genres:['gift'],src:'確 12/17'},
@@ -56,6 +58,7 @@ const ROUTES={
   {id:'train',nm:'조교',genres:['torture','gk','pet','pet_after','tx','bug_service','bugs','egg','breeding']},
   {id:'dorm',nm:'숙소',genres:['romance','profile']},
   {id:'end',nm:'폐기 · 처형',genres:['disposal','execution','misc']},
+  {id:'show',nm:'교살 쇼 · 납품 주문(VVIP · 명기) · 대회 · 판결 전시회',genres:['strangle'],src:'確 L974 関係80。競売の札からは外した（12/17：競売は競売の絵だけ）'},
   {id:'bmlist',nm:'암시장 매물 (두건 · 우리 바닥 · 가격표)',genres:[],codes:['BM2_cageM'],src:'確 12/17 開発経由'},
   {id:'lab',nm:'연구소 (분만대 고정 · 출산 · 모체가 버티지 못함)',genres:['breeding'],codes:['SEQ_HH_07_todeliv','SEQ_ZS_07_todeliv','SEQ_HH_08_birth1','SEQ_ZS_08_birth1','SEQ_HH_b7_faint','SEQ_ZS_b7_faint'],src:'12/17 開発：HH＝ヘルハウンド・ZS＝魔物の馬。場所は交配場の背景（研究所専用の絵は無い）'}],
 
