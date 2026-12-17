@@ -766,3 +766,4 @@ tr[data-j]{cursor:pointer}
 .tm{grid-template-columns:16px 1fr auto!important}
 @media(max-width:860px){.stk3{grid-template-columns:1fr 1fr;gap:5px;padding:0 8px 9px}.stk{height:44px;gap:6px;padding:0 8px 0 6px}.sf img{width:20px;height:28px;margin-left:-10px}.stk b{font-size:15px}.sn{font-size:11px}
  .bq button{min-width:36px;padding:0 6px}.bq>b{font-size:19px}.bfaces img{width:28px;height:38px}.bulk3 .ea{grid-template-rows:96px auto auto auto}.pth span{padding:6px 8px}.pth b{font-size:13px}}
+.mc .cg{position:absolute;right:4px;bottom:24px;font-size:10px;padding:1px 5px;background:#000c;color:var(--tx)}.mc .cv{white-space:nowrap}

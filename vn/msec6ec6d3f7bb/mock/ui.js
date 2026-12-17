@@ -490,7 +490,7 @@ const ROOM3={11:{hk:'cook',ex:'cook',nm:'주방',who:'고블린 요리장',stock
 V3P.rm=()=>{const R=ROOM3[dp.a];if(!R)return'';const c=C.coopOf(S,R.hk),now=C.now(S),E=CFG.exits[R.ex],
   inside=R.ex==='rent'?S.out.filter(o=>!o.dorm).map(o=>[o.u,'내일']):R.ex&&E&&E.slots?S.jobs.filter(j=>j.ex===R.ex).map(j=>[j.u,C.left(S,j.end!=null?j.end:(j.done-1)*1440)]):[],
   cap=E&&E.slots,fullR=cap&&inside.length>=cap,cand=R.ex?[...S.jail].sort((a,b)=>C.value(b)-C.value(a)):[],
-  WF=C.SPECIAL[R.hk]&&C.SPECIAL[R.hk].f,val=u=>R.ex==='smelt'?'마력 '+u.st.mag:R.ex==='rent'?'내구 '+Math.round(u.dur)+' · '+N(C.price(S,u,R.ex))+' G':C.weigh(u).flesh+'kg · '+N(C.price(S,u,R.ex))+' G';
+  WF=C.SPECIAL[R.hk]&&C.SPECIAL[R.hk].f,val=u=>R.ex==='smelt'?'마력 '+u.st.mag:(R.ex==='rent'?'내구 '+Math.round(u.dur):C.weigh(u).flesh+' kg')+'</span><span class="cg n">'+N(C.price(S,u,R.ex))+' G';
  const card=(u,sub,attr)=>`<button class="mc ${attr?'':'still'}" ${attr||'disabled'}><img src="${attr?jimg(u):P(u.id)}" alt="" loading="lazy"><i class="ct ${T(u).cl}"></i>${attr&&WF&&WF(u)?'<em class="wok">✓</em>':''}<span class="cn">${u.nm}</span><span class="cv n">${sub}</span></button>`;
  return box3(`<div class="r3L"><img src="${NPCI(HEADIMG[R.hk])}" alt=""><div class="r3n"><small>${R.who}</small><b>${R.nm}</b><div class="r3c">${pips(c)}<span>${C.coopStage(c)}</span><b class="n">${c}</b></div>${C.SPECIAL[R.hk]?`<div class="want3"><small>원하는 것</small><b>${C.SPECIAL[R.hk].nm}</b><span class="n">${C.specialHave(S,R.hk).length} / ${C.SPECIAL[R.hk].n}</span></div>`:''}
    <div class="row3"><button class="btn" data-pp="hd::${R.hk}">${ic('gift',14)} 선물 · 교환</button></div></div></div>
