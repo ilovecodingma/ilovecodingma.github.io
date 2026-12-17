@@ -380,3 +380,9 @@ tr[data-j]{cursor:pointer}
 .hp .vl{grid-template-columns:84px 1fr auto}.hp .vl>span:first-child{white-space:nowrap}
 .todo{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-bottom:18px}.todo>.lb{grid-column:1/-1}
 .tdo{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;padding:13px 14px;border:1px solid var(--ln2);border-left:3px solid #c8453c;background:var(--p1);min-height:54px}.tdo:hover{background:var(--p2)}.tdo.info{border-left-color:var(--tx3)}.tdo b{font-weight:500;font-size:13px;line-height:1.4}
+/* 12/17 글 줄이기: 설명은 기본으로 숨기고 올리면 보인다 */
+.arow small,.cr small,.vl.act>.dd,.hd>.d:not(.n){display:none}
+.arow{grid-template-columns:1fr auto;padding:14px 10px}.arow>.n{grid-row:auto}
+.cr{min-height:40px}
+.how th:nth-child(2),.how td:nth-child(2){display:none}
+.tdo b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
