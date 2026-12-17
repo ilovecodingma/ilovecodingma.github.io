@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-17 12:00",
+ "updated": "2026-12-17 13:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30616,6 +30616,97 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/polytech-hightech-2027-admission/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "패스 오브 엑자일 2 무료 전환·출시",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/path-of-exile-2-free-to-play-korea/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "펄어비스 도깨비 출시·영상",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/pearl-abyss-dokkaebi-release-date-gameplay/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "김도영 2027 연봉·계약",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/kim-do-young-2027-salary-contract/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2차 공공기관 지방이전 발표",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/public-institution-relocation-2nd-round-dec-23/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2025년 건설업조사 매출 감소",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/construction-industry-revenue-drop-2025-statistics/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "삼성전자 텍사스 투자 180조",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/samsung-texas-taylor-investment-180-trillion/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "아틀라스 현대차 공장 투입",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/boston-dynamics-atlas-hyundai-factory-2027/",
    "registered": "2026-12-17",
    "expires": ""
   },
