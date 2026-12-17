@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-17 09:00",
+ "updated": "2026-12-17 10:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30277,7 +30277,241 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "",
+   "page": "/money/guide/computer-skills-2-2027-changes/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "이마트 창립 33주년 삼삼초월 감사제",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/emart-33rd-anniversary-sale-1217-1223/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2027년 1월 대형마트 휴무일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/mart-mandatory-closing-days-january-2027/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "교수신문 2026 올해의 사자성어",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/kyosu-sinmun-2026-sajaseongeo-muchijichi/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "중국산 전기버스 점유율·보조금",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/chinese-electric-bus-share-subsidy-accidents-2026/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "임영웅 스타디움 2 영화",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/im-hero-the-stadium-2-movie-guide/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "국가도로망 수정계획 신규 노선",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/national-road-network-plan-2026-new-routes/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2027 수능 채점 결과",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/suneung-2027-grade-cut-standard-score-max/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2026 국산차 모델별 판매 순위",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/car-sales-ranking-2026-domestic-top-models/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2026 겨울 방어 시세",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/bangeo-yellowtail-price-season-2026/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "소상공인 연말 점검·2027 달라지는 제도",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/small-business-year-end-checklist-2027-changes/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "강백호 FA 한화 계약·보상",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/kang-baek-ho-fa-contract-2026/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "한국은행 지방 이전 논란",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/bank-of-korea-relocation-debate-2026/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "밍크고래 혼획 신고·위판",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/minke-whale-bycatch-report-auction-price/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "한강벨트 뜻·집값 동향",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/hangang-belt-meaning-apartment-prices-2026/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "스파이더맨 브랜뉴 데이 VOD",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/spider-man-brand-new-day-vod-rent-buy-price/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2026-27 V리그 일정·예매·순위",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/vleague-2026-27-schedule-ticket-standings/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2026-27 KBL 일정·예매·부산 KCC",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/kbl-2026-27-schedule-ticket-busan-kcc/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "KOVO U-12 엘리트 선수 모집",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/kovo-youth-elite-player-recruit-2027/",
    "registered": "2026-12-17",
    "expires": ""
   },

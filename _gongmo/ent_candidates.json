@@ -1,6 +1,6 @@
 {
- "at": "2026-12-17 08:30",
- "nitems": 521,
+ "at": "2026-12-17 09:30",
+ "nitems": 519,
  "cands": [
   {
    "kw": "결혼",
@@ -49,7 +49,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 25,
+   "n": 21,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -144,41 +144,6 @@
    ]
   },
   {
-   "kw": "발매",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "아이유, 내년 1월 6집 발매…6년 만 정규앨범",
-     "link": "https://www.yna.co.kr/view/AKR20261215066100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "GTA 6, '저스티스' 작곡 사운드트랙 앨범 발매…위켄드도 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261214067300017"
-    },
-    {
-     "src": "동아일보",
-     "title": "이수 ‘파문’ 일으킨다…엠씨더맥스 7년만 정규 앨범 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135212890/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "김건모 돌아왔다…오늘 10년만에 자작곡 발매",
-     "link": "https://biz.heraldcorp.com/article/10969625"
-    }
-   ]
-  },
-  {
    "kw": "빌보드",
    "nsrc": 6,
    "srcs": [
@@ -223,7 +188,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 18,
+   "n": 19,
    "headlines": [
     {
      "src": "동아일보",
@@ -231,19 +196,19 @@
      "link": "https://sports.donga.com/ent/article/all/20261217/135215265/1"
     },
     {
-     "src": "동아일보",
-     "title": "[공식] 이상민 2차 입장 “이혜영에 미안, 다만 40억 사실관계 필요”",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135212187/1"
-    },
-    {
      "src": "헤럴드경제",
-     "title": "이상민, 억울함에 ‘40억 증거’ 간청하는데…이혜영 또 두무뭉술 동문서답 “그저 미안하다는 말 듣고 싶어”",
+     "title": "이상민, 억울함에 ‘40억 증거’ 간청하는데…이혜영 또 두루뭉술 동문서답 “그저 미안하다는 말 듣고 싶어”",
      "link": "https://biz.heraldcorp.com/article/10971916"
     },
     {
      "src": "헤럴드경제",
      "title": "“이상민, 이혜영 오니까 숨어”…40억 채무 공방 속 과거 일화 재조명",
      "link": "https://biz.heraldcorp.com/article/10971203"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "이상민·이혜영 40억 채무 공방에…고영욱 “누나 고생 많았네”",
+     "link": "https://biz.heraldcorp.com/article/10970894"
     }
    ]
   },
@@ -257,7 +222,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 16,
+   "n": 18,
    "headlines": [
     {
      "src": "동아일보",
@@ -266,7 +231,7 @@
     },
     {
      "src": "헤럴드경제",
-     "title": "이상민, 억울함에 ‘40억 증거’ 간청하는데…이혜영 또 두무뭉술 동문서답 “그저 미안하다는 말 듣고 싶어”",
+     "title": "이상민, 억울함에 ‘40억 증거’ 간청하는데…이혜영 또 두루뭉술 동문서답 “그저 미안하다는 말 듣고 싶어”",
      "link": "https://biz.heraldcorp.com/article/10971916"
     },
     {
@@ -384,6 +349,74 @@
    ]
   },
   {
+   "kw": "데뷔",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] KBS 공채 코미디언 15명 선발…20일 '개그콘서트' 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261217035500005"
+    },
+    {
+     "src": "동아일보",
+     "title": "아이들 미연, 데뷔 첫 단독 팬콘…1월 31일 개최",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135215626/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'음악성 입증' ATRP 1호 걸그룹 나온다…\"내년 1월 데뷔\"",
+     "link": "https://www.hankyung.com/article/202612150197H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "공유 \"데뷔 초 방송국 무례함 기억해…어떤 어른이 될지 배웠다\"",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911537"
+    }
+   ]
+  },
+  {
+   "kw": "발매",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "아이유, 내년 1월 6집 발매…6년 만 정규앨범",
+     "link": "https://www.yna.co.kr/view/AKR20261215066100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "GTA 6, '저스티스' 작곡 사운드트랙 앨범 발매…위켄드도 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261214067300017"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "김건모 돌아왔다…오늘 10년만에 자작곡 발매",
+     "link": "https://biz.heraldcorp.com/article/10969625"
+    },
+    {
+     "src": "SBS",
+     "title": "아이유, 내년 1월 정규 6집 발매…월드투어로 글로벌 팬 만난다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893111&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "부부",
    "nsrc": 5,
    "srcs": [
@@ -418,36 +451,36 @@
    ]
   },
   {
-   "kw": "출신",
+   "kw": "투어",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "동아일보",
     "연합뉴스",
     "조선일보",
+    "한겨레",
     "한국경제"
    ],
    "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "뉴이스트 출신 김종현, 전 에이프릴 멤버 이현주와 교제",
-     "link": "https://www.yna.co.kr/view/AKR20261214172800005"
+     "title": "[가요소식] 킥플립, 내달 서울서 첫 투어 '킥 오프 더 월' 시작",
+     "link": "https://www.yna.co.kr/view/AKR20261214155700005"
     },
     {
      "src": "연합뉴스",
-     "title": "수색대 출신 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261211108100005"
+     "title": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
+     "link": "https://www.yna.co.kr/view/AKR20261212041000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
     },
     {
      "src": "동아일보",
-     "title": "‘47세’ MC몽, 내년 1월 2일 결혼…‘10세 이상 연하·미대 출신’ 여친 재조명",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135215202/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'아이돌 출신' 김종현·이현주, 열애 인정…동거설엔 \"사실 아냐\"",
-     "link": "https://www.hankyung.com/article/202612159743H"
+     "title": "규현, 18일 아시아 투어 돌입…글로벌 팬 만난다",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135215581/1"
     }
    ]
   },
@@ -461,7 +494,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "한겨레",
@@ -553,6 +586,39 @@
    ]
   },
   {
+   "kw": "채무",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "헤럴드경제",
+     "title": "“이상민, 이혜영 오니까 숨어”…40억 채무 공방 속 과거 일화 재조명",
+     "link": "https://biz.heraldcorp.com/article/10971203"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "이상민·이혜영 40억 채무 공방에…고영욱 “누나 고생 많았네”",
+     "link": "https://biz.heraldcorp.com/article/10970894"
+    },
+    {
+     "src": "SBS",
+     "title": "이혜영 \"빚 40억 원 대신 갚아\"…이상민 \"모든 채무 내가 책임\" 반박",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894716&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "이혜영 \"사과받고 싶다\" vs 이상민 \"모든 채무 내가 갚아\"…이혼 21년 만에 터진 진실공방",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894314&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "내가",
    "nsrc": 4,
    "srcs": [
@@ -582,39 +648,6 @@
      "src": "뉴시스",
      "title": "이혜영 \"40억 갚아\"·이상민 \"모두 내가 변제\"…엇갈린 채무 주장 왜?",
      "link": "https://www.newsis.com/view/NISX20261216_0003911169"
-    }
-   ]
-  },
-  {
-   "kw": "채무",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "헤럴드경제",
-     "title": "“이상민, 이혜영 오니까 숨어”…40억 채무 공방 속 과거 일화 재조명",
-     "link": "https://biz.heraldcorp.com/article/10971203"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "이상민·이혜영 40억 채무 공방에…고영욱 “누나 고생 많았네”",
-     "link": "https://biz.heraldcorp.com/article/10970894"
-    },
-    {
-     "src": "SBS",
-     "title": "이혜영 \"빚 40억 원 대신 갚아\"…이상민 \"모든 채무 내가 책임\" 반박",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894716&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "이혜영 \"사과받고 싶다\" vs 이상민 \"모든 채무 내가 갚아\"…이혼 21년 만에 터진 진실공방",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894314&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -652,35 +685,35 @@
    ]
   },
   {
-   "kw": "공식",
+   "kw": "출신",
    "nsrc": 4,
    "srcs": [
     "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보"
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "[공식] 이혜영, 이상민 사과 수용 “금전 보상 원한 것 아냐”",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135215265/1"
+     "src": "연합뉴스",
+     "title": "뉴이스트 출신 김종현, 전 에이프릴 멤버 이현주와 교제",
+     "link": "https://www.yna.co.kr/view/AKR20261214172800005"
     },
     {
-     "src": "동아일보",
-     "title": "[공식] 김재현 사칭해 이성 접근…FNC 측 “법적대응”",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135213012/1"
+     "src": "연합뉴스",
+     "title": "수색대 출신 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261211108100005"
     },
     {
-     "src": "동아일보",
-     "title": "[공식] ‘역주행 신화’ 베스티, 완전체로 ‘아는 형님’ 출격",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135212869/1"
+     "src": "한국경제",
+     "title": "'아이돌 출신' 김종현·이현주, 열애 인정…동거설엔 \"사실 아냐\"",
+     "link": "https://www.hankyung.com/article/202612159743H"
     },
     {
-     "src": "동아일보",
-     "title": "[공식] 이상민 2차 입장 “이혜영에 미안, 다만 40억 사실관계 필요”",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135212187/1"
+     "src": "SBS",
+     "title": "뉴이스트 출신 김종현♥에이프릴 출신 이현주, 열애 공식 인정…동거설엔 \"사실 아냐, 법적 조치 검토\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893215&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -718,6 +751,39 @@
    ]
   },
   {
+   "kw": "공식",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[공식] 권상우, 아이오케이이엔엠과 전속계약…고현정과 한솥밥",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135216016/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 이혜영, 이상민 사과 수용 “금전 보상 원한 것 아냐”",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135215265/1"
+    },
+    {
+     "src": "SBS",
+     "title": "뉴이스트 출신 김종현♥에이프릴 출신 이현주, 열애 공식 인정…동거설엔 \"사실 아냐, 법적 조치 검토\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893215&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "원빈·이나영 청담동 빌딩 '8년 만에 287억 대박'…3가지 성공 공식",
+     "link": "https://www.newsis.com/view/NISX20261216_0003910725"
+    }
+   ]
+  },
+  {
    "kw": "크리스마",
    "nsrc": 4,
    "srcs": [
@@ -751,40 +817,7 @@
    ]
   },
   {
-   "kw": "윤경호",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "19살 연기한 윤경호 \"콤플렉스였던 노안, 선물로 돌아왔죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261215098500005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'47세 아역' 윤경호·액션배우 김혜윤…기세 넘치는 '고딩형사' [종합]",
-     "link": "https://www.hankyung.com/article/202612150812H"
-    },
-    {
-     "src": "한국경제",
-     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
-     "link": "https://www.hankyung.com/article/202612150634H"
-    },
-    {
-     "src": "SBS",
-     "title": "새해 첫 코믹 액션 '고딩 형사'…19살 고등학생이 된 윤경호",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894718&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "투어",
+   "kw": "넷플릭스",
    "nsrc": 4,
    "srcs": [
     "동아일보",
@@ -796,23 +829,56 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[가요소식] 킥플립, 내달 서울서 첫 투어 '킥 오프 더 월' 시작",
-     "link": "https://www.yna.co.kr/view/AKR20261214155700005"
+     "title": "수지와 다섯 후궁의 궁중 판타지…넷플릭스 '하렘의 남자들'",
+     "link": "https://www.yna.co.kr/view/AKR20261216053800005"
     },
     {
      "src": "연합뉴스",
-     "title": "TXT, 美 '징글볼 투어' 뉴욕 공연 출연…총 6곡 무대",
-     "link": "https://www.yna.co.kr/view/AKR20261212041000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "\"공연 한 번에 166억 수익\"…BTS, 폴스타 연말 투어 차트 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261212038400005"
+     "title": "넷플릭스, 월드컵 중계권 확보…유료 OTT '시청 장벽' 논란",
+     "link": "https://www.yna.co.kr/view/AKR20261212005500075"
     },
     {
      "src": "동아일보",
-     "title": "규현, 18일 아시아 투어 돌입…글로벌 팬 만난다",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135215581/1"
+     "title": "김우빈 통했다…‘기프트’ 넷플릭스 비영어 쇼 4위",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135215939/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "엠넷에 넷플릭스까지…다시 불붙는 걸그룹 탄생 프로젝트",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1291698.html"
+    }
+   ]
+  },
+  {
+   "kw": "이혼",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "헤럴드경제",
+     "title": "요즘 이혼 상담 1위는 불륜 아닌 ‘이것’…양나래 “위자료조차 못 줘”",
+     "link": "https://biz.heraldcorp.com/article/10971452"
+    },
+    {
+     "src": "SBS",
+     "title": "이혜영 \"사과받고 싶다\" vs 이상민 \"모든 채무 내가 갚아\"…이혼 21년 만에 터진 진실공방",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894314&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'지연과 이혼' 황재균, 2년 만의 핑크빛?",
+     "link": "https://www.newsis.com/view/NISX20261217_0003912292"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'40대女' 채팅에 7억 날린 70대男…이혼 후에도 \"그녀 기다려\"",
+     "link": "https://www.newsis.com/view/NISX20261216_0003912041"
     }
    ]
   },
@@ -919,8 +985,8 @@
    "kw": "걸그룹",
    "nsrc": 4,
    "srcs": [
-    "동아일보",
     "연합뉴스",
+    "조선일보",
     "한겨레",
     "한국경제"
    ],
@@ -932,11 +998,6 @@
      "link": "https://www.yna.co.kr/view/AKR20261215089900005"
     },
     {
-     "src": "동아일보",
-     "title": "한국화 속으로 들어간 가상 걸그룹…이터니티의 새 실험 ‘영에서’",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135212460/1"
-    },
-    {
      "src": "한겨레",
      "title": "엠넷에 넷플릭스까지…다시 불붙는 걸그룹 탄생 프로젝트",
      "link": "https://www.hani.co.kr/arti/culture/culture_general/1291698.html"
@@ -945,6 +1006,11 @@
      "src": "한국경제",
      "title": "'음악성 입증' ATRP 1호 걸그룹 나온다…\"내년 1월 데뷔\"",
      "link": "https://www.hankyung.com/article/202612150197H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] DDP 222m 외벽서 데뷔하는 '이 걸그룹' 정체",
+     "link": "https://www.hankyung.com/article/202612101889i"
     }
    ]
   },
@@ -982,39 +1048,6 @@
    ]
   },
   {
-   "kw": "김종현",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "뉴이스트 출신 김종현, 전 에이프릴 멤버 이현주와 교제",
-     "link": "https://www.yna.co.kr/view/AKR20261214172800005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'아이돌 출신' 김종현·이현주, 열애 인정…동거설엔 \"사실 아냐\"",
-     "link": "https://www.hankyung.com/article/202612159743H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘동거설’까지 나오더니…김종현·이현주, 아이돌 커플 탄생 “교제 이외 의혹은 사실 아냐”",
-     "link": "https://biz.heraldcorp.com/article/10969476"
-    },
-    {
-     "src": "SBS",
-     "title": "뉴이스트 출신 김종현♥에이프릴 출신 이현주, 열애 공식 인정…동거설엔 \"사실 아냐, 법적 조치 검토\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893215&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "크리스",
    "nsrc": 4,
    "srcs": [
@@ -1048,35 +1081,35 @@
    ]
   },
   {
-   "kw": "데뷔",
+   "kw": "남편",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
     "조선일보",
-    "한국경제"
+    "헤럴드경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "아이들 미연, 데뷔 첫 단독 팬콘…1월 31일 개최",
-     "link": "https://sports.donga.com/ent/article/all/20261217/135215626/1"
+     "title": "폭행 부인하던 남편, 결국 멱살 잡은 사실 인정 (이혼숙려캠프)",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135215897/1"
     },
     {
-     "src": "한국경제",
-     "title": "'음악성 입증' ATRP 1호 걸그룹 나온다…\"내년 1월 데뷔\"",
-     "link": "https://www.hankyung.com/article/202612150197H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "공유 \"데뷔 초 방송국 무례함 기억해…어떤 어른이 될지 배웠다\"",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911537"
+     "src": "헤럴드경제",
+     "title": "‘물어보살’ 의식불명 아내 끝내 별세…남편 “아내 대신해 딸 잘 키우겠다”",
+     "link": "https://biz.heraldcorp.com/article/10971649"
     },
     {
      "src": "뉴시스",
-     "title": "\"월세 밀려 비번 바뀌기도\"…'사랑해 이 말밖엔' 리치, 데뷔 28년 만에 트로트 도전",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911173"
+     "title": "'물어보살' 의식불명 아내 끝내 별세…남편 \"딸 잘 키우며 살 것\"",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911733"
+    },
+    {
+     "src": "조선일보",
+     "title": "'6살 연하♥' 장나라 \"'일잘러' 남편 내가 먼저 꼬셔\"",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/MVRGIN3CGU2GIZLCGNRDKYLDG4/"
     }
    ]
   },
@@ -1114,72 +1147,6 @@
    ]
   },
   {
-   "kw": "정규",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "이수 ‘파문’ 일으킨다…엠씨더맥스 7년만 정규 앨범 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135212890/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "아이유 컴백 예고…정규 6집 ‘스트레인저’ 트레일러 영상 공개",
-     "link": "https://www.hani.co.kr/arti/culture/music/1291868.html"
-    },
-    {
-     "src": "SBS",
-     "title": "아이유, 내년 1월 정규 6집 발매…월드투어로 글로벌 팬 만난다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893111&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "인스타 피드 지우고 말없이 8분 라이브…아이유가 던진 단서, 6년 만의 정규 컴백이었다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891602&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "남편",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "박준면, 남편 빚보증·사기로 이혼한 싱글맘…‘시고르 아모르’ 출연",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135211286/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘물어보살’ 의식불명 아내 끝내 별세…남편 “아내 대신해 딸 잘 키우겠다”",
-     "link": "https://biz.heraldcorp.com/article/10971649"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'물어보살' 의식불명 아내 끝내 별세…남편 \"딸 잘 키우며 살 것\"",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911733"
-    },
-    {
-     "src": "조선일보",
-     "title": "'6살 연하♥' 장나라 \"'일잘러' 남편 내가 먼저 꼬셔\"",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/MVRGIN3CGU2GIZLCGNRDKYLDG4/"
-    }
-   ]
-  },
-  {
    "kw": "비주얼",
    "nsrc": 4,
    "srcs": [
@@ -1209,39 +1176,6 @@
      "src": "조선일보",
      "title": "'38세' 박서준, 생일 맞아 근황 공개했는데…세월 역행한 비주얼 '깜짝'",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/17/GZQTQMRXG43TAY3FGVRTEOBWG4/"
-    }
-   ]
-  },
-  {
-   "kw": "이혼",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "헤럴드경제",
-     "title": "요즘 이혼 상담 1위는 불륜 아닌 ‘이것’…양나래 “위자료조차 못 줘”",
-     "link": "https://biz.heraldcorp.com/article/10971452"
-    },
-    {
-     "src": "SBS",
-     "title": "이혜영 \"사과받고 싶다\" vs 이상민 \"모든 채무 내가 갚아\"…이혼 21년 만에 터진 진실공방",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894314&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'지연과 이혼' 황재균, 2년 만의 핑크빛?",
-     "link": "https://www.newsis.com/view/NISX20261217_0003912292"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'40대女' 채팅에 7억 날린 70대男…이혼 후에도 \"그녀 기다려\"",
-     "link": "https://www.newsis.com/view/NISX20261216_0003912041"
     }
    ]
   },
@@ -1279,35 +1213,68 @@
    ]
   },
   {
-   "kw": "파문",
+   "kw": "다섯",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "동아일보",
     "연합뉴스",
-    "한겨레"
+    "한국경제"
    ],
    "n": 4,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "엠씨더맥스, 7년 만의 새 정규앨범 '파문' 첫 번째 파트 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261216055700005"
+     "title": "수지와 다섯 후궁의 궁중 판타지…넷플릭스 '하렘의 남자들'",
+     "link": "https://www.yna.co.kr/view/AKR20261216053800005"
     },
     {
-     "src": "동아일보",
-     "title": "이수 ‘파문’ 일으킨다…엠씨더맥스 7년만 정규 앨범 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261216/135212890/1"
+     "src": "한국경제",
+     "title": "넷플릭스, '하렘의 남자들' 제작 확정…수지와 다섯 남자 공개",
+     "link": "https://www.hankyung.com/article/202612162911H"
     },
     {
-     "src": "한겨레",
-     "title": "‘가짜 번역가’ 파문 글항아리, 이은혜 공동대표 사임…보도 6일 만",
-     "link": "https://www.hani.co.kr/arti/culture/book/1292217.html"
+     "src": "SBS",
+     "title": "수지, 다섯 후궁 거느린 황제된다…'하렘의 남자들' 제작 확정",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895288&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "[뉴시스 선정 2026 연예 10대뉴스⑨]차은우·박나래·하영·고경표…연예계 뒤흔든 파문",
-     "link": "https://www.newsis.com/view/NISX20261216_0003911718"
+     "title": "수지, 다섯 후궁과 궁중 암투…'하렘의 남자들'",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911050"
+    }
+   ]
+  },
+  {
+   "kw": "하렘의",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "수지와 다섯 후궁의 궁중 판타지…넷플릭스 '하렘의 남자들'",
+     "link": "https://www.yna.co.kr/view/AKR20261216053800005"
+    },
+    {
+     "src": "한국경제",
+     "title": "넷플릭스, '하렘의 남자들' 제작 확정…수지와 다섯 남자 공개",
+     "link": "https://www.hankyung.com/article/202612162911H"
+    },
+    {
+     "src": "SBS",
+     "title": "수지, 다섯 후궁 거느린 황제된다…'하렘의 남자들' 제작 확정",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895288&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "수지, 다섯 후궁과 궁중 암투…'하렘의 남자들'",
+     "link": "https://www.newsis.com/view/NISX20261216_0003911050"
     }
    ]
   },
@@ -1341,6 +1308,39 @@
      "src": "뉴시스",
      "title": "수지, 다섯 후궁과 궁중 암투…'하렘의 남자들'",
      "link": "https://www.newsis.com/view/NISX20261216_0003911050"
+    }
+   ]
+  },
+  {
+   "kw": "유재석",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "유재석, 15년 연속 올해를 빛낸 예능방송인…한국갤럽 조사",
+     "link": "https://www.yna.co.kr/view/AKR20261215123100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "유재석→이찬원·리센느, ‘2026 KBS 연예대상’ 시상자 출격",
+     "link": "https://sports.donga.com/ent/article/all/20261217/135216211/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "유재석 ‘20년째’ 예능방송인·코미디언 1위…박나래 ‘톱10’서 빠지고 ‘이 사람’이 들었다",
+     "link": "https://biz.heraldcorp.com/article/10970199"
+    },
+    {
+     "src": "조선일보",
+     "title": "배두나, 중견 배우 되어 말투 바뀌었다···유재석 \"나도 모르는 내가 생겨\"('유퀴즈')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/16/HA4WKOBXG5SWEYTFGUZDCNZXMU/"
     }
    ]
   }
