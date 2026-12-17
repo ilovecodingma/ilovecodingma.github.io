@@ -5451,6 +5451,9 @@
 "disposal": [
 "DS1_dead"
 ],
+"enema": [
+"EN0_enema"
+],
 "feeding": [
 "ML1"
 ],
@@ -5485,6 +5488,9 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema"
 ],
 "feeding": [
 "ML1"
@@ -5521,6 +5527,9 @@
 "disposal": [
 "DS1_dead"
 ],
+"enema": [
+"EN0_enema"
+],
 "feeding": [
 "ML1"
 ],
@@ -5555,6 +5564,9 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema"
 ],
 "feeding": [
 "ML1"
@@ -5591,6 +5603,9 @@
 "disposal": [
 "DS1_dead"
 ],
+"enema": [
+"EN0_enema"
+],
 "feeding": [
 "ML1"
 ],
@@ -5625,6 +5640,9 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema"
 ],
 "feeding": [
 "ML1"
@@ -5661,6 +5679,9 @@
 "disposal": [
 "DS1_dead"
 ],
+"enema": [
+"EN0_enema"
+],
 "feeding": [
 "ML1"
 ],
@@ -5695,6 +5716,9 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema"
 ],
 "feeding": [
 "ML1"
@@ -5731,6 +5755,9 @@
 "disposal": [
 "DS1_dead"
 ],
+"enema": [
+"EN0_enema"
+],
 "feeding": [
 "ML1"
 ],
@@ -5762,6 +5789,9 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema"
 ],
 "fullmoon": [
 "WM0_setup"
@@ -5795,6 +5825,9 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema"
 ],
 "fullmoon": [
 "WM0_setup"
@@ -5966,13 +5999,14 @@
 }
 },
 "nurse": {
-"portrait": null,
+"portrait": "cg/nurse/_portrait.webp",
 "hog": null,
 "genres": {
 "disposal": [
 "DS1_dead"
 ],
 "execution": [
+"DP_hang",
 "DP_hangH"
 ],
 "smelting": [
@@ -6207,13 +6241,14 @@
 }
 },
 "researcher": {
-"portrait": null,
+"portrait": "cg/researcher/_portrait.webp",
 "hog": null,
 "genres": {
 "disposal": [
 "DS1_dead"
 ],
 "execution": [
+"DP_hang",
 "DP_hangH"
 ],
 "feeding": [
@@ -6343,13 +6378,14 @@
 }
 },
 "doctor": {
-"portrait": null,
+"portrait": "cg/doctor/_portrait.webp",
 "hog": null,
 "genres": {
 "disposal": [
 "DS1_dead"
 ],
 "execution": [
+"DP_hang",
 "DP_hangH"
 ],
 "fullmoon": [
@@ -6477,6 +6513,9 @@
 "disposal": [
 "DS1_dead"
 ],
+"enema": [
+"EN0_enema"
+],
 "fullmoon": [
 "WM0_setup"
 ],
@@ -6498,6 +6537,9 @@
 "genres": {
 "disposal": [
 "DS1_dead"
+],
+"enema": [
+"EN0_enema"
 ],
 "fullmoon": [
 "WM0_setup"
@@ -6870,6 +6912,9 @@
 "KD10",
 "KD11"
 ],
+"auction": [
+"SL2_ovenS1"
+],
 "misc": [
 "DS2p_plant"
 ],
@@ -6897,10 +6942,14 @@
 "DS1_dead"
 ],
 "execution": [
+"DP_hang",
 "DP_hangH"
 ],
 "intake": [
 "KD10"
+],
+"auction": [
+"SL2_ovenS1"
 ],
 "misc": [
 "DS2p_plant"
@@ -6937,6 +6986,9 @@
 ],
 "intake": [
 "KD11"
+],
+"auction": [
+"SL2_ovenS1"
 ],
 "misc": [
 "DS2p_plant"
