@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-17 18:00",
+ "updated": "2026-12-17 19:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30798,6 +30798,84 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/jin-air-integrated-lcc-launch-air-busan-air-seoul/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2026 코스피 연간 흐름",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/kospi-2026-year-review-5000/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2030 월드컵 개최국 자동 출전·아시아 쿼터",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/world-cup-2030-hosts-asia-slots/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2026 크리스마스 마켓·트리 행사",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/christmas-market-tree-events-2026-seoul-busan/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2027 새해 카운트다운 행사",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/new-year-countdown-events-2027/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2026-27 스키장 개장일·리프트권 가격",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/ski-resort-2026-27-opening-lift-price/",
+   "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "2027 인제 빙어축제 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/inje-bingeo-festival-2027-schedule/",
    "registered": "2026-12-17",
    "expires": ""
   },
