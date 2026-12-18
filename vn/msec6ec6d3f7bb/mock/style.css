@@ -1483,3 +1483,36 @@ h1{font:700 24px/1.2 var(--serif);letter-spacing:.04em;background:linear-gradien
 .cact3{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
 .cact3 .btn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:8px 12px;min-width:120px;height:auto}
 .cact3 .btn b{font-size:13px}.cact3 .btn small{font-size:10.5px;opacity:.8;white-space:nowrap}
+/* 12/18 ⑦ 集めきる */
+.cpb{display:block;height:5px;border-radius:3px;background:#000;box-shadow:inset 0 1px 2px #000,0 0 0 1px #3b2e1e;overflow:hidden}
+.cpb>i{display:block;height:100%;background:linear-gradient(90deg,#b08a41,#f5e2ab)}
+.col3{margin:0 16px 10px;display:flex;flex-direction:column;gap:6px}
+.colh{display:grid;grid-template-columns:1fr auto;gap:4px 8px;align-items:baseline;padding:10px 12px;border:1px solid #6b5230;background:radial-gradient(120% 140% at 0 0,#3a2a14,#15100c);text-align:left;cursor:pointer}
+.colh small{grid-column:1/-1;color:var(--gl);font-size:11px;letter-spacing:.14em}.colh b{font-size:20px;color:var(--gl2)}.colh b i{font-style:normal;font-size:13px;color:var(--tx2)}
+.colh .cpb{grid-column:1/-1}.colh em{grid-column:1/-1;font-style:normal;font-size:11px;color:var(--tx2)}
+.colh:hover,.coln:hover{border-color:var(--gl)}
+.coln{display:grid;grid-template-columns:40px 1fr auto;gap:10px;align-items:center;padding:6px 10px 6px 6px;border:1px solid #4a3a22;background:#15100c;text-align:left;cursor:pointer}
+.coln img{width:40px;height:40px;object-fit:cover;object-position:50% 15%;border-radius:2px}.coln small{display:block;font-size:10.5px;color:#ffb38a}.coln b{display:block;font-size:13px;margin-bottom:3px}.coln>i{font-style:normal;font-size:12px;color:var(--tx2)}
+.dex3{padding:18px 20px;max-height:86vh;overflow:auto}.dex3 .wkh{display:flex;gap:14px;align-items:baseline;margin-bottom:12px}
+.dxg{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
+.dxc{position:relative;display:flex;flex-direction:column;gap:4px;padding:0 0 8px;border:1px solid #4a3a22;background:#15100c;cursor:pointer;text-align:left;overflow:hidden}
+.dxc img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 12%}
+.dxc b{padding:0 8px;font-size:12.5px}.dxc .cpb{margin:0 8px}.dxc>i{padding:0 8px;font-style:normal;font-size:11px;color:var(--tx2)}
+.dxc em{position:absolute;top:6px;left:6px;font-style:normal;font-size:10px;padding:1px 6px;background:#2f6b45;color:#dfffe9;border-radius:2px}
+.dxc.unk img{filter:brightness(.08) grayscale(1)}.dxc.unk{cursor:default}
+.dxc.done{border-color:var(--gl);box-shadow:0 0 10px #d8a84a55}
+.dxc:not(.unk):hover{border-color:var(--gl)}
+.rcl{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.rcr{display:grid;grid-template-columns:150px 1fr auto;gap:10px;align-items:center;padding:6px 8px;border:1px solid #3a2d1c;background:#130e0a}
+.rcr.done{border-color:#6b5230}.rcn b{display:block;font-size:12.5px}.rcn i{font-style:normal;font-size:11px;color:var(--tx2)}.rcn .cpb{margin-top:4px}
+.rct{display:flex;gap:4px;flex-wrap:wrap}.rct img{width:44px;height:60px;object-fit:cover;border-radius:2px;cursor:zoom-in}
+.rcu{display:flex;flex-direction:column;align-items:center;justify-content:center;width:44px;height:60px;border:1px dashed #4a3a22;color:var(--tx3);font-style:normal;font-size:11px}
+.dxnew{margin-left:8px;font-style:normal;font-size:11px;padding:2px 7px;background:#2f6b45;color:#dfffe9;border-radius:2px}
+.dxc1{margin-left:8px;font-size:11.5px;color:var(--tx2)}
+/* 12/18 ② 범하기 の札 */
+.uc3{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:12px 0}
+.ucc{position:relative;display:flex;flex-direction:column;padding:0;border:1px solid #4a3a22;background:#15100c;cursor:pointer;text-align:left;overflow:hidden}
+.ucc img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 25%}
+.ucc:hover{border-color:var(--gl);box-shadow:0 0 12px #d8a84a44}.ucc.all{border-color:#6b5230}
+.uct{display:flex;flex-direction:column;gap:2px;padding:6px 8px 8px}.uct b{font-size:14px;color:var(--gl2)}.uct small{font-size:10.5px;color:var(--tx2)}.uct i{font-style:normal}
+.ucn{position:absolute;top:6px;left:6px;font-style:normal;font-size:10.5px;padding:2px 6px;background:#b8452f;color:#fff;border-radius:2px}
