@@ -414,7 +414,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
     if noindex:
         NOINDEX.add(path)
     body = rsp_tables(body)
-    if lang == 'ko' and not noindex:
+    if lang == 'ko':
         body += cp_auto(path, title, body)   # 2026-12-18 쿠팡 파트너스 자동 카드(상위 방문 페이지)
     if PLAT and not noindex and path.count('/') == 4 and path.startswith(('/money/guide/', '/money/tools/')) or (PLAT and not noindex and path.count('/') == 3 and path.startswith('/guide/')):   # 2026-11-13 사용자: 사이트의 큰 방향은 책의 LMS 커뮤니티. 정보 글에서 수업으로 이어지는 안내 한 칸
         body += ('<aside class="pk-cta" style="margin:28px 0 8px;border:1px solid var(--bd,#e5e7eb);border-radius:14px;background:var(--card,#fff);padding:16px 18px"><b style="display:block;font-size:16px;margin-bottom:4px">이 사이트도 AI 에이전트로 만들었어.</b>'
