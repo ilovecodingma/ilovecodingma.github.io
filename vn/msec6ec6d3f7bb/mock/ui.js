@@ -279,7 +279,7 @@ const PLBG={hub:'BG40',jail:'BG40',dorm:'BG41',room:'BG41',army:'BG31',deck:'BG3
 let bgNow='';function setBg(){const k=(dp&&POPBG[dp.t])?'p_'+dp.t:cur,f=(dp&&POPBG[dp.t])||PLBG[cur]||'BG40';if(k===bgNow)return;bgNow=k;let a=document.getElementById('bgA'),b=document.getElementById('bgB');if(!a){for(const id of['bgA','bgB']){const e=document.createElement('div');e.id=id;e.className='plbg';document.body.prepend(e)}a=document.getElementById('bgA');b=document.getElementById('bgB')}
  const on=a.classList.contains('on')?b:a,off=on===a?b:a,pl=`cg/x_bg/PL_${cur}.webp`,src=`cg/x_bg/${f}.webp`;const im=new Image();im.onload=()=>{on.style.backgroundImage=`url(${pl})`};im.src=pl;on.style.backgroundImage=`url(${src})`;on.classList.add('on');off.classList.remove('on')}
 let lastUse=0;
-function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')ttlTick();if(S&&typeof regSeen==="function")regSeen();if(S&&S.pro===1&&cur!=='title'){S.pro=2;cut={img:'cg/x_bg/BG42.webp',lb:'서장',t:'간수장',l:C.LORD.pro}}/* 12/18 骨組み §10 ②選ぶ：序章のあと、最初の在庫も 신체검사 を通す（入荷の瞬間に 1 回） *//* 12/18【確】序章のすぐあとに必ず勝つ戦い（v3-t） */if(S&&S.pro===2&&!S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut'}}if(S&&S.pro===2&&S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))&&S.jail.length){S.pro=3;dp={t:'in',L:[...S.jail]}}if(S.event&&!dp&&!cut&&!S.over){dp={t:'ev',s:'',a:''};envIntro()}if(!cut&&!dp&&!S.over&&cur!=='title'){const st=C.relNews(S);if(st){cut={img:'cg/x_npc/'+st.img+'.webp',lb:'헌터 협회 · 관계 '+st.at,t:st.who,l:[st.open+' 개방']};save()}}setBg();if(cut&&cut.img&&cut.img.startsWith('cg/')&&!cut.img.includes('/_')){const m=cut.img.split('/');S.seen=S.seen||{};(S.seen[m[1]]=S.seen[m[1]]||{})[m[2]]=1}document.getElementById('top').innerHTML=top();
+function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')ttlTick();if(typeof fateTick==='function')fateTick();if(typeof ambTick==='function')ambTick();if(S&&typeof regSeen==="function")regSeen();if(S&&S.pro===1&&cur!=='title'){S.pro=2;cut={img:'cg/x_bg/BG42.webp',lb:'서장',t:'간수장',l:C.LORD.pro}}/* 12/18 骨組み §10 ②選ぶ：序章のあと、最初の在庫も 신체검사 を通す（入荷の瞬間に 1 回） *//* 12/18【確】序章のすぐあとに必ず勝つ戦い（v3-t） */if(S&&S.pro===2&&!S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut'}}if(S&&S.pro===2&&S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))&&S.jail.length){S.pro=3;dp={t:'in',L:[...S.jail]}}if(S.event&&!dp&&!cut&&!S.over){dp={t:'ev',s:'',a:''};envIntro()}if(!cut&&!dp&&!S.over&&cur!=='title'){const st=C.relNews(S);if(st){cut={img:'cg/x_npc/'+st.img+'.webp',lb:'헌터 협회 · 관계 '+st.at,t:st.who,l:[st.open+' 개방']};save()}}setBg();if(cut&&cut.img&&cut.img.startsWith('cg/')&&!cut.img.includes('/_')){const m=cut.img.split('/');S.seen=S.seen||{};(S.seen[m[1]]=S.seen[m[1]]||{})[m[2]]=1}document.getElementById('top').innerHTML=top();
  document.getElementById('tabs').innerHTML=tabs3();
  const m=document.getElementById('main');m.innerHTML=SCR[cur]()+bus3()+(S.over?overv():modal==='settle'?settle():'')+(dp?dpv():'')+(typeof drep!=='undefined'&&drep&&!cut?drepv():'')+(typeof raid!=='undefined'&&raid?raidv():'')+(cut?cutv():'')+(toast?`<div class="toast">${toast}</div>`:'');toast='';
  const on=(sel,fn)=>document.querySelectorAll(sel).forEach(b=>b.onclick=e=>fn(b,e));
@@ -374,7 +374,7 @@ function top(){const foe=CFG.foes[Math.min(S.title,4)];
  return `<div class="t3 rank" title="${CFG.titles.join(' → ')}"><b>${CFG.titles[S.title]}</b>${typeof ttlChip==='function'?ttlChip():''}<span class="dots">${CFG.titles.map((t,i)=>`<i class="${i<S.title?'d':i===S.title?'n':''}"></i>`).join('')}</span></div>
  <div class="t3 date"><b class="n">${md(S.day)}</b><span class="n" id="clk">${C.clock(S)}</span><span class="spd">${[[0,'Ⅱ'],[1,'1'],[4,'4'],[16,'16']].map(([v,t])=>`<button class="${spd===v?'on':''}" data-spd="${v}">${t}</button>`).join('')}</span></div>
  <div class="t3 gold">${ic('coin',17)}<b class="n">${N(S.gold)}</b><small>G</small></div>
- <div class="t3 gs">${g('skull','카르마',S.karma)}${g('flame','공격성',S.aggr)}</div>
+ <button class="t3 gs" data-pp="fate3" title="운명의 저울">${g('skull','카르마',S.karma)}${g('flame','공격성',S.aggr)}</button>
  <i class="t3 sp"></i>
  <button class="t3 raid ${raid[1]}" id="endday">${ic('war',15)}<span>${raid[0]}</span>${S.title<5&&!S.B?(()=>{const O=C.warOdds(S);return `<em class="bd3 ${BANDC[O.band]}">${O.band}</em>`})():''}</button>
  <div class="t3 tools"><button data-go="items" title="아이템">${ic('bag')}</button><button data-go="log" title="기록">${ic('log')}</button></div>`}
@@ -405,7 +405,7 @@ function hub(){const u=jfind(jsel);if(!u){jsel=null;hfile=0;jstep='file'}
  const F={
   top:[{nm:'헌터 협회',go:'assoc',img:BGI('BG35'),pos:'50% 30%',st:`주문 <b class="n">${(L=>L.filter(o=>o.done).length+' / '+L.length)(C.orderBoard(S).L)}</b> · 대회 ${C.contestOn(S)?'<b class="r">오늘</b>':(10-S.day%10)+'일 뒤'}${S.pact?` · 관계 <b class="n">${S.rel}</b>`:''}`,tag:S.event&&S.event.t==='envoy'?'사자':C.orgOf(S)&&C.aOpen(S,'organ')?'장기 D-'+Math.max(0,C.orgOf(S).until-S.day):'',tc:'r',drop:x=>S.pact?{attr:'data-go="assoc"',val:'협회로'}:{lock:'밀약'}},
    {nm:'암시장',go:'bm',img:BGI('BM_market'),pos:'30% 40%',st:`새 물건 <b class="n">${5-(S.day-1)%5}</b>일`,drop:x=>({attr:'data-bmsell="1"',val:N(C.bmSellQuote(S,x))+' G'})},
-   {nm:'지상 습격',pp:'sor',img:BGI('BG36'),pos:'50% 25%',st:(S.sortieT||0)>now?'출격 중 '+C.left(S,S.sortieT):'출격 가능',tag:typeof newReg==='function'&&newReg().length?'새 습격지 '+newReg().length:C.coalOf(S).on?'연합 '+C.coalOf(S).n:'',tc:'r'}],
+   {nm:'지상 습격',pp:'sor',img:BGI('BG36'),pos:'50% 25%',st:(S.sortieT||0)>now?'출격 중 '+C.left(S,S.sortieT):'출격 가능',tag:S.amb?'매복 '+C.left(S,S.amb.end):typeof newReg==='function'&&newReg().length?'새 습격지 '+newReg().length:C.coalOf(S).on?'연합 '+C.coalOf(S).n:'',tc:'r'}],
   b1:[{nm:'숙소',go:'dorm',img:S.dorm[0]?P(S.dorm[0].id):BGI('BG41'),pos:S.dorm[0]?'50% 15%':'50% 60%',cls:'mine',st:faces(S.dorm,C.dormCap(S)),drop:x=>S.dorm.length>=C.dormCap(S)?{lock:'가득'}:{attr:'data-do="dorm"',val:S.dorm.length+' / '+C.dormCap(S)}},
    {nm:'간수실',go:'room',img:BGI('PL_jail'),pos:'50% 50%',cls:'mine',st:`Lv <b class="n">${S.me.lv}</b>${(S.demons||[]).length?` · 마족 <b class="n">${S.demons.length}</b>`:''}`,tag:S.me.lv>=5&&!C.moonOn(S)&&S.moonD<=3?'보름 D-'+S.moonD:'',tc:''},
    ...(C.moonOn(S)?[{nm:'보름밤',pp:'moon::',img:mnHome(),pos:'50% 12%',cls:'mine moonT',st:(M=>`<b class="n ${M.got>=M.need?'k':'r'}">${N(M.got)}</b> / ${N(M.need)}`)(C.moonOf(S)),tag:(1-S.moonD)+' / 3',tc:'r'}]:[]),
@@ -424,7 +424,7 @@ function hub(){const u=jfind(jsel);if(!u){jsel=null;hfile=0;jstep='file'}
  const dests=x=>[...F.b1,...F.b2,...F.top,...F.deep].filter(o=>o.drop).map(o=>({o,d:o.drop(x)}));
  const row=(nm,L)=>`<div class="fl"><span class="fn">${nm}</span><div class="fr">${L.map(o=>tile(o,u)).join('')}</div></div>`;
  const list=[...S.jail].sort((a,b)=>C.value(b)-C.value(a)),cap=Math.max(8,Math.min(CFG.jailCap,S.jail.length+2));
- const cells=list.map(r=>`<button class="cell ${r.u===jsel?'sel':''} ${r.in===S.day?'new':''}" data-hsel="${r.u}"><img src="${jimg(r)}" alt="" loading="lazy"><i class="ct ${T(r).cl}"></i>${r.in===S.day?'<em class="cnew">NEW</em>':''}${r.pen?'<em class="cpen">우리</em>':''}<span class="cn">${r.nm}</span><span class="cv n">${C.weigh(r).kg} kg</span><i class="cb3"><i class="k" style="width:${Math.min(100,100*r.dur/r.durMax)}%"></i><i class="m" style="width:${Math.min(100,r.st.spi)}%"></i></i></button>`).join('')+Array.from({length:Math.max(0,Math.min(cap-S.jail.length,list.length>7?2:8-list.length))},()=>'<i class="cell empty"></i>').join('');
+ const cells=list.map(r=>`<button class="cell ${r.u===jsel?'sel':''} ${r.in===S.day?'new':''}" data-hsel="${r.u}"><img src="${jimg(r)}" alt="" loading="lazy"><i class="ct ${T(r).cl}"></i>${r.in===S.day?'<em class="cnew">NEW</em>':''}${typeof owTag==='function'?owTag(r):''}${r.pen?'<em class="cpen">우리</em>':''}<span class="cn">${r.nm}</span><span class="cv n">${C.weigh(r).kg} kg</span><i class="cb3"><i class="k" style="width:${Math.min(100,100*r.dur/r.durMax)}%"></i><i class="m" style="width:${Math.min(100,r.st.spi)}%"></i></i></button>`).join('')+Array.from({length:Math.max(0,Math.min(cap-S.jail.length,list.length>7?2:8-list.length))},()=>'<i class="cell empty"></i>').join('');
  const Q=C.quests(S);
  const side=u?`<div class="sel3"><div class="si"><img src="${jimg(u)}" alt=""><button class="sx" data-hsel="${u.u}" title="선택 해제">${ic('x',16)}</button></div>
    <div class="sn"><i class="gr ${T(u).cl}"></i><b>${u.nm}</b><small>${T(u).nm}${u.ty?' · '+u.ty:''}</small></div>
@@ -605,7 +605,7 @@ function bind3c(on,res){
 const dstate=(r,now)=>r.broken?['정신 붕괴','r']:(r.busyT||0)>now?[C.left(S,r.busyT),'d']:['대기','k'];
 function dorm3(){const now=C.now(S),cap=C.dormCap(S),rooms=Math.ceil(cap/2),tv=(S.tv==null?1:S.tv);
  /* 12/18 クライアントの流れ③：空き席＝「배정」（文言はゲームの用語で：ユーザー「다음에 할 일 같은 말 제대로 바꿔라」） */if(!IC.plus)IC.plus='<path d="M12 5v14M5 12h14"/>';const EMP=`<button class="dc empty go" data-pp="pick">${ic('plus',26)}<b>빈 침상</b><small>${S.jail.length?'배정':'대기 인원 없음'}</small></button>`;
- const card=r=>{const st=dstate(r,now);return `<button class="dc" data-dp="${r.u}"><img src="${P(r.id)}" alt="" loading="lazy"><i class="ct ${T(r).cl}"></i>${r.entry?'<em class="de">엔트리</em>':''}
+ const card=r=>{const st=dstate(r,now);return `<button class="dc" data-dp="${r.u}"><img src="${P(r.id)}" alt="" loading="lazy"><i class="ct ${T(r).cl}"></i>${r.entry?'<em class="de">엔트리</em>':''}${typeof owTag==='function'?owTag(r):''}
    <em class="dpw n">${C.power(r)}</em><span class="dnm">${r.nm}</span><span class="dst n">${[['str','근'],['vit','체'],['mag','마'],['agi','민']].map(([k,l])=>`<i>${l}<b>${r.st[k]}</b></i>`).join('')}</span><span class="dg">${bar(r.dur,r.durMax,'k')}<b class="n">${Math.round(r.dur)}</b></span><span class="ds ${st[1]}">${st[0]}</span></button>`};
  return `<div class="dm3"><div class="dmh"><h1>숙소</h1><span class="n">${S.dorm.length} / ${cap}</span><span class="n dme">엔트리 ${S.dorm.filter(x=>x.entry).length} / 5</span><span class="n dme">전투력 합 ${N(S.dorm.reduce((a,x)=>a+C.power(x),0))}</span><span class="n dme r">유지비 −${N(C.dormUpSum(S))} G/일</span><i class="sp"></i>
    ${(S.ransom||[]).map((r,i)=>`<button class="b3i r" data-ransom="${i}">${r.u.nm} 몸값 ${N(r.g)} G · ${r.d-S.day+1}일</button>`).join('')}<button class="b3i ${tv?'on':''}" data-tv="1">TV</button></div>
@@ -1274,7 +1274,7 @@ V3P.sor=()=>{const away=(S.sortieT||0)>C.now(S),pl=C.sortiePlan(S),co=C.coalOf(S
    <span class="rgg">${C.REGG[k].map((g,i)=>crest(g,i?10:20)).join('')}</span>${x.coal>1?`<em class="rgt r n">연합 ×${x.coal}</em>`:open?'':`<em class="rgt n">×2.5</em>`}
    <b class="rgn">${R.nm}</b><span class="rgv"><b class="n ${x.r>=1?'k':'r'}">${N(x.pw)}</b><i class="rgb"><i style="width:${f}%"></i></i><b class="n">${N(x.foe)}</b></span>
    <span class="rgs"><span><small>포획</small><b class="n k">${x.cap0}</b></span><span><small>손실</small><b class="n r">${Math.round(x.loss*100)}%</b></span><span><small>카르마</small><b class="n">+${R.k}</b></span></span></button>`}).join('');
- return box3(`<div class="sorR">${xbtn('data-pp=""')}<div class="wkh"><h1>지상 습격</h1><span class="n" title="보내는 병력"><small>병력</small>${N(pl.n)} / ${pl.cap}</span>${C.rationOf(S)?`<span class="n k" title="비상식량 — 손실 −25%"><small>비상식량</small>${C.rationOf(S)}</span>`:''}${away?`<span class="n r">${C.left(S,S.sortieT)}</span>`:''}</div>${top}<div class="rgG">${cards}</div></div>`,'sor3')};
+ return box3(`<div class="sorR">${xbtn('data-pp=""')}<div class="wkh"><h1>지상 습격</h1><span class="n" title="보내는 병력"><small>병력</small>${N(pl.n)} / ${pl.cap}</span>${C.rationOf(S)?`<span class="n k" title="비상식량 — 손실 −25%"><small>비상식량</small>${C.rationOf(S)}</span>`:''}${away?`<span class="n r">${C.left(S,S.sortieT)}</span>`:''}<button class="b3i amg3" data-pp="amb3">${S.amb?'매복 중 '+C.left(S,S.amb.end):'매복 — 기다리면 확정'}</button></div>${top}<div class="rgG">${cards}</div></div>`,'sor3')};
 function bind3k(on,res){
  on('[data-wk]',b=>{const hk=b.dataset.wk,u=jfind(+dp.a);if(u)res(wkPut(hk,u.u));else{wkSel=wkSel===hk?null:hk;draw()}});
  on('[data-wkput]',b=>{const[hk,id]=b.dataset.wkput.split(':');res(wkPut(hk,+id,!!(dp&&dp.t==='dsp')))});
@@ -1483,20 +1483,20 @@ function colCard(){const MET=NAMED().filter(h=>met(h.id)),A=MET.map(h=>({h,c:com
   ${near?`<button class="coln" data-pp="hrec::${near.h.id}"><img src="${P(near.h.id)}" alt=""><span><small>미시청 ${near.c.n-near.c.seen}</small><b>${near.h.name}</b>${pbar(near.c.seen,near.c.n)}</span><i class="n">${near.c.seen}/${near.c.n}</i></button>`:''}</div>`}
 /* 도감：立ち絵の並び */
 V3P.dex=()=>{const L=NAMED().map(h=>({h,m:met(h.id),c:comp(h.id)})).sort((a,b)=>b.m-a.m||b.c.seen-a.c.seen);
- return box3(`<div class="dex3">${xbtn('data-pp=""')}<div class="wkh"><h1>도감</h1><span class="n">${L.filter(x=>x.m).length} / ${L.length}</span><span class="n">장면 ${N(L.reduce((a,x)=>a+x.c.seen,0))} / ${N(L.reduce((a,x)=>a+x.c.n,0))}</span></div>
+ return box3(`<div class="dex3">${xbtn('data-pp=""')}<div class="wkh"><h1>도감</h1><span class="n">${L.filter(x=>x.m).length} / ${L.length}</span><span class="n">장면 ${N(L.reduce((a,x)=>a+x.c.seen,0))} / ${N(L.reduce((a,x)=>a+x.c.n,0))}</span><button class="b3i" data-pp="amb3">${S.amb?'매복 중 '+C.left(S,S.amb.end):'못 만난 아이를 매복으로 노린다'}</button></div>
   <div class="dxg">${L.map(({h,m,c})=>`<button class="dxc ${m?'':'unk'} ${c.seen>=c.n&&c.n?'done':''}" ${m?`data-pp="hrec::${h.id}"`:'disabled'}><img src="${P(h.id)}" alt="" loading="lazy"><b>${m?h.name:'？？？'}</b>${pbar(c.seen,c.n)}<i class="n">${m?c.seen+' / '+c.n:''}</i>${held(h.id)?'<em>보유</em>':''}</button>`).join('')}</div></div>`,'env3 dexb')};
 /* ヒロインの回想：場所ごとに 見た／まだ、見た絵、「보러 가기」 */
 function recList(id){const c=comp(id);return `<div class="rcl">${c.G.map(B=>{const go=B.seen<B.n?goAt(id,B.at):'',sv=B.K.filter(k=>B.s.has(k)).slice(0,6);
   return `<div class="rcr ${B.seen>=B.n?'done':''}"><span class="rcn"><b>${B.nm}</b><i class="n">${B.seen} / ${B.n}</i>${pbar(B.seen,B.n)}</span><span class="rct">${sv.map(k=>`<img src="cg/${id}/${B.codes[k]}.webp" data-rec="cg/${id}/${B.codes[k]}.webp" alt="" loading="lazy">`).join('')}${B.n>sv.length?`<i class="rcu">${ic('lock',14)}<b class="n">${B.n-B.seen}</b></i>`:''}</span>${go?`<button class="b3i" ${go}>보러 가기</button>`:'<span></span>'}</div>`}).join('')}</div>`}
 V3P.hrec=()=>{const id=dp.a,h=GD.heroines.find(x=>x.id===id);if(!h)return '';const c=comp(id);
  return box3(`<div class="f3L"><img src="${P(id)}" alt=""></div><div class="f3R">${xbtn('data-pp="dex"')}<div class="f3h"><h1>${h.name}</h1><small>${({b:'네임드',g:'초월'})[C.tierOf(h)]||'범용'} · 장면 ${c.seen} / ${c.n}</small></div>${pbar(c.seen,c.n)}${recList(id)}</div>`,'file3 hrec3')};
-function bind3r(on,res){bind3r2(on,res);if(typeof bind3s==='function')bind3s(on);if(typeof bind3t==='function')bind3t(on);if(typeof bind3u==='function')bind3u(on);on('[data-hgo]',b=>{const[id,v]=b.dataset.hgo.split(':'),u=held(id);if(!u)return;dp=null;
+function bind3r(on,res){bind3r2(on,res);if(typeof bind3s==='function')bind3s(on);if(typeof bind3t==='function')bind3t(on);if(typeof bind3u==='function')bind3u(on);if(typeof bind3x==='function')bind3x(on);on('[data-hgo]',b=>{const[id,v]=b.dataset.hgo.split(':'),u=held(id);if(!u)return;dp=null;
  if(S.dorm.includes(u)){dsel=u.u;cur='dorm';dp={t:'d',s:v==='train'?'cond':'',a:''};draw();return}
  cur='hub';jsel=u.u;hfile=1;jstep=v==='use'?'use':v==='body'?'body':'file';if(['raise','feed','money'].includes(v))ftab=v;draw()})}
 /* ===== ② 味見（12/18 体験フロー §3②）：범하기 を絵の札で選ぶ（まだ見ていない場面に印）→ 場面の最後に「何が変わったか」の札 ===== */
 const seenHas=(id,f)=>!!((S.seen||{})[id]||{})[f.split('/').pop()];
 function useCards(u,backAttr){const inJ=[...S.jail,...S.pen].includes(u);
- return `<div class="hd"><h1>${u.nm} — 범하기</h1><span class="n d">${u.useN||0}번째까지</span></div>
+ return `<div class="hd"><h1>${u.nm} — 범하기</h1><span class="n d">${u.useN||0}번째까지</span></div>${typeof owLine==='function'?owLine(u):''}
  <div class="uc3">${Object.entries(C.USE).map(([k,U])=>{const p=C.usePrev(S,u,k),kk=k==='all'?'after':k,img=codeCG(u.id,['UH1_'+kk,...(USECG[k]||[])])||P(u.id),nw=img.startsWith('cg/')&&!img.includes('_portrait')&&!seenHas(u.id,img);
   return `<button class="ucc ${k==='all'?'all':''}" data-use="${k}"><img src="${img}" alt="" loading="lazy">${nw?'<em class="ucn">새 장면</em>':''}<span class="uct"><b>${U.nm}</b><small>${k==='all'?'전부':'개발 '+Math.round(u.part[k])} <i class="k">+${U.d}</i></small><small class="r">${p.virgin?'처녀 상실 · ':''}${p.die?'사망 · ':''}공포 +${p.fear} · 내구 −${p.dur}</small></span></button>`}).join('')}</div>
  <div class="pacts">${inJ?'<button class="btn r" data-useeat="1">범한 뒤 그대로 먹기</button>':''}<button class="btn" ${backAttr}>뒤로</button></div>`}
@@ -1527,7 +1527,7 @@ function condRoom(u,back){const F=C.ACTS.finish,cur=u.goal&&F[u.goal]?u.goal:'',
  const hot=new Set(cur?F[cur].acts:[]),card=k=>{const c=C.COND[k];if(!c)return'';const no=C.condBlock(S,u,k)||(busy?`다른 일 진행 중 (${C.left(S,u.busyT)})`:''),d=(c.ch[1]||c.ch[0]).d;
   return `<button class="cc3 ${hot.has(k)?'hot':''} ${no?'off':''} ${c.danger?'red':''}" ${no?'disabled':`data-sc="${k}"`}><img src="${sceneCG(u,k)}" alt="" loading="lazy"><span><b>${c.nm}</b><small>${no||c.sub}</small><span class="fx3">${fxLine(d)}</span></span><i class="n">${C.condCost(S,u,k)} G</i></button>`};
  const K=Object.keys(C.COND),lay=l=>K.filter(k=>(C.COND[k].lay||'skill')===l).sort((a,b)=>hot.has(b)-hot.has(a));
- return `<div class="hd"><h1>${u.nm} — 조련</h1><span class="d">${stageOf(u)} · 복종 ${Math.round(u.obe)} · ${T}</span><span class="trs3">${C.traits(u).map(trBadge).join('')}</span></div>
+ return `<div class="hd"><h1>${u.nm} — 조련</h1><span class="d">${stageOf(u)} · 복종 ${Math.round(u.obe)} · ${T}</span><span class="trs3">${C.traits(u).map(trBadge).join('')}</span></div>${typeof owLine==='function'?owLine(u):''}
  <div class="fn3"><span class="lb">무엇으로 만들까</span><div class="fng3">${fc}</div>${gl}</div>
  <div class="cl3"><span class="lb">마음의 토대 <i class="dd">복종 단계를 올린다</i></span><div class="ccg3">${lay('base').map(card).join('')}</div>
  <span class="lb">길들이기 <i class="dd">쓰임새의 기술 · 마무리의 재료</i></span><div class="ccg3">${lay('skill').map(card).join('')}</div></div>${back}`}
@@ -1561,7 +1561,9 @@ function bind3t(on){on('[data-tutgo]',()=>{try{sessionStorage.setItem('majo_war'
    頭の札（작위の横）＝付けている칭호。押すと 기록 창。取った瞬間は上に金の帯。 */
 const TT3=()=>C.TT,ttlOf=id=>(TT3().TITLES.find(t=>t.id===id)||{}).nm||'';
 function ttlChip(){return S&&S.ttl?`<button class="ttl3" data-pp="rec3" title="칭호 · 기록">「${ttlOf(S.ttl)}」</button>`:''}
-function ttlBanner(L){L.forEach((t,i)=>setTimeout(()=>{const d=document.createElement('div');d.className='tn3';d.innerHTML=`<small>칭호 획득</small><b>「${t.nm}」</b><em>${t.desc}</em>`;document.body.appendChild(d);setTimeout(()=>d.remove(),4200)},i*1400))}
+/* 上の帯は 1 つの列に積む（重ならない） */
+function tnPush(html,cls,ms){let q=document.getElementById('tn3q');if(!q){q=document.createElement('div');q.id='tn3q';document.body.appendChild(q)}const d=document.createElement('div');d.className='tn3 '+(cls||'');d.innerHTML=html;q.appendChild(d);setTimeout(()=>d.remove(),ms||4200)}
+function ttlBanner(L){L.forEach(t=>tnPush(`<small>칭호 획득</small><b>「${t.nm}」</b><em>${t.desc}</em>`))}
 function ttlTick(){if(!S||S.over)return;const nw=C.titleScan(S);if(nw.length){ttlBanner(nw);save()}}
 V3P.rec3=()=>{const T=TT3(),R=T.REC,got=S.ttls||{},G={};Object.entries(R).forEach(([k,r])=>(G[r.grp]=G[r.grp]||[]).push([k,r]));
  const n=T.TITLES.filter(t=>got[t.id]).length;
@@ -1570,6 +1572,53 @@ V3P.rec3=()=>{const T=TT3(),R=T.REC,got=S.ttls||{},G={};Object.entries(R).forEac
  <div class="rc3r">${T.TITLES.map(t=>{const r=R[t.need[0]],v=r?r.get(S):0,ok=!!got[t.id];
   return `<button class="tt3 ${ok?'ok':''} ${S.ttl===t.id?'on':''}" ${ok?`data-ttl="${t.id}"`:'disabled'}><b>${ok||v>0?t.nm:'？？？'}</b><em>${t.desc}</em>${ok?`<small>${S.ttl===t.id?'달고 있음':'달기'}</small>`:`<small class="n">${r?r.nm:''} ${N(Math.min(v,t.need[1]))} / ${N(t.need[1])}</small>${pbar(Math.min(v,t.need[1]),t.need[1])}`}</button>`}).join('')}</div></div></div>`,'rcb3')};
 function bind3u(on){on('[data-ttl]',b=>{S.ttl=b.dataset.ttl;save();draw()})}
+
+/* ===== v3-v：운명의 저울（12/18 案。参考：姫狩りの LAW/CHAOS・ランスの幸／不幸の札）=====
+   結末は確定どおり（真エンド＋ゲームオーバー 3。ヒロイン個別の結末はない【確 12/11・12/15】）。新しい結末は作らない。
+   ここは「今どちらへ傾いているか」を見せるだけ：카르마（協会の目）／작위の階段（真エンド）／공격성（魔王）。
+   増減は core の gmv が理由つきで S.gl に残す。50・80 を越えた瞬間は赤い帯。 */
+const FATE3={
+ karma:{nm:'카르마',sub:'협회의 눈',ic:'skull',end:'협회의 총공격 — 마왕이 직접 나서 전부 죽이고 지상을 지배한다',up:['협회에 팔기 (경매 · VVIP · 장기 · 납품)','대여 · 대회 · 판결 전시회','지상 습격'],dn:['하루가 지날 때마다 −1'],w50:'협회가 던전을 의심하기 시작했다',w80:'협회 토벌대가 움직인다 — 협회 쪽 출구를 잠시 끊어라'},
+ aggr:{nm:'공격성',sub:'마왕',ic:'flame',end:'마왕이 인간계로 나간다 — 인류는 가축이 되고, 간수장은 그냥 간수로 남는다',up:['공물을 바칠 때','집단 처분'],dn:['사흘마다 −1','여마족을 마왕 전속으로 보내기'],w50:'마왕이 지루해하기 시작했다',w80:'마왕이 옥좌에서 일어서려 한다 — 공물을 줄여라'}};
+function fBar(v){return `<div class="fb3"><i style="width:${Math.min(100,v)}%" class="${v>=80?'r':v>=50?'y':''}"></i><s style="left:50%"></s><s style="left:80%"></s></div>`}
+V3P.fate3=()=>{const T=CFG.titles,gl=(S.gl||[]).slice(-12).reverse(),col=k=>{const F=FATE3[k],v=S[k]||0;
+  return `<div class="fc3 ${v>=80?'hot':''}"><small>${F.sub}</small><h2>${ic(F.ic,18)} ${F.nm} <b class="n">${Math.round(v)}</b><i>/ 100</i></h2>${fBar(v)}
+   <div class="fe3"><small>100이 되면</small><p>${F.end}</p></div>
+   <div class="fu3"><small>오르는 일</small>${F.up.map(t=>`<p>▲ ${t}</p>`).join('')}<small>내리는 일</small>${F.dn.map(t=>`<p>▼ ${t}</p>`).join('')}</div></div>`};
+ return box3(`<div class="ft3">${xbtn('data-pp=""')}<div class="wkh"><h1>운명의 저울</h1><span class="n">어느 쪽으로도 넘치지 않게 — 작위를 끝까지 올려 마왕을 쓰러뜨린다</span></div>
+ <div class="fg3">${col('karma')}
+  <div class="fm3" style="background-image:url(${BGI('BG42')})"><div class="fms"></div><small>진짜 결말</small><h2>마왕을 쓰러뜨린다</h2><p>간수장이 던전의 주인이 된다. 협회의 사자가 다시 찾아와 고개를 숙인다.</p>
+   <ol class="fst">${T.map((t,i)=>`<li class="${i<S.title?'d':i===S.title?'n':''}">${t}</li>`).join('')}</ol>
+   <p class="fnx">지금 <b>${T[S.title]}</b>${S.title<T.length-1?` — 다음 <b>${T[S.title+1]}</b>`:''}</p></div>
+  ${col('aggr')}</div>
+ <div class="fl3"><small>최근 변화</small>${gl.length?gl.map(([d,k,n,w])=>`<p><span class="n">${md(d)}</span><b class="${n>0?'up':'dn'}">${FATE3[k].nm} ${n>0?'+':''}${n}</b><em>${w}</em></p>`).join(''):'<p><em>아직 없음</em></p>'}</div></div>`,'ftb3')};
+/* 50・80 を越えた瞬間の知らせ（下がって戻った時はもう一度出す） */
+function fateTick(){if(!S||S.over)return;S.gw=S.gw||{karma:0,aggr:0};let ch=0;['karma','aggr'].forEach(k=>{const v=S[k]||0,b=v>=80?2:v>=50?1:0;if(b>S.gw[k]){const F=FATE3[k];tnPush(`<small>${F.nm} ${b===2?80:50} 돌파</small><b>${b===2?F.w80:F.w50}</b><em>위의 카르마 · 공격성을 눌러 운명의 저울 확인</em>`,'warn',5200)}if(b!==S.gw[k]){S.gw[k]=b;ch=1}});if(ch)save()}
+
+/* ===== v3-w：혹사の見える所（12/18 案。core の owDay／owM）=====
+   쓴 날が続くと札：지침（2 日）→ 혹사 n일（3 日〜。정신 −2/日・대여 수입 −n%）。쉬면 내려간다（숙소なら 내구 회복）。 */
+function owTag(u){const o=(u&&u.ow)||0;if(o<2)return '';const m=Math.round((1-C.owM(u))*100);return o>=3?`<em class="ow3 r" title="정신 −2/일 · 대여 수입 −${m}% · 하루 쉬면 내려간다">혹사 ${o}일</em>`:`<em class="ow3" title="내일도 쓰면 혹사 — 정신이 깎이고 대여 값이 내려간다">지침</em>`}
+function owLine(u){const o=(u&&u.ow)||0;if(o<2)return '';const m=Math.round((1-C.owM(u))*100);return `<div class="owl3 ${o>=3?'r':''}">${o>=3?`<b>혹사 ${o}일째</b> 정신 −2/일 · 대여 수입 −${m}%`:'<b>지쳐 있다</b> 내일도 쓰면 혹사'} — 하루 쉬게 하면 풀린다${S.dorm.includes(u)?' (숙소에서 쉬면 내구 회복)':''}</div>`}
+
+/* ===== v3-x：매복（12/18 案。参考：天下布魔の全域募集＝待ち時間＋札で約束。core の AMB／ambStart／ambDue）=====
+   지상 습격＝나가서 운에 맡긴다／매복＝기다리면 반드시。入口：지상 습격の窓の頭・家の 지상 습격札（매복 중）・도감の頭（지목）。
+   잡히면 그 자리에서 신체검사（draw の S.ambNew）。 */
+let ambPin=null;
+const AMBT={r2:'범용 중급+',r3:'범용 고급+',b:'네임드',pin:'지목'};
+V3P.amb3=()=>{const M=S.amb,A=C.AMB,F=C.ambFree(S,GD),now=C.now(S);
+ const head=`<div class="wkh"><h1>매복</h1><span class="n">협회 헌터가 지나가는 길목에 고블린을 숨긴다 — 기다리면 반드시 잡힌다</span><span class="n"><small>고블린</small>${N(S.troops.gob||0)}</span><button class="b3i" data-pp="sor">지상 습격으로</button></div>`;
+ if(M){const X=A[M.k],h=M.hid&&GD.heroines.find(x=>x.id===M.hid),f=Math.min(1,(now-(M.t0||now))/Math.max(1,M.end-(M.t0||now)));
+  return box3(`<div class="am3">${xbtn('data-pp=""')}${head}<div class="amw" style="background-image:url(${BGI('BG36')})"><div class="ams"></div>
+   ${h?`<img class="amp" src="${P(h.id)}" alt="">`:''}<div class="amt"><small>${X.nm} · 고블린 ${M.gob} 잠복 중</small><h2>${h?h.name:AMBT[M.k]+' 확정'}</h2>
+   <div class="amb"><i style="width:${Math.round(f*100)}%"></i></div><p><b class="n">${C.left(S,M.end)}</b> 남음 — 시간을 빨리 돌리거나 하루를 넘기면 끌려온다</p></div></div></div>`,'amb3b')}
+ const card=k=>{const X=A[k],no=S.gold<X.g?'돈 부족':(S.troops.gob||0)<X.gob?'고블린 부족':(k==='b'||k==='pin')&&!F.length?'남은 네임드 없음':k==='pin'&&!ambPin?'아래에서 고른다':'';
+  return `<button class="amc ${k==='pin'?'pin':''} ${no?'off':''}" ${no?'disabled':`data-amb="${k}"`}><small>${X.h}시간</small><b>${X.nm}</b><em>${X.note}</em><span><i class="n">${N(X.g)} G</i><i class="n">고블린 ${X.gob}</i></span>${no?`<u>${no}</u>`:''}</button>`};
+ const pins=F.slice().sort((a,b)=>!!(S.dex||{})[a.id]-!!(S.dex||{})[b.id]).map(h=>{const m=!!(S.dex||{})[h.id];return `<button class="apn ${m?'':'unk'} ${ambPin===h.id?'on':''}" data-ambpin="${h.id}" title="${h.name}"><img src="${P(h.id)}" alt="" loading="lazy"><b>${h.name}</b>${m?'':'<em>못 만남</em>'}</button>`}).join('');
+ return box3(`<div class="am3">${xbtn('data-pp=""')}${head}<div class="amg">${['r2','r3','b','pin'].map(card).join('')}</div>
+  <div class="aph"><small>지목 매복 — 노릴 네임드 (아직 못 만난 아이가 앞)</small></div><div class="apg">${pins||'<em>남은 네임드가 없다</em>'}</div></div>`,'amb3b')};
+function ambTick(){if(!S||!S.ambNew||dp||cut)return;const L=S.jail.filter(u=>S.ambNew.includes(u.u));S.ambNew=null;if(L.length){dp={t:'in',L};save()}}
+function bind3x(on){on('[data-amb]',b=>{const r=C.ambStart(S,GD,b.dataset.amb,ambPin);toast=r.ok?'매복 시작 — '+C.left(S,r.end)+' 뒤':r.msg;if(r.ok)ambPin=null;save();draw()});
+ on('[data-ambpin]',b=>{ambPin=ambPin===b.dataset.ambpin?null:b.dataset.ambpin;draw()})}
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
@@ -1591,6 +1640,8 @@ if(q.get('p')){const p=q.get('p');pop=p==='hero'?{s:'hero',h:S.specials.find(h=>
 draw();
 /* 12/18 試験：승급欄つきの結果の窓 */if(q.get('wup')){wrep={ok:1,win:1,def:0,foe:'남작 네필라',loss:[['gob',42],['orc',11]],eaten:[],fate:[],lines:['남작 네필라을(를) 꺾었다 — 직속으로 들어온다 (충성 50)','작위: 남작','남작 네필라의 보물고를 털었다 +5000 G · 직할령 매달 +2000 G','지상 습격지가 열렸다 — 대학가 · 환락가 · 업무 지구'],up:{t:1,nm:'남작',treas:5000,dom:2000,tcap:40,reg:['대학가','환락가','업무 지구'],next:'자작 나가라'}};dp={t:'wres'};draw()}
 /* 12/18 試験：開始直後の戦いの案内（tut=1）／勝って戻った所（tut=2） */if(q.get('tut')==='1'){S=C.newGame(GD,777);S.pro=2;cut=null;dp={t:'tut'};draw()}else if(q.get('tut')==='2'){S=C.newGame(GD,777);S.pro=2;cut=null;tutDone({loss:{gob:3}});draw()}
+/* 12/18 試験：운명의 저울（fate=1 → 카르마 55・공격성 83・最近の変化つき） */if(q.get('fate')){S.karma=55;S.aggr=83;S.title=1;S.gl=[[3,'karma',3,'VVIP 출하'],[4,'aggr',6,'공물'],[5,'karma',1,'대여'],[5,'karma',2.4,'지상 습격'],[6,'aggr',-3,'여마족을 마왕 전속으로 보냄'],[7,'karma',1,'경매']];dp={t:'fate3'};draw()}
+/* 12/18 試験：혹사の札（ow=1 → 감옥・숙소の子に 혹사 4일／지침） */if(q.get('ow')){S.jail.forEach((u,i)=>u.ow=[4,2,0][i%3]);S.dorm.forEach((u,i)=>u.ow=[5,2,0][i%3]);draw()}
 /* 12/18 試験：段階が上がり仕上がる調教の一回（?ovl=1） */if(q.get('ovl')&&S.dorm[0]){const u=S.dorm[0];u.obe=46;u.lesson={choke:2};u.goal='choke';u.busyT=0;u.fins={};dsel=u.u;const R=C.cond(S,u.u,'choke',1);if(R.ok){sc={u:u.u,k:'choke',step:9,R};cur='cond';draw()}}
 if(q.get('arr')){arrive3(+q.get('arr')>50?0:+q.get('arr'),3,q.get('arr')==='77'?{r1:3,r2:0,r3:0}:null);dp={t:'in',L:(q.get('arr')>50?S.jail.filter(u=>u.t==='b'):S.jail.filter(u=>u.t!=='o')).slice(-3)};draw()}
 if(q.get('k'))for(const sel of q.get('k').split('|')){const e=sel[0]==='~'?[...document.querySelectorAll('button,[data-pp],[data-go]')].find(x=>x.textContent.includes(sel.slice(1))):document.querySelector(sel);if(!e){document.title='NOSEL '+sel;console.log('NOSEL',sel);break}e.click()}
