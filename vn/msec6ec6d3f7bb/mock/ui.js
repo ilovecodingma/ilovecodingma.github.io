@@ -537,10 +537,13 @@ const LADDER=[{at:0,k:'teach',nm:'교재 대여',npc:'N03_envoy'},{at:20,k:'orga
 const envNext=()=>{const E=C.envOf(S.env||0);return Math.max(0,E.d-S.day)};
 function ladder3(){const r=S.pact?S.rel:-1;return `<div class="lad">${LADDER.map(L=>{const open=r>=L.at,next=!open&&LADDER.find(x=>x.at>r)===L;
   return `<div class="ls ${open?'on':''} ${next?'nx':''}"><img src="${NPCI(L.npc)}" alt=""><b class="n">${L.at}</b><span>${L.nm}</span>${open?'':ic('lock',12)}</div>`}).join('')}</div>`}
+/* 12/18 協会の空き画面：밀약 전でも「협회 의뢰」と「밀약 후 열리는 거래」を出す（企画_クライアントの流れ ③） */
+function asq3(){const Q=C.quests(S).filter(q=>q.from==='협회');return `<div class="asq3"><h4 class="h4">협회 의뢰</h4>${Q.map(q=>`<div class="aq ${q.done?'ok':''}"><b>${q.nm}</b>${bar(q.have,q.need,q.done?'k':'')}<span class="n">${q.have} / ${q.need}</span><em>${q.rw}</em></div>`).join('')||'<i class="none3">의뢰 없음</i>'}
+ <h4 class="h4">관계</h4><div class="aq"><b>${S.pact?'밀약':'밀약 전'}</b><span class="n">${S.pact?S.rel+' / 100':'거래 잠김 · 밀약 필요'}</span></div></div>`}
 function assoc3(){
  /* 密約前：空の面会室。使者が来ていれば会う */
  if(!S.pact){const ev=S.event&&S.event.t==='envoy';return `<div class="as3 pre" style="background-image:url(${BGI('BG41')})"><div class="asv"></div>
-   <div class="asw"><small>헌터 협회 · 면회실</small>${ev?`<button class="asgo" data-pp="ev">${ic('assoc',20)} 사자가 기다린다</button>`:`<b class="n">D-${envNext()}</b><span>다음 사자</span>`}</div>${ladder3()}</div>`}
+   <div class="asw"><small>헌터 협회 · 면회실</small>${ev?`<button class="asgo" data-pp="ev">${ic('assoc',20)} 사자가 기다린다</button>`:`<b class="n">D-${envNext()}</b><span>다음 사자</span>`}</div>${asq3()}${ladder3()}</div>`}
  const u=jfind(jsel),r=S.rel,nx=LADDER.find(x=>x.at>r),cur0=[...LADDER].reverse().find(x=>x.at<=r)||LADDER[0],
   G=k=>N(C.price(S,u,k))+' G',vq=u&&C.verdictQuote(S,u),
   R=[{k:'teach',nm:'교재 대여',img:u&&anyCG(u.id,SENDCG.teach)||NPCI('N03_envoy'),attr:'data-ex="teach"',val:()=>G('teach'),st:'하루 · 돌아옴'},
