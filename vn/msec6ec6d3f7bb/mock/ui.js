@@ -687,7 +687,7 @@ V3P.room=()=>{const u=S.dorm.find(x=>x.u===+dp.s)||S.dorm[0];if(!u){dp=null;retu
 V3P.dlv=()=>{const l=C.dLv(S);
  const card=(L,i)=>{const lv=i+1,cur=lv===l,got=lv<=l,nx=lv===l+1,tOk=S.title>=L.t,fx=[`자리 ${L.seat}`,L.aff?`일과 호감 +${L.aff}`:'',L.dur?`휴식 내구 +${L.dur}`:'',L.ns?`밤 시중 호감 +${L.ns}`:'',L.eve?`결전 전날 +${Math.round(L.eve*100)}%`:''].filter(Boolean);
   const op=(L.open||[]).map(k=>C.ROUT[k].nm);
-  return `<div class="dlc ${cur?'cur':''} ${got?'got':''} ${!got&&!tOk?'lk':''}"><div class="dli" style="background-image:url(${'cg/x_bg/'+L.bg+'.webp'})"><small>Lv ${lv}</small><b>${L.nm}</b></div>
+  return `<div class="dlc ${cur?'cur':''} ${got?'got':''} ${!got&&!tOk?'lk':''}"><div class="dli" style="background-image:url(${'cg/x_bg/'+L.bg+'.webp'})"><small>Lv ${lv}</small><b>${L.nm}</b>${L.tmp?'<i class="tmp">그림 요청</i>':''}</div>
    <ul>${fx.map(x=>`<li>${x}</li>`).join('')}${op.length?`<li class="op">개방 · ${op.join(' · ')}</li>`:''}</ul>
    ${cur?'<em class="st">현재</em>':got?'<em class="st">완료</em>':nx?(tOk?`<button class="b3 r" data-dlvup="1" ${S.gold<L.g?'disabled':''}>확장 ${N(L.g)} G</button>`:`<em class="st lk">${C.CFG.titles[L.t]} 필요</em>`):`<em class="st lk">${C.CFG.titles[L.t]} · ${N(L.g)} G</em>`}</div>`};
  return box3(`${xbtn('data-pp=""')}<div class="wkh"><h1>숙소 단계</h1><span class="n">유지비 ×${(1+.15*(l-1)).toFixed(2)}</span></div><div class="dlcs">${C.DLV.map(card).join('')}</div>`,'dlv3w')};

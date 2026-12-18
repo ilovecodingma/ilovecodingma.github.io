@@ -642,13 +642,13 @@ function seat(S,id,s){(S.demons||[]).forEach(d=>{if(d.seat===s)d.seat=null});con
 const loyStage=l=>l>=100?'반려':l>=80?'부하':l>=50?'인정함':l>=20?'값을 재 봄':'패장';
 /* ══ 企画にあって未実装だった分（12/16）。数値はすべて案 ══ */
 /* 宿舎の席：看守長8 → 男爵15 → 伯爵25（確：席数） */
-/* 12/18 ユーザー「레벨별로 숙소가 점점 좋아지게」【案】숙소 단계 1〜5：작위で開き、돈で上げる。席・背景・일과の効き目・開く일과が増える。
+/* 12/18 ユーザー「레벨별로 숙소가 점점 좋아지게」【案】（「스위트룸은 그거 경매장인데」→ BG14 は경매장・BG15 は VVIP なので使わない。4・5 段は침실の別の一枚で仮） 숙소 단계 1〜5：작위で開き、돈で上げる。席・背景・일과の効き目・開く일과が増える。
    値は各段の合計（累積しない）。背景は仮（現代の部屋の段階絵は要リクエスト） */
 const DLV=[{nm:'창고 방',seat:8,g:0,t:0,aff:0,bg:'PL_room',open:['meal','spar','rest']},
  {nm:'침실',seat:12,g:4000,t:1,aff:1,bg:'PL_dorm',open:['bath']},
  {nm:'개인실',seat:15,g:10000,t:2,aff:2,dur:5,bg:'BG03_dorm',open:['gift']},
- {nm:'고급실',seat:20,g:25000,t:3,aff:3,dur:5,ns:1,bg:'BG15_vvip'},
- {nm:'스위트',seat:25,g:60000,t:4,aff:4,dur:8,ns:1,eve:.15,bg:'BG14_salon'}];
+ {nm:'고급실',seat:20,g:25000,t:3,aff:3,dur:5,ns:1,bg:'BG03b_dorm',tmp:1},
+ {nm:'스위트',seat:25,g:60000,t:4,aff:4,dur:8,ns:1,eve:.15,bg:'BG03b_dorm',tmp:1}];
 const dLv=S=>Math.max(1,Math.min(DLV.length,(S&&S.dlv)||1)),dLvOf=S=>DLV[dLv(S)-1];
 function dormCap(S){return dLvOf(S).seat}
 function rtOpen(S,k){return DLV.slice(0,dLv(S)).some(L=>(L.open||[]).includes(k))}
