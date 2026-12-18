@@ -1499,9 +1499,28 @@ function goal3(){if(S.title>=5)return '';const O=C.warOdds(S),f=O.f,real=C.warRe
    色＝状態（90 우량／75 표준／60 한계／それ未満 불가）。灰色の × ＝摘出済み。「?」＝신체검사 前（§9-5）。hl＝依頼の臓器 */
 const ogCl=v=>v==null?'ogx':v>=90?'og3':v>=75?'og2':v>=60?'og1':'og0';
 const ogSn=(u,doc)=>k=>!!doc||C.ogSeen(S,u,k);
-function ogBody(u,hl,sn){sn=sn||(()=>true);const O=C.ogOf(u),sk=sn('skn')?C.ogVal(u,'skn'):-1,dots=Object.keys(C.ORGANS).map(k=>{const D=C.ORGANS[k],see=sn(k);return(D.pos||[]).map((p,i)=>{const s=(O[k]||[])[i]===undefined?(O[k]||[])[0]:(O[k]||[])[i],v=s?Math.round(s.h):null;
-  return `<g class="ogd ${see?ogCl(v):'ogq'} ${hl===k?'hl':''}"><title>${D.nm}${D.n?(i?' 오른쪽':' 왼쪽'):''} ${!see?'?':v==null?'적출':v}</title><circle cx="${p[0]}" cy="${p[1]}" r="${p[2]}"/>${see&&v==null?`<path d="M${p[0]-p[2]*.6} ${p[1]-p[2]*.6}L${p[0]+p[2]*.6} ${p[1]+p[2]*.6}M${p[0]+p[2]*.6} ${p[1]-p[2]*.6}L${p[0]-p[2]*.6} ${p[1]+p[2]*.6}"/>`:''}</g>`}).join('')}).join('');
- return `<svg class="ogb" viewBox="0 0 120 260"><g class="ogs ${sk<0?'ogq':ogCl(sk)} ${hl==='skn'?'hl':''}"><circle cx="60" cy="18" r="15"/><path d="M54 32h12v10h-12z"/><path d="M36 44Q60 38 84 44L90 96Q86 130 82 150L84 188Q60 196 36 188L38 150Q34 130 30 96Z"/><path d="M36 46L20 110L16 150L23 151L32 112L38 70"/><path d="M84 46L100 110L104 150L97 151L88 112L82 70"/><path d="M38 186L42 250L54 250L58 196M62 196L66 250L78 250L82 186"/></g>${dots}</svg>`}
+/* 12/18 ユーザー「인체 해부 그림으로 하지 그냥 간단하게」：丸 → 臓器の形（正面の解剖図・viewBox 200×430）。左右の臓器は [見て左, 見て右] */
+const OGSH={
+ brn:['M100,12C86,12 78,22 79,34C80,46 90,52 100,52C110,52 120,46 121,34C122,22 114,12 100,12Z'],
+ eye:['M84,58C87,55 93,55 96,58C93,61 87,61 84,58Z','M104,58C107,55 113,55 116,58C113,61 107,61 104,58Z'],
+ thr:['M96,74L104,74L104,114L96,114Z'],
+ lng:['M95,114C80,108 68,118 66,140C64,165 66,184 70,196C80,201 92,197 96,189Z','M105,114C120,108 132,118 134,140C136,165 134,184 130,196C120,200 112,198 108,192C114,182 114,170 106,164Z'],
+ hrt:['M104,152C97,143 86,149 89,161C91,170 100,178 108,186C116,177 123,169 121,159C119,148 109,146 104,152Z'],
+ liv:['M64,196C72,189 100,191 118,198C112,210 96,219 80,223C69,223 63,214 64,196Z'],
+ pan:['M90,228C100,223 116,229 128,233C121,239 104,239 92,237Z'],
+ stm:['M113,199C126,193 139,200 137,214C135,229 124,237 112,235C105,233 104,226 110,224C118,222 122,214 116,208Z'],
+ int:['M78,252C76,240 124,240 122,252C127,263 127,282 117,289C104,295 92,295 82,289C72,281 72,263 78,252Z'],
+ kid:['M74,230C65,232 65,252 74,254C80,254 81,247 78,242C81,238 81,230 74,230Z','M126,230C135,232 135,252 126,254C120,254 119,247 122,242C119,238 119,230 126,230Z'],
+ ute:['M92,296C92,289 108,289 108,296C108,306 104,313 100,319C96,313 92,306 92,296Z'],
+ vag:['M97,319L103,319L103,334L97,334Z'],
+ ana:['M100,338A4,4 0 1 1 99.9,338Z'],
+ bm:['M77,282L85,282L86,360L78,360Z','M115,282L123,282L122,360L114,360Z']};
+const OGDECO='<path class="ogdc" d="M100,14L100,50M86,26C90,30 90,36 86,40M114,26C110,30 110,36 114,40M98,82H102M98,90H102M98,98H102M98,106H102M80,262C88,256 96,268 104,260C112,252 118,266 120,272M80,278C90,272 98,284 108,276C114,272 118,280 118,284M92,296C86,290 81,292 79,297M108,296C114,290 119,292 121,297"/>';
+const OGBODY='M90,66C88,80 84,86 72,90C60,93 52,98 50,110L42,170L36,230L32,262C30,272 34,280 40,276L46,232L54,176L60,132C62,160 64,184 66,202C60,222 56,240 58,262C58,300 66,340 70,380L72,422L88,422L92,300C94,282 98,270 100,268C102,270 106,282 108,300L112,422L128,422L130,380C134,340 142,300 142,262C144,240 140,222 134,202C136,184 138,160 140,132L146,176L154,232L160,276C166,280 170,272 168,262L164,230L158,170L150,110C148,98 140,93 128,90C116,86 112,80 110,66Z';
+function ogBody(u,hl,sn){sn=sn||(()=>true);const O=C.ogOf(u),sk=sn('skn')?C.ogVal(u,'skn'):-1;
+ const org=Object.keys(OGSH).map(k=>{const D=C.ORGANS[k];if(!D)return'';const see=sn(k);return OGSH[k].map((d,i)=>{const s=(O[k]||[])[i]===undefined?(O[k]||[])[0]:(O[k]||[])[i],v=s?Math.round(s.h):null;
+  return `<path class="ogp ${see?ogCl(v):'ogq'} ${hl===k?'hl':''}" d="${d}"><title>${D.nm}${D.n?(i?' 오른쪽':' 왼쪽'):''} ${!see?'? (신체검사)':v==null?'적출':v}</title></path>`}).join('')}).join('');
+ return `<svg class="ogb an" viewBox="0 0 200 430"><ellipse class="ogsk ${sk<0?'ogq':ogCl(sk)} ${hl==='skn'?'hl':''}" cx="100" cy="36" rx="27" ry="33"/><path class="ogsk ${sk<0?'ogq':ogCl(sk)} ${hl==='skn'?'hl':''}" d="${OGBODY}"/><path class="ogbr" d="M76,128C80,146 94,148 98,136M124,128C120,146 106,148 102,136"/>${org}${OGDECO}</svg>`}
 function ogList(u,hl,mini,sn){sn=sn||(()=>true);const L=C.ogSheet(u);
  const row=r=>{if(!sn(r.k))return `<div class="ogr ogq ${hl===r.k?'hl':''}"><b>${r.nm}</b><span class="ogsd"><i class="ogbar ogq"><em>신체검사</em></i></span><span class="n">?</span>${mini?'':'<small class="ogg"></small><small class="ogc"></small>'}</div>`;
   const sd=r.side.map((s,i)=>s?`<i class="ogbar ${ogCl(s.h)}" title="${r.side.length>1?(i?'오른쪽':'왼쪽'):''} ${s.h} / 상한 ${s.m}"><i style="width:${s.h}%"></i><s style="left:${s.m}%"></s></i>`:`<i class="ogbar ogx" title="적출"><em>적출</em></i>`).join('');
