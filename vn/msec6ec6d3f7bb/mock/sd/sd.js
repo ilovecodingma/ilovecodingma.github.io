@@ -226,7 +226,7 @@ function rapier(){const g=new THREE.Group(),bl=new THREE.Mesh(new THREE.BoxGeome
 
 /* ── 실제 모델(GLB) ── */
 const MODELS={};
-async function loadModel(id){if(id in MODELS)return MODELS[id];try{const g=await new GLTFLoader().loadAsync('models/'+id+'.glb');MODELS[id]=g.scene}catch(e){MODELS[id]=null}return MODELS[id]}
+async function loadModel(id){if(id in MODELS)return MODELS[id];try{const g=await new GLTFLoader().loadAsync('models/'+id+'.glb');const P=g.scene.userData&&g.scene.userData.sd3d_rig&&g.scene.userData.sd3d_rig.proj;if(P){const u='models/'+P.tex,t=await new THREE.TextureLoader().loadAsync(u);t.colorSpace=THREE.SRGBColorSpace;t.flipY=false;t.needsUpdate=true;_projTex[u]=t}MODELS[id]=g.scene}catch(e){MODELS[id]=null}return MODELS[id]}
 /* 모델이 GLB scene extras(sd3d_rig)로 자기 설정을 낸다(12/18 세나 3D): ol=외곽선 두께·zo=외곽선 깊이 밀기(살 비침 방지)·skin=피부 셰이더·proj=참고 그림 칠 옮기기(아틀라스 models/<id>_proj.png)·olc=외곽선 색·rapier=레이피어(키 1.22)·notint=머리색 물들이기 안 함 */
 function glbRig(src,tint){const X=(src.userData&&src.userData.sd3d_rig)||{},OW=X.ol||.011;if(X.notint)tint=null;const rig=SkeletonUtils.clone(src),mats=[],B={},add=[];rig.traverse(o=>{if(o.isBone)B[o.name]=o;
   if(o.isSkinnedMesh){const m0=o.material,m=new THREE.MeshToonMaterial({map:m0.map||null,color:m0.map?0xffffff:m0.color,vertexColors:!!o.geometry.attributes.color&&!m0.map,gradientMap:grad});if(tint)m.color.multiply(new THREE.Color(tint));if(X.skin)skinMat(m,{proj:X.proj,base:'models/'});
