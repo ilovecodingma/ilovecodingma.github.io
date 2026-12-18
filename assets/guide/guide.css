@@ -99,7 +99,7 @@ body:has(.art)::before{content:"";position:fixed;left:0;top:0;height:3px;width:1
 .gx-chip{flex:0 0 auto;min-width:84px;font-size:12.5px;font-weight:700;border-radius:6px;padding:2px 8px}
 .gx-ok .gx-chip{background:#e6f4f1;color:#0f766e}.gx-no .gx-chip{background:#f1f5f9;color:#475569}.gx-diff .gx-chip{background:#fef3c7;color:#92400e}
 .gx-t{font-size:15px;line-height:1.6}.gx-t a{color:var(--mu,#475569);font-size:13px}
-td.hl{background:#fef9c3}td.hl b{font-weight:800}
+td.hl{background:rgba(250,204,21,.2)}td.hl b{font-weight:800}
 
 /* 같은 주제에서 많이 찾는 글(2026-11-10): 첫 섹션 뒤, 상자 하나에 링크 2~3줄 */
 .g-more{margin:18px 0 22px;padding:14px 16px 6px;border:1px solid var(--bd,#e2e8f0);border-radius:12px;background:var(--card,#fff)}
@@ -110,4 +110,13 @@ td.hl{background:#fef9c3}td.hl b{font-weight:800}
 .g-more a:hover{text-decoration:underline}
 .g-more .g-more-all{border-top:1px solid var(--bd,#e2e8f0);font-size:14.5px;font-weight:600;color:var(--mu,#475569)}
 @media print{.g-more{display:none}}
-.gs-a{margin:.4em 0 .8em;padding:.6em .8em;background:#f4f8ff;border-left:4px solid #3b6fd8;border-radius:4px;line-height:1.6}
+.gs-a{margin:.4em 0 .8em;padding:.6em .8em;background:rgba(59,111,216,.12);border-left:4px solid #3b6fd8;border-radius:4px;line-height:1.6}
+/* 2026-12-18 모바일: 목차 알약 9개가 세로 380px 를 차지해 본문이 첫 화면에서 밀려남 → 작은 목록 상자로(전 항목은 그대로 보임) */
+@media (max-width:700px){
+body nav.g-toc{display:grid;grid-template-columns:1fr 1fr;column-gap:12px;border:1px solid var(--bd,#e5e7eb);border-radius:12px;padding:6px 12px;margin:10px 0 8px}
+body nav.g-toc a{display:flex;border:0;border-radius:0;background:none;padding:6px 0;font-size:13px;font-weight:600;line-height:1.35;border-bottom:1px dashed var(--bd,#e5e7eb);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;display:block}
+body nav.g-toc a:nth-last-child(-n+2){border-bottom:0}
+body nav.g-toc a i{width:18px;height:18px;font-size:11px;margin-right:4px;vertical-align:-3px}
+.g-src-d summary{cursor:pointer;display:inline}
+}
+.g-src-d{display:inline}.g-src-d summary{display:inline;cursor:pointer;color:var(--pri,#6d28d9);font-weight:600}

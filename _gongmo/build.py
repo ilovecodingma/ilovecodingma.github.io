@@ -475,7 +475,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 <div><b>운영 정보</b><a href="/about/">소개·만드는 방식</a><a href="/corrections/">정정 기록</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></div></nav></div>
 {('<p class="ft-c"><span>외부 채널</span> ' + comm_btns() + '</p>') if COMM_LINKS else ''}
 <p class="ft-n">공고·보도·공개 자료를 AI로 모아 정리했습니다. 정확한 내용은 공식 공고에서 확인하세요. 일부 링크에는 쿠팡 파트너스 수수료가 붙습니다. © 2026 {'가난한 박과장'} · sungprofile.cloud</p></div></footer>{CL_CSS if COMM_LINKS else ''}
-<script defer src="/assets/dday.js?v=1"></script><script defer src="/assets/mydday/mydday.js?v=1"></script><script defer src="/assets/jam/track.js?v=3"></script><script defer src="/assets/jam/hud.js?v=1"></script></body></html>'''
+<script defer src="/assets/dday.js?v=1"></script><script defer src="/assets/mydday/mydday.js?v=1"></script><script defer src="/assets/jam/track.js?v=3"></script><script defer src="/assets/jam/hud.js?v=2"></script></body></html>'''
     doc = RURI_IMG_RX.sub(lambda m_: m_.group(0) if m_.group(1) else '', doc)   # 2026-11-03 사용자 방침: 루리는 메인이 아닌 요소(루리의 한마디 코너)로만. 헤더·푸터·히어로 그림은 뺀다(자산 파일 보존)
     try:
         import hook_exam as _HX
@@ -918,7 +918,7 @@ def ref_pages():
         ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': title, 'description': desc, 'inLanguage': 'ko', 'datePublished': '2026-10-30', 'dateModified': '2026-10-30',
               'mainEntityOfPage': SITE + u, 'author': {'@type': 'Organization', 'name': '루리 줍줍 편집', 'url': SITE + '/'}, 'publisher': {'@type': 'Organization', 'name': NAME, 'url': SITE + '/'}}
         _REFS.append((u, title, desc))
-        page(u, title, desc, f'<p class="bc"><a href="/">홈</a> › <a href="/guide/">가이드</a> › 기준 자료</p><h1>{E(title)}</h1><div class="art">{body}</div><link rel="stylesheet" href="/assets/guide/guide.css?v=9">',
+        page(u, title, desc, f'<p class="bc"><a href="/">홈</a> › <a href="/guide/">가이드</a> › 기준 자료</p><h1>{E(title)}</h1><div class="art">{body}</div><link rel="stylesheet" href="/assets/guide/guide.css?v=10">',
              [('루리 줍줍', '/'), ('가이드', '/guide/'), ('기준 자료', u)], ld)
 
 
@@ -3797,7 +3797,7 @@ def article_enhance(path, body):
         i = body.find('<h2')
         body = body[:i] + nav + body[i:] if i >= 0 else body
     body = re.sub(r'(?<!tblw">)(<table\b.*?</table>)', r'<div class="tblw">\1</div>', body, flags=re.S) if '<div class="tblw"' not in body else body
-    return '<div class="art">' + body + '</div><link rel="stylesheet" href="/assets/guide/guide.css?v=9">'
+    return '<div class="art">' + body + '</div><link rel="stylesheet" href="/assets/guide/guide.css?v=10">'
 
 
 def _hl(t):
@@ -4236,7 +4236,7 @@ def kin_guides():
             rel = (rel + ' · ' if rel else '') + '<a href="/diet/">🥗 다이어트 도우미</a> · <a href="/diet/workout/">🏃 운동 사이클 뽑기</a>'
         body = (f'<p class="bc"><a href="/">홈</a> › <a href="/money/guide/">생활 돈 가이드</a> › {E(g["name"])}</p>' + guide_cover(g) + f'<h1 class="g-h1">{E(g["h1"])}</h1>' + g_meta
                 + f'<div class="g-sum"><b>3줄 요약</b>{_sum3(g["lead"])}</div>'
-                + f'<p class="kwn">기준: {E(g["basis"])}' + (' · 원문 바로가기: ' + ' · '.join(f'<a href="{E(u)}" target="_blank" rel="noopener">{E(n)}</a>' for n, u in g['sources'][:4])) + '</p>' + g_toc + _jr_nav(g, JIDX, GN) + _alert(g) + _g_stats(g) + _g_flow(g) + secs + _g_chart(g) + _jr_box(g, JIDX, GN) + '<section class="gs gs-faq" id="faq"><h2><span class="gs-n">?</span>자주 묻는 질문</h2>' + faq + '</section>'
+                + f'<div class="kwn">기준: {E(g["basis"])}' + (f' · <details class="g-src-d"><summary>원문 바로가기 {min(4, len(g["sources"]))}곳</summary> ' + ' · '.join(f'<a href="{E(u)}" target="_blank" rel="noopener">{E(n)}</a>' for n, u in g['sources'][:4]) + '</details>') + '</div>' + g_toc + _jr_nav(g, JIDX, GN) + _alert(g) + _g_stats(g) + _g_flow(g) + secs + _g_chart(g) + _jr_box(g, JIDX, GN) + '<section class="gs gs-faq" id="faq"><h2><span class="gs-n">?</span>자주 묻는 질문</h2>' + faq + '</section>'
                 + join_cta('apply')
                 + _cite_box(g, f'/money/guide/{g["slug"]}/')
                 + f'<section class="g-src" id="src"><h2>📎 공식 출처</h2><ul class="gm-l">{src}</ul>'
@@ -4244,7 +4244,7 @@ def kin_guides():
                 + _g_appendix(g)
                 + selfdev_block(g['slug'], g.get('title',''))
                 + (f'<aside class="say"><img src="/assets/ruri/o_det_think_s.webp" width="56" height="77" alt="루리" loading="lazy"><div class="bub"><b>루리의 한마디</b><div>{E(g["lury_note"])}</div></div></aside>' if g.get('lury_note') else '')
-                + f'<p class="hm-links">{rel} · <a href="/money/guide/">다른 생활 돈 가이드</a></p>' + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=9">' + (f'<script defer src="{E(g["script"])}"></script>' if g.get('script') else ''))
+                + f'<p class="hm-links">{rel} · <a href="/money/guide/">다른 생활 돈 가이드</a></p>' + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=10">' + (f'<script defer src="{E(g["script"])}"></script>' if g.get('script') else ''))
         _og_g = og_art('guide', g['slug'], _dt_og(g['h1']), '생활 가이드 · ' + g['name'])
         _art_g = {'@context': 'https://schema.org', '@type': 'Article', 'headline': g['title'][:110], 'description': g['desc'], 'inLanguage': 'ko',
                   'mainEntityOfPage': SITE + f'/money/guide/{g["slug"]}/', 'image': SITE + _og_g,

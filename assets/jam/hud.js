@@ -75,7 +75,9 @@
     paint(m);
     try { var o = ld(K); o.a = got; sv(K, o); } catch (e) {}   // 업적도 계정에 같이 저장(track.js 동기화)
   }
-  function mount() { document.body.appendChild(tw); document.body.appendChild(hud); check(true); }
+  // 2026-12-18 사용자 「사이트 디자인 수정」: 검색으로 처음 온 사람에게 XP·레벨업 팝업과 하단 바가 글을 가려 이탈 → 참여한 사람(로그인·문제 풀이·3일 이상 방문)에게만 보인다
+  function engaged(m) { return m.login || m.allSolved > 0 || m.active >= 3; }
+  function mount() { if (!engaged(metrics())) { var h0 = ld(H), m0 = metrics(); h0.xp = m0.xp; h0.lv = m0.lv; sv(H, h0); return; } document.body.appendChild(tw); document.body.appendChild(hud); check(true); }
   if (document.body) mount(); else addEventListener('DOMContentLoaded', mount);
   addEventListener('jam:update', function () { setTimeout(function () { check(false); }, 150); });
 })();
