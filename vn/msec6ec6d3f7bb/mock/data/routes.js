@@ -17,7 +17,7 @@ const ROUTES={
     codes＝場面コードの頭（先に探す）、genres＝ジャンル。no＝送れない等級 */
  routes:[
   {id:'meat',grp:'meat',place:'butcher',nm:'도축장',ex:'meat',genres:['butcher','prep','slaughter'],src:'確 L584⑦'},
-  {id:'cook',grp:'meat',place:'cook',nm:'주방',ex:'cook',genres:['goblin_cook','cook_misc','roast','skewer','spit_series'],src:'確 L584②'},
+  {id:'cook',grp:'meat',place:'cook',nm:'주방',ex:'cook',genres:['goblin_cook','cook_misc','roast','skewer','spit_series','gk'],src:'確 L584②'},
   {id:'ext',grp:'meat',place:'lich',nm:'정제소',ex:'ext',genres:['liquor','juice'],src:'確 L584⑤・絵は仮（エキスの場面は未企画）'},
   {id:'smelt',grp:'meat',place:'smith',nm:'제철소',ex:'smelt',codes:['FX2_in','FX2_before'],genres:['smelting'],src:'確 L584④'},
   {id:'unit',grp:'meat',place:'army',nm:'병영',ex:'unit',genres:['monster_feed'],src:'確 L584③ 魔物の餌'},
@@ -59,7 +59,9 @@ const ROUTES={
   {id:'body',nm:'물 · 관장',genres:['water_feed','enema']},
   {id:'moon',nm:'보름밤 (25단계 전부)',genres:['fullmoon'],codes:['WM1_vag_pov','WM1b_vag_blood','WM1c_breast_crush','WM2_anal_pov','WM2b_anal_prolapse','WM2c_anal_prolapse','WM2d_prolapse_fuck','WM3_throat','WM3b_throat_choke','WM3x_dt_close','WM6_bite','WM7_goblin_drag','WM8_ds','WM8_m','WM8_m2','WM8_p','WM8b_hang_dry','WM9_back_choke','WM11_punch','WM11b_claw','WM12_slam','WM13_creampie'],src:'訂正 12/17 開発経由ユーザー「なぜ3カットなのか」＝genres.json fullmoon の25段階ぜんぶ'},
   {id:'gift',nm:'선물',genres:['gift']},
-  {id:'train',nm:'조교',genres:['torture','gk','pet','pet_after','tx','bug_service','bugs','egg','breeding']},
+  /* 12/18：gk＝ゴブリンの調理（주방へ）・tx＝剥製・pet／pet_after＝愛玩の売却とその後＝出荷の絵。調教の絵ではない（企画_行為の台帳 §7）。調教の専用の絵は data/acts.js の want */
+  {id:'train',nm:'조교',genres:['torture','bug_service','bugs','egg','breeding']},
+  {id:'shipout',nm:'출하 · 박제 · 애완',genres:['tx','pet','pet_after'],src:'案 12/18'},
   {id:'dorm',nm:'숙소',genres:['romance','profile']},
   {id:'end',nm:'폐기 · 처형',genres:['disposal','execution','misc']},
   {id:'show',nm:'교살 쇼 · 납품 주문(VVIP · 명기) · 대회 · 판결 전시회',genres:['strangle'],src:'確 L974 関係80。競売の札からは外した（12/17：競売は競売の絵だけ）'},

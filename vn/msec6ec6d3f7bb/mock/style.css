@@ -1516,3 +1516,29 @@ h1{font:700 24px/1.2 var(--serif);letter-spacing:.04em;background:linear-gradien
 .ucc:hover{border-color:var(--gl);box-shadow:0 0 12px #d8a84a44}.ucc.all{border-color:#6b5230}
 .uct{display:flex;flex-direction:column;gap:2px;padding:6px 8px 8px}.uct b{font-size:14px;color:var(--gl2)}.uct small{font-size:10.5px;color:var(--tx2)}.uct i{font-style:normal}
 .ucn{position:absolute;top:6px;left:6px;font-style:normal;font-size:10.5px;padding:2px 6px;background:#b8452f;color:#fff;border-radius:2px}
+/* 12/18 調教室＝仕上げが先 */
+.fn3{margin:10px 0 6px;padding:10px 12px;border:1px solid #4a3a22;background:linear-gradient(180deg,#1d1610,#120d0a)}
+.fn3 .lb,.cl3 .lb{display:block;font-size:11px;letter-spacing:.12em;color:var(--gl);margin:2px 0 6px}.cl3 .lb i{font-style:normal;margin-left:6px;letter-spacing:0}
+.fng3{display:grid;grid-template-columns:repeat(9,1fr);gap:5px}
+.fn3c{position:relative;display:flex;flex-direction:column;gap:3px;padding:6px 6px 5px;border:1px solid #3a2d1c;background:#15100c;text-align:left;cursor:pointer;min-width:0}
+.fn3c b{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.fn3c small{font-size:10px;color:var(--tx2)}
+.fn3c.on{border-color:var(--gl);box-shadow:0 0 10px #d8a84a55;background:#2a1f12}.fn3c.done{border-color:#4f9a6a}
+.fn3c em{position:absolute;top:-7px;right:4px;font-style:normal;font-size:9.5px;padding:0 5px;background:#2f6b45;color:#dfffe9;border-radius:2px}
+.fn3l{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:8px;font-size:12px}.fn3l .fnn{color:var(--gl2);font-weight:700}
+.fn3l span.k{color:var(--ok)}.fn3l .sp{flex:1}.fn3l .dd{font-size:11px}
+.cl3{max-height:46vh;overflow:auto;padding-right:4px}
+.ccg3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:10px}
+.cc3{display:grid;grid-template-columns:52px 1fr auto;gap:8px;align-items:center;padding:5px 8px 5px 5px;border:1px solid #3a2d1c;background:#15100c;text-align:left;cursor:pointer}
+.cc3 img{width:52px;height:52px;object-fit:cover;object-position:50% 20%;border-radius:2px}
+.cc3 b{display:block;font-size:13px}.cc3 small{display:block;font-size:10.5px;color:var(--tx3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.cc3 .fx3{display:flex;gap:6px;margin-top:2px}.cc3 .fx3 i{font-style:normal;font-size:10.5px}.cc3 .fx3 i.up{color:var(--ok)}.cc3 .fx3 i.dn{color:#ffb38a}
+.cc3>i{font-style:normal;font-size:11px;color:var(--tx2)}
+.cc3:hover:not(.off){border-color:var(--gl)}.cc3.hot{border-color:#b08a41;background:linear-gradient(90deg,#2c2113,#15100c)}.cc3.hot b{color:var(--gl2)}
+.cc3.off{opacity:.45;cursor:default}.cc3.red b{color:#ff9a8a}
+.trs3{display:flex;gap:4px;flex-wrap:wrap}.trb3{font-weight:400;font-size:10.5px;padding:1px 6px;border:1px solid #6b5230;border-radius:10px;color:var(--gl2);background:#221a10;cursor:help}
+.ov3{position:absolute;inset:0;z-index:30;display:flex;align-items:center;justify-content:center;gap:40px;background:radial-gradient(60% 70% at 40% 50%,#2a1d0fdd,#000e);cursor:pointer;animation:ov3in .5s ease-out}
+.ov3 .ovp{height:86%;max-height:760px;object-fit:contain;filter:drop-shadow(0 0 30px #d8a84a55)}
+.ov3 .ovt{max-width:460px}.ov3 small{display:block;color:var(--gl);letter-spacing:.2em;font-size:13px;margin-top:14px}
+.ov3 h2{margin:4px 0 10px;font:700 46px/1.15 serif;color:var(--gl2);letter-spacing:.1em;text-shadow:0 0 24px #d8a84a88}
+.ov3 p{font-size:16px;line-height:1.7;color:var(--tx)}.ov3 .b3i{margin-top:18px}
+@keyframes ov3in{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
