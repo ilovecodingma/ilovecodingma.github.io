@@ -1479,3 +1479,7 @@ h1{font:700 24px/1.2 var(--serif);letter-spacing:.04em;background:linear-gradien
 .mcv{display:flex;justify-content:space-between;align-items:baseline}.mcv i{font-style:normal;color:var(--tx2)}.mcv b{font-size:17px}
 .mcg{font-size:11.5px;color:var(--tx2)}.mcb{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:11.5px;color:#d9b98a}
 .mcd{position:absolute;top:10px;right:10px;font-style:normal;font-size:11px}
+/* 12/18 §11 入荷の札の 選ぶ */
+.cact3{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.cact3 .btn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:8px 12px;min-width:120px;height:auto}
+.cact3 .btn b{font-size:13px}.cact3 .btn small{font-size:10.5px;opacity:.8;white-space:nowrap}
