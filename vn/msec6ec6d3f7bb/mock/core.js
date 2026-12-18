@@ -386,12 +386,15 @@ function feed(S,dUid,id,tell){const d=dormU(S,dUid),it=item(S,id);if(!d||!it||!i
  addLog(S,`${d.nm}에게 ${it.nm}을(를) 먹였다 · ${SNM[it.st]} +${it.gain}${note}${a?' (호감 '+a+')':''}`);return{ok:1,k:it.st,gain:it.gain,a}}
 function power(u){const s=u.st;return Math.round((s.str+s.vit+s.mag+s.agi+s.spi+gearOf(u))*(1+(u.obe>=80?.25:u.obe>=50?.1:0)+u.aff/100)*(u.empty||u.broken||u.limbless?0:1)*(u.fear>60?.8:1))}
 /* 高級貸し出し＝魔族の宴か協会の接待。オレンジは受け取ってもらえない */
-const LEND={banquet:{nm:'마족 연회',mult:1,note:'귀족 적의가 낮아지고 습격이 하루 늦춰집니다 (한 달에 5번까지)'},assoc:{nm:'협회 접대',mult:1.3,note:'협회 관계 +1, 카르마 +0.5. 협회 증오가 40 이상이면 사고가 납니다'}};
+const LEND={banquet:{nm:'마족 연회',mult:1,note:'귀족 적의가 낮아지고 습격이 하루 늦춰집니다 (한 달에 5번까지)'},assoc:{nm:'협회 접대',mult:1.3,note:'협회 관계 +1, 카르마 +0.5. 협회 증오가 40 이상이면 사고가 납니다'},
+ /* 12/18 ジャンル textbook（교보재・協会側）の出口。헌터 양성소の解剖・実習の教材として貸す */
+ tbook:{nm:'협회 교보재',mult:1.15,note:'헌터 양성소의 해부 · 실습 시간에 교재로 빌려준다. 복종 50 이상 · 협회 관계 +1 · 수치 −8'}};
 function lendPrice(S,u,w){return Math.round(lendPrice0(S,u,w)*(1+.1*rbL(S,'lend')))}
 function lendPrice0(S,u,w){const pt=(u.part.mouth+u.part.breast+u.part.vag+u.part.anal)/4;return Math.round(value(u)*.3*(1+pt/50)*(1+(100-u.shame)/300)*(1+S.market.rent/100)*LEND[w||'banquet'].mult*(has(u,'처녀')?1.2:1)*(has(u,'거유')?1.1:1)*(traits(u).some(t=>t.startsWith('명기'))?1.5:1)*(u.int>=70?1:.7)*owM(u))}
-function lend(S,uid,w){w=w||'banquet';if(w==='assoc'&&!aOpen(S,'lendAssoc'))return aMsg(S,'lendAssoc');const i=S.dorm.findIndex(u=>u.u===uid);if(i<0)return{ok:0};const u=S.dorm[i];if(u.t==='o')return{ok:0,msg:'주황 등급은 연회와 접대에 보낼 수 없습니다'};if((u.busyT||0)>now(S))return{ok:0,msg:`다른 일을 하는 중입니다 (${left(S,u.busyT)} 남음)`};if(u.dur<=30)return{ok:0,msg:'내구가 부족합니다. 체력 훈련으로 올릴 수 있습니다'};
+function lend(S,uid,w){w=w||'banquet';if((w==='assoc'||w==='tbook')&&!aOpen(S,'lendAssoc'))return aMsg(S,'lendAssoc');if(w==='tbook'&&(dormU(S,uid)||{}).obe<50)return{ok:0,msg:'복종 50(순종) 이상이어야 교재로 얌전히 누워 있는다'};const i=S.dorm.findIndex(u=>u.u===uid);if(i<0)return{ok:0};const u=S.dorm[i];if(u.t==='o')return{ok:0,msg:'주황 등급은 연회와 접대에 보낼 수 없습니다'};if((u.busyT||0)>now(S))return{ok:0,msg:`다른 일을 하는 중입니다 (${left(S,u.busyT)} 남음)`};if(u.dur<=30)return{ok:0,msg:'내구가 부족합니다. 체력 훈련으로 올릴 수 있습니다'};
  let g=lendPrice(S,u,w),bad=0;owUse(S,u);u.lentN=(u.lentN||0)+1;S.dorm.splice(i,1);u.aff=Math.max(0,u.aff-4);u.used=1;if(u.tr)u.tr=u.tr.filter(t=>t!=='처녀');u.dur=Math.max(1,u.dur-Math.round(25*(1-Math.max(u.part.mouth,u.part.breast,u.part.vag,u.part.anal)/200)*(has(u,'튼튼')?.8:has(u,'허약')?1.2:1)));S.market.rent=Math.max(CFG.marketMin,S.market.rent-2);
  if(w==='assoc'){const acc=ACC[u.truth||0];if(u.hate>=40||(acc&&rng(S)<acc)){bad=1;gmv(S,'karma',(1),'대여');g=0;S.rel=Math.max(0,S.rel-5);addLog(S,`${u.nm} 협회 접대에서 사고 — 관계 −5`,'r')}else{S.rel=Math.min(100,S.rel+1+sk(S,'tie'));gmv(S,'karma',(.5),'대여')}u.truth=Math.min(3,(u.truth||0)+1)}
+ else if(w==='tbook'){S.rel=Math.min(100,S.rel+1);u.shame=Math.max(0,u.shame-8);gmv(S,'karma',(.3),'대여')}
  else{const m=Math.floor((S.day-1)/30);if(S.bqM!==m){S.bqM=m;S.bqN=0}if(S.bqN<5){S.bqN++;S.raidD++}hostAdd(S,-2)}
  S.gold+=g;S.out.push({u,back:S.day+1,dorm:1});if(!bad)addLog(S,`${u.nm} ${LEND[w].nm} +${g}G`);check(S);return{ok:1,g,bad}}
 
