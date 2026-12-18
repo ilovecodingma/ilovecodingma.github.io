@@ -634,6 +634,62 @@ V3P.pick=()=>{const L=[...S.jail].sort((a,b)=>C.value(b)-C.value(a)),full=S.dorm
  return box3(`${xbtn('data-pp=""')}<div class="pk3"><h2>숙소 배정 <small>${S.dorm.length} / ${C.dormCap(S)}</small></h2>
   ${L.length?`<div class="pkg">${L.map(r=>`<button class="pkc" data-jsel="${r.u}" data-do="dorm" ${full?'disabled':''}><img src="${jimg(r)}" alt="" loading="lazy"><i class="ct ${T(r).cl}"></i><b>${r.nm}</b><small>${T(r).nm} · 복종 ${Math.round(r.obe||0)}</small></button>`).join('')}</div>`:`<p class="pke">배정할 인원이 없습니다. 다음 입하 08:00</p>`}</div>`,'pick3')};
 
+/* 12/18 ユーザー「숙소가 없구나 아직」→【確】공용 방 + 개인 방（企画_宿舎_v2.md）。
+   공용 방＝숙소の部屋に住む子たち（지급 평상복の一枚）。押すと 개인 방：인사・일과（1 日 1 回）・밤 시중（夜だけ）・숙소 장면。
+   ここで上げた 호감・복종 は 전투력 に入る（개인 방に内訳を出す）。前の席の一覧は「목록」で残す */
+const dorm0=SCR.dorm;if(!IC.plus)IC.plus='<path d="M12 5v14M5 12h14"/>';if(!IC.lock)IC.lock='<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>';
+const dmImg=(id,c)=>`cg/${id}/${c}.webp`;
+const dWear=u=>{const L=C.DMR[u.id]||[],w=L.find(s=>s.k==='d_wear'&&s.i)||L.find(s=>s.k==='d_sleep'&&s.i);return w?dmImg(u.id,w.c):P(u.id)};
+let rmMsg=null;
+function dormRoom(){if(S.dview==='list')return dorm0().replace('<i class="sp"></i>','<i class="sp"></i><button class="b3i" data-dview="room">방</button>');
+ const cap=C.dormCap(S),night=C.isNight(S),D=C.deckOf(S),inDeck=u=>['f','b','r'].some(k=>D[k].includes(u.u));
+ const todo=S.dorm.filter(u=>u.rtD!==S.day).length,nOk=u=>night&&u.nsD!==S.day&&C.nStage(u)>0,nN=S.dorm.filter(nOk).length;
+ const fig=(u,i)=>{const L=C.dmList(S,u.id),op=L.filter(s=>s.open).length;
+  return `<button class="drp" data-room="${u.u}" style="--d:${i*.05}s"><i class="bub">${u.vD===S.day?C.obeNm(u):'…'}</i><img src="${dWear(u)}" alt="" loading="lazy">
+   <span class="pl"><b>${u.nm}</b><small>${C.obeNm(u)} · 호감 ${Math.round(u.aff)}${L.length?` · 장면 ${op}/${L.length}`:''}</small></span>
+   <span class="bd">${inDeck(u)?'<em class="dk">별동대</em>':''}${u.entry?'<em class="en">엔트리</em>':''}${u.eve?'<em class="ev">결전 전날</em>':''}${u.rtD!==S.day?'<em class="td">일과</em>':''}${nOk(u)?'<em class="nt">밤</em>':''}</span></button>`};
+ const back=S.dorm.slice(5),front=S.dorm.slice(0,5);
+ const emp=Math.max(0,cap-S.dorm.length);
+ return `<div class="dr3 ${night?'night':''}"><div class="drbg" style="background-image:url(cg/x_bg/PL_dorm.webp)"></div>
+  <div class="drh"><h1>숙소</h1><span class="n">${S.dorm.length} / ${cap}</span><span class="n dme">일과 ${todo}</span>${night?`<span class="n dme nt">밤 시중 ${nN}</span>`:''}<span class="n dme r">유지비 −${N(C.dormUpSum(S))} G/일</span><i class="sp"></i>
+   <button class="b3i" data-dview="list">목록</button><button class="b3i" data-pp="pick">${ic('plus',14)}배정 ${emp?`<b class="n">${emp}</b>`:''}</button></div>
+  <div class="drf">${back.length?`<div class="drw b">${back.map((u,i)=>fig(u,i+5)).join('')}</div>`:''}<div class="drw f">${front.map(fig).join('')||'<p class="dd">숙소가 비어 있다 — 감옥의 아이를 배정</p>'}</div></div></div>`}
+SCR.dorm=dormRoom;
+/* 개인 방 */
+V3P.room=()=>{const u=S.dorm.find(x=>x.u===+dp.s)||S.dorm[0];if(!u){dp=null;return ''}dp.s=u.u;
+ const L=C.dmList(S,u.id),op=L.filter(s=>s.open),night=C.isNight(S),done=u.rtD===S.day;
+ const pick=op.find(s=>s.c===dp.a&&s.i)||[...op].reverse().find(s=>s.i&&!s.nude)||null,img=pick?dmImg(u.id,pick.c):dWear(u);
+ const ob=u.obe>=80?25:u.obe>=50?10:0,pw=C.power(u);
+ const rt=Object.entries(C.ROUT).map(([k,R])=>{const fx=['호감 +'+R.aff,R.spi?'정신 +'+R.spi:'',R.dur?'내구 +'+R.dur:'',R.stat?'능력 +1':''].filter(Boolean).join(' · ');
+  return `<button class="rmt ${done?'off':''} ${S.gold<R.g?'off':''}" data-rtn="${k}"><b>${R.nm}</b><small>${fx}</small><i class="n">${R.g?N(R.g)+' G':'무료'}</i></button>`}).join('');
+ const st=C.nStage(u),ns=!night?'밤에만':u.nsD===S.day?'오늘 밤 끝':!st?'복종 30 필요':'';
+ const nsx=st?C.NSTG[st-1][1]:'밤 시중',eve=S.raidD<=1;
+ const thumbs=L.map(s=>s.open?(s.i?`<button class="rms ${pick&&pick.c===s.c?'on':''}" data-dmv="${s.c}"><img src="${dmImg(u.id,s.c)}" alt="" loading="lazy"><small>${s.ko}</small></button>`:`<span class="rms wait"><small>${s.ko}</small><i>그림 대기</i></span>`)
+  :`<span class="rms lock">${ic('lock',14)}<small>${s.req}</small></span>`).join('');
+ const i=S.dorm.indexOf(u),nx=S.dorm[(i+1)%S.dorm.length],pv=S.dorm[(i-1+S.dorm.length)%S.dorm.length];
+ return box3(`<div class="rmL" style="background-image:url(cg/x_bg/BG03_dorm.webp)"><img src="${img}" alt="">${pick?`<em class="rmc">${pick.ko}</em>`:''}
+   ${S.dorm.length>1?`<button class="rmn p" data-room="${pv.u}" title="${pv.nm}">‹</button><button class="rmn n" data-room="${nx.u}" title="${nx.nm}">›</button>`:''}</div>
+  <div class="rmR">${xbtn('data-pp=""')}
+   <div class="rmh"><h1>${u.nm}</h1><span class="tg ${T(u).cl}">${T(u).nm}</span><span class="tg">${C.obeNm(u)}</span></div>
+   <p class="rml">${rmMsg||C.dLine(S,u)}</p>
+   <div class="rmb"><div><small>호감</small>${bar(u.aff,100,'k')}<b class="n">${Math.round(u.aff)}</b></div><div><small>복종</small>${bar(u.obe,100,'r')}<b class="n">${Math.round(u.obe)}</b></div>
+    <div class="rmp"><small>전투력</small><b class="n">${N(pw)}</b><span>호감 +${Math.round(u.aff)}% · 복종 +${ob}%${u.eve?' · 결전 전날 +10%':''}</span></div></div>
+   <h3>일과 <small>${done?'오늘 끝':'하루 1번'}</small></h3><div class="rmts">${rt}</div>
+   <h3>밤 시중 <small>${night?'밤':'낮'}</small></h3>
+   <button class="rmt ns ${ns?'off':''}" data-ns="1"><b>${nsx}</b><small>${ns||(['','복종 +3 · 호감 +2','복종 +2 · 호감 +3','복종 +1 · 호감 +4'][st])}${!ns&&eve?' · <em>결전 전날 밤 — 전투력 +10%</em>':''}</small></button>
+   ${L.length?`<h3>숙소 장면 <small>${op.length} / ${L.length}</small></h3><div class="rmss">${thumbs}</div>`:''}
+   <div class="rmf"><button class="b3i" data-dp2="cond">조련</button><button class="b3i" data-dp2="train">훈련</button><button class="b3i" data-dp2="lend">대여</button><button class="b3i" data-dp2="gear">장비</button><button class="b3i" data-dp2="file">파일</button></div>
+  </div>`,'room4')};
+function rmOpenTxt(r){const o=(r.open||[]).map(s=>s.ko);return o.length?` <em class="rmo">장면 개방 — ${o.join(' · ')}</em>`:''}
+function bind3dr(on){
+ on('[data-dview]',b=>{S.dview=b.dataset.dview==='list'?'list':'room';save();draw()});
+ on('[data-room]',b=>{const id=+b.dataset.room,r=C.visit(S,id);dp={t:'room',s:id,a:''};rmMsg=(r.novel?r.novel:r.line)+rmOpenTxt(r);save();draw()});
+ on('[data-rtn]',b=>{const r=C.routine(S,+dp.s,b.dataset.rtn);if(!r.ok){toast=r.msg;draw();return}rmMsg=`<b>${r.nm}</b> — ${r.fx}${r.novel?'<br>'+r.novel:''}${rmOpenTxt(r)}`;save();draw()});
+ on('[data-ns]',b=>{const r=C.nightServe(S,+dp.s);if(!r.ok){toast=r.msg;draw();return}rmMsg=`<b>${r.nm}</b> — ${r.fx}${r.eve?' · 결전 전날 밤':''}${r.novel?'<br>'+r.novel:''}${rmOpenTxt(r)}`;const n=(r.open||[]).find(s=>s.i);if(n)dp.a=n.c;save();draw()});
+ on('[data-dmv]',b=>{dp.a=b.dataset.dmv;draw()});
+ on('[data-dp2]',b=>{const k=b.dataset.dp2;dsel=+dp.s;rmMsg=null;dp={t:'d',s:k==='file'?'file':k};draw()});
+}
+
 /* ===== v3-e：編成（盤に並べる）・部隊（札）===== */
 let dksel=null;
 function deck3(){const D=C.deckOf(S),where=id=>['f','b','r'].find(k=>D[k].includes(id)),cr=C.carryOf(S),weak=C.BOSS[Math.min(S.title,4)].weak,CAP={f:2,b:3,r:4},NM={f:'앞',b:'뒤',r:'예비'};
@@ -1490,7 +1546,7 @@ function recList(id){const c=comp(id);return `<div class="rcl">${c.G.map(B=>{con
   return `<div class="rcr ${B.seen>=B.n?'done':''}"><span class="rcn"><b>${B.nm}</b><i class="n">${B.seen} / ${B.n}</i>${pbar(B.seen,B.n)}</span><span class="rct">${sv.map(k=>`<img src="cg/${id}/${B.codes[k]}.webp" data-rec="cg/${id}/${B.codes[k]}.webp" alt="" loading="lazy">`).join('')}${B.n>sv.length?`<i class="rcu">${ic('lock',14)}<b class="n">${B.n-B.seen}</b></i>`:''}</span>${go?`<button class="b3i" ${go}>이동</button>`:'<span></span>'}</div>`}).join('')}</div>`}
 V3P.hrec=()=>{const id=dp.a,h=GD.heroines.find(x=>x.id===id);if(!h)return '';const c=comp(id);
  return box3(`<div class="f3L"><img src="${P(id)}" alt=""></div><div class="f3R">${xbtn('data-pp="dex"')}<div class="f3h"><h1>${h.name}</h1><small>${({b:'네임드',g:'초월'})[C.tierOf(h)]||'범용'} · 장면 ${c.seen} / ${c.n}</small></div>${pbar(c.seen,c.n)}${recList(id)}</div>`,'file3 hrec3')};
-function bind3r(on,res){bind3r2(on,res);if(typeof bind3s==='function')bind3s(on);if(typeof bind3t==='function')bind3t(on);if(typeof bind3u==='function')bind3u(on);if(typeof bind3x==='function')bind3x(on);if(typeof bind3w==='function')bind3w(on);if(typeof bind3y==='function')bind3y(on);if(typeof bind3t2==='function')bind3t2(on);if(typeof g1Hi==='function')g1Hi();on('[data-hgo]',b=>{const[id,v]=b.dataset.hgo.split(':'),u=held(id);if(!u)return;dp=null;
+function bind3r(on,res){bind3r2(on,res);if(typeof bind3s==='function')bind3s(on);if(typeof bind3t==='function')bind3t(on);if(typeof bind3u==='function')bind3u(on);if(typeof bind3x==='function')bind3x(on);if(typeof bind3w==='function')bind3w(on);if(typeof bind3y==='function')bind3y(on);if(typeof bind3t2==='function')bind3t2(on);if(typeof bind3dr==='function')bind3dr(on);if(typeof g1Hi==='function')g1Hi();on('[data-hgo]',b=>{const[id,v]=b.dataset.hgo.split(':'),u=held(id);if(!u)return;dp=null;
  if(S.dorm.includes(u)){dsel=u.u;cur='dorm';dp={t:'d',s:v==='train'?'cond':'',a:''};draw();return}
  cur='hub';jsel=u.u;hfile=1;jstep=v==='use'?'use':v==='body'?'body':'file';if(['raise','feed','money'].includes(v))ftab=v;draw()})}
 /* ===== ② 味見（12/18 体験フロー §3②）：시식 を絵の札で選ぶ（まだ見ていない場面に印）→ 場面の最後に「何が変わったか」の札 ===== */
