@@ -31,10 +31,14 @@ function newGame(GD,seed){const S={v:2,seed:seed||12345,day:1,hm:480,acts:3,cnt:
  Object.keys(CFG.exits).forEach(k=>S.market[k]=0);
  intake(S,GD,5);{const h=GD.heroines.find(x=>x.id==='sakura');if(h&&h.portrait&&!S.taken.sakura){S.taken.sakura=1;S.jail.unshift(makeUnit(S,h))}}S.pro=1;addLog(S,'간수장으로 부임했다. 감옥에 첫 재고가 들어왔다.');return S}
 function addLog(S,t,c){S.log.unshift({d:S.day,t,c:c||''});if(S.log.length>200)S.log.pop()}
+/* 12/18 ユーザー「범용 일반 아니라 범용들과 소모품들도 랜덤으로 이름 부여」：汎用・消耗品（フリー）は名前を振る。種類名（범용 일반 1・짐꾼…）は u.kind に残す。
+   ネームドの名前・「루카」は使わない */
+const GNM=['유이','미유','아오이','리코','나나미','카나','마이','아야','레나','유나','하루카','치히로','사야','마나','에리','아즈사','유즈','카에데','노아','모모','사키','아카리','츠바사','호노카','미나미','아스카','유카','마유','리사','에마','아이','카호','메이','나츠키','치카','하나','스즈','토모카','유리','레이','미즈키','사나','코코로','아키','후유','마코','리오','키라','쿠루미','시오리','나기사','미키','유키','아유미','소라','카린','모에','마리','이즈미','와카바','치사토','루리','사요','히카리','니나','코토네','미레이','아마네','세리','하즈키'];
+function randNm(S){const used=new Set([...S.jail,...S.pen,...S.dorm,...(S.out||[]).map(o=>o.u).filter(Boolean)].map(u=>u.nm)),free=GNM.filter(n=>!used.has(n)),L=free.length?free:GNM,hh=(Math.imul((S.seed||1)>>>0,2654435761)^Math.imul(S.uid||1,40503))>>>0,n=L[hh%L.length];return free.length?n:n+' '+(2+hh%8)}/* 本編の乱数（rng）は使わない＝他の結果を変えない */
 function makeUnit(S,h){const t=tierOf(h),T=CFG.tier[t],st={},ty=CFG.types[ri(S,0,CFG.types.length-1)];
  ['str','vit','mag','agi','spi'].forEach(k=>st[k]=Math.max(3,Math.round(T.stat*(.55+rng(S)*.9))));
  const hi={검:'str',창:'str',방패:'vit',활:'agi',술:'mag',유:'spi',패:'vit'}[ty];st[hi]=Math.round(st[hi]*1.35)+6;for(const k in st)st[k]=Math.min(st[k],Math.round(CFG.cap[t]*.8));
- return{u:S.uid++,id:h.id,nm:h.name,t,ty,st,dur:T.dur,durMax:T.dur,int:ri(S,55,95),aff:0,obe:ri(S,5,25)+10*rbL(S,'obe0'),shame:ri(S,70,100),fear:ri(S,10,30),hate:0,tr:bornTraits(S,h,t),part:{mouth:0,breast:0,vag:0,anal:0},busy:0,in:S.day,entry:0}}
+ const gen=t!=='b'&&t!=='g';return{u:S.uid++,id:h.id,nm:gen?randNm(S):h.name,kind:gen?h.name:undefined,t,ty,st,dur:T.dur,durMax:T.dur,int:ri(S,55,95),aff:0,obe:ri(S,5,25)+10*rbL(S,'obe0'),shame:ri(S,70,100),fear:ri(S,10,30),hate:0,tr:bornTraits(S,h,t),part:{mouth:0,breast:0,vag:0,anal:0},busy:0,in:S.day,entry:0}}
 /* ── 畜舎（12/17 ユーザー）──
    消耗品（オレンジ）は分類しない＝捕まえて来て、牢ではなく畜舎に縛っておき、欲しい所へ「納品」する。汎用も畜舎に入れられる（入荷の分類・牢から）。数で持ち、数で動かす。
    畜舎は体力と健康が急激に悪くなる（確）。汎用と消耗品は使い道が違うので調教のやり方も別（確）。協会が開いた時の「調教して送る」は1〜2回の調教で満たせる低さ（確）。数値は案 */
