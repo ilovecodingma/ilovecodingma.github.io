@@ -1464,3 +1464,18 @@ h1{font:700 24px/1.2 var(--serif);letter-spacing:.04em;background:linear-gradien
 .wup3 h2{margin:2px 0 8px;font:700 24px/1.1 var(--serif);color:var(--gl2);letter-spacing:.12em}
 .wupl{display:flex;flex-wrap:wrap;gap:8px 18px}.wupl span{display:flex;flex-direction:column}.wupl small{font-size:10.5px;color:var(--tx3)}.wupl b{font-size:15px}
 .wupn{margin:8px 0 0;font-size:12px;color:var(--tx2)}
+/* 12/18 §11 扉の結果の見せ方 */
+.gp3{font-style:normal;font:700 12px/1 var(--num,inherit);padding:3px 6px;border-radius:2px;background:#0d0a08;white-space:nowrap}
+.gp3.k{color:#7fe0a0;box-shadow:0 0 0 1px #2f6b45}.gp3.r{color:#ff8a7a;box-shadow:0 0 0 1px #7a2f28}
+.ub3{display:flex;flex-direction:column;gap:6px;margin:10px 0}
+.ub3r{display:grid;grid-template-columns:54px 1fr auto auto;align-items:center;gap:12px;padding:6px 12px 6px 6px;border:1px solid #4a3a22;background:linear-gradient(90deg,#261d15,#15100c);text-align:left;cursor:pointer}
+.ub3r:hover{border-color:var(--gl)}.ub3r.off{opacity:.45;cursor:default}
+.ub3r>img,.ub3r>i:first-child{width:54px;height:54px;object-fit:cover;border-radius:2px}
+.ubn b{display:block;font-size:14px}.ubn small,.ubv small{font-size:11px;color:var(--tx3)}.ubv{text-align:right}.ubv b{display:block;font-size:13px}
+.mc3{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
+.mc3c{position:relative;display:flex;flex-direction:column;gap:4px;padding:10px 12px;border:1px solid #4a3a22;background:linear-gradient(160deg,#2a2017,#130e0a);text-align:left;cursor:pointer}
+.mc3c:hover{border-color:var(--gl);box-shadow:0 0 12px #d8a84a33}
+.mc3c>b{font-size:15px;color:var(--gl2)}.mc3c>small{font-size:11px;color:var(--tx3);min-height:28px}
+.mcv{display:flex;justify-content:space-between;align-items:baseline}.mcv i{font-style:normal;color:var(--tx2)}.mcv b{font-size:17px}
+.mcg{font-size:11.5px;color:var(--tx2)}.mcb{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:11.5px;color:#d9b98a}
+.mcd{position:absolute;top:10px;right:10px;font-style:normal;font-size:11px}
