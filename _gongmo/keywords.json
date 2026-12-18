@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-18 11:00",
+ "updated": "2026-12-18 12:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -31019,6 +31019,58 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/kgm-kia-tasman-2027-price-trim/",
+   "registered": "2026-12-18",
+   "expires": ""
+  },
+  {
+   "query": "봉화 분천 산타마을 2026~27",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/bonghwa-buncheon-santa-village-2026-27-schedule-train/",
+   "registered": "2026-12-18",
+   "expires": ""
+  },
+  {
+   "query": "연말연시 분리배출 가이드",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/christmas-tree-new-year-waste-sorting-guide-2026/",
+   "registered": "2026-12-18",
+   "expires": ""
+  },
+  {
+   "query": "보험 해약환급금 조회·해지 손실",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/insurance-surrender-value-check-cancel-loss-guide/",
+   "registered": "2026-12-18",
+   "expires": ""
+  },
+  {
+   "query": "김하성 계약·연봉 현황",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/kim-ha-seong-contract-salary-2027/",
    "registered": "2026-12-18",
    "expires": ""
   },
