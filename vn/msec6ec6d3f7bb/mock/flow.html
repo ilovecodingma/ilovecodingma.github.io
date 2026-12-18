@@ -43,7 +43,7 @@ h1{margin:0 0 2px;font:700 22px/1.2 serif;letter-spacing:.14em;color:var(--gl2)}
  <h1>プレイヤー体験フロー</h1>
  <div class="sub">スキーマ＝プレイヤー。「このゲームで何を楽しめるか」→ 楽しみごとの旅路 → その一歩の画面。一歩を押すと右にモックのその画面が開く。正本の文書：企画_プレイヤー体験フロー.md</div>
  <div class="who">
-  <span><b>手に入れる</b>新しい子が来る高揚</span><span><b>好きにする</b>犯す・堕とす・使い潰す</span><span><b>目に見える</b>CG・表情・金と兵</span><span><b>推しで勝つ</b>敵の女魔族を捕らえる</span><span><b>集めきる</b>場面のコンプ</span>
+  <span><b>手に入れる</b>新しい子が来る高揚</span><span><b>好きにする</b>犯す・従わせる・使い潰す</span><span><b>目に見える</b>CG・表情・金と兵</span><span><b>推しで勝つ</b>敵の女魔族を捕らえる</span><span><b>集めきる</b>場面のコンプ</span>
  </div>
  <div class="leg"><span class="mk ok">● 通る</span><span class="mk wk">▲ 弱い</span><span class="mk ng">✕ 切れている</span><span>（目標：どの楽しみも 2 タップで始まり、最後に見返りと次への橋）</span></div>
  <div id="lanes"></div>
@@ -70,7 +70,7 @@ const LANES=[
   {nm:'범하기',see:'2 タップ以内',u:W,k:['.cell[data-hsel]','[data-js=use]'],m:'ok'},
   {nm:'部位を絵で選ぶ',see:'入・胸・膣・尻・全部の札／まだ見ていない場面に「새 장면」→ その部位の CG 連番',u:W,k:['.cell[data-hsel]','[data-js=use]'],m:'ok'},
   {nm:'何が変わったか',see:'場面の最後に 처녀・공포 +・복종 +・개발 + の札',u:W,k:['.cell[data-hsel]','[data-js=use]','[data-use=vag]'],m:'ok'}]},
- {id:'break',nm:'③ 堕とす',feel:'変わっていくのを見る',tap:'3 タップ',to:['fight','use','all'],S:[
+ {id:'break',nm:'③ 従わせる',feel:'言うことを聞くようになっていく',tap:'3 タップ',to:['fight','use','all'],S:[
   {nm:'숙소の子',see:'誰が空いているか・服従の段階',u:W,k:['#tabs [data-s=dorm]'],m:'ok'},
   {nm:'その子の記録',see:'タブは 키우기／쓰기／돈／회상・범하기 はいつも横に',u:W+'&pp=d',m:'ok'},
   {nm:'何にするか → 科目',see:'仕上げの札 9（進み %）→ 効く科目が光る・科目ごとに上がる値',u:W+'&pp=d:cond',k:['[data-goal=choke]'],m:'ok'},
