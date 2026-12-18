@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+<meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>魔装戦姫 — プレイヤー体験フロー</title>
+<style>
+:root{--bg:#0e0b09;--p:#1a1410;--p2:#231a13;--ln:#4a3a22;--gl:#d8a84a;--gl2:#f0d08a;--tx:#efe6d8;--tx2:#b9ab95;--tx3:#7d705e;--ok:#7fe0a0;--wk:#ffcf6a;--ng:#ff7a6a}
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:var(--bg);color:var(--tx);font:14px/1.5 "Noto Sans JP","Noto Sans KR",system-ui,sans-serif}
+.app{display:grid;grid-template-columns:minmax(0,1fr) 520px;height:100vh}
+.L{overflow:auto;padding:18px 20px 40px}
+h1{margin:0 0 2px;font:700 22px/1.2 serif;letter-spacing:.14em;color:var(--gl2)}
+.sub{color:var(--tx2);font-size:12.5px;margin-bottom:12px}
+.who{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:10px 0 16px}
+.who span{padding:8px 10px;border:1px solid var(--ln);background:linear-gradient(160deg,#2a2017,#130e0a);font-size:12px;color:var(--tx2)}
+.who b{display:block;color:var(--gl2);font-size:13px}
+.lane{position:relative;margin:0 0 14px;padding:10px 12px 12px;border:1px solid var(--ln);border-left:4px solid var(--gl);background:linear-gradient(90deg,#1e1711,#120d0a)}
+.lh{display:flex;align-items:baseline;gap:10px;margin-bottom:8px}
+.lh b{font:700 17px/1 serif;color:var(--gl2);letter-spacing:.08em}.lh i{font-style:normal;color:var(--tx2);font-size:12px}
+.lh em{margin-left:auto;font-style:normal;font-size:11.5px;color:var(--tx3)}
+.steps{display:flex;align-items:stretch;gap:0;overflow-x:auto;padding-bottom:4px}
+.st{flex:0 0 168px;position:relative;padding:8px 10px 10px;border:1px solid #3a2d1c;background:#15100c;cursor:pointer;text-align:left;color:var(--tx);font:inherit}
+.st:hover,.st.on{border-color:var(--gl);box-shadow:0 0 12px #d8a84a44}
+.st small{display:block;font-size:10.5px;color:var(--tx3)}.st b{display:block;font-size:13px;line-height:1.35;margin:2px 0 4px}
+.st p{margin:0;font-size:11.5px;color:var(--tx2);line-height:1.4}
+.st .mk{position:absolute;top:6px;right:8px;font-size:12px;font-weight:700}
+.mk.ok{color:var(--ok)}.mk.wk{color:var(--wk)}.mk.ng{color:var(--ng)}
+.ar{flex:0 0 18px;display:flex;align-items:center;justify-content:center;color:var(--gl);font-size:14px}
+.br{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.br button{border:1px solid #6b5230;background:#2a1f15;color:var(--gl2);font:inherit;font-size:11.5px;padding:3px 9px;border-radius:12px;cursor:pointer}
+.br button:hover{background:#3a2b1d}
+.leg{display:flex;gap:14px;font-size:12px;color:var(--tx2);margin:6px 0 12px}
+.R{border-left:1px solid var(--ln);display:flex;flex-direction:column;background:#0b0907}
+.rd{padding:14px 16px;border-bottom:1px solid var(--ln);min-height:170px}
+.rd small{color:var(--gl);letter-spacing:.12em;font-size:11px}.rd h2{margin:2px 0 8px;font:700 18px/1.3 serif;color:var(--gl2)}
+.rd dl{display:grid;grid-template-columns:72px 1fr;gap:4px 10px;margin:0;font-size:12.5px}.rd dt{color:var(--tx3)}.rd dd{margin:0;color:var(--tx)}
+.rd .fx{margin-top:8px;padding:6px 9px;border:1px solid #7a2f28;color:#ffb3a8;font-size:12px;background:#2a1210}
+.fr{flex:1;position:relative;background:#000}
+.fr iframe{position:absolute;inset:0;width:200%;height:200%;border:0;transform:scale(.5);transform-origin:0 0}
+.fr .none{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--tx3);font-size:13px;text-align:center;padding:20px}
+.op{display:block;padding:8px 16px;border-top:1px solid var(--ln);color:var(--gl2);font-size:12.5px;text-decoration:none}
+</style></head><body>
+<div class="app">
+<div class="L">
+ <h1>プレイヤー体験フロー</h1>
+ <div class="sub">スキーマ＝プレイヤー。「このゲームで何を楽しめるか」→ 楽しみごとの旅路 → その一歩の画面。一歩を押すと右にモックのその画面が開く。正本の文書：企画_プレイヤー体験フロー.md</div>
+ <div class="who">
+  <span><b>手に入れる</b>新しい子が来る高揚</span><span><b>好きにする</b>犯す・堕とす・使い潰す</span><span><b>目に見える</b>CG・表情・金と兵</span><span><b>推しで勝つ</b>敵の女魔族を捕らえる</span><span><b>集めきる</b>場面のコンプ</span>
+ </div>
+ <div class="leg"><span class="mk ok">● 通る</span><span class="mk wk">▲ 弱い</span><span class="mk ng">✕ 切れている</span><span>（目標：どの楽しみも 2 タップで始まり、最後に見返りと次への橋）</span></div>
+ <div id="lanes"></div>
+</div>
+<div class="R">
+ <div class="rd" id="rd"><small>一歩を押す</small><h2>—</h2></div>
+ <div class="fr" id="fr"><div class="none">左の一歩を押すと、モックのその画面がここに開きます</div></div>
+ <a class="op" id="op" href="index.html" target="_blank">モックを別のタブで開く ↗</a>
+</div>
+</div>
+<script>
+/* 旅路の正本（企画_プレイヤー体験フロー.md §3・§6 と同じ）。u＝モックを開く引数（fl=1 で新しい状態・保存しない）。k＝順に押す所（~ は文字で探す） */
+const W='fl=1&wt=1';
+const LANES=[
+ {id:'get',nm:'① 手に入る',feel:'ガチャを引く高揚・品定め',tap:'自動で出る',to:['taste','break','use'],S:[
+  {nm:'新しい子が来た',see:'家の감옥に NEW・タブに赤い点',u:W,m:'ok'},
+  {nm:'入荷の一枚',see:'顔が並ぶ・何匹・どこから',u:W+'&arr=99',m:'ok'},
+  {nm:'身体検査',see:'大きな立ち絵・体・特性・値打ち',u:W+'&arr=99',k:['.cut3'],m:'ok'},
+  {nm:'行き先を 1 つ',see:'숙소／감옥／우리／도축 — 何になるかを札に',u:W+'&arr=99',k:['.cut3'],m:'ok'},
+  {nm:'図鑑に載る',see:'初めての子は「도감 등록」の印・この子の場面 0 / n',u:W+'&arr=99',k:['.cut3'],m:'ok'},
+  {nm:'群れ（범용 일반）',see:'1 枚で 우리에 둔다／병영 먹이로／집단 도축',u:W+'&arr=77',m:'ok'}]},
+ {id:'taste',nm:'② 味見する',feel:'今すぐ・手軽',tap:'2 タップ',to:['break','use','all'],S:[
+  {nm:'この子を押す',see:'どの画面でもヒロインを押す',u:W,k:['.cell[data-hsel]'],m:'ok'},
+  {nm:'범하기',see:'2 タップ以内',u:W,k:['.cell[data-hsel]','[data-js=use]'],m:'ok'},
+  {nm:'部位を絵で選ぶ',see:'入・胸・膣・尻・全部の札／まだ見ていない場面に「새 장면」→ その部位の CG 連番',u:W,k:['.cell[data-hsel]','[data-js=use]'],m:'ok'},
+  {nm:'何が変わったか',see:'場面の最後に 처녀・공포 +・복종 +・개발 + の札',u:W,k:['.cell[data-hsel]','[data-js=use]','[data-use=vag]'],m:'ok'}]},
+ {id:'break',nm:'③ 堕とす',feel:'変わっていくのを見る',tap:'3 タップ',to:['fight','use','all'],S:[
+  {nm:'숙소の子',see:'誰が空いているか・服従の段階',u:W,k:['#tabs [data-s=dorm]'],m:'ok'},
+  {nm:'その子の記録',see:'タブは 키우기／쓰기／돈／회상・범하기 はいつも横に',u:W+'&pp=d',m:'ok'},
+  {nm:'調教 → 課目',see:'課目ごとに何が上がるか',u:W+'&pp=d:cond',m:'wk'},
+  {nm:'段階が上がる',see:'表情・呼び方・使える場面が変わる',u:W+'&pp=d:cond',m:'wk',fx:'段階が上がった瞬間の見せ場が弱い'}]},
+ {id:'use',nm:'④ 使い潰す',feel:'好きにした見返り＝CG と金',tap:'3 タップ',to:['fight','all'],S:[
+  {nm:'감옥の子を押す',see:'右に その子・すぐ使える動詞',u:W,k:['.cell[data-hsel]'],m:'wk',fx:'右の「이송」一覧がまだ場所の名前'},
+  {nm:'動詞で選ぶ',see:'키우기／먹이기／돈 — 頭に章の目標の一行',u:W+'&gt=money',m:'ok'},
+  {nm:'도축장',see:'売り方 4 枚・+G＝兵 n・部位は병영へ',u:W+'&gt=money',k:['[data-js=meat]'],m:'ok'},
+  {nm:'병영に食わせる',see:'부대ごとに 단련 → 본대 +%',u:W+'&gt=feed',k:['[data-js=unit]'],m:'ok'},
+  {nm:'確定の一枚',see:'CG 連番 → 結果の札（+G＝兵・戻る日・すり減り）',u:W+'&gt=money',k:['~달걀'],m:'ok'},
+  {nm:'まとめて処分',see:'감옥の「범용 일반 n → 우리」→ そのまま 병영 먹이・집단 도축',u:'fl=1',k:['[data-jbulk]'],m:'ok'}]},
+ {id:'fight',nm:'⑤ 推しで戦う',feel:'推しで勝つ／負けて奪われる背徳',tap:'目標札から 1 タップ',to:['taste','empire'],S:[
+  {nm:'章の目標札',see:'D-n・본대／별동대の形勢・今やる事',u:W,m:'ok'},
+  {nm:'別働隊を組む',see:'推しを前・後・予備に',u:W,k:['#tabs [data-s=deck]'],m:'ok'},
+  {nm:'出撃の点検',see:'足りない物 1 行・물러나기／출격',u:W,k:['#tabs [data-s=deck]','[data-go=war]'],m:'ok'},
+  {nm:'SD 部隊戦 → 別働隊戦',see:'体力が減ると装備が壊れ服が破れる',u:'sd/index.html?a=5&b=1&t=8&pol=1',m:'ok'},
+  {nm:'勝ち／負け',see:'敵将を捕縛／推しが奪われる運命の一枚',u:W+'&wup=1',m:'ok'}]},
+ {id:'empire',nm:'⑥ 帝国が広がる',feel:'上がっていく快感',tap:'勝てば自動',to:['get','taste'],S:[
+  {nm:'승급',see:'財宝・毎月の領地収入・습격部隊・新しい地域',u:W+'&wup=1',m:'ok'},
+  {nm:'新しい地域を襲う',see:'승급で開いた地域は 家の 지상 습격 札に「새 습격지 n」',u:W+'&pp=sor',m:'ok'},
+  {nm:'看守室の女魔族',see:'指揮官・보름밤',u:W,k:['[data-go=room]'],m:'wk'}]},
+ {id:'all',nm:'⑦ 集めきる',feel:'コンプ欲',tap:'家から 1 タップ',to:['taste','use'],S:[
+  {nm:'家で一目',see:'右列の「장면 수집」全体 %・図鑑 n / 70・今いちばん近い子の 미시청',u:W,m:'ok'},
+  {nm:'ヒロインの回想',see:'場所ごとに 見た / 全部・見た絵・鍵の数・「보러 가기」でその行き先へ',u:W+'&gt=rec',m:'ok'},
+  {nm:'図鑑',see:'立ち絵の並び・ひとりずつのコンプ率・未遭遇は影',u:W+'&pp=dex',m:'ok'}]}];
+const LN={};LANES.forEach(l=>LN[l.id]=l);
+const MK={ok:'●',wk:'▲',ng:'✕'};
+document.getElementById('lanes').innerHTML=LANES.map(l=>`<div class="lane" id="ln_${l.id}"><div class="lh"><b>${l.nm}</b><i>${l.feel}</i><em>始めるまで：${l.tap}</em></div>
+ <div class="steps">${l.S.map((s,i)=>(i?'<span class="ar">→</span>':'')+`<button class="st" data-l="${l.id}" data-i="${i}"><span class="mk ${s.m}">${MK[s.m]}</span><small>${i+1}</small><b>${s.nm}</b><p>${s.see}</p></button>`).join('')}</div>
+ <div class="br">次の楽しみへ：${l.to.map(t=>`<button data-jump="${t}">${LN[t].nm}</button>`).join('')}</div></div>`).join('');
+function url(s){if(!s.u)return null;const base=s.u.startsWith('sd/')?s.u:'index.html?'+s.u;return s.k?base+'&k='+encodeURIComponent(s.k.join('|')):base}
+function open1(l,i){const s=LN[l].S[i];document.querySelectorAll('.st.on').forEach(e=>e.classList.remove('on'));document.querySelector(`.st[data-l="${l}"][data-i="${i}"]`).classList.add('on');
+ document.getElementById('rd').innerHTML=`<small>${LN[l].nm} · ${i+1}</small><h2>${s.nm}</h2><dl><dt>見るもの</dt><dd>${s.see}</dd><dt>今のモック</dt><dd><span class="mk ${s.m}">${MK[s.m]} ${({ok:'通る',wk:'弱い',ng:'切れている'})[s.m]}</span></dd></dl>${s.fx?`<div class="fx">${s.fx}</div>`:''}`;
+ const u=url(s),fr=document.getElementById('fr');fr.innerHTML=u?`<iframe src="${u}"></iframe>`:'<div class="none">まだ画面が無い一歩</div>';document.getElementById('op').href=u||'index.html'}
+document.addEventListener('click',e=>{const b=e.target.closest('.st');if(b)return open1(b.dataset.l,+b.dataset.i);const j=e.target.closest('[data-jump]');if(j){const el=document.getElementById('ln_'+j.dataset.jump);el.scrollIntoView({behavior:'smooth',block:'center'});el.animate([{boxShadow:'0 0 0 2px #d8a84a'},{boxShadow:'0 0 0 0 transparent'}],{duration:1200})}});
+</script>
+</body></html>
