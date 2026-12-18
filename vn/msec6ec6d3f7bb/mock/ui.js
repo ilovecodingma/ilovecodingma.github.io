@@ -279,7 +279,7 @@ let bgNow='';function setBg(){const k=(dp&&POPBG[dp.t])?'p_'+dp.t:cur,f=(dp&&POP
 let lastUse=0;
 function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(S&&S.pro===1&&cur!=='title'){S.pro=2;cut={img:'cg/x_bg/BG42.webp',lb:'서장',t:'간수장',l:C.LORD.pro}}if(S.event&&!dp&&!cut&&!S.over){dp={t:'ev',s:'',a:''};envIntro()}if(!cut&&!dp&&!S.over&&cur!=='title'){const st=C.relNews(S);if(st){cut={img:'cg/x_npc/'+st.img+'.webp',lb:'헌터 협회 · 관계 '+st.at,t:st.who,l:[st.open+' 개방']};save()}}setBg();if(cut&&cut.img&&cut.img.startsWith('cg/')&&!cut.img.includes('/_')){const m=cut.img.split('/');S.seen=S.seen||{};(S.seen[m[1]]=S.seen[m[1]]||{})[m[2]]=1}document.getElementById('top').innerHTML=top();
  document.getElementById('tabs').innerHTML=tabs3();
- const m=document.getElementById('main');m.innerHTML=SCR[cur]()+bus3()+(S.over?overv():modal==='settle'?settle():'')+(dp?dpv():'')+(cut?cutv():'')+(toast?`<div class="toast">${toast}</div>`:'');toast='';
+ const m=document.getElementById('main');m.innerHTML=SCR[cur]()+bus3()+(S.over?overv():modal==='settle'?settle():'')+(dp?dpv():'')+(typeof drep!=='undefined'&&drep&&!cut?drepv():'')+(cut?cutv():'')+(toast?`<div class="toast">${toast}</div>`:'');toast='';
  const on=(sel,fn)=>document.querySelectorAll(sel).forEach(b=>b.onclick=e=>fn(b,e));
  document.querySelectorAll('.arow,.cr,.vl.act').forEach(e=>{const t=e.querySelector('small,.dd');if(t&&!e.title)e.title=t.textContent.trim()});document.querySelectorAll('.hd').forEach(e=>{const t=e.querySelector('.d:not(.n)');if(t)e.title=t.textContent.trim()});
  on('[data-tomap]',()=>{carry=jsel;cur='hub';draw()});on('[data-carryx]',()=>{carry=null;cur='jail';draw()});
@@ -328,7 +328,7 @@ function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(S&&S.pro===1&&cur!=='title'){S
  on('[data-jgift]',()=>{dp={t:'gh',s:'',a:String(jsel)};jsel=null;jstep='file';draw()});on('[data-jmoon]',()=>{const r=C.moonGive(S,jsel);if(r.ok){const M=C.moonOf(S);cut={img:anyCG(r.id,['fullmoon']),lb:'보름밤',t:r.nm,l:[r.dead?'버티지 못했다':`받아냈다 (${r.use})`,`오늘 밤 ${M.got} / ${M.need}`]};jsel=null;jstep='file'}res(r)});
  on('[data-tv]',()=>res(C.setTv(S,!(S.tv==null?1:S.tv))));
  on('#mclose',()=>{modal=null;if(S.over){S=C.newGame(GD,(Date.now()>>>0)%100000);save()}draw()});
- on('#reset',()=>{S=C.newGame(GD,(Date.now()>>>0)%100000);save();cur='hub';draw()});bind3(on,res);bind3b(on,res);bind3c(on,res);bind3e(on,res);bind3f(on,res);bind3g(on,res);bind3h(on,res);bind3k(on,res)}
+ on('#reset',()=>{S=C.newGame(GD,(Date.now()>>>0)%100000);save();cur='hub';draw()});bind3(on,res);if(typeof bind3l==='function')bind3l(on,res);bind3b(on,res);bind3c(on,res);bind3e(on,res);bind3f(on,res);bind3g(on,res);bind3h(on,res);bind3k(on,res)}
 
 /* ===== v3 ===== */
 
@@ -646,12 +646,13 @@ SCR.deck=deck3;
 const TRFB={},
  trImg=k=>`<img class="tbg" src="cg/x_troop/${k}.webp" alt="" loading="lazy" onerror="this.onerror=null;this.src='${TRFB[k]||'cg/x_bg/BM_troop.webp'}'">`;
 function army3(){const ks=Object.keys(C.TROOP),own=ks.filter(k=>S.troops[k]>0),sp=C.specOf(S);
- return `<div class="dm3 ar3"><div class="dmh"><h1>부대</h1><span class="n">유지비 ${C.upkeep(S)} G/일</span><i class="sp"></i><button class="b3i on" data-pop="buy">충원</button></div>
+ return `<div class="dm3 ar3"><div class="dmh"><h1>부대</h1><span class="n">병종 ${own.length} / ${ks.length}</span><span class="n">병력 ${N(own.reduce((a,k)=>a+S.troops[k],0))}</span><span class="n r">유지비 −${C.upkeep(S)} G/일</span><i class="sp"></i><button class="b3i on" data-pop="buy">충원</button></div>
   <div class="tcs">${own.map(x=>{const f=C.fullOf(S,x),L=C.foodOf(S)[x]||[],cap=C.stockCap(S,x),v=C.vetOf(S,x),h=C.heroPct(S,x);
    return `<button class="tc ${f?'':'hungry'}" data-us="${x}">${trImg(x)}<span class="tnm">${C.TROOP[x].nm}</span><b class="tq n">${N(S.troops[x])}</b>
     <span class="tm">${ic('feed',13)}${bar(Math.min(f,7),7,f?'k':'r')}<b class="n ${f?'':'r'}">${Math.round(C.larderOf(S,x))} / ${C.meatNeed(S,x)}kg</b></span>
     <span class="tl">${L.slice(0,6).map(u=>`<img src="${P(u.id)}" alt="">`).join('')}${Array.from({length:Math.max(0,Math.min(6,cap)-L.length)},()=>'<i></i>').join('')}<b class="n">${L.length} / ${cap}</b></span>
-    <span class="tbn n">${C.tqOf(S,x)!==1?`<em class="${C.tqOf(S,x)>1?'g':'r'}">품질 ×${C.tqOf(S,x)}</em>`:''}<em class="${v?'k':''}">단련 +${v}%</em><em class="${h?'g':''}">영웅 +${h}%</em></span></button>`}).join('')}</div>
+    <span class="tbn n">${C.tqOf(S,x)!==1?`<em class="${C.tqOf(S,x)>1?'g':'r'}">품질 ×${C.tqOf(S,x)}</em>`:''}<em class="${v?'k':''}">단련 +${v}%</em><em class="${h?'g':''}">영웅 +${h}%</em></span></button>`}).join('')}${ks.filter(x=>!(S.troops[x]>0)).map(x=>{const T2=C.TROOP[x],how=T2.lv?['직속','간수장 Lv'+Math.max(2,S.me.lv+1)]:!T2.g?['생산','협회 연구소']:T2.modern&&S.title<1?['제작','남작 · 제철소']:['충원',N(T2.g*10)+' G / 10'];
+   return `<button class="tc lock3" ${how[0]==='충원'?'data-pop="buy"':'disabled'}>${trImg(x)}<span class="tnm">${T2.nm}</span><span class="tw">${T2.ty} · 전력 ${T2.p}</span><span class="tac"><b>${how[0]}</b>${how[1]}</span></button>`}).join('')}</div>
   ${sp.length?`<h4 class="h4">떨어져 나온 개체 <span class="n">${sp.length}</span></h4><div class="tcs sp3">${sp.map(h=>`<button class="tc ${h.hero?'hero':'spec'}" ${h.hero?'disabled':`data-hp="${h.i}"`}>${trImg(h.k)}<span class="tnm">${h.nm}</span><span class="tw">${C.TROOP[h.k].nm} · ${h.why}</span><span class="tbn n">${h.hero?`<em class="g">${h.from} · +${h.p}%</em>`:`<em class="r">${ic('fang',13)} 히로인을 먹인다</em>`}</span></button>`).join('')}</div>`:''}
  </div>${pop?popv():''}`}
 SCR.army=army3;
@@ -1251,6 +1252,31 @@ function bind3k(on,res){
  on('[data-wkput]',b=>{const[hk,id]=b.dataset.wkput.split(':');res(wkPut(hk,+id,!!(dp&&dp.t==='dsp')))});
  on('[data-gang]',b=>res(C.gangSet(S,'fort',+b.dataset.gang)))}
 
+/* ===== v3-l：일일 결산（12/18 クライアントの流れ④）=====
+   日が変わったら 1 枚のモーダルで「その日の結果」：収支・入荷・戻り・出来上がり・知らせ。閉じると入荷の分類（dp 'in'）へ続く。
+   月末の精算もこの形を広げて使う（企画_クライアントの流れ.md §3-4）。 */
+let drep=null;
+/* その日の収支の内訳：月の帳簿（S.led）を日替わりごとに写しておき、差を取る */
+function dayFlow(){const L=S.led||{m:-1,i:{},o:{}},P=S.ledSnap&&S.ledSnap.m===L.m?S.ledSnap:{i:{},o:{}},d=(a,b)=>Object.entries(a).map(([k,v])=>[k,v-(b[k]||0)]).filter(x=>x[1]>0).sort((x,y)=>y[1]-x[1]);
+ const r={i:d(L.i,P.i),o:d(L.o,P.o)};S.ledSnap={m:L.m,i:{...L.i},o:{...L.o}};return r}
+function drepv(){const R=drep,inc=(R.done||[]).length,g=R.gold||0;
+ const fl=(n,lb,v,cls)=>`<div class="dr4 ${cls||''}"><small>${lb}</small><b class="n">${v}</b></div>`;
+ const faces=L=>L.slice(0,8).map(u=>`<img src="${P(u.id)}" alt="" title="${u.nm}">`).join('')+(L.length>8?`<i class="n">+${L.length-8}</i>`:'');
+ return `<div class="mdl m3" data-drepbg="1"><div class="bx3 drep3">${xbtn('data-drep="1"')}
+  <div class="drh"><small>${md(R.day)}</small><h1>일일 결산</h1></div>
+  <div class="drn">${fl(0,'수지',(g>0?'+':'')+N(g)+' G',g>0?'k':g<0?'r':'')}${fl(0,'숙소 유지비',R.upkeep?'−'+N(R.upkeep)+' G':'0 G',R.upkeep?'r':'')}${fl(0,'입하',N((R.in||[]).length)+'마리','')}${fl(0,'귀환',N((R.back||[]).length)+'마리','')}</div>
+  ${R.flow&&(R.flow.i.length||R.flow.o.length)?`<div class="drw"><div><h4 class="h4">수입</h4>${R.flow.i.map(([k,v])=>`<p><span>${k}</span><b class="n k">+${N(v)}</b></p>`).join('')||'<p class="nn">—</p>'}</div><div><h4 class="h4">지출</h4>${R.flow.o.map(([k,v])=>`<p><span>${k}</span><b class="n r">−${N(v)}</b></p>`).join('')||'<p class="nn">—</p>'}</div></div>`:''}
+  ${(R.in||[]).length?`<h4 class="h4">입하</h4><div class="drf">${faces(R.in)}</div>`:''}
+  ${(R.back||[]).length?`<h4 class="h4">대여 귀환</h4><div class="drf">${faces(R.back)}</div>`:''}
+  ${(R.dead||[]).length?`<h4 class="h4 r">소진</h4><div class="drf">${faces(R.dead)}</div>`:''}
+  ${inc||(R.notes||[]).length||R.idle?`<h4 class="h4">보고</h4><div class="drl">${(R.done||[]).map(t=>`<p class="k">${t}</p>`).join('')}${(R.notes||[]).map(t=>`<p>${t}</p>`).join('')}${R.idle?`<p class="r">감옥 방치 ${R.idle}마리 — 지능 하락</p>`:''}</div>`:''}
+  <div class="row3 drb"><label class="drk"><input type="checkbox" data-drepoff="1" ${S.drepOn===0?'checked':''}> 다음부터 생략</label><button class="btn m" data-drep="1">확인</button></div></div></div>`}
+function bind3l(on,res){
+ on('[data-drep]',()=>{drep=null;save();draw()});
+ on('[data-drepbg]',(b,e)=>{if(e.target===b){drep=null;draw()}});
+ on('[data-drepoff]',b=>{S.drepOn=b.checked?0:1;save()});
+}
+
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
 if(q.get('w')){S.gold=50000;[...S.jail].forEach(u=>{if(S.dorm.length<8)C.toDorm(S,u.u)});S.dorm.forEach(u=>{u.obe=55});S.dorm.slice(0,2).forEach(u=>C.setSlot(S,u.u,'f'));S.dorm.slice(2,5).forEach(u=>C.setSlot(S,u.u,'b'));S.dorm.slice(5,8).forEach(u=>C.setSlot(S,u.u,'r'));S.raidD=0;S.pending=1;C.buyTroop(S,'orc',200);C.place(S,'gob',6,1);C.place(S,'orc',6,4);C.place(S,'sq',5,4);for(let i=0;i<4;i++)C.endDay0&&0;for(let i=0;i<3;i++)C.feedTroop(S,'orc',0);C.eatNow(S,'orc');for(let i=0;i<12;i++){const h=GD.heroines.filter(x=>x.name)[i*3];S.jail.push({...JSON.parse(JSON.stringify(S.dorm[0])),u:S.uid++,id:h.id,nm:h.name,t:C.tierOf?C.tierOf(h):'b',entry:0})}C.spawnSpec(S,'gob','오래 살아남음');C.spawnSpec(S,'orc','싸움에서 살아남음');{const j=S.jail.find(u=>u.t!=='o');if(j)C.feedSpec(S,S.specials[1].i,j.u)}C.feedTroop(S,'gob',0);C.feedTroop(S,'gob',0);if(q.get('a'))asel=S.jail.find(u=>u.t==='r1').u;C.buyLiquor(S);C.buyLiquor(S);C.setLiq(S,'gob');C.setLiq(S,'sq');if(q.get('w')>1){C.startBattle(S);C.order(S,'shield',S.B.f[0].u);C.turn(S);C.turn(S)}}
@@ -1270,5 +1296,5 @@ if(q.get('p')){const p=q.get('p');pop=p==='hero'?{s:'hero',h:S.specials.find(h=>
 draw();
 if(q.get('arr')){arrive3(+q.get('arr')>50?0:+q.get('arr'),3);dp={t:'in',L:(q.get('arr')>50?S.jail.filter(u=>u.t==='b'):S.jail.filter(u=>u.t!=='o')).slice(-3)};draw()}
 if(q.get('k'))for(const sel of q.get('k').split('|')){const e=document.querySelector(sel);if(!e){document.title='NOSEL '+sel;console.log('NOSEL',sel);break}e.click()}
-if(!q.get('t')&&!q.get('w'))setInterval(()=>{if(!spd||modal||cut||pop||dp||jsel||sc||S.B||S.pending||S.over)return;const d0=S.day,f0=S.fly&&S.fly.d===S.day?S.fly.n:0,r=C.tick(S,GD,10*spd);if(S.day!==d0&&S.last){const bk=S.last.bulk,g=bk?bk.r1+bk.r2+bk.r3:0;if(g)arrive3(0,g);if(S.last.in&&S.last.in.length)dp={t:'in',L:S.last.in};{const ln=!cut&&labNews();if(ln)cut=ln}if(cut||dp){save();draw();return}}else if(S.fly&&S.fly.d===S.day&&S.fly.n>f0&&S.flyCut!==S.day){S.flyCut=S.day;arrive3(S.fly.n-f0,0);save();draw();return}const c=document.getElementById('clk');if(r.ev.length){toast=r.ev[r.ev.length-1];save();draw()}else if(c)c.textContent=C.clock(S);if(S.hm%60===0)save()},1000);
+if(!q.get('t')&&!q.get('w'))setInterval(()=>{if(!spd||modal||cut||pop||dp||drep||jsel||sc||S.B||S.pending||S.over)return;const d0=S.day,f0=S.fly&&S.fly.d===S.day?S.fly.n:0,r=C.tick(S,GD,10*spd);if(S.day!==d0&&S.last){S.last.flow=dayFlow();if(S.drepOn!==0)drep=S.last;const bk=S.last.bulk,g=bk?bk.r1+bk.r2+bk.r3:0;if(g)arrive3(0,g);if(S.last.in&&S.last.in.length)dp={t:'in',L:S.last.in};{const ln=!cut&&labNews();if(ln)cut=ln}if(cut||dp||drep){save();draw();return}}else if(S.fly&&S.fly.d===S.day&&S.fly.n>f0&&S.flyCut!==S.day){S.flyCut=S.day;arrive3(S.fly.n-f0,0);save();draw();return}const c=document.getElementById('clk');if(r.ev.length){toast=r.ev[r.ev.length-1];save();draw()}else if(c)c.textContent=C.clock(S);if(S.hm%60===0)save()},1000);
 })();

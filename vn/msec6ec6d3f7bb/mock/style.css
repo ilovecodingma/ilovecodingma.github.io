@@ -1341,3 +1341,25 @@ h1{font:700 24px/1.2 var(--serif);letter-spacing:.04em;background:linear-gradien
 .pw3{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px;border:1px solid #6b5a34;border-radius:10px;background:#17110c}
 .pw3 b{font:800 30px Pretendard,sans-serif;color:#f5e2ab}.pw3 small{font:600 11px Pretendard,sans-serif;color:#bfae88}
 .pth small{font-size:.7em;color:#9a8a6a;font-weight:600}.pth b.r{color:#ff9a86}
+/* 12/18 部隊：持っていない兵種も並べる（暗く・手に入れ方つき） */
+.tc.lock3 .tbg{filter:grayscale(1) brightness(.38)}
+.tc.lock3{border-style:dashed;gap:4px}
+.tc.lock3>span{position:relative;z-index:1}
+.tc.lock3 .tnm{color:#cfc0a0}
+.tc.lock3 .tw{font:600 12px Pretendard,sans-serif;color:#9a8a6a}
+.tc.lock3 .tac{display:flex;gap:6px;align-items:center;margin-top:6px;font:700 12px Pretendard,sans-serif;color:#bfae88}
+.tc.lock3 .tac b{padding:2px 8px;border-radius:10px;background:#f5e2ab;color:#17110c;font-size:11px}
+.tc.lock3[disabled] .tac b{background:#3a3040;color:#bfae88}
+.dmh .n.r{color:#ff9a86}
+/* 12/18 일일 결산 */
+.bx3.drep3{display:block;width:min(640px,94vw);height:auto;max-height:calc(100vh - 40px);overflow:auto;padding:22px 26px}
+.drh small{font:700 13px Pretendard,sans-serif;color:#bfae88;letter-spacing:.1em}.drh h1{margin:2px 0 14px;font:700 28px Hahmlet,serif;color:#f5e2ab}
+.drn{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:6px}
+.dr4{padding:10px 12px;border:1px solid #5a4a2a;border-radius:10px;background:#17110c}.dr4 small{display:block;font:600 11px Pretendard,sans-serif;color:#9a8a6a}.dr4 b{font:800 20px Pretendard,sans-serif;color:#fff3d6}
+.dr4.k b{color:#a5ebb7}.dr4.r b{color:#ff9a86}
+.drf{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.drf img{width:46px;height:60px;object-fit:cover;object-position:50% 15%;border-radius:6px;border:1px solid #5a4a2a}.drf i{font-style:normal;color:#bfae88;font-weight:700}
+.drl p{margin:4px 0;font:600 13px/1.5 Pretendard,sans-serif;color:#e8dcc0}.drl p.k{color:#a5ebb7}.drl p.r{color:#ff9a86}
+.drb{justify-content:space-between;align-items:center;margin-top:16px}.drk{font:600 12px Pretendard,sans-serif;color:#9a8a6a;display:flex;gap:6px;align-items:center}
+.h4.r{color:#ff9a86}
+@media(max-width:620px){.drn{grid-template-columns:repeat(2,1fr)}}
+.drw{display:grid;grid-template-columns:1fr 1fr;gap:16px}.drw p{display:flex;justify-content:space-between;margin:3px 0;font:600 13px Pretendard,sans-serif;color:#e8dcc0}.drw b.k{color:#a5ebb7}.drw b.r{color:#ff9a86}.drw .nn{color:#6a5a40}
