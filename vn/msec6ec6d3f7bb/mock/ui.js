@@ -279,7 +279,7 @@ const PLBG={hub:'BG40',jail:'BG40',dorm:'BG41',room:'BG41',army:'BG31',deck:'BG3
 let bgNow='';function setBg(){const k=(dp&&POPBG[dp.t])?'p_'+dp.t:cur,f=(dp&&POPBG[dp.t])||PLBG[cur]||'BG40';if(k===bgNow)return;bgNow=k;let a=document.getElementById('bgA'),b=document.getElementById('bgB');if(!a){for(const id of['bgA','bgB']){const e=document.createElement('div');e.id=id;e.className='plbg';document.body.prepend(e)}a=document.getElementById('bgA');b=document.getElementById('bgB')}
  const on=a.classList.contains('on')?b:a,off=on===a?b:a,pl=`cg/x_bg/PL_${cur}.webp`,src=`cg/x_bg/${f}.webp`;const im=new Image();im.onload=()=>{on.style.backgroundImage=`url(${pl})`};im.src=pl;on.style.backgroundImage=`url(${src})`;on.classList.add('on');off.classList.remove('on')}
 let lastUse=0;
-function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')ttlTick();if(typeof fateTick==='function')fateTick();if(typeof g1Tick==='function')g1Tick();if(S)document.body.classList.toggle('night',C.isNight(S));if(S&&typeof regSeen==="function")regSeen();/* 12/18 難易度を序章の前に */if(S&&S.pro===1&&!S.diff&&cur!=='title'&&!dp){dp={t:'diff'}}if(typeof chSnap==='function')chSnap();if(S&&S.pro===1&&S.diff&&cur!=='title'){S.pro=2;cut={img:'cg/x_bg/BG42.webp',lb:'서장',t:'간수장',l:C.LORD.pro}}/* 12/18 骨組み §10 ②選ぶ：序章のあと、最初の在庫も 신체검사 を通す（入荷の瞬間に 1 回） *//* 12/18【確】序章のすぐあとに必ず勝つ戦い（v3-t） */if(S&&S.pro===2&&!S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut'}}if(S&&S.pro===2&&S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))&&S.jail.length){S.pro=3;dp={t:'in',L:[...S.jail]}}if(S.event&&!dp&&!cut&&!S.over){dp={t:'ev',s:'',a:''};envIntro()}if(!cut&&!dp&&!S.over&&cur!=='title'){const st=C.relNews(S);if(st){cut={img:'cg/x_npc/'+st.img+'.webp',lb:'헌터 협회 · 관계 '+st.at,t:st.who,l:[st.open+' 개방']};save()}}setBg();if(cut&&cut.img&&cut.img.startsWith('cg/')&&!cut.img.includes('/_')){const m=cut.img.split('/');S.seen=S.seen||{};(S.seen[m[1]]=S.seen[m[1]]||{})[m[2]]=1}document.getElementById('top').innerHTML=top();
+function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')ttlTick();if(typeof fateTick==='function')fateTick();if(typeof g1Tick==='function')g1Tick();if(S)document.body.classList.toggle('night',C.isNight(S));if(S&&typeof regSeen==="function")regSeen();/* 12/18 難易度を序章の前に */if(S&&S.pro===1&&!S.diff&&cur!=='title'&&!dp){dp={t:'diff'}}if(typeof chSnap==='function')chSnap();if(S&&S.pro===1&&S.diff&&cur!=='title'){S.pro=2;cut={img:'cg/x_bg/BG42.webp',lb:'서장',t:'간수장',l:C.LORD.pro}}/* 12/18 骨組み §10 ②選ぶ：序章のあと、最初の在庫も 신체검사 を通す（入荷の瞬間に 1 回） *//* 12/18【確】序章のすぐあとに必ず勝つ戦い（v3-t） */if(S&&S.pro===2&&!S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut'}}if(S&&S.pro===2&&S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))&&S.jail.length){S.pro=3;dp={t:'in',L:[...S.jail]}}/* 12/18 2 戦目＝必ず負ける → 初めての환생（환생 保留中は止める） */if(C.RB_ON&&S&&S.pro===3&&S.tut===1&&!S.rb&&!cut&&!dp&&!modal&&!S.over&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut2'}}if(S.event&&!dp&&!cut&&!S.over){dp={t:'ev',s:'',a:''};envIntro()}if(!cut&&!dp&&!S.over&&cur!=='title'){const st=C.relNews(S);if(st){cut={img:'cg/x_npc/'+st.img+'.webp',lb:'헌터 협회 · 관계 '+st.at,t:st.who,l:[st.open+' 개방']};save()}}setBg();if(cut&&cut.img&&cut.img.startsWith('cg/')&&!cut.img.includes('/_')){const m=cut.img.split('/');S.seen=S.seen||{};(S.seen[m[1]]=S.seen[m[1]]||{})[m[2]]=1}document.getElementById('top').innerHTML=top();
  document.getElementById('tabs').innerHTML=tabs3();
  const m=document.getElementById('main');m.innerHTML=SCR[cur]()+bus3()+(S.over?overv():modal==='settle'?settle():'')+(dp?dpv():'')+(typeof drep!=='undefined'&&drep&&!cut?drepv():'')+(typeof raid!=='undefined'&&raid?raidv():'')+(cut?cutv():'')+(toast?`<div class="toast">${toast}</div>`:'');toast='';
  const on=(sel,fn)=>document.querySelectorAll(sel).forEach(b=>b.onclick=e=>fn(b,e));
@@ -458,7 +458,7 @@ if(typeof document!=='undefined'&&document.addEventListener)document.addEventLis
 
 /* ===== v3-b：個人記録（牢）・部屋の画面・送った結果の札 ===== */
 const V3P={};                       /* v3 のポップアップ。無ければ旧 dpv0 */
-function dpv(){const f=V3P[dp.t];const h=f&&f();return h||(dp?dpv0():"")}
+function dpv(){const f=V3P[dp.t];const h=f&&f();if(!dp){setTimeout(draw,0);return ""}return h||dpv0()}
 const box3=(inner,cls,bg)=>`<div class="mdl m3" ${bg||'data-ppbg="1"'}><div class="bx3 ${cls||''}">${inner}</div></div>`;
 const xbtn=attr=>`<button class="x3" ${attr} title="닫기">${ic('x',18)}</button>`;
 const gauge=(n,v,m,c)=>`<div class="g3"><span>${n}</span>${bar(v,m,c)}<b class="n">${Math.round(v)}</b></div>`;
@@ -1393,7 +1393,7 @@ function warGo(){if(C.warReal(S)){const L=ldrOf();try{sessionStorage.setItem('ma
 let wrep=null;
 (function(){if(!q.get('wres'))return;let M=null,T=null,D=null;try{M=JSON.parse(sessionStorage.getItem('majo_war')||'null');T=JSON.parse(sessionStorage.getItem('majo_war_tr')||'null');D=JSON.parse(sessionStorage.getItem('majo_war_det')||'null')}catch(e){}
  try{['majo_war','majo_war_tr','majo_war_det'].forEach(k=>sessionStorage.removeItem(k));history.replaceState(null,'',location.pathname)}catch(e){}
- if(M&&M.tut){tutDone(T);save();return}
+ if(M&&M.tut){if(M.tut===2)tut2Done(T);else tutDone(T);save();return}
  if(!M||!T||M.day!==S.day||M.title!==S.title||M.stage!==S.stage||!C.warReal(S))return;
  const ko=new Set(),w=!!(T.w&&D&&D.w),resc=new Set((D&&D.pris||[]).filter(p=>p.st==='resc').map(p=>p.id));
  (T.caps||[]).forEach(c=>{const uid=M.ldr&&M.ldr[c.k];if(uid==null)return;if(c.st==='lost'||(c.st==='pris'&&!resc.has(c.id)))ko.add(uid)});
@@ -1490,7 +1490,7 @@ function recList(id){const c=comp(id);return `<div class="rcl">${c.G.map(B=>{con
   return `<div class="rcr ${B.seen>=B.n?'done':''}"><span class="rcn"><b>${B.nm}</b><i class="n">${B.seen} / ${B.n}</i>${pbar(B.seen,B.n)}</span><span class="rct">${sv.map(k=>`<img src="cg/${id}/${B.codes[k]}.webp" data-rec="cg/${id}/${B.codes[k]}.webp" alt="" loading="lazy">`).join('')}${B.n>sv.length?`<i class="rcu">${ic('lock',14)}<b class="n">${B.n-B.seen}</b></i>`:''}</span>${go?`<button class="b3i" ${go}>보러 가기</button>`:'<span></span>'}</div>`}).join('')}</div>`}
 V3P.hrec=()=>{const id=dp.a,h=GD.heroines.find(x=>x.id===id);if(!h)return '';const c=comp(id);
  return box3(`<div class="f3L"><img src="${P(id)}" alt=""></div><div class="f3R">${xbtn('data-pp="dex"')}<div class="f3h"><h1>${h.name}</h1><small>${({b:'네임드',g:'초월'})[C.tierOf(h)]||'범용'} · 장면 ${c.seen} / ${c.n}</small></div>${pbar(c.seen,c.n)}${recList(id)}</div>`,'file3 hrec3')};
-function bind3r(on,res){bind3r2(on,res);if(typeof bind3s==='function')bind3s(on);if(typeof bind3t==='function')bind3t(on);if(typeof bind3u==='function')bind3u(on);if(typeof bind3x==='function')bind3x(on);if(typeof bind3w==='function')bind3w(on);if(typeof bind3y==='function')bind3y(on);if(typeof g1Hi==='function')g1Hi();on('[data-hgo]',b=>{const[id,v]=b.dataset.hgo.split(':'),u=held(id);if(!u)return;dp=null;
+function bind3r(on,res){bind3r2(on,res);if(typeof bind3s==='function')bind3s(on);if(typeof bind3t==='function')bind3t(on);if(typeof bind3u==='function')bind3u(on);if(typeof bind3x==='function')bind3x(on);if(typeof bind3w==='function')bind3w(on);if(typeof bind3y==='function')bind3y(on);if(typeof bind3t2==='function')bind3t2(on);if(typeof g1Hi==='function')g1Hi();on('[data-hgo]',b=>{const[id,v]=b.dataset.hgo.split(':'),u=held(id);if(!u)return;dp=null;
  if(S.dorm.includes(u)){dsel=u.u;cur='dorm';dp={t:'d',s:v==='train'?'cond':'',a:''};draw();return}
  cur='hub';jsel=u.u;hfile=1;jstep=v==='use'?'use':v==='body'?'body':'file';if(['raise','feed','money'].includes(v))ftab=v;draw()})}
 /* ===== ② 味見（12/18 体験フロー §3②）：범하기 を絵の札で選ぶ（まだ見ていない場面に印）→ 場面の最後に「何が変わったか」の札 ===== */
@@ -1563,11 +1563,23 @@ function tutDone(T){S.tut=1;S.cnt=S.cnt||{};S.cnt.win=(S.cnt.win||0)+1;S.cntA=S.
  cur='hub';dp={t:'wres'}}
 function bind3t(on){on('[data-tutgo]',()=>{try{sessionStorage.setItem('majo_war',JSON.stringify({tut:1,day:S.day}));['majo_war_tr','majo_war_det'].forEach(k=>sessionStorage.removeItem(k))}catch(e){}save();location.href=tutUrl()});
  on('[data-tutskip]',()=>{tutDone(null);save();draw()})}
+/* ===== 12/18 ユーザー【確】「最初のチュートリアルは勝って、2 番目は死にながら始める」=====
+   身体検査のあと、네필라 本人が軍勢を連れて来る → 必ず負ける → 끝の窓 → 初めての환생 → 本編（처음 할 일 はここから）。 */
+function tut2Url(){return `sd/troop.html?army=gob:${S.troops.gob||300}:1&foe=gob:2600&foex=2.4&food=0&det=&dnm=&ld=&bnm=${encodeURIComponent(tutFoe())}&gen=1&fx=4&mep=3&pw=3&real=1&ret=1`}
+V3P.tut2=()=>box3(`<div class="tut3 t2" style="background-image:url(${BGI('BG42')})"><div class="tsh"></div><div class="tb3">
+ <small>부임 이틀째 새벽 · 방어전</small><h1>본대가 왔다</h1>
+ <p>정찰대가 돌아오지 않자 ${tutFoe()}이(가) 직접 군세를 끌고 왔다. 감옥 문 앞까지 횃불이 늘어섰다.</p>
+ <div class="tvs"><span><small>우리</small><b>고블린 ${N(S.troops.gob||300)}</b><em>간수장 혼자</em></span><i>VS</i><span class="r"><small>적</small><b>고블린 2,600</b><em>${tutFoe()} · 기사단</em></span></div>
+ <p class="tsub">쿠노이치는 이미 마왕성으로 돌아갔다. 도망칠 곳은 없다.</p>
+ <div class="row3"><button class="b3i tsk" data-tut2skip="1">건너뛰기</button><button class="btn m" data-tut2go="1">끝까지 싸운다</button></div></div></div>`,'tutb',' ');
+function tut2Done(T){S.tut=2;S.over=`${tutFoe()}의 본대에 짓밟혔다. 감옥은 불탔고, 간수장의 목은 성문에 걸렸다. ……그런데, 눈을 떴다. 부임 첫날 아침이다.`;addLog(S,S.over,'r');dp=null;cut=null;modal='settle'}
+function bind3t2(on){on('[data-tut2go]',()=>{try{sessionStorage.setItem('majo_war',JSON.stringify({tut:2,day:S.day}));['majo_war_tr','majo_war_det'].forEach(k=>sessionStorage.removeItem(k))}catch(e){}save();location.href=tut2Url()});
+ on('[data-tut2skip]',()=>{tut2Done(null);save();draw()})}
 
 /* ===== v3-u：간수장의 기록・칭호（12/18 案。台帳＝data/titles.js。参考：Karryn's Prison の記録と称号）=====
    頭の札（작위の横）＝付けている칭호。押すと 기록 창。取った瞬間は上に金の帯。 */
 const TT3=()=>C.TT,ttlOf=id=>(TT3().TITLES.find(t=>t.id===id)||{}).nm||'';
-function ttlChip(){const a=(S&&S.ng?`<i class="ng3">${S.ng+1}회차</i>`:''),b=(S&&S.ttl?`<button class="ttl3" data-pp="rec3" title="칭호 · 기록">「${ttlOf(S.ttl)}」</button>`:'');return a?`<span class="tl3w">${a}${b}</span>`:b}
+function ttlChip(){const a=(S&&S.ng?`<i class="ng3">${C.RB_ON?'환생 '+S.ng:(S.ng+1)+'회차'}</i>`:''),b=(S&&S.ttl?`<button class="ttl3" data-pp="rec3" title="칭호 · 기록">「${ttlOf(S.ttl)}」</button>`:'');return a?`<span class="tl3w">${a}${b}</span>`:b}
 /* 上の帯は 1 つの列に積む（重ならない） */
 function tnPush(html,cls,ms){let q=document.getElementById('tn3q');if(!q){q=document.createElement('div');q.id='tn3q';document.body.appendChild(q)}const d=document.createElement('div');d.className='tn3 '+(cls||'');d.innerHTML=html;q.appendChild(d);setTimeout(()=>d.remove(),ms||4200)}
 function ttlBanner(L){L.forEach(t=>tnPush(`<small>칭호 획득</small><b>「${t.nm}」</b><em>${t.desc}</em>`))}
@@ -1628,9 +1640,22 @@ V3P.diff=()=>{const D=C.DIFF,base=C.DIFF[S.diff||'normal'];
 const CHK=()=>KEY+'_ch';
 function chSnap(){if(!S||S.over||!S.diff||(S.pro||0)<3||S.chT===S.title)return;if(q.get('t')||q.get('w')||q.get('tut')||NEW1||FL1)return;S.chT=S.title;S.chD=S.day;try{localStorage.setItem(CHK(),JSON.stringify(S))}catch(e){}}
 function chGet(){try{return JSON.parse(localStorage.getItem(CHK())||'null')}catch(e){return null}}
-function chBtn(){const c=chGet();return c&&S&&S.over?`<button class="btn" id="mretry" style="margin-top:8px;min-width:200px">이 장 처음부터 — ${CFG.titles[c.title]} · ${md(c.day)}</button>`:''}
-function ngBtn(){return S&&S.won?`<button class="btn m" id="mng" style="margin-top:8px;min-width:200px">${(S.ng||0)+2}회차로 — 도감 · 회상 · 칭호를 가지고</button><p class="dd" style="font-size:12px;margin-top:6px">히로인과 작위는 처음부터 · 간수장 Lv 절반 · 적 군세 +20%</p>`:''}
-function bind3w(on){on('#mng',()=>{S=C.ngPlus(GD,S);modal=null;dp=null;cut=null;save();draw()});on('[data-diff]',b=>{C.setDiff(S,b.dataset.diff);dp=null;save();draw()});on('#mretry',()=>{const c=chGet();if(!c)return;S=c;modal=null;dp=null;cut=null;save();draw()})}
+function chBtn(){const c=chGet();return c&&S&&S.over&&(!C.RB_ON||S.diff==='easy')?`<button class="btn" id="mretry" style="margin-top:8px;min-width:200px">이 장 처음부터 — ${CFG.titles[c.title]} · ${md(c.day)}</button>`:''}
+/* 12/18 ユーザー「존나 어렵게 해서 환생도」：끝の窓（죽음・엔딩）に「환생」。장 처음부터は 쉬움 だけ */
+function ngBtn(){if(!C.RB_ON)return S&&S.won?`<button class="btn m" id="mng" style="margin-top:8px;min-width:200px">${(S.ng||0)+2}회차로 — 도감 · 회상 · 칭호를 가지고</button><p class="dd" style="font-size:12px;margin-top:6px">히로인과 작위는 처음부터 · 간수장 Lv 절반 · 적 군세 +20%</p>`:'';if(!S||!S.over)return '';const g=C.rbGain(S),t=S.rbGot?S.rbGot.t:g.t;return `<button class="btn m rb3b" data-pp="rb3" style="margin-top:8px;min-width:200px">환생 — 혼 +${t}</button>`}
+/* 영혼이 묶인 아이（복종 ≥ 閾値の 네임드）から、함께 환생する子を選ぶ。心はそのまま・体は新しい */
+function soulPick(){const L=C.soulList(S),mx=C.soulMax(S),thr=C.soulThr(S);if(!S.rbKeep)S.rbKeep=[...L].sort((a,b)=>b.obe-a.obe).slice(0,mx).map(u=>u.u);const K=new Set(S.rbKeep);
+ return `<div class="sp3"><div class="sph"><small>함께 환생하는 아이</small><b class="n">${K.size} / ${mx}</b></div>${L.length?`<div class="spl">${L.map(u=>`<button class="spc ${K.has(u.u)?'on':''}" data-rbkeep="${u.u}"><img src="${P(u.id)}" alt=""><b>${u.nm}</b><i class="n">복종 ${u.obe}</i></button>`).join('')}</div>`:`<p class="dd" style="font-size:12px">영혼이 묶인 아이가 없다 — 네임드를 복종 ${thr}(${thr>=80?'절대':'순종'})까지 길들이면 영혼이 묶인다</p>`}
+  <p class="dd" style="font-size:11px">마음은 그대로 (복종 · 호감 · 전투 능력 · 성격) · 몸은 새것 (개발 0 · 처녀도 돌아온다)</p></div>`}
+V3P.rb3=()=>{if(!S||!S.over)return '';const g=C.rbOpen(S),R=S.rb;save();
+ return box3(`<div class="rb3"><div class="rbl"><small>이번 생</small><h1>${S.won?'마왕이 되었다':'여기서 끝났다'}</h1><p class="dd">${CFG.titles[S.title]} · ${S.day}일 · ${C.DIFF[S.diff]?C.DIFF[S.diff].nm:'기본'}</p>
+  ${g.L.map(([a,b])=>`<p class="rbr"><span>${a}</span><b class="n">+${b}</b></p>`).join('')}${g.m!==1?`<p class="rbr"><span>난이도</span><b class="n">×${g.m}</b></p>`:''}<p class="rbr t"><span>얻은 혼</span><b class="n">+${g.t}</b></p>
+  ${soulPick()}<p class="dd" style="margin-top:auto;font-size:11.5px">가지고 가는 것 — 도감 · 회상 · 칭호 · 기록 · 혼의 강화 · 영혼이 묶인 아이. 그 밖의 히로인 · 작위 · 돈 · 부대는 처음부터.</p></div>
+  <div class="rbm"><div class="wkh"><h1>계승 트리</h1><span class="dd" style="font-size:12px">앞의 강화를 올리면 다음이 열린다</span><b class="n rbp">혼 ${R.pts}</b></div><div class="rbt">${Object.entries(C.RBB).map(([br,bn])=>{const K=Object.entries(C.RB).filter(([k,x])=>x.br===br),T=[...new Set(K.map(([k,x])=>x.t))].sort();
+   return `<div class="rbcol"><h3>${bn}</h3>${T.map(t=>`<div class="rbtier">${K.filter(([k,x])=>x.t===t).map(([k,x])=>{const L=C.rbL(S,k),mx=L>=x.max,ok=C.rbReq(S,k),c=C.rbCost(S,k),lk=!ok;
+    return `<button class="rbc ${mx?'mx':''} ${lk?'lk':''} ${!mx&&ok&&R.pts<c?'off':''} ${L?'has':''}" ${mx||lk?'disabled':`data-rbbuy="${k}"`} title="${x.fx}"><b>${x.nm}</b><em>${lk?`🔒 ${C.RB[x.req[0]].nm} Lv ${x.req[1]}`:x.fx}</em><span class="rbd">${'◆'.repeat(L)}${'◇'.repeat(x.max-L)}</span><i class="n">${mx?'최대':lk?'':c+' 혼'}</i></button>`}).join('')}</div>`).join('<i class="rbln"></i>')}</div>`}).join('')}</div>
+  <button class="btn m" data-rbgo="1" style="margin-top:12px">환생한다 — ${(R.n||0)+1}번째</button></div></div>`,'rbx3',' ')};
+function bind3w(on){on('#mng',()=>{S=C.ngPlus(GD,S);modal=null;dp=null;cut=null;save();draw()});on('[data-rbkeep]',b=>{const id=+b.dataset.rbkeep,K=S.rbKeep||[];if(K.includes(id))S.rbKeep=K.filter(x=>x!==id);else if(K.length<C.soulMax(S))S.rbKeep=[...K,id];else toast='영혼 그릇이 가득 찼다';save();draw()});on('[data-rbbuy]',b=>{const r=C.rbBuy(S,b.dataset.rbbuy);if(!r.ok&&r.msg)toast=r.msg;save();draw()});on('[data-rbgo]',()=>{S=C.rebirth(GD,S);modal=null;dp=null;cut=null;save();draw()});on('[data-diff]',b=>{C.setDiff(S,b.dataset.diff);dp=null;save();draw()});on('#mretry',()=>{const c=chGet();if(!c)return;S=c;modal=null;dp=null;cut=null;save();draw()})}
 
 /* ===== v3-x：지상 습격の「노리고 가기」（12/18 ユーザー「습격에 합치기」。core の AIM／aimOk）=====
    お金を足すと、捕まえる中の 1 匹の等級を約束。지목＝図鑑の影から選んだ 네임드。待ち時間は無い（放置型ではない【確 12/18】）。
@@ -1638,10 +1663,10 @@ function bind3w(on){on('#mng',()=>{S=C.ngPlus(GD,S);modal=null;dp=null;cut=null;
 let sorAim={k:'',hid:null};
 function aimRow(){const A=C.AIM,F=C.aimFree(S,GD),h=sorAim.hid&&GD.heroines.find(x=>x.id===sorAim.hid);
  const chip=(k,lb,g)=>{const no=k&&S.gold<g?'off':'';return `<button class="aic ${sorAim.k===k?'on':''} ${no}" data-aim="${k}">${lb}${g?`<i class="n">+${N(g)} G</i>`:''}</button>`};
- return `<div class="ai3"><small>노리고 가기</small>${chip('','운에 맡긴다',0)}${chip('r3','범용 고급 이상',A.r3.g)}${F.length?chip('b','네임드',A.b.g):''}${F.length?`<button class="aic ${sorAim.k==='pin'?'on':''} ${S.gold<A.pin.g?'off':''}" data-pp="aim3">${h?`<img src="${P(h.id)}" alt="">${h.name}`:'지목…'}<i class="n">+${N(A.pin.g)} G</i></button>`:''}
+ return `<div class="ai3"><small>노리고 가기</small>${chip('','운에 맡긴다',0)}${chip('r3','범용 고급 이상',C.aimG(S,'r3'))}${F.length?chip('b','네임드',C.aimG(S,'b')):''}${F.length?`<button class="aic ${sorAim.k==='pin'?'on':''} ${S.gold<C.aimG(S,'pin')?'off':''}" data-pp="aim3">${h?`<img src="${P(h.id)}" alt="">${h.name}`:'지목…'}<i class="n">+${N(C.aimG(S,'pin'))} G</i></button>`:''}
   <em>${sorAim.k?`잡는 것 중 1마리가 <b>${sorAim.k==='pin'&&h?h.name:A[sorAim.k].nm}</b> — 지역을 누르면 출발`:'잡히는 등급은 운'}</em></div>`}
 V3P.aim3=()=>{const F=C.aimFree(S,GD).slice().sort((a,b)=>!!(S.dex||{})[a.id]-!!(S.dex||{})[b.id]);
- return box3(`<div class="am3">${xbtn('data-pp="sor"')}<div class="wkh"><h1>지목 — 노릴 네임드</h1><span class="n">지상 습격에서 반드시 잡아 온다 · +${N(C.AIM.pin.g)} G</span><button class="b3i" data-pp="sor">지상 습격으로</button></div>
+ return box3(`<div class="am3">${xbtn('data-pp="sor"')}<div class="wkh"><h1>지목 — 노릴 네임드</h1><span class="n">지상 습격에서 반드시 잡아 온다 · +${N(C.aimG(S,'pin'))} G</span><button class="b3i" data-pp="sor">지상 습격으로</button></div>
   <div class="apg">${F.map(h=>{const m=!!(S.dex||{})[h.id];return `<button class="apn ${m?'':'unk'} ${sorAim.hid===h.id?'on':''}" data-aimpin="${h.id}"><img src="${P(h.id)}" alt="" loading="lazy"><b>${h.name}</b>${m?'':'<em>못 만남</em>'}</button>`}).join('')||'<em>남은 네임드가 없다</em>'}</div></div>`,'amb3b')};
 function bind3x(on){on('[data-aim]',b=>{sorAim={k:b.dataset.aim,hid:null};draw()});on('[data-aimpin]',b=>{sorAim={k:'pin',hid:b.dataset.aimpin};dp={t:'sor',s:'',a:''};draw()})}
 
@@ -1661,11 +1686,11 @@ const G1=[
   go:()=>{cur='hub';dp=null;spd=16;toast='시계 ×16 — 하루가 지나면 새 아이가 들어온다'},hi:'[data-spd="16"]'},
  {id:'war',nm:'작위전 준비',why:'첫 귀족의 군세를 본다 — 30일 안에 이길 준비',done:S=>!!(S.g1||{}).war,rw:0,
   go:()=>{cur='deck';dp=null},hi:'[data-s="deck"]'}];
-function g1Tick(){if(!S||S.over||(S.pro||0)<3||!S.tut)return;S.g1=S.g1||{};if(cur==='war'||cur==='deck')S.g1.war=1;if(S.g1.end)return;let ch=0;
+function g1Tick(){if(!S||S.over||(S.pro||0)<3||!S.tut||(C.RB_ON&&!S.rb))return;S.g1=S.g1||{};if(cur==='war'||cur==='deck')S.g1.war=1;if(S.g1.end)return;let ch=0;
  G1.forEach(g=>{if(!S.g1['d_'+g.id]&&g.done(S)){S.g1['d_'+g.id]=1;ch=1;if(g.rw)S.gold+=g.rw;if(g.id==='day')spd=1;if(typeof tnPush==='function')tnPush(`<small>처음 할 일</small><b>${g.nm} ✓</b><em>${g.rw?'+'+N(g.rw)+' G':'다음으로'}</em>`)}});
  if(G1.every(g=>S.g1['d_'+g.id])){S.g1.end=1;ch=1;if(typeof tnPush==='function')tnPush('<small>처음 할 일 끝</small><b>이제 네 방식대로</b><em>의뢰 · 작위전 · 도감 — 무엇부터 할지는 네가 정한다</em>','',5200)}
  if(ch)save()}
-function guide3(){if(!S||!S.tut||(S.pro||0)<3||(S.g1||{}).end)return '';const d=g=>!!(S.g1||{})['d_'+g.id],cu=G1.find(g=>!d(g)),n=G1.filter(d).length;if(!cu)return '';
+function guide3(){if(!S||!S.tut||(C.RB_ON&&!S.rb)||(S.pro||0)<3||(S.g1||{}).end)return '';const d=g=>!!(S.g1||{})['d_'+g.id],cu=G1.find(g=>!d(g)),n=G1.filter(d).length;if(!cu)return '';
  return `<div class="gd3"><div class="gdh"><small>처음 할 일</small><b class="n">${n} / ${G1.length}</b></div>
   <div class="gdc"><b>${cu.nm}</b><em>${cu.why}</em><button class="btn m" data-g1go="${cu.id}">가기</button></div>
   <div class="gdl">${G1.map(g=>`<i class="${d(g)?'ok':g===cu?'cu':''}" title="${g.nm}">${d(g)?'✓':''}</i>`).join('')}</div></div>`}

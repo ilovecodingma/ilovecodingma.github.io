@@ -54,7 +54,15 @@ const ATK={str:'atk_str',agi:'atk_agi',mag:'atk_mag'};
 
 /* ── 재질 (만화식 채색 + 외곽선) ── */
 const grad=new THREE.DataTexture(new Uint8Array([120,120,120,255,200,200,200,255,255,255,255,255]),3,1,THREE.RGBAFormat);grad.minFilter=grad.magFilter=THREE.NearestFilter;grad.needsUpdate=true;
-const OLM={};function outlineMat(w,zo=0){const key=w+'_'+zo;if(!OLM[key]){const m=new THREE.MeshBasicMaterial({color:0x1c1118,side:THREE.BackSide});m.onBeforeCompile=s=>{s.vertexShader=s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n transformed += normalize(normal) * '+w.toFixed(4)+';');if(zo)s.vertexShader=s.vertexShader.replace('#include <project_vertex>','#include <project_vertex>\n gl_Position.z += '+zo.toFixed(5)+' * gl_Position.w;')};m.customProgramCacheKey=()=>'ol'+key;OLM[key]=m}return OLM[key]}
+/* 피부 셰이더(12/18 세나 3D): 그림처럼 따뜻한 2단 음영·부드러운 경계·가장자리 살짝 어둡게·작은 하이라이트. 빛은 화면 기준 고정(앞 위 왼쪽) */
+const SKIN_GLSL=`{vec3 n=normalize(normal);vec3 L=normalize(vec3(-.25,.62,.74));float ndl=dot(n,L);
+ float lit=smoothstep(.04,.20,ndl);vec3 sh=mix(vec3(.88,.63,.58),vec3(1.),lit);sh*=mix(.86,1.,smoothstep(-.55,-.22,ndl));
+ float fr=1.-abs(n.z);sh*=mix(vec3(1.),vec3(.93,.80,.76),smoothstep(.45,.97,fr));
+ vec3 Hh=normalize(L+vec3(0.,0.,1.));float sp=smoothstep(.9965,.9990,dot(n,Hh))*.16;
+ outgoingLight=diffuseColor.rgb*sh+sp+totalEmissiveRadiance;}
+#include <opaque_fragment>`;
+function skinMat(m){m.onBeforeCompile=s=>{s.fragmentShader=s.fragmentShader.replace('#include <opaque_fragment>',SKIN_GLSL)};m.customProgramCacheKey=()=>'skin1';return m}
+const OLM={};function outlineMat(w,zo=0,col=0x1c1118){const key=w+'_'+zo+'_'+col;if(!OLM[key]){const m=new THREE.MeshBasicMaterial({color:col,side:THREE.BackSide});m.onBeforeCompile=s=>{s.vertexShader=s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n transformed += normalize(normal) * '+w.toFixed(4)+';');if(zo)s.vertexShader=s.vertexShader.replace('#include <project_vertex>','#include <project_vertex>\n gl_Position.z += '+zo.toFixed(5)+' * gl_Position.w;')};m.customProgramCacheKey=()=>'ol'+key;OLM[key]=m}return OLM[key]}
 
 /* ── 임시 인형 (실제 모델이 오기 전) ── */
 const UP=new THREE.Vector3(0,1,0);
@@ -199,10 +207,10 @@ function rapier(){const g=new THREE.Group(),bl=new THREE.Mesh(new THREE.BoxGeome
 /* ── 실제 모델(GLB) ── */
 const MODELS={};
 async function loadModel(id){if(id in MODELS)return MODELS[id];try{const g=await new GLTFLoader().loadAsync('models/'+id+'.glb');MODELS[id]=g.scene}catch(e){MODELS[id]=null}return MODELS[id]}
-/* 모델이 GLB scene extras(sd3d_rig)로 자기 설정을 낸다(12/18 세나 3D): ol=외곽선 두께·zo=외곽선 깊이 밀기(살 비침 방지)·rapier=레이피어(키 1.22)·notint=머리색 물들이기 안 함 */
+/* 모델이 GLB scene extras(sd3d_rig)로 자기 설정을 낸다(12/18 세나 3D): ol=외곽선 두께·zo=외곽선 깊이 밀기(살 비침 방지)·skin=피부 셰이더·olc=외곽선 색·rapier=레이피어(키 1.22)·notint=머리색 물들이기 안 함 */
 function glbRig(src,tint){const X=(src.userData&&src.userData.sd3d_rig)||{},OW=X.ol||.011;if(X.notint)tint=null;const rig=SkeletonUtils.clone(src),mats=[],B={},add=[];rig.traverse(o=>{if(o.isBone)B[o.name]=o;
-  if(o.isSkinnedMesh){const m0=o.material,m=new THREE.MeshToonMaterial({map:m0.map||null,color:m0.map?0xffffff:m0.color,vertexColors:!!o.geometry.attributes.color&&!m0.map,gradientMap:grad});if(tint)m.color.multiply(new THREE.Color(tint));
-   o.material=m;o.frustumCulled=false;mats.push(m);const ol=new THREE.SkinnedMesh(o.geometry,outlineMat(OW,X.zo||0));ol.frustumCulled=false;add.push([o,ol])}});
+  if(o.isSkinnedMesh){const m0=o.material,m=new THREE.MeshToonMaterial({map:m0.map||null,color:m0.map?0xffffff:m0.color,vertexColors:!!o.geometry.attributes.color&&!m0.map,gradientMap:grad});if(tint)m.color.multiply(new THREE.Color(tint));if(X.skin)skinMat(m);
+   o.material=m;o.frustumCulled=false;mats.push(m);const ol=new THREE.SkinnedMesh(o.geometry,outlineMat(OW,X.zo||0,X.olc?new THREE.Color(X.olc).getHex():0x1c1118));ol.frustumCulled=false;add.push([o,ol])}});
  add.forEach(([o,ol])=>{o.parent.add(ol);ol.position.copy(o.position);ol.quaternion.copy(o.quaternion);ol.scale.copy(o.scale);ol.bind(o.skeleton,o.bindMatrix)});
  const miss=SPEC.filter(b=>!B[b[0]]).map(b=>b[0]);if(miss.length)say('모델에 없는 뼈: '+miss.join(','));return{rig,mats,B,rapier:X.rapier?1:0}}
 
