@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-18 09:00",
+ "updated": "2026-12-18 10:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -30968,6 +30968,45 @@
    "status": "작성",
    "page": "/money/guide/year-end-dividend-record-date-change-2026-how-to/",
    "registered": "2026-12-17",
+   "expires": ""
+  },
+  {
+   "query": "지갑 승인 피싱 예방",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/crypto-wallet-approval-drain-scam-prevention/",
+   "registered": "2026-12-18",
+   "expires": ""
+  },
+  {
+   "query": "홈플러스 사태 정리",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/homeplus-mbk-crisis-store-closing-gift-card-2026/",
+   "registered": "2026-12-18",
+   "expires": ""
+  },
+  {
+   "query": "마이크론 실적·메모리 공급난",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/micron-earnings-dec-2026-memory-shortage-korea/",
+   "registered": "2026-12-18",
    "expires": ""
   },
   {
