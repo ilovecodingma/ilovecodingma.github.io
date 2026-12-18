@@ -199,11 +199,12 @@ function rapier(){const g=new THREE.Group(),bl=new THREE.Mesh(new THREE.BoxGeome
 /* ── 실제 모델(GLB) ── */
 const MODELS={};
 async function loadModel(id){if(id in MODELS)return MODELS[id];try{const g=await new GLTFLoader().loadAsync('models/'+id+'.glb');MODELS[id]=g.scene}catch(e){MODELS[id]=null}return MODELS[id]}
-function glbRig(src,tint){const rig=SkeletonUtils.clone(src),mats=[],B={},add=[];rig.traverse(o=>{if(o.isBone)B[o.name]=o;
+/* 모델이 GLB scene extras(sd3d_rig)로 자기 설정을 낸다(12/18 세나 3D): ol=외곽선 두께·rapier=레이피어(키 1.22)·notint=머리색 물들이기 안 함 */
+function glbRig(src,tint){const X=(src.userData&&src.userData.sd3d_rig)||{},OW=X.ol||.011;if(X.notint)tint=null;const rig=SkeletonUtils.clone(src),mats=[],B={},add=[];rig.traverse(o=>{if(o.isBone)B[o.name]=o;
   if(o.isSkinnedMesh){const m0=o.material,m=new THREE.MeshToonMaterial({map:m0.map||null,color:m0.map?0xffffff:m0.color,vertexColors:!!o.geometry.attributes.color&&!m0.map,gradientMap:grad});if(tint)m.color.multiply(new THREE.Color(tint));
-   o.material=m;o.frustumCulled=false;mats.push(m);const ol=new THREE.SkinnedMesh(o.geometry,outlineMat(.011));ol.frustumCulled=false;add.push([o,ol])}});
+   o.material=m;o.frustumCulled=false;mats.push(m);const ol=new THREE.SkinnedMesh(o.geometry,outlineMat(OW));ol.frustumCulled=false;add.push([o,ol])}});
  add.forEach(([o,ol])=>{o.parent.add(ol);ol.position.copy(o.position);ol.quaternion.copy(o.quaternion);ol.scale.copy(o.scale);ol.bind(o.skeleton,o.bindMatrix)});
- const miss=SPEC.filter(b=>!B[b[0]]).map(b=>b[0]);if(miss.length)say('모델에 없는 뼈: '+miss.join(','));return{rig,mats,B}}
+ const miss=SPEC.filter(b=>!B[b[0]]).map(b=>b[0]);if(miss.length)say('모델에 없는 뼈: '+miss.join(','));return{rig,mats,B,rapier:X.rapier?1:0}}
 
 /* ── 장면 ── */
 const W=RTB.W/100,D=RTB.H/100,canvas=$('#gl');

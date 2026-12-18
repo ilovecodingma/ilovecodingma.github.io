@@ -1431,3 +1431,36 @@ h1{font:700 24px/1.2 var(--serif);letter-spacing:.04em;background:linear-gradien
 .wf3{display:grid;gap:5px}.wfr{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:10px;padding:6px 8px;background:#0007;border:1px solid var(--ln)}.wfr>img{width:44px;height:44px;object-fit:cover;object-position:50% 15%;border:1px solid var(--ln2)}
 .wfr.eaten>img,.wfr.dead>img,.wfr.downEaten>img{filter:grayscale(.85) brightness(.7)}.wft{display:grid;gap:2px;line-height:1.3}.wft b{font-size:13px;font-weight:500}.wft small{font-size:11px;color:var(--tx2)}.wfr.eaten .wft small,.wfr.dead .wft small,.wfr.downEaten .wft small{color:#e0685a}
 .wfc{display:flex;flex-wrap:wrap;gap:4px;font-style:normal}.wfc em{font-style:normal;font-size:10px;padding:0 5px;border:1px solid var(--ln2);color:var(--tx2)}.wfc em.r{color:#e0685a;border-color:#7a2a24}
+/* 12/18 할 일 점（탭→타일→카드 같은 모양） */
+.dot3{position:absolute;top:8px;right:8px;z-index:4;min-width:12px;height:12px;padding:0 3px;border-radius:9px;background:#e0443a;box-shadow:0 0 0 2px #1a1210,0 0 8px #e0443a99;font:700 10px/12px var(--num,inherit);color:#fff;text-align:center;font-style:normal;pointer-events:none}
+.dot3:not(:empty){min-width:18px;height:18px;line-height:18px;font-size:11px}
+.dot3.x{background:#e0443a}
+.rt .dot3,.at .dot3{top:10px;right:10px}
+.rt:has(.dot3) .rtag{right:30px}
+.steps button{position:relative}.steps .dot3{top:-4px;right:-4px}
+.tc{position:relative}
+/* 12/18 ⑥ 홈 정리：의뢰 줄을 한 줄로（누르면 「바로 가기」 창） */
+.q3 .qr{grid-template-columns:auto 1fr auto;align-items:center;gap:4px 8px;padding:7px 10px;margin-bottom:5px}
+.q3 .qr small{grid-column:auto;font-size:10.5px;padding:1px 5px;border:1px solid #6b5230;border-radius:2px;white-space:nowrap}
+.q3 .qr b{grid-column:2/4;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.q3 .qr .qb{grid-column:1/3;height:4px}
+.q3 .qr.done{display:none}
+/* 12/18 목표 막대가 움직인 만큼 ±% */
+.glr{position:relative}
+.gdl{position:absolute;right:54px;top:-9px;font:700 12px/1 var(--num,inherit);font-style:normal;padding:2px 5px;border-radius:2px;background:#0d0a08e6;pointer-events:none;animation:gdl3 2.5s ease-out forwards}
+.gdl.k{color:#7fe0a0;box-shadow:0 0 0 1px #2f6b45}.gdl.r{color:#ff8a7a;box-shadow:0 0 0 1px #7a2f28}
+@keyframes gdl3{0%{opacity:0;transform:translateY(6px)}12%{opacity:1;transform:none}75%{opacity:1}100%{opacity:0;transform:translateY(-6px)}}
+/* 12/18 §10 動詞タブの頭：章の目標のどこを動かすか */
+.vgl{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin:2px 0 10px;padding:7px 10px;border:1px solid #4a3a22;border-left:3px solid var(--gl);background:linear-gradient(90deg,#261d15,#15100c00);font-size:12.5px;color:var(--tx2)}
+.vgl small{color:var(--gl);font-size:11px;letter-spacing:.06em}
+.vgl b{color:var(--tx)}
+.vgl span{margin-left:auto;color:var(--tx2)}
+.ea .ev3{display:block;font-size:10.5px;color:var(--gl);margin:1px 0 2px;letter-spacing:.02em}
+/* 12/18 §10 目標札の章の時期・結果の승급欄 */
+.gl3 .glp{display:block;margin:-2px 0 8px;font-size:11.5px;color:var(--tx2);letter-spacing:.02em}
+.gl3 .glp.w{color:#ffb38a}
+.wup3{margin:10px 0;padding:12px 14px;border:1px solid var(--gl);background:radial-gradient(120% 140% at 0 0,#4a3412,#1a120a);box-shadow:inset 0 0 0 1px #000,0 0 18px #d8a84a33}
+.wup3>small{color:var(--gl);letter-spacing:.2em;font-size:11px}
+.wup3 h2{margin:2px 0 8px;font:700 24px/1.1 var(--serif);color:var(--gl2);letter-spacing:.12em}
+.wupl{display:flex;flex-wrap:wrap;gap:8px 18px}.wupl span{display:flex;flex-direction:column}.wupl small{font-size:10.5px;color:var(--tx3)}.wupl b{font-size:15px}
+.wupn{margin:8px 0 0;font-size:12px;color:var(--tx2)}
