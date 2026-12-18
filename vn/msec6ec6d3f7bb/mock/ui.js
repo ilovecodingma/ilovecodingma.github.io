@@ -248,7 +248,7 @@ function army(){const ks=Object.keys(C.TROOP),own=ks.filter(k=>S.troops[k]>0),sp
  <div style="margin-top:22px"><button class="btn" data-pop="buy">병력 충원</button></div></section></div>${pop?popv():''}`}
 function popv(){const free=[...S.pen,...S.jail].filter(u=>!C.reserved(S).has(u.u)).sort((a,b)=>C.value(a)-C.value(b)),k=pop.k,t=k&&C.TROOP[k],L=k?(C.foodOf(S)[k]||[]):[],row=(u,attr,right)=>`<button class="seat rost" ${attr} style="grid-template-columns:1fr auto;width:100%"><span><i class="gr ${T(u).cl}"></i>${u.nm} <span class="dd">· ${T(u).nm} · ${C.weigh(u).kg}kg</span></span><span class="n">${right}</span></button>`;let b='';
  if(pop.s==='unit')b=`<div class="hd"><h1>${t.nm}</h1><span class="n d">${S.troops[k]}</span></div>
-  <div class="fld" style="margin:12px 0"><span>먹는 부위</span><span>${C.dietNm(k)}</span><span>좋아함</span><span class="k">${C.KILL[C.PREF[k].like].nm}</span><span>싫어함</span><span class="r">${C.KILL[C.PREF[k].hate].nm}</span><span>병영 고기</span><span class="n">${C.larderOf(S,k)} kg · ${C.fullOf(S,k)}일치 <span class="dd">(한 끼 ${C.meatNeed(S,k)}kg)</span></span><span>술</span><span>${C.liqOf(S)[k]?'1병 실음':'없음'}</span></div>
+  <div class="fld" style="margin:12px 0"><span>먹는 부위</span><span>${C.dietNm(k)}</span><span>좋아함</span><span class="k">${C.KILL[C.PREF[k].like].nm}</span><span>싫어함</span><span class="r">${C.KILL[C.PREF[k].hate].nm}</span><span>병영 고기</span><span class="n">${C.larderOf(S,k)} kg · ${C.fullOf(S,k)}일분 <span class="dd">(하루 ${Math.round(C.meatNeed(S,k)/7*10)/10}kg)</span></span><span>술</span><span>${C.liqOf(S)[k]?'1병 실음':'없음'}</span></div>
   <span class="lb">병영 안 소모품 ${L.length} / ${C.stockCap(S,k)}</span><div class="chips">${L.map(u=>`<span class="chip"><i class="gr ${T(u).cl}"></i>${u.nm} <span class="n">${C.meat(u,k)}kg</span></span>`).join('')||'<span class="dd">병영에 고기가 없습니다. 고기가 떨어지면 유지비가 나갑니다</span>'}</div>
   ${(()=>{const B=C.bulkOf(S),ts=C.BULKT.filter(t=>B[t]>0);if(!ts.length)return'';const x=C.bulkWants(S).army.units.find(y=>y.k===k),lack=x?x.lack:0;return `<span class="lb">가축 우리</span><div class="bulkrow">${ts.map(t=>{const per=C.bulkKg(S,t),need=Math.max(1,Math.min(B[t],Math.ceil(lack/per)));return `<button class="btn m bulkb" data-barmy="${k}:${t}:${lack>0?need:1}">${t==='o'?'소모품':CFG.tier[t].nm} ×${B[t]} · ${lack>0?need:1}마리 넣기 <b class="n">+${Math.round((lack>0?need:1)*per)}kg</b></button>`}).join('')}</div>`})()}<div class="pacts"><button class="btn m" data-pop="put">한 명씩 넣기</button><button class="btn ${L.length?'':'off'}" data-pop="kill">지금 먹이기</button><button class="btn" data-liq="${k}">${C.liqOf(S)[k]?'술 빼기':'술 싣기'}</button>${L.length?`<button class="btn" data-unfood="${k}">1마리 빼기</button>`:''}</div>`;
  else if(pop.s==='put')b=`<div class="hd"><h1>${t.nm} 병영에 넣을 히로인 선택</h1><span class="d">${L.length} / ${C.stockCap(S,k)} · 히로인을 누르면 병영에 들어갑니다</span></div><div style="height:10px"></div>${free.slice(0,10).map(u=>row(u,`data-put="${u.u}"`,C.meat(u,k)+' kg')).join('')||'<p class="dd">넣을 수 있는 히로인이 없습니다.</p>'}<div class="pacts"><button class="btn" data-pop="unit">뒤로</button></div>`;
@@ -424,7 +424,7 @@ function hub(){const u=jfind(jsel);if(!u){jsel=null;hfile=0;jstep='file'}
  const dests=x=>[...F.b1,...F.b2,...F.top,...F.deep].filter(o=>o.drop).map(o=>({o,d:o.drop(x)}));
  const row=(nm,L)=>`<div class="fl"><span class="fn">${nm}</span><div class="fr">${L.map(o=>tile(o,u)).join('')}</div></div>`;
  const list=[...S.jail].sort((a,b)=>C.value(b)-C.value(a)),cap=Math.max(8,Math.min(CFG.jailCap,S.jail.length+2));
- const cells=list.map(r=>`<button class="cell ${r.u===jsel?'sel':''} ${r.in===S.day?'new':''}" data-hsel="${r.u}"><img src="${jimg(r)}" alt="" loading="lazy"><i class="ct ${T(r).cl}"></i>${r.in===S.day?'<em class="cnew">NEW</em>':''}${typeof owTag==='function'?owTag(r):''}${r.pen?'<em class="cpen">우리</em>':''}<span class="cn">${r.kind?`<small class="ck">${r.t==='o'?'소모품':r.kind.replace(/ \d+$/,'')}</small>`:''}${r.nm}</span><span class="cv n">${C.weigh(r).kg} kg</span><i class="cb3"><i class="k" style="width:${Math.min(100,100*r.dur/r.durMax)}%"></i><i class="m" style="width:${Math.min(100,r.st.spi)}%"></i></i></button>`).join('')+Array.from({length:Math.max(0,Math.min(cap-S.jail.length,list.length>7?2:8-list.length))},()=>'<i class="cell empty"></i>').join('');
+ const cells=list.map(r=>`<button class="cell ${r.u===jsel?'sel':''} ${r.in===S.day?'new':''}" data-hsel="${r.u}"><img src="${jimg(r)}" alt="" loading="lazy"><i class="ct ${T(r).cl}"></i>${r.in===S.day?'<em class="cnew">NEW</em>':''}${typeof owTag==='function'?owTag(r):''}${r.pen?'<em class="cpen">우리</em>':''}${typeof ogBadge==='function'?ogBadge(r):''}<span class="cn">${r.kind?`<small class="ck">${r.t==='o'?'소모품':r.kind.replace(/ \d+$/,'')}</small>`:''}${r.nm}</span><span class="cv n">${C.weigh(r).kg} kg</span><i class="cb3"><i class="k" style="width:${Math.min(100,100*r.dur/r.durMax)}%"></i><i class="m" style="width:${Math.min(100,r.st.spi)}%"></i></i></button>`).join('')+Array.from({length:Math.max(0,Math.min(cap-S.jail.length,list.length>7?2:8-list.length))},()=>'<i class="cell empty"></i>').join('');
  const Q=C.quests(S);
  const side=u?`<div class="sel3"><div class="si"><img src="${jimg(u)}" alt=""><button class="sx" data-hsel="${u.u}" title="선택 해제">${ic('x',16)}</button></div>
    <div class="sn"><i class="gr ${T(u).cl}"></i><b>${u.nm}</b><small>${T(u).nm}${u.ty?' · '+u.ty:''}</small></div>
@@ -719,10 +719,10 @@ SCR.deck=deck3;
 const TRFB={},
  trImg=k=>`<img class="tbg" src="cg/x_troop/${k}.webp" alt="" loading="lazy" onerror="this.onerror=null;this.src='${TRFB[k]||'cg/x_bg/BM_troop.webp'}'">`;
 function army3(){const ks=Object.keys(C.TROOP),own=ks.filter(k=>S.troops[k]>0),sp=C.specOf(S);
- return `<div class="dm3 ar3"><div class="dmh"><h1>부대</h1><span class="n">병종 ${own.length} / ${ks.length}</span><span class="n">병력 ${N(own.reduce((a,k)=>a+S.troops[k],0))}</span><span class="n r">유지비 −${C.upkeep(S)} G/일</span><i class="sp"></i><button class="b3i on" data-pop="buy">충원</button></div>
+ return `<div class="dm3 ar3"><div class="dmh"><h1>부대</h1><span class="n">병종 ${own.length} / ${ks.length}</span><span class="n">병력 ${N(own.reduce((a,k)=>a+S.troops[k],0))}</span><span class="n r">유지비 −${C.upkeep(S)} G/일</span><i class="sp"></i>${(()=>{const hA=Math.min(C.bulkHeads(S,'o','army'),C.bulkOf(S).o||0);return hA>0?`<button class="b3i on" data-trall="1">${ic('feed',14)} 병영 채우기 · 소모품 ${hA}마리</button>`:''})()}<button class="b3i on" data-pop="buy">충원</button></div>
   <div class="tcs">${own.map(x=>{const f=C.fullOf(S,x),L=C.foodOf(S)[x]||[],cap=C.stockCap(S,x),v=C.vetOf(S,x),h=C.heroPct(S,x);
-   return `<button class="tc ${f?'':'hungry'}" data-us="${x}">${trImg(x)}${f<=1&&!L.length?dot3(1,'먹이 없음'):''}<span class="tnm">${C.TROOP[x].nm}</span><b class="tq n">${N(S.troops[x])}</b>
-    <span class="tm">${ic('feed',13)}${bar(Math.min(f,7),7,f?'k':'r')}<b class="n ${f?'':'r'}">${Math.round(C.larderOf(S,x))} / ${C.meatNeed(S,x)}kg</b></span>
+   return `<button class="tc ${f?'':'hungry'}" data-pp="trp:${x}">${trImg(x)}${f<=1&&!L.length?dot3(1,'먹이 없음'):''}<span class="tnm">${C.TROOP[x].nm}</span><b class="tq n">${N(S.troops[x])}</b>
+    <span class="tm">${ic('feed',13)}${bar(Math.min(f,7),7,f?'k':'r')}<b class="n ${f?'':'r'}">${Math.round(C.larderOf(S,x))} / ${C.meatNeed(S,x)}kg${f?` · ${f}일`:' · 굶주림'}</b></span>
     <span class="tl">${L.slice(0,6).map(u=>`<img src="${P(u.id)}" alt="">`).join('')}${Array.from({length:Math.max(0,Math.min(6,cap)-L.length)},()=>'<i></i>').join('')}<b class="n">${L.length} / ${cap}</b></span>
     <span class="tbn n">${C.tqOf(S,x)!==1?`<em class="${C.tqOf(S,x)>1?'g':'r'}">품질 ×${C.tqOf(S,x)}</em>`:''}<em class="${v?'k':''}">단련 +${v}%</em><em class="${h?'g':''}">영웅 +${h}%</em></span></button>`}).join('')}${ks.filter(x=>!(S.troops[x]>0)).map(x=>{const T2=C.TROOP[x],how=T2.lv?['직속','간수장 Lv'+Math.max(2,S.me.lv+1)]:!T2.g?['생산','협회 연구소']:T2.modern&&S.title<1?['제작','남작 · 제철소']:['충원',N(T2.g*10)+' G / 10'];
    return `<button class="tc lock3" ${how[0]==='충원'?'data-pop="buy"':'disabled'}>${trImg(x)}<span class="tnm">${T2.nm}</span><span class="tw">${T2.ty} · 전력 ${T2.p}</span><span class="tac"><b>${how[0]}</b>${how[1]}</span></button>`}).join('')}</div>
@@ -1508,6 +1508,8 @@ function ogList(u,hl,mini){const L=C.ogSheet(u);
 function ogTags(u){C.ogOf(u);const f=C.ogFail(u);return `<div class="ogt"><span class="abo">${C.aboOf(u)}형</span>${u.ogBrd?'<span class="r">번식 개체</span>':''}${u.ogKid1?'<span class="r">신장 1개 (빚)</span>':''}${u.ogBg?`<span>${u.ogBg}</span>`:''}${u.ogSterile?'<span class="r">불임</span>':''}${f?`<span class="r b">장기 부전 · ${f}</span>`:''}</div>`}
 function ogPanel(u,hl,mini){return `<div class="ogw ${mini?'mini':''}">${ogBody(u,hl)}<div class="ogwr">${ogTags(u)}${ogList(u,hl,mini)}</div></div>`}
 function bind3og(on){on('[data-fk]',b=>{const[w,n]=b.dataset.fk.split(':');C.setFeedKind(S,w,+n);if(typeof save==='function')save();draw()})}
+/* 12/18 自己点検：감옥の札にも臓器の悪い所（75 未満の一番悪い臓器・부전は赤） */
+function ogBadge(u){C.ogOf(u);const f=C.ogFail(u);if(f)return `<em class="cog r">${f} 부전</em>`;let w=null;for(const k in C.ORGANS){const v=C.ogVal(u,k);if(v!=null&&(!w||v<w[1]))w=[k,v]}const brd=u.ogBrd?'<em class="cog b">번식</em>':'';return w&&w[1]<75?`<em class="cog ${w[1]<60?'r':''}">${C.ORGANS[w[0]].nm.split(' ')[0]} ${w[1]}</em>`+brd:brd}
 
 /* ── 할 일 점（12/18 클라이언트 흐름 ⑤・블루 아카이브식）：탭 → 홈 타일 → 안쪽 카드까지 같은 점이 이어진다.
    숫자는 「지금 손댈 수 있는 일」만 센다（감옥 총원처럼 늘 있는 수는 안 띄움）. ── */
@@ -1574,7 +1576,7 @@ function recList(id){const c=comp(id);return `<div class="rcl">${c.G.map(B=>{con
   return `<div class="rcr ${B.seen>=B.n?'done':''}"><span class="rcn"><b>${B.nm}</b><i class="n">${B.seen} / ${B.n}</i>${pbar(B.seen,B.n)}</span><span class="rct">${sv.map(k=>`<img src="cg/${id}/${B.codes[k]}.webp" data-rec="cg/${id}/${B.codes[k]}.webp" alt="" loading="lazy">`).join('')}${B.n>sv.length?`<i class="rcu">${ic('lock',14)}<b class="n">${B.n-B.seen}</b></i>`:''}</span>${go?`<button class="b3i" ${go}>이동</button>`:'<span></span>'}</div>`}).join('')}</div>`}
 V3P.hrec=()=>{const id=dp.a,h=GD.heroines.find(x=>x.id===id);if(!h)return '';const c=comp(id);
  return box3(`<div class="f3L"><img src="${P(id)}" alt=""></div><div class="f3R">${xbtn('data-pp="dex"')}<div class="f3h"><h1>${h.name}</h1><small>${({b:'네임드',g:'초월'})[C.tierOf(h)]||'범용'} · 장면 ${c.seen} / ${c.n}</small></div>${pbar(c.seen,c.n)}${recList(id)}</div>`,'file3 hrec3')};
-function bind3r(on,res){bind3r2(on,res);if(typeof bind3og==='function')bind3og(on);if(typeof bind3s==='function')bind3s(on);if(typeof bind3t==='function')bind3t(on);if(typeof bind3u==='function')bind3u(on);if(typeof bind3x==='function')bind3x(on);if(typeof bind3w==='function')bind3w(on);if(typeof bind3y==='function')bind3y(on);if(typeof bind3t2==='function')bind3t2(on);if(typeof bind3dr==='function')bind3dr(on);if(typeof g1Hi==='function')g1Hi();on('[data-hgo]',b=>{const[id,v]=b.dataset.hgo.split(':'),u=held(id);if(!u)return;dp=null;
+function bind3r(on,res){bind3r2(on,res);if(typeof bind3og==='function')bind3og(on);if(typeof bind3tr==='function')bind3tr(on);if(typeof bind3s==='function')bind3s(on);if(typeof bind3t==='function')bind3t(on);if(typeof bind3u==='function')bind3u(on);if(typeof bind3x==='function')bind3x(on);if(typeof bind3w==='function')bind3w(on);if(typeof bind3y==='function')bind3y(on);if(typeof bind3t2==='function')bind3t2(on);if(typeof bind3dr==='function')bind3dr(on);if(typeof g1Hi==='function')g1Hi();on('[data-hgo]',b=>{const[id,v]=b.dataset.hgo.split(':'),u=held(id);if(!u)return;dp=null;
  if(S.dorm.includes(u)){dsel=u.u;cur='dorm';dp={t:'d',s:v==='train'?'cond':'',a:''};draw();return}
  cur='hub';jsel=u.u;hfile=1;jstep=v==='use'?'use':v==='body'?'body':'file';if(['raise','feed','money'].includes(v))ftab=v;draw()})}
 /* ===== ② 味見（12/18 体験フロー §3②）：시식 を絵の札で選ぶ（まだ見ていない場面に印）→ 場面の最後に「何が変わったか」の札 ===== */
@@ -1659,6 +1661,35 @@ V3P.tut2=()=>box3(`<div class="tut3 t2" style="background-image:url(${BGI('BG42'
 function tut2Done(T){S.tut=2;S.over=`${tutFoe()}의 본대에 짓밟혔다. 감옥은 불탔고, 간수장의 목은 성문에 걸렸다. ……그런데, 눈을 떴다. 부임 첫날 아침이다.`;addLog(S,S.over,'r');dp=null;cut=null;modal='settle'}
 function bind3t2(on){on('[data-tut2go]',()=>{try{sessionStorage.setItem('majo_war',JSON.stringify({tut:2,day:S.day}));['majo_war_tr','majo_war_det'].forEach(k=>sessionStorage.removeItem(k))}catch(e){}save();location.href=tut2Url()});
  on('[data-tut2skip]',()=>{tut2Done(null);save();draw()})}
+
+/* ── 부대の窓（12/18 自己点検：旧い字の箱 → v3 の絵の窓）──
+   고기＝毎日減る（7일분が満タン）・고기がある間は維持費 0。비상 먹이＝고기が尽きたら生きたまま食われる子（n / 칸）。
+   가축 우리の소모품はここから直接 고기に。一人ずつは下の札から。 */
+function trpCut(k,r,t){cut={img:BGI('GBR_mass'),lb:'납품 — 병영',t:`${t==='o'?'소모품':CFG.tier[t].nm} ${N(r.n)}마리 → ${C.TROOP[k]?C.TROOP[k].nm:'전 부대'}`,l:[],res:[['병영 고기','+'+N(r.kg)+' kg','k'],['유지비','0 G','k']]}}
+V3P.trp=()=>{const k=dp.s,T0=C.TROOP[k];if(!T0||!(S.troops[k]>0))return'';
+ const kg=Math.round(C.larderOf(S,k)),wk=C.meatNeed(S,k),dy=Math.round(wk/7*10)/10,f=C.fullOf(S,k),L=C.foodOf(S)[k]||[],cap=C.stockCap(S,k),B=C.bulkOf(S),ts=C.BULKT.filter(t=>B[t]>0),lack=Math.max(0,wk-kg),v=C.vetOf(S,k),h=C.heroPct(S,k),liq=C.liqOf(S)[k];
+ const free=[...S.jail,...S.pen].filter(u=>!C.reserved(S).has(u.u)).sort((a,b)=>C.value(a)-C.value(b));
+ const bulk=ts.map(t=>{const per=C.bulkKg(S,t),n=Math.max(1,Math.min(B[t],Math.ceil((lack||per)/per))),add=Math.round(n*per),day=Math.floor((kg+add)/Math.max(.1,dy));
+  return `<button class="trb" data-trbulk="${k}:${t}:${n}"><img src="${BGI('MASS_pen')}" alt=""><span class="trbn"><small>가축 우리</small><b>${t==='o'?'소모품':CFG.tier[t].nm} <span class="n">×${N(B[t])}</span></b></span><span class="trbv"><b class="n k">${n}마리 → +${N(add)} kg</b><small>${day}일분</small></span></button>`}).join('');
+ const slots=L.map(u=>`<span class="trs"><img src="${P(u.id)}" alt=""><b>${u.nm}</b><small class="n">${C.meat(u,k)}kg</small></span>`).join('')+Array.from({length:Math.max(0,cap-L.length)},()=>'<i class="trs e"></i>').join('');
+ const kills=L.length?Object.entries(C.KILL).map(([m,K])=>{const lk=C.PREF[k].like===m,ht=C.PREF[k].hate===m;return `<button class="trk ${lk?'k':ht?'r':''}" data-eatnow="${k}" data-m="${m}">${K.nm}${lk?' ×1.2':ht?' ×0.8':''}</button>`}).join(''):'';
+ const cards=free.slice(0,12).map(u=>`<button class="mc lbc" data-trput="${k}:${u.u}" ${L.length>=cap?'disabled':''}><img src="${jimg(u)}" alt="" loading="lazy"><i class="ct ${T(u).cl}"></i><span class="cn">${u.nm}</span><span class="cv n k">${C.meat(u,k)}kg</span></button>`).join('');
+ return box3(`<div class="r3L"><img src="cg/x_troop/${k}.webp" alt="" onerror="this.onerror=null;this.src='cg/x_bg/BM_troop.webp'"><div class="r3n"><small>${T0.ty||''} · 전력 ${T0.p}</small><b>${T0.nm}</b><div class="r3c"><span>병력</span><b class="n">${N(S.troops[k])}</b></div><div class="r3c"><span>단련</span><b class="n ${v?'k':''}">+${v}%</b><span>영웅</span><b class="n ${h?'g':''}">+${h}%</b></div></div></div>
+  <div class="r3R">${xbtn('data-pp=""')}
+   <div class="mnh"><h1>병영</h1><span class="n ${f?'k':'r'}">${f?`${f}일분`:'굶주림'}</span></div>
+   <div class="trm"><div class="trmh"><span>고기</span><b class="n">${N(kg)} <small>/ ${N(wk)} kg</small></b><span class="trmd">하루 ${dy} kg</span><span class="trmu ${f?'k':'r'}">유지비 ${f?'0':'−'+N(C.troopCost(S,k))} G/일</span></div>${ybar(Math.min(kg,wk),wk)}</div>
+   ${bulk?`<div class="trbs">${bulk}</div>`:`<div class="trbs none"><span>가축 우리 소모품 없음</span></div>`}
+   <h4 class="h4">비상 먹이 <span class="n">${L.length} / ${cap}</span><small>고기 바닥 → 산 채로</small></h4>
+   <div class="trsl">${slots}</div>
+   ${kills?`<div class="trks"><span>지금 먹이기</span>${kills}${`<button class="trk" data-unfood="${k}">1마리 빼기</button>`}</div>`:''}
+   <h4 class="h4">넣기 <span class="n">${free.length}</span><i class="sp"></i><button class="b3i ${liq?'on':''}" data-liq="${k}">술 ${liq?'실음':'없음'}</button></h4>
+   <div class="mcs mnl trc">${cards||'<i class="none3">감옥 · 우리 비어 있음</i>'}</div>
+  </div>`,'room3 trp3')};
+function bind3tr(on){
+ on('[data-trbulk]',b=>{const[k,t,n]=b.dataset.trbulk.split(':'),r=C.bulkArmyTo(S,t,k,+n);if(!r.ok){toast=r.msg||'';draw();return}trpCut(k,r,t);if(typeof save==='function')save();draw()});
+ on('[data-trput]',b=>{const[k,u]=b.dataset.trput.split(':'),r=C.feedTroop(S,k,+u);toast=r.ok?`${r.nm} → ${C.TROOP[k].nm} 비상 먹이`:(r.msg||'');if(typeof save==='function')save();draw()});
+ on('[data-trall]',()=>{const t='o',r=C.bulkMass(S,t,'army');if(!r.ok){toast=r.msg||'';draw();return}trpCut('',r,t);if(typeof save==='function')save();draw()});
+}
 
 /* ===== v3-u：간수장의 기록・칭호（12/18 案。台帳＝data/titles.js。参考：Karryn's Prison の記録と称号）=====
    頭の札（작위の横）＝付けている칭호。押すと 기록 창。取った瞬間は上に金の帯。 */
