@@ -2,7 +2,7 @@
    REC＝数える物（get は S を読むだけ）。TITLES＝칭호。1 行足せば 記録の窓・取った時の知らせ・頭の札 に自動で出る。
    need:[REC の鍵, 数]。fx は今は飾り（効果は 案）。 */
 (function(root,f){if(typeof module==='object'&&module.exports)module.exports=f();else root.TITLES3=f()})(typeof self!=='undefined'?self:this,function(){
-const dx=k=>S=>Object.values(S.dex||{}).reduce((a,d)=>a+(d[k]||0),0),cn=k=>S=>(S.cnt||{})[k]||0;
+const dx=k=>S=>Object.values(S.dex||{}).reduce((a,d)=>a+(d[k]||0),0),cn=k=>S=>(S.cntA||{})[k]||0;
 const REC={
  met:{nm:'만난 히로인',grp:'모으기',get:S=>Object.values(S.dex||{}).filter(d=>d.in).length},
  in:{nm:'들어온 수',grp:'모으기',get:dx('in')},

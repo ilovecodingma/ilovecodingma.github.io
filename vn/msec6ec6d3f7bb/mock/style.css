@@ -1601,24 +1601,16 @@ button.t3.gs{background:none;border:0;padding:0;color:inherit;font:inherit;curso
 .owl3{margin:0 0 8px;padding:6px 10px;border-left:3px solid #c9a040;background:#1e1608;color:var(--tx);font-size:12.5px}.owl3 b{color:#f5d98a;margin-right:6px}
 .owl3.r{border-left-color:#d04a36;background:#220c0a}.owl3.r b{color:#ff9a8a}
 .cell .ow3{top:auto;bottom:28px;left:4px;right:auto}
-/* 12/18 매복 */
+/* 12/18 노리고 가기（지상 습격）・지목 */
+.ai3{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:6px 0 10px;padding:8px 10px;border:1px solid #6b5230;background:#140f0a}
+.ai3>small{color:var(--gl);font-size:11px;letter-spacing:.15em;margin-right:4px}.ai3 em{font-style:normal;font-size:12px;color:var(--tx2);margin-left:auto}.ai3 em b{color:#f5d98a}
+.aic{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border:1px solid var(--ln2);background:#0e0b09;color:var(--tx);font:inherit;font-size:12.5px;cursor:pointer}
+.aic i{font-style:normal;font-size:11px;color:var(--gl2)}.aic img{width:22px;height:22px;object-fit:cover;object-position:50% 10%}.aic.on{border-color:#e8c46a;background:#2a1d0c;color:#fff1c8}.aic.off{opacity:.5}
 .m3 .bx3.amb3b{display:block;padding:0}.am3{display:flex;flex-direction:column;height:100%;padding:18px 22px;box-sizing:border-box;gap:10px}
-.amg{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.amc{position:relative;display:flex;flex-direction:column;gap:4px;padding:12px 14px;border:1px solid #6b5230;background:radial-gradient(120% 140% at 0 0,#2a1d0c,#120d0a);color:var(--tx);text-align:left;font:inherit;cursor:pointer}
-.amc small{color:var(--gl);letter-spacing:.15em;font-size:11px}.amc b{font:700 19px serif;color:#f5d98a}.amc em{font-style:normal;font-size:12.5px;color:var(--tx)}
-.amc span{display:flex;gap:10px;margin-top:4px;font-size:12px;color:var(--gl2)}.amc u{text-decoration:none;font-size:11px;color:#ff9a8a}
-.amc.pin{border-color:#a0402f}.amc.off{opacity:.55;cursor:default}.amc:not(.off):hover{border-color:var(--gl2)}
-.aph small{color:var(--gl);font-size:11px;letter-spacing:.15em}
 .apg{flex:1;min-height:0;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;align-content:start}
 .apn{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px;border:1px solid var(--ln2);background:#0e0b09;color:var(--tx);font:inherit;cursor:pointer}
 .apn img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 12%}.apn b{font-size:11.5px;font-weight:600}.apn em{position:absolute;top:6px;left:6px;font-style:normal;font-size:10px;padding:0 4px;background:#000a;color:var(--tx2)}
 .apn.unk img{filter:brightness(.15) saturate(0)}.apn.on{border-color:#e8c46a;box-shadow:0 0 0 2px #e8c46a66}.apn.on img{filter:none}
-.amw{position:relative;flex:1;display:flex;align-items:center;gap:24px;padding:24px 40px;background-size:cover;background-position:50% 30%;border:1px solid #6b5230}
-.amw .ams{position:absolute;inset:0;background:linear-gradient(90deg,#000c,#0008)}.amw>*{position:relative}
-.amp{height:340px;aspect-ratio:3/4;object-fit:cover;object-position:50% 10%;filter:brightness(.35) saturate(.4);border:1px solid #6b5230}
-.amt{display:flex;flex-direction:column;gap:10px;min-width:420px}.amt small{color:#ff8a7a;letter-spacing:.15em}.amt h2{margin:0;font:700 30px serif;color:#f5d98a}
-.amt .amb{height:10px;background:#221a14;border:1px solid #3a2c20}.amt .amb i{display:block;height:100%;background:#c9a040}.amt p{margin:0;color:var(--tx)}.amt p b{color:#fff1c8}
-.amg3{margin-left:8px}
 /* 12/18 복종の段の階段 */
 .sl3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0 0 8px}
 .slc{padding:6px 8px;border:1px solid var(--ln2);background:#0e0b09}.slc b{display:block;font-size:12.5px;color:var(--tx2)}.slc b i{font-style:normal;font-size:11px;margin-left:4px}
@@ -1639,3 +1631,11 @@ body.night #app::after{content:'';position:fixed;inset:0;pointer-events:none;z-i
 body.night .t3.date #clk::before{content:'☾ ';color:#9ab4ff}
 .nt3{margin-left:auto;padding:1px 8px;font-size:11.5px;border:1px solid var(--ln2);color:var(--tx2)}.nt3.on{border-color:#5a72c0;color:#b8c8ff;background:#0c1430}
 body.night #app::after{background:linear-gradient(180deg,rgba(18,34,96,.30),rgba(10,20,70,.38));mix-blend-mode:normal}
+/* 12/18 난이도 */
+.m3 .bx3.dfb3{display:block;padding:0;height:auto;width:min(1000px,94vw)}.df3{padding:22px 26px;display:flex;flex-direction:column;gap:14px}
+.dfg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.dfc{display:flex;flex-direction:column;gap:6px;padding:16px;border:1px solid #6b5230;background:radial-gradient(120% 140% at 0 0,#2a1d0c,#120d0a);color:var(--tx);text-align:left;font:inherit;cursor:pointer}
+.dfc:hover{border-color:var(--gl2);box-shadow:0 0 0 1px #e8c46a55}.dfc b{font:700 26px serif;color:#f5d98a}.dfc em{font-style:normal;font-size:12.5px;color:var(--tx);min-height:38px}
+.dfc p{display:flex;margin:0;font-size:12.5px;color:var(--tx2)}.dfc p b{margin-left:auto;font:600 13px inherit;color:var(--gl2)}
+.dfc.easy b:first-child{color:#9ad0a0}.dfc.hard b:first-child{color:#ff9a8a}
+.dfc p b{font-size:14px;font-family:inherit;font-weight:600;color:var(--gl2)}
