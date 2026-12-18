@@ -59,6 +59,8 @@ h1{margin:0 0 2px;font:700 22px/1.2 serif;letter-spacing:.14em;color:var(--gl2)}
 const W='fl=1&wt=1';
 const LANES=[
  {id:'get',nm:'① 手に入る',feel:'ガチャを引く高揚・品定め',tap:'自動で出る',to:['taste','break','use'],S:[
+  {nm:'始まってすぐの戦い',see:'序章のあと：정찰대 습격 → 部隊戦 → 別働隊戦（必ず勝つ・画面に手引き）',u:'tut=1',m:'ok'},
+  {nm:'勝って奪う',see:'勝利の窓 → 칭호「부임 첫 승」→ 사쿠라と헌터 2 匹を 신체검사',u:'tut=2',m:'ok'},
   {nm:'新しい子が来た',see:'家の감옥に NEW・タブに赤い点',u:W,m:'ok'},
   {nm:'入荷の一枚',see:'顔が並ぶ・何匹・どこから',u:W+'&arr=99',m:'ok'},
   {nm:'身体検査',see:'大きな立ち絵・体・特性・値打ち',u:W+'&arr=99',k:['.cut3'],m:'ok'},
@@ -95,7 +97,8 @@ const LANES=[
  {id:'all',nm:'⑦ 集めきる',feel:'コンプ欲',tap:'家から 1 タップ',to:['taste','use'],S:[
   {nm:'家で一目',see:'右列の「장면 수집」全体 %・図鑑 n / 70・今いちばん近い子の 미시청',u:W,m:'ok'},
   {nm:'ヒロインの回想',see:'場所ごとに 見た / 全部・見た絵・鍵の数・「보러 가기」でその行き先へ',u:W+'&gt=rec',m:'ok'},
-  {nm:'図鑑',see:'立ち絵の並び・ひとりずつのコンプ率・未遭遇は影',u:W+'&pp=dex',m:'ok'}]}];
+  {nm:'図鑑',see:'立ち絵の並び・ひとりずつのコンプ率・未遭遇は影',u:W+'&pp=dex',m:'ok'},
+  {nm:'기록・칭호',see:'数えた記録（범한 횟수・처녀・도축…）と 칭호 18。取ると金の帯・頭に札',u:'tut=2',k:['[data-wrok]','.ttl3'],m:'ok'}]}];
 const LN={};LANES.forEach(l=>LN[l.id]=l);
 const MK={ok:'●',wk:'▲',ng:'✕'};
 document.getElementById('lanes').innerHTML=LANES.map(l=>`<div class="lane" id="ln_${l.id}"><div class="lh"><b>${l.nm}</b><i>${l.feel}</i><em>始めるまで：${l.tap}</em></div>

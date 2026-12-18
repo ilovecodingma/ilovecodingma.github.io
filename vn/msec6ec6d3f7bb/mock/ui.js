@@ -4,7 +4,7 @@ const C=Core,CFG=C.CFG,GD=window.GD,KEY='majo_mock_v2';
 let S;try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
 /* 12/18 フレーム検査用：?new=1＝保存を無視して新しく始める（保存もしない） */const NEW1=/[?&]new=1/.test(location.search),FL1=/[?&]fl=1/.test(location.search);if(NEW1||FL1)S=null;
 if(!S||S.v!==2)S=C.newGame(GD,FL1?777:(Date.now()>>>0)%100000);/* 体験フロー（flow.html）から開く時：序章を飛ばし、保存しない */if(FL1)S.pro=3;
-const save=()=>{if(q.get('t')||q.get('w')||NEW1||FL1)return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const save=()=>{if(q.get('t')||q.get('w')||q.get('tut')||NEW1||FL1)return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const q=new URLSearchParams(location.search);if(q.get('t')||q.get('w')){S=C.newGame(GD,7);S.pact=1}
 let spd=1,jstep='file',dp=null,wres=false,pop=null,usel=null,hpick=0,asel=null,cut=null,fsel='sq',bsel=null,sc=null,cur=q.get('s')||'hub',jsel=null,dsel=null,modal=q.get('m')||null,toast='';
 const P=id=>`cg/${id}/_portrait.webp`;
@@ -279,7 +279,7 @@ const PLBG={hub:'BG40',jail:'BG40',dorm:'BG41',room:'BG41',army:'BG31',deck:'BG3
 let bgNow='';function setBg(){const k=(dp&&POPBG[dp.t])?'p_'+dp.t:cur,f=(dp&&POPBG[dp.t])||PLBG[cur]||'BG40';if(k===bgNow)return;bgNow=k;let a=document.getElementById('bgA'),b=document.getElementById('bgB');if(!a){for(const id of['bgA','bgB']){const e=document.createElement('div');e.id=id;e.className='plbg';document.body.prepend(e)}a=document.getElementById('bgA');b=document.getElementById('bgB')}
  const on=a.classList.contains('on')?b:a,off=on===a?b:a,pl=`cg/x_bg/PL_${cur}.webp`,src=`cg/x_bg/${f}.webp`;const im=new Image();im.onload=()=>{on.style.backgroundImage=`url(${pl})`};im.src=pl;on.style.backgroundImage=`url(${src})`;on.classList.add('on');off.classList.remove('on')}
 let lastUse=0;
-function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(S&&typeof regSeen==="function")regSeen();if(S&&S.pro===1&&cur!=='title'){S.pro=2;cut={img:'cg/x_bg/BG42.webp',lb:'서장',t:'간수장',l:C.LORD.pro}}/* 12/18 骨組み §10 ②選ぶ：序章のあと、最初の在庫も 신체검사 を通す（入荷の瞬間に 1 回） */if(S&&S.pro===2&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1)&&S.jail.length){S.pro=3;dp={t:'in',L:[...S.jail]}}if(S.event&&!dp&&!cut&&!S.over){dp={t:'ev',s:'',a:''};envIntro()}if(!cut&&!dp&&!S.over&&cur!=='title'){const st=C.relNews(S);if(st){cut={img:'cg/x_npc/'+st.img+'.webp',lb:'헌터 협회 · 관계 '+st.at,t:st.who,l:[st.open+' 개방']};save()}}setBg();if(cut&&cut.img&&cut.img.startsWith('cg/')&&!cut.img.includes('/_')){const m=cut.img.split('/');S.seen=S.seen||{};(S.seen[m[1]]=S.seen[m[1]]||{})[m[2]]=1}document.getElementById('top').innerHTML=top();
+function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')ttlTick();if(S&&typeof regSeen==="function")regSeen();if(S&&S.pro===1&&cur!=='title'){S.pro=2;cut={img:'cg/x_bg/BG42.webp',lb:'서장',t:'간수장',l:C.LORD.pro}}/* 12/18 骨組み §10 ②選ぶ：序章のあと、最初の在庫も 신체검사 を通す（入荷の瞬間に 1 回） *//* 12/18【確】序章のすぐあとに必ず勝つ戦い（v3-t） */if(S&&S.pro===2&&!S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut'}}if(S&&S.pro===2&&S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))&&S.jail.length){S.pro=3;dp={t:'in',L:[...S.jail]}}if(S.event&&!dp&&!cut&&!S.over){dp={t:'ev',s:'',a:''};envIntro()}if(!cut&&!dp&&!S.over&&cur!=='title'){const st=C.relNews(S);if(st){cut={img:'cg/x_npc/'+st.img+'.webp',lb:'헌터 협회 · 관계 '+st.at,t:st.who,l:[st.open+' 개방']};save()}}setBg();if(cut&&cut.img&&cut.img.startsWith('cg/')&&!cut.img.includes('/_')){const m=cut.img.split('/');S.seen=S.seen||{};(S.seen[m[1]]=S.seen[m[1]]||{})[m[2]]=1}document.getElementById('top').innerHTML=top();
  document.getElementById('tabs').innerHTML=tabs3();
  const m=document.getElementById('main');m.innerHTML=SCR[cur]()+bus3()+(S.over?overv():modal==='settle'?settle():'')+(dp?dpv():'')+(typeof drep!=='undefined'&&drep&&!cut?drepv():'')+(typeof raid!=='undefined'&&raid?raidv():'')+(cut?cutv():'')+(toast?`<div class="toast">${toast}</div>`:'');toast='';
  const on=(sel,fn)=>document.querySelectorAll(sel).forEach(b=>b.onclick=e=>fn(b,e));
@@ -371,7 +371,7 @@ let hfile=0; /* ホームで個人記録を開いているか */
 function top(){const foe=CFG.foes[Math.min(S.title,4)];
  const g=(k,lb,v)=>`<div class="tg ${v>=80?'hot':v>=60?'warm':''}" title="${lb} ${Math.round(v)} / 100">${ic(k,15)}<span>${lb}</span><div class="tb"><i style="width:${Math.min(100,v)}%"></i></div><b class="n">${Math.round(v)}</b></div>`;
  const raid=S.B?['싸우는 중','alert']:S.pending?['습격 — 방어전','alert']:S.stage===1?[foe[1]+' · 침공 가능','go']:[foe[0]+' D-'+S.raidD,S.raidD<=7?'soon':''];
- return `<div class="t3 rank" title="${CFG.titles.join(' → ')}"><b>${CFG.titles[S.title]}</b><span class="dots">${CFG.titles.map((t,i)=>`<i class="${i<S.title?'d':i===S.title?'n':''}"></i>`).join('')}</span></div>
+ return `<div class="t3 rank" title="${CFG.titles.join(' → ')}"><b>${CFG.titles[S.title]}</b>${typeof ttlChip==='function'?ttlChip():''}<span class="dots">${CFG.titles.map((t,i)=>`<i class="${i<S.title?'d':i===S.title?'n':''}"></i>`).join('')}</span></div>
  <div class="t3 date"><b class="n">${md(S.day)}</b><span class="n" id="clk">${C.clock(S)}</span><span class="spd">${[[0,'Ⅱ'],[1,'1'],[4,'4'],[16,'16']].map(([v,t])=>`<button class="${spd===v?'on':''}" data-spd="${v}">${t}</button>`).join('')}</span></div>
  <div class="t3 gold">${ic('coin',17)}<b class="n">${N(S.gold)}</b><small>G</small></div>
  <div class="t3 gs">${g('skull','카르마',S.karma)}${g('flame','공격성',S.aggr)}</div>
@@ -1393,6 +1393,7 @@ function warGo(){if(C.warReal(S)){const L=ldrOf();try{sessionStorage.setItem('ma
 let wrep=null;
 (function(){if(!q.get('wres'))return;let M=null,T=null,D=null;try{M=JSON.parse(sessionStorage.getItem('majo_war')||'null');T=JSON.parse(sessionStorage.getItem('majo_war_tr')||'null');D=JSON.parse(sessionStorage.getItem('majo_war_det')||'null')}catch(e){}
  try{['majo_war','majo_war_tr','majo_war_det'].forEach(k=>sessionStorage.removeItem(k));history.replaceState(null,'',location.pathname)}catch(e){}
+ if(M&&M.tut){tutDone(T);save();return}
  if(!M||!T||M.day!==S.day||M.title!==S.title||M.stage!==S.stage||!C.warReal(S))return;
  const ko=new Set(),w=!!(T.w&&D&&D.w),resc=new Set((D&&D.pris||[]).filter(p=>p.st==='resc').map(p=>p.id));
  (T.caps||[]).forEach(c=>{const uid=M.ldr&&M.ldr[c.k];if(uid==null)return;if(c.st==='lost'||(c.st==='pris'&&!resc.has(c.id)))ko.add(uid)});
@@ -1478,7 +1479,7 @@ const pbar=(a,b)=>`<i class="cpb"><i style="width:${b?Math.round(a/b*100):0}%"><
 /* 家の右列：장면 수집 */
 function colCard(){const MET=NAMED().filter(h=>met(h.id)),A=MET.map(h=>({h,c:comp(h.id)})),n=A.reduce((a,x)=>a+x.c.n,0),s=A.reduce((a,x)=>a+x.c.seen,0);
  const near=A.filter(x=>held(x.h.id)&&x.c.seen<x.c.n).sort((a,b)=>b.c.seen/b.c.n-a.c.seen/a.c.n)[0];
- return `<div class="col3"><button class="colh" data-pp="dex"><small>장면 수집</small><b class="n">${N(s)} <i>/ ${N(n)}</i></b><span class="n">${n?Math.round(s/n*100):0}%</span>${pbar(s,n)}<em>도감 ${MET.length} / ${NAMED().length}</em></button>
+ return `<div class="col3"><button class="colh" data-pp="dex"><small>장면 수집</small><b class="n">${N(s)} <i>/ ${N(n)}</i></b><span class="n">${n?Math.round(s/n*100):0}%</span>${pbar(s,n)}<em>도감 ${MET.length} / ${NAMED().length}</em></button><button class="colt" data-pp="rec3"><small>기록 · 칭호</small><b class="n">${Object.keys(S.ttls||{}).length} <i>/ ${C.TT.TITLES.length}</i></b></button>
   ${near?`<button class="coln" data-pp="hrec::${near.h.id}"><img src="${P(near.h.id)}" alt=""><span><small>미시청 ${near.c.n-near.c.seen}</small><b>${near.h.name}</b>${pbar(near.c.seen,near.c.n)}</span><i class="n">${near.c.seen}/${near.c.n}</i></button>`:''}</div>`}
 /* 도감：立ち絵の並び */
 V3P.dex=()=>{const L=NAMED().map(h=>({h,m:met(h.id),c:comp(h.id)})).sort((a,b)=>b.m-a.m||b.c.seen-a.c.seen);
@@ -1489,7 +1490,7 @@ function recList(id){const c=comp(id);return `<div class="rcl">${c.G.map(B=>{con
   return `<div class="rcr ${B.seen>=B.n?'done':''}"><span class="rcn"><b>${B.nm}</b><i class="n">${B.seen} / ${B.n}</i>${pbar(B.seen,B.n)}</span><span class="rct">${sv.map(k=>`<img src="cg/${id}/${B.codes[k]}.webp" data-rec="cg/${id}/${B.codes[k]}.webp" alt="" loading="lazy">`).join('')}${B.n>sv.length?`<i class="rcu">${ic('lock',14)}<b class="n">${B.n-B.seen}</b></i>`:''}</span>${go?`<button class="b3i" ${go}>보러 가기</button>`:'<span></span>'}</div>`}).join('')}</div>`}
 V3P.hrec=()=>{const id=dp.a,h=GD.heroines.find(x=>x.id===id);if(!h)return '';const c=comp(id);
  return box3(`<div class="f3L"><img src="${P(id)}" alt=""></div><div class="f3R">${xbtn('data-pp="dex"')}<div class="f3h"><h1>${h.name}</h1><small>${({b:'네임드',g:'초월'})[C.tierOf(h)]||'범용'} · 장면 ${c.seen} / ${c.n}</small></div>${pbar(c.seen,c.n)}${recList(id)}</div>`,'file3 hrec3')};
-function bind3r(on,res){bind3r2(on,res);if(typeof bind3s==='function')bind3s(on);on('[data-hgo]',b=>{const[id,v]=b.dataset.hgo.split(':'),u=held(id);if(!u)return;dp=null;
+function bind3r(on,res){bind3r2(on,res);if(typeof bind3s==='function')bind3s(on);if(typeof bind3t==='function')bind3t(on);if(typeof bind3u==='function')bind3u(on);on('[data-hgo]',b=>{const[id,v]=b.dataset.hgo.split(':'),u=held(id);if(!u)return;dp=null;
  if(S.dorm.includes(u)){dsel=u.u;cur='dorm';dp={t:'d',s:v==='train'?'cond':'',a:''};draw();return}
  cur='hub';jsel=u.u;hfile=1;jstep=v==='use'?'use':v==='body'?'body':'file';if(['raise','feed','money'].includes(v))ftab=v;draw()})}
 /* ===== ② 味見（12/18 体験フロー §3②）：범하기 を絵の札で選ぶ（まだ見ていない場面に印）→ 場面の最後に「何が変わったか」の札 ===== */
@@ -1535,6 +1536,41 @@ function ovl3(u,R){if(!R||sc.ov||!(R.stage||R.fin))return '';const f=R.fin;
  return `<div class="ov3" data-ovok="1"><img class="ovp" src="${P(u.id)}" alt=""><div class="ovt">${R.stage?`<small>복종 단계 상승</small><h2>${R.stage.nm}</h2><p>${R.stage.line}</p>`:''}${f?`<small>${R.stage?'그리고 — ':''}다 만들었다</small><h2>「${finNm3(u,f.k)}」</h2><p>${trBadge(f.tr)} ${f.fx}${f.g?` · 출하하면 <b class="n k">${N(f.g)} G</b>`:''}</p>`:''}<button class="b3i">확인</button></div></div>`}
 function bind3s(on){on('[data-ovok]',()=>{if(sc){sc.ov=1;draw()}})}
 
+/* ===== v3-t：始まってすぐの戦い（12/18 ユーザー【確】「最初の戦闘は開始直後に、必ず勝たせて、それでゲームのやり方を覚えさせる」）=====
+   序章 → この戦い → 勝つ → 敵が連れていた協会のハンター（最初の在庫）を奪う → 身体検査 → 家（D-30 の本当の戦い）。
+   戦いは本編と同じ 2 段（sd/troop.html 部隊戦 → sd/index.html 別働隊戦）。敵はとても弱く、負けても勝ちとして扱う。
+   味方の別働隊＝간수장＋魔王城が付けてくれた「충견」の쿠노이치（調教しきった子の見本。戦いのあと城へ戻る）。 */
+function tutFoe(){return(CFG.foes[0]||['선봉장','남작'])[1]}
+function tutUrl(){return `sd/troop.html?army=gob:${S.troops.gob||300}:1&foe=gob:40&foex=0.5&food=0&det=ninja&dnm=${encodeURIComponent('쿠노이치')}&ld=&bnm=${encodeURIComponent(tutFoe().split(' ').pop()+'의 정찰대장')}&gen=0&fx=0.3&mep=3&pw=3&real=1&ret=1`}
+V3P.tut=()=>box3(`<div class="tut3" style="background-image:url(${BGI('BG40')})"><div class="tsh"></div><div class="tb3">
+ <small>부임 첫날 밤 · 방어전</small><h1>정찰대가 쳐들어왔다</h1>
+ <p>${tutFoe()}이(가) 새 간수장을 떠보려고 정찰대를 보냈다. 협회에서 잡아 온 헌터 셋을 끌고 왔다.</p>
+ <div class="tvs"><span><small>우리</small><b>고블린 ${N(S.troops.gob||300)}</b><em>간수장 · 쿠노이치</em></span><i>VS</i><span class="r"><small>적</small><b>고블린 40</b><em>정찰대장</em></span></div>
+ <ol class="tst"><li><b>부대전</b> 진형을 고르고 「개전」. 본대끼리 부딪친다</li><li><b>별동대전</b> 히로인과 간수장이 적장과 싸운다</li><li><b>이기면</b> 적이 끌고 온 것을 빼앗는다</li></ol>
+ <p class="tsub">쿠노이치는 마왕성이 붙여 준 「충견」 — 끝까지 길들인 아이다. 오늘 밤만 함께 싸운다.</p>
+ <div class="row3"><button class="b3i tsk" data-tutskip="1">건너뛰기</button><button class="btn m" data-tutgo="1">맞서 싸운다</button></div></div></div>`,'tutb',' ');
+/* 勝ちの結果（戻ってきた時・飛ばした時） */
+function tutDone(T){S.tut=1;S.cnt=S.cnt||{};S.cnt.win=(S.cnt.win||0)+1;const L=S.jail.map(u=>u.nm),lost=Math.min(12,Math.round(((T&&T.loss&&T.loss.gob)||6)));
+ wrep={ok:1,win:1,def:1,tut:1,foe:tutFoe().split(' ').pop()+'의 정찰대',loss:[['gob',lost]],eaten:[],fate:[],
+  lines:['정찰대를 물리쳤다 — 첫 싸움 승리',`빼앗은 포로 ${L.length}마리: ${L.join(' · ')} → 신체검사로`,'쿠노이치는 마왕성으로 돌아갔다 — 다음 싸움은 네가 길들인 아이들로',`진짜 싸움: ${tutFoe()} 의 군세 — D-${S.raidD}`]};
+ cur='hub';dp={t:'wres'}}
+function bind3t(on){on('[data-tutgo]',()=>{try{sessionStorage.setItem('majo_war',JSON.stringify({tut:1,day:S.day}));['majo_war_tr','majo_war_det'].forEach(k=>sessionStorage.removeItem(k))}catch(e){}save();location.href=tutUrl()});
+ on('[data-tutskip]',()=>{tutDone(null);save();draw()})}
+
+/* ===== v3-u：간수장의 기록・칭호（12/18 案。台帳＝data/titles.js。参考：Karryn's Prison の記録と称号）=====
+   頭の札（작위の横）＝付けている칭호。押すと 기록 창。取った瞬間は上に金の帯。 */
+const TT3=()=>C.TT,ttlOf=id=>(TT3().TITLES.find(t=>t.id===id)||{}).nm||'';
+function ttlChip(){return S&&S.ttl?`<button class="ttl3" data-pp="rec3" title="칭호 · 기록">「${ttlOf(S.ttl)}」</button>`:''}
+function ttlBanner(L){L.forEach((t,i)=>setTimeout(()=>{const d=document.createElement('div');d.className='tn3';d.innerHTML=`<small>칭호 획득</small><b>「${t.nm}」</b><em>${t.desc}</em>`;document.body.appendChild(d);setTimeout(()=>d.remove(),4200)},i*1400))}
+function ttlTick(){if(!S||S.over)return;const nw=C.titleScan(S);if(nw.length){ttlBanner(nw);save()}}
+V3P.rec3=()=>{const T=TT3(),R=T.REC,got=S.ttls||{},G={};Object.entries(R).forEach(([k,r])=>(G[r.grp]=G[r.grp]||[]).push([k,r]));
+ const n=T.TITLES.filter(t=>got[t.id]).length;
+ return box3(`<div class="rc3">${xbtn('data-pp=""')}<div class="wkh"><h1>간수장의 기록</h1><span class="n">칭호 ${n} / ${T.TITLES.length}</span></div>
+ <div class="rc3b"><div class="rc3l">${Object.entries(G).map(([g,L])=>`<div class="rcg"><small>${g}</small>${L.map(([k,r])=>`<p><span>${r.nm}</span><b class="n">${N(r.get(S))}</b></p>`).join('')}</div>`).join('')}</div>
+ <div class="rc3r">${T.TITLES.map(t=>{const r=R[t.need[0]],v=r?r.get(S):0,ok=!!got[t.id];
+  return `<button class="tt3 ${ok?'ok':''} ${S.ttl===t.id?'on':''}" ${ok?`data-ttl="${t.id}"`:'disabled'}><b>${ok||v>0?t.nm:'？？？'}</b><em>${t.desc}</em>${ok?`<small>${S.ttl===t.id?'달고 있음':'달기'}</small>`:`<small class="n">${r?r.nm:''} ${N(Math.min(v,t.need[1]))} / ${N(t.need[1])}</small>${pbar(Math.min(v,t.need[1]),t.need[1])}`}</button>`}).join('')}</div></div></div>`,'rcb3')};
+function bind3u(on){on('[data-ttl]',b=>{S.ttl=b.dataset.ttl;save();draw()})}
+
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
 if(q.get('w')||q.get('wt')){S.gold=50000;[...S.jail].forEach(u=>{if(S.dorm.length<8)C.toDorm(S,u.u)});S.dorm.forEach(u=>{u.obe=55});S.dorm.slice(0,2).forEach(u=>C.setSlot(S,u.u,'f'));S.dorm.slice(2,5).forEach(u=>C.setSlot(S,u.u,'b'));S.dorm.slice(5,8).forEach(u=>C.setSlot(S,u.u,'r'));S.raidD=0;S.pending=1;C.buyTroop(S,'orc',200);C.place(S,'gob',6,1);C.place(S,'orc',6,4);C.place(S,'sq',5,4);for(let i=0;i<4;i++)C.endDay0&&0;for(let i=0;i<3;i++)C.feedTroop(S,'orc',0);C.eatNow(S,'orc');for(let i=0;i<12;i++){const h=GD.heroines.filter(x=>x.name)[i*3];S.jail.push({...JSON.parse(JSON.stringify(S.dorm[0])),u:S.uid++,id:h.id,nm:h.name,t:C.tierOf?C.tierOf(h):'b',entry:0})}C.spawnSpec(S,'gob','오래 살아남음');C.spawnSpec(S,'orc','싸움에서 살아남음');{const j=S.jail.find(u=>u.t!=='o');if(j)C.feedSpec(S,S.specials[1].i,j.u)}C.feedTroop(S,'gob',0);C.feedTroop(S,'gob',0);if(q.get('a'))asel=S.jail.find(u=>u.t==='r1').u;C.buyLiquor(S);C.buyLiquor(S);C.setLiq(S,'gob');C.setLiq(S,'sq');if(q.get('w')>1){C.startBattle(S);C.order(S,'shield',S.B.f[0].u);C.turn(S);C.turn(S)}}
@@ -1554,6 +1590,7 @@ if(q.get('wku')){const u0=[...S.jail].sort((a,b)=>C.value(b)-C.value(a))[+q.get(
 if(q.get('p')){const p=q.get('p');pop=p==='hero'?{s:'hero',h:S.specials.find(h=>!h.hero).i}:{s:p,k:'orc'}}
 draw();
 /* 12/18 試験：승급欄つきの結果の窓 */if(q.get('wup')){wrep={ok:1,win:1,def:0,foe:'남작 네필라',loss:[['gob',42],['orc',11]],eaten:[],fate:[],lines:['남작 네필라을(를) 꺾었다 — 직속으로 들어온다 (충성 50)','작위: 남작','남작 네필라의 보물고를 털었다 +5000 G · 직할령 매달 +2000 G','지상 습격지가 열렸다 — 대학가 · 환락가 · 업무 지구'],up:{t:1,nm:'남작',treas:5000,dom:2000,tcap:40,reg:['대학가','환락가','업무 지구'],next:'자작 나가라'}};dp={t:'wres'};draw()}
+/* 12/18 試験：開始直後の戦いの案内（tut=1）／勝って戻った所（tut=2） */if(q.get('tut')==='1'){S=C.newGame(GD,777);S.pro=2;cut=null;dp={t:'tut'};draw()}else if(q.get('tut')==='2'){S=C.newGame(GD,777);S.pro=2;cut=null;tutDone({loss:{gob:3}});draw()}
 /* 12/18 試験：段階が上がり仕上がる調教の一回（?ovl=1） */if(q.get('ovl')&&S.dorm[0]){const u=S.dorm[0];u.obe=46;u.lesson={choke:2};u.goal='choke';u.busyT=0;u.fins={};dsel=u.u;const R=C.cond(S,u.u,'choke',1);if(R.ok){sc={u:u.u,k:'choke',step:9,R};cur='cond';draw()}}
 if(q.get('arr')){arrive3(+q.get('arr')>50?0:+q.get('arr'),3,q.get('arr')==='77'?{r1:3,r2:0,r3:0}:null);dp={t:'in',L:(q.get('arr')>50?S.jail.filter(u=>u.t==='b'):S.jail.filter(u=>u.t!=='o')).slice(-3)};draw()}
 if(q.get('k'))for(const sel of q.get('k').split('|')){const e=sel[0]==='~'?[...document.querySelectorAll('button,[data-pp],[data-go]')].find(x=>x.textContent.includes(sel.slice(1))):document.querySelector(sel);if(!e){document.title='NOSEL '+sel;console.log('NOSEL',sel);break}e.click()}
