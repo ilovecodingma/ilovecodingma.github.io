@@ -106,7 +106,11 @@ const DEMO={"own":[{"k":"gob","n":120},{"k":"orc","n":80},{"k":"liz","n":70},{"k
 /* 装備の段：体力（＝部隊の残り）66%を切ると装備破損、33%を切ると服が破れる。捕虜・救出は裸（3） */
 const gear=f=>f>.66?0:f>.33?1:2;
 /* 確 12/17「戦闘中に非常食を食べさせることもできる」：部隊に餌（ヒロイン）を食わせる＝士気 +40・12秒 攻め ×1.3・敗走中なら立ち直る（案） */
-function feed(st,id){const u=st.U.find(x=>x.id===id);if(!u||st.over||u.side!==0||!alive(u)||!(st.feed>0))return false;st.feed--;u.fedT=12;u.mor=Math.min(u.mor0,Math.max(0,u.mor)+40);if(u.st==='rout'){u.st='idle';u.ral=1;u.tgt=null}return true}
+/* 12/18 確：병력 쪼개기 — 절반을 떼어 새 부대로(장수는 원래 부대에 남는다). 10 명 미만은 못 쪼갠다 */
+function split(st,id){const u=st.U.find(x=>x.id===id);if(!u||st.over||!active(u)||u.n<10)return null;const h=Math.floor(u.n/2),k=Math.round(u.n0*h/u.n),ids=st.U.filter(x=>x.side===u.side).map(x=>x.id%100);
+ const v={...u,id:u.side*100+Math.max(...ids)+1,n:h,n0:Math.max(h,k),ldr:null,pris:[],q:u.q/(u.ldr?1.15:1),tgt:null,ord:null,hold:false,chT:0,brT:0,hpf:0,cap:0,x:Math.max(20,Math.min(W-20,u.x+Math.sin(u.fa)*40)),y:Math.max(20,Math.min(H-20,u.y-Math.cos(u.fa)*40)),st:'idle',spl:1};
+ u.n-=h;u.n0-=v.n0;u.x=Math.max(20,Math.min(W-20,u.x-Math.sin(u.fa)*30));u.y=Math.max(20,Math.min(H-20,u.y+Math.cos(u.fa)*30));st.U.push(v);st.ev.push({k:'split',id:u.id,nid:v.id,x:v.x,y:v.y,t:st.t});return v}
+function feed(st,id){const u=st.U.find(x=>x.id===id);if(!u||st.over||u.side!==0||!alive(u)||!(st.feed>0))return false;st.feed--;u.fedT=12;u.mor=Math.min(u.mor0,Math.max(0,u.mor)+40);/* 12/18 確：먹으면 버프(12초 공격 ×1.3)＋병력 회복(처음 수의 15%) */u.healN=Math.min(u.n0-u.n,Math.round(u.n0*.15));u.n+=u.healN;if(u.st==='rout'){u.st='idle';u.ral=1;u.tgt=null}return true}
 /* ── 別働隊戦＝名のある者どうしの戦闘（N対M・片側 最大10）── 12/17 ユーザー「もう少しリアルな感じの戦闘」「1対5・5対5・2:5・3:2 もある」「とりあえず10人まで」
    部隊戦と同じ戦場の上で、ヒロイン・特殊個体が自分で動いて自動で戦う（総力戦型。一騎打ち案・札を並べる案は不採用）。
    押すのは 引いて動かす／相手に向ける／奥義／非常食。大技は地面に赤い範囲で予告（円・扇・直線）→ 引いて避ける、または溜めの間に奥義を当てて断つ。
@@ -189,4 +193,4 @@ function skAI(st){if(st.over||st.pause>0)return;st.auto=false;const U=st.U;
  const m=U.find(u=>!u.side&&u.mon&&!u.down);if(m&&st.feed>0&&m.hp/m.hp0<.5)skFeed(st)}
 function skRun(st,pol,max){while(!st.over&&st.t<(max||400)){if(pol==='smart')skAI(st);skStep(st,.05)}return st}
 function run(st,max){while(!st.over&&st.t<(max||300))step(st,.05);return result(st)}
-return{W,H,DEMO,gear,feed,sqStage,dMult,SKMAX,skMake,skStep,skUlt,skFeed,skOrder,skIn,skNear,skAI,skRun,CLS,GLY,STRONG,WEAK,KIND,mult,make,step,order,run,result,formation,rad,alive,active,power,dist}});
+return{W,H,DEMO,gear,feed,split,sqStage,dMult,SKMAX,skMake,skStep,skUlt,skFeed,skOrder,skIn,skNear,skAI,skRun,CLS,GLY,STRONG,WEAK,KIND,mult,make,step,order,run,result,formation,rad,alive,active,power,dist}});
