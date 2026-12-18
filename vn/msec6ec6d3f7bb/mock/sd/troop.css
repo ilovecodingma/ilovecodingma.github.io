@@ -47,3 +47,4 @@
 .cgl.s0{left:3vw;top:calc(7vh + min(56vh,440px) - 34px)}.cgl.s1{right:3vw;top:calc(7vh + min(56vh,440px) - 34px)}.cgl.s2{left:50%;transform:translateX(-50%);top:calc(3vh + min(56vh,440px) - 34px)}
 @media(max-width:620px){.cgp{height:34vh}.cgp.s2{margin-left:calc(34vh*-.342)}.cgl.s0,.cgl.s1{top:calc(7vh + 34vh - 30px)}.cgl.s2{top:calc(3vh + 34vh - 30px)}}
 .fz .cgp,.fz .cgl{transition:none}
+#res a.ret{border:1px solid #6b5a34;background:#17110c;color:#f5e2ab;border-radius:8px;padding:10px 24px;font:700 14px Pretendard,sans-serif;text-decoration:none}#res a.ret[hidden]{display:none}

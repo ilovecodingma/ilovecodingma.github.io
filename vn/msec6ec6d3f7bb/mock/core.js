@@ -538,7 +538,7 @@ function setLiq(S,k){const L=liqOf(S);if(L[k]){delete L[k];return{ok:1}}if(k!=='
 function buyLiquor(S){if(S.gold<120)return{ok:0,msg:'자금이 부족합니다'};S.gold-=120;S.items.push({i:S.uid++,k:'liq',nm:'술',g:60});return{ok:1}}
 function setLead(S,row){deckOf(S).lead=row==='b'?'b':'f';return{ok:1}}
 function deckOf(S){const D=S.deck=S.deck||{f:[],b:[],r:[]};D.lead=D.lead||'f';for(const k of['f','b','r'])D[k]=D[k].filter(id=>S.dorm.some(u=>u.u===id));return D}
-function setSlot(S,uid,slot){const D=deckOf(S);for(const k of['f','b','r'])D[k]=D[k].filter(x=>x!==uid);if(!slot)return{ok:1};const cap={f:2,b:3,r:5}[slot];if(D[slot].length>=cap)return{ok:0,msg:'그 줄에는 빈자리가 없습니다'};const u=dormU(S,uid);if(!u||u.empty)return{ok:0,msg:'인격을 지운 히로인은 전투에 나갈 수 없습니다'};D[slot].push(uid);return{ok:1}}
+function setSlot(S,uid,slot){const D=deckOf(S);for(const k of['f','b','r'])D[k]=D[k].filter(x=>x!==uid);if(!slot)return{ok:1};const cap={f:2,b:3,r:4}[slot];/* 12/18：별동대전 10 対 10【確】＝간수장＋9（앞2・뒤3・예비4） */if(D[slot].length>=cap)return{ok:0,msg:'그 줄에는 빈자리가 없습니다'};const u=dormU(S,uid);if(!u||u.empty)return{ok:0,msg:'인격을 지운 히로인은 전투에 나갈 수 없습니다'};D[slot].push(uid);return{ok:1}}
 function synergy(us){const c={};us.forEach(u=>c[u.ty]=(c[u.ty]||0)+1);return c}
 const SYN={방패:'받는 피해 −15%',검:'공격 +15%',창:'공격 +10% · 방어 무시',활:'뒷줄 공격 +15%',술:'약점 피해 +25%',유:'턴 끝 전원 회복 5%',패:'사기 +5/턴'};
 /* カード戦 */

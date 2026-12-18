@@ -12,7 +12,7 @@ const N=x=>Math.round(x).toLocaleString(),sg=x=>(x>0?'+':'')+N(x);
 const T=u=>CFG.tier[u.t];let dtab='grow',ctab=0,jsort='v',dsort='room';const JFEED={'굶기기':['ML1','ML2','ML3'],'보통':['ML2','ML3','ML1'],'많이 먹이기':['ML3','ML2','ML1']};
 const jimg=u=>codeCG(u.id,JFEED[(S&&C.feedLv(S,'jail')||{}).nm]||JFEED['보통'])||anyCG(u.id,['feeding'])||codeCG(u.id,['KD0f_kneel','KD5','KD8','KD10'])||anyCG(u.id,['intake'])||P(u.id);const hpw=(u,b,bg,close,img)=>`<div class="mdl" ${bg}><div class="mbox hp"><div class="hpL"><img src="${img}" alt=""><div class="hpN"><i class="gr ${T(u).cl}"></i>${u.nm}<small>${T(u).nm}${u.ty?' · '+u.ty:''}</small></div></div><div class="hpR">${b}<div class="pacts"><button class="btn" ${close}>닫기</button></div></div></div></div>`;const arow=(attr,nm,desc,val,cl)=>`<button class="arow" ${attr}><b class="${cl||''}">${nm}</b><small>${desc||''}</small><span class="n">${val||''}</span></button>`;const TORD={g:0,b:1,r3:2,r2:3,r1:4,o:5};
 const TABS=[['hub','던전',1],['jail','감옥',1],['dorm','숙소',1],['army','부대',1],['deck','전쟁',1]],SUB={bm:'hub',trade:'hub',items:'hub',log:'hub',room:'hub',train:'dorm',cond:'dorm',field:'deck',war:'deck'};
-const steps=()=>`<div class="steps">${[['deck','1 편성'],['field','2 배치'],['war','3 전투']].map(([k,t])=>`<button class="${cur===k?'on':''}" data-go="${k}">${t}</button>`).join('<i>→</i>')}</div>`;
+const steps=()=>`<div class="steps">${[['deck','1 별동대'],['corps','2 본대'],['war','3 출격']].map(([k,t])=>`<button class="${cur===k?'on':''}" data-go="${k}">${t}</button>`).join('<i>→</i>')}</div>`;
 const md=d=>{const m=Math.floor((d-1)/30)%12+1,dd=(d-1)%30+1;return `${m}월 ${dd}일`};
 
 function top(){const f=C.forecast(S),nd=C.quotaNeed(S),foe=CFG.foes[Math.min(S.title,4)];
@@ -631,16 +631,16 @@ V3P.pick=()=>{const L=[...S.jail].sort((a,b)=>C.value(b)-C.value(a)),full=S.dorm
 
 /* ===== v3-e：編成（盤に並べる）・部隊（札）===== */
 let dksel=null;
-function deck3(){const D=C.deckOf(S),where=id=>['f','b','r'].find(k=>D[k].includes(id)),cr=C.carryOf(S),weak=C.BOSS[Math.min(S.title,4)].weak,CAP={f:2,b:3,r:5},NM={f:'앞',b:'뒤',r:'예비'};
+function deck3(){const D=C.deckOf(S),where=id=>['f','b','r'].find(k=>D[k].includes(id)),cr=C.carryOf(S),weak=C.BOSS[Math.min(S.title,4)].weak,CAP={f:2,b:3,r:4},NM={f:'앞',b:'뒤',r:'예비'};
  if(dksel&&!S.dorm.find(u=>u.u===dksel))dksel=null;
  const fc=(u,attr)=>{const f=C.fighter(u,'');return `<button class="fk3 ${dksel===u.u?'sel':''}" ${attr}><img src="${P(u.id)}" alt="" loading="lazy"><i class="ct ${T(u).cl}"></i><em class="fty ${u.ty===weak?'k':''}">${u.ty}</em><span class="cn">${u.nm}</span><span class="fs n"><b>${ic('heart',11)}${f.max}</b><b>${ic('war',11)}${f.atk}</b>${u.obe<50?`<b class="r">복종 ${Math.round(u.obe)}</b>`:''}</span></button>`};
  const me=k=>`<button class="fk3 me" data-lead="${k==='f'?'b':'f'}"><i class="wolf">狼</i><span class="cn">간수장</span><span class="fs n"><b>${ic('heart',11)}${160+S.me.lv*40}</b><b>${ic('war',11)}${14+S.me.lv*6}</b></span></button>`;
  const row=k=>{const L=D[k].map(id=>S.dorm.find(u=>u.u===id)).filter(Boolean),lead=D.lead==='b'?'b':'f';
   return `<div class="fr3 ${dksel&&L.length<CAP[k]?'open':''}"><b class="frl">${NM[k]}<small class="n">${L.length} / ${CAP[k]}</small></b><div class="fsl">${k===lead?me(k):''}${L.map(u=>fc(u,`data-slot="" data-u="${u.u}"`)).join('')}${Array.from({length:Math.max(0,CAP[k]-L.length)},()=>`<button class="fk3 empty" ${dksel?`data-slot="${k}" data-u="${dksel}"`:'disabled'}></button>`).join('')}</div></div>`};
  const rest=S.dorm.filter(u=>!where(u.u));
- return `<div class="dm3 dk3">${steps()}<div class="dmh"><h1>편성</h1><i class="sp"></i><button class="b3i" data-pp="foe">상대</button><button class="b3i" data-pp="carry">소모품 ${Object.values(cr).filter(Boolean).length} / 3</button><button class="b3i on" data-go="field">배치 ${ic('next',12)}</button></div>
+ return `<div class="dm3 dk3">${steps()}<div class="dmh"><h1>별동대</h1><span class="n">${['f','b','r'].reduce((a,k)=>a+D[k].length,0)+1} / 10</span><i class="sp"></i><button class="b3i" data-pp="foe">상대</button><button class="b3i" data-pp="carry">비상식량 ${Object.values(cr).filter(Boolean).length} / 3</button><button class="b3i on" data-go="corps">본대 ${ic('next',12)}</button></div>
   <div class="fboard">${row('f')}${row('b')}${row('r')}</div>
-  <h4 class="h4">숙소 <span class="n">${rest.length}</span></h4><div class="mcs">${rest.map(u=>fc(u,`data-dks="${u.u}"`)).join('')||'<i class="none3">—</i>'}</div></div>`}
+  <h4 class="h4">숙소 <span class="n">${rest.length}</span></h4><div class="mcs">${rest.map(u=>fc(u,`data-dks="${u.u}"`)).join('')||(S.dorm.length?'<i class="none3">전원 편성됨</i>':`<div class="emp3"><b>숙소가 비어 있음</b><button class="btn m" data-pp="pick">숙소 배정</button></div>`)}</div></div>`}
 SCR.deck=deck3;
 /* 兵種の絵＝cg/x_troop/<兵種の鍵>.webp（tools/build_assets.py）。まだ絵の無い兵種は近い絵。※配備で "cg/x_" を書き換えるので、道は必ず cg/x_ から書く */
 const TRFB={},
@@ -689,7 +689,7 @@ const MOB=()=>window.matchMedia('(max-width:860px)').matches;
 function wsnap(B){const o={boss:B.boss.hp};[B.lead,...B.f,...B.b].forEach(z=>o[z.u]=z.hp);return o}
 function war3(){const B=S.B,w=C.warInfo(S);
  if(!B){const foe=CFG.foes[Math.min(S.title,4)];return `<div class="wr3 pre" style="background-image:url(${BGI(S.pending?'BG40':'BG39')})"><div class="asv"></div><div class="asw"><small>${S.pending?'습격':S.stage===1?'침공':'작위전'}</small><b class="wfoe">${w.foe}</b>${S.pending||S.stage===1?'':`<span class="n">D-${S.raidD}</span>`}
-   <div class="row3"><button class="btn" data-go="deck">편성</button><button class="btn m" data-go="field">배치</button><button class="btn" data-go="rtb">모의전</button></div></div></div>`}
+   <div class="row3"><button class="btn" data-go="deck">별동대</button><button class="btn" data-go="corps">본대</button><button class="btn m" data-sortie3="1">${S.pending?'출격':'모의전'}</button></div></div></div>`}
  const bo=B.boss,R=B.result,d=wprev||{},dl=(k,hp)=>{const v=d[k]!=null?hp-d[k]:0;return v?`<em class="dmg ${v>0?'up':''}">${v>0?'+':''}${v}</em>`:''};
  const card=z=>`<div class="wc ${z.ko?'ko':''} ${z.lead?'me':''} ${d[z.u]!=null&&z.hp<d[z.u]?'hit':''}">${z.lead?'<i class="wolf">狼</i>':`<img src="${P(z.id)}" alt="">`}${dl(z.u,z.hp)}<span class="cn">${z.nm}</span><span class="whp">${bar(z.hp,z.max,z.hp/z.max<.35?'r':'k')}<b class="n">${z.hp}</b></span></div>`;
  const F=[...(B.lead.row==='f'?[B.lead]:[]),...B.f],K=[...(B.lead.row==='b'?[B.lead]:[]),...B.b],news=B.log.slice(Math.max(wseen,B.log.length-5));
@@ -1285,7 +1285,7 @@ function drepv(){const R=drep,inc=(R.done||[]).length,g=R.gold||0;
 function drepBan(R){let e=document.getElementById('drban');if(!e){e=document.createElement('button');e.id='drban';document.body.appendChild(e)}
  const g=R.gold||0;e.innerHTML=`<small>${md(R.day)} 결산</small><b class="${g>0?'k':g<0?'r':''}">${g>0?'+':''}${N(g)} G</b><span>입하 ${drIn(R)} · 귀환 ${(R.back||[]).length}${(R.notes||[]).length?` · 보고 ${R.notes.length}`:''}</span>`;
  e.className='on';e.onclick=()=>{drep=R;cut=null;e.className='';draw()};clearTimeout(e._t);e._t=setTimeout(()=>{e.className=''},7000)}
-function bind3l(on,res){if(typeof bind3m==='function')bind3m(on,res);
+function bind3l(on,res){if(typeof bind3m==='function')bind3m(on,res);if(typeof bind3n==='function')bind3n(on,res);
  on('[data-drep]',()=>{drep=null;save();draw()});
  on('[data-drepbg]',(b,e)=>{if(e.target===b){drep=null;draw()}});
 }
@@ -1312,6 +1312,35 @@ function raidv(){const x=raid,r=x.r,el=(Date.now()-x.t0)/1000,D=t=>`animation-de
   <div class="rdb"><div class="cams">${cam(0,cams[0],'외곽')}${cam(1,cams[1],'대로',`<div class="lost rv" style="${D(3)}">NO SIGNAL</div>`)}${r.used?`<div class="cam c2"><img src="${BGI('PL_jail')}" alt=""><img class="capf rv" src="${BGI('SH33')}" alt="" style="object-position:50% 42%;${D(3.2)}"><i class="scan"></i><span class="cl">CAM-03 · 하수구 입구</span><span class="rec">● REC</span><b class="stamp sh rv" style="${D(3.5)}">화살받이 ${r.used}</b></div>`:cam(2,'PL_jail','하수구')}<div class="cam c3"><img src="${BGI(cams[0])}" alt=""><i class="scan"></i><span class="cl">CAM-04 · 뒷골목</span><span class="rec">● REC</span>${caps}</div></div>
   <div class="feed"><h4>상황실 무전</h4>${feed}</div></div></div>`}
 function bind3m(on,res){on('[data-raidskip]',()=>{clearTimeout(raidStart._t);raidEnd()})}
+
+/* ===== v3-n：전쟁 탭 = 1 별동대 → 2 본대 → 3 출격（12/18）=====
+   企画_リアルタイム戦闘 §7「道ごとの判定・自動の戦闘 → 本隊戦（SD 部隊戦）／カード戦 → 別働隊戦」に合わせ、
+   2 段目を「格子に置く（道ごとの判定）」から「本隊：部隊ごとに 지휘 히로인 を付ける」に替えた。
+   지휘 히로인＝별동대の子（部隊戦で部隊を率い、体力をそのまま別働隊戦へ持ち込む・部隊が全滅すると捕虜）。
+   출격＝sd/troop.html（部隊戦）→ 勝てば sd/index.html（別働隊戦 10 対 10）。本編の勝ち負けへの反映はまだ（모의전）。 */
+const detOf=()=>{const D=C.deckOf(S);return['f','b','r'].flatMap(k=>D[k]).map(id=>S.dorm.find(u=>u.u===id)).filter(Boolean)};
+const ldrOf=()=>{const L=S.ldr=S.ldr||{},det=detOf();for(const k in L)if(!det.find(u=>u.u===L[k])||!(S.troops[k]>0))delete L[k];return L};
+function sortieUrl(){const ks=Object.keys(C.TROOP).filter(k=>S.troops[k]>0),L=ldrOf(),det=detOf(),cr=C.carryOf(S);
+ const ld=ks.map(k=>{const u=L[k]&&S.dorm.find(x=>x.u===L[k]);return u?`${u.id}~${encodeURIComponent(u.nm)}`:''}).join('|');
+ return `sd/troop.html?army=${ks.map(k=>k+':'+S.troops[k]).join(',')}&ld=${ld}&food=${Object.values(cr).filter(Boolean).length}&det=${det.map(u=>u.id).join(',')}&dnm=${encodeURIComponent(det.map(u=>u.nm).join(','))}&ret=1`}
+function corps3(){const ks=Object.keys(C.TROOP).filter(k=>S.troops[k]>0),L=ldrOf(),det=detOf(),cr=C.carryOf(S),nf=Object.values(cr).filter(Boolean).length;
+ const free=det.filter(u=>!Object.values(L).includes(u.u));
+ const row=k=>{const u=L[k]&&S.dorm.find(x=>x.u===L[k]);return `<div class="cp3"><div class="cpt">${trImg(k)}<span class="tnm">${C.TROOP[k].nm}</span><b class="tq n">${N(S.troops[k])}</b></div>
+  <button class="cpl ${u?'on':''}" data-pp="ldr:${k}">${u?`<img src="${P(u.id)}" alt=""><span><small>지휘</small><b>${u.nm}</b></span>`:`${ic('plus',18)}<span><small>지휘</small><b>${free.length?'지정':'없음'}</b></span>`}</button></div>`};
+ return `<div class="dm3 cps3">${steps()}<div class="dmh"><h1>본대</h1><span class="n">부대 ${ks.length}</span><span class="n">병력 ${N(ks.reduce((a,k)=>a+S.troops[k],0))}</span><span class="n">지휘 ${Object.keys(L).length} / ${Math.min(ks.length,det.length)}</span><i class="sp"></i><button class="b3i" data-pp="carry">비상식량 ${nf} / 3</button><button class="b3i on" data-go="war">출격 ${ic('next',12)}</button></div>
+  ${det.length?'':`<div class="emp3"><b>별동대가 비어 있음</b><button class="btn m" data-go="deck">별동대 편성</button></div>`}
+  <div class="cpl3">${ks.map(row).join('')||`<div class="emp3"><b>부대 없음</b><button class="btn m" data-pop="buy">충원</button></div>`}</div></div>`}
+SCR.corps=corps3;
+V3P.ldr=()=>{const k=dp.s,L=ldrOf(),det=detOf(),cur0=L[k];
+ return box3(`${xbtn('data-pp=""')}<div class="wkh"><h1>${C.TROOP[k].nm} · 지휘</h1><span class="n">별동대 ${det.length}</span></div>
+  <div class="pkg">${det.map(u=>{const on=L[k]===u.u,busy=!on&&Object.entries(L).find(([kk,v])=>v===u.u);const f=C.fighter(u,'');
+   return `<button class="pkc ${on?'on':''}" data-ldset="${k}:${u.u}"><img src="${P(u.id)}" alt=""><b>${u.nm}</b><span class="n">${ic('heart',11)}${f.max} ${ic('war',11)}${f.atk}</span>${busy?`<small>${C.TROOP[busy[0]].nm}</small>`:''}</button>`}).join('')||'<i class="none3">—</i>'}</div>
+  ${cur0?`<div class="row3" style="margin-top:12px"><button class="btn" data-ldset="${k}:0">지휘 해제</button></div>`:''}`,'pick3')};
+function bind3n(on,res){
+ on('[data-ldset]',b=>{const[k,v]=b.dataset.ldset.split(':'),L=ldrOf();for(const kk in L)if(L[kk]===+v)delete L[kk];if(+v)L[k]=+v;else delete L[k];dp=null;save();draw()});
+ on('[data-sortie3]',()=>{save();location.href=sortieUrl()});
+}
+PLBG.corps='BG39';if(typeof SUB!=='undefined')SUB.corps='deck';
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}

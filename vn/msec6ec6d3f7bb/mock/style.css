@@ -1390,3 +1390,12 @@ h1{font:700 24px/1.2 var(--serif);letter-spacing:.04em;background:linear-gradien
 @media(max-width:860px){.rdb{grid-template-columns:1fr;grid-template-rows:1fr 160px}.rdh{flex-wrap:wrap;gap:10px}.rdal{max-width:none;min-width:200px}}
 .cam .capf.rv{animation:rv .35s ease-out forwards}.cam .stamp.sh{font-size:18px;right:auto;left:16px;bottom:34px}
 .feed p{display:grid;grid-template-columns:70px 1fr;column-gap:8px}.feed p small{display:block;padding-top:2px}
+/* 12/18 전쟁 탭 2 본대 */
+.cpl3{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin-top:14px}
+.cp3{display:grid;grid-template-columns:1fr 120px;border:1px solid #5a4a2a;border-radius:12px;overflow:hidden;background:#120d09;min-height:150px}
+.cpt{position:relative;overflow:hidden}.cpt .tbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}.cpt .tnm{position:absolute;left:12px;bottom:34px;font:700 15px Hahmlet,serif;color:#f5e2ab;text-shadow:0 1px 4px #000}.cpt .tq{position:absolute;left:12px;bottom:10px;font:800 18px Pretendard,sans-serif;color:#fff3d6;text-shadow:0 1px 4px #000}
+.cpl{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border:0;border-left:1px dashed #5a4a2a;background:#17110c;color:#bfae88;cursor:pointer}
+.cpl.on{border-left:1px solid #c9a23a;background:#20170e}.cpl img{width:72px;height:92px;object-fit:cover;object-position:50% 15%;border-radius:8px;border:1px solid #c9a23a}
+.cpl small{display:block;font:600 10px Pretendard,sans-serif;color:#9a8a6a;letter-spacing:.1em;text-align:center}.cpl b{font:700 13px Pretendard,sans-serif;color:#f5e2ab}
+.emp3{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px dashed #5a4a2a;border-radius:12px;background:#120d09a0}.emp3 b{font:700 14px Pretendard,sans-serif;color:#e8dcc0}
+.pkc.on{outline:2px solid #c9a23a}.pkc small{display:block;font:600 10px Pretendard,sans-serif;color:#ff9a86}

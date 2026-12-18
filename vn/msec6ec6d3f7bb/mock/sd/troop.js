@@ -80,14 +80,16 @@ function pose(P,mode,t,ph){const s=Math.sin(t*10+ph),c=Math.cos(t*10+ph),r=P.r;r
  if(P.wg)P.wg.forEach((w,i)=>w.rotation.y=(i?-1:1)*(.3+.6*Math.sin(t*18+ph)))}
 
 /* ── 부대 ── */
-const FOEX=+(q.get('foex')||1.2),own0=RTB.DEMO.own.map(o=>({...o})),SC=q.get('sc')||'B',LDR=[['sakura','사쿠라',1],['hina','히나',2],['nana','나나',0]],FLDR=[['sena','세나',0],['saint','성녀',1],['priest','사제',2]];
+/* 12/18 본편 전쟁 탭에서 넘겨받기（army・ld・food・det・dnm・ret）。없으면 시험용 DEMO */
+const ARMY=(q.get('army')||'').split(',').filter(Boolean).map(s=>{const[k,n]=s.split(':');return{k,n:+n}}).filter(o=>RTB.KIND[o.k]&&o.n>0),LDQ=(q.get('ld')||'').split('|').map(s=>s?s.split('~'):null);
+const FOEX=+(q.get('foex')||1.2),own0=ARMY.length?ARMY:RTB.DEMO.own.map(o=>({...o})),SC=q.get('sc')||'B',LDR=ARMY.length?LDQ.map((x,i)=>x&&x[0]?[x[0],decodeURIComponent(x[1]||x[0]),i]:null).filter(Boolean):[['sakura','사쿠라',1],['hina','히나',2],['nana','나나',0]],FOOD0=q.get('food')!=null?+q.get('food'):3,FLDR=[['sena','세나',0],['saint','성녀',1],['priest','사제',2]];
 let st=null,VS=new Map(),phase='dep',form=q.get('form')||'line',spd=1,paused=false,sel=null,FX=[],seenFx=new WeakSet(),evI=0,endT=0,res=null;
 const NM=k=>RTB.KIND[k].nm||{gob:'고블린 보병',orc:'오크 중보병',liz:'리자드맨',dog:'마견',hrs:'마물 말',trl:'트롤',hpy:'하피',gun:'고블린 총병',nga:'나가',bug:'벌레 떼',wlf:'늑대',can:'대포',min:'미노타우로스'}[k]||k;
 const PER=12,MAXF=9,figN=u=>u.st==='dead'||u.st==='gone'?0:Math.max(1,Math.min(MAXF,Math.ceil(u.n/PER)));
 const ov=$('#ov');
 function newBattle(){VS.forEach(V=>{scene.remove(V.g);V.ub.remove()});VS.clear();FX.forEach(f=>scene.remove(f.o));FX=[];ov.querySelectorAll('.num').forEach(e=>e.remove());
- const own=own0.map(o=>({...o})),foe=RTB.DEMO.foe[SC].L.map(o=>({...o}));LDR.forEach(([id,nm,i])=>{if(own[i])own[i].ldr={id,nm}});/* 12/18 確：적 AI 부대에는 영웅·비상식량 버프가 없다. 대신 수가 많다(×1.2 — 버프 없이는 지고 히로인·비상식량을 쓰면 이기는 선, A·B·C 모두 확인) */foe.forEach(o=>o.n=Math.round(o.n*FOEX));if(own[6])own[6].hero=1;
- st=RTB.make({own,foe,terr:RTB.DEMO.terr,form,feed:3});phase='dep';sel=null;evI=0;endT=0;res=null;$('#res').className='';$('#dep').className='on';$('#sel').className='';syncAll(0);camFit(1)}
+ const own=own0.map(o=>({...o})),foe=RTB.DEMO.foe[SC].L.map(o=>({...o}));LDR.forEach(([id,nm,i])=>{if(own[i])own[i].ldr={id,nm}});/* 12/18 確：적 AI 부대에는 영웅·비상식량 버프가 없다. 대신 수가 많다(×1.2 — 버프 없이는 지고 히로인·비상식량을 쓰면 이기는 선, A·B·C 모두 확인) */if(ARMY.length){const so=own.reduce((a,o)=>a+o.n,0),sf=foe.reduce((a,o)=>a+o.n,0),m=so/Math.max(1,sf);foe.forEach(o=>o.n=Math.max(4,Math.round(o.n*m)))}foe.forEach(o=>o.n=Math.round(o.n*FOEX));if(!ARMY.length&&own[6])own[6].hero=1;
+ st=RTB.make({own,foe,terr:RTB.DEMO.terr,form,feed:FOOD0});phase='dep';sel=null;evI=0;endT=0;res=null;$('#res').className='';$('#dep').className='on';$('#sel').className='';syncAll(0);camFit(1)}
 function unitView(u){const g=new THREE.Group();scene.add(g);const ring=new THREE.Mesh(G.ring,new THREE.MeshBasicMaterial({color:u.side?0xff7a66:0xf5e2ab,transparent:true,opacity:.0,depthWrite:false}));ring.rotation.x=-Math.PI/2;ring.position.y=.012;g.add(ring);
  const ub=document.createElement('div');ub.className='ub'+(u.side?' foe':'');ov.appendChild(ub);const V={u,g,ring,ub,F:[],dying:[],px:u.x,py:u.y,mv:0,yaw:u.side?-Math.PI/2:Math.PI/2,ph:Math.random()*9};VS.set(u.id,V);return V}
 function slots(n,k){const L=[],sp=(LOOK[k]&&LOOK[k].sc||1)*.17*((LOOK[k]&&LOOK[k].mt)||(LOOK[k]&&LOOK[k].quad)?1.35:1),cols=Math.ceil(Math.sqrt(n*1.4));for(let i=0;i<n;i++){const r=Math.floor(i/cols),c=i%cols,rowN=Math.min(cols,n-r*cols);L.push([(c-(rowN-1)/2)*sp,(r-(Math.ceil(n/cols)-1)/2)*sp*.95])}return L}
@@ -161,7 +163,9 @@ function showRes(){res=RTB.result(st);const R=$('#res');R.querySelector('h1').te
  R.querySelector('[data-a=cmd]').style.display=res.win?'':'none';R.querySelector('[data-a=new]').style.display=res.win?'none':'';
  /* 12/18 確：부대전에 이기면 바로 보스전(포로가 있으면 그 CG 를 먼저) */if(res.win&&!FZ)setTimeout(preCut,1800)}
 function preCut(){const P=(res&&res.caps||[]).filter(c=>c.side===0&&c.st==='pris'),own=(res.caps||[]).filter(c=>c.side===0&&c.st!=='pris'&&c.st!=='lost');
- let gone=0;const go=()=>{if(gone++)return;location.href=`index.html?map=${q.get('bmap')||'atk'}&a=${Math.max(1,own.length)}&b=1&own=${own.map(c=>c.id).join(',')}&hp=${own.map(c=>Math.round(c.hp*100)).join(',')}&pris=${P.map(c=>c.id).join(',')}`};
+ let gone=0;const go=()=>{if(gone++)return;const DET=(q.get('det')||'').split(',').filter(Boolean),DNM=(q.get('dnm')||'').split(',');let ids=own.map(c=>c.id),hp=own.map(c=>Math.round(c.hp*100)),nm=own.map(c=>c.nm);
+ if(DET.length){const pr=new Set(P.map(c=>c.id));ids=[];hp=[];nm=[];DET.forEach((id,i)=>{if(pr.has(id))return;const c=own.find(x=>x.id===id);ids.push(id);hp.push(c?Math.round(c.hp*100):100);nm.push(DNM[i]||id)})}
+ location.href=`index.html?map=${q.get('bmap')||'atk'}&a=${Math.max(1,ids.length)}&b=1&own=${ids.join(',')}&onm=${encodeURIComponent(nm.join(','))}&hp=${hp.join(',')}&pris=${P.map(c=>c.id).join(',')}${q.get('ret')?'&ret=1':''}`};
  if(!P.length){go();return}const seq=[];P.forEach(c=>[1,2,3].forEach(i=>seq.push({src:`../cg/${c.id}/GR${i}_hum.webp`,nm:c.nm})));let i=0;
  let pc=$('#pcg');if(!pc){pc=document.createElement('div');pc.id='pcg';pc.innerHTML='<img alt=""><div><b></b><em></em></div><small></small>';document.body.appendChild(pc)}
  const show=()=>{const s=seq[i];pc.querySelector('img').src=s.src;pc.querySelector('b').textContent=s.nm+' · 포로';pc.querySelector('em').textContent='적 영웅 부대에게 · 별동대전에서 되찾는다';pc.querySelector('small').textContent=`${i+1} / ${seq.length}`;pc.className='on'};
@@ -183,3 +187,6 @@ if(q.get('go')){phase='run';$('#dep').className='';const T=+(q.get('t')||0);if(q
  if(q.get('end')){RTB.run(st);phase='end';syncAll(.05);showRes()}selDraw()}
 if(FZ){syncAll(.05);if(cgOnN()){GROUND[0].material.opacity=.4;GROUND[1].material.opacity=.25}renderer.render(scene,cam);setTimeout(()=>{badges();renderer.render(scene,cam);const im=new Image();im.src=canvas.toDataURL('image/png');im.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none';canvas.after(im);document.title='ready';
   if(q.get('pre')){preCut()}},300)}else requestAnimationFrame(frame);
+
+/* 12/18 본편에서 왔으면（ret=1）결과에 「던전으로」 */
+if(new URLSearchParams(location.search).get('ret'))document.querySelectorAll('#res .ret').forEach(a=>a.hidden=false);
