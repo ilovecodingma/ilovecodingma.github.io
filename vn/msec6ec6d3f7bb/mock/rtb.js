@@ -42,7 +42,7 @@ function order(st,id,o){const u=st.U.find(x=>x.id===id);if(!u||!active(u))return
 /* 確 12/17：部隊が負けると将（ヒロイン）は捕虜になる。捕まえた側の部隊が崩れればその場で救出、部隊戦に勝てば全員救出 */
 function broke(st,u){const U=st.U;if(u.pris.length){u.pris.forEach(p=>{p.st='resc';p.by=null;st.ev.push({k:'resc',cap:p,x:u.x,y:u.y,t:st.t})});u.pris=[]}
  if(u.ldr&&u.ldr.st==='ok'){let h=null,hd=1e9;for(const e of U)if(e.side!==u.side&&active(e)){const d=dist(e,u)-(e.tgt===u.id?400:0);if(d<hd){hd=d;h=e}}
-  if(h){u.ldr.st='capt';u.ldr.by=h.id;h.pris.push(u.ldr);st.ev.push({k:'capt',cap:u.ldr,by:h.id,from:u.id,x:u.x,y:u.y,t:st.t})}}}
+  if(h){u.ldr.st='capt';u.ldr.by=h.id;/* 12/18 確：우리 장수는 적 대장 곁으로 끌려간다 → 부대를 깨도 못 구하고 별동대전에서 되찾는다 */if(u.side!==0)h.pris.push(u.ldr);st.ev.push({k:'capt',cap:u.ldr,by:h.id,from:u.id,x:u.x,y:u.y,t:st.t})}}}
 function step(st,dt){if(st.over)return;st.t+=dt;const U=st.U,by=id=>U.find(x=>x.id===id);
  for(const u of U){u.hitF=0;u.hitR=0;u.dmg=0;if(u.fedT>0)u.fedT-=dt}
  /* 1) 目標と移動 */
@@ -99,7 +99,7 @@ function step(st,dt){if(st.over)return;st.t+=dt;const U=st.U,by=id=>U.find(x=>x.
  else if(st.t>240){const p=s=>U.filter(u=>u.side===s&&active(u)).reduce((x,u)=>x+power(u),0)/U.filter(u=>u.side===s).reduce((x,u)=>x+u.n0*Math.sqrt(KIND[u.k].hp*KIND[u.k].atk)*u.q,0);st.over={win:p(0)>=p(1)?0:1,time:1}}}
 /* 結果：敗走した頭数の7割は戻る（案） */
 function result(st){const side=s=>st.U.filter(u=>u.side===s).map(u=>{const fled=u.st==='rout'||u.st==='gone',back=u.st==='dead'?0:fled?Math.round(u.n*.7):u.n;return{id:u.id,k:u.k,n0:u.n0,n:back,fled,dead:u.st==='dead'||back<=0}});
- const caps=st.U.filter(u=>u.ldr).map(u=>{const c=u.ldr,won=st.over&&st.over.win===u.side,f=u.st==='dead'?0:u.n/u.n0;let s=c.st;if(s==='capt')s=won?'resc':'lost';return{id:c.id,nm:c.nm,side:u.side,k:u.k,st:s,hp:s==='ok'?Math.max(.15,f):.3,stage:s==='ok'?gear(f):3}});
+ const caps=st.U.filter(u=>u.ldr).map(u=>{const c=u.ldr,won=st.over&&st.over.win===u.side,f=u.st==='dead'?0:u.n/u.n0;let s=c.st;if(s==='capt')s=won?(u.side===0?'pris':'resc'):'lost';return{id:c.id,nm:c.nm,side:u.side,k:u.k,st:s,hp:s==='ok'?Math.max(.15,f):.3,stage:s==='ok'?gear(f):3}});
  return{win:st.over?st.over.win===0:false,t:Math.round(st.t),own:side(0),foe:side(1),caps,cap:Math.round(st.U.filter(u=>u.side===0).reduce((a,u)=>a+u.cap,0))}}
 /* 試作「모의전」の筋書き（自分の軍・地形・相手3つ） */
 const DEMO={"own":[{"k":"gob","n":120},{"k":"orc","n":80},{"k":"liz","n":70},{"k":"hrs","n":36},{"k":"hpy","n":40},{"k":"gun","n":50},{"k":"trl","n":12}],"terr":[{"t":"f","x":470,"y":120,"r":85},{"t":"h","x":570,"y":465,"r":95}],"foe":{"A":{"nm":"협회 토벌대","L":[{"k":"h_sw","n":60},{"k":"h_sw","n":60},{"k":"h_sp","n":55},{"k":"h_bw","n":50},{"k":"h_bw","n":40},{"k":"h_mg","n":20}]},"B":{"nm":"백은 기사단 · 성광 교회","L":[{"k":"h_sh","n":50},{"k":"h_sh","n":50},{"k":"h_sp","n":40},{"k":"h_cv","n":26},{"k":"h_cv","n":26},{"k":"h_bw","n":46},{"k":"h_pr","n":16}]},"C":{"nm":"금성 그룹 · 야타가라스","L":[{"k":"h_gn","n":36},{"k":"h_gn","n":36},{"k":"h_mc","n":6},{"k":"h_dr","n":32},{"k":"h_nj","n":28},{"k":"h_sw","n":50},{"k":"h_sh","n":26}]}}};
