@@ -22,6 +22,16 @@ AREA_HUBS = {'/lab/': '/lab/', '/issue/': '/issue/', '/analyst/': '/analyst/', '
 MARK = re.compile(r'<!--pl-->.*?<!--/pl-->', re.S)
 HOTM = re.compile(r'<!--plh-->.*?<!--/plh-->', re.S)
 HOT = [('/issue/suneung-2027-grade-cut-difficulty-answers-1119/', '2027 수능 등급컷·난이도·정답 (표 저녁 갱신)')]   # 마케터 요청 11/19: 오늘 저녁 수능 등급컷 검색. 글이 없으면 아무것도 끼우지 않는다
+try:   # 2026-12-18: 어제 검색 방문 상위 5개(hot_auto.py)가 있으면 그것으로 — 한 달 지난 수능 링크 대신
+    import datetime as _dt, subprocess as _sp, sys as _sys
+    _hp = os.path.join(HERE, 'hot_auto.json')
+    if not os.path.exists(_hp) or json.load(open(_hp, encoding='utf-8')).get('day') != (_dt.date.today() - _dt.timedelta(days=1)).isoformat():
+        _sp.run([_sys.executable, '-X', 'utf8', os.path.join(HERE, 'hot_auto.py')], cwd=HERE, timeout=90, capture_output=True)   # 하루 1회만 D1 조회
+    _ha = json.load(open(os.path.join(HERE, 'hot_auto.json'), encoding='utf-8')).get('hot') or []
+    if _ha:
+        HOT = [tuple(x) for x in _ha]
+except Exception:
+    pass
 HOT_TOP = ['/', '/issue/']
 HOT_HOSTS = ['/money/guide/suneung-2027-timetable/', '/money/guide/suneung-2027-gachaejeom-after-exam/', '/money/guide/suneung-2027-score-release-date-check/', '/money/guide/suneung-2027-objection-answer/', '/issue/suneung-day-checklist-1104/']
 CSS = '<style>.pl{margin:28px 0;padding:14px 16px;border:1px solid #e2e8f0;border-radius:10px}.pl h2{font-size:18px;margin:0 0 8px}.pl ul{margin:0;padding-left:18px}.pl li{margin:4px 0;line-height:1.6}</style>'
@@ -91,7 +101,9 @@ def hot(urls):
             if '<!--plh-->' in h:
                 open(p, 'w', encoding='utf-8', newline=chr(10)).write(HOTM.sub('', h))
             continue
-        blk = '<p class="plh" style="margin:12px 0;padding:12px 14px;border:2px solid #dc2626;border-radius:10px;font-weight:700">🔥 ' + ' · '.join(f'<a href="{E(a)}">{E(t)}</a>' for a, t in live) + '</p>'
+        blk = ('<div class="plh" style="margin:12px 0;padding:10px 14px;border:2px solid #dc2626;border-radius:10px"><b style="display:block;font-size:14px;margin-bottom:4px">🔥 지금 많이 보는 글</b>'
+               + ''.join(f'<a href="{E(a)}" style="display:block;padding:5px 0;font-weight:700;line-height:1.4">{E(t)}</a>' for a, t in live) + '</div>') if len(live) > 1 else \
+              '<p class="plh" style="margin:12px 0;padding:12px 14px;border:2px solid #dc2626;border-radius:10px;font-weight:700">🔥 ' + ' · '.join(f'<a href="{E(a)}">{E(t)}</a>' for a, t in live) + '</p>'
         n += _inject_hot(u, blk, u in HOT_TOP)
     return n
 
