@@ -77,8 +77,20 @@ const OGX={
  b_max:{nm:'한계까지 물',d:{int:-8,ana:-5,stm:-3}},
  b_enema:{nm:'관장',d:{ana:-1.5}},
  moon:{nm:'보름밤',d:{vag:-15,ana:-14,thr:-8,skn:-10,kid:-4,brn:-2,hrt:-2}},
- drug:{nm:'조교 약',d:{liv:-5,kid:-2}}
+ drug:{nm:'조교 약',d:{liv:-5,kid:-2}},
+ /* 12/18 9-1 戦いの傷：敵将の技（作位 0〜4）と共通の一撃 */
+ tb_0:{nm:'매혹',d:{brn:-6,hrt:-4}},
+ tb_1:{nm:'조이기 — 압박 질식 · 압궤',d:{lng:-14,kid:-10,liv:-6}},
+ tb_2:{nm:'석화 — 피부 괴사 · 각막 혼탁',d:{skn:-16,eye:-12}},
+ tb_3:{nm:'흡혈 — 대량 실혈',d:{bm:-18,skn:-6}},
+ tb_4:{nm:'불숨 — 화상 · 기도 화상',d:{skn:-20,lng:-12,eye:-6}},
+ t_cut:{nm:'베기 — 흉부 자상 · 기흉',d:{skn:-10,lng:-10}},
+ t_blunt:{nm:'타격 — 좌상 · 뇌진탕',d:{kid:-10,liv:-8,brn:-5}}
 };
+/* 12/18 9-3 보관고：保存の限界（ゲーム内の時間） */
+const OGKEEP={hrt:6,lng:8,ute:8,liv:12,pan:12,int:12,kid:36,eye:336,skn:1440,bm:1440};
+/* 9-5 検査なしで見える所 */
+const OGVIS=['skn','eye','thr','vag','ana'];
 /* 出自：種類 id → [臓器, 下限, 上限]。kid1＝腎を片方もう売った確率。brd＝번식 개체の確率 */
 const OGBG={
  cleaner:{r:[['int',70,90],['liv',70,90]],why:'오물 청소 — 분구 감염'},
@@ -109,6 +121,6 @@ const OGBRD={r:[['vag',15,45],['ute',25,55],['ana',45,75],['bm',55,75],['kid',70
 const OGBRDP={o:.25,r1:.15,r2:.12,r3:.1};
 /* 血液型（韓国の分布） */
 const ABO=[['A',34],['O',28],['B',27],['AB',11]];
-const OG={ORGANS,HARV,OGWANT,OGX,OGBG,OGBRD,OGBRDP,ABO};
+const OG={ORGANS,HARV,OGWANT,OGX,OGBG,OGBRD,OGBRDP,ABO,OGKEEP,OGVIS};
 root.OG=OG;if(typeof module!=='undefined')module.exports=OG;
 })(typeof window!=='undefined'?window:globalThis);

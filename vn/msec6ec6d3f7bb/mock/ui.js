@@ -884,7 +884,7 @@ function vpane(u,v){const D=dests(u),all=[...D.dg,...D.as],T=id=>{const r=ROUTES
  if(v==='feed')return goalLn('pw')+G(['unit','ext','lab']);
  return goalLn('g')+`<h4 class="h4">팔기</h4>${G(['meat','bm','auction','organ','verdict','trib'])}<h4 class="h4">빌려주기</h4>${rpane(u,'lend')}<h4 class="h4">강제 노역</h4>${workPane(u)}`}
 function jfile3(u){if(!VERB3.some(x=>x[0]===ftab)&&ftab!=='rec'&&ftab!=='body')ftab='feed';const seen=Object.keys((S.seen||{})[u.id]||{}),inPen=S.pen.includes(u);
- const pane=ftab==='rec'?recList(u.id):ftab==='body'?ogPanel(u)
+ const pane=ftab==='rec'?recList(u.id):ftab==='body'?ogPanel(u)+ogActs(u)
   :`${vpane(u,ftab)}${ftab!=='rec'?`<div class="row3">${u.insp?'':`<button class="btn" data-insp="1">신체검사</button>`}<button class="btn" data-js="body">물 · 관장</button>${inPen?`<button class="btn" data-pout="${u.u}">감옥으로</button>`:`<button class="btn" data-bput="${u.u}">우리에 묶어 둔다</button>`}${ftab==='money'&&(u.truth||0)<3?'<button class="btn" data-paper="1">순직 기사</button>':''}</div>`:''}`;
  return box3(`<div class="f3L"><img src="${jimg(u)}" alt=""></div>
  <div class="f3R">${xbtn('data-js=""')}
@@ -906,7 +906,7 @@ function dfile3(u){const now=C.now(S),k=C.sellOrKeep(S,u),m=C.mateOf(S,u),g=C.go
   <div class="chips3 flat goal3"><button class="on" data-pp="d:cond">${u.goal&&C.GOAL[u.goal]?'마무리 · '+(typeof finNm3==='function'?finNm3(u,u.goal):C.goalNm(u,u.goal)):'무엇으로 만들까 — 정하기'}</button>${g?g.L.map(x=>`<span class="${x.ok?'k':'r'}">${x.n} ${x.c}/${x.t}</span>`).join(''):''}${(u.fins&&Object.keys(u.fins).length)?`<span class="k">완성: ${Object.keys(u.fins).map(k=>typeof finNm3==='function'?finNm3(u,k):k).join(' · ')}</span>`:''}</div>
   ${pwline(u)}<div class="f3g"><div>${gauge('근력',u.st.str,120,'')}${gauge('체력',u.st.vit,120,'')}${gauge('마력',u.st.mag,120,'')}</div><div>${gauge('민첩',u.st.agi,120,'')}${gauge('정신',u.st.spi,120,'')}${gauge('건강',u.dur,u.durMax,'k')}</div></div>
   <div class="tabs3 t3b">${[['grow','키우기'],['use','쓰기'],['out','돈'],['body','몸'],['rec','회상 '+(c=>c.seen+' / '+c.n)(comp(u.id))]].map(([x,n])=>`<button class="${dtab===x?'on':''}" data-dtab="${x}">${n}</button>`).join('')}<i class="sp"></i><button class="b3i" data-pp="d:use">${ic('heart',15)}시식</button></div>
-  ${dtab==='rec'?recList(u.id):dtab==='body'?`<div class="f3p">${ogPanel(u)}</div>`:`${dtab==='grow'?goalLn('dw'):dtab==='out'?goalLn('g'):''}${extra}<div class="f3p"><div class="dgrid">${pane}</div></div>`}`}
+  ${dtab==='rec'?recList(u.id):dtab==='body'?ogBodyTab(u):`${dtab==='grow'?goalLn('dw'):dtab==='out'?goalLn('g'):''}${extra}<div class="f3p"><div class="dgrid">${pane}</div></div>`}`}
 /* ── 満月（主人公の発情期）──
    確 L903・設定§7-2：看守長Lv5から・30日に1回・満月の3夜・毎晩の必要量は月の強さで変わる・牢／囲い／宿舎の子か女魔族をあてがう・
    受けられる量＝耐久×(1＋開発/400)・牢の子は量を超えると潰れる・宿舎の子は生き残れば好感＋15／服従＋10・女魔族は死なず忠誠＋12・足りないと暴走して在庫が死ぬ。
@@ -1006,8 +1006,8 @@ function bind3h(on,res){
  on('[data-labk]',b=>{labk=b.dataset.labk;draw()});
  on('[data-labu]',b=>{const id=+b.dataset.labu;labu=labu===id?null:id;draw()});
  on('[data-orgopen]',b=>{orgOpen(+b.dataset.orgopen||null);jsel=null;jstep='file';draw()});
- on('[data-orgu]',b=>{const id=+b.dataset.orgu;orgu=orgu===id?null:id;draw()});
- on('[data-orggo]',b=>res(orgDo(+b.dataset.orggo||orgu)));
+ on('[data-orgu]',b=>{const id=+b.dataset.orgu;orgu=orgu===id?null:id;orgbk=null;draw()});
+ on('[data-orggo]',b=>{if(orgbk&&!+b.dataset.orggo){const r=C.orgGiveBank(S,orgbk);if(r.ok){orgbk=null;dp=null;cut={img:P(r.id),lb:'장기 의뢰 · '+r.hnm,t:r.nm+' (보관고)',l:[],res:[['장기','+'+N(r.fee)+' G',r.low?'r':'k'],['관계',sg(r.rel),r.rel>0?'k':'r']]}}res(r);return}res(orgDo(+b.dataset.orggo||orgu))});
  on('[data-orgno]',()=>{const r=C.orgRefuse(S);if(r.ok){dp=null;orgu=null;toast=`장기 의뢰 거절 · 협회 관계 ${r.rel}`}res(r)});
  on('[data-bmdo]',b=>res(bmDo(+dp.a,b.dataset.bmdo)));
  on('[data-labgo]',()=>{const u=[...S.jail,...S.pen].find(x=>x.u===labu);if(!u)return;const im=labPic(u),sq=labCG(u.id,labk,'07_todeliv')?null:seqCG(u.id,SENDCG.lab,u.u),r=C.labPut(S,labu,labk);if(!r.ok){res(r);return}
@@ -1022,7 +1022,7 @@ function labNews(){const L=S.last&&S.last.lab;if(!L||!L.length)return null;const
    確 12/10・12/17：臓器は協会の依頼が来ている時だけ（依頼主の格で要る等級が変わる・断ると関係が下がる・摘出後の体は肉として別に精算）。
    確 12/10・12/17：闇市で売る時は「そのまま梱包／オナホに加工して」を選ぶ（加工＝梱包の2倍＋穴の開発で加算。数は案＝core ONAX・ONADEV）。
    売って戻らない出口は同じ型：押す → 場面が順に流れる → 最後の1枚に結果（cutv は結果の札を最後の1枚にだけ出す）。 */
-let orgu=null;
+let orgu=null,orgbk=null;
 const ORGSEQ=['SK_org1_teary','SK_org2_photo','SK_org3_what','SK_org4_scream','SK_org5_dead'],PACKSEQ=['SK_trunk0a_hole','SK_trunk0b_mouth','SK_trunk0c_eye','SK_trunk0e_hose','SK_trunk1_stuff','SK_trunk2_zip'],ONASEQ=['SK_trunkX0_cut','SK_trunkX1_stuff','SK_trunkX2_zip'];
 const codeSeq=(id,L)=>L.map(c=>codeCG(id,[c])).filter(Boolean),
  soldCut=(seq,fb,lb,t,res,l)=>({img:seq[0]||fb,...(seq.length>1?{seq}:{}),lb,t,l:l||[],res}),
@@ -1032,15 +1032,16 @@ const codeSeq=(id,L)=>L.map(c=>codeCG(id,[c])).filter(Boolean),
 function orgOpen(uid){orgu=uid!=null&&[...S.jail,...S.pen,...S.dorm].some(x=>x.u===uid)?uid:null;carry=null;dp={t:'org',s:'',a:''}}
 V3P.org=()=>{const lock=C.aLock(S,'organ'),q=!lock&&C.orgOf(S),TR=q&&CFG.tier[q.need],rk=x=>TRK.indexOf(x.t)<TRK.indexOf(q.need)?2:x.t===q.need?0:1;
  const okq=x=>C.orgQuote(S,x).ok?0:1,cand=q?[...S.jail,...S.pen,...S.dorm].filter(x=>!C.reserved(S).has(x.u)).sort((a,b)=>okq(a)-okq(b)||S.dorm.includes(a)-S.dorm.includes(b)||rk(a)-rk(b)||C.value(a)-C.value(b)):[],u=cand.find(x=>x.u===orgu)||null;if(!u)orgu=null;
- const Q=u&&C.orgQuote(S,u);
- const HV=q&&C.HARV[q.org]||{nm:'장기',og:''},cards=cand.map(x=>{const y=C.orgQuote(S,x),dm=S.dorm.includes(x);return `<button class="mc lbc ${orgu===x.u?'sel':''} ${y.low?'low':''} ${y.ok?'':'no'}" data-orgu="${x.u}"><img src="${dm?P(x.id):jimg(x)}" alt="" loading="lazy"><i class="ct ${T(x).cl}"></i><span class="cn">${dm?'<i class="dmk">숙소</i>':''}${x.nm}<i class="abk">${y.abo}</i></span><span class="cv n ${y.ok?(y.low?'r':'k'):'r'}">${y.ok?`${y.grn} +${N(y.g)}`:y.why}</span></button>`}).join('');
+ const bank=q?C.ogBankOf(S).map(o=>({o,y:C.orgQuoteBank(S,o.i)})).filter(x=>x.y&&x.y.ok):[],bsel=bank.find(x=>x.o.i===orgbk)||null;if(!bsel)orgbk=null;
+ const Q=bsel?bsel.y:u&&C.orgQuote(S,u);
+ const HV=q&&C.HARV[q.org]||{nm:'장기',og:''},cards=cand.map(x=>{const y=C.orgQuote(S,x),dm=S.dorm.includes(x);return `<button class="mc lbc ${orgu===x.u?'sel':''} ${y.low?'low':''} ${y.ok?'':'no'}" data-orgu="${x.u}"><img src="${dm?P(x.id):jimg(x)}" alt="" loading="lazy"><i class="ct ${T(x).cl}"></i><span class="cn">${dm?'<i class="dmk">숙소</i>':''}${x.nm}<i class="abk">${y.abo}</i></span><span class="cv n ${y.ok?(y.low?'r':'k'):'r'}">${y.ok?`${y.grn} +${N(y.g)}`:y.why}</span></button>`}).join(''),bcards=bank.map(({o,y})=>`<button class="mc lbc bank ${orgbk===o.i?'sel':''}" data-orgb="${o.i}"><img src="${P(o.id)}" alt="" loading="lazy"><i class="dmk bkt">보관고 · ${ogLeft(o.exp-C.now(S))}</i><span class="cn">${o.from}<i class="abk">${o.abo}</i></span><span class="cv n k">${y.grn} +${N(y.g)}</span></button>`).join('');
  return box3(`<div class="r3L"><img src="${u?orgPic(u):NPCI('N05_doctor')}" alt=""><div class="r3n"><small>헌터 협회 · 매수된 의사</small><b>장기 의뢰</b><div class="r3c"><span>관계</span><b class="n">${S.rel||0}</b></div></div></div>
   <div class="r3R">${xbtn('data-pp=""')}
-   ${q?`<div class="mnh"><h1>${q.who}</h1><span class="n r">D-${Math.max(0,q.until-S.day)}</span></div>
+   ${q?`<div class="mnh"><h1>${q.who}</h1><span class="n r">D-${Math.max(0,q.until-S.day)}</span><i class="sp"></i><button class="btn" data-pp="clinic">의무실 · 보관고 ${C.ogBankOf(S).length}</button></div>
    <div class="orq"><span class="lbq og"><b>${HV.nm}</b><small>장기</small></span><span class="lbq"><b class="n">${q.abo||'—'}형</b><small>받는 사람</small></span><span class="lbq"><b><i class="gr ${TR.cl}"></i>${TR.nm}</b><small>요구 등급</small></span><span class="lbq"><b class="n k">+${N(q.g)} G</b><small>표준</small></span><span class="lbq"><b class="n k">+${C.ORGREL.ok}</b><small>관계</small></span></div>
-   <div class="mcs mnl">${cards||'<i class="none3">—</i>'}</div>${u?ogPanel(u,HV.og,1):''}
-   <div class="row3 mng">${Q?(Q.ok?`<span class="lbq"><b class="n ${Q.low?'r':'k'}">+${N(Q.fee)} G</b><small>${Q.grn} · ${Q.h}</small></span>${Q.kill?`<span class="lbq"><b class="n k">+${N(Q.meat)} G</b><small>고기</small></span><span class="lbq"><b class="r">죽는다</b><small>적출 후</small></span>`:`<span class="lbq"><b class="k">산다</b><small>내구 −25%</small></span>`}<span class="lbq"><b class="n ${Q.rel>0?'k':'r'}">${sg(Q.rel)}</b><small>관계</small></span>`:`<span class="lbq"><b class="r">${Q.why}</b><small>넘길 수 없음</small></span>`):''}<i class="sp"></i>
-    <button class="btn" data-orgno="1">거절 <b class="n r">${C.ORGREL.no}</b></button><button class="btn m" data-orggo="0" ${u&&Q&&Q.ok?'':'disabled'}>${ic('next',15)} 넘긴다</button></div>`
+   <div class="mcs mnl">${(bcards+cards)||'<i class="none3">—</i>'}</div>${bsel?'':u?ogPanel(u,HV.og,1,1):''}
+   <div class="row3 mng">${Q?(Q.ok?`<span class="lbq"><b class="n ${Q.low?'r':'k'}">+${N(Q.fee)} G</b><small>${Q.grn} · ${Q.h}</small></span>${bsel?`<span class="lbq"><b class="k">보관고</b><small>${bsel.o.from} · ${ogLeft(bsel.o.exp-C.now(S))} 남음</small></span>`:Q.kill?`<span class="lbq"><b class="n k">+${N(Q.meat)} G</b><small>고기</small></span><span class="lbq"><b class="r">죽는다</b><small>적출 후</small></span>`:`<span class="lbq"><b class="k">산다</b><small>내구 −25%</small></span>`}<span class="lbq"><b class="n ${Q.rel>0?'k':'r'}">${sg(Q.rel)}</b><small>관계</small></span>`:`<span class="lbq"><b class="r">${Q.why}</b><small>넘길 수 없음</small></span>`):''}<i class="sp"></i>
+    <button class="btn" data-orgno="1">거절 <b class="n r">${C.ORGREL.no}</b></button><button class="btn m" data-orggo="0" ${(u||bsel)&&Q&&Q.ok?'':'disabled'}>${ic('next',15)} 넘긴다</button></div>`
    :`<div class="mnh"><h1>장기 의뢰</h1></div><div class="orw">${lock?`${ic('lock',26)}<b>${lock}</b>`:`<b class="n">D-${C.orgIn(S)}</b><span>다음 의뢰</span>`}</div>`}</div>`,'room3 moon3 lab3 org3')};
 function orgDo(uid){const u=[...S.jail,...S.pen,...S.dorm].find(x=>x.u===uid);if(!u)return{ok:0};const sq=codeSeq(u.id,ORGSEQ),fb=anyCG(u.id,['organ'])||jimg(u),k0=S.karma,r=C.orgGive(S,uid);if(!r.ok)return r;
  C.tagAdd(S,u,'장기');orgu=null;dp=null;jsel=null;jstep='file';hfile=0;const dk=Math.round((S.karma-k0)*10)/10;
@@ -1476,8 +1477,9 @@ V3P.wres=()=>{const R=wrep;if(!R)return '';const lost=R.loss.reduce((a,x)=>a+x[1
   <div class="wrt">${R.loss.map(([k,d])=>`<span>${trImg(k)}<b>${C.TROOP[k].nm}</b><em class="n">−${N(d)}</em></span>`).join('')||'<i class="none3">병력 손실 없음</i>'}</div>
   ${R.eaten.length?`<div class="wrr"><small>비상식량</small><p>${R.eaten.join(' · ')}</p></div>`:''}
   ${(R.fate||[]).length?`<div class="wf3">${R.fate.map((f,i)=>{const cg=fateCG(f);return `<div class="wfr ${f.k}"><img src="${P(f.id)}" alt=""><span class="wft"><b>${f.nm}</b><small>${FATE[f.k][0]}${f.k==='ransom'?` · 이레 안에 몸값 ${N(f.g||0)} G`:''}</small>${f.chg.length?`<i class="wfc">${f.chg.map(x=>`<em class="${/−|상실/.test(x)?'r':''}">${x}</em>`).join('')}</i>`:''}</span>${cg?`<button class="b3i" data-wcg="${i}">CG 보기</button>`:''}</div>`}).join('')}</div>`:''}
+  ${(R.inj||[]).length?`<div class="wf3 inj3"><small class="injh">부상</small>${R.inj.map(x=>`<div class="wfr"><img src="${P(x.id)}" alt=""><span class="wft"><b>${x.nm}</b><small>${x.b} · ${x.g}</small><i class="wfc"><em class="${x.fit<100?'r':''}">전투력 ×${(x.fit/100).toFixed(2)}</em></i></span><button class="b3i" data-pp="clinic:${x.u}">의무실</button></div>`).join('')}</div>`:''}
   ${R.up?`<div class="wup3"><small>승급</small><h2>${R.up.nm}</h2><div class="wupl"><span><small>보물고</small><b class="n k">+${N(R.up.treas)} G</b></span><span><small>직할령 수입</small><b class="n k">매달 +${N(R.up.dom)} G</b></span><span><small>약탈 부대</small><b class="n">+${R.up.tcap}</b></span>${R.up.reg.length?`<span><small>새 약탈지</small><b>${R.up.reg.join(' · ')}</b></span>`:''}</div>${R.up.next?`<p class="wupn">다음 — ${R.up.next}</p>`:''}</div>`:''}
-  <div class="wrl">${R.lines.filter(t=>![...fn].some(p=>t.startsWith(p))&&!(R.up&&(t.startsWith('작위:')||t.includes('보물고')||t.startsWith('약탈지가')))).map(t=>`<p>${t}</p>`).join('')}</div>
+  <div class="wrl">${R.lines.filter(t=>!t.startsWith('부상 — ')&&![...fn].some(p=>t.startsWith(p))&&!(R.up&&(t.startsWith('작위:')||t.includes('보물고')||t.startsWith('약탈지가')))).map(t=>`<p>${t}</p>`).join('')}</div>
   <div class="row3"><span class="n d">병력 −${N(lost)}</span><i class="sp"></i><button class="btn m" data-wrok="1">확인</button></div></div>`,'wrb3','data-keep="1"')};
 SUB.war='deck';
 function bind3o(on){on('[data-wcg]',b=>{const f=wrep&&wrep.fate&&wrep.fate[+b.dataset.wcg];const img=f&&fateCG(f);if(!img)return;cut={img,lb:wrep.foe,t:f.nm,l:[FATE[f.k][0],...f.chg.map(x=>x)].slice(0,3)};draw()});on('[data-wyield]',()=>{const R=C.warYield(S);if(R.ok){wrep=R;dp={t:'wres'};save();draw()}});on('[data-wrok]',()=>{wrep=null;dp=null;cur=S.stage===1||S.pending?'war':'hub';draw()})}
@@ -1493,23 +1495,56 @@ function goal3(){if(S.title>=5)return '';const O=C.warOdds(S),f=O.f,real=C.warRe
  return `<div class="gl3w"><button class="gl3 ${real?'now':''}" data-go="war"><span class="glh"><small>${CFG.titles[S.title]} → ${CFG.titles[S.title+1]}</small><b>${f.nm}</b><em class="n">${S.pending?'습격 중':S.stage===1?'침공 가능':'D-'+S.raidD}</em></span><span class="glp ${S.pending||S.stage===1||S.raidD<=10?'w':''}">${S.pending?'맞서거나 물러나기 — 전쟁 탭':S.stage===1?'침공 준비 — 준비되면 출격':S.raidD>10?'준비기 — 키우기 · 벌기':'전쟁 준비 — 지휘관 · 비상식량 · 별동대'}</span>
   <span class="glr"><small>본대</small>${vsBar(O.o.pw,f.pw)}<i class="bd3 ${BANDC[O.bandT]}">${O.bandT}</i>${GD3.pw}</span><span class="glr"><small>별동대</small>${vsBar(O.o.dw,f.dw)}<i class="bd3 ${BANDC[O.bandD]}">${O.bandD}</i>${GD3.dw}</span>${TP.length&&O.band!=='우세'?'':(W=>W.n>0?`<small class="gln">우세까지 ${C.TROOP[W.k].nm} ${N(W.n)} · ${N(W.g)} G</small>`:'')(C.warNeed(S))}</button>${TP.length&&O.band!=='우세'?`<div class="gtp3"><small>전력 보강</small>${TP.map(t=>`<button class="gtp ${t.lack?'lack':''}" data-go="${t.go}"><i class="${t.side}">${t.side==='t'?'본대':'별동대'}</i><span>${t.nm}</span>${t.nb?`<b class="${BANDC[t.nb]||''}">→ ${t.nb}</b>`:''}</button>`).join('')}</div>`:''}</div>`}
 
-/* ── 臓器の健康（12/18 企画_臓器_健康.md）：体の図・臓器の表 ──
-   色＝状態（90 우량／75 표준／60 한계／それ未満 불가）。灰色の × ＝摘出済み。hl＝依頼の臓器 */
+/* ── 臓器の健康（12/18 企画_臓器_健康.md）：体の図・臓器の表・의무실・보관고 ──
+   色＝状態（90 우량／75 표준／60 한계／それ未満 불가）。灰色の × ＝摘出済み。「?」＝신체검사 前（§9-5）。hl＝依頼の臓器 */
 const ogCl=v=>v==null?'ogx':v>=90?'og3':v>=75?'og2':v>=60?'og1':'og0';
-function ogBody(u,hl){const O=C.ogOf(u),sk=C.ogVal(u,'skn'),dots=Object.keys(C.ORGANS).map(k=>{const D=C.ORGANS[k];return(D.pos||[]).map((p,i)=>{const s=(O[k]||[])[i]===undefined?(O[k]||[])[0]:(O[k]||[])[i],v=s?Math.round(s.h):null;
-  return `<g class="ogd ${ogCl(v)} ${hl===k?'hl':''}"><title>${D.nm}${D.n?(i?' 오른쪽':' 왼쪽'):''} ${v==null?'적출':v}</title><circle cx="${p[0]}" cy="${p[1]}" r="${p[2]}"/>${v==null?`<path d="M${p[0]-p[2]*.6} ${p[1]-p[2]*.6}L${p[0]+p[2]*.6} ${p[1]+p[2]*.6}M${p[0]+p[2]*.6} ${p[1]-p[2]*.6}L${p[0]-p[2]*.6} ${p[1]+p[2]*.6}"/>`:''}</g>`}).join('')}).join('');
- return `<svg class="ogb" viewBox="0 0 120 260"><g class="ogs ${ogCl(sk)} ${hl==='skn'?'hl':''}"><circle cx="60" cy="18" r="15"/><path d="M54 32h12v10h-12z"/><path d="M36 44Q60 38 84 44L90 96Q86 130 82 150L84 188Q60 196 36 188L38 150Q34 130 30 96Z"/><path d="M36 46L20 110L16 150L23 151L32 112L38 70"/><path d="M84 46L100 110L104 150L97 151L88 112L82 70"/><path d="M38 186L42 250L54 250L58 196M62 196L66 250L78 250L82 186"/></g>${dots}</svg>`}
-function ogList(u,hl,mini){const L=C.ogSheet(u);
- const row=r=>{const sd=r.side.map((s,i)=>s?`<i class="ogbar ${ogCl(s.h)}" title="${r.side.length>1?(i?'오른쪽':'왼쪽'):''} ${s.h} / 상한 ${s.m}"><i style="width:${s.h}%"></i><s style="left:${s.m}%"></s></i>`:`<i class="ogbar ogx" title="적출"><em>적출</em></i>`).join('');
+const ogSn=(u,doc)=>k=>!!doc||C.ogSeen(S,u,k);
+function ogBody(u,hl,sn){sn=sn||(()=>true);const O=C.ogOf(u),sk=sn('skn')?C.ogVal(u,'skn'):-1,dots=Object.keys(C.ORGANS).map(k=>{const D=C.ORGANS[k],see=sn(k);return(D.pos||[]).map((p,i)=>{const s=(O[k]||[])[i]===undefined?(O[k]||[])[0]:(O[k]||[])[i],v=s?Math.round(s.h):null;
+  return `<g class="ogd ${see?ogCl(v):'ogq'} ${hl===k?'hl':''}"><title>${D.nm}${D.n?(i?' 오른쪽':' 왼쪽'):''} ${!see?'?':v==null?'적출':v}</title><circle cx="${p[0]}" cy="${p[1]}" r="${p[2]}"/>${see&&v==null?`<path d="M${p[0]-p[2]*.6} ${p[1]-p[2]*.6}L${p[0]+p[2]*.6} ${p[1]+p[2]*.6}M${p[0]+p[2]*.6} ${p[1]-p[2]*.6}L${p[0]-p[2]*.6} ${p[1]+p[2]*.6}"/>`:''}</g>`}).join('')}).join('');
+ return `<svg class="ogb" viewBox="0 0 120 260"><g class="ogs ${sk<0?'ogq':ogCl(sk)} ${hl==='skn'?'hl':''}"><circle cx="60" cy="18" r="15"/><path d="M54 32h12v10h-12z"/><path d="M36 44Q60 38 84 44L90 96Q86 130 82 150L84 188Q60 196 36 188L38 150Q34 130 30 96Z"/><path d="M36 46L20 110L16 150L23 151L32 112L38 70"/><path d="M84 46L100 110L104 150L97 151L88 112L82 70"/><path d="M38 186L42 250L54 250L58 196M62 196L66 250L78 250L82 186"/></g>${dots}</svg>`}
+function ogList(u,hl,mini,sn){sn=sn||(()=>true);const L=C.ogSheet(u);
+ const row=r=>{if(!sn(r.k))return `<div class="ogr ogq ${hl===r.k?'hl':''}"><b>${r.nm}</b><span class="ogsd"><i class="ogbar ogq"><em>신체검사</em></i></span><span class="n">?</span>${mini?'':'<small class="ogg"></small><small class="ogc"></small>'}</div>`;
+  const sd=r.side.map((s,i)=>s?`<i class="ogbar ${ogCl(s.h)}" title="${r.side.length>1?(i?'오른쪽':'왼쪽'):''} ${s.h} / 상한 ${s.m}"><i style="width:${s.h}%"></i><s style="left:${s.m}%"></s></i>`:`<i class="ogbar ogx" title="적출"><em>적출</em></i>`).join('');
   const gr=r.tx&&r.v!=null?(v=>v>=90?'우량':v>=75?'표준':v>=60?'한계':'불가')(Math.max(...r.side.filter(Boolean).map(s=>s.h))):'';
   return `<div class="ogr ${hl===r.k?'hl':''} ${r.tx?'tx':''}"><b>${r.nm}</b><span class="ogsd">${sd}</span><span class="n ${ogCl(r.v)}">${r.v==null?'—':r.v}</span>${mini?'':`<small class="ogg">${gr}</small><small class="ogc">${r.top.map(([n,v])=>`${n} −${Math.round(v)}`).join(' · ')}</small>`}</div>`};
  const tx=L.filter(r=>r.tx),st=L.filter(r=>!r.tx);
  return `<div class="ogl ${mini?'mini':''}"><h4 class="h4">이식 장기</h4>${tx.map(row).join('')}<h4 class="h4">몸 상태</h4>${st.map(row).join('')}</div>`}
-function ogTags(u){C.ogOf(u);const f=C.ogFail(u);return `<div class="ogt"><span class="abo">${C.aboOf(u)}형</span>${u.ogBrd?'<span class="r">번식 개체</span>':''}${u.ogKid1?'<span class="r">신장 1개 (빚)</span>':''}${u.ogBg?`<span>${u.ogBg}</span>`:''}${u.ogSterile?'<span class="r">불임</span>':''}${f?`<span class="r b">장기 부전 · ${f}</span>`:''}</div>`}
-function ogPanel(u,hl,mini){return `<div class="ogw ${mini?'mini':''}">${ogBody(u,hl)}<div class="ogwr">${ogTags(u)}${ogList(u,hl,mini)}</div></div>`}
-function bind3og(on){on('[data-fk]',b=>{const[w,n]=b.dataset.fk.split(':');C.setFeedKind(S,w,+n);if(typeof save==='function')save();draw()})}
-/* 12/18 自己点検：감옥の札にも臓器の悪い所（75 未満の一番悪い臓器・부전は赤） */
-function ogBadge(u){C.ogOf(u);const f=C.ogFail(u);if(f)return `<em class="cog r">${f} 부전</em>`;let w=null;for(const k in C.ORGANS){const v=C.ogVal(u,k);if(v!=null&&(!w||v<w[1]))w=[k,v]}const brd=u.ogBrd?'<em class="cog b">번식</em>':'';return w&&w[1]<75?`<em class="cog ${w[1]<60?'r':''}">${C.ORGANS[w[0]].nm.split(' ')[0]} ${w[1]}</em>`+brd:brd}
+function ogTags(u){C.ogOf(u);const f=C.ogFail(u);return `<div class="ogt"><span class="abo">${C.aboOf(u)}형</span>${u.ogBrd?`<span class="r">번식 개체 · 출산 ${u.ogBirth||'?'}회</span>`:''}${u.ogKid1?'<span class="r">신장 1개 (빚)</span>':''}${u.ogBg?`<span>${u.ogBg}</span>`:''}${u.ogSterile?'<span class="r">불임</span>':''}${u.ogInj&&u.ogInj.d>=S.day-3?`<span class="r">부상 · ${u.ogInj.b}</span>`:''}${(u.ogRej||[]).some(r=>r.until>=S.day)?'<span>이식 · 거부반응 관찰</span>':''}${f?`<span class="r b">장기 부전 · ${f}</span>`:''}</div>`}
+function ogPanel(u,hl,mini,doc){const sn=ogSn(u,doc);return `<div class="ogw ${mini?'mini':''}">${ogBody(u,hl,sn)}<div class="ogwr">${ogTags(u)}${ogList(u,hl,mini,sn)}</div></div>`}
+/* 몸 タブの下：적출 → 보관고（依頼の形ごと・死ぬ物は赤）と의무실 */
+function ogActs(u){const rows=Object.entries(C.HARV).map(([hk,H])=>{const sl=C.ogSlot(u,hk),ok=sl.ok&&!(H.min&&sl.h<H.min)&&sl.h>=60,kill=!!(H.kill||(H.side&&sl.last&&C.ORGANS[H.og].vit));return `<button class="ogh ${kill?'kill':''}" data-ogtake="${u.u}:${hk}" ${ok?'':'disabled'}>${H.nm}${kill?'<em>죽음</em>':''}</button>`}).join('');
+ return `<div class="ogact"><span>적출 → 보관고</span>${rows}<i class="sp"></i><button class="b3i on" data-pp="clinic:${u.u}">${ic('heart',14)}의무실</button></div>`}
+function ogBodyTab(u){return `<div class="f3p">${ogPanel(u)}${ogActs(u)}</div>`}
+/* 감옥の札：見えている中で一番悪い臓器（75 未満）・부전・번식 */
+function ogBadge(u){C.ogOf(u);const f=C.ogFail(u);if(f&&C.ogSeen(S,u,'hrt'))return `<em class="cog r">${f} 부전</em>`;let w=null;for(const k in C.ORGANS){if(!C.ogSeen(S,u,k))continue;const v=C.ogVal(u,k);if(v!=null&&(!w||v<w[1]))w=[k,v]}const brd=u.ogBrd?'<em class="cog b">번식</em>':'';return w&&w[1]<75?`<em class="cog ${w[1]<60?'r':''}">${C.ORGANS[w[0]].nm.split(' ')[0]} ${w[1]}</em>`+brd:brd}
+/* ── 의무실（§9-2・9-3）：患者を選ぶ → 치료／보관고の臓器を이식 ── */
+let clu=null;
+const ogLeft=ms=>ms>=1440?Math.floor(ms/1440)+'일':Math.max(1,Math.round(ms/60))+'시간';
+V3P.clinic=()=>{const pts=[...S.dorm,...S.jail,...S.pen];if(dp.s)clu=+dp.s;let u=pts.find(x=>x.u===clu)||pts[0];if(!u)return'';clu=u.u;
+ const bank=C.ogBankOf(S),cost=C.ogCureCost(u),nw=C.now(S);
+ const pc=pts.slice(0,14).map(x=>`<button class="mc lbc ${x.u===u.u?'sel':''}" data-clp="${x.u}"><img src="${S.dorm.includes(x)?P(x.id):jimg(x)}" alt="" loading="lazy"><i class="ct ${T(x).cl}"></i><span class="cn">${S.dorm.includes(x)?'<i class="dmk">숙소</i>':''}${x.nm}<i class="abk">${C.aboOf(x)}</i></span>${C.ogCureCost(x)>0?`<span class="cv n r">−${C.ogCureCost(x)}</span>`:''}</button>`).join('');
+ const bk=bank.map(o=>{const H=C.HARV[o.hk]||{nm:o.og},q=C.ogGraftQuote(S,u.u,o.i),gr=o.h>=90?'우량':o.h>=75?'표준':o.h>=60?'한계':'불가';
+  return `<div class="bki"><img src="${P(o.id)}" alt=""><span class="bkn"><b>${H.nm}</b><small>${o.from} · ${o.abo}형</small></span><span class="bkv"><b class="n ${o.h>=75?'k':'r'}">${gr} ${o.h}</b><small>${ogLeft(o.exp-nw)} 남음</small></span><button class="btn m" data-ograft="${u.u}:${o.i}" ${q&&q.ok?'':'disabled'}>${q&&q.ok?`이식 −${N(q.g)} G`:(q?q.why:'—')}</button></div>`}).join('');
+ return box3(`<div class="r3L"><img src="${NPCI('N05_doctor')}" alt=""><div class="r3n"><small>헌터 협회 · 매수된 의사</small><b>의무실</b><div class="r3c"><span>보관고</span><b class="n">${bank.length}</b></div></div></div>
+  <div class="r3R">${xbtn('data-pp=""')}
+   <div class="mnh"><h1>${u.nm}</h1><span class="n">${C.aboOf(u)}형</span><i class="sp"></i><button class="btn" data-pp="org">장기 의뢰</button></div>
+   <div class="mcs mnl">${pc}</div>
+   ${ogPanel(u,'',1,1)}
+   <div class="row3 mng"><span class="lbq"><b class="n ${cost?'r':'k'}">${cost?'−'+N(cost)+' G':'—'}</b><small>치료 · 상한까지</small></span><i class="sp"></i><button class="btn m" data-ogcure="${u.u}" ${cost&&S.gold>=cost?'':'disabled'}>치료</button></div>
+   <h4 class="h4">보관고 <span class="n">${bank.length}</span><small>보존 한계 지나면 폐기</small></h4>
+   <div class="bks">${bk||'<i class="none3">비어 있음 — 아이 파일 「몸」에서 적출</i>'}</div>
+  </div>`,'room3 moon3 org3 clin3')};
+function bind3og(on){
+ on('[data-fk]',b=>{const[w,n]=b.dataset.fk.split(':');C.setFeedKind(S,w,+n);if(typeof save==='function')save();draw()});
+ on('[data-clp]',b=>{clu=+b.dataset.clp;dp={t:'clinic',s:'',a:''};draw()});
+ on('[data-ogcure]',b=>{const r=C.ogCure(S,+b.dataset.ogcure);toast=r.ok?`${r.nm} 치료 −${N(r.g)} G`:(r.msg||'');if(typeof save==='function')save();draw()});
+ on('[data-ograft]',b=>{const[u,i]=b.dataset.ograft.split(':'),x=[...S.dorm,...S.jail,...S.pen].find(y=>y.u===+u),r=C.ogGraft(S,+u,+i);if(!r.ok){toast=r.msg||'';draw();return}
+  cut={img:x?(anyCG(x.id,['organ'])||P(x.id)):NPCI('N05_doctor'),lb:'이식 — 의무실',t:`${r.nm} ← ${r.hnm} (${r.from})`,l:[],res:[['수술비','−'+N(r.g)+' G','r'],['내구','−20%','r'],['거부반응','7일 관찰','']]};if(typeof save==='function')save();draw()});
+ on('[data-ogtake]',b=>{const[u,hk]=b.dataset.ogtake.split(':'),x=[...S.dorm,...S.jail,...S.pen].find(y=>y.u===+u),img=x?(codeCG(x.id,['SK_org1_teary'])||anyCG(x.id,['organ'])||jimg(x)):'',r=C.ogTake(S,+u,hk);if(!r.ok){toast=r.msg||'';draw();return}
+  if(r.kill||r.dead){jsel=null;if(dp&&dp.t==='d')dp=null}
+  cut={img,lb:'적출 — 보관고',t:`${r.nm} · ${C.HARV[hk].nm}`,l:[],res:[['보관',`${C.HARV[hk].nm} ${r.it.h}`,'k'],['보존',ogLeft(r.it.exp-C.now(S)),''],...(r.kill?[['고기','+'+N(r.meat)+' G','k'],['','죽었다','r']]:r.dead?[['','수술 중 사망','r']]:[['','살아 있다','k']])]};if(typeof save==='function')save();draw()});
+ on('[data-orgb]',b=>{const i=+b.dataset.orgb;orgbk=orgbk===i?null:i;orgu=null;draw()});
+}
 
 /* ── 할 일 점（12/18 클라이언트 흐름 ⑤・블루 아카이브식）：탭 → 홈 타일 → 안쪽 카드까지 같은 점이 이어진다.
    숫자는 「지금 손댈 수 있는 일」만 센다（감옥 총원처럼 늘 있는 수는 안 띄움）. ── */
@@ -1839,7 +1874,7 @@ draw();
 /* 12/18 試験：혹사の札（ow=1 → 감옥・숙소の子に 혹사 4일／지침） */if(q.get('ow')){S.jail.forEach((u,i)=>u.ow=[4,2,0][i%3]);S.dorm.forEach((u,i)=>u.ow=[5,2,0][i%3]);draw()}
 /* 12/18 試験：밤（night=1 → 21:40） */if(q.get('night')){S.hm=1300;draw()}
 /* 12/18 試験：ゲームオーバーの窓（gov=1・保存された今の状態で。「이 장 처음부터」を見る） */if(q.get('gov')){S.over='카르마가 가득 찼다 — 협회의 총공격. (시험)';modal='settle';draw()}
-/* 12/18 試験：エンディング（ngw=1＝新しい盤で魔王を倒した事にする・周回ボタンを見る） */if(q.get('dlv')){S.dlv=+q.get('dlv');S.title=Math.max(S.title,(+q.get('dlv'))-1)}/* 12/18 숙소 단계の確認用 */if(q.get('ogq')){S.pact=1;S.rel=Math.max(S.rel||0,50);S.orgReq=null;C.orgNew(S,null,q.get('ogq')==='1'?null:q.get('ogq'));const L=[...S.jail,...S.pen];const pick=L.find(x=>C.orgQuote(S,x).ok)||L[0];if(pick&&typeof orgOpen==='function')orgOpen(pick.u);if(L[1])C.ogHit(L[1],'meal_dung',30);if(L[2]){C.ogHit(L[2],'w_cook',25);C.ogHit(L[2],'c_breedC',4)}dp={t:'org',s:'',a:''};draw()}/* 12/18 臓器依頼の確認用 */if(q.get('ogdmg')){[S.dorm[0],S.jail[0]].forEach(u=>{if(!u)return;['l_banquet','l_banquet','c_breedC','c_breedC','c_pain','c_choke'].forEach(k=>C.ogHit(u,k));C.ogHit(u,'meal_dung',16);C.ogHit(u,'w_cook',14);for(let i=0;i<5;i++)C.ogRegen(u,1)})}if(q.get('dtab')){dtab=q.get('dtab');draw()}if(q.get('jf')&&S.jail[0]){jsel=S.jail[0].u;jstep='file';ftab=q.get('jf');draw()}if(q.get('ngw')){S=C.newGame(GD,777);S.pro=3;S.diff='normal';S.tut=1;S.me.lv=8;S.ttls={first:1};S.ttl='first';S.cntA={win:7,use:12};S.seen={sakura:{TM4_oral:1}};S.won=1;S.title=5;S.over='마왕을 쓰러뜨렸다 — 이제 간수장이 마왕이다. (시험)';dp=null;cut=null;modal='settle';draw()}
+/* 12/18 試験：エンディング（ngw=1＝新しい盤で魔王を倒した事にする・周回ボタンを見る） */if(q.get('dlv')){S.dlv=+q.get('dlv');S.title=Math.max(S.title,(+q.get('dlv'))-1)}/* 12/18 숙소 단계の確認用 */if(q.get('ogq')){S.pact=1;S.rel=Math.max(S.rel||0,50);S.orgReq=null;C.orgNew(S,null,q.get('ogq')==='1'?null:q.get('ogq'));const L=[...S.jail,...S.pen];const pick=L.find(x=>C.orgQuote(S,x).ok)||L[0];if(pick&&typeof orgOpen==='function')orgOpen(pick.u);if(L[1])C.ogHit(L[1],'meal_dung',30);if(L[2]){C.ogHit(L[2],'w_cook',25);C.ogHit(L[2],'c_breedC',4)}dp={t:'org',s:'',a:''};draw()}/* 12/18 臓器依頼の確認用 */if(q.get('ogdmg')){[S.dorm[0],S.jail[0]].forEach(u=>{if(!u)return;['l_banquet','l_banquet','c_breedC','c_breedC','c_pain','c_choke'].forEach(k=>C.ogHit(u,k));C.ogHit(u,'meal_dung',16);C.ogHit(u,'w_cook',14);for(let i=0;i<5;i++)C.ogRegen(u,1)})}if(q.get('dtab')){dtab=q.get('dtab');draw()}if(q.get('jf')&&S.jail[+(q.get('ji')||0)]){jsel=S.jail[+(q.get('ji')||0)].u;hfile=1;jstep='file';ftab=q.get('jf');draw()}if(q.get('ogbank')){const L=[...S.jail,...S.pen];if(L[3])C.ogTake(S,L[3].u,'kid');if(L[4])C.ogTake(S,L[4].u,'eye');if(L[5])C.ogTake(S,L[5].u,'bm');if(S.dorm[0]){C.ogTake(S,S.dorm[0].u,'eye');C.ogHit(S.dorm[0],'tb_4');C.ogHit(S.dorm[0],'t_cut')}dp={t:'clinic',s:S.dorm[0]?String(S.dorm[0].u):'',a:''};draw()}/* 12/18 §9 의무실の確認用 */if(q.get('winj')&&S.dorm[0]){S.title=Math.max(S.title,4);const inj=C.ogWar(S,S.dorm.slice(0,2).map(u=>u.u));wrep={ok:1,win:1,def:0,foe:'공작 발바라',loss:[['gob',42]],eaten:[],fate:[],lines:['공작 발바라을(를) 꺾었다'],inj};cur='war';dp={t:'wres'};draw()}if(q.get('ngw')){S=C.newGame(GD,777);S.pro=3;S.diff='normal';S.tut=1;S.me.lv=8;S.ttls={first:1};S.ttl='first';S.cntA={win:7,use:12};S.seen={sakura:{TM4_oral:1}};S.won=1;S.title=5;S.over='마왕을 쓰러뜨렸다 — 이제 간수장이 마왕이다. (시험)';dp=null;cut=null;modal='settle';draw()}
 /* 12/18 試験：段階が上がり仕上がる調教の一回（?ovl=1） */if(q.get('ovl')&&S.dorm[0]){const u=S.dorm[0];u.obe=46;u.lesson={choke:2};u.goal='choke';u.busyT=0;u.fins={};dsel=u.u;const R=C.cond(S,u.u,'choke',1);if(R.ok){sc={u:u.u,k:'choke',step:9,R};cur='cond';draw()}}
 if(q.get('arr')){arrive3(+q.get('arr')>50?0:+q.get('arr'),3,q.get('arr')==='77'?{r1:3,r2:0,r3:0}:null);dp={t:'in',L:(q.get('arr')>50?S.jail.filter(u=>u.t==='b'):S.jail.filter(u=>u.t!=='o')).slice(-3)};draw()}
 if(q.get('k'))for(const sel of q.get('k').split('|')){const e=sel[0]==='~'?[...document.querySelectorAll('button,[data-pp],[data-go]')].find(x=>x.textContent.includes(sel.slice(1))):document.querySelector(sel);if(!e){document.title='NOSEL '+sel;console.log('NOSEL',sel);break}e.click()}

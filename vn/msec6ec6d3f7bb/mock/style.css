@@ -1781,3 +1781,13 @@ body:has(.m3) #gd3f .gdc .btn{opacity:.5}
 .trc{max-height:none}
 .cell .cog{position:absolute;left:4px;bottom:44px;font-style:normal;font-size:10.5px;padding:1px 6px;border-radius:8px;background:#5a4a1e;color:#ffe9a8;z-index:2}.cell .cog.r{background:#6a1e1e;color:#ffc4c0}.cell .cog.b{bottom:62px;background:#4a2a4a;color:#f3c4f0}
 .cell em.cog{top:auto!important;right:auto!important;height:auto!important;width:auto!important;line-height:15px;max-width:90%;white-space:nowrap}
+/* 12/18 §9 의무실・보관고・적출 */
+.ogd.ogq circle{fill:#3b352c;stroke:#776;stroke-dasharray:2 2}.ogs.ogq *{stroke:#776}.ogbar.ogq{background:#2a251e}.ogbar.ogq em{color:#887;font-size:8.5px}.ogr.ogq b{color:#998}
+.ogact{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;padding-top:8px;border-top:1px solid #3a3226}.ogact>span{color:#a99;font-size:12px;margin-right:4px}
+.ogh{padding:5px 9px;border-radius:4px;border:1px solid #4a3d2a;background:#221b13;color:#ddd;font-size:12px;cursor:pointer}.ogh:disabled{opacity:.35;cursor:default}.ogh.kill{border-color:#8a3f3f}.ogh em{font-style:normal;margin-left:4px;color:#f07a76;font-size:10.5px}
+.bks{display:flex;flex-direction:column;gap:6px}.bki{display:grid;grid-template-columns:44px 1fr auto auto;gap:10px;align-items:center;padding:4px 8px 4px 4px;border:1px solid #3a3226;border-radius:6px;background:rgba(0,0,0,.25)}.bki img{width:44px;height:44px;object-fit:cover;border-radius:4px}.bkn b{display:block;font-size:14px}.bkn small,.bkv small{color:#998;font-size:11px}.bkv{text-align:right}.bkv b{display:block}
+.org3 .mc.bank{outline:1px dashed #7fd896}.org3 .mc .bkt{position:absolute;top:4px;left:4px;font-style:normal;font-size:10px;padding:1px 5px;border-radius:4px;background:#1e4a2a;color:#cfe}
+.clin3 .h4 small{margin-left:8px;color:#998;font-weight:400;font-size:11px}
+.clin3 .r3R{overflow-y:auto}.clin3 .r3R>*{flex-shrink:0}.clin3 .mcs.mnl{max-height:150px;min-height:140px;overflow-y:auto}
+.org3 .mc.bank .cv{top:22px}
+.inj3 .injh{display:block;color:#f07a76;font-size:12px;margin-bottom:4px}
