@@ -437,7 +437,7 @@ function hub(){const u=jfind(jsel);if(!u){jsel=null;hfile=0;jstep='file'}
  return `<div class="home ${u?'picking':''}"><section class="dmap">
   ${row('지상',F.top)}
   <div class="fl"><span class="fn">B1 감옥</span><div class="cor"><i class="cbg" style="background-image:url(${BGI('PL_jail')})"></i>
-   <div class="corh"><b>감옥</b><span class="n">${S.jail.length} / ${CFG.jailCap}</span>${S.jail.length?`<span class="n r" title="하루 방치 손해">−${N(f.idle)} G/일</span>`:''}<i class="sp"></i>${typeof jbulkBtn==='function'?jbulkBtn():''}<button class="hb3" data-pp="flv" title="먹이">${ic('feed',15)}${C.feedLv(S,'jail').nm}</button><button class="hb3" data-go="jail" title="명단">${ic('list',15)}명단</button></div>
+   <div class="corh"><b>감옥</b><span class="n">${S.jail.length} / ${CFG.jailCap}</span>${S.jail.length?`<span class="n r" title="하루 방치 손해">−${N(f.idle)} G/일</span>`:''}<i class="sp"></i>${typeof jbulkBtn==='function'?jbulkBtn():''}<button class="hb3" data-pp="flv" title="급식 — 굶기기 · 보통 · 많이 먹이기 (살이 빠지고 찐다)">${ic('feed',15)}급식 ${C.feedLv(S,'jail').nm}</button><button class="hb3" data-go="jail" title="명단">${ic('list',15)}명단</button></div>
    <div class="cells ${list.length>14?'many':''}">${cells}</div></div></div>
   ${yard3(u)}
   ${row('',F.b1)}${row('B2 시설',F.b2)}${row('심부',F.deep)}
