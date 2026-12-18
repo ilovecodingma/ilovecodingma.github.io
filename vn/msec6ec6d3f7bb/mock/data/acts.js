@@ -56,7 +56,13 @@ const ACTS={
   broodmare:{nm:'씨받이',ship:'broodmare',tr:'다산',acts:['breedB','breedA','breedC'],train:['vit'],req:[['vit',50],['dur',100]],fx:'교배장 · 가축지기에게 출하',src:'既 SHIP broodmare'},
   gladiator:{nm:'투기 노예',ship:'gladiator',tr:'투사',acts:['pain','fear','truth'],train:['str','vit','agi'],req:[['power',200]],fx:'투기장 출하 · 별동대 전력',src:'既 SHIP gladiator'},
   entry:{nm:'엔트리',tr:'충견',acts:['loyal','depend','drill','truth'],train:['str','vit','agi','mag'],req:[['conq',80],['obe',80],['power',300]],fx:'별동대의 주력 · 지면 돌아온다 +15%',src:'既 GOAL entry'},
-  empty:{nm:'텅 빈 것',tr:'텅 빔',acts:['erase'],req:[['empty',1]],fx:'가축지기 · 여왕에게 선물 · 명령 하나로 처분 · 싸우지 못한다',src:'確 §1-4b 人格消し'}}
+  empty:{nm:'텅 빈 것',tr:'텅 빔',acts:['erase'],req:[['empty',1]],fx:'가축지기 · 여왕에게 선물 · 명령 하나로 처분 · 싸우지 못한다',src:'確 §1-4b 人格消し'}},
+ /* 12/18 案：복종の段ごとに開く物（参考：奴隷との生活・天下布魔＝段ごとに出来る事が開く）。core に既にある関門を並べただけ。
+    1 行足せば 조련室の階段と段が上がった時の見せ場に出る。at＝その数から。src＝core のどこの関門か */
+ stage:[
+  {at:20,nm:'복종',open:[{at:30,t:'협회 지부 대회에 내보낼 수 있다',src:'core contestEnter'},{at:40,t:'이종 교배 쇼 납품 (한 종족 교배 3번)',src:'core orderFill'}]},
+  {at:50,nm:'순종',open:[{at:50,t:'전투력 +10%',src:'core power'},{at:50,t:'지능 70이면 예기 — 고급 대여 값이 오른다',src:'core rankOf'},{at:50,t:'마족 귀족 대회 (지능 70)',src:'core contestEnter'},{at:50,t:'애완 · 교살 인형 · 개 마운트 납품',src:'core orderFill'},{at:50,t:'선물 점수 +5',src:'core giftScore'}]},
+  {at:80,nm:'절대',open:[{at:80,t:'전투력 +25%',src:'core power'},{at:80,t:'죽으라는 명령도 따른다',src:'core orderDie'},{at:80,t:'예기 대회 (두 곳 개발 70)',src:'core contestEnter'},{at:80,t:'엔트리로 만들 수 있다 (정복 80 · 전투력 300)',src:'acts finish.entry'},{at:80,t:'선물 점수 +10',src:'core giftScore'},{at:80,t:'조련 효과가 반으로 — 다 길들었다',src:'core condCalc'}]}]
 };
 root.ACTS=ACTS;if(typeof module!=='undefined'&&module.exports)module.exports=ACTS;
 })(typeof window!=='undefined'?window:globalThis);
