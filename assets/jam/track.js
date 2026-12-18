@@ -79,16 +79,25 @@
     } catch (e) { return { s: '', c: '' }; }
   }
   first();
-  window.jamEv = function (name, meta) {
+  window.jamEv = function (name, meta, fcx) {
     try {
       if (location.hostname !== 'sungprofile.cloud') return;
       try { if (localStorage.getItem('jupjup_nohit') === '1') return; } catch (e) {}
       var v = localStorage.getItem('jupjup_vid'); if (!/^[0-9a-f]{16}$/.test(v || '')) return;
       var f = first(), t = ''; try { t = localStorage.getItem('jupjup_tok') || ''; } catch (e) {}
       var h = { 'Content-Type': 'application/json' }; if (t) h.Authorization = 'Bearer ' + t;
-      fetch(API + '/api/ev', { method: 'POST', keepalive: true, headers: h, body: JSON.stringify({ n: name, m: String(meta || '').slice(0, 60), v: v, fs: f.s, fc: f.c }) }).catch(function () {});
+      fetch(API + '/api/ev', { method: 'POST', keepalive: true, headers: h, body: JSON.stringify({ n: name, m: String(meta || '').slice(0, 60), v: v, fs: f.s, fc: fcx || f.c }) }).catch(function () {});
     } catch (e) {}
   };
+  // 쿠팡 파트너스 링크 클릭 측정(2026-12-18): meta=누른 페이지, fc=링크 코드(link.coupang.com/a/<코드>)
+  document.addEventListener('click', function (e) {
+    try {
+      var a = e.target && e.target.closest ? e.target.closest('a[href*="link.coupang.com/"]') : null;
+      if (!a) return;
+      var m = /link\.coupang\.com\/a\/([A-Za-z0-9]+)/.exec(a.href);
+      window.jamEv('coupang_click', location.pathname, m ? m[1].toLowerCase() : '');
+    } catch (x) {}
+  }, true);
   window.jamQ = function (bank, n, score) {
     var x = ld(); x.q = x.q || []; x.d = x.d || {};
     x.q.push({ t: Date.now(), b: bank, n: n, s: score });

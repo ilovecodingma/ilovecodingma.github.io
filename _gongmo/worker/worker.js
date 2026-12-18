@@ -642,7 +642,7 @@ export default {
       if (p === '/api/ev' && req.method === 'POST') {
         const ua = req.headers.get('User-Agent') || '';
         if (/bot|crawl|spider|slurp|headless|lighthouse|preview|python|curl|wget|go-http|axios|node-fetch|scrapy/i.test(ua)) return json(req, { ok: 1 });
-        const NM = ['quiz_graded', 'signup_cta_click', 'signup_complete', 'goal_set', 'push_granted'];
+        const NM = ['quiz_graded', 'signup_cta_click', 'signup_complete', 'goal_set', 'push_granted', 'coupang_click'];
         const nm = String(body.n || ''); if (!NM.includes(nm)) return json(req, { ok: 1 });
         const d = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
         const vid = /^[0-9a-f]{16}$/.test(body.v || '') ? body.v : '';

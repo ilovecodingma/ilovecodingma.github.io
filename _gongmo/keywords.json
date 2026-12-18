@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-18 12:00",
+ "updated": "2026-12-18 13:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -31071,6 +31071,58 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/kim-ha-seong-contract-salary-2027/",
+   "registered": "2026-12-18",
+   "expires": ""
+  },
+  {
+   "query": "2027 남자배구 월드컵 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/volleyball-mens-world-cup-2027-schedule/",
+   "registered": "2026-12-18",
+   "expires": ""
+  },
+  {
+   "query": "2027 더 뉴 싼타페 출시일·트림",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/hyundai-the-new-santafe-2027-facelift-launch-price-trim/",
+   "registered": "2026-12-18",
+   "expires": ""
+  },
+  {
+   "query": "연말연시 영화 개봉 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/christmas-new-year-movies-release-schedule-2026-dec-jan/",
+   "registered": "2026-12-18",
+   "expires": ""
+  },
+  {
+   "query": "북한 가상자산 탈취와 거래소 점검",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/north-korea-crypto-hack-2026-exchange-safety-check/",
    "registered": "2026-12-18",
    "expires": ""
   },

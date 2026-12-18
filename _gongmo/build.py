@@ -414,6 +414,8 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
     if noindex:
         NOINDEX.add(path)
     body = rsp_tables(body)
+    if lang == 'ko' and not noindex:
+        body += cp_auto(path, title, body)   # 2026-12-18 쿠팡 파트너스 자동 카드(상위 방문 페이지)
     if PLAT and not noindex and path.count('/') == 4 and path.startswith(('/money/guide/', '/money/tools/')) or (PLAT and not noindex and path.count('/') == 3 and path.startswith('/guide/')):   # 2026-11-13 사용자: 사이트의 큰 방향은 책의 LMS 커뮤니티. 정보 글에서 수업으로 이어지는 안내 한 칸
         body += ('<aside class="pk-cta" style="margin:28px 0 8px;border:1px solid var(--bd,#e5e7eb);border-radius:14px;background:var(--card,#fff);padding:16px 18px"><b style="display:block;font-size:16px;margin-bottom:4px">이 사이트도 AI 에이전트로 만들었어.</b>'
                  '<span style="font-size:14.5px;line-height:1.7;color:var(--mu,#475569)">퇴근 후 2~3시간. 한 줄로 시작해서 첫 결과물까지. 「가난한 박과장」.</span>'
@@ -475,7 +477,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 <div><b>운영 정보</b><a href="/about/">소개·만드는 방식</a><a href="/corrections/">정정 기록</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></div></nav></div>
 {('<p class="ft-c"><span>외부 채널</span> ' + comm_btns() + '</p>') if COMM_LINKS else ''}
 <p class="ft-n">공고·보도·공개 자료를 AI로 모아 정리했습니다. 정확한 내용은 공식 공고에서 확인하세요. 일부 링크에는 쿠팡 파트너스 수수료가 붙습니다. © 2026 {'가난한 박과장'} · sungprofile.cloud</p></div></footer>{CL_CSS if COMM_LINKS else ''}
-<script defer src="/assets/dday.js?v=1"></script><script defer src="/assets/mydday/mydday.js?v=2"></script><script defer src="/assets/jam/track.js?v=3"></script><script defer src="/assets/jam/hud.js?v=2"></script></body></html>'''
+<script defer src="/assets/dday.js?v=1"></script><script defer src="/assets/mydday/mydday.js?v=2"></script><script defer src="/assets/jam/track.js?v=4"></script><script defer src="/assets/jam/hud.js?v=2"></script></body></html>'''
     doc = RURI_IMG_RX.sub(lambda m_: m_.group(0) if m_.group(1) else '', doc)   # 2026-11-03 사용자 방침: 루리는 메인이 아닌 요소(루리의 한마디 코너)로만. 헤더·푸터·히어로 그림은 뺀다(자산 파일 보존)
     try:
         import hook_exam as _HX
@@ -6778,6 +6780,27 @@ def cp_box(text, title='함께 보면 좋은 물건:', n=2, fill='', body='', wa
 
 _CPW_F = os.path.join(HERE, 'cp_widget_cache.json')
 _CPW = {}
+
+
+def cp_auto(path, title, body):
+    """방문 많은 정보글(/money/guide/ /guide/ /contest/ /exam/)에 주제 맞는 쿠팡 카드 한 줄. 이미 카드·링크가 있으면 안 붙임. 맞는 주제가 없으면 오늘의 특가 1개."""
+    if not CP.get('on') or 'link.coupang.com' in body or 'cp-line' in body:
+        return ''
+    if not (re.match(r'^/(money/guide|guide|exam)/[^/]+/$', path) or re.match(r'^/contest/[^/]+/$', path)):
+        return ''
+    t = title or ''
+    if path.startswith(('/contest/', '/guide/')):
+        key, ttl = '공모전 대학생', '공모전 준비할 때 많이 찾는 물건:'
+    elif path.startswith('/exam/') or re.search(r'시험|수시|수능|임용|자격증|합격|면접|공무원', t):
+        key, ttl = '수험 공부', '공부할 때 많이 찾는 물건:'
+    elif re.search(r'이사|전입|월세|전세|임대|계약|자취|주거|청약', t):
+        key, ttl = '이사 자취', '이사·자취할 때 많이 찾는 물건:'
+    else:
+        d = (CP.get('default') or [None])[0]
+        if not d:
+            return ''
+        return cp_box('', '쇼핑 참고:', 1, fill='').replace('제공받다.', '제공받습니다.')
+    return cp_box(key, ttl, 2, strict=True).replace('제공받다.', '제공받습니다.')
 
 
 def cp_items(key, sub):
