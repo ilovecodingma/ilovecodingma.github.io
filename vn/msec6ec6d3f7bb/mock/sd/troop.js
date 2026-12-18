@@ -161,7 +161,7 @@ function showRes(){res=RTB.result(st);const R=$('#res');R.querySelector('h1').te
  R.querySelector('[data-a=cmd]').style.display=res.win?'':'none';R.querySelector('[data-a=new]').style.display=res.win?'none':'';
  /* 12/18 確：부대전에 이기면 바로 보스전(포로가 있으면 그 CG 를 먼저) */if(res.win&&!FZ)setTimeout(preCut,1800)}
 function preCut(){const P=(res&&res.caps||[]).filter(c=>c.side===0&&c.st==='pris'),own=(res.caps||[]).filter(c=>c.side===0&&c.st!=='pris'&&c.st!=='lost');
- let gone=0;const go=()=>{if(gone++)return;location.href=`index.html?a=${Math.max(1,own.length)}&b=1&own=${own.map(c=>c.id).join(',')}&hp=${own.map(c=>Math.round(c.hp*100)).join(',')}&pris=${P.map(c=>c.id).join(',')}`};
+ let gone=0;const go=()=>{if(gone++)return;location.href=`index.html?map=${q.get('bmap')||'atk'}&a=${Math.max(1,own.length)}&b=1&own=${own.map(c=>c.id).join(',')}&hp=${own.map(c=>Math.round(c.hp*100)).join(',')}&pris=${P.map(c=>c.id).join(',')}`};
  if(!P.length){go();return}const seq=[];P.forEach(c=>[1,2,3].forEach(i=>seq.push({src:`../cg/${c.id}/GR${i}_hum.webp`,nm:c.nm})));let i=0;
  let pc=$('#pcg');if(!pc){pc=document.createElement('div');pc.id='pcg';pc.innerHTML='<img alt=""><div><b></b><em></em></div><small></small>';document.body.appendChild(pc)}
  const show=()=>{const s=seq[i];pc.querySelector('img').src=s.src;pc.querySelector('b').textContent=s.nm+' · 포로';pc.querySelector('em').textContent='적 영웅 부대에게 · 별동대전에서 되찾는다';pc.querySelector('small').textContent=`${i+1} / ${seq.length}`;pc.className='on'};
