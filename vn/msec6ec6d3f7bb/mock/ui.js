@@ -181,7 +181,7 @@ function cond(){if(sc){const u=S.dorm.find(x=>x.u===sc.u);if(!u){sc=null}else re
 function sceneCG(u,k){const h=GD.heroines.find(x=>x.id===u.id),ks=Object.keys(C.COND),c=C.COND[k];for(const g of c.cg){const L=h&&h.cg&&h.cg[g];if(L&&L.length)return `cg/${u.id}/${L[g==='intake'?ks.indexOf(k)%L.length:0]}.webp`}return 'cg/x_bg/BG40.webp'}
 function scene(u){const c=C.COND[sc.k],R=sc.R,n=c.scene.length;let body,side='';
  if(!R&&sc.step<n)body=`<div class="who">${c.nm}<span class="dd"> · ${u.nm} · ${stageOf(u)}</span></div><p>${c.scene[sc.step]}</p><div class="ctl"><button class="btn" data-next="1">다음</button></div>`;
- else if(!R){body=`<div class="who">${c.nm}<span class="dd"> · 어떻게 할까</span></div><p class="d">${c.scene[n-1]}</p>`;side=`<div class="ch">${c.ch.map((x,i)=>`<button data-pick="${i}"><span class="n dd">${i+1}</span>${x.t}<small>${x.tone}</small></button>`).join('')}</div>`}
+ else if(!R){body=`<div class="who">${c.nm}<span class="dd"> · 어떻게 할까</span></div><p class="d">${c.scene[n-1]}</p>`;side=`<div class="ch">${c.ch.map((x,i)=>`<button data-pick="${i}"><span class="n dd">${i+1}</span>${x.t}<small>${x.tone}</small>${typeof fxPick==='function'?fxPick(u,sc.k,i):''}</button>`).join('')}</div>`}
  else if(R.cancel){sc=null;return cond()}
  else{const ch=c.ch[R.ci];body=`<div class="who">${u.nm}<span class="dd"> · ${C.temper(u)}</span></div><p>${ch.erase?'문이 닫힌다. 며칠 뒤, 문을 열었을 때 그 아이는 눈을 뜬 채 아무것도 보고 있지 않았다.':C.condLine(u,sc.k,R.ci)}</p>${R.stage?`<p class="g">${R.stage.line}</p>`:''}${R.novel?`<p class="g">${R.novel}</p>`:''}`;
   side=`<div class="res"><h2>결과 <span class="dd">· ${c.nm} — ${ch.t}</span></h2>${MN.map(([nm,k,cl])=>{const a=R.before[k],b=R.after[k],d=Math.round(b-a);return `<div class="st" style="grid-template-columns:62px 1fr 78px">${nm}${bar(Math.min(a,b),100,cl,d?`<b class="${d<0?'neg':''}" style="left:${Math.min(a,b)}%;width:${Math.abs(d)}%"></b>`:'')}<span class="n">${Math.round(b)} ${d?`<span class="${d>0?'k':'r'}">${sg(d)}</span>`:''}</span></div>`}).join('')}
@@ -265,14 +265,14 @@ const later=n=>()=>`<div class="led" style="grid-template-columns:1fr"><section 
 function title(){const has=!!localStorage.getItem('majo_mock_v2');return `<div class="ttl"><img src="cg/x_bg/BG40.webp" alt=""><div class="tin"><span class="lb">던전 감옥 구역 · 간수장 업무 일지</span><h1>魔装戦姫</h1><div class="tb">${has?'<button class="btn m" data-go="hub">이어하기</button>':''}<button class="btn ${has?'':'m'}" id="reset">새 게임</button></div></div></div>`}
 const SCR={bm:bmv,title,hub,jail,dorm,trade,items,log:logv,train,cond,room:wroom,army,deck,field:fieldv,war};
 
-function overv(){return `<div class="mdl"><div class="cutbox"><img src="cg/x_bg/BG42.webp" alt=""><div class="ct"><span class="lb">${S.won?'진엔딩':'끝'}</span><h2>${S.won?'새 마왕':md(S.day)+' · '+CFG.titles[S.title]}</h2><p>${S.over}</p><p class="dd">${S.day}일 생존 · 사로잡은 마족 ${(S.demons||[]).length} · 자금 ${N(S.gold)} G</p><button class="btn m" id="mclose" style="margin-top:12px;min-width:200px">새 게임 시작</button>${typeof chBtn==='function'?chBtn():''}</div></div></div>`}
+function overv(){return `<div class="mdl"><div class="cutbox"><img src="cg/x_bg/BG42.webp" alt=""><div class="ct"><span class="lb">${S.won?'진엔딩':'끝'}</span><h2>${S.won?'새 마왕':md(S.day)+' · '+CFG.titles[S.title]}</h2><p>${S.over}</p><p class="dd">${S.day}일 생존 · 사로잡은 마족 ${(S.demons||[]).length} · 자금 ${N(S.gold)} G</p><button class="btn m" id="mclose" style="margin-top:12px;min-width:200px">새 게임 시작</button>${typeof chBtn==='function'?chBtn():''}${typeof ngBtn==='function'?ngBtn():''}</div></div></div>`}
 function settle(){const R=S.last;if(!R)return'';return `<div class="mdl"><div class="mbox"><div class="hd"><h1>${md(R.day)} 정산</h1><span class="form lb">양식 S-01</span></div>
  <div class="kv" style="margin:14px 0"><span class="d">자금</span><span class="n ${R.gold<0?'r':'k'}">${sg(R.gold)} G</span><span class="d">숙소 유지</span><span class="n r">−${N(R.upkeep)}</span><span class="d">감옥에 남아 지능이 깎인 재고</span><span class="n ${R.idle?'r':''}">${R.idle}마리</span><span class="d">대여에서 돌아옴</span><span class="n">${R.back.length}마리</span>${R.dead.length?`<span class="d">대여 중 소진</span><span class="r">${R.dead.map(u=>u.nm).join(', ')}</span>`:''}</div>
  ${R.done.map(t=>`<div class="al-row info"><i></i><span>${t}</span><span></span></div>`).join('')}${R.notes.map(t=>`<div class="al-row"><i></i><span>${t}</span><span></span></div>`).join('')}
  <h2 style="margin-top:14px">오늘 입하 <span class="n">${R.in.length}</span></h2><div class="slots" style="margin-top:8px">${R.in.map(u=>`<img src="${P(u.id)}" alt="" title="${u.nm}" style="width:44px;height:56px">`).join('')||'<span class="dd">없음 (감옥이 찼다)</span>'}</div>
  <div class="dd" style="font-size:12px;margin-top:8px">${R.in.map(u=>`<i class="gr ${T(u).cl}"></i>${u.nm}`).join(' · ')}</div>
  ${S.over?`<p class="r" style="margin-top:16px;font-size:15px">${S.over}</p>`:''}
- <button class="btn m" id="mclose" style="width:100%;margin-top:18px">${S.over?'처음부터 다시':'확인'}</button>${typeof chBtn==='function'?chBtn():''}</div></div>`}
+ <button class="btn m" id="mclose" style="width:100%;margin-top:18px">${S.over?'처음부터 다시':'확인'}</button>${typeof chBtn==='function'?chBtn():''}${typeof ngBtn==='function'?ngBtn():''}</div></div>`}
 
 /* 장소별 배경 — 은은하게 깔고, 장소가 바뀌면 천천히 바뀐다. PL_<장소>.webp 가 있으면 그것을 먼저 쓴다 */
 const PLBG={hub:'BG40',jail:'BG40',dorm:'BG41',room:'BG41',army:'BG31',deck:'BG39',field:'BG39',war:'BG39',trade:'BG35',bm:'BG33',items:'OVEN',log:'BG42',title:'BG42',train:'BG41',cond:'BG41'},POPBG={sor:'BG30',gate:'BG38',castle:'BG42',trib:'BG42',heads:'BG31',hd:'BG31',moon:'BG41',bm:'BG33'};
@@ -1520,12 +1520,19 @@ const DN=['복종','수치','공포','증오','호감','지능'];
 const finPr=(u,k)=>{const L=C.GOAL[k].need(u),p=L.reduce((a,[n,c,t])=>a+Math.min(1,t?c/t:1),0)/L.length;return{L,p,done:L.every(([n,c,t])=>c>=t)}};
 const finNm3=(u,k)=>k==='courtesan'&&u.t!=='b'&&u.t!=='g'?'개 마운트 인형':C.ACTS.finish[k].nm;
 const fxLine=d=>d.map((v,i)=>[v,i]).filter(([v])=>v).sort((a,b)=>Math.abs(b[0])-Math.abs(a[0])).slice(0,2).map(([v,i])=>`<i class="${(i===1?-v:v)>0?'up':'dn'}">${DN[i]} ${v>0?'▲':'▼'}</i>`).join('');
+/* 12/18 案：押す前の結果（数で）。札＝選び方ごとの幅、選ぶ所＝その選び方の数。복종が上限なら「이미 끝」 */
+const sgP=v=>(v>0?'+':'')+v;
+function fxPrev(u,k){const c=C.COND[k],L=c.ch.map((x,i)=>C.condPrev(S,u,k,i)).filter(Boolean);if(!L.length)return '';
+ const rg=i=>{const a=L.map(d=>d[i]),lo=Math.min(...a),hi=Math.max(...a);return lo===hi?sgP(lo):`${sgP(lo)}~${hi>0?hi:sgP(hi)}`},mx=i=>Math.max(...L.map(d=>Math.abs(d[i])));
+ const ix=[0,1,2,3,4,5].filter(i=>mx(i)>0).sort((a,b)=>(a===0?-1:b===0?1:mx(b)-mx(a))).slice(0,3);
+ return ix.map(i=>{const v=L.map(d=>d[i]).reduce((a,b)=>a+b,0);return `<i class="${(i===1?-v:v)>0?'up':'dn'}">${DN[i]} ${rg(i)}</i>`}).join('')}
+function fxPick(u,k,i){const d=C.condPrev(S,u,k,i);if(!d)return '';const t=d.map((v,j)=>[v,j]).filter(([v])=>v).map(([v,j])=>`<i class="${(j===1?-v:v)>0?'up':'dn'}">${DN[j]} ${sgP(v)}</i>`).join('');const o=u.obe+d[0]>=100&&d[0]>0?'<i class="dd">복종 상한</i>':'';return `<em class="pk3">${t}${o}</em>`}
 const trBadge=id=>`<b class="trb3" title="${C.trFx(id)||''}">${id}</b>`;
 function condRoom(u,back){const F=C.ACTS.finish,cur=u.goal&&F[u.goal]?u.goal:'',busy=u.busyT>C.now(S),T=C.temper(u),fins=u.fins||{};
  const fc=Object.keys(F).map(k=>{const f=F[k],r=finPr(u,k);return `<button class="fn3c ${cur===k?'on':''} ${fins[k]?'done':''}" data-goal="${k}" title="${f.fx}"><b>${finNm3(u,k)}</b>${fins[k]?'<em>완성</em>':''}<i class="cpb"><i style="width:${Math.round(r.p*100)}%"></i></i><small class="n">${Math.round(r.p*100)}%</small></button>`}).join('');
  let gl='';if(cur){const f=F[cur],r=finPr(u,cur),q=C.goalCheck(S,u);gl=`<div class="fn3l"><span class="fnn">${finNm3(u,cur)}</span>${r.L.map(([n,c,t])=>`<span class="${c>=t?'k':''}">${n} <b class="n">${Math.round(c)}</b> / ${t}</span>`).join('')}<i class="sp"></i><span class="dd">${f.fx}</span>${q&&q.g?`<b class="n k">출하 ${N(q.g)} G</b>`:''}</div>`}
  const hot=new Set(cur?F[cur].acts:[]),card=k=>{const c=C.COND[k];if(!c)return'';const no=C.condBlock(S,u,k)||(busy?`다른 일 진행 중 (${C.left(S,u.busyT)})`:''),d=(c.ch[1]||c.ch[0]).d;
-  return `<button class="cc3 ${hot.has(k)?'hot':''} ${no?'off':''} ${c.danger?'red':''}" ${no?'disabled':`data-sc="${k}"`}><img src="${sceneCG(u,k)}" alt="" loading="lazy"><span><b>${c.nm}</b><small>${no||c.sub}</small><span class="fx3">${fxLine(d)}</span></span><i class="n">${C.condCost(S,u,k)} G</i></button>`};
+  return `<button class="cc3 ${hot.has(k)?'hot':''} ${no?'off':''} ${c.danger?'red':''}" ${no?'disabled':`data-sc="${k}"`}><img src="${sceneCG(u,k)}" alt="" loading="lazy"><span><b>${c.nm}</b><small>${no||c.sub}</small><span class="fx3">${fxPrev(u,k)||fxLine(d)}</span></span><i class="n">${C.condCost(S,u,k)} G</i></button>`};
  const K=Object.keys(C.COND),lay=l=>K.filter(k=>(C.COND[k].lay||'skill')===l).sort((a,b)=>hot.has(b)-hot.has(a));
  return `<div class="hd"><h1>${u.nm} — 조련</h1><span class="d">${stageOf(u)} · 복종 ${Math.round(u.obe)} · ${T}</span><span class="trs3">${C.traits(u).map(trBadge).join('')}</span><span class="nt3 ${C.isNight(S)?'on':''}">${C.isNight(S)?'밤 — 복종 효과 ×1.2':'밤(20시~6시)에 하면 복종 ×1.2'}</span></div>${typeof owLine==='function'?owLine(u):''}${typeof stLad==='function'?stLad(u):''}
  <div class="fn3"><span class="lb">무엇으로 만들까</span><div class="fng3">${fc}</div>${gl}</div>
@@ -1560,7 +1567,7 @@ function bind3t(on){on('[data-tutgo]',()=>{try{sessionStorage.setItem('majo_war'
 /* ===== v3-u：간수장의 기록・칭호（12/18 案。台帳＝data/titles.js。参考：Karryn's Prison の記録と称号）=====
    頭の札（작위の横）＝付けている칭호。押すと 기록 창。取った瞬間は上に金の帯。 */
 const TT3=()=>C.TT,ttlOf=id=>(TT3().TITLES.find(t=>t.id===id)||{}).nm||'';
-function ttlChip(){return S&&S.ttl?`<button class="ttl3" data-pp="rec3" title="칭호 · 기록">「${ttlOf(S.ttl)}」</button>`:''}
+function ttlChip(){const a=(S&&S.ng?`<i class="ng3">${S.ng+1}회차</i>`:''),b=(S&&S.ttl?`<button class="ttl3" data-pp="rec3" title="칭호 · 기록">「${ttlOf(S.ttl)}」</button>`:'');return a?`<span class="tl3w">${a}${b}</span>`:b}
 /* 上の帯は 1 つの列に積む（重ならない） */
 function tnPush(html,cls,ms){let q=document.getElementById('tn3q');if(!q){q=document.createElement('div');q.id='tn3q';document.body.appendChild(q)}const d=document.createElement('div');d.className='tn3 '+(cls||'');d.innerHTML=html;q.appendChild(d);setTimeout(()=>d.remove(),ms||4200)}
 function ttlBanner(L){L.forEach(t=>tnPush(`<small>칭호 획득</small><b>「${t.nm}」</b><em>${t.desc}</em>`))}
@@ -1622,7 +1629,8 @@ const CHK=()=>KEY+'_ch';
 function chSnap(){if(!S||S.over||!S.diff||(S.pro||0)<3||S.chT===S.title)return;if(q.get('t')||q.get('w')||q.get('tut')||NEW1||FL1)return;S.chT=S.title;S.chD=S.day;try{localStorage.setItem(CHK(),JSON.stringify(S))}catch(e){}}
 function chGet(){try{return JSON.parse(localStorage.getItem(CHK())||'null')}catch(e){return null}}
 function chBtn(){const c=chGet();return c&&S&&S.over?`<button class="btn" id="mretry" style="margin-top:8px;min-width:200px">이 장 처음부터 — ${CFG.titles[c.title]} · ${md(c.day)}</button>`:''}
-function bind3w(on){on('[data-diff]',b=>{C.setDiff(S,b.dataset.diff);dp=null;save();draw()});on('#mretry',()=>{const c=chGet();if(!c)return;S=c;modal=null;dp=null;cut=null;save();draw()})}
+function ngBtn(){return S&&S.won?`<button class="btn m" id="mng" style="margin-top:8px;min-width:200px">${(S.ng||0)+2}회차로 — 도감 · 회상 · 칭호를 가지고</button><p class="dd" style="font-size:12px;margin-top:6px">히로인과 작위는 처음부터 · 간수장 Lv 절반 · 적 군세 +20%</p>`:''}
+function bind3w(on){on('#mng',()=>{S=C.ngPlus(GD,S);modal=null;dp=null;cut=null;save();draw()});on('[data-diff]',b=>{C.setDiff(S,b.dataset.diff);dp=null;save();draw()});on('#mretry',()=>{const c=chGet();if(!c)return;S=c;modal=null;dp=null;cut=null;save();draw()})}
 
 /* ===== v3-x：지상 습격の「노리고 가기」（12/18 ユーザー「습격에 합치기」。core の AIM／aimOk）=====
    お金を足すと、捕まえる中の 1 匹の等級を約束。지목＝図鑑の影から選んだ 네임드。待ち時間は無い（放置型ではない【確 12/18】）。
@@ -1662,7 +1670,7 @@ function guide3(){if(!S||!S.tut||(S.pro||0)<3||(S.g1||{}).end)return '';const d=
   <div class="gdc"><b>${cu.nm}</b><em>${cu.why}</em><button class="btn m" data-g1go="${cu.id}">가기</button></div>
   <div class="gdl">${G1.map(g=>`<i class="${d(g)?'ok':g===cu?'cu':''}" title="${g.nm}">${d(g)?'✓':''}</i>`).join('')}</div></div>`}
 /* どの画面でも右下に浮かべる（家の列だけだと、段を終えて別の画面にいる時に次が見えない）。押す所を光らせる（描いたあと） */
-function g1Hi(){let f=document.getElementById('gd3f');const h=(cut||modal)?'':guide3();if(!h){if(f)f.remove();return}
+function g1Hi(){let f=document.getElementById('gd3f');const h=(cut||modal||(typeof sc!=='undefined'&&sc))?'':guide3();if(!h){if(f)f.remove();return}
  if(!f){f=document.createElement('div');f.id='gd3f';document.body.appendChild(f)}f.innerHTML=h;const b=f.querySelector('[data-g1go]');if(b)b.onclick=()=>{const g=G1.find(x=>x.id===b.dataset.g1go);if(g){g.go();draw()}};
  if(!S||!S.g1||S.g1.end)return;const cu=G1.find(g=>!S.g1['d_'+g.id]);if(!cu)return;setTimeout(()=>{document.querySelectorAll('.gd-hi').forEach(e=>e.classList.remove('gd-hi'));const e=document.querySelector(cu.hi);if(e)e.classList.add('gd-hi')},30)}
 function bind3y(on){on('[data-g1go]',b=>{const g=G1.find(x=>x.id===b.dataset.g1go);if(g){g.go();draw()}})}
@@ -1691,6 +1699,7 @@ draw();
 /* 12/18 試験：혹사の札（ow=1 → 감옥・숙소の子に 혹사 4일／지침） */if(q.get('ow')){S.jail.forEach((u,i)=>u.ow=[4,2,0][i%3]);S.dorm.forEach((u,i)=>u.ow=[5,2,0][i%3]);draw()}
 /* 12/18 試験：밤（night=1 → 21:40） */if(q.get('night')){S.hm=1300;draw()}
 /* 12/18 試験：ゲームオーバーの窓（gov=1・保存された今の状態で。「이 장 처음부터」を見る） */if(q.get('gov')){S.over='카르마가 가득 찼다 — 협회의 총공격. (시험)';modal='settle';draw()}
+/* 12/18 試験：エンディング（ngw=1＝新しい盤で魔王を倒した事にする・周回ボタンを見る） */if(q.get('ngw')){S=C.newGame(GD,777);S.pro=3;S.diff='normal';S.tut=1;S.me.lv=8;S.ttls={first:1};S.ttl='first';S.cntA={win:7,use:12};S.seen={sakura:{TM4_oral:1}};S.won=1;S.title=5;S.over='마왕을 쓰러뜨렸다 — 이제 간수장이 마왕이다. (시험)';dp=null;cut=null;modal='settle';draw()}
 /* 12/18 試験：段階が上がり仕上がる調教の一回（?ovl=1） */if(q.get('ovl')&&S.dorm[0]){const u=S.dorm[0];u.obe=46;u.lesson={choke:2};u.goal='choke';u.busyT=0;u.fins={};dsel=u.u;const R=C.cond(S,u.u,'choke',1);if(R.ok){sc={u:u.u,k:'choke',step:9,R};cur='cond';draw()}}
 if(q.get('arr')){arrive3(+q.get('arr')>50?0:+q.get('arr'),3,q.get('arr')==='77'?{r1:3,r2:0,r3:0}:null);dp={t:'in',L:(q.get('arr')>50?S.jail.filter(u=>u.t==='b'):S.jail.filter(u=>u.t!=='o')).slice(-3)};draw()}
 if(q.get('k'))for(const sel of q.get('k').split('|')){const e=sel[0]==='~'?[...document.querySelectorAll('button,[data-pp],[data-go]')].find(x=>x.textContent.includes(sel.slice(1))):document.querySelector(sel);if(!e){document.title='NOSEL '+sel;console.log('NOSEL',sel);break}e.click()}
