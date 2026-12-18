@@ -618,7 +618,7 @@ const atile=(u,k,nm,attr,val,cls,img)=>{const im=img||dimg(u,k);return `<button 
 function dfile3(u){const now=C.now(S),busy=(u.busyT||0)>now,W=C.worth(S,u),k=C.sellOrKeep(S,u),m=C.mateOf(S,u),g=C.goalCheck(S,u),st=dstate(u,now);
  const pane=dtab==='use'?atile(u,'use','시식','data-pp="d:use"',(u.useN||0)+'번')+(m?atile(u,'two','둘이 함께','data-two="1"',m.nm,'',P(m.id)):'')+(u.t==='o'?'':atile(u,'lend','연회 · 접대','data-pp="d:lend"','+'+N(C.lendPrice(S,u,'banquet'))+' G'))+atile(u,'entry',u.entry?'엔트리 해제':'엔트리','data-do="entry"','전투력 '+C.power(u))
   :dtab==='out'?atile(u,'ship','출하','data-pp="d:ship"',k.sell?N(k.sell.g)+' G':'—')+atile(u,'ngift','귀족에게 선물','data-ngift="1"','')+atile(u,'down','감옥으로','data-do="down"','')+(u.obe>=80?atile(u,'die','「죽어」','data-die="1"','','red'):'')
-  :atile(u,'cond','조련','data-pp="d:cond"','복종 '+Math.round(u.obe))+atile(u,'train','훈련','data-pp="d:train"','전투력 '+C.power(u))+atile(u,'feed','먹인다','data-pp="d:feed"',u.fed===S.day?'오늘 먹임':'')+atile(u,'gear','장비','data-pp="d:gear"',Object.keys(u.gear||{}).length+' / 3')+atile(u,'boost','특훈','data-boost="1"',N(C.boostCost(u))+' G');
+  :atile(u,'cond','조련','data-pp="d:cond"','복종 '+Math.round(u.obe))+atile(u,'train','훈련','data-pp="d:train"','전투력 '+C.power(u))+atile(u,'room','개인 방',`data-room="${u.u}"`,u.rtD===S.day?'일과 끝':'일과 · 밤 시중','',typeof dWear==='function'?dWear(u):'')/* 12/18 숙소 v2：먹인다（食べ物が無いと空）→ 개인 방の식사へ */+atile(u,'gear','장비','data-pp="d:gear"',Object.keys(u.gear||{}).length+' / 3')+atile(u,'boost','특훈','data-boost="1"',N(C.boostCost(u))+' G');
  return `<div class="f3h"><i class="gr ${T(u).cl}"></i><h1>${u.nm}</h1><small>${T(u).nm}${u.ty?' · '+u.ty:''} · ${stageOf(u)}</small><b class="f3s ${st[1]}">${st[0]}</b></div>
   <div class="chips3 flat goal3">${Object.keys(C.GOAL).map(x=>`<button class="${u.goal===x?'on':''}" data-goal="${x}">${C.goalNm(u,x)}</button>`).join('')}${g?g.L.map(x=>`<span class="${x.ok?'k':'r'}">${x.n} ${x.c}/${x.t}</span>`).join(''):''}</div>
   <div class="f3g"><div>${gauge('복종',u.obe,100,'g')}${gauge('호감',u.aff,100,'g')}${gauge('정복',C.conq(u),100,'k')}${gauge('내구',u.dur,u.durMax,'k')}${gauge('지능',u.int,100,'')}${gauge('수치',u.shame,100,'c')}${gauge('공포',u.fear,100,'r')}</div>
@@ -642,7 +642,7 @@ const dmImg=(id,c)=>`cg/${id}/${c}.webp`;
 const dWear=u=>{const L=C.DMR[u.id]||[],w=L.find(s=>s.k==='d_wear'&&s.i)||L.find(s=>s.k==='d_sleep'&&s.i);return w?dmImg(u.id,w.c):P(u.id)};
 let rmMsg=null;
 /* 숙소 단계の背景（仮）。'cg/x_bg/' は字のまま書く（配備でフォルダ名が置き換わる） */
-const dBg=S=>'cg/x_bg/'+C.dLvOf(S).bg+'.webp';
+const dBg=S=>'cg/x_bg/'+C.dLvOf(S).bg;
 function dormRoom(){if(S.dview==='list')return dorm0().replace('<i class="sp"></i>','<i class="sp"></i><button class="b3i" data-dview="room">방</button>');
  const cap=C.dormCap(S),night=C.isNight(S),D=C.deckOf(S),inDeck=u=>['f','b','r'].some(k=>D[k].includes(u.u));
  const todo=S.dorm.filter(u=>u.rtD!==S.day).length,nOk=u=>night&&u.nsD!==S.day&&C.nStage(u)>0,nN=S.dorm.filter(nOk).length;
@@ -687,7 +687,7 @@ V3P.room=()=>{const u=S.dorm.find(x=>x.u===+dp.s)||S.dorm[0];if(!u){dp=null;retu
 V3P.dlv=()=>{const l=C.dLv(S);
  const card=(L,i)=>{const lv=i+1,cur=lv===l,got=lv<=l,nx=lv===l+1,tOk=S.title>=L.t,fx=[`자리 ${L.seat}`,L.aff?`일과 호감 +${L.aff}`:'',L.dur?`휴식 내구 +${L.dur}`:'',L.ns?`밤 시중 호감 +${L.ns}`:'',L.eve?`결전 전날 +${Math.round(L.eve*100)}%`:''].filter(Boolean);
   const op=(L.open||[]).map(k=>C.ROUT[k].nm);
-  return `<div class="dlc ${cur?'cur':''} ${got?'got':''} ${!got&&!tOk?'lk':''}"><div class="dli" style="background-image:url(${'cg/x_bg/'+L.bg+'.webp'})"><small>Lv ${lv}</small><b>${L.nm}</b>${L.tmp?'<i class="tmp">그림 요청</i>':''}</div>
+  return `<div class="dlc ${cur?'cur':''} ${got?'got':''} ${!got&&!tOk?'lk':''}"><div class="dli" style="background-image:url(${'cg/x_bg/'+L.bg})"><small>Lv ${lv}</small><b>${L.nm}</b>${L.tmp?'<i class="tmp">그림 요청</i>':''}</div>
    <ul>${fx.map(x=>`<li>${x}</li>`).join('')}${op.length?`<li class="op">개방 · ${op.join(' · ')}</li>`:''}</ul>
    ${cur?'<em class="st">현재</em>':got?'<em class="st">완료</em>':nx?(tOk?`<button class="b3 r" data-dlvup="1" ${S.gold<L.g?'disabled':''}>확장 ${N(L.g)} G</button>`:`<em class="st lk">${C.CFG.titles[L.t]} 필요</em>`):`<em class="st lk">${C.CFG.titles[L.t]} · ${N(L.g)} G</em>`}</div>`};
  return box3(`${xbtn('data-pp=""')}<div class="wkh"><h1>숙소 단계</h1><span class="n">유지비 ×${(1+.15*(l-1)).toFixed(2)}</span></div><div class="dlcs">${C.DLV.map(card).join('')}</div>`,'dlv3w')};
@@ -901,7 +901,7 @@ function dfile3(u){const now=C.now(S),k=C.sellOrKeep(S,u),m=C.mateOf(S,u),g=C.go
  /* 12/18 体験フロー③：숙소の記録も 감옥と同じ動詞の並び（키우기／쓰기／돈／회상）。시식 はタブの横にいつも */
  const pane=dtab==='rec'?'':dtab==='use'?atile(u,'use','시식','data-pp="d:use"',(u.useN||0)+'번')+(m?atile(u,'two','둘이 함께','data-two="1"',m.nm,'',P(m.id)):'')+atile(u,'entry',u.entry?'엔트리 해제':'엔트리','data-do="entry"','전투력 '+C.power(u))
   :dtab==='out'?(u.t==='o'?'':atile(u,'lend','연회 · 접대','data-pp="d:lend"','+'+N(C.lendPrice(S,u,'banquet'))+' G · 돌아옴'))+atile(u,'ship','출하','data-pp="d:ship"',k.sell?N(k.sell.g)+' G':'—')+atile(u,'ngift','귀족에게 선물','data-ngift="1"','')+atile(u,'down','감옥으로','data-do="down"','')+(u.obe>=80?atile(u,'die','「죽어」','data-die="1"','','red'):'')
-  :atile(u,'cond','조련','data-pp="d:cond"','복종 '+Math.round(u.obe))+atile(u,'train','훈련','data-pp="d:train"','전투력 '+C.power(u))+atile(u,'feed','먹인다','data-pp="d:feed"',u.fed===S.day?'오늘 먹임':'')+atile(u,'gear','장비','data-pp="d:gear"',Object.keys(u.gear||{}).length+' / 3')+atile(u,'boost','특훈','data-boost="1"',N(C.boostCost(u))+' G');
+  :atile(u,'cond','조련','data-pp="d:cond"','복종 '+Math.round(u.obe))+atile(u,'train','훈련','data-pp="d:train"','전투력 '+C.power(u))+atile(u,'room','개인 방',`data-room="${u.u}"`,u.rtD===S.day?'일과 끝':'일과 · 밤 시중','',typeof dWear==='function'?dWear(u):'')/* 12/18 숙소 v2：먹인다 → 개인 방 */+atile(u,'gear','장비','data-pp="d:gear"',Object.keys(u.gear||{}).length+' / 3')+atile(u,'boost','특훈','data-boost="1"',N(C.boostCost(u))+' G');
  return `<div class="f3h"><i class="gr ${T(u).cl}"></i><h1>${u.nm}</h1><small>${T(u).nm}${u.ty?' · '+u.ty:''} · ${stageOf(u)}</small><b class="f3s ${st[1]}">${st[0]}</b></div>
   <div class="chips3 flat goal3"><button class="on" data-pp="d:cond">${u.goal&&C.GOAL[u.goal]?'마무리 · '+(typeof finNm3==='function'?finNm3(u,u.goal):C.goalNm(u,u.goal)):'무엇으로 만들까 — 정하기'}</button>${g?g.L.map(x=>`<span class="${x.ok?'k':'r'}">${x.n} ${x.c}/${x.t}</span>`).join(''):''}${(u.fins&&Object.keys(u.fins).length)?`<span class="k">완성: ${Object.keys(u.fins).map(k=>typeof finNm3==='function'?finNm3(u,k):k).join(' · ')}</span>`:''}</div>
   ${pwline(u)}<div class="f3g"><div>${gauge('근력',u.st.str,120,'')}${gauge('체력',u.st.vit,120,'')}${gauge('마력',u.st.mag,120,'')}</div><div>${gauge('민첩',u.st.agi,120,'')}${gauge('정신',u.st.spi,120,'')}${gauge('건강',u.dur,u.durMax,'k')}</div></div>
@@ -922,7 +922,7 @@ const mnHas=(id,c)=>{const h=GD.heroines.find(x=>x.id===id);return h&&h.cg&&Obje
 const MNT=[['jail','감옥'],['pen','우리'],['dorm','숙소'],['demon','마족']],mnKey=p=>p.k==='p'?'p'+p.t+p.id:p.k+(p.u||p.id),
  mnImg=id=>codeCG(id,['WM0_setup'])||jimg({id}),mnHome=()=>{const u=[...S.jail,...S.dorm].find(x=>codeCG(x.id,['WM0_setup']));return u?codeCG(u.id,['WM0_setup']):BGI('PL_jail')};
 function mnOpen(uid){mnsel=uid!=null&&[...S.jail,...S.pen,...S.dorm].some(x=>x.u===uid)?[{k:'u',u:uid}]:[];mntab=uid!=null&&S.dorm.some(x=>x.u===uid)?'dorm':'jail';carry=null;dp={t:'moon',s:'',a:''}}
-V3P.moon=()=>{if(!C.moonOn(S)){const d=S.moonD;return box3(`<div class="r3L"><img src="${mnHome()}" alt="" class="mnoff"></div><div class="r3R">${xbtn('data-pp=""')}<div class="mnh"><h1>보름밤</h1><span class="n">${S.me.lv<5?ic('lock',13)+' Lv 5':'D-'+d}</span></div></div>`,'room3 moon3')}
+V3P.moon=()=>{if(!C.moonOn(S)){const d=S.moonD;return box3(`<div class="r3L"><img src="${mnHome()}" alt="" class="mnoff"></div><div class="r3R">${xbtn('data-pp=""')}<div class="mnh"><h1>보름밤</h1><span class="n">${S.me.lv<5?ic('lock',13)+' Lv 5':'D-'+d}</span></div><ul class="mnoffl"><li>개방 <b>간수장 Lv 5</b>${S.me.lv<5?` <small>(지금 Lv ${S.me.lv})</small>`:''}</li><li>보름달 밤 · 발정한 마물에게 아이를 내어 준다</li><li>다음 보름달 <b class="n">D-${d}</b></li></ul></div>`,'room3 moon3')}
  const M=C.moonOf(S),night=1-S.moonD,U=u=>[...S.jail,...S.pen,...S.dorm].find(x=>x.u===u),D=id=>(S.demons||[]).find(x=>x.id===id),B=C.bulkOf(S);
  mnsel=mnsel.filter(p=>p.k==='u'?U(p.u):p.k==='d'?D(p.id)&&!M.who.includes(D(p.id).nm):B[p.t]>0);mnsel.forEach(p=>{if(p.k==='p')p.n=Math.min(p.n,B[p.t])});
  const PL=C.moonPlan(S,mnsel),has=k=>mnsel.some(p=>mnKey(p)===k),last=mnsel[mnsel.length-1],lid=last?(last.k==='u'?U(last.u).id:last.k==='p'?last.id:null):null,

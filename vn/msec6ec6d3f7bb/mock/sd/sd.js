@@ -10,7 +10,7 @@ import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 const q=new URLSearchParams(location.search),RTB=window.RTB,$=s=>document.querySelector(s),clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 const errBox=$('#err'),say=m=>{errBox.textContent+=m+'\n'};
 window.addEventListener('error',e=>say(e.message||String(e)));window.addEventListener('unhandledrejection',e=>say(String(e.reason&&e.reason.message||e.reason)));
-const FZ=!!q.get('fz'),NOCG=!!q.get('nocg');if(FZ)document.body.classList.add('fz');
+const FZ=!!q.get('fz'),NOCG=!!q.get('nocg'),REC=!!q.get('rec');if(FZ)document.body.classList.add('fz');
 
 /* ── 뼈대 규격 ── */
 const SPEC=[['root',null,0,0,0],['hips','root',0,.36,0],['spine','hips',0,.42,0],['chest','spine',0,.5,0],['neck','chest',0,.585,0],['head','neck',0,.62,0],
@@ -290,7 +290,8 @@ const MP=MAPS[MAPK]||MAPS.arena;scene.fog.color.set(MP.fog);
   for(const [x,z] of [[-.5,-.5],[W/2,-.7],[W+.5,-.5],[-.7,D/2],[W+.7,D/2]]){const p=new THREE.Mesh(pg,sm);p.position.set(x,.75,z);const k=new THREE.Mesh(cg,cm);k.position.set(x,1.75,z);const l=new THREE.Mesh(pg,outlineMat(.02));l.position.copy(p.position);scene.add(p,k,l);PROPS.push(k)}}}
 /* 카메라: 싸움이 벌어지는 곳을 따라가며 당겨 잡는다(캐릭터가 크게 보이게) */
 const camT=new THREE.Vector3(W/2,.3,D/2),camDir=new THREE.Vector3();let camD=18,camPort=false,shakeT=0,stopT=0,cgK=0;
-function camBox(){let x0=1e9,x1=-1e9,z0=1e9,z1=-1e9,top=1.3;const inc=(x,z,r)=>{x0=Math.min(x0,x-r);x1=Math.max(x1,x+r);z0=Math.min(z0,z-r);z1=Math.max(z1,z+r)};
+/* ?fol=sena : 그 캐릭터만 따라가는 가까운 카메라(검사·영상용) */const FOL=q.get('fol');
+function camBox(){if(FOL&&st){const V=VS.find(v=>v.f.id===FOL);if(V&&!V.u.down){const x=V.u.x/100,z=V.u.y/100;return{x0:x-.55,x1:x+.55,z0:z-.35,z1:z+.35,top:1.35}}}let x0=1e9,x1=-1e9,z0=1e9,z1=-1e9,top=1.3;const inc=(x,z,r)=>{x0=Math.min(x0,x-r);x1=Math.max(x1,x+r);z0=Math.min(z0,z-r);z1=Math.max(z1,z+r)};
  if(st){st.U.forEach(u=>{if(!u.down){inc(u.x/100,u.y/100,u.boss?1.3:.55);if(u.boss)top=3}});st.tele.forEach(t=>{if(t.k!=='line')inc(t.x/100,t.y/100,Math.min(1.1,t.r/100))})}
  if(x0>x1){x0=0;x1=W;z0=0;z1=D}const mx=Math.max(0,(4.6-(x1-x0))/2),mz=Math.max(0,(2.8-(z1-z0))/2);return{x0:x0-mx,x1:x1+mx,z0:z0-mz,z1:z1+mz,top}}
 function camFit(b){const T=new THREE.Vector3((b.x0+b.x1)/2,.35,(b.z0+b.z1)/2),pts=[];for(const x of[b.x0,b.x1])for(const z of[b.z0,b.z1])for(const y of[0,b.top])pts.push(new THREE.Vector3(x,y,z));
@@ -327,7 +328,7 @@ async function newBattle(){VS.forEach(V=>{scene.remove(V.g);V.hp.remove()});VS=[
  /* 12/18 確：별동대전은 10 대 10 — 남작+장수 9 */const foe=boss?[{...BARON,nm:BNM||BARON.nm},...Array.from({length:NG},(_,i)=>({...GEN[i%3],id:GEN[i%3].id+i,nm:GEN[i%3].nm+(i>2?' '+(1+Math.floor(i/3)):'')}))]:Array.from({length:B},(_,i)=>mk(ROSTER[ROSTER.length-1-i]));if(FXQ!==1)foe.forEach(f=>{f.hp0=Math.round(f.hp0*FXQ);f.atk=Math.round(f.atk*Math.sqrt(FXQ))});
  OWNID=OWN.slice();PRISID=PRIS.slice();PRISN=PRIS.map(id=>(ROSTER.find(r=>r.id===id)||{nm:id}).nm);{let pb=$('#pris');if(!pb){pb=document.createElement('div');pb.id='pris';document.body.appendChild(pb)}pb.innerHTML=PRIS.map(id=>`<span><img src="../cg/${id}/_portrait.webp" alt="">${(ROSTER.find(r=>r.id===id)||{nm:id}).nm}<small>포로 · 남작 곁</small></span>`).join('');pb.style.display=PRIS.length?'':'none'}
  st=RTB.skMake(own,foe,{seed:+(q.get('seed')||7)});evI=0;endT=0;tNow=0;const F=[...own,...foe],mdl=q.get('model')||'standin';
- for(let i=0;i<st.U.length;i++){const u=st.U[i],f=F[i],src=await loadModel(MODELS[f.id]!==undefined?f.id:(await loadModel(f.id))?f.id:mdl),R=f.id==='sena'&&!MODELS.sena&&q.get('sena')!=='0'?senaRig():src&&!f.boss&&q.get('doll')!=='1'?glbRig(src,q.get('tint')==='0'?null:new THREE.Color(f.look.hair).lerp(new THREE.Color('#ffffff'),.55)):dollRig(f.look);
+ for(let i=0;i<st.U.length;i++){const u=st.U[i],f=F[i],src=await loadModel(MODELS[f.id]!==undefined?f.id:(await loadModel(f.id))?f.id:mdl),SM=f.id==='sena'&&q.get('senam')?await loadModel(q.get('senam')):null,R=SM?Object.assign(glbRig(SM,null),{rapier:1}):f.id==='sena'&&!MODELS.sena&&q.get('sena')!=='0'?senaRig():src&&!f.boss&&q.get('doll')!=='1'?glbRig(src,q.get('tint')==='0'?null:new THREE.Color(f.look.hair).lerp(new THREE.Color('#ffffff'),.55)):dollRig(f.look);
   const g=new THREE.Group(),h=u.boss?2.5:u.mon?1.35:R.rapier?1.22:.95;R.rig.scale.setScalar(h);g.add(R.rig);
   const sh=new THREE.Mesh(new THREE.CircleGeometry(.24*h,24),new THREE.MeshBasicMaterial({color:0,transparent:true,opacity:.32,depthWrite:false}));sh.rotation.x=-Math.PI/2;sh.position.y=.012;g.add(sh);const rg=new THREE.Mesh(new THREE.RingGeometry(.25*h,.29*h,32),new THREE.MeshBasicMaterial({color:u.side?0xff7a66:0xf5e2ab,transparent:true,opacity:.75,depthWrite:false}));rg.rotation.x=-Math.PI/2;rg.position.y=.016;g.add(rg);
   if(R.rapier)R.B.hand_R.add(rapier());else{if(R.B.hand_R)R.B.hand_R.add(weapon(u.ty,u.boss));if(u.ty==='agi'&&!u.mon&&R.B.hand_L)R.B.hand_L.add(weapon('agi'))}
@@ -397,7 +398,8 @@ document.addEventListener('click',e=>{const s=e.target.closest('.sk');if(s&&st&&
 let last=0;
 function cgFade(dt){cgK+=((cgOn?1:0)-cgK)*(dt>=9?1:Math.min(1,dt*5));GROUND[0].material.opacity=1-.6*cgK;GROUND[1].material.opacity=1-.75*cgK}
 function visuals(dt){VS.forEach(V=>syncUnit(V,dt));syncTele();camUpdate(dt);spawnFx();stepFx(dt);PROPS.forEach(k=>k.rotation.y+=dt*1.4);cgFade(dt);hud()}
-function frame(ts){requestAnimationFrame(frame);const dt=Math.min(.05,(ts-last)/1000||0);last=ts;if(!st)return;
+/* 영상 뽑기용 ?rec=1 : 실시간 대신 __rec(ms) 한 번에 한 장면씩 진행·그리기 */let _rt=0;window.__rec=ms=>{frame(_rt+=ms);const im=document.getElementById('recim')||Object.assign(document.createElement('img'),{id:'recim'});im.style.cssText='position:fixed;inset:0;width:100%;height:100%';if(!im.parentNode)canvas.after(im);im.src=canvas.toDataURL('image/jpeg',.92);return im.decode()};
+function frame(ts){if(!REC)requestAnimationFrame(frame);const dt=Math.min(.05,(ts-last)/1000||0);last=ts;if(!st)return;
  if(!FZ){let k=1;if(stopT>0){stopT-=dt;k=.08}if(!st.over)for(let i=0;i<spd;i++)RTB.skStep(st,dt*k);events();visuals(dt*spd*k);
   if(st.over&&!cgOn){endT+=dt;if(endT>1.6&&!$('#res').className){if(q.get('real')){try{sessionStorage.setItem('majo_war_det',JSON.stringify({w:st.over.win===0,own:st.U.filter(u=>u.side===0).map((u,i)=>({id:OWNID[i],down:!!u.down})).filter(o=>o.id),pris:PRISID.map(id=>({id,st:st.over.win===0?'resc':'lost'}))}))}catch(e){}document.querySelectorAll('#res .ret').forEach(a=>a.href='../index.html?wres=1');document.querySelectorAll('#res [data-a=new]').forEach(b=>b.remove())}$('#res h1').textContent=st.over.win===0?'승리':'패배';if(PRISN.length){const p=$('#pris');p.querySelectorAll('small').forEach(s=>s.textContent=st.over.win===0?'구출':'끌려갔다');p.classList.add(st.over.win===0?'ok':'no')}$('#res').className='on'+(st.over.win===0?'':' lose')}}}
  renderer.render(scene,cam)}
@@ -433,7 +435,7 @@ async function show(){const w=innerWidth,h=innerHeight,face=q.get('show')==='sen
   if(hit<0)for(let i=0;i<16&&!st.over;i++){if(pol)RTB.skAI(st);RTB.skStep(st,.05);events();visuals(.05)}else{visuals(.05);events()}
   camUpdate(99);if(hit<0){ov.querySelectorAll('.num').forEach(e=>e.remove());st.fx.forEach(f=>seenFx.delete(f))}visuals(0);const AF=+(q.get('af')||0);for(let i=0;i<AF/.05;i++)visuals(.05);cgFade(99)}
  /* 멈춘 검사 화면은 한 번만 그린다(소프트웨어 그리기로 매 프레임 돌리면 캡처가 끝나지 않는다) */
- if(FZ){renderer.render(scene,cam);setTimeout(()=>{hud();renderer.render(scene,cam);document.title='ready';/* 창 없는 캡처는 WebGL 화면을 못 잡는다 → 그린 것을 그림으로 옮겨 놓는다 */{const im=new Image();im.src=canvas.toDataURL('image/png');im.style.cssText='position:fixed;inset:0;width:100%;height:100%';canvas.after(im)}if(q.get('dbg')){const gl=renderer.getContext(),d=gl.getExtension('WEBGL_debug_renderer_info');say('lost='+gl.isContextLost()+' '+gl.getParameter(gl.VERSION)+' | '+(d?gl.getParameter(d.UNMASKED_RENDERER_WEBGL):'-')+' | tris='+renderer.info.render.triangles+' calls='+renderer.info.render.calls+' cam='+cam.position.toArray().map(v=>v.toFixed(1))+' size='+canvas.width+'x'+canvas.height)}},300)}else requestAnimationFrame(frame)})();
+ if(FZ){renderer.render(scene,cam);setTimeout(()=>{hud();renderer.render(scene,cam);document.title='ready';/* 창 없는 캡처는 WebGL 화면을 못 잡는다 → 그린 것을 그림으로 옮겨 놓는다 */{const im=new Image();im.src=canvas.toDataURL('image/png');im.style.cssText='position:fixed;inset:0;width:100%;height:100%';canvas.after(im)}if(q.get('dbg')){const gl=renderer.getContext(),d=gl.getExtension('WEBGL_debug_renderer_info');say('lost='+gl.isContextLost()+' '+gl.getParameter(gl.VERSION)+' | '+(d?gl.getParameter(d.UNMASKED_RENDERER_WEBGL):'-')+' | tris='+renderer.info.render.triangles+' calls='+renderer.info.render.calls+' cam='+cam.position.toArray().map(v=>v.toFixed(1))+' size='+canvas.width+'x'+canvas.height)}},300)}else if(REC)document.title='ready';else requestAnimationFrame(frame)})();
 
 /* 12/18 본편에서 왔으면（ret=1）결과에 「던전으로」 */
 if(new URLSearchParams(location.search).get('ret'))document.querySelectorAll('#res .ret').forEach(a=>a.hidden=false);
