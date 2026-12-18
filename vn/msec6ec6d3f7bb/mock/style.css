@@ -1331,3 +1331,13 @@ h1{font:700 24px/1.2 var(--serif);letter-spacing:.04em;background:linear-gradien
 @media(min-width:861px){.rooms3{grid-template-columns:repeat(2,minmax(0,1fr))}.dc{height:max(250px,calc((100vh - 200px)/2))}}
 .rm3.vac{opacity:1}
 .yv3{margin:10px 0 6px}.yv3 button{font:700 14px Pretendard,sans-serif;padding:8px 18px}
+/* 12/18 場所ごとの数値：감옥＝건강·체력／우리＝고기·도축／숙소＝전투 스탯・유지비 */
+.cb3>i.v{background:#e0a050}
+.dc .dst{position:absolute;left:12px;right:10px;bottom:34px;display:flex;gap:4px}
+.dc .dst i{flex:1;display:flex;justify-content:space-between;padding:2px 5px;border-radius:4px;background:#000b;font:600 10px Pretendard,sans-serif;font-style:normal;color:#bfae88}.dc .dst b{color:#fff3d6;font-weight:800}
+.dc .dnm{padding-bottom:58px}
+.dme.r{color:#ff9a86}
+.f3c{grid-template-columns:minmax(0,1fr) 150px;align-items:center}
+.pw3{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px;border:1px solid #6b5a34;border-radius:10px;background:#17110c}
+.pw3 b{font:800 30px Pretendard,sans-serif;color:#f5e2ab}.pw3 small{font:600 11px Pretendard,sans-serif;color:#bfae88}
+.pth small{font-size:.7em;color:#9a8a6a;font-weight:600}.pth b.r{color:#ff9a86}
