@@ -1675,3 +1675,7 @@ body:has(.m3) #gd3f .gdc .btn{opacity:.5}
 .sp3{margin-top:10px;padding:10px;border:1px solid #4a3060;background:#120a18}.sph{display:flex}.sph small{color:#c9a0ff;letter-spacing:.2em;font-size:11px}.sph b{margin-left:auto;color:#f5d98a}
 .spl{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}.spc{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px;border:1px solid #3a2848;background:#0c0710;color:var(--tx);font:inherit;cursor:pointer;opacity:.55}
 .spc img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}.spc b{font-size:12px}.spc i{font-style:normal;font-size:10.5px;color:var(--tx2)}.spc.on{opacity:1;border-color:#c9a0ff;box-shadow:0 0 10px #9a6bd066}
+/* 12/18 이기려면 */
+.gl3w{display:flex;flex-direction:column}.gtp3{margin:-4px 16px 10px;padding:6px 8px 8px;border:1px solid #3a2c1a;border-top:0;background:#0f0b08}.gtp3>small{display:block;color:var(--gl2);font-size:10.5px;letter-spacing:.2em;margin-bottom:4px}
+.gtp{display:flex;align-items:center;gap:6px;width:100%;padding:5px 6px;margin-top:3px;border:1px solid #2a2016;background:#15100b;color:var(--tx);font:inherit;font-size:11.5px;text-align:left;cursor:pointer}.gtp:hover{border-color:var(--gl2)}
+.gtp i{font-style:normal;font-size:10px;padding:0 4px;border:1px solid #6b5230;color:var(--gl2);flex:none}.gtp i.d{border-color:#6a4a9a;color:#c9a0ff}.gtp span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.gtp b{flex:none;font-size:11px}.gtp.lack span{color:var(--tx2)}

@@ -56,12 +56,15 @@ const ATK={str:'atk_str',agi:'atk_agi',mag:'atk_mag'};
 const grad=new THREE.DataTexture(new Uint8Array([120,120,120,255,200,200,200,255,255,255,255,255]),3,1,THREE.RGBAFormat);grad.minFilter=grad.magFilter=THREE.NearestFilter;grad.needsUpdate=true;
 /* 피부 셰이더(12/18 세나 3D): 그림처럼 따뜻한 2단 음영·부드러운 경계·가장자리 살짝 어둡게·작은 하이라이트. 빛은 화면 기준 고정(앞 위 왼쪽) */
 const SKIN_GLSL=`{vec3 n=normalize(normal);vec3 L=normalize(vec3(-.25,.62,.74));float ndl=dot(n,L);
- float lit=smoothstep(.04,.20,ndl);vec3 sh=mix(vec3(.88,.63,.58),vec3(1.),lit);sh*=mix(.86,1.,smoothstep(-.55,-.22,ndl));
+ float lit=smoothstep(.30,.44,ndl);vec3 sh=mix(vec3(.88,.63,.58),vec3(1.),lit);sh*=mix(.86,1.,smoothstep(-.55,-.22,ndl));
  float fr=1.-abs(n.z);sh*=mix(vec3(1.),vec3(.93,.80,.76),smoothstep(.45,.97,fr));
+ float cs=smoothstep(SKC1-.03,SKC1+.03,vCrease);sh*=mix(vec3(1.),vec3(.90,.70,.66),cs);
+ float ink=smoothstep(SKC2-.03,SKC2+.03,vCrease);sh=mix(sh,vec3(.74,.42,.38),ink*.85);
  vec3 Hh=normalize(L+vec3(0.,0.,1.));float sp=smoothstep(.9965,.9990,dot(n,Hh))*.16;
  outgoingLight=diffuseColor.rgb*sh+sp+totalEmissiveRadiance;}
 #include <opaque_fragment>`;
-function skinMat(m){m.onBeforeCompile=s=>{s.fragmentShader=s.fragmentShader.replace('#include <opaque_fragment>',SKIN_GLSL)};m.customProgramCacheKey=()=>'skin1';return m}
+function skinMat(m,c1=.30,c2=.62){m.onBeforeCompile=s=>{s.vertexShader='attribute float _crease;\nvarying float vCrease;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n vCrease=_crease;');
+ s.fragmentShader='varying float vCrease;\n'+s.fragmentShader.replace('#include <opaque_fragment>',SKIN_GLSL.replace('SKC1',c1.toFixed(3)).replace('SKC1',c1.toFixed(3)).replace('SKC2',c2.toFixed(3)).replace('SKC2',c2.toFixed(3)))};m.customProgramCacheKey=()=>'skin2_'+c1+'_'+c2;return m}
 const OLM={};function outlineMat(w,zo=0,col=0x1c1118){const key=w+'_'+zo+'_'+col;if(!OLM[key]){const m=new THREE.MeshBasicMaterial({color:col,side:THREE.BackSide});m.onBeforeCompile=s=>{s.vertexShader=s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n transformed += normalize(normal) * '+w.toFixed(4)+';');if(zo)s.vertexShader=s.vertexShader.replace('#include <project_vertex>','#include <project_vertex>\n gl_Position.z += '+zo.toFixed(5)+' * gl_Position.w;')};m.customProgramCacheKey=()=>'ol'+key;OLM[key]=m}return OLM[key]}
 
 /* ── 임시 인형 (실제 모델이 오기 전) ── */
