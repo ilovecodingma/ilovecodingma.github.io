@@ -1402,3 +1402,4 @@ h1{font:700 24px/1.2 var(--serif);letter-spacing:.04em;background:linear-gradien
 .as3 .asq3{position:absolute;right:24px;top:24px;width:min(340px,40%);z-index:2;padding:14px 16px;border:1px solid #5a4a2a;border-radius:12px;background:#120d09e0}
 .asq3 .aq{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;padding:8px 0;border-bottom:1px solid #2a2014}.asq3 .aq b{font:600 13px Pretendard,sans-serif;color:#e8dcc0;grid-column:1/-1}.asq3 .aq em{font:600 12px Pretendard,sans-serif;font-style:normal;color:#e5c46a;grid-column:1/-1}.asq3 .aq.ok b{color:#a5ebb7}.asq3 .aq>span{font-size:12px;color:#9a8a6a}
 @media(max-width:860px){.as3 .asq3{position:static;width:auto;margin:12px}}
+.drm{margin-bottom:8px;padding:12px;border:1px solid #8a6a2a;border-radius:12px;background:#1d150c}.drm .dr4{margin-bottom:8px}

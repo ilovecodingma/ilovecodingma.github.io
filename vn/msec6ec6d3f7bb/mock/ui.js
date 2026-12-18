@@ -1272,11 +1272,14 @@ const drIn=R=>(R.in||[]).length+(R.bulk?(R.bulk.r1||0)+(R.bulk.r2||0)+(R.bulk.r3
 /* その日の収支の内訳：月の帳簿（S.led）を日替わりごとに写しておき、差を取る */
 function dayFlow(){const L=S.led||{m:-1,i:{},o:{}},P=S.ledSnap&&S.ledSnap.m===L.m?S.ledSnap:{i:{},o:{}},d=(a,b)=>Object.entries(a).map(([k,v])=>[k,v-(b[k]||0)]).filter(x=>x[1]>0).sort((x,y)=>y[1]-x[1]);
  const r={i:d(L.i,P.i),o:d(L.o,P.o)};S.ledSnap={m:L.m,i:{...L.i},o:{...L.o}};return r}
-function drepv(){const R=drep,inc=(R.done||[]).length,g=R.gold||0;
+/* 月末（30 日ごと）は同じ窓に「월 결산」を足す（月の帳簿 C.ledger） */
+const drMon=R=>{if(R.day%30)return null;const mE=Math.floor((R.day-1)/30),L=C.ledger(S);return L.now&&L.now.m===mE?L.now:L.prev&&L.prev.m===mE?L.prev:null};
+function drepv(){const R=drep,inc=(R.done||[]).length,g=R.gold||0,MO=drMon(R);
  const fl=(n,lb,v,cls)=>`<div class="dr4 ${cls||''}"><small>${lb}</small><b class="n">${v}</b></div>`;
  const faces=L=>L.slice(0,8).map(u=>`<img src="${P(u.id)}" alt="" title="${u.nm}">`).join('')+(L.length>8?`<i class="n">+${L.length-8}</i>`:'');
  return `<div class="mdl m3" data-drepbg="1"><div class="bx3 drep3">${xbtn('data-drep="1"')}
-  <div class="drh"><small>${md(R.day)}</small><h1>일일 결산</h1></div>
+  <div class="drh"><small>${md(R.day)}</small><h1>${MO?'월말 결산':'일일 결산'}</h1></div>
+  ${MO?`<div class="drm"><div class="dr4 ${MO.net>=0?'k':'r'}"><small>이번 달 수지</small><b class="n">${MO.net>=0?'+':''}${N(MO.net)} G</b></div><div class="drw"><div><h4 class="h4">수입 ${N(MO.si)}</h4>${MO.i.slice(0,4).map(([k,v])=>`<p><span>${k}</span><b class="n k">+${N(v)}</b></p>`).join('')||'<p class="nn">—</p>'}</div><div><h4 class="h4">지출 ${N(MO.so)}</h4>${MO.o.slice(0,4).map(([k,v])=>`<p><span>${k}</span><b class="n r">−${N(v)}</b></p>`).join('')||'<p class="nn">—</p>'}</div></div></div><h4 class="h4">오늘</h4>`:''}
   <div class="drn">${fl(0,'수지',(g>0?'+':'')+N(g)+' G',g>0?'k':g<0?'r':'')}${fl(0,'숙소 유지비',R.upkeep?'−'+N(R.upkeep)+' G':'0 G',R.upkeep?'r':'')}${fl(0,'입하',N(drIn(R))+'마리','')}${fl(0,'귀환',N((R.back||[]).length)+'마리','')}</div>
   ${R.flow&&(R.flow.i.length||R.flow.o.length)?`<div class="drw"><div><h4 class="h4">수입</h4>${R.flow.i.map(([k,v])=>`<p><span>${k}</span><b class="n k">+${N(v)}</b></p>`).join('')||'<p class="nn">—</p>'}</div><div><h4 class="h4">지출</h4>${R.flow.o.map(([k,v])=>`<p><span>${k}</span><b class="n r">−${N(v)}</b></p>`).join('')||'<p class="nn">—</p>'}</div></div>`:''}
   ${(R.in||[]).length?`<h4 class="h4">입하</h4><div class="drf">${faces(R.in)}</div>`:''}
@@ -1286,8 +1289,8 @@ function drepv(){const R=drep,inc=(R.done||[]).length,g=R.gold||0;
   <div class="row3 drb"><span class="drk">기록에도 남습니다</span><button class="btn m" data-drep="1">확인</button></div></div></div>`}
 /* 日替わりの帯：時計は止めない。7 秒で消える。押すと 일일 결산 の窓 */
 function drepBan(R){let e=document.getElementById('drban');if(!e){e=document.createElement('button');e.id='drban';document.body.appendChild(e)}
- const g=R.gold||0;e.innerHTML=`<small>${md(R.day)} 결산</small><b class="${g>0?'k':g<0?'r':''}">${g>0?'+':''}${N(g)} G</b><span>입하 ${drIn(R)} · 귀환 ${(R.back||[]).length}${(R.notes||[]).length?` · 보고 ${R.notes.length}`:''}</span>`;
- e.className='on';e.onclick=()=>{drep=R;cut=null;e.className='';draw()};clearTimeout(e._t);e._t=setTimeout(()=>{e.className=''},7000)}
+ const g=R.gold||0;const mo=!(R.day%30);e.innerHTML=`<small>${mo?'월말 결산':md(R.day)+' 결산'}</small><b class="${g>0?'k':g<0?'r':''}">${g>0?'+':''}${N(g)} G</b><span>입하 ${drIn(R)} · 귀환 ${(R.back||[]).length}${(R.notes||[]).length?` · 보고 ${R.notes.length}`:''}</span>`;
+ e.className='on';e.onclick=()=>{drep=R;cut=null;e.className='';draw()};clearTimeout(e._t);e._t=setTimeout(()=>{e.className=''},mo?14000:7000)}
 function bind3l(on,res){if(typeof bind3m==='function')bind3m(on,res);if(typeof bind3n==='function')bind3n(on,res);
  on('[data-drep]',()=>{drep=null;save();draw()});
  on('[data-drepbg]',(b,e)=>{if(e.target===b){drep=null;draw()}});
@@ -1360,6 +1363,7 @@ if(q.get('ga')){S.galert=q.get('ga')==='2'?{fang:64,gold:38,crow:44,silver:22,ho
 if(q.get('gt')){const u0=[...S.jail].find(x=>x.id==='sakura')||S.jail[0];if(u0){jsel=u0.u;hfile=1;jstep='file';ftab=q.get('gt')}}
 if(q.get('pp')){const[t,st,a]=q.get('pp').split(':');dp={t,s:st||'',a:a||''};if(t==='d'&&S.dorm[0])dsel=S.dorm[0].u;if(t==='in')dp.L=S.jail.slice(0,3);if(t==='dm'&&S.demons&&S.demons[0])dp.a=S.demons[0].id}
 if(q.get('wku')){const u0=[...S.jail].sort((a,b)=>C.value(b)-C.value(a))[+q.get('wku')-1]||S.jail[0];if(u0)dp={t:'dsp',s:'',a:String(u0.u)}}if(q.get('wks'))wkSel=q.get('wks');
+/* 検査用：?drm=29 ＝ その日数だけ進めて 결산 の窓を開く（30 で月末） */if(q.get('drm')){S.raidD=999;for(let i=0;i<+q.get('drm');i++){S.pending=0;S.event=null;C.endDay(S,GD)}S.last.flow=dayFlow();drep=S.last}
 if(q.get('p')){const p=q.get('p');pop=p==='hero'?{s:'hero',h:S.specials.find(h=>!h.hero).i}:{s:p,k:'orc'}}
 draw();
 if(q.get('arr')){arrive3(+q.get('arr')>50?0:+q.get('arr'),3);dp={t:'in',L:(q.get('arr')>50?S.jail.filter(u=>u.t==='b'):S.jail.filter(u=>u.t!=='o')).slice(-3)};draw()}
