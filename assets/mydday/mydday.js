@@ -33,7 +33,7 @@
       var L = []; (X.fams || []).forEach(function (f) { (f.exams || []).forEach(function (e) { if (left(e.date) >= 0) L.push(e); }); });
       L.sort(function (a, b) { return a.date < b.date ? -1 : 1; }); if (!L.length) return;
       var box = document.createElement('section'); box.id = 'mydd-pick';
-      box.setAttribute('style', 'margin:18px 0;padding:14px 16px;border:2px solid #fbbf24;border-radius:12px;background:#fffbeb');
+      box.setAttribute('style', 'margin:18px 0;padding:14px 16px;border:2px solid #fbbf24;border-radius:12px;background:#fffbeb;color:#1f2937');
       var cur = get();
       box.innerHTML = '<b>🏃 내 시험 D-day 저장</b><p style="margin:6px 0">가입 없이 이 브라우저에 저장됩니다. 저장하면 어느 페이지에서나 남은 날과 오늘 할 일이 위에 표시돼요.</p><select style="max-width:100%;padding:6px">' + L.map(function (e) { return '<option value="' + e.id + '">' + esc(e.name) + ' · ' + e.date + ' (' + tag(left(e.date)) + ')</option>'; }).join('') + '</select> <button type="button" style="padding:6px 12px;cursor:pointer">저장</button><span id="mydd-msg" style="margin-left:8px"></span>';
       if (cur) box.querySelector('select').value = cur.id;
