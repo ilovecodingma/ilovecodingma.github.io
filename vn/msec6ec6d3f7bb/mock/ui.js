@@ -641,6 +641,8 @@ const dorm0=SCR.dorm;if(!IC.plus)IC.plus='<path d="M12 5v14M5 12h14"/>';if(!IC.l
 const dmImg=(id,c)=>`cg/${id}/${c}.webp`;
 const dWear=u=>{const L=C.DMR[u.id]||[],w=L.find(s=>s.k==='d_wear'&&s.i)||L.find(s=>s.k==='d_sleep'&&s.i);return w?dmImg(u.id,w.c):P(u.id)};
 let rmMsg=null;
+/* 숙소 단계の背景（仮）。'cg/x_bg/' は字のまま書く（配備でフォルダ名が置き換わる） */
+const dBg=S=>'cg/x_bg/'+C.dLvOf(S).bg+'.webp';
 function dormRoom(){if(S.dview==='list')return dorm0().replace('<i class="sp"></i>','<i class="sp"></i><button class="b3i" data-dview="room">방</button>');
  const cap=C.dormCap(S),night=C.isNight(S),D=C.deckOf(S),inDeck=u=>['f','b','r'].some(k=>D[k].includes(u.u));
  const todo=S.dorm.filter(u=>u.rtD!==S.day).length,nOk=u=>night&&u.nsD!==S.day&&C.nStage(u)>0,nN=S.dorm.filter(nOk).length;
@@ -650,8 +652,8 @@ function dormRoom(){if(S.dview==='list')return dorm0().replace('<i class="sp"></
    <span class="bd">${inDeck(u)?'<em class="dk">별동대</em>':''}${u.entry?'<em class="en">엔트리</em>':''}${u.eve?'<em class="ev">결전 전날</em>':''}${u.rtD!==S.day?'<em class="td">일과</em>':''}${nOk(u)?'<em class="nt">밤</em>':''}</span></button>`};
  const back=S.dorm.slice(5),front=S.dorm.slice(0,5);
  const emp=Math.max(0,cap-S.dorm.length);
- return `<div class="dr3 ${night?'night':''}"><div class="drbg" style="background-image:url(cg/x_bg/PL_dorm.webp)"></div>
-  <div class="drh"><h1>숙소</h1><span class="n">${S.dorm.length} / ${cap}</span><span class="n dme">일과 ${todo}</span>${night?`<span class="n dme nt">밤 시중 ${nN}</span>`:''}<span class="n dme r">유지비 −${N(C.dormUpSum(S))} G/일</span><i class="sp"></i>
+ return `<div class="dr3 ${night?'night':''}"><div class="drbg" style="background-image:url(${dBg(S)})"></div>
+  <div class="drh"><h1>숙소</h1><button class="dlv3" data-pp="dlv"><small>Lv ${C.dLv(S)}</small><b>${C.dLvOf(S).nm}</b>${(()=>{const n=C.DLV[C.dLv(S)];return n&&S.title>=n.t?`<i class="up">확장</i>`:""})()}</button><span class="n">${S.dorm.length} / ${cap}</span><span class="n dme">일과 ${todo}</span>${night?`<span class="n dme nt">밤 시중 ${nN}</span>`:''}<span class="n dme r">유지비 −${N(C.dormUpSum(S))} G/일</span><i class="sp"></i>
    <button class="b3i" data-dview="list">목록</button><button class="b3i" data-pp="pick">${ic('plus',14)}배정 ${emp?`<b class="n">${emp}</b>`:''}</button></div>
   <div class="drf">${back.length?`<div class="drw b">${back.map((u,i)=>fig(u,i+5)).join('')}</div>`:''}<div class="drw f">${front.map(fig).join('')||'<p class="dd">숙소가 비어 있다 — 감옥의 아이를 배정</p>'}</div></div></div>`}
 SCR.dorm=dormRoom;
@@ -660,26 +662,35 @@ V3P.room=()=>{const u=S.dorm.find(x=>x.u===+dp.s)||S.dorm[0];if(!u){dp=null;retu
  const L=C.dmList(S,u.id),op=L.filter(s=>s.open),night=C.isNight(S),done=u.rtD===S.day;
  const pick=op.find(s=>s.c===dp.a&&s.i)||[...op].reverse().find(s=>s.i&&!s.nude)||null,img=pick?dmImg(u.id,pick.c):dWear(u);
  const ob=u.obe>=80?25:u.obe>=50?10:0,pw=C.power(u);
- const rt=Object.entries(C.ROUT).map(([k,R])=>{const fx=['호감 +'+R.aff,R.spi?'정신 +'+R.spi:'',R.dur?'내구 +'+R.dur:'',R.stat?'능력 +1':''].filter(Boolean).join(' · ');
+ const DL=C.dLvOf(S),rt=Object.entries(C.ROUT).map(([k,R])=>{if(!C.rtOpen(S,k))return `<span class="rmt lk"><b>${R.nm}</b><small>${ic('lock',11)} 숙소 ${C.rtNeed(k).nm}</small></span>`;
+  const fx=['호감 +'+(R.aff+(DL.aff||0)),R.spi?'정신 +'+R.spi:'',R.dur?'내구 +'+(R.dur+(DL.dur||0)):'',R.stat?'능력 +1':''].filter(Boolean).join(' · ');
   return `<button class="rmt ${done?'off':''} ${S.gold<R.g?'off':''}" data-rtn="${k}"><b>${R.nm}</b><small>${fx}</small><i class="n">${R.g?N(R.g)+' G':'무료'}</i></button>`}).join('');
  const st=C.nStage(u),ns=!night?'밤에만':u.nsD===S.day?'오늘 밤 끝':!st?'복종 30 필요':'';
  const nsx=st?C.NSTG[st-1][1]:'밤 시중',eve=S.raidD<=1;
  const thumbs=L.map(s=>s.open?(s.i?`<button class="rms ${pick&&pick.c===s.c?'on':''}" data-dmv="${s.c}"><img src="${dmImg(u.id,s.c)}" alt="" loading="lazy"><small>${s.ko}</small></button>`:`<span class="rms wait"><small>${s.ko}</small><i>그림 대기</i></span>`)
   :`<span class="rms lock">${ic('lock',14)}<small>${s.req}</small></span>`).join('');
  const i=S.dorm.indexOf(u),nx=S.dorm[(i+1)%S.dorm.length],pv=S.dorm[(i-1+S.dorm.length)%S.dorm.length];
- return box3(`<div class="rmL" style="background-image:url(cg/x_bg/BG03_dorm.webp)"><img src="${img}" alt="">${pick?`<em class="rmc">${pick.ko}</em>`:''}
+ return box3(`<div class="rmL" style="background-image:url(${dBg(S)})"><img src="${img}" alt="">${pick?`<em class="rmc">${pick.ko}</em>`:''}
    ${S.dorm.length>1?`<button class="rmn p" data-room="${pv.u}" title="${pv.nm}">‹</button><button class="rmn n" data-room="${nx.u}" title="${nx.nm}">›</button>`:''}</div>
   <div class="rmR">${xbtn('data-pp=""')}
    <div class="rmh"><h1>${u.nm}</h1><span class="tg ${T(u).cl}">${T(u).nm}</span><span class="tg">${C.obeNm(u)}</span></div>
    <p class="rml">${rmMsg||C.dLine(S,u)}</p>
    <div class="rmb"><div><small>호감</small>${bar(u.aff,100,'k')}<b class="n">${Math.round(u.aff)}</b></div><div><small>복종</small>${bar(u.obe,100,'r')}<b class="n">${Math.round(u.obe)}</b></div>
-    <div class="rmp"><small>전투력</small><b class="n">${N(pw)}</b><span>호감 +${Math.round(u.aff)}% · 복종 +${ob}%${u.eve?' · 결전 전날 +10%':''}</span></div></div>
+    <div class="rmp"><small>전투력</small><b class="n">${N(pw)}</b><span>호감 +${Math.round(u.aff)}% · 복종 +${ob}%${u.eve?` · 결전 전날 +${Math.round(Math.min(.15,u.eve)*100)}%`:''}</span></div></div>
    <h3>일과 <small>${done?'오늘 끝':'하루 1번'}</small></h3><div class="rmts">${rt}</div>
    <h3>밤 시중 <small>${night?'밤':'낮'}</small></h3>
-   <button class="rmt ns ${ns?'off':''}" data-ns="1"><b>${nsx}</b><small>${ns||(['','복종 +3 · 호감 +2','복종 +2 · 호감 +3','복종 +1 · 호감 +4'][st])}${!ns&&eve?' · <em>결전 전날 밤 — 전투력 +10%</em>':''}</small></button>
+   <button class="rmt ns ${ns?'off':''}" data-ns="1"><b>${nsx}</b><small>${ns||`복종 +${[0,3,2,1][st]} · 호감 +${[0,2,3,4][st]+(DL.ns||0)}`}${!ns&&eve?` · <em>결전 전날 밤 — 전투력 +${Math.round((DL.eve||.1)*100)}%</em>`:''}</small></button>
    ${L.length?`<h3>숙소 장면 <small>${op.length} / ${L.length}</small></h3><div class="rmss">${thumbs}</div>`:''}
    <div class="rmf"><button class="b3i" data-dp2="cond">조련</button><button class="b3i" data-dp2="train">훈련</button><button class="b3i" data-dp2="lend">대여</button><button class="b3i" data-dp2="gear">장비</button><button class="b3i" data-dp2="file">파일</button></div>
   </div>`,'room4')};
+/* 숙소 단계の窓 */
+V3P.dlv=()=>{const l=C.dLv(S);
+ const card=(L,i)=>{const lv=i+1,cur=lv===l,got=lv<=l,nx=lv===l+1,tOk=S.title>=L.t,fx=[`자리 ${L.seat}`,L.aff?`일과 호감 +${L.aff}`:'',L.dur?`휴식 내구 +${L.dur}`:'',L.ns?`밤 시중 호감 +${L.ns}`:'',L.eve?`결전 전날 +${Math.round(L.eve*100)}%`:''].filter(Boolean);
+  const op=(L.open||[]).map(k=>C.ROUT[k].nm);
+  return `<div class="dlc ${cur?'cur':''} ${got?'got':''} ${!got&&!tOk?'lk':''}"><div class="dli" style="background-image:url(${'cg/x_bg/'+L.bg+'.webp'})"><small>Lv ${lv}</small><b>${L.nm}</b></div>
+   <ul>${fx.map(x=>`<li>${x}</li>`).join('')}${op.length?`<li class="op">개방 · ${op.join(' · ')}</li>`:''}</ul>
+   ${cur?'<em class="st">현재</em>':got?'<em class="st">완료</em>':nx?(tOk?`<button class="b3 r" data-dlvup="1" ${S.gold<L.g?'disabled':''}>확장 ${N(L.g)} G</button>`:`<em class="st lk">${C.CFG.titles[L.t]} 필요</em>`):`<em class="st lk">${C.CFG.titles[L.t]} · ${N(L.g)} G</em>`}</div>`};
+ return box3(`${xbtn('data-pp=""')}<div class="wkh"><h1>숙소 단계</h1><span class="n">유지비 ×${(1+.15*(l-1)).toFixed(2)}</span></div><div class="dlcs">${C.DLV.map(card).join('')}</div>`,'dlv3w')};
 function rmOpenTxt(r){const o=(r.open||[]).map(s=>s.ko);return o.length?` <em class="rmo">장면 개방 — ${o.join(' · ')}</em>`:''}
 function bind3dr(on){
  on('[data-dview]',b=>{S.dview=b.dataset.dview==='list'?'list':'room';save();draw()});
@@ -687,6 +698,7 @@ function bind3dr(on){
  on('[data-rtn]',b=>{const r=C.routine(S,+dp.s,b.dataset.rtn);if(!r.ok){toast=r.msg;draw();return}rmMsg=`<b>${r.nm}</b> — ${r.fx}${r.novel?'<br>'+r.novel:''}${rmOpenTxt(r)}`;save();draw()});
  on('[data-ns]',b=>{const r=C.nightServe(S,+dp.s);if(!r.ok){toast=r.msg;draw();return}rmMsg=`<b>${r.nm}</b> — ${r.fx}${r.eve?' · 결전 전날 밤':''}${r.novel?'<br>'+r.novel:''}${rmOpenTxt(r)}`;const n=(r.open||[]).find(s=>s.i);if(n)dp.a=n.c;save();draw()});
  on('[data-dmv]',b=>{dp.a=b.dataset.dmv;draw()});
+ on('[data-dlvup]',()=>{const r=C.dormLvUp(S);if(!r.ok){toast=r.msg;draw();return}toast=`숙소 확장 — ${r.nm}`;dp=null;save();draw()});
  on('[data-dp2]',b=>{const k=b.dataset.dp2;dsel=+dp.s;rmMsg=null;dp={t:'d',s:k==='file'?'file':k};draw()});
 }
 
@@ -1780,7 +1792,7 @@ draw();
 /* 12/18 試験：혹사の札（ow=1 → 감옥・숙소の子に 혹사 4일／지침） */if(q.get('ow')){S.jail.forEach((u,i)=>u.ow=[4,2,0][i%3]);S.dorm.forEach((u,i)=>u.ow=[5,2,0][i%3]);draw()}
 /* 12/18 試験：밤（night=1 → 21:40） */if(q.get('night')){S.hm=1300;draw()}
 /* 12/18 試験：ゲームオーバーの窓（gov=1・保存された今の状態で。「이 장 처음부터」を見る） */if(q.get('gov')){S.over='카르마가 가득 찼다 — 협회의 총공격. (시험)';modal='settle';draw()}
-/* 12/18 試験：エンディング（ngw=1＝新しい盤で魔王を倒した事にする・周回ボタンを見る） */if(q.get('ngw')){S=C.newGame(GD,777);S.pro=3;S.diff='normal';S.tut=1;S.me.lv=8;S.ttls={first:1};S.ttl='first';S.cntA={win:7,use:12};S.seen={sakura:{TM4_oral:1}};S.won=1;S.title=5;S.over='마왕을 쓰러뜨렸다 — 이제 간수장이 마왕이다. (시험)';dp=null;cut=null;modal='settle';draw()}
+/* 12/18 試験：エンディング（ngw=1＝新しい盤で魔王を倒した事にする・周回ボタンを見る） */if(q.get('dlv')){S.dlv=+q.get('dlv');S.title=Math.max(S.title,(+q.get('dlv'))-1)}/* 12/18 숙소 단계の確認用 */if(q.get('ngw')){S=C.newGame(GD,777);S.pro=3;S.diff='normal';S.tut=1;S.me.lv=8;S.ttls={first:1};S.ttl='first';S.cntA={win:7,use:12};S.seen={sakura:{TM4_oral:1}};S.won=1;S.title=5;S.over='마왕을 쓰러뜨렸다 — 이제 간수장이 마왕이다. (시험)';dp=null;cut=null;modal='settle';draw()}
 /* 12/18 試験：段階が上がり仕上がる調教の一回（?ovl=1） */if(q.get('ovl')&&S.dorm[0]){const u=S.dorm[0];u.obe=46;u.lesson={choke:2};u.goal='choke';u.busyT=0;u.fins={};dsel=u.u;const R=C.cond(S,u.u,'choke',1);if(R.ok){sc={u:u.u,k:'choke',step:9,R};cur='cond';draw()}}
 if(q.get('arr')){arrive3(+q.get('arr')>50?0:+q.get('arr'),3,q.get('arr')==='77'?{r1:3,r2:0,r3:0}:null);dp={t:'in',L:(q.get('arr')>50?S.jail.filter(u=>u.t==='b'):S.jail.filter(u=>u.t!=='o')).slice(-3)};draw()}
 if(q.get('k'))for(const sel of q.get('k').split('|')){const e=sel[0]==='~'?[...document.querySelectorAll('button,[data-pp],[data-go]')].find(x=>x.textContent.includes(sel.slice(1))):document.querySelector(sel);if(!e){document.title='NOSEL '+sel;console.log('NOSEL',sel);break}e.click()}

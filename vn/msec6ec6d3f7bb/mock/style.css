@@ -1734,3 +1734,20 @@ body:has(.m3) #gd3f .gdc .btn{opacity:.5}
 .room4 .rmf{margin-top:auto;display:flex;gap:6px;padding-top:10px;border-top:1px solid #ffffff14}
 .room4 .rmR>*{flex-shrink:0}
 .room4 .rmss{grid-template-columns:repeat(11,1fr);gap:4px}.room4 .rms small{font-size:8px}
+/* 숙소 단계 */
+.dr3 .dlv3{display:flex;align-items:baseline;gap:6px;padding:5px 12px;border-radius:16px;border:1px solid #d9b46a77;background:#000a;color:#eee;cursor:pointer}
+.dr3 .dlv3 small{color:var(--gold,#e8c77a);font-size:11px}.dr3 .dlv3 b{font-size:13px}.dr3 .dlv3 .up{font-style:normal;font-size:11px;background:#a2192b;color:#fff;padding:1px 7px;border-radius:9px}
+.bx3.dlv3w{width:min(1200px,94vw);padding:22px 24px}
+.dlv3w .dlcs{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:12px}
+.dlv3w .dlc{display:flex;flex-direction:column;border-radius:10px;border:1px solid #d9b46a44;background:#15100c;overflow:hidden}
+.dlv3w .dlc.cur{border-color:var(--gold,#e8c77a);box-shadow:0 0 0 1px var(--gold,#e8c77a),0 0 18px #e8c77a33}
+.dlv3w .dlc.lk{opacity:.55}
+.dlv3w .dli{position:relative;height:150px;background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:flex-end;padding:8px 10px}
+.dlv3w .dli:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,#000d)}
+.dlv3w .dli small,.dlv3w .dli b{position:relative}.dlv3w .dli small{color:var(--gold,#e8c77a);font-size:11px}.dlv3w .dli b{font-size:17px}
+.dlv3w ul{list-style:none;margin:0;padding:10px 12px;display:flex;flex-direction:column;gap:3px;font-size:12px;color:#d8cfbf;flex:1}
+.dlv3w li.op{color:#a5e3a0}
+.dlv3w .st{display:block;text-align:center;font-style:normal;font-size:12px;padding:9px;border-top:1px solid #ffffff12;color:var(--gold,#e8c77a)}.dlv3w .st.lk{color:#998}
+.dlv3w .dlc button{margin:8px 10px 10px}
+.room4 .rmt.lk{opacity:.45;cursor:default;border-style:dashed}
+.bx3.dlv3w{display:flex!important;flex-direction:column;height:auto!important;max-height:90vh}.dlv3w .wkh{display:flex;align-items:center;gap:10px}.dlv3w .wkh h1{margin:0}.dlv3w .dlcs{align-items:stretch}.dlv3w ul{min-height:120px}
