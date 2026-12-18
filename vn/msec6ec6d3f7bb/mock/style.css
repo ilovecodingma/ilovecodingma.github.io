@@ -1769,3 +1769,4 @@ body:has(.m3) #gd3f .gdc .btn{opacity:.5}
 .org3 .r3R{overflow-y:auto}
 .org3 .mc .cn .abk{font-style:normal;margin-left:5px;padding:0 5px;border-radius:7px;background:#5a1f24;color:#fff;font-size:11px}.org3 .mc .cn .dmk{font-style:normal;margin-right:4px;padding:0 4px;border-radius:4px;background:#2b4a6a;color:#fff;font-size:10px}
 .f3p .ogl:not(.mini){display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.f3p .ogl:not(.mini) .h4{grid-column:1/-1}.f3p .ogl:not(.mini) .ogr{grid-template-columns:62px 1fr 26px 30px;grid-template-rows:auto auto;row-gap:0}.f3p .ogl:not(.mini) .ogc{grid-column:1/-1;font-size:11px;padding-left:62px;min-height:0}
+.bulkrow{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}.bulkrow .bulkb{width:auto!important;max-width:none!important;min-width:0!important;padding:0 18px!important;white-space:nowrap;flex:none}
