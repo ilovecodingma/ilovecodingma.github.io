@@ -740,16 +740,17 @@ V3P.bulk=()=>{const B=C.bulkOf(S),W=C.bulkWants(S),Q=C.preqOf(S);let t=btier;if(
  const kill=tl(n?'data-bmass="kill"':'disabled',BGI('MASS_gas'),'집단 도축',[ln(`+${N(qk.g)} G`),qk.gob?ln(`고블린 +${N(qk.gob)}`):''],(n?'':'off')+' x',n?N(n)+'마리':'');
  const tabs=C.BULKT.filter(x=>x==='o'||C.penN(S,x));
  const MX=bpeek?C.penMix(S,GD,t):{},ids=Object.keys(MX).sort((a,b)=>MX[b]-MX[a]),hn=id=>(GD.heroines.find(h=>h.id===id)||{}).name||id;if(bpeek&&!MX[pksel])pksel=ids[0]||null;
- const inside=!bpeek?'':`<h4 class="h4">안<span class="bq ymt"><span class="n">조교 전 ×${N(B[t])}</span><span class="n">${H[1].nm} ×${N(Tm[1])}</span><span class="n">${H[2].nm} ×${N(Tm[2])}</span></span></h4>
+ const inside=!bpeek?'':`<h4 class="h4">수용<span class="bq ymt"><span class="n">조교 전 ×${N(B[t])}</span><span class="n">${H[1].nm} ×${N(Tm[1])}</span><span class="n">${H[2].nm} ×${N(Tm[2])}</span></span></h4>
   <div class="ymx">${ids.map(id=>`<button class="mc ${pksel===id?'sel':''}" data-bsel="${id}"><img src="${P(id)}" alt="" loading="lazy"><i class="ct ${CFG.tier[t].cl}"></i><span class="cn">${hn(id)}</span><span class="cv n">×${N(MX[id])}</span></button>`).join('')||'<i class="none3">—</i>'}${S.pen.map(x=>`<button class="mc" data-rpick="${x.u}"><img src="${P(x.id)}" alt="" loading="lazy"><i class="ct ${T(x).cl}"></i><span class="cn">${x.nm}</span><span class="cv n">건강 ${Math.round(x.dur)}</span></button>`).join('')}</div>
-  <div class="row3"><button class="btn" data-bpull="${t}" data-id="${pksel||''}" ${B[t]&&pksel?'':'disabled'}>${pksel?hn(pksel)+' ':''}1마리 → 감옥</button></div>`;
- return box3(`<div class="f3L"><img src="${bpeek&&pksel?P(pksel):BGI('MASS_pen')}" alt=""><button class="ypeek ${bpeek?'on':''}" data-bpeek="1">${ic('list',14)}안</button></div><div class="f3R">${xbtn('data-pp=""')}
+  <div class="row3"><button class="btn" data-bpull="${t}" data-id="${pksel||''}" ${B[t]&&pksel?'':'disabled'}>${pksel?hn(pksel)+' ':''}감옥 이송</button><button class="btn m" data-bdorm="${t}" data-id="${pksel||''}" ${B[t]&&pksel&&S.dorm.length<C.dormCap(S)?'':'disabled'}>숙소 배정 <span class="n">${S.dorm.length} / ${C.dormCap(S)}</span></button></div>`;
+ return box3(`<div class="f3L"><img src="${bpeek&&pksel?P(pksel):BGI('MASS_pen')}" alt=""></div><div class="f3R">${xbtn('data-pp=""')}
   <div class="f3h"><i class="gr ${CFG.tier[t].cl}"></i><h1>가축 우리</h1><small>${YN[t]}</small><b class="n f3v">×${N(all)}</b></div>
   <div class="yhp"><small>건강</small>${ybar(co,100,hcl(co))}<b class="n ${hcl(co)}">${Math.round(co)}</b><span class="n r">−${rot} / 일</span><span class="n">살 ${C.bulkKg(S,t)} kg · 마력 ${C.bulkMana(S,t)}</span></div>
+  <div class="tabs3 t3b yv3"><button class="${bpeek?'':'on'}" data-bview="0">운용</button><button class="${bpeek?'on':''}" data-bview="1">명단 <span class="n">${N(all+S.pen.length)}</span></button></div>
   ${tabs.length>1?`<div class="tabs3 t3b">${tabs.map(x=>`<button class="${t===x?'on':''}" data-btier="${x}">${YN[x]} <span class="n">${N(C.penN(S,x))}</span></button>`).join('')}</div>`:''}
   ${bpeek?inside:`<h4 class="h4">납품</h4><div class="eas ey ${t==='o'?'':'e4'}">${army}${fert}${req}${trib}</div>
   <h4 class="h4">조교 · 처분<span class="bq">${[1,10,50,100].map(v=>`<button class="${bqty===v?'on':''}" data-bqty="${v}">${v}</button>`).join('')}<button class="${bqty>=1e8?'on':''}" data-bqty="all">전부</button></span></h4><div class="eas ey ${t==='o'?'e4':''}">${herd}${grind}${kill}</div>
-  <div class="row3"><button class="btn" data-bpull="${t}">1마리 → 감옥</button>${S.pen.slice(0,10).map(x=>`<button class="ypk" data-rpick="${x.u}" title="${x.nm}"><img src="${P(x.id)}" alt=""><i class="ct ${T(x).cl}"></i>${ybar(x.dur,x.durMax,hcl(100*x.dur/x.durMax))}</button>`).join('')}</div>`}</div>`,'env3 bulk3')};
+  <div class="row3"><button class="btn" data-bpull="${t}">감옥 이송</button><button class="btn" data-bview="1">명단</button>${S.pen.slice(0,10).map(x=>`<button class="ypk" data-rpick="${x.u}" title="${x.nm}"><img src="${P(x.id)}" alt=""><i class="ct ${T(x).cl}"></i>${ybar(x.dur,x.durMax,hcl(100*x.dur/x.durMax))}</button>`).join('')}</div>`}</div>`,'env3 bulk3')};
 /* 入荷の分類（確 12/16：身体検査→宿舎／牢／すぐ屠る）。汎用だけ「畜舎に縛っておく」を足す（案）。消耗品はここを通らない */
 V3P.in=()=>{const L=(dp.L||[]).filter(x=>[...S.jail,...S.pen].some(y=>y.u===x.u)&&!x.sorted),u=L[0];if(!u){dp=null;return ''}if(!u.insp)C.inspect(S,u.u);
  const img=codeCG(u.id,['UH4_check','KD0f_kneel','KD5','KD8','KD10'])||anyCG(u.id,['intake'])||P(u.id),full=S.dorm.length>=C.dormCap(S),w=C.weigh(u),inPen=S.pen.includes(u),jfull=inPen&&S.jail.length>=CFG.jailCap,rest=L.slice(1);
@@ -867,7 +868,9 @@ function bind3g(on,res){
  on('[data-bherd]',b=>{const r=C.herdTrain(S,btier,+b.dataset.bherd,bqty);if(!r.ok){res(r);return}done(BGI('MASS_pen'),'조교 — 가축 우리',`${r.nm} · ${YN[btier]} ${N(r.n)}마리`,[['익힌','+'+N(r.n-r.lost),'k'],...(r.lost?[['못 쓰게 됨','−'+r.lost,'r']]:[])])});
  on('[data-bpreq]',b=>{const k=b.dataset.bpreq,sc=mscene(k,'o'),r=C.preqFill(S,k);if(!r.ok){res(r);return}done(k==='banq'?(sc?sc[0]:BGI('MASS_pen')):BGI('BM_girl'),'납품 — '+C.PREQ[k].nm,`${k==='banq'?'소모품':'범용'} ${r.n}마리`,[['자금','+'+N(r.g)+' G','k'],...(r.rel?[['관계','+'+r.rel,'k']]:[])])});
  on('[data-bpull]',b=>{const r=C.bulkPull(S,GD,b.dataset.bpull,b.dataset.id||undefined);if(r.ok)toast=r.u.nm+' → 감옥';res(r)});
- on('[data-bpeek]',()=>{bpeek=bpeek?0:1;draw()});on('[data-bsel]',b=>{pksel=b.dataset.bsel;draw()});
+ on('[data-bpeek]',()=>{bpeek=bpeek?0:1;draw()});on('[data-bview]',b=>{bpeek=+b.dataset.bview;draw()});
+/* 12/18 ユーザー「우리에서 바로 숙소로 보낼 수 있고, 우리에 누가 있는지 보는 기능」：명단 탭＋숙소 배정（1마리를 꺼내 바로 숙소로） */
+on('[data-bdorm]',b=>{if(S.dorm.length>=C.dormCap(S)){toast='숙소 만석';draw();return}const r=C.bulkPull(S,GD,b.dataset.bdorm,b.dataset.id||undefined);if(r.ok){const d=C.toDorm(S,r.u.u);toast=r.u.nm+(d&&d.ok?' → 숙소':' → 감옥')}res(r)});on('[data-bsel]',b=>{pksel=b.dataset.bsel;draw()});
  on('[data-rt]',b=>{const r=RT[b.dataset.rt];res(sendEx3(r.ex,r))});
  on('[data-lendtab]',()=>{carry=null;ftab='lend';hfile=1;jstep='file';draw()});
  on('[data-bput]',b=>{const r=C.bulkPut(S,+b.dataset.bput);if(r.ok){jsel=null;hfile=0;jstep='file';toast='우리에 묶어 뒀다'}res(r)});

@@ -1330,3 +1330,4 @@ h1{font:700 24px/1.2 var(--serif);letter-spacing:.04em;background:linear-gradien
 .bx3.pick3{display:block;width:min(880px,94vw);height:auto;max-height:calc(100vh - 40px)}
 @media(min-width:861px){.rooms3{grid-template-columns:repeat(2,minmax(0,1fr))}.dc{height:max(250px,calc((100vh - 200px)/2))}}
 .rm3.vac{opacity:1}
+.yv3{margin:10px 0 6px}.yv3 button{font:700 14px Pretendard,sans-serif;padding:8px 18px}
