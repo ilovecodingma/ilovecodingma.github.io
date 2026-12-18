@@ -53,3 +53,8 @@ html{background:radial-gradient(ellipse at 50% 30%,#221a2a,#0d0a10 70%) fixed #0
 #res button{border:1px solid #6b5a34;background:#17110c;color:#f5e2ab;border-radius:6px;padding:10px 26px;font:700 15px Pretendard,sans-serif;cursor:pointer}
 #err{position:fixed;left:8px;bottom:90px;color:#ff8a7a;font:12px monospace;white-space:pre-wrap;z-index:9;pointer-events:none}
 @media(max-width:620px){.sk{width:54px;height:54px}.n6 .sk{width:32px;height:32px}.n6 .sk i{display:none}#bar{gap:4px}#cnt{top:44px}#boss{margin-top:34px}}
+
+#pris{position:fixed;right:10px;top:46px;display:flex;flex-direction:column;gap:6px;z-index:3}
+#pris span{display:flex;align-items:center;gap:6px;padding:3px 10px 3px 3px;border-radius:18px;background:rgba(20,8,10,.8);border:1px solid #8a3a30;font:700 13px Pretendard,sans-serif;color:#fff3d6}
+#pris img{width:28px;height:28px;border-radius:50%;object-fit:cover;object-position:50% 15%}
+#pris small{display:block;font-size:11px;color:#ffb4a6;margin-left:4px}#pris.ok small{color:#a5ebb7}
