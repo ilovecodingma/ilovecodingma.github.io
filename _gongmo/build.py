@@ -118,7 +118,7 @@ def GN_HTML(TH):
     items = ''.join(f'<a href="{GN_HOME.get(k, by[k][4])}"{" class=on aria-current=page" if k == cur else ""}>{GN_LABEL.get(k, by[k][1])}</a>' for k in GN_MAIN if k in by)
     if PLAT:
         items = f'<a href="/park/"{" class=on aria-current=page" if cur == "park" else ""}>수업</a><a href="/ruri/">루리 줍줍</a>' + items
-    return (f'<nav class="gn" aria-label="주요 주제">{items}<a href="/all/">다 보여줘</a>{(f'<span class="gn-cur" aria-current="page">{by[cur][2]} {by[cur][1]}</span>' if cur and cur not in GN_MAIN and cur in by and not (PLAT and cur == 'park') else '')}</nav>'
+    return (f'<nav class="gn" aria-label="주요 주제">{items}<a href="/games/">게임</a><a href="/all/">다 보여줘</a>{(f'<span class="gn-cur" aria-current="page">{by[cur][2]} {by[cur][1]}</span>' if cur and cur not in GN_MAIN and cur in by and not (PLAT and cur == 'park') else '')}</nav>'
             '<a class="hd-s" href="/#hq" aria-label="찾아봐"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span>검색</span></a>')
 
 
@@ -469,7 +469,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 {body}{PAGE_INTRO.get(path, '')}
 </main>
 <footer class="ft"><div class="w ft-in"><div class="ft-top"><div class="ft-b">{('<b>가난한 박과장</b><p>퇴근 후 AI로 서비스를 만드는 사이트입니다. 문서 모음은 「박과장 위키」입니다.</p>' if PLAT else '<b>가난한 박과장</b><p>시험 일정·자격증·생활 돈 정보를 공식 출처 기준으로 정리합니다. 문서 모음은 「박과장 위키」입니다.</p>')}<p class="ft-m">문의 <a href="mailto:{MAIL}">{MAIL}</a>{"" if PARTNER == MAIL else f' · 제휴 <a href="mailto:{PARTNER}">{PARTNER}</a>'}</p></div>
-<nav class="ft-g" aria-label="사이트 메뉴">{('<div><b>가난한 박과장</b><a href="/park/#start">하네스 시작</a><a href="/park/">사례 찾기</a><a href="/park/archive/">운영 기록</a><a href="/dev/">개발 지식</a></div>' if PLAT else '')}<div><b>읽을거리</b><a href="/issue/">이슈</a><a href="/money/guide/">생활 가이드</a><a href="/analyst/">애널리스트</a><a href="/fridge/">레시피</a></div>
+<nav class="ft-g" aria-label="사이트 메뉴">{('<div><b>가난한 박과장</b><a href="/park/#start">하네스 시작</a><a href="/park/">사례 찾기</a><a href="/park/archive/">운영 기록</a><a href="/dev/">개발 지식</a></div>' if PLAT else '')}<div><b>읽을거리</b><a href="/issue/">이슈</a><a href="/money/guide/">생활 가이드</a><a href="/analyst/">애널리스트</a><a href="/fridge/">레시피</a><a href="/games/">웹게임</a></div>
 <div><b>기회 찾기</b><a href="/apply/">지원금·청약</a><a href="/contest/">공모전</a><a href="/today/">오늘 마감</a><a href="/event/">경품 이벤트</a><a href="/exam/">시험 일정·컷</a><a href="/exam/bank/">시험 문제은행</a></div>
 <div><b>도구·탐색</b><a href="/wiki/">박과장 위키</a><a href="/money/tools/salary/">계산기</a><a href="/price/">최저가 찾기</a><a href="/all/">전체 메뉴</a></div>
 <div><b>운영 정보</b><a href="/about/">소개·만드는 방식</a><a href="/corrections/">정정 기록</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></div></nav></div>
@@ -3122,6 +3122,8 @@ def build():
     print('루리 위키 글/적용', _WK.build_wiki(urls, NOINDEX, page, ROOT, SITE, extra=selfdev_block)); urls.append('/wiki/')
     import study as _ST   # 2026-12-02 자기개발 허브 /study/ (study_data/*.json)
     print('자기개발 허브 문서', _ST.build_study(page, ROOT, urls))
+    import games_hub as _GH   # 2026-12-18 웹게임 허브 /games/ (게임 파일은 games/<slug>/g/ 정적)
+    print('웹게임 허브', _GH.build_games(page, ROOT, urls))
     corrections_page(live); urls.append('/corrections/')
     urls.extend(diet_pages())
     urls.extend(rsi_pages())

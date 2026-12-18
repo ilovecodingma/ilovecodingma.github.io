@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,follow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Sinkhole Sweep</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%238b6fd1'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%230b0614'/%3E%3Ccircle cx='12' cy='14' r='2.5' fill='%23fff'/%3E%3Ccircle cx='20' cy='14' r='2.5' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#2b2150;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;overscroll-behavior:none;font-family:"Trebuchet MS","Arial Rounded MT Bold","Segoe UI",system-ui,sans-serif;color:#fff}
+#c{position:fixed;left:0;top:0;width:100vw;height:100vh;height:100dvh;display:block;touch-action:none;outline:none}
+.hide{display:none!important}
+button{font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+#hud{position:fixed;left:0;right:0;top:0;padding:calc(8px + env(safe-area-inset-top)) 10px 0;pointer-events:none}
+#hRow{display:flex;align-items:center;gap:6px}
+.pill{background:rgba(43,33,80,.78);border:2px solid rgba(255,255,255,.55);border-radius:20px;padding:3px 11px;font-weight:900;font-size:clamp(14px,3.6vmin,20px);display:flex;align-items:center;gap:6px;text-shadow:0 2px 0 rgba(0,0,0,.35);white-space:nowrap}
+.pill.warn{background:#d6334d;animation:pulse .5s infinite alternate}
+@keyframes pulse{to{transform:scale(1.1)}}
+.dot{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff6a8,#ffc21a 60%,#d98a00);border:2px solid #7a4a00;box-sizing:border-box}
+#sp{flex:1}
+.ib{pointer-events:auto;width:clamp(34px,8.5vmin,44px);height:clamp(34px,8.5vmin,44px);border-radius:50%;border:2px solid rgba(255,255,255,.7);background:rgba(43,33,80,.78);display:flex;align-items:center;justify-content:center;padding:0}
+.ib svg{width:60%;height:60%}
+#hProg{margin-top:7px;display:flex;align-items:center;gap:8px}
+#hBar{position:relative;flex:1;height:clamp(16px,4.2vmin,22px);background:rgba(43,33,80,.78);border:2px solid rgba(255,255,255,.7);border-radius:14px;overflow:hidden;max-width:560px}
+#hFill{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(#8cffb0,#2ed573);border-radius:12px}
+#hMark{position:absolute;top:0;bottom:0;width:4px;background:#ffd23f;box-shadow:0 0 6px #ffd23f}
+#hPct{font-weight:900;font-size:clamp(13px,3.2vmin,18px);text-shadow:0 2px 0 rgba(0,0,0,.45);min-width:3.2em}
+#hRiv{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap}
+#hRiv span{background:rgba(43,33,80,.7);border-radius:10px;padding:1px 8px;font-size:clamp(11px,2.8vmin,15px);font-weight:800;display:flex;gap:5px;align-items:center}
+#hRiv i{width:10px;height:10px;border-radius:50%;display:inline-block;border:2px solid #fff;box-sizing:border-box}
+#ov{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:12px;box-sizing:border-box;pointer-events:none}
+.card{pointer-events:auto;background:linear-gradient(#5a43a8,#3b2a78);border:4px solid #fff;border-radius:26px;box-shadow:0 8px 0 rgba(0,0,0,.28),0 0 0 6px rgba(43,33,80,.45);padding:clamp(12px,3vmin,22px) clamp(14px,4vmin,28px);width:min(94vw,480px);max-height:94vh;max-height:94dvh;overflow:auto;text-align:center;box-sizing:border-box;animation:pop .28s cubic-bezier(.2,1.5,.5,1)}
+@keyframes pop{from{transform:scale(.7);opacity:0}}
+h1{margin:0;font-size:clamp(34px,10vmin,60px);line-height:.95;letter-spacing:1px;text-shadow:0 4px 0 #2b2150,0 0 0 #000;-webkit-text-stroke:2px #2b2150;paint-order:stroke fill}
+h1 b:nth-child(1){color:#ff7aa8}h1 b:nth-child(2){color:#ffd23f}h1 b:nth-child(3){color:#6ee7a8}h1 b:nth-child(4){color:#6cc3ff}
+h2{margin:0 0 8px;font-size:clamp(24px,6.5vmin,34px);text-shadow:0 3px 0 #2b2150}
+.sub{opacity:.9;font-weight:700;margin:6px 0 12px;font-size:clamp(13px,3.3vmin,17px)}
+.btn{display:block;width:100%;margin:9px 0 0;border:3px solid #fff;border-radius:18px;padding:11px 14px;font-weight:900;font-size:clamp(17px,4.6vmin,24px);color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.35);background:linear-gradient(#52e08a,#1fb35b);box-shadow:0 5px 0 #0e7a3c;transition:transform .08s}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 #0e7a3c}
+.btn.b{background:linear-gradient(#5fb8ff,#2f86e0);box-shadow:0 5px 0 #1b559a}
+.btn.b:active{box-shadow:0 1px 0 #1b559a}
+.btn.o{background:linear-gradient(#ffb347,#f2780c);box-shadow:0 5px 0 #a24d00}
+.btn.o:active{box-shadow:0 1px 0 #a24d00}
+.btn.g{background:linear-gradient(#a9a3c9,#7b74a3);box-shadow:0 5px 0 #4a4570}
+.btn.s{padding:7px 10px;font-size:clamp(14px,3.6vmin,19px);margin-top:0}
+.btn[disabled]{filter:grayscale(.9) brightness(.8);pointer-events:none}
+.row{display:flex;gap:8px}.row>*{flex:1}
+.tag{font-size:.62em;background:#fff;color:#c24a00;border-radius:6px;padding:1px 5px;margin-right:6px;text-shadow:none;vertical-align:middle}
+.stars{display:flex;justify-content:center;gap:6px;margin:4px 0 8px}
+.stars svg{width:clamp(48px,14vmin,78px);height:auto;transform:scale(0)}
+.stars svg.on{animation:starin .5s forwards cubic-bezier(.2,1.8,.5,1)}
+@keyframes starin{to{transform:scale(1) rotate(0)}from{transform:scale(0) rotate(-120deg)}}
+.stat{font-weight:800;font-size:clamp(15px,4vmin,21px);margin:3px 0}
+.up{display:flex;align-items:center;gap:10px;background:rgba(0,0,0,.22);border-radius:16px;padding:8px 10px;margin-top:8px;text-align:left}
+.up svg{width:40px;height:40px;flex:none}
+.up .t{flex:1;font-weight:900;font-size:clamp(14px,3.8vmin,19px)}
+.up .t small{display:block;font-weight:700;opacity:.8;font-size:.72em}
+.pips{display:flex;gap:3px;margin-top:3px}.pips i{width:12px;height:7px;border-radius:4px;background:rgba(255,255,255,.25)}.pips i.on{background:#ffd23f}
+.up .btn{width:auto;min-width:96px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.sk{background:rgba(0,0,0,.22);border-radius:16px;padding:7px;border:3px solid transparent;font-weight:900;font-size:clamp(12px,3.2vmin,16px)}
+.sk.sel{border-color:#ffd23f}
+.sk canvas{width:70%;max-width:84px;display:block;margin:0 auto 4px}
+.sk button{margin-top:5px;width:100%}
+.lv{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;max-height:52vh;overflow:auto;padding:4px}
+.lv button{border:3px solid #fff;border-radius:14px;background:linear-gradient(#5fb8ff,#2f86e0);color:#fff;font-weight:900;font-size:clamp(15px,4vmin,20px);padding:6px 0 3px;text-shadow:0 2px 0 rgba(0,0,0,.35)}
+.lv button small{display:block;font-size:.62em;letter-spacing:1px;color:#ffe066;min-height:1em;line-height:1}
+.lv button.cur{background:linear-gradient(#52e08a,#1fb35b)}
+.lv button[disabled]{background:#6b6590;border-color:#9a94c2;color:#c9c4e8}
+#coinBar{display:flex;justify-content:center;margin-bottom:6px}
+#toast{position:fixed;left:50%;bottom:calc(14% + env(safe-area-inset-bottom));transform:translateX(-50%);background:rgba(43,33,80,.88);border:3px solid #fff;border-radius:18px;padding:8px 16px;font-weight:900;font-size:clamp(15px,4vmin,22px);pointer-events:none;white-space:nowrap;animation:pop .3s}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud" class="hide">
+  <div id="hRow">
+    <div class="pill" id="hLv">Lv 1</div>
+    <div class="pill"><i class="dot"></i><b id="hCoin">0</b></div>
+    <div id="sp"></div>
+    <div class="pill" id="hTime">0:50</div>
+    <button class="ib" id="bHint" aria-label="Hint"><svg viewBox="0 0 24 24"><path fill="#ffd23f" stroke="#fff" stroke-width="1.5" d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/><rect x="9" y="18.5" width="6" height="3" rx="1.5" fill="#fff"/></svg></button>
+    <button class="ib" id="bMute" aria-label="Sound"></button>
+    <button class="ib" id="bPause" aria-label="Pause"><svg viewBox="0 0 24 24"><rect x="6" y="5" width="4" height="14" rx="1.5" fill="#fff"/><rect x="14" y="5" width="4" height="14" rx="1.5" fill="#fff"/></svg></button>
+  </div>
+  <div id="hProg"><div id="hBar"><div id="hFill"></div><div id="hMark"></div></div><div id="hPct">0%</div></div>
+  <div id="hRiv"></div>
+</div>
+<div id="ov" class="hide"></div>
+<script src="js/platform.js"></script>
+<script src="js/snd.js"></script>
+<script src="js/art.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
