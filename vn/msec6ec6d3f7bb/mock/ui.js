@@ -1381,7 +1381,7 @@ let wrep=null;
  if(D){const left=M.det.filter(x=>!ko.has(x.u));(D.own||[]).forEach(o=>{const i=left.findIndex(x=>x.id===o.id);if(i<0)return;const x=left.splice(i,1)[0];if(o.down)ko.add(x.u)})}
  const R=C.warApply(S,{w,loss:T.loss||{},fed:T.fed||0,ko:[...ko]});if(R.ok){wrep=R;cur='war';dp={t:'wres'};save()}})();
 /* 運命の文と絵（12/18 ユーザー「끌려가서 먹혔다 등等」「옆에 CG 보기」）。絵：먹힘＝FB4_eaten／식료고＝FB1_hook／돌려짐＝GR */
-const FATE={back:['끌려가 마물들에게 돌려진 뒤, 먹다 남겨져 버려졌다',['GR3_orc','GR2_orc','GR1_orc','GR1_gob','GR1_trl','FB3_bite','FB3']],ransom:['끌려가 식료고에 매달렸다',['FB1_hook','FB1_pole','FB2_gag']],
+const FATE={back:['끌려가 마물들에게 돌려지고, 팔다리를 뜯어먹힌 채 몸통만 버려졌다',['SK_trunkX0_cut','SK_trunkX1_stuff','GR3_orc','GR2_orc','GR1_orc','GR1_gob','GR1_trl','FB3_bite','FB3']],ransom:['끌려가 식료고에 매달렸다',['FB1_hook','FB1_pole','FB2_gag']],
  eaten:['끌려가서 먹혔다',['FB4_eaten','FB3_bite','FB3']],dead:['그 자리에서 산 채로 먹혔다',['FB4_eaten','FB3_bite','FB3']],downEaten:['쓰러진 채 끌려가서 먹혔다',['FB4_eaten','FB3_bite','FB3']],down:['쓰러졌다 · 데려왔다',[]]};
 const fateCG=f=>{const L=(FATE[f.k]||[,[]])[1];return L.length?codeCG(f.id,L):null};
 V3P.wres=()=>{const R=wrep;if(!R)return '';const lost=R.loss.reduce((a,x)=>a+x[1],0),fn=new Set((R.fate||[]).map(f=>f.nm+' — '));
