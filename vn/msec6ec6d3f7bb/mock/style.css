@@ -1403,3 +1403,24 @@ h1{font:700 24px/1.2 var(--serif);letter-spacing:.04em;background:linear-gradien
 .asq3 .aq{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;padding:8px 0;border-bottom:1px solid #2a2014}.asq3 .aq b{font:600 13px Pretendard,sans-serif;color:#e8dcc0;grid-column:1/-1}.asq3 .aq em{font:600 12px Pretendard,sans-serif;font-style:normal;color:#e5c46a;grid-column:1/-1}.asq3 .aq.ok b{color:#a5ebb7}.asq3 .aq>span{font-size:12px;color:#9a8a6a}
 @media(max-width:860px){.as3 .asq3{position:static;width:auto;margin:12px}}
 .drm{margin-bottom:8px;padding:12px;border:1px solid #8a6a2a;border-radius:12px;background:#1d150c}.drm .dr4{margin-bottom:8px}
+/* 12/18 章の戦い：準備の点検・형세・結果 */
+.bd3{display:inline-block;padding:1px 7px;font:600 11px/1.5 var(--mono);letter-spacing:.08em;border:1px solid currentColor;margin-left:6px}
+.bd3.k{color:var(--ok)}.bd3.y{color:var(--gl2)}.bd3.r{color:#e0685a}
+.t3.raid .bd3{margin-left:8px;font-size:10px}
+.pk3{position:relative;z-index:1;width:min(560px,100%);display:grid;gap:12px;padding:18px 20px;background:var(--plate);border:1px solid var(--gl3);box-shadow:0 10px 40px #000a}
+.pkh{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.pkh small{flex-basis:100%;font-size:11px;letter-spacing:.25em;color:var(--tx2)}.pkh h1{font:400 30px/1.2 var(--serif);letter-spacing:.08em;margin:0;color:var(--gl2)}
+.pkv{display:grid;grid-template-columns:64px 1fr auto 44px;align-items:center;gap:10px}.pkv span{display:grid;line-height:1.1}.pkv span.r{text-align:right}.pkv small{font-size:10px;color:var(--tx2);letter-spacing:.2em}.pkv b{font-size:18px}
+.vs3{position:relative;height:10px;background:#7a2a24;border:1px solid var(--ln2)}.vs3 .o{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#3f7f64,var(--ok))}.vs3:after{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1px dashed var(--gl2);opacity:.6}
+.pkf{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.pkf>small{flex-basis:100%;font-size:10px;letter-spacing:.2em;color:var(--tx2)}
+.fo3{position:relative;display:flex;align-items:center;gap:6px;padding:3px 8px 3px 3px;background:#0008;border:1px solid var(--ln2)}.fo3 .tbg{position:static;width:30px;height:30px;object-fit:cover}.fo3 b{font-size:12px;font-weight:500}.fo3 em{font-style:normal;color:#e0685a;font-size:12px}
+.prs{display:grid;gap:4px}.pr3{display:grid;grid-template-columns:28px 1fr auto auto;align-items:center;gap:8px;padding:6px 8px;background:#0006;border:1px solid var(--ln)}
+.pri{display:grid;place-items:center;color:var(--gl)}.prl{display:grid;line-height:1.25}.prl b{font-size:13px;font-weight:500}.prl small{font-size:10px;color:var(--tx2)}.prv{font-size:15px}.prv small{font-size:11px;color:var(--tx2)}
+.pk3 .row3{justify-content:center;margin-top:4px}.pk3 .row3 .btn{min-width:180px}
+.wrb3{width:min(520px,94vw)}.wrs3{display:grid;gap:12px}.wrh{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.wrh small{flex-basis:100%;font-size:11px;letter-spacing:.25em;color:var(--tx2)}.wrh h1{margin:0;font:400 34px/1.1 var(--serif);letter-spacing:.1em}.wrh b{font-size:15px;color:var(--tx2)}
+.wrs3.win .wrh h1{color:var(--gl2)}.wrs3.lose .wrh h1{color:#e0685a}
+.wrt{display:flex;flex-wrap:wrap;gap:6px}.wrt span{display:flex;align-items:center;gap:6px;padding:3px 8px 3px 3px;background:#0008;border:1px solid var(--ln2)}.wrt .tbg{position:static;width:30px;height:30px;object-fit:cover}.wrt b{font-size:12px;font-weight:500}.wrt em{font-style:normal;color:#e0685a;font-size:12px}
+.wrr small{font-size:10px;letter-spacing:.2em;color:var(--tx2)}.wrr p{margin:2px 0 0;font-size:12px}
+.wrl{display:grid;gap:4px;max-height:40vh;overflow:auto}.wrl p{margin:0;font-size:13px;line-height:1.5;padding-left:10px;border-left:2px solid var(--gl3)}.wrl p.r{color:#e0685a;border-color:#7a2a24}
+.wr3.pre{display:flex;flex-direction:column;align-items:center}.wr3.pre>.steps{position:relative;z-index:1;align-self:flex-start;margin:0}.wr3.pre>.pk3{margin:auto 0}
+.bx3.wrb3{padding:22px 26px 18px}.wrs3 .wrt{display:flex;flex-direction:row;flex-wrap:wrap;gap:6px}.wrs3 .wrt>span{flex:0 0 auto;width:auto}.wrs3 .row3{display:flex;align-items:center;gap:10px}.wrs3 .row3 .sp{flex:1}
+.bx3.wrb3{display:block;height:auto;max-height:calc(100vh - 40px);overflow:auto;background:var(--plate);border-color:var(--gl3)}.wrs3{align-content:start}.wrs3 .wrt>span{align-self:start}
