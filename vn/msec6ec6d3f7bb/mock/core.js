@@ -145,7 +145,7 @@ const DUR={train:240,cond:180,night:480};
 const left=(S,t)=>{const m=Math.max(0,t-now(S));return m>=1440?Math.floor(m/1440)+'일 '+Math.floor(m%1440/60)+'시간':m>=60?Math.floor(m/60)+'시간 '+Math.floor(m%60)+'분':Math.ceil(m)+'분'};
 /* 12/18 운명의 저울：카르마・공격성 の増減を理由つきで残す（S.gl 最新 60）。why=null は記録しない（毎日の自然減） */
 const gmv=(S,k,d,why)=>{if(d>0)d*=DF(S).gauge*(1-.1*rbL(S,'karma'));const b=S[k]||0;S[k]=Math.max(0,Math.min(100,b+d));const r=S[k]-b;if(r&&why){S.gl=S.gl||[];S.gl.push([S.day,k,Math.round(r*10)/10,why]);if(S.gl.length>60)S.gl.shift()}return r};
-/* 12/18 혹사（参考：ドーナドーナ「働かせ続けると心が不安定・稼ぎが落ちる」）：쓴 날（범하기・조교・대여・대회、빌려가 있는 동안も）が続くと ow が積もる。
+/* 12/18 혹사（参考：ドーナドーナ「働かせ続けると心が不安定・稼ぎが落ちる」）：쓴 날（시식・조교・대여・대회、빌려가 있는 동안も）が続くと ow が積もる。
    3 日目から 정신 −2/日・대여 수입 −10%/日（最低 50%）。쓰지 않은 날は ow −2、숙소で쉬면 내구 +8%。 */
 const owUse=(S,u)=>{if(u)u.ud=S.day};
 /* 12/18 案：밤（20〜6 時）の조련は 복종 ×1.2（参考：監獄戦艦＝夜が洗脳の時間）。画面は夜の色 */
@@ -859,7 +859,7 @@ function monthEv(S,GD,ch){const e=S.event;if(!e||e.t!=='month')return{ok:0};cons
  const n=Math.min(5,S.pen.length);S.pen.splice(0,n);S.gold+=n*120;S.gateSold=(S.gateSold||0)+n;addLog(S,`다른 던전에 주황 ${n}마리를 팔았다 +${n*120}G`);return{ok:1,line:`주황 ${n}마리 +${n*120} G`}}
 /* 図鑑：その子に何をしたかの記録（企画_長期コンテンツ） */
 function dexAdd(S,id,k){S.dex=S.dex||{};const d=S.dex[id]=S.dex[id]||{};d[k]=(d[k]||0)+1}
-const DEXK={in:'입하',rent:'대여',cook:'요리',ext:'엑기스',meat:'고기',auction:'경매',organ:'장기',lab:'연구소',trib:'상납',eat:'먹음',ship:'출하',ord:'납품',con:'대회',barter:'교환',die:'명령으로 죽음',use:'범함',insp:'신체검사',smelt:'제련',gift:'선물',bm:'암시장',ona:'오나홀 가공',moon:'보름밤',show:'전시회',disp:'파견'};
+const DEXK={in:'입하',rent:'대여',cook:'요리',ext:'엑기스',meat:'고기',auction:'경매',organ:'장기',lab:'연구소',trib:'상납',eat:'먹음',ship:'출하',ord:'납품',con:'대회',barter:'교환',die:'명령으로 죽음',use:'시식',insp:'신체검사',smelt:'제련',gift:'선물',bm:'암시장',ona:'오나홀 가공',moon:'보름밤',show:'전시회',disp:'파견'};
 /* 施設長の祝いの日・お返し・特別な貢ぎ（企画_施設長との関係 §8b・§8c） */
 const FEAST={cook:5,troll:9,smith:13,lich:17,queen:21,butcher:25,herd:29};
 const feastOn=(S,hk)=>((S.day-1)%30)+1===FEAST[hk];
@@ -916,14 +916,14 @@ function usePrev(S,u,k){const virgin=has(u,'처녀')&&(k==='vag'||k==='all'),dur
 /* 確（12/16）：育てる手段ではない。プレイヤーが「この子かわいい」で使うだけの機能。使うほど壊れる。生殺与奪は看守長のもの＝止めない、内耐が尽きれば死ぬ */
 function useHer(S,uid,k){const U=USE[k],u=S.dorm.find(x=>x.u===uid)||find(S,uid);if(!u||!U)return{ok:0,msg:'없음'};const p=usePrev(S,u,k),cl=v=>Math.max(0,Math.min(100,v));
  (k==='all'?['mouth','breast','vag','anal']:[k]).forEach(q=>u.part[q]=Math.min(100,u.part[q]+U.d));if(p.virgin&&u.tr.includes('처녀')){u.tr=u.tr.filter(t=>t!=='처녀');bump(S,'virgin')}u.used=1;u.useN=(u.useN||0)+1;owUse(S,u);u.fear=cl(u.fear+p.fear);u.shame=cl(u.shame-5);u.int=Math.max(0,u.int-p.int);u.dur-=p.dur;bump(S,'use');dexAdd(S,u.id,'use');
- if(u.dur<=0){for(const L of[S.jail,S.pen,S.dorm]){const i=L.indexOf(u);if(i>=0)L.splice(i,1)}addLog(S,`${u.nm}을(를) 범하다가 죽였다 (${u.useN}번째)`);return{ok:1,nm:u.nm,id:u.id,k,virgin:p.virgin,n:u.useN,dead:1,made:[]}}
- addLog(S,`${u.nm}을(를) 범했다 (${U.nm})${p.virgin?' · 처녀를 가졌다':''}`);return{ok:1,nm:u.nm,id:u.id,k,virgin:p.virgin,n:u.useN,dur:u.dur,int:u.int,made:[]}}
+ if(u.dur<=0){for(const L of[S.jail,S.pen,S.dorm]){const i=L.indexOf(u);if(i>=0)L.splice(i,1)}addLog(S,`${u.nm}을(를) 시식하다가 죽였다 (${u.useN}번째)`);return{ok:1,nm:u.nm,id:u.id,k,virgin:p.virgin,n:u.useN,dead:1,made:[]}}
+ addLog(S,`${u.nm}을(를) 시식했다 (${U.nm})${p.virgin?' · 처녀를 가졌다':''}`);return{ok:1,nm:u.nm,id:u.id,k,virgin:p.virgin,n:u.useN,dur:u.dur,int:u.int,made:[]}}
 /* 入荷時の身体検査：1匹に1回。羞恥−・恐怖＋ */
 function inspect(S,uid){const u=find(S,uid);if(!u)return{ok:0,msg:'없음'};if(u.insp)return{ok:0,msg:'이미 신체검사를 마쳤습니다'};u.insp=1;u.shame=Math.max(0,u.shame-10);u.fear=Math.min(100,u.fear+3);dexAdd(S,u.id,'insp');addLog(S,`${u.nm} 신체검사 — ${traits(u).join(' · ')}`);return{ok:1,nm:u.nm,id:u.id,tr:traits(u)}}
 /* 異種族の捕虜を犯す（確：資源化できない） */
-function alienUse(S,i){const a=(S.alien||[]).find(x=>x.i===i);if(!a)return{ok:0};if(a.uD===S.day)return{ok:0,msg:'오늘은 이미 범했습니다'};a.uD=S.day;a.n=(a.n||0)+1;a.obe=Math.min(100,a.obe+8);return{ok:1,nm:a.nm,obe:a.obe,n:a.n}}
+function alienUse(S,i){const a=(S.alien||[]).find(x=>x.i===i);if(!a)return{ok:0};if(a.uD===S.day)return{ok:0,msg:'오늘은 이미 시식했습니다'};a.uD=S.day;a.n=(a.n||0)+1;a.obe=Math.min(100,a.obe+8);return{ok:1,nm:a.nm,obe:a.obe,n:a.n}}
 /* 犯している途中でそのまま食う（確：性的にやって、そのまま食うこともある。ヒロインは好きにするもの）。経験値＋20%は案 */
-function useEat(S,uid){const u=find(S,uid);if(!u)return{ok:0,msg:'없음'};const virgin=has(u,'처녀'),nm=u.nm,id=u.id;u.useN=(u.useN||0)+1;bump(S,'use');dexAdd(S,id,'use');const b=Math.round(value(u)*.1);const r=eat(S,uid);if(!r.ok)return r;S.me.exp+=b;addLog(S,`${nm}을(를) 범하다가 그대로 먹었다`);return{ok:1,nm,id,virgin,x:r.x+b,up:r.up}}
+function useEat(S,uid){const u=find(S,uid);if(!u)return{ok:0,msg:'없음'};const virgin=has(u,'처녀'),nm=u.nm,id=u.id;u.useN=(u.useN||0)+1;bump(S,'use');dexAdd(S,id,'use');const b=Math.round(value(u)*.1);const r=eat(S,uid);if(!r.ok)return r;S.me.exp+=b;addLog(S,`${nm}을(를) 시식하다가 그대로 먹었다`);return{ok:1,nm,id,virgin,x:r.x+b,up:r.up}}
 /* 絶対服従（服従80〜）の子は命令ひとつで死ぬ */
 function orderDie(S,uid){const u=S.dorm.find(x=>x.u===uid);if(!u)return{ok:0};if(u.obe<80)return{ok:0,msg:'절대복종(복종 80 이상)이어야 명령을 따릅니다'};S.dorm.splice(S.dorm.indexOf(u),1);dexAdd(S,u.id,'die');addLog(S,`${u.nm} — 「죽어」 한마디에 스스로 죽었다`);return{ok:1,nm:u.nm,id:u.id}}
 /* ===== 12/16 機能表の × を埋める（確の物から）。数は案 ===== */
@@ -956,7 +956,7 @@ const LORD={trib:['「…받았다.」','「다음.」','「모자라다. 더 �
 /* ===== 大会（確 12/16：「ヒロイン調理大会やオナホ大会のように、仕込んで納品して金を稼ぐイベントが要る」）。10日ごと・種目は順番。数は案 =====
    金は稼ぎにくい世界で、大きく稼げるのは大会。そのために育てる・仕込む。出した子は戻らない種目と戻る種目がある */
 const CONTEST={
- cook:{nm:'히로인 조리 대회',at:'주방 · 요리장 주최',gone:1,prize:[2400,1000,400,60],note:'통째로 요리해 납품합니다. 돌아오지 않습니다',f:(S,u)=>{const w=weigh(u);return[['살집 · 무게',Math.round(Math.min(40,(w.kg-45)*1.6))],['내구(신선도)',Math.round(u.dur/u.durMax*25)],['안 쓴 몸(대여·범함 적음)',Math.round(wornOf(u)*15)],['손질(안 비움 −)',u.bd&&u.bd.dung>.5?-10:5],['요리장 협력',Math.round(coopOf(S,'cook')*.15)]]}},
+ cook:{nm:'히로인 조리 대회',at:'주방 · 요리장 주최',gone:1,prize:[2400,1000,400,60],note:'통째로 요리해 납품합니다. 돌아오지 않습니다',f:(S,u)=>{const w=weigh(u);return[['살집 · 무게',Math.round(Math.min(40,(w.kg-45)*1.6))],['내구(신선도)',Math.round(u.dur/u.durMax*25)],['안 쓴 몸(대여·시식 적음)',Math.round(wornOf(u)*15)],['손질(안 비움 −)',u.bd&&u.bd.dung>.5?-10:5],['요리장 협력',Math.round(coopOf(S,'cook')*.15)]]}},
  ona:{nm:'오나홀 대회',at:'암시장 · 브로커 주최',gone:1,prize:[2800,1200,450,60],note:'가공해서 납품합니다. 돌아오지 않습니다',f:(S,u)=>[['질 개발',Math.round(u.part.vag*.3)],['항문 개발',Math.round(u.part.anal*.25)],['입 개발',Math.round(u.part.mouth*.15)],['명기',traits(u).filter(t=>t.startsWith('명기')).length*8],['복종(안 문다)',Math.round(u.obe*.15)]]},
  serve:{nm:'봉사 경연',at:'마족 연회장',gone:0,prize:[1500,650,250,40],note:'하룻밤 내보냅니다. 내구 −20, 다음 날 돌아옵니다',f:(S,u)=>[['입 개발',Math.round(u.part.mouth*.3)],['가슴 개발',Math.round(u.part.breast*.25)],['복종',Math.round(u.obe*.25)],['지능(말귀)',Math.round(u.int*.1)],['공포(굳는다 −)',-Math.round(u.fear*.1)]]},
  show:{nm:'품평회',at:'협회 지하 · VVIP',gone:0,assoc:1,prize:[2000,850,300,50],note:'무대에 세웁니다. 돌아옵니다 · 카르마 +3',f:(S,u)=>[['등급',({o:0,r1:6,r2:12,r3:20,b:32,g:45})[u.t]],['능력 평균',Math.round((u.st.str+u.st.vit+u.st.mag+u.st.agi+u.st.spi)/5*.3)],['내구',Math.round(u.dur/u.durMax*15)],['처녀',has(u,'처녀')?10:0],['수치심(볼거리)',Math.round(u.shame*.1)]]}};
