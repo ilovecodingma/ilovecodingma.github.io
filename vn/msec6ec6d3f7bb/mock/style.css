@@ -1304,3 +1304,29 @@ h1{font:700 24px/1.2 var(--serif);letter-spacing:.04em;background:linear-gradien
 .cut3 .dots.num{font:600 13px Pretendard,sans-serif;color:#b9ad98;letter-spacing:.04em}
 .cut3 .sk3{position:absolute;right:54px;bottom:18px;display:inline-flex;align-items:center;gap:0;padding:8px 12px;border-radius:999px;border:1px solid #6b5a34;background:#120d09cc;color:#f5e2ab;cursor:pointer}
 .cut3 .sk3:hover{border-color:#f5e2ab}
+/* 12/18 장면 보기：CG 를 자르지 않고 전부 보여 준다(뒤는 같은 그림을 흐리게 깔아 빈 곳을 채움) */
+.vn .bgb{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(28px) brightness(.45);transform:scale(1.05)}
+.vn .bgi{object-fit:contain;object-position:50% 50%}
+.vn .shade{background:linear-gradient(transparent 62%,#0c0d0fd0 100%)}
+@media (min-aspect-ratio:6/5) and (min-width:861px){.vn .bgi{object-position:30% 50%}.vn .box{left:auto;right:3%;width:min(34%,480px);bottom:30px;border:1px solid var(--gold,#c9a24a);border-radius:10px;background:#0c0a0ee8}.vn .res{right:3%;width:min(34%,480px)}.vn .ch{right:3%;width:min(34%,480px)}}
+@media (min-width:861px){.vn{height:calc(100vh - 58px)}}
+/* 12/18 牢の子の「보낼 곳」一覧 */
+.dst3{margin-top:12px;border-top:1px solid #5a4a2a;padding-top:10px}
+.dst3 h4{margin:0 0 8px;font:700 14px Hahmlet,serif;color:#f5e2ab;display:flex;align-items:baseline;gap:8px}.dst3 h4 small{font:600 11px Pretendard,sans-serif;color:#9a8a6a}
+.dst3 .dr{display:flex;align-items:center;gap:8px;width:100%;padding:5px 8px 5px 5px;margin-bottom:4px;border:1px solid #4a3c24;border-radius:8px;background:#17110cd0;color:#fff3d6;font:700 13px Pretendard,sans-serif;text-align:left;cursor:pointer}
+.dst3 .dr:hover{border-color:#f5e2ab;background:#2a1f14}
+.dst3 .dr i{width:30px;height:30px;border-radius:6px;background:#2a2230 center/cover;flex:none}
+.dst3 .dr span{flex:1}.dst3 .dr b{color:#f5e2ab;font-size:13px}
+.dst3 .dr.off{opacity:.45;cursor:default}.dst3 .dr.off b{color:#9a8a6a;font-size:11px}
+.sel3{max-height:calc(100vh - 90px);overflow:auto}
+/* 12/18 宿舎の空き席・連れてくる窓 */
+.dc.empty.go{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border:1.5px dashed #6b5a34;border-radius:10px;background:#0c0a0e99;color:#bfae88;cursor:pointer;font:700 14px Pretendard,sans-serif}
+.dc.empty.go:hover{border-color:#f5e2ab;color:#f5e2ab;background:#17110ccc}.dc.empty.go small{font-size:12px;color:#9a8a6a}
+.pick3{width:min(860px,94vw)}.pk3{padding:22px 24px}.pk3 h2{margin:0 0 14px;font:700 22px Hahmlet,serif;color:#f5e2ab}.pk3 h2 small{font:700 14px Pretendard,sans-serif;color:#bfae88;margin-left:8px}
+.pkg{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;max-height:64vh;overflow:auto}
+.pkc{position:relative;display:flex;flex-direction:column;padding:0 0 8px;border:1px solid #5a4a2a;border-radius:10px;overflow:hidden;background:#17110c;color:#fff3d6;cursor:pointer;text-align:left}
+.pkc:hover{border-color:#f5e2ab}.pkc img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%}.pkc b{font:700 14px Pretendard,sans-serif;margin:6px 8px 0}.pkc small{font:600 11px Pretendard,sans-serif;color:#bfae88;margin:2px 8px 0}
+.pkc .ct{position:absolute;left:6px;top:6px}.pke{color:#bfae88;font:600 14px Pretendard,sans-serif}
+.bx3.pick3{display:block;width:min(880px,94vw);height:auto;max-height:calc(100vh - 40px)}
+@media(min-width:861px){.rooms3{grid-template-columns:repeat(2,minmax(0,1fr))}.dc{height:max(250px,calc((100vh - 200px)/2))}}
+.rm3.vac{opacity:1}

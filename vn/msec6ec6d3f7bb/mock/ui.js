@@ -185,7 +185,7 @@ function scene(u){const c=C.COND[sc.k],R=sc.R,n=c.scene.length;let body,side='';
   side=`<div class="res"><h2>결과 <span class="dd">· ${c.nm} — ${ch.t}</span></h2>${MN.map(([nm,k,cl])=>{const a=R.before[k],b=R.after[k],d=Math.round(b-a);return `<div class="st" style="grid-template-columns:62px 1fr 78px">${nm}${bar(Math.min(a,b),100,cl,d?`<b class="${d<0?'neg':''}" style="left:${Math.min(a,b)}%;width:${Math.abs(d)}%"></b>`:'')}<span class="n">${Math.round(b)} ${d?`<span class="${d>0?'k':'r'}">${sg(d)}</span>`:''}</span></div>`}).join('')}
   ${R.stage?`<div class="al-row info"><i></i><span>복종 단계 상승 → <b>${R.stage.nm}</b></span><span></span></div>`:''}${R.notes.map(t=>`<div class="al-row"><i></i><span>${t}</span><span></span></div>`).join('')}
   <div class="kv" style="margin-top:8px"><span class="d">비용</span><span class="n">−${R.cost} G</span><span class="d">전투력</span><span class="n">${C.power(u)}</span></div><button class="btn m" data-scend="1" style="width:100%;margin-top:12px">돌아가기</button></div>`}
- return `<div class="vn"><img class="bgi" src="${sceneCG(u,sc.k)}" onerror="this.src='cg/x_bg/BG40.webp'" alt=""><div class="shade"></div><div class="love"><span class="lb">${u.nm}</span><span class="n">복종 ${Math.round(u.obe)}</span><span class="n g">호감 ${Math.round(u.aff)}</span><span class="dd">${C.traits(u).join(' · ')}</span></div>${side}<div class="box">${body}</div></div>`}
+ return `<div class="vn"><img class="bgb" src="${sceneCG(u,sc.k)}" onerror="this.src='cg/x_bg/BG40.webp'" alt=""><img class="bgi" src="${sceneCG(u,sc.k)}" onerror="this.src='cg/x_bg/BG40.webp'" alt=""><div class="shade"></div><div class="love"><span class="lb">${u.nm}</span><span class="n">복종 ${Math.round(u.obe)}</span><span class="n g">호감 ${Math.round(u.aff)}</span><span class="dd">${C.traits(u).join(' · ')}</span></div>${side}<div class="box">${body}</div></div>`}
 function items(){const IT=S.items,grp={dish:'요리',ext:'엑기스',stone:'마석',gear:'장비',heal:'약',tdrug:'약'};
  return `<div class="led" style="grid-template-columns:1fr"><section class="sheet"><div class="hd"><h1>아이템</h1><span class="n d">${IT.length}</span><button class="btn" data-pp="shop" style="margin-left:auto">구매</button></div>
  ${IT.length?`<table><thead><tr><th class="l">품목</th><th class="l">종류</th><th class="l">사용 효과</th><th>판매가</th><th class="l"></th></tr></thead><tbody>${IT.map(it=>`<tr><td class="l">${it.t?`<i class="gr ${CFG.tier[it.t].cl}"></i>`:''}${it.nm}</td><td class="l d">${grp[it.k]||'술'}</td><td class="l ${it.st?'k':'dd'} n">${it.k==='gear'?C.GSLOT[it.sl]+' +'+it.v+(it.up?' (벼림 '+it.up+')':''):it.st?SN[it.st]+' +'+it.gain:it.k==='stone'?'마력 훈련 1회':'—'}</td><td class="n">${N(it.g)}</td><td class="l">${it.k==='gear'?`<button class="btn" data-rf="${it.i}">강화 ${N(1000*(it.up+1))} G</button>`:''}<button class="btn" data-sell="${it.i}">판매</button></td></tr>`).join('')}</tbody></table>`:'<p class="d" style="margin-top:20px">보유한 아이템이 없습니다. 감옥의 히로인을 주방이나 정제소로 보내면 여기에 들어옵니다.</p>'}</section></div>`}
@@ -420,6 +420,8 @@ function hub(){const u=jfind(jsel);if(!u){jsel=null;hfile=0;jstep='file'}
    {nm:foe[1].split(' ')[0]+'령',pp:'rm::31',img:BGI('BG39'),pos:'50% 22%',cls:S.pending||S.raidD<=7?'warn':'',st:foe[S.stage===1?1:0],tag:S.pending?'습격':S.stage===1?'침공 가능':'D-'+S.raidD,tc:S.pending||S.raidD<=7?'r':''},
    {nm:'마왕성',pp:'trib',img:NPCI('N01a_demon_lord'),st:`상납 <b class="n">${S.quota.done}</b> / ${nd}`,tag:'D-'+mleft,tc:mleft<=7&&S.quota.done<nd?'r':'',pg:S.quota.done/nd*100,drop:x=>({attr:'data-do="trib"',val:'상납'})},
    ...(S.title>=5?[{nm:'마왕성 문',pp:'castle',img:BGI('BG42'),cls:'warn',st:`${S.castle||0} / 5층`}]:[])]};
+ /* 12/18 クライアントの流れ②：記録の窓に「送る先」の一覧（部屋を押す方式と同じ行き先・同じ値段） */
+ const dests=x=>[...F.b1,...F.b2,...F.top,...F.deep].filter(o=>o.drop).map(o=>({o,d:o.drop(x)}));
  const row=(nm,L)=>`<div class="fl"><span class="fn">${nm}</span><div class="fr">${L.map(o=>tile(o,u)).join('')}</div></div>`;
  const list=[...S.jail].sort((a,b)=>C.value(b)-C.value(a)),cap=Math.max(8,Math.min(CFG.jailCap,S.jail.length+2));
  const cells=list.map(r=>`<button class="cell ${r.u===jsel?'sel':''} ${r.in===S.day?'new':''}" data-hsel="${r.u}"><img src="${jimg(r)}" alt="" loading="lazy"><i class="ct ${T(r).cl}"></i>${r.in===S.day?'<em class="cnew">NEW</em>':''}${r.pen?'<em class="cpen">우리</em>':''}<span class="cn">${r.nm}</span><span class="cv n">${C.weigh(r).kg} kg</span><i class="cb3"><i class="k" style="width:${Math.min(100,100*r.dur/r.durMax)}%"></i><i class="m" style="width:${Math.min(100,r.st.spi)}%"></i></i></button>`).join('')+Array.from({length:Math.max(0,Math.min(cap-S.jail.length,list.length>7?2:8-list.length))},()=>'<i class="cell empty"></i>').join('');
@@ -428,7 +430,8 @@ function hub(){const u=jfind(jsel);if(!u){jsel=null;hfile=0;jstep='file'}
    <div class="sn"><i class="gr ${T(u).cl}"></i><b>${u.nm}</b><small>${T(u).nm}${u.ty?' · '+u.ty:''}</small></div>
    <div class="pth p4"><span>건강<b class="n">${Math.round(u.dur)}</b></span><span>정신<b class="n">${u.st.spi}</b></span><span>무게<b class="n">${C.weigh(u).kg}</b></span><span>체력<b class="n">${u.st.vit}</b></span></div>
    <div class="chips3">${C.traits(u).slice(0,u.insp?9:2).map(t=>`<span>${t}</span>`).join('')}</div>
-   <div class="sb"><button class="b3" data-hfile="1">${ic('file',17)}<span>기록</span></button><button class="b3" data-js="use">${ic('heart',17)}<span>범하기</span></button><button class="b3" data-jgift="1">${ic('gift',17)}<span>선물</span></button>${C.moonOn(S)?`<button class="b3" data-mnopen="${u.u}">${ic('crown',17)}<span>보름밤</span></button>`:''}<button class="b3 r" data-do="eat">${ic('fang',17)}<span>먹기</span></button></div></div>`
+   <div class="sb"><button class="b3" data-hfile="1">${ic('file',17)}<span>기록</span></button><button class="b3" data-js="use">${ic('heart',17)}<span>범하기</span></button><button class="b3" data-jgift="1">${ic('gift',17)}<span>선물</span></button>${C.moonOn(S)?`<button class="b3" data-mnopen="${u.u}">${ic('crown',17)}<span>보름밤</span></button>`:''}<button class="b3 r" data-do="eat">${ic('fang',17)}<span>먹기</span></button></div>
+   <div class="dst3"><h4>이송</h4>${dests(u).map(({o,d})=>d&&!d.lock?`<button class="dr" ${d.attr}><i style="background-image:url(${o.img||''})"></i><span>${o.nm}</span><b class="n">${d.val}</b></button>`:`<button class="dr off" disabled><i style="background-image:url(${o.img||''})"></i><span>${o.nm}</span><b>${ic('lock',12)} ${d&&d.lock||''}</b></button>`).join('')}</div></div>`
   :`<div class="q3"><h3>의뢰 <span class="n">${Q.filter(x=>x.done).length} / ${Q.length}</span></h3>${Q.map(x=>`<button class="qr ${x.done?'done':''} ${x.main?'main':''}" data-pp="q::${x.id}"><small>${x.from}</small><b>${x.nm}</b><i class="qb"><i style="width:${x.have/x.need*100}%"></i></i><span class="n">${x.done?'완료':x.have+' / '+x.need}</span></button>`).join('')}</div>
    <div class="q3 news"><h3>소식</h3>${S.log.slice(0,5).map(l=>`<p class="${l.c||''}"><small class="n">${md(l.d)}</small>${l.t}</p>`).join('')}</div>`;
  return `<div class="home ${u?'picking':''}"><section class="dmap">
@@ -596,12 +599,13 @@ function bind3c(on,res){
 /* ===== v3-d：宿舎（2匹部屋）・宿舎の個人記録 ===== */
 const dstate=(r,now)=>r.broken?['정신 붕괴','r']:(r.busyT||0)>now?[C.left(S,r.busyT),'d']:['대기','k'];
 function dorm3(){const now=C.now(S),cap=C.dormCap(S),rooms=Math.ceil(cap/2),tv=(S.tv==null?1:S.tv);
+ /* 12/18 クライアントの流れ③：空き席＝「배정」（文言はゲームの用語で：ユーザー「다음에 할 일 같은 말 제대로 바꿔라」） */if(!IC.plus)IC.plus='<path d="M12 5v14M5 12h14"/>';const EMP=`<button class="dc empty go" data-pp="pick">${ic('plus',26)}<b>빈 침상</b><small>${S.jail.length?'배정':'대기 인원 없음'}</small></button>`;
  const card=r=>{const st=dstate(r,now);return `<button class="dc" data-dp="${r.u}"><img src="${P(r.id)}" alt="" loading="lazy"><i class="ct ${T(r).cl}"></i>${r.entry?'<em class="de">엔트리</em>':''}
    <em class="dpw n">${C.power(r)}</em><span class="dnm">${r.nm}</span><span class="dg">${bar(r.obe,100,'g')}<b class="n">${Math.round(r.obe)}</b></span><span class="ds ${st[1]}">${st[0]}</span></button>`};
  return `<div class="dm3"><div class="dmh"><h1>숙소</h1><span class="n">${S.dorm.length} / ${cap}</span><span class="n dme">엔트리 ${S.dorm.filter(x=>x.entry).length} / 5</span><i class="sp"></i>
    ${(S.ransom||[]).map((r,i)=>`<button class="b3i r" data-ransom="${i}">${r.u.nm} 몸값 ${N(r.g)} G · ${r.d-S.day+1}일</button>`).join('')}<button class="b3i ${tv?'on':''}" data-tv="1">TV</button></div>
   ${tv&&S.news?`<div class="tv3">${S.news}</div>`:''}
-  <div class="rooms3">${Array.from({length:rooms},(_,i)=>{const a=S.dorm[i*2],b=S.dorm[i*2+1];return `<div class="rm3 ${a||b?'':'vac'}"><b class="rno n">${i+1}</b>${a?card(a):'<i class="dc empty"></i>'}${b?card(b):'<i class="dc empty"></i>'}${a&&b?'<i class="pair" title="한방">×1.5</i>':''}</div>`}).join('')}</div></div>`}
+  <div class="rooms3">${Array.from({length:rooms},(_,i)=>{const a=S.dorm[i*2],b=S.dorm[i*2+1];return `<div class="rm3 ${a||b?'':'vac'}"><b class="rno n">${i+1}</b>${a?card(a):EMP}${b?card(b):EMP}${a&&b?'<i class="pair" title="한방">×1.5</i>':''}</div>`}).join('')}</div></div>`}
 SCR.dorm=dorm3;
 const dimg=(u,k)=>({use:codeCG(u.id,[...USECG.vag,...USECG.all,...USECG.mouth]),lend:anyCG(u.id,['auction','assoc_toilet'])||NPCI('N01b_demon_beast'),cond:codeCG(u.id,['KD0f_kneel','KD5','KD8','KD10'])||anyCG(u.id,['torture','enema']),
  feed:anyCG(u.id,['feeding','water_feed']),gear:NPCI('F03_ogre_smith'),ship:anyCG(u.id,['auction','trunk_sale'])||NPCI('N04_broker'),ngift:NPCI('N01b_demon_beast'),down:jimg(u),die:anyCG(u.id,['execution','strangle','disposal']),entry:BGI('BG36'),train:BGI('BM_troop'),boost:BGI('BG39')})[k]||'';
@@ -618,6 +622,12 @@ function dfile3(u){const now=C.now(S),busy=(u.busyT||0)>now,W=C.worth(S,u),k=C.s
   <div class="f3p"><div class="dgrid">${pane}</div></div>`}
 V3P.d=()=>{const u=S.dorm.find(x=>x.u===dsel);if(!u){dp=null;return ''}const sub=dp.s&&dp.s!=='file';
  return box3(`<div class="f3L"><img src="${P(u.id)}" alt=""></div><div class="f3R ${sub?'leg':''}">${xbtn('data-pp=""')}${sub?dpop(u):dfile3(u)}</div>`,'file3')};
+
+/* 12/18 宿舎の空き席 → 牢の子を選んで そのまま 宿舎へ（data-jsel で jsel を先に決めてから data-do=dorm） */
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-jsel]');if(b)jsel=+b.dataset.jsel},true);
+V3P.pick=()=>{const L=[...S.jail].sort((a,b)=>C.value(b)-C.value(a)),full=S.dorm.length>=C.dormCap(S);
+ return box3(`${xbtn('data-pp=""')}<div class="pk3"><h2>숙소 배정 <small>${S.dorm.length} / ${C.dormCap(S)}</small></h2>
+  ${L.length?`<div class="pkg">${L.map(r=>`<button class="pkc" data-jsel="${r.u}" data-do="dorm" ${full?'disabled':''}><img src="${jimg(r)}" alt="" loading="lazy"><i class="ct ${T(r).cl}"></i><b>${r.nm}</b><small>${T(r).nm} · 복종 ${Math.round(r.obe||0)}</small></button>`).join('')}</div>`:`<p class="pke">배정할 인원이 없습니다. 다음 입하 08:00</p>`}</div>`,'pick3')};
 
 /* ===== v3-e：編成（盤に並べる）・部隊（札）===== */
 let dksel=null;
