@@ -2,7 +2,7 @@
 """웹게임 허브 /games/ 와 게임별 플레이 페이지 /games/<slug>/ 생성 (2026-12-18).
 게임 파일은 games/<slug>/g/ 에 정적으로 들어 있고(외부 광고 SDK 없음, platform.js 기본 모드), 이 모듈은 사이트 공통 틀(page)로 감싼 안내 페이지만 만든다.
 build.py 에서 build_games(page, ROOT, urls) 한 줄로 호출. 게임 폴더는 지우거나 고치지 않는다."""
-import html
+import html, json, os
 
 E = html.escape
 
@@ -92,6 +92,27 @@ document.addEventListener('fullscreenchange',function(){if(!document.fullscreenE
 })();</script>'''
 
 
+_PROV = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'games_provider.json')
+AD_NOTE = '<p class="gm-ad" data-ad="1" style="text-align:center;font-size:12px;color:var(--mu,#64748b);margin:4px 0">이 게임은 게임 포털 플레이어를 거쳐 실행돼요. 시작할 때나 중간에 광고가 나올 수 있어요.</p>'
+
+
+def provider_src(slug):
+    """games_provider.json 기준 iframe 주소. 설정이 없거나 값이 비면 자체(광고 없는) 판. 교체 규칙은 조사\\사이트_게임_수익화.md"""
+    own = f'/games/{slug}/g/'
+    try:
+        cfg = json.load(open(_PROV, encoding='utf-8'))
+        g = cfg['games'][slug]
+        pv = g.get('provider', 'default')
+        if pv == 'gamepix' and g.get('gamepix_slug'):
+            sid = cfg.get('_gamepix_sid', '')
+            return f'https://play.gamepix.com/{g["gamepix_slug"]}/embed' + (f'?sid={sid}' if sid else ''), pv
+        if pv == 'gamemonetize' and g.get('gamemonetize_id'):
+            return cfg.get('_gamemonetize_base', 'https://html5.gamemonetize.com/') + g['gamemonetize_id'] + '/', pv
+    except Exception:
+        pass
+    return own, 'default'
+
+
 def _card(g):
     return (f'<a class="gm-c" href="/games/{g["slug"]}/"><span class="em">{g["em"]}</span><b>{E(g["name"])}</b>'
             f'<span>{E(g["one"])}</span><i>{E(g["genre"])} · 바로 플레이 →</i></a>')
@@ -116,13 +137,14 @@ def build_games(page_fn, root, urls):
     urls.append('/games/')
     for i, g in enumerate(GAMES):
         u = f'/games/{g["slug"]}/'
+        src, pv = provider_src(g['slug'])
         how = ''.join(f'<li>{E(t)}</li>' for t in g['how'])
         nx = ''.join(_card(h) for h in _next4(i))
         body = (CSS + f'<div class="gm-w"><p class="bc"><a href="/">홈</a> › <a href="/games/">웹게임</a> › {E(g["name"])}</p>'
                 f'<header class="gm-hero"><h1>{g["em"]} {E(g["name"])} <small style="font-size:14px;color:var(--mu,#64748b);font-weight:600">{E(g["en"])}</small></h1><p>{E(g["one"])}</p></header>'
                 f'<div class="gm-stage {g["fmt"]}" id="gmst"><button class="gm-x" id="gmx" type="button">닫기 ✕</button>'
-                f'<iframe src="/games/{g["slug"]}/g/" title="{E(g["name"])}" allow="fullscreen; autoplay" allowfullscreen loading="eager"></iframe></div>'
-                '<div class="gm-bar"><button class="gm-btn" id="gmfs" type="button">⛶ 전체화면</button><a class="gm-btn" href="/games/" style="text-decoration:none;color:inherit">🎮 다른 게임</a></div>'
+                f'<iframe src="{src}" title="{E(g["name"])}" allow="fullscreen; autoplay" allowfullscreen loading="eager"></iframe></div>'
+                '<div class="gm-bar"><button class="gm-btn" id="gmfs" type="button">⛶ 전체화면</button><a class="gm-btn" href="/games/" style="text-decoration:none;color:inherit">🎮 다른 게임</a></div>' + (AD_NOTE if pv != 'default' else '') +
                 f'<section class="gm-how"><h2>조작법</h2><ul>{how}</ul></section>'
                 f'<section class="gm-more"><h2>{E(g["name"])}는요</h2><p>{E(g["more"])} 장르는 {E(g["genre"])}이고, 설치나 가입 없이 무료로 할 수 있어요. 진행 기록은 이 브라우저에 저장되니 브라우저 데이터를 지우면 사라져요.</p></section>'
                 f'<section class="gm-more"><h2>다음엔 이 게임 어때요?</h2><div class="gm-grid">{nx}</div></section></div>' + JS)

@@ -1,0 +1,55 @@
+{
+ "_help": "provider: default(광고 없는 자체판) | gamepix | gamemonetize. 바꾼 뒤 python -X utf8 _gongmo/games_provider_apply.py 실행(빌드 불필요), 절차는 Desktop\\웹게임\\조사\\사이트_게임_수익화.md",
+ "_gamepix_sid": "",
+ "_gamemonetize_base": "https://html5.gamemonetize.com/",
+ "games": {
+  "lemon-stand-tycoon": {
+   "provider": "default",
+   "gamepix_slug": "lemon-stand-tycoon",
+   "gamemonetize_id": ""
+  },
+  "pocket-farm": {
+   "provider": "default",
+   "gamepix_slug": "",
+   "gamemonetize_id": ""
+  },
+  "plastic-swarm": {
+   "provider": "gamepix",
+   "gamepix_slug": "plastic-swarm",
+   "gamemonetize_id": ""
+  },
+  "snack-heist-defense": {
+   "provider": "default",
+   "gamepix_slug": "",
+   "gamemonetize_id": ""
+  },
+  "popcorn-panic": {
+   "provider": "gamepix",
+   "gamepix_slug": "popcorn-panic",
+   "gamemonetize_id": ""
+  },
+  "magnet-mayhem": {
+   "provider": "gamepix",
+   "gamepix_slug": "magnet-mayhem-junkyard",
+   "gamemonetize_id": ""
+  },
+  "peg-party": {
+   "provider": "default"
+  },
+  "sinkhole-sweep": {
+   "provider": "default"
+  },
+  "shelf-pop": {
+   "provider": "default"
+  },
+  "sway-away": {
+   "provider": "default"
+  },
+  "gumdrop-jam": {
+   "provider": "default"
+  },
+  "burrow-and-bling": {
+   "provider": "default"
+  }
+ }
+}
