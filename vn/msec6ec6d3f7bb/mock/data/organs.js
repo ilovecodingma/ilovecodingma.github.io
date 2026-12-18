@@ -22,19 +22,25 @@ const ORGANS={
 };
 /* 依頼で取る形：side＝片方／part＝一部（h を下げて再生）／kill＝死ぬ／min＝取れる状態 */
 const HARV={
- kid:{nm:'신장 1개',og:'kid',side:1,x:1},
- livp:{nm:'간 일부',og:'liv',part:45,x:1.1,min:70},
- liv:{nm:'간 전체',og:'liv',kill:1,x:1.5},
- hrt:{nm:'심장',og:'hrt',kill:1,x:2.5},
- lng:{nm:'폐 한쪽',og:'lng',side:1,x:1.4},
- lng2:{nm:'폐 양쪽',og:'lng',both:1,kill:1,x:2.6},
- pan:{nm:'췌장',og:'pan',kill:1,x:1.3},
- int:{nm:'소장',og:'int',kill:1,x:1.4},
- eye:{nm:'각막 1장',og:'eye',side:1,x:.25},
- ute:{nm:'자궁',og:'ute',x:1},
- bm:{nm:'골수',og:'bm',part:35,x:.4},
- skn:{nm:'피부',og:'skn',part:30,x:.2}
+ kid:{nm:'신장 1개',og:'kid',side:1,x:1,p:640,cv:'body'},
+ livp:{nm:'간 일부',og:'liv',part:45,x:1.1,min:70,p:700,cv:'body'},
+ liv:{nm:'간 전체',og:'liv',kill:1,x:1.5,p:960,cv:'body'},
+ hrt:{nm:'심장',og:'hrt',kill:1,x:2.5,p:1600,cv:'mana'},
+ lng:{nm:'폐 한쪽',og:'lng',side:1,x:1.4,p:900,cv:'mana'},
+ lng2:{nm:'폐 양쪽',og:'lng',both:1,kill:1,x:2.6,p:1660,cv:'mana'},
+ pan:{nm:'췌장',og:'pan',kill:1,x:1.3,p:830,cv:'body'},
+ int:{nm:'소장',og:'int',kill:1,x:1.4,p:900,cv:'body'},
+ eye:{nm:'각막 1장',og:'eye',side:1,x:.25,p:190,cv:'surf'},
+ ute:{nm:'자궁',og:'ute',x:1,p:640,cv:'body'},
+ bm:{nm:'골수',og:'bm',part:35,x:.4,p:260,cv:'mana'},
+ skn:{nm:'피부',og:'skn',part:30,x:.2,p:130,cv:'surf'}
 };
+/* 12/18 ユーザー「장기 가격도 책정해・등급별」：p＝범용 일반・표준の値（G）。cv＝등급の曲線
+   mana＝마력が回る臓器（心・肺・骨髄）は上の등급ほど跳ねる／body＝普通／surf＝角膜・皮膚は등급でほとんど変わらない
+   実際の闇値の比（腎 1 : 肝 1.5 : 心 1.7 : 肺 1.9 : 角膜 .3）に、殺して取る物は命の分を上乗せ */
+const OGCURVE={mana:{o:.4,r1:1,r2:2.8,r3:6.5,b:32,g:180},body:{o:.4,r1:1,r2:2.6,r3:5.6,b:26,g:137},surf:{o:.5,r1:1,r2:2,r3:3.5,b:12,g:50}};
+/* 12/18 ユーザー「너무 많이 하면 가격 떨어지게 하고」：売るたび同じ臓器 +1・全体 +1。毎日 ×decay で戻る。値＝1/(1+per×同じ+all×全体)、下限 min */
+const OGMKT={per:.3,all:.06,decay:.88,min:.2,bm:.7,O:1.1};
 /* 依頼主ごとの欲しい臓器（重み） */
 const OGWANT={civ:[['kid',50],['eye',20],['livp',15],['skn',10],['ute',5]],low:[['livp',30],['kid',25],['lng',20],['eye',15],['bm',10]],high:[['hrt',35],['lng2',20],['liv',20],['pan',15],['int',10]]};
 /* 傷の出どころ（1 回 or 1 日の量）。nm は原因の表示 */
@@ -121,6 +127,6 @@ const OGBRD={r:[['vag',15,45],['ute',25,55],['ana',45,75],['bm',55,75],['kid',70
 const OGBRDP={o:.25,r1:.15,r2:.12,r3:.1};
 /* 血液型（韓国の分布） */
 const ABO=[['A',34],['O',28],['B',27],['AB',11]];
-const OG={ORGANS,HARV,OGWANT,OGX,OGBG,OGBRD,OGBRDP,ABO,OGKEEP,OGVIS};
+const OG={ORGANS,HARV,OGWANT,OGX,OGBG,OGBRD,OGBRDP,ABO,OGKEEP,OGVIS,OGCURVE,OGMKT};
 root.OG=OG;if(typeof module!=='undefined')module.exports=OG;
 })(typeof window!=='undefined'?window:globalThis);

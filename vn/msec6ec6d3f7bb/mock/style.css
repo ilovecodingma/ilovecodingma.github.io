@@ -1806,3 +1806,10 @@ body:has(.m3) #gd3f .gdc .btn{opacity:.5}
 .ogbu{fill:none;stroke:rgba(255,214,190,.32);stroke-width:1.3;stroke-linecap:round}
 .oghr{fill:#4a2a3b;stroke:#7d4c66;stroke-width:1.1}.oghr.fr{fill:#53304a;stroke:#8d5a76}
 .ogsk{stroke-width:1.8}
+/* 12/18 장기 시세표 */
+.ogpt{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}.ogpt th,.ogpt td{padding:6px 8px;border-bottom:1px solid #2f281f;text-align:right}.ogpt thead th{color:#b9a57e;font-weight:600;font-size:12px}
+.ogpt tbody th{text-align:left;color:#eee;font-weight:600;white-space:nowrap}.ogpt tbody th em{font-style:normal;color:#f07a76;font-size:10.5px;margin-left:5px}.ogpt tbody th small{color:#8fb7d8;font-size:10.5px;margin-left:5px;font-weight:400}
+.ogpt tr.on{background:rgba(214,170,90,.12)}.ogpt .on{color:#ffd88a}.ogpt td.mk{color:#998}.ogpt td.mk.r{color:#f07a76}
+.ogpl{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:12px;color:#a99}
+.ogpr3 .r3R{overflow-y:auto}.bki{grid-template-columns:44px 1fr auto auto auto}
+.ogpt tbody th{font-size:13.5px}.ogpt td{font-size:14px}
