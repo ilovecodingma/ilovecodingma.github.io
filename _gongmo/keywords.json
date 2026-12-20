@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-21 01:00",
+ "updated": "2026-12-21 02:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -31124,6 +31124,19 @@
    "status": "작성",
    "page": "/money/guide/north-korea-crypto-hack-2026-exchange-safety-check/",
    "registered": "2026-12-18",
+   "expires": ""
+  },
+  {
+   "query": "2027년 마라톤 대회 일정",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/marathon-schedule-2027-seoul-daegu-chuncheon-jtbc/",
+   "registered": "2026-12-21",
    "expires": ""
   },
   {

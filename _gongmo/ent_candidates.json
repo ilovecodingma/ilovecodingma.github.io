@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21 00:30",
+ "at": "2026-12-21 01:30",
  "nitems": 474,
  "cands": [
   {
@@ -49,7 +49,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 14,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -70,41 +70,6 @@
      "src": "한국경제",
      "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
      "link": "https://www.hankyung.com/article/2026120510567"
-    }
-   ]
-  },
-  {
-   "kw": "윤경호",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "19살 연기한 윤경호 \"콤플렉스였던 노안, 선물로 돌아왔죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261215098500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "윤경호, 대상 욕심 없었다는 말에 터진 “거짓말”…11만 표 몰렸다",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135232570/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "윤경호, ‘제4회 핑계고 시상식’ 대상…눈물과 웃음의 수상소감 [종합]",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135231812/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'47세 아역' 윤경호·액션배우 김혜윤…기세 넘치는 '고딩형사' [종합]",
-     "link": "https://www.hankyung.com/article/202612150812H"
     }
    ]
   },
@@ -140,6 +105,41 @@
      "src": "세계일보",
      "title": "정은채·김충재, 3년 열애 끝 결별…“서로의 앞날 응원”",
      "link": "https://www.segye.com/newsView/20261218506052"
+    }
+   ]
+  },
+  {
+   "kw": "깜짝",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "딘, 새 싱글 '2:22' 깜짝 발표…서로 다른 면모 담아내",
+     "link": "https://www.yna.co.kr/view/AKR20261217175900005"
+    },
+    {
+     "src": "동아일보",
+     "title": "권상우♥손태영, 딸 리오 얼굴이 이 정도였어?…어린 시절 사진 깜짝 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261220/135232766/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "“정지선보다 무서워” 전현무, 김성윤 셰프 카리스마에 깜짝 (사당귀)",
+     "link": "https://sports.donga.com/ent/article/all/20261220/135231714/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
     }
    ]
   },
@@ -247,6 +247,40 @@
    ]
   },
   {
+   "kw": "윤경호",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "19살 연기한 윤경호 \"콤플렉스였던 노안, 선물로 돌아왔죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261215098500005"
+    },
+    {
+     "src": "동아일보",
+     "title": "윤경호, 대상 욕심 없었다는 말에 터진 “거짓말”…11만 표 몰렸다",
+     "link": "https://sports.donga.com/ent/article/all/20261220/135232570/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "윤경호, ‘제4회 핑계고 시상식’ 대상…눈물과 웃음의 수상소감 [종합]",
+     "link": "https://sports.donga.com/ent/article/all/20261220/135231812/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'47세 아역' 윤경호·액션배우 김혜윤…기세 넘치는 '고딩형사' [종합]",
+     "link": "https://www.hankyung.com/article/202612150812H"
+    }
+   ]
+  },
+  {
    "kw": "유튜브",
    "nsrc": 5,
    "srcs": [
@@ -311,40 +345,6 @@
      "src": "한국경제",
      "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
      "link": "https://www.hankyung.com/article/202612023787H"
-    }
-   ]
-  },
-  {
-   "kw": "깜짝",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "딘, 새 싱글 '2:22' 깜짝 발표…서로 다른 면모 담아내",
-     "link": "https://www.yna.co.kr/view/AKR20261217175900005"
-    },
-    {
-     "src": "동아일보",
-     "title": "권상우♥손태영, 딸 리오 얼굴이 이 정도였어?…어린 시절 사진 깜짝 공개",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135232766/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "“정지선보다 무서워” 전현무, 김성윤 셰프 카리스마에 깜짝 (사당귀)",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135231714/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
     }
    ]
   },
@@ -583,39 +583,6 @@
    ]
   },
   {
-   "kw": "김윤식",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[공식] 팬들간 몸싸움? 김윤식 측 “예기치 못한 상황…심려 끼쳐 죄송”",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135234453/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "김윤식, 첫 단독 팬 미팅인데…팬들끼리 ‘난투극’에 소속사 “심려 끼쳐 죄송”",
-     "link": "https://biz.heraldcorp.com/article/10975253"
-    },
-    {
-     "src": "뉴시스",
-     "title": "초유의 팬미팅 난투극…김윤식 소속사 \"진심으로 사과\"",
-     "link": "https://www.newsis.com/view/NISX20261220_0003916472"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김윤식 팬미팅서 팬들 간 난투극…객석 아수라장 됐다",
-     "link": "https://www.newsis.com/view/NISX20261220_0003916257"
-    }
-   ]
-  },
-  {
    "kw": "장나라",
    "nsrc": 4,
    "srcs": [
@@ -682,6 +649,72 @@
    ]
   },
   {
+   "kw": "출신",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘AOA 출신’ 권민아, 팬미팅 무산 11개월 만에 또…“너무 당혹스럽다”",
+     "link": "https://sports.donga.com/ent/article/all/20261220/135235099/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'아이돌 출신' 김종현·이현주, 열애 인정…동거설엔 \"사실 아냐\"",
+     "link": "https://www.hankyung.com/article/202612159743H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘AOA 출신’ 권민아, 1대1 영상통화 이벤트 건강 이유로 취소…“너무너무 죄송”",
+     "link": "https://biz.heraldcorp.com/article/10975049"
+    },
+    {
+     "src": "조선일보",
+     "title": "박보검, 알고 보니 뮤지컬학과 출신..안은진·이상이 '전설의 10학번' 깜짝 재회 ('보검매직컬2')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/21/HFRTIYRSG4ZWIOJTGUYTSNZUGI/"
+    }
+   ]
+  },
+  {
+   "kw": "김윤식",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[공식] 팬들간 몸싸움? 김윤식 측 “예기치 못한 상황…심려 끼쳐 죄송”",
+     "link": "https://sports.donga.com/ent/article/all/20261220/135234453/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "김윤식, 첫 단독 팬 미팅인데…팬들끼리 ‘난투극’에 소속사 “심려 끼쳐 죄송”",
+     "link": "https://biz.heraldcorp.com/article/10975253"
+    },
+    {
+     "src": "뉴시스",
+     "title": "초유의 팬미팅 난투극…김윤식 소속사 \"진심으로 사과\"",
+     "link": "https://www.newsis.com/view/NISX20261220_0003916472"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김윤식 팬미팅서 팬들 간 난투극…객석 아수라장 됐다",
+     "link": "https://www.newsis.com/view/NISX20261220_0003916257"
+    }
+   ]
+  },
+  {
    "kw": "싶다",
    "nsrc": 4,
    "srcs": [
@@ -711,6 +744,39 @@
      "src": "SBS",
      "title": "이혜영 \"사과받고 싶다\" vs 이상민 \"모든 채무 내가 갚아\"…이혼 21년 만에 터진 진실공방",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894314&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "보니",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "\"난 한 마디도\"…지드래곤, 소속사 이적설 부인 속 SNS 보니",
+     "link": "https://www.hankyung.com/article/202612114046H"
+    },
+    {
+     "src": "세계일보",
+     "title": "조혜련에게 축의금으로 건넨 1020만원 알고 보니…강호동 재력 재조명",
+     "link": "https://www.segye.com/newsView/20261218512255"
+    },
+    {
+     "src": "세계일보",
+     "title": "딸 이름 숨기고 오디션 보던 70대 신인 배우, 알고 보니 국민 여배우 엄마",
+     "link": "https://www.segye.com/newsView/20261210510558"
+    },
+    {
+     "src": "뉴시스",
+     "title": "뺄 살이 어디 있다고…한고은 '3㎏ 감량' 남편표 도시락, 뭐 넣었나 보니",
+     "link": "https://www.newsis.com/view/NISX20261218_0003915292"
     }
    ]
   },
@@ -979,39 +1045,6 @@
    ]
   },
   {
-   "kw": "출신",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘AOA 출신’ 권민아, 팬미팅 무산 11개월 만에 또…“너무 당혹스럽다”",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135235099/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'아이돌 출신' 김종현·이현주, 열애 인정…동거설엔 \"사실 아냐\"",
-     "link": "https://www.hankyung.com/article/202612159743H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘AOA 출신’ 권민아, 1대1 영상통화 이벤트 건강 이유로 취소…“너무너무 죄송”",
-     "link": "https://biz.heraldcorp.com/article/10975049"
-    },
-    {
-     "src": "조선일보",
-     "title": "송선미, 슈퍼모델 출신 못 속여···52세 수트빨 나이스",
-     "link": "https://www.chosun.com/entertainments/movie/2026/12/20/MRTDIY3BGQZWENJQGEZDAOJRMY/"
-    }
-   ]
-  },
-  {
    "kw": "고백",
    "nsrc": 4,
    "srcs": [
@@ -1078,39 +1111,6 @@
    ]
   },
   {
-   "kw": "사람",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "“당신은 식물성 있는 사람”, 이런 말을 듣고 싶다 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1292730.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
-    },
-    {
-     "src": "SBS",
-     "title": "MC몽, 내년 1월 결혼 깜짝 발표…\"힘든 시기에 위로가 되어준 사람\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897160&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "조선일보",
-     "title": "량하♥김희, '인원제한' 청첩장 공개 \"더 괜찮은 사람 찾을 자신 없어\"",
-     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/20/GZRWMODGGE4TQMTBGM4TAMDBMI/"
-    }
-   ]
-  },
-  {
    "kw": "내년",
    "nsrc": 3,
    "srcs": [
@@ -1139,38 +1139,6 @@
      "src": "연합뉴스",
      "title": "MC몽, 내년 1월 여자친구와 비공개로 결혼",
      "link": "https://www.yna.co.kr/view/AKR20261216094500005"
-    }
-   ]
-  },
-  {
-   "kw": "걸그룹",
-   "nsrc": 3,
-   "srcs": [
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "아린 소속사 ATRP, 내년 1월 신인 걸그룹 선보인다",
-     "link": "https://www.yna.co.kr/view/AKR20261215089900005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'음악성 입증' ATRP 1호 걸그룹 나온다…\"내년 1월 데뷔\"",
-     "link": "https://www.hankyung.com/article/202612150197H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토] DDP 222m 외벽서 데뷔하는 '이 걸그룹' 정체",
-     "link": "https://www.hankyung.com/article/202612101889i"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]첫 내한 일본 걸그룹 레인트리, 러블리한 엔딩 포즈",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/20/GE4DSNZRGNSGENTFGI2DCOBUMM/"
     }
    ]
   },
@@ -1267,6 +1235,38 @@
      "src": "연합뉴스",
      "title": "'가능한 사랑', 뉴욕온라인비평가協서도 여우주연상 등 3관왕",
      "link": "https://www.yna.co.kr/view/AKR20261215065600075"
+    }
+   ]
+  },
+  {
+   "kw": "걸그룹",
+   "nsrc": 3,
+   "srcs": [
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "아린 소속사 ATRP, 내년 1월 신인 걸그룹 선보인다",
+     "link": "https://www.yna.co.kr/view/AKR20261215089900005"
+    },
+    {
+     "src": "한국경제",
+     "title": "'음악성 입증' ATRP 1호 걸그룹 나온다…\"내년 1월 데뷔\"",
+     "link": "https://www.hankyung.com/article/202612150197H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] DDP 222m 외벽서 데뷔하는 '이 걸그룹' 정체",
+     "link": "https://www.hankyung.com/article/202612101889i"
+    },
+    {
+     "src": "조선일보",
+     "title": "[사진]첫 내한 일본 걸그룹 레인트리, 러블리한 엔딩 포즈",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/20/GE4DSNZRGNSGENTFGI2DCOBUMM/"
     }
    ]
   },
