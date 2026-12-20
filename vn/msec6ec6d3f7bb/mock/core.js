@@ -1248,7 +1248,7 @@ const MILKP={o:4,r1:8,r2:18,r3:36,b:150,g:700},MILKDRUG=300,MILKDRY=7,milkCap=S=
 const milkList=S=>[...S.jail,...S.pen].filter(u=>u.mkOn);
 function lacOn(S,u,why){ogOf(u);u.lac={d:S.day,last:S.day,why:why||'출산'};return u.lac}
 function milkYield(S,u){if(!u||!u.lac)return 0;const b=ogVal(u,'brs');if(b==null)return 0;const w=S.pen.includes(u)?'pen':'jail',L=(S.feedLv&&S.feedLv[w]!=null)?S.feedLv[w]:1;
- return Math.round(.8*(b/100)*(L===0?.3:L===2?1.25:1)*(u.lac.drug?1.3:1)*(u.sick?.5:1)*10)/10}
+ return Math.round(.8*(b/100)*(L===0?.3:L===2?1.25:1)*(u.lac.drug?1.3:1)*(u.sick?.5:1)*(MIND.mk[mindStage(u).i]||1)*10)/10}
 const milkG=(S,u)=>Math.round(milkYield(S,u)*(MILKP[u.t]||8)*milkX(S));
 function milkSet(S,uid,on){const u=find(S,uid);if(!u)return{ok:0,msg:'감옥·우리 아이만 걸 수 있습니다'};if(!on){delete u.mkOn;return{ok:1,nm:u.nm,on:0}}
  if(!u.lac)return{ok:0,msg:'젖이 나오지 않는다'};if(milkList(S).length>=milkCap(S))return{ok:0,msg:`착유기 ${milkCap(S)}대가 다 찼다`};u.mkOn=1;return{ok:1,nm:u.nm,on:1}}
@@ -1260,14 +1260,15 @@ function milkDay(S,R){if(S.milkSat){S.milkSat*=.85;if(S.milkSat<.05)delete S.mil
  if(n){L=Math.round(L*10)/10;S.gold+=g;S.milkTot=Math.round(((S.milkTot||0)+L)*10)/10;addLog(S,`착유기 ${n}대 — 젖 ${L}L · +${g}G`);if(R&&R.notes)R.notes.push(`착유기 — 젖 ${L}L · +${g}G`)}
  if(dry.length)addLog(S,`젖이 말랐다 — ${dry.join(' · ')}`)}
 /* ── 12/21 정신 단계（企画_臓器_健康.md §15）：지능(u.int)で段を決める。감옥・우리・착유기・교배기 고정で毎日削れる ── */
-const MSTG=[[60,'멀쩡'],[40,'흔들림'],[20,'맛이 감'],[5,'붕괴'],[0,'텅 빔']],MIND={jail:CFG.idleInt,pen:1,milk:1,drug:.5,lab:3,sick:.3,birth:3,cap:59};
+const MSTG=[[50,'멀쩡'],[35,'흔들림'],[20,'맛이 감'],[5,'붕괴'],[0,'텅 빔']],MIND={jail:CFG.idleInt,pen:1,milk:1,drug:.5,lab:2,sick:.3,birth:5,cap:49,hold:.15,holdTo:40,holdD:10,mk:[.85,1,1.1,1,.8]};
 function mindStage(u){const v=u&&typeof u.int==='number'?u.int:100;let i=MSTG.findIndex(x=>v>=x[0]);if(i<0)i=MSTG.length-1;return{i,nm:MSTG[i][1],v:Math.round(v)}}
 function mindRate(S,u){const why=[];let d=0;const a=(k,nm)=>{d+=MIND[k];why.push(nm+' −'+MIND[k])};
  if(S.dorm.includes(u))return{d:(u.empty?0:-.5),why:['숙소 +0.5'],cap:(u.mindLo!=null&&u.mindLo<20)?MIND.cap:100};
  if((S.lab||[]).some(m=>m.u===u))a('lab','교배기 고정');else if(S.pen.includes(u))a('pen','우리');else a('jail','감옥');
- if(u.mkOn){a('milk','착유기 고정');if(u.lac&&u.lac.drug)a('drug','착유약')}if(u.sick)a('sick','감염');if(S.intKeep>=S.day)return{d:0,why:['멍약 — 멈춤'],cap:100};return{d:Math.round(d*10)/10,why,cap:100}}
+ if(u.mkOn){a('milk','착유기 고정');if(u.lac&&u.lac.drug)a('drug','착유약')}if(u.sick)a('sick','감염');if(S.intKeep>=S.day)return{d:0,why:['멍약 — 멈춤'],cap:100};if(u.mindHold>=S.day)return{d:0,why:['버팀 — '+(u.mindHold-S.day+1)+'일'],cap:100};return{d:Math.round(d*10)/10,why,cap:100}}
 function mindDay(S,R){const fell=[],keep=S.intKeep>=S.day;const one=u=>{if(!u||typeof u.int!=='number')return;const a=mindStage(u).i,r=mindRate(S,u),dd=keep?0:Math.round((r.d-(S.jail.includes(u)?MIND.jail:0))*10)/10;u.mind0=u.mind0==null?a:u.mind0;
-  if(dd>0)u.int=Math.max(0,Math.round((u.int-dd)*10)/10);u.mindLo=Math.min(u.mindLo==null?u.int:u.mindLo,u.int);
+  if(u.mindHold>=S.day)return;if(dd>0)u.int=Math.max(0,Math.round((u.int-dd)*10)/10);u.mindLo=Math.min(u.mindLo==null?u.int:u.mindLo,u.int);
+  if(u.int<20&&!u.mindHeld&&u.t!=='o'){u.mindHeld=1;if(hh01((u.u||1)*3.3,7.1)<MIND.hold*((u.tr||[]).includes('꿋꿋')?2:1)){u.int=MIND.holdTo;u.mindHold=S.day+MIND.holdD;u.mind0=mindStage(u).i;addLog(S,'제정신 — '+u.nm+': 버텼다');if(R&&R.notes)R.notes.push('제정신 — '+u.nm+': 버텼다');return}}
   const b=mindStage(u).i;if(b>=2)u.obe=Math.min(100,(u.obe||0)+(b>=3?1:.5));if(b>=3)u.fear=Math.max(0,(u.fear||0)-1);
   if(b>u.mind0&&u.t!=='o')fell.push(u.nm+' — '+MSTG[b][1]);u.mind0=b};
  S.jail.forEach(one);S.pen.forEach(one);(S.lab||[]).forEach(m=>one(m.u));
