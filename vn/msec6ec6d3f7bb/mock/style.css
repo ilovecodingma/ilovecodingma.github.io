@@ -1823,3 +1823,5 @@ body:has(.m3) #gd3f .gdc .btn{opacity:.5}
 .bdc{display:flex;flex-direction:column;gap:5px;padding:9px 10px;border:1px solid #3a3226;border-radius:6px;background:rgba(0,0,0,.25)}
 .bdc b{font-size:13.5px}.bdc small{color:#998;font-size:11.5px;min-height:28px}.bdc .btn{width:100%}
 .btn.r{border-color:#8a3f3f;color:#f3a19c}
+.body3 .mcs .mc img{filter:grayscale(.85) brightness(.7)}.body3 .r3L img{filter:saturate(.7) brightness(.85)}
+.body3 .r3L img.dead{filter:grayscale(1) brightness(.55) contrast(1.1)}

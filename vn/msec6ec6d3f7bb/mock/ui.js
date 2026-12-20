@@ -1574,7 +1574,7 @@ V3P.body=()=>{const L=C.corpseOf(S);if(dp.s)cbsel=+dp.s;let c=L.find(x=>x.i===cb
  if(!c)return box3(`<div class="r3L"><img src="${NPCI('N05_doctor')}" alt=""><div class="r3n"><small>헌터 협회 · 매수된 의사</small><b>시체 보관소</b></div></div><div class="r3R">${xbtn('data-pp=""')}<div class="mnh"><h1>비어 있음</h1></div><i class="none3">죽은 아이가 여기로 온다</i></div>`,'room3 moon3 org3 clin3');
  cbsel=c.i;const Q=C.corpseQuote(S,c.i),keep=Q.plan.filter(x=>x.gr>0),gone=Q.plan.filter(x=>!x.gr);
  const strip=L.slice(0,14).map(x=>`<button class="mc lbc ${x.i===c.i?'sel':''}" data-cbsel="${x.i}"><img src="${P(x.u.id)}" alt="" loading="lazy"><i class="ct ${T(x.u).cl}"></i><span class="cn">${x.u.nm}<i class="abk">${C.aboOf(x.u)}</i></span><span class="cv n ${x.hrs>=24?'r':''}">${ogHrs(x.hrs)}</span></button>`).join('');
- return box3(`<div class="r3L"><img src="${anyCG(c.u.id,['dead','meat'])||P(c.u.id)}" alt=""><div class="r3n"><small>${c.cause} · 죽은 지 ${ogHrs(c.hrs)}</small><b>${c.u.nm}</b><div class="r3c"><span>시체</span><b class="n">${L.length} / 12</b></div></div></div>
+ return box3(`<div class="r3L">${(g=>`<img class="${g?'':'dead'}" src="${g||P(c.u.id)}" alt="">`)(anyCG(c.u.id,['execution','strangle']))}<div class="r3n"><small>${c.cause} · 죽은 지 ${ogHrs(c.hrs)}</small><b>${c.u.nm}</b><div class="r3c"><span>시체</span><b class="n">${L.length} / 12</b></div></div></div>
   <div class="r3R">${xbtn('data-pp=""')}
    <div class="mnh"><h1>시체 보관소</h1><span class="n">${T(c.u).nm} · ${C.aboOf(c.u)}형</span><i class="sp"></i><button class="btn" data-pp="clinic">의무실</button><button class="btn" data-pp="ogpr">시세표</button></div>
    <div class="mcs mnl">${strip}</div>
@@ -1590,14 +1590,14 @@ V3P.body=()=>{const L=C.corpseOf(S);if(dp.s)cbsel=+dp.s;let c=L.find(x=>x.i===cb
 function bind3bd(on){
  on('[data-cbsel]',b=>{cbsel=+b.dataset.cbsel;dp={t:'body',s:'',a:''};draw()});
  on('[data-bdtake]',b=>{const i=+b.dataset.bdtake,c=C.corpseOf(S).find(x=>x.i===i),r=C.corpseTake(S,i);if(!r.ok){toast=r.msg||'';draw();return}
-  cut={img:c?(anyCG(c.u.id,['organ','dead'])||P(c.u.id)):'',lb:'시체 적출 — 보관고',t:r.nm,l:[],res:[['장기',r.its.length+'개','k'],['암시장 시세','약 '+N(r.est)+' G',''],['','남은 몸은 도축장이나 비료밭으로','']]};if(typeof save==='function')save();draw()});
+  cut={img:c?(anyCG(c.u.id,['organ','butcher','disposal'])||P(c.u.id)):'',lb:'시체 적출 — 보관고',t:r.nm,l:[],res:[['장기',r.its.length+'개','k'],['암시장 시세','약 '+N(r.est)+' G',''],['','남은 몸은 도축장이나 비료밭으로','']]};if(typeof save==='function')save();draw()});
  on('[data-bdmeat]',b=>{const i=+b.dataset.bdmeat,c=C.corpseOf(S).find(x=>x.i===i),r=C.corpseMeat(S,i);if(!r.ok){toast=r.msg||'';draw();return}
-  cut={img:c?(anyCG(c.u.id,['meat','dead'])||P(c.u.id)):'',lb:'시체 → 도축장',t:r.nm,l:[],res:[['지육',r.kg+'kg','k'],...(r.mx.cuts?[['적출 흔적','×'+r.mx.x,'r']]:[]),['값','+'+N(r.g)+' G','k']]};if(typeof save==='function')save();draw()});
- on('[data-bdfert]',b=>{const r=C.corpseFert(S,+b.dataset.bdfert);toast=r.ok?`${r.nm} — 비료밭 · 마력 +${r.mana}${r.crop?` · 수확 +${N(r.crop)} G`:''}`:(r.msg||'');if(typeof save==='function')save();draw()});
+  cut={img:c?(anyCG(c.u.id,['butcher','disposal'])||P(c.u.id)):'',lb:'시체 → 도축장',t:r.nm,l:[],res:[['지육',r.kg+'kg','k'],...(r.mx.cuts?[['적출 흔적','×'+r.mx.x,'r']]:[]),['값','+'+N(r.g)+' G','k']]};if(typeof save==='function')save();draw()});
+ on('[data-bdfert]',b=>{const i=+b.dataset.bdfert,c=C.corpseOf(S).find(x=>x.i===i),img=c&&anyCG(c.u.id,['fertilizer','disposal']),r=C.corpseFert(S,i);if(r.ok&&img)cut={img,lb:'폐기 — 비료밭',t:r.nm,l:[],res:[['마력','+'+r.mana,'k'],...(r.crop?[['수확','+'+N(r.crop)+' G','k']]:[])]};else toast=r.ok?`${r.nm} — 비료밭 · 마력 +${r.mana}${r.crop?` · 수확 +${N(r.crop)} G`:''}`:(r.msg||'');if(typeof save==='function')save();draw()});
 }
 
 function bind3og(on){
- on('[data-ogstrip]',b=>{const uid=+b.dataset.ogstrip,x=[...S.jail,...S.pen].find(y=>y.u===uid),img=x?(anyCG(x.id,['meat','organ'])||jimg(x)):'',r=C.ogStrip(S,uid);if(!r.ok){toast=r.msg||'';draw();return}
+ on('[data-ogstrip]',b=>{const uid=+b.dataset.ogstrip,x=[...S.jail,...S.pen].find(y=>y.u===uid),img=x?(anyCG(x.id,['organ','butcher'])||jimg(x)):'',r=C.ogStrip(S,uid);if(!r.ok){toast=r.msg||'';draw();return}
   jsel=null;if(dp&&dp.t==='d')dp=null;cut={img,lb:'해체 — 보관고 · 도축장',t:r.nm,l:[],res:[['장기',r.its.length+'개 → 보관고','k'],...(r.waste?[['폐기',r.waste+'개','r']]:[]),['암시장 시세','약 '+N(r.est)+' G',''],['지육',r.kg+'kg · +'+N(r.meat)+' G','k'],['','심장 6시간 · 폐 8시간 안에 처리','r']]};if(typeof save==='function')save();draw()});
  on('[data-ogsell]',b=>{const r=C.ogSell(S,+b.dataset.ogsell);toast=r.ok?`암시장 — ${r.nm} +${N(r.g)} G${r.mx<.95?` · 시세 ▼${Math.round((1-r.mx)*100)}%`:''}`:(r.msg||'');if(typeof save==='function')save();draw()});
  on('[data-fk]',b=>{const[w,n]=b.dataset.fk.split(':');C.setFeedKind(S,w,+n);if(typeof save==='function')save();draw()});
