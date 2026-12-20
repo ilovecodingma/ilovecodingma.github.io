@@ -1826,3 +1826,6 @@ body:has(.m3) #gd3f .gdc .btn{opacity:.5}
 .body3 .mcs .mc img{filter:grayscale(.85) brightness(.7)}.body3 .r3L img{filter:saturate(.7) brightness(.85)}
 .body3 .r3L img.dead{filter:grayscale(1) brightness(.55) contrast(1.1)}
 .ogh.mkon{border-color:#5fbf7a;background:#16301d}.ogt span.k{color:#bfe6c8;border-color:#39603f}
+
+/* 12/21 정신 단계 */
+.ogt .mnd.m0{color:#9fd6a8;border-color:#3d6a47}.ogt .mnd.m1{color:#e6d38a;border-color:#7a6a2c}.ogt .mnd.m2{color:#f0a860;border-color:#8a5424}.ogt .mnd.m3{color:#ff7d7d;border-color:#8a2f2f;font-weight:700}.ogt .mnd.m4{color:#b9b3c9;border-color:#5a5570;background:#1c1a24;font-weight:700}
