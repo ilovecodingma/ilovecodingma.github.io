@@ -93,7 +93,7 @@ const OGX={
  tb_4:{nm:'불숨 — 화상 · 기도 화상',d:{skn:-20,lng:-12,eye:-6}},
  sick_gut:{nm:'장염 — 감염성 설사 · 탈수',d:{int:-3,stm:-2,kid:-1.5}},
  sick_lng:{nm:'폐렴',d:{lng:-4,hrt:-1}},
- w_milk:{nm:'착유기 — 유두 균열 · 유선염',d:{brs:-1.2,bm:-.3}},d_milk:{nm:'착유약 — 간 · 신장 부담',d:{liv:-.5,kid:-.3,hrt:-.2}},
+ w_milk:{nm:'착유기 — 유두 균열 · 유선염',d:{brs:-1.2,bm:-.3}},d_milk:{nm:'착유약 — 간 · 신장 부담',d:{liv:-.5,kid:-.3,hrt:-.2}},weak:{nm:'쇠약 — 온몸',d:{hrt:-.4,liv:-.4,kid:-.4,lng:-.3,pan:-.3,int:-.3,stm:-.3,bm:-.4,skn:-.3}},
  t_cut:{nm:'베기 — 흉부 자상 · 기흉',d:{skn:-10,lng:-10}},
  t_blunt:{nm:'타격 — 좌상 · 뇌진탕',d:{kid:-10,liv:-8,brn:-5}}
 };
