@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-21 02:00",
+ "updated": "2026-12-21 03:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -31136,6 +31136,32 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/marathon-schedule-2027-seoul-daegu-chuncheon-jtbc/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "상암 무인 자율주행택시 타는 법",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/sangam-level4-driverless-taxi-how-to-ride-shucle/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "이스타항공 수하물·좌석 요금",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/eastar-jet-baggage-fee-seat-selection-guide/",
    "registered": "2026-12-21",
    "expires": ""
   },
