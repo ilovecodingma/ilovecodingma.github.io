@@ -3,7 +3,7 @@
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/"}}</script>
 </head><body>
 <script type="module">
-// 세나 머리 확인용 보기: 얼굴은 그림 그대로(조명 없음), 머리카락은 2단 셀 음영 + 외곽선
+// 세나 머리 확인용 보기(블아식): 얼굴=그림+부드러운 2단 음영, 머리카락=구운 색+2단 음영+윤기 띠, 외곽선
 import * as THREE from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 const q=new URLSearchParams(location.search), W=innerWidth, H=innerHeight;
@@ -11,28 +11,57 @@ const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
 r.setSize(W,H); r.setPixelRatio(1); r.outputColorSpace=THREE.SRGBColorSpace; document.body.appendChild(r.domElement);
 const scene=new THREE.Scene(); scene.background=new THREE.Color('#ffffff');
 const cam=new THREE.PerspectiveCamera(16,W/H,.1,50);
-function toon(base,shade){ return new THREE.ShaderMaterial({side:THREE.DoubleSide,
-  uniforms:{b:{value:new THREE.Color(base)},s:{value:new THREE.Color(shade)}},
-  vertexShader:`varying vec3 vN; void main(){ vN=normalize(normalMatrix*normal); gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
-  fragmentShader:`uniform vec3 b,s; varying vec3 vN; void main(){ vec3 n=normalize(vN); if(!gl_FrontFacing) n=-n;
-    float d=dot(n,normalize(vec3(-.45,.6,.65))); vec3 c=mix(s,b,smoothstep(.0,.08,d));
-    if(!gl_FrontFacing) c=s*.9; gl_FragColor=vec4(c,1.);
+const VS=`varying vec3 vN; varying vec3 vP; varying vec2 vUv; varying vec3 vC;
+void main(){ vN=normal; vP=position; vUv=uv;
+#ifdef USE_COLOR
+ vC=color.rgb;
+#else
+ vC=vec3(1.);
+#endif
+ gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
+const L='normalize(vec3(-.3,.5,.8))';
+const FACE=`uniform sampler2D map; varying vec3 vN; varying vec3 vP; varying vec2 vUv; varying vec3 vC;
+void main(){ vec3 n=normalize(mix(normalize(vN),normalize(vP-vec3(0.,.5,-.02)),.65));
+ float lit=smoothstep(-.02,.06,dot(n,${L}));
+ vec3 c=texture2D(map,vUv).rgb*mix(vec3(.80,.58,.52),vec3(1.),lit);
+ gl_FragColor=vec4(c,1.);
 #include <colorspace_fragment>
-  }`});}
+}`;
+const SKIN=`varying vec3 vN; varying vec3 vP; varying vec3 vC;
+void main(){ vec3 n=normalize(vN); float lit=smoothstep(-.05,.05,dot(n,${L}));
+ vec3 c=pow(vC,vec3(2.2))*mix(vec3(.80,.58,.52),vec3(1.),lit);
+ gl_FragColor=vec4(c,1.);
+#include <colorspace_fragment>
+}`;
+const HAIR=`varying vec3 vN; varying vec3 vP; varying vec3 vC;
+void main(){ vec3 n=normalize(vN); if(!gl_FrontFacing) n=-n;
+ float d=dot(n,${L}); float lit=smoothstep(.0,.08,d);
+ vec3 c=pow(vC,vec3(2.2))*mix(vec3(.62,.50,.42),vec3(1.),lit);
+ float a=atan(vP.x,vP.z+.02);
+ float w=.5+.22*sin(a*23.)+.17*sin(a*41.+1.3)+.11*sin(a*77.+.4);
+ float hc=.775-.05*(1.-cos(a))*.5;
+ float rr=length(vP.xz-vec2(0.,-.02));
+ float th=.004+.026*w*w;
+ float band=(1.-smoothstep(th*.6,th,abs(vP.y-hc)))*step(.22,rr)*smoothstep(.2,.5,d);
+ c=mix(c,vec3(.93,.90,.84),band*.55);
+ gl_FragColor=vec4(c,1.);
+#include <colorspace_fragment>
+}`;
+function mat(fs,opt={}){ return new THREE.ShaderMaterial(Object.assign({vertexShader:VS,fragmentShader:fs,side:THREE.DoubleSide},opt)); }
 function outline(mesh,w,col){ const m=new THREE.ShaderMaterial({side:THREE.BackSide,uniforms:{w:{value:w},c:{value:new THREE.Color(col)}},
-  vertexShader:`uniform float w; void main(){ gl_Position=projectionMatrix*modelViewMatrix*vec4(position+normal*w,1.);}`,
+  vertexShader:`uniform float w; void main(){ gl_Position=projectionMatrix*modelViewMatrix*vec4(position+normalize(normal)*w,1.);}`,
   fragmentShader:`uniform vec3 c; void main(){ gl_FragColor=vec4(c,1.);
 #include <colorspace_fragment>
-  }`});
+}`});
   mesh.add(new THREE.Mesh(mesh.geometry,m)); }
 new GLTFLoader().load((q.get('m')||'models/sena_head.glb')+'?'+Date.now(),g=>{
   const meshes=[]; g.scene.traverse(o=>{ if(o.isMesh) meshes.push(o); });
   for(const o of meshes){ const n=(o.name+' '+(o.parent&&o.parent.name)).toLowerCase();
-    if(!o.geometry.attributes.normal) o.geometry.computeVertexNormals();
-    if(/head|neck/.test(n) && o.material.map){ const map=o.material.map; map.colorSpace=THREE.SRGBColorSpace;
-      o.material=new THREE.MeshBasicMaterial({map}); outline(o,.0035,'#6e3f34'); }
-    else { o.material=toon('#ddd6c9','#b4a998'); outline(o,.0045,'#5e4c3f'); } }
+    o.geometry.computeVertexNormals();
+    if(/hair/.test(n)){ o.material=mat(HAIR,{vertexColors:true}); if(!/under/.test(n)) outline(o,.0042,'#5b4636'); }
+    else if(/skin/.test(n)){ o.material=mat(SKIN,{vertexColors:true}); outline(o,.003,'#7a4638'); }
+    else { const map=o.material.map; map.colorSpace=THREE.SRGBColorSpace; o.material=mat(FACE,{uniforms:{map:{value:map}}}); outline(o,.003,'#7a4638'); } }
   scene.add(g.scene); window.ready=true; });
-window.view=(yaw,pitch=0,dist=5.4,ty=.38)=>{ const a=yaw*Math.PI/180,b=pitch*Math.PI/180;
+window.view=(yaw,pitch=0,dist=6.4,ty=.28)=>{ const a=yaw*Math.PI/180,b=pitch*Math.PI/180;
   cam.position.set(Math.sin(a)*Math.cos(b)*dist, ty+Math.sin(b)*dist, Math.cos(a)*Math.cos(b)*dist); cam.lookAt(0,ty,0); r.render(scene,cam); };
 </script></body></html>

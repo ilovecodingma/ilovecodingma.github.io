@@ -1813,3 +1813,13 @@ body:has(.m3) #gd3f .gdc .btn{opacity:.5}
 .ogpl{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:12px;color:#a99}
 .ogpr3 .r3R{overflow-y:auto}.bki{grid-template-columns:44px 1fr auto auto auto}
 .ogpt tbody th{font-size:13.5px}.ogpt td{font-size:14px}
+.ogh.strip{border-color:#c0504a;background:#3a1714}.ogh.strip em{color:#f3a19c}
+/* 12/21 시체 보관소 */
+.ogh.strip{border-color:#c0504a;background:#3a1714}.ogh.strip em{color:#f3a19c}
+.body3 .r3R{overflow-y:auto}.bdw{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:start;margin-top:8px}
+.bdt{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:6px}.bdt em{font-style:normal;font-size:12px;padding:3px 7px;border-radius:4px;background:#2a241c;color:#887;border:1px solid #3a3226}
+.bdt em.ok{background:#1e3a25;color:#bfe6c8;border-color:#39603f}.bdt em small{margin-left:5px;color:#776;font-size:10.5px}
+.bdr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.bdc{display:flex;flex-direction:column;gap:5px;padding:9px 10px;border:1px solid #3a3226;border-radius:6px;background:rgba(0,0,0,.25)}
+.bdc b{font-size:13.5px}.bdc small{color:#998;font-size:11.5px;min-height:28px}.bdc .btn{width:100%}
+.btn.r{border-color:#8a3f3f;color:#f3a19c}
