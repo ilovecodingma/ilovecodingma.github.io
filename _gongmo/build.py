@@ -4182,7 +4182,7 @@ def kin_guides():
                 tag_ = 'ol class="gs-steps"' if re.search(r'절차|순서|단계', _sh) else 'ul class="gm-l"'
                 h += f'<{tag_}>' + ''.join(f'<li>{x}</li>' for x in sc['ul']) + f'</{tag_.split()[0]}>'
             if sc.get('p'):
-                h += ''.join(f'<p>{x_}</p>' for x_ in _psplit(sc["p"] if isinstance(sc["p"], str) else " ".join(map(str, sc["p"]))))
+                h += ''.join('<p>' + re.sub(r'\((/[a-z][a-z0-9/-]*/)\)', r'(<a href="\1">바로 가기</a>)', x_) + '</p>' for x_ in _psplit(sc["p"] if isinstance(sc["p"], str) else " ".join(map(str, sc["p"]))))
             if sc.get('html'):
                 h += sc['html']
             if not _sh:
