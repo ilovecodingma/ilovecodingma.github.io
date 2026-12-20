@@ -90,6 +90,8 @@ const OGX={
  tb_2:{nm:'석화 — 피부 괴사 · 각막 혼탁',d:{skn:-16,eye:-12}},
  tb_3:{nm:'흡혈 — 대량 실혈',d:{bm:-18,skn:-6}},
  tb_4:{nm:'불숨 — 화상 · 기도 화상',d:{skn:-20,lng:-12,eye:-6}},
+ sick_gut:{nm:'장염 — 감염성 설사 · 탈수',d:{int:-3,stm:-2,kid:-1.5}},
+ sick_lng:{nm:'폐렴',d:{lng:-4,hrt:-1}},
  t_cut:{nm:'베기 — 흉부 자상 · 기흉',d:{skn:-10,lng:-10}},
  t_blunt:{nm:'타격 — 좌상 · 뇌진탕',d:{kid:-10,liv:-8,brn:-5}}
 };

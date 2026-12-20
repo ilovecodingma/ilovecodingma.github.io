@@ -232,7 +232,8 @@ function glbRig(src,tint){const X=(src.userData&&src.userData.sd3d_rig)||{},OW=X
   if(o.isSkinnedMesh){const m0=o.material,m=new THREE.MeshToonMaterial({map:m0.map||null,color:m0.map?0xffffff:m0.color,vertexColors:!!o.geometry.attributes.color&&!m0.map,gradientMap:grad});if(tint)m.color.multiply(new THREE.Color(tint));if(X.skin&&/^(body|head)/.test(o.name))skinMat(m,{proj:X.proj,base:'models/'});
    o.material=m;o.frustumCulled=false;mats.push(m);const ol=new THREE.SkinnedMesh(o.geometry,outlineMat(OW,X.zo||0,X.olc?new THREE.Color(X.olc).getHex():0x1c1118));ol.frustumCulled=false;add.push([o,ol])}});
  add.forEach(([o,ol])=>{o.parent.add(ol);ol.position.copy(o.position);ol.quaternion.copy(o.quaternion);ol.scale.copy(o.scale);ol.bind(o.skeleton,o.bindMatrix)});
- const miss=SPEC.filter(b=>!B[b[0]]).map(b=>b[0]);if(miss.length)say('모델에 없는 뼈: '+miss.join(','));return{rig,mats,B,rapier:X.rapier?1:0}}
+ /* 12/21 파손 단계: 메쉬 이름 끝 _st012 = 그 단계에서만 보임(0 멀쩡 1 장비 파손 2 옷 찢김). ?stg=1 검사용 */const SG=[];add.forEach(([o,ol])=>{const k=/_st(\d+)$/.exec(o.name);if(k)SG.push([o,ol,k[1]])});const setStage=SG.length?s=>SG.forEach(([o,ol,k])=>{o.visible=ol.visible=k.includes(String(s))}):null;if(setStage)setStage(q.get('stg')||0);
+ const miss=SPEC.filter(b=>!B[b[0]]).map(b=>b[0]);if(miss.length)say('모델에 없는 뼈: '+miss.join(','));return{rig,mats,B,setStage,rapier:X.rapier?1:0}}
 
 /* ── 장면 ── */
 const W=RTB.W/100,D=RTB.H/100,canvas=$('#gl');
