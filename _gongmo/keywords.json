@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-21 06:00",
+ "updated": "2026-12-21 07:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -31201,6 +31201,19 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/seoul-20-billion-home-10-year-tax-9-city-comparison/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "2027 서울 세계청년대회 안내",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/seoul-wyd-2027-schedule-registration-traffic-guide/",
    "registered": "2026-12-21",
    "expires": ""
   },
