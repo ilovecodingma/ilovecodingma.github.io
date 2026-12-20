@@ -1250,7 +1250,7 @@ function lacOn(S,u,why){ogOf(u);u.lac={d:S.day,last:S.day,why:why||'출산'};ret
 function milkYield(S,u){if(!u||!u.lac)return 0;const b=ogVal(u,'brs');if(b==null)return 0;const w=S.pen.includes(u)?'pen':'jail',L=(S.feedLv&&S.feedLv[w]!=null)?S.feedLv[w]:1;
  return Math.round(.8*(b/100)*(L===0?.3:L===2?1.25:1)*(u.lac.drug?1.3:1)*(u.sick?.5:1)*(MIND.mk[mindStage(u).i]||1)*10)/10}
 /* 12/21 §16 젖 품질・쇠약・폐사：유선と건강で質が決まり、掛けっぱなしは毎日 건강が削れて最後は死ぬ */
-const MILKW={base:.6,drug:.6,starve:.8,rich:-.3,sick:.5,brs:.3},MILKGR=[[1,'특급'],[.8,'상급'],[.6,'중급'],[.4,'하급'],[0,'폐기급']];
+const MILKW={risk:.3,riskMax:.08,base:.6,drug:.6,starve:.8,rich:-.3,sick:.5,brs:.3},MILKGR=[[1,'특급'],[.8,'상급'],[.6,'중급'],[.4,'하급'],[0,'폐기급']];
 function milkQ(S,u){const b=ogVal(u,'brs')||0,h=Math.max(0,Math.min(1,(u.dur||0)/(u.durMax||100)));let q=.3+.45*b/100+.35*h;if(u.lac&&u.lac.drug)q*=.9;if(u.sick)q*=.7;q=Math.max(.3,Math.min(1.1,Math.round(q*100)/100));return{q,nm:(MILKGR.find(x=>q>=x[0])||MILKGR[4])[1]}}
 function milkWear(S,u){const w=S.pen.includes(u)?'pen':'jail',L=(S.feedLv&&S.feedLv[w]!=null)?S.feedLv[w]:1;let x=MILKW.base;if(u.lac&&u.lac.drug)x+=MILKW.drug;if(L===0)x+=MILKW.starve;if(L===2)x+=MILKW.rich;if(u.sick)x+=MILKW.sick;if((ogVal(u,'brs')||0)<30)x+=MILKW.brs;return Math.max(.1,Math.round(x*10)/10)}
 const milkLeft=(S,u)=>Math.ceil((u.dur||0)/((u.durMax||100)*milkWear(S,u)/100));
@@ -1260,7 +1260,7 @@ function milkSet(S,uid,on){const u=find(S,uid);if(!u)return{ok:0,msg:'감옥·�
 function milkDrug(S,uid){const u=find(S,uid);if(!u)return{ok:0,msg:'감옥·우리 아이만'};if(u.lac)return{ok:0,msg:'이미 젖이 나온다'};if(S.gold<MILKDRUG)return{ok:0,msg:'자금이 부족합니다'};S.gold-=MILKDRUG;lacOn(S,u,'착유약').drug=1;addLog(S,`${u.nm} 착유약 −${MILKDRUG}G — 젖이 돌기 시작했다`);return{ok:1,nm:u.nm,g:MILKDRUG}}
 function milkDay(S,R){if(S.milkSat){S.milkSat*=.85;if(S.milkSat<.05)delete S.milkSat}let L=0,g=0,n=0;const dry=[],die=[];
  [...S.jail,...S.pen,...S.dorm].forEach(u=>{if(u.ogBrd&&!u.lacCk){u.lacCk=1;if(!u.lac&&hh01((u.u||1)*4.7,8.3)<.6)lacOn(S,u,'번식')}if(!u.lac)return;
-  if(u.mkOn&&!S.dorm.includes(u)){const y=milkYield(S,u),p=Math.round(y*(MILKP[u.t]||8)*milkX(S)*milkQ(S,u).q);u.lac.last=S.day;u.dur=Math.round((u.dur-(u.durMax||100)*milkWear(S,u)/100)*10)/10;if(u.lac.drug)ogHit(u,'d_milk');if(u.dur<=0)die.push(u);u.lac.tot=Math.round(((u.lac.tot||0)+y)*10)/10;ogHit(u,'w_milk');L+=y;g+=p;n++;S.milkSat=(S.milkSat||0)+y}
+  if(u.mkOn&&!S.dorm.includes(u)){const y=milkYield(S,u),p=Math.round(y*(MILKP[u.t]||8)*milkX(S)*milkQ(S,u).q);u.lac.last=S.day;u.dur=Math.round((u.dur-(u.durMax||100)*milkWear(S,u)/100)*10)/10;if(u.lac.drug)ogHit(u,'d_milk');{const hp=u.dur/(u.durMax||100);if(u.dur<=0||(hp<MILKW.risk&&hh01((u.u||1)*1.7,S.day*.37)<MILKW.riskMax*(1-hp/MILKW.risk)))die.push(u)}u.lac.tot=Math.round(((u.lac.tot||0)+y)*10)/10;ogHit(u,'w_milk');L+=y;g+=p;n++;S.milkSat=(S.milkSat||0)+y}
   else if(S.day-u.lac.last>=MILKDRY){dry.push(u.nm);delete u.lac;delete u.mkOn}});
  if(n){L=Math.round(L*10)/10;S.gold+=g;S.milkTot=Math.round(((S.milkTot||0)+L)*10)/10;addLog(S,`착유기 ${n}대 — 젖 ${L}L · +${g}G`);if(R&&R.notes)R.notes.push(`착유기 — 젖 ${L}L · +${g}G`)}
  if(dry.length)addLog(S,`젖이 말랐다 — ${dry.join(' · ')}`);
