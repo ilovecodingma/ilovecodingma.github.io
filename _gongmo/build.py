@@ -390,6 +390,11 @@ DEAD_LINKS = _dead_links_1215()
 _DEAD_RE = re.compile(r'<a\b[^>]*href="(%s)"[^>]*>(.*?)</a>' % '|'.join(re.escape(u) for u in DEAD_LINKS), re.S) if DEAD_LINKS else None
 
 
+_GB_F = os.path.join(HERE, 'googlebot_noindex_1221.txt')
+# 2026-12-21 사용자 승인(「구글에만 숨기기」): 구글이 사이트 전체를 낮게 평가(12/13~) → 30일 검색 방문 5명 미만 글은 구글에만 noindex(다음·네이버·빙은 그대로). 최근 14일 글·계절 글 제외. 되돌리려면 파일에서 줄을 지우면 됨
+GB_NOINDEX = {l.strip() for l in open(_GB_F, encoding='utf-8') if l.strip()} if os.path.exists(_GB_F) else set()
+
+
 def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noindex=False, og=None, lang='ko', canon=None):
     # 2026-12-15 애드센스 원인 분석: 한 페이지 안에 사이트 이름이 「가난한 박과장」(제목)과 「루리 줍줍」(빵부스러기·본문)으로 섞여 있어 이름을 하나로 맞춘다. 마스코트 「루리」는 그대로
     if lang == 'ko':
@@ -451,7 +456,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
     doc = f'''<!doctype html>
 <html lang="{lang}" data-built="{TODAY.isoformat()}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(t)}</title>
-<meta name="description" content="{E(desc)}">{'<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="max-image-preview:large">'}
+<meta name="description" content="{E(desc)}">{'<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="max-image-preview:large">'}{'<meta name="googlebot" content="noindex,follow">' if (not noindex and path in GB_NOINDEX) else ''}
 <link rel="canonical" href="{url}">{'<link rel="alternate" type="application/rss+xml" title="가난한 박과장 기술 블로그" href="/dev/rss.xml">' if path.startswith('/dev/') or path == '/ailog/' else ''}{hreflang_links(path, url, lang)}
 <meta property="og:type" content="website"><meta property="og:locale" content="{LANGS.get(lang, ('ko_KR',))[0]}"><meta property="og:site_name" content="{NAME}">
 <meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">
