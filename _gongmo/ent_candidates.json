@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21 18:30",
+ "at": "2026-12-21 19:30",
  "nitems": 517,
  "cands": [
   {
@@ -14,7 +14,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 30,
+   "n": 32,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -85,7 +85,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 22,
+   "n": 23,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -180,37 +180,37 @@
    ]
   },
   {
-   "kw": "연말",
+   "kw": "개월",
    "nsrc": 6,
    "srcs": [
+    "SBS",
     "뉴시스",
     "동아일보",
-    "연합뉴스",
+    "세계일보",
     "조선일보",
-    "한겨레",
     "한국경제"
    ],
    "n": 7,
    "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
-     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
-    },
     {
      "src": "동아일보",
      "title": "홍진영, 1년 6개월 만에 컴백…‘잘했어요’로 연말 위로",
      "link": "https://sports.donga.com/ent/article/all/20261221/135236901/1"
     },
     {
-     "src": "동아일보",
-     "title": "‘플러스타’ 김남길, 연말 시상식 MC로 만나고 싶은 스타 1위",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135236613/2"
+     "src": "한국경제",
+     "title": "르세라핌, 교세라돔서 5개월 여정 마침표…\"성장 이룬 소중한 챕터\"",
+     "link": "https://www.hankyung.com/article/202612213740H"
     },
     {
-     "src": "한겨레",
-     "title": "올 연말, 내 곁의 누군가에게 ‘구멍청’을 대접하고 싶다",
-     "link": "https://www.hani.co.kr/arti/culture/book/1292757.html"
+     "src": "세계일보",
+     "title": "스테파니, 23살 연상 남친과 파격 러브스토리 “사귀기 전 이미 4개월 동거”",
+     "link": "https://www.segye.com/newsView/20261221501903"
+    },
+    {
+     "src": "SBS",
+     "title": "안효섭, 2년 2개월 만에 국내 팬미팅…팬과 새해 연다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896197&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -224,7 +224,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -283,40 +283,6 @@
    ]
   },
   {
-   "kw": "개월",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "홍진영, 1년 6개월 만에 컴백…‘잘했어요’로 연말 위로",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135236901/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "스테파니, 23살 연상 남친과 파격 러브스토리 “사귀기 전 이미 4개월 동거”",
-     "link": "https://www.segye.com/newsView/20261221501903"
-    },
-    {
-     "src": "SBS",
-     "title": "안효섭, 2년 2개월 만에 국내 팬미팅…팬과 새해 연다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896197&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "홍진영, 1년6개월 만에 본업 복귀…새 싱글 '잘했어요'",
-     "link": "https://www.newsis.com/view/NISX20261221_0003916992"
-    }
-   ]
-  },
-  {
    "kw": "원이",
    "nsrc": 5,
    "srcs": [
@@ -347,6 +313,40 @@
      "src": "뉴시스",
      "title": "리센느 원이, 결국 유튜브 장기 휴방 \"갑자기 잘돼 너무 혼란\" 눈물",
      "link": "https://www.newsis.com/view/NISX20261220_0003916595"
+    }
+   ]
+  },
+  {
+   "kw": "연말",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
+     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "홍진영, 1년 6개월 만에 컴백…‘잘했어요’로 연말 위로",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135236901/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘플러스타’ 김남길, 연말 시상식 MC로 만나고 싶은 스타 1위",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135236613/2"
+    },
+    {
+     "src": "한겨레",
+     "title": "올 연말, 내 곁의 누군가에게 ‘구멍청’을 대접하고 싶다",
+     "link": "https://www.hani.co.kr/arti/culture/book/1292757.html"
     }
    ]
   },
@@ -385,40 +385,6 @@
    ]
   },
   {
-   "kw": "스테파니",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "스테파니, 23살 연상 남친과 파격 러브스토리 “사귀기 전 이미 4개월 동거”",
-     "link": "https://www.segye.com/newsView/20261221501903"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "39세 스테파니, 62세 미국인 남친 공개…엄마와 4살 차",
-     "link": "https://biz.heraldcorp.com/article/10975396"
-    },
-    {
-     "src": "SBS",
-     "title": "[스브스夜] '미우새' 스테파니, 23살 연상의 남친 공개···전설의 메이저리거 브레디 앤더슨과 '장거리 연애'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901983&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "39세 스테파니, 62세 애인과 교제 전 동거 4개월 \"난 사귀는 줄\"",
-     "link": "https://www.newsis.com/view/NISX20261221_0003916685"
-    }
-   ]
-  },
-  {
    "kw": "고백",
    "nsrc": 5,
    "srcs": [
@@ -449,6 +415,40 @@
      "src": "뉴시스",
      "title": "\"자다 깨 울 때도 많았다\"는 한승연…투병 고백 이후 밝은 근황",
      "link": "https://www.newsis.com/view/NISX20261221_0003917548"
+    }
+   ]
+  },
+  {
+   "kw": "노래",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "“직접 노래 배달 왔어요”…장한별, 팬 이름 부르고 노래 선물",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135238774/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "2026년을 돌아보며 듣는 네곡의 노래 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1292711.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
+     "link": "https://www.hankyung.com/article/202612147881H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'혈액암 완치' 진성, 성대 물혹 발견…\"노래 못 할까 봐 수술 미뤄\"",
+     "link": "https://www.newsis.com/view/NISX20261221_0003917834"
     }
    ]
   },
@@ -527,7 +527,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 14,
+   "n": 15,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -684,35 +684,35 @@
    ]
   },
   {
-   "kw": "송혜교",
+   "kw": "임신",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
+    "동아일보",
     "세계일보",
-    "조선일보",
-    "한국경제"
+    "연합뉴스",
+    "조선일보"
    ],
    "n": 7,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "오하조, '천천히 강렬하게' 송혜교·공유 절친 '고데기' 활약",
-     "link": "https://www.hankyung.com/article/202612213503H"
+     "src": "연합뉴스",
+     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "허경환, 열애설도 없이 결혼·임신 동시 발표…“저희 세 식구 응원해 달라” [전문]",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135238608/1"
     },
     {
      "src": "세계일보",
-     "title": "송혜교·공유, 결국 선 넘었다…파격 베드신에 시청자 '깜짝'",
-     "link": "https://www.segye.com/newsView/20261221501826"
-    },
-    {
-     "src": "뉴시스",
-     "title": "송혜교·공유, 파격 베드신…\"이렇게 길 줄 몰랐다\"",
-     "link": "https://www.newsis.com/view/NISX20261221_0003916772"
+     "title": "백지영, 정석원과 결혼 전 임신 고백…“유산 아픔 겪어”",
+     "link": "https://www.segye.com/newsView/20261221502184"
     },
     {
      "src": "조선일보",
-     "title": "유재석, 3사 연예대상 기죽이네…'송혜교·이성민' 톱스타 총출동한 '핑계고', 하루 만에 1000만뷰 돌파 [Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/21/GEYTQZTBGFRGMN3EGFRTSYLFHE/"
+     "title": "\"웃통 벗고 오열\" 정대세, 셋째 임신 기뻤는데...한달만 '유산' 비보 [핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/21/GUZDOYLGMY3GKMRQGQYDSMJSMU/"
     }
    ]
   },
@@ -750,35 +750,35 @@
    ]
   },
   {
-   "kw": "임신",
+   "kw": "임영웅",
    "nsrc": 4,
    "srcs": [
-    "동아일보",
-    "세계일보",
+    "뉴시스",
     "연합뉴스",
-    "조선일보"
+    "조선일보",
+    "한겨레"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
+     "title": "30대 이하는 BTS·40대 이상은 임영웅…올해를 빛낸 가수 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261221143300005"
     },
     {
-     "src": "동아일보",
-     "title": "허경환, 열애설도 없이 결혼·임신 동시 발표…“저희 세 식구 응원해 달라” [전문]",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135238608/1"
+     "src": "연합뉴스",
+     "title": "[방송소식] 임영웅, KBS '더 시즌즈' 신년특집 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261221036500005"
     },
     {
-     "src": "세계일보",
-     "title": "백지영, 정석원과 결혼 전 임신 고백…“유산 아픔 겪어”",
-     "link": "https://www.segye.com/newsView/20261221502184"
+     "src": "한겨레",
+     "title": "갤럽 ‘올해를 빛낸 가수’ BTS·임영웅…리센느는 첫 10위권 진입",
+     "link": "https://www.hani.co.kr/arti/culture/music/1292943.html"
     },
     {
-     "src": "조선일보",
-     "title": "허경환, 결혼·임신 발표 한달 전 들켰다..무당 “새신랑 기운 느껴져” 예언 [Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/21/HBSGIMJUME4DGZJVG42WEMRXGE/"
+     "src": "뉴시스",
+     "title": "방탄소년단·임영웅, 한국갤럽 '2026년 올해를 빛낸 가수' 1위",
+     "link": "https://www.newsis.com/view/NISX20261221_0003918245"
     }
    ]
   },
@@ -849,72 +849,6 @@
    ]
   },
   {
-   "kw": "천천히",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "드라마 이끄는 '아역의 힘'…'천천히 강렬하게' 빠져든다",
-     "link": "https://www.yna.co.kr/view/AKR20261219055800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "버려진 자매, 노래로 꿈 찾다…딴따라 길 연 '천천히 강렬하게'",
-     "link": "https://www.yna.co.kr/view/AKR20261218101300005"
-    },
-    {
-     "src": "한국경제",
-     "title": "오하조, '천천히 강렬하게' 송혜교·공유 절친 '고데기' 활약",
-     "link": "https://www.hankyung.com/article/202612213503H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스]'천천히 강렬하게' 베드신…\"예상보다 길었다\"",
-     "link": "https://www.newsis.com/view/NISX20261221_0003917317"
-    }
-   ]
-  },
-  {
-   "kw": "강렬하게",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "드라마 이끄는 '아역의 힘'…'천천히 강렬하게' 빠져든다",
-     "link": "https://www.yna.co.kr/view/AKR20261219055800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "버려진 자매, 노래로 꿈 찾다…딴따라 길 연 '천천히 강렬하게'",
-     "link": "https://www.yna.co.kr/view/AKR20261218101300005"
-    },
-    {
-     "src": "한국경제",
-     "title": "오하조, '천천히 강렬하게' 송혜교·공유 절친 '고데기' 활약",
-     "link": "https://www.hankyung.com/article/202612213503H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스]'천천히 강렬하게' 베드신…\"예상보다 길었다\"",
-     "link": "https://www.newsis.com/view/NISX20261221_0003917317"
-    }
-   ]
-  },
-  {
    "kw": "한국",
    "nsrc": 4,
    "srcs": [
@@ -981,72 +915,6 @@
    ]
   },
   {
-   "kw": "까지",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "H.O.T.부터 BTS·코르티스까지…K팝 아이돌 30년史 백과사전",
-     "link": "https://www.yna.co.kr/view/AKR20261217060800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "규현, 시각장애 연주자와 4년째 인연…“안내보행까지 완벽하게 해줘”",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135237440/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"살찌니 노래도 잘 안 돼\"…조째즈, 108㎏까지 찍었더니",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907882"
-    },
-    {
-     "src": "조선일보",
-     "title": "몬스타엑스, 'K팝 불모지' 캄보디아까지 뚫었다…'믿듣퍼' 확장력 네버엔딩[종합]",
-     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/21/GVSDKNBSGRSTONJTHFSDCYZRGU/"
-    }
-   ]
-  },
-  {
-   "kw": "빌보드",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "코쿤·정국 '러브 이즈 블라인드', 빌보드 디지털 송 세일즈 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261216166900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "美 빌보드 휩쓴 캐럴…'크리스마스 여왕' 머라이어 캐리 또 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261216065600005"
-    },
-    {
-     "src": "한국경제",
-     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
-     "link": "https://www.hankyung.com/article/202612023787H"
-    },
-    {
-     "src": "SBS",
-     "title": "코쿤·정국 '러브 이즈 블라인드'…빌보드 세부 차트 진입",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896718&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "소속사",
    "nsrc": 4,
    "srcs": [
@@ -1080,35 +948,35 @@
    ]
   },
   {
-   "kw": "윤경호",
+   "kw": "송혜교",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "동아일보",
+    "세계일보",
+    "조선일보",
     "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "윤경호, ‘핑계고’ 접수하고 ‘고딩형사’로 돌아온다",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135238428/1"
-    },
-    {
      "src": "한국경제",
-     "title": "'47세 아역' 윤경호·액션배우 김혜윤…기세 넘치는 '고딩형사' [종합]",
-     "link": "https://www.hankyung.com/article/202612150812H"
+     "title": "오하조, '천천히 강렬하게' 송혜교·공유 절친 '고데기' 활약",
+     "link": "https://www.hankyung.com/article/202612213503H"
     },
     {
-     "src": "한국경제",
-     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
-     "link": "https://www.hankyung.com/article/202612150634H"
+     "src": "세계일보",
+     "title": "송혜교·공유, 결국 선 넘었다…파격 베드신에 시청자 '깜짝'",
+     "link": "https://www.segye.com/newsView/20261221501826"
     },
     {
-     "src": "SBS",
-     "title": "새해 첫 코믹 액션 '고딩 형사'…19살 고등학생이 된 윤경호",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894718&plink=RSSLINK&cooper=RSSREADER"
+     "src": "뉴시스",
+     "title": "송혜교·공유, 파격 베드신…\"이렇게 길 줄 몰랐다\"",
+     "link": "https://www.newsis.com/view/NISX20261221_0003916772"
+    },
+    {
+     "src": "조선일보",
+     "title": "유재석, 3사 연예대상 기죽이네…'송혜교·이성민' 톱스타 총출동한 '핑계고', 하루 만에 1000만뷰 돌파 [Oh!쎈 이슈]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/21/GEYTQZTBGFRGMN3EGFRTSYLFHE/"
     }
    ]
   },
@@ -1179,6 +1047,39 @@
    ]
   },
   {
+   "kw": "스테파니",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "스테파니, 23살 연상 남친과 파격 러브스토리 “사귀기 전 이미 4개월 동거”",
+     "link": "https://www.segye.com/newsView/20261221501903"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "39세 스테파니, 62세 미국인 남친 공개…엄마와 4살 차",
+     "link": "https://biz.heraldcorp.com/article/10975396"
+    },
+    {
+     "src": "SBS",
+     "title": "[스브스夜] '미우새' 스테파니, 23살 연상의 남친 공개···전설의 메이저리거 브레디 앤더슨과 '장거리 연애'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901983&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "39세 스테파니, 62세 애인과 교제 전 동거 4개월 \"난 사귀는 줄\"",
+     "link": "https://www.newsis.com/view/NISX20261221_0003916685"
+    }
+   ]
+  },
+  {
    "kw": "신기록",
    "nsrc": 4,
    "srcs": [
@@ -1208,6 +1109,39 @@
      "src": "조선일보",
      "title": "'어벤져스: 둠스데이', '스파이더맨4' 넘었다..역대 북미 오프닝 1위 신기록 [공식]",
      "link": "https://www.chosun.com/entertainments/movie/2026/12/21/G43TAMLFGQ3DEMDCGNSDQMRZMQ/"
+    }
+   ]
+  },
+  {
+   "kw": "방탄소년",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "방탄소년단 '아리랑', 英 NME '2026년 최고의 앨범' 34위",
+     "link": "https://www.yna.co.kr/view/AKR20261219033800005"
+    },
+    {
+     "src": "한국경제",
+     "title": "방탄소년단, 내년 日 국립경기장서 7회 공연…'사상 최초'",
+     "link": "https://www.hankyung.com/article/202612147238H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "방탄소년단·임영웅, 한국갤럽 '2026년 올해를 빛낸 가수' 1위",
+     "link": "https://www.newsis.com/view/NISX20261221_0003918245"
+    },
+    {
+     "src": "조선일보",
+     "title": "방탄소년단, 4년 만에 1위 탈환…임영웅은 7년 연속 정상, '올해의 가요'는 아이오아이",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/21/MNSGEMDCGRRGKYZWGQ2WGMTGGI/"
     }
    ]
   },
@@ -1278,39 +1212,6 @@
    ]
   },
   {
-   "kw": "만난다",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "빈·베를린 필하모닉 신년 음악회, 메가박스서 만난다",
-     "link": "https://www.yna.co.kr/view/AKR20261218048200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "연상호가 극찬한 ‘지우러 가는 길’…개봉일 관객 만난다",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135236788/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "아이유·페이커, '냉부'서 만난다",
-     "link": "https://www.newsis.com/view/NISX20261221_0003918093"
-    },
-    {
-     "src": "조선일보",
-     "title": "연상호 감독, 영화 ‘지우러 가는 길’ 지원사격…메가토크로 관객들 만난다",
-     "link": "https://www.chosun.com/entertainments/movie/2026/12/21/G5TGIZDDGNRDAZRYGIZWCZLCMY/"
-    }
-   ]
-  },
-  {
    "kw": "위해",
    "nsrc": 4,
    "srcs": [
@@ -1340,6 +1241,105 @@
      "src": "뉴시스",
      "title": "이찬원, 팬 위해 4시간 가까이 열창…주말 공연 전석 매진",
      "link": "https://www.newsis.com/view/NISX20261221_0003917049"
+    }
+   ]
+  },
+  {
+   "kw": "까지",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "H.O.T.부터 BTS·코르티스까지…K팝 아이돌 30년史 백과사전",
+     "link": "https://www.yna.co.kr/view/AKR20261217060800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "규현, 시각장애 연주자와 4년째 인연…“안내보행까지 완벽하게 해줘”",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135237440/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "\"살찌니 노래도 잘 안 돼\"…조째즈, 108㎏까지 찍었더니",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907882"
+    },
+    {
+     "src": "조선일보",
+     "title": "몬스타엑스, 'K팝 불모지' 캄보디아까지 뚫었다…'믿듣퍼' 확장력 네버엔딩[종합]",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/21/GVSDKNBSGRSTONJTHFSDCYZRGU/"
+    }
+   ]
+  },
+  {
+   "kw": "좋은",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "방미심위 10월 좋은 프로그램에 부산MBC '2050 초고층 아파트'",
+     "link": "https://www.yna.co.kr/view/AKR20261216164300017"
+    },
+    {
+     "src": "동아일보",
+     "title": "류경수 “‘신병’은 매력적인 여행지…오래도록 좋은 추억 될 것”",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135239302/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "솔비·이규한, 구독자 10만명 기념 기부 \"더 좋은 데 쓰고 싶다\"",
+     "link": "https://www.newsis.com/view/NISX20261221_0003916933"
+    },
+    {
+     "src": "조선일보",
+     "title": "'신병 더 무비' 유정연, 연기 첫 도전 \"좋은 배우들과 호흡 맞추며 많이 배워\"",
+     "link": "https://www.chosun.com/entertainments/movie/2026/12/21/G44GIMDBGEZDQZDEGVQTMNTDGM/"
+    }
+   ]
+  },
+  {
+   "kw": "절친",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "박보검 결혼 추천받았다…이상이 절친 안은진 등장 (보검 매직컬2)",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135240936/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "오하조, '천천히 강렬하게' 송혜교·공유 절친 '고데기' 활약",
+     "link": "https://www.hankyung.com/article/202612213503H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "방송서 사라진 고경표, 절친 박보검 사진에도 없다",
+     "link": "https://www.newsis.com/view/NISX20261221_0003918027"
+    },
+    {
+     "src": "조선일보",
+     "title": "'뉴욕반 서울반' 공효진, 김고은까지 불렀다…뉴욕서 뭉친 절친",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/21/GZSGKNLDGFTGKODEGUZTEN3GG4/"
     }
    ]
   }
