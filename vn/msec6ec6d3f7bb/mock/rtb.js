@@ -1,7 +1,7 @@
 /* リアルタイム戦闘の計算（企画_リアルタイム戦闘.md）。画面なしでも回る（node の検査・「결과로」）。数は全部 案。
    兵種を足す＝KIND に1行（型 cls を選ぶだけ）。型どうしの相性は STRONG / WEAK だけが持つ。 */
 (function(root,f){if(typeof module==='object'&&module.exports)module.exports=f();else root.RTB=f()})(typeof self!=='undefined'?self:this,function(){
-const W=1000,H=600,PACE=.12,PI=Math.PI;
+let W=1000,H=600;const PACE=.12,PI=Math.PI;/* 12/21 部隊戦は戦場の大きさを cfg.W/H で（ユーザー「マップが小さすぎる」）。W/H は今の戦いの値 */
 const CLS={ft:'보병',sp:'창병',hv:'중장',cv:'기병',bs:'짐승',gt:'거수',fl:'비행',rg:'사격',mg:'마법',sw:'무리'};
 const GLY={ft:'검',sp:'창',hv:'방',cv:'기',bs:'수',gt:'거',fl:'비',rg:'사',mg:'마',sw:'충'};
 /* 強い相手に ×1.5／弱い相手に ×0.6（与える被害） */
@@ -31,20 +31,42 @@ function formation(L,type,side){const role=o=>{const c=KIND[o.k].cls;return c===
  if(type==='wedge'){col(F,255,150,450,t=>70*(1-Math.abs(t-.5)*2));col(B,150,210,390);Wg.forEach((o,i)=>{o.x=190;o.y=i%2?525-(i>>1)*70:75+(i>>1)*70})}
  else if(type==='wings'){col(F,225,215,385);col(B,130,230,370);Wg.forEach((o,i)=>{o.x=300;o.y=i%2?540-(i>>1)*75:60+(i>>1)*75})}
  else{col(F,270,130,470);col(B,165,200,400);Wg.forEach((o,i)=>{o.x=225;o.y=i%2?540-(i>>1)*70:60+(i>>1)*70})}
- if(side)L.forEach(o=>o.x=W-o.x);return L}
-function make(cfg){const own=cfg.own.map(o=>({...o})),foe=cfg.foe.map(o=>({...o}));
+ {const sx=Math.max(1,W/1000*.8),sy=H/600;L.forEach(o=>{o.x*=sx;o.y*=sy})}if(side)L.forEach(o=>o.x=W-o.x);return L}
+function make(cfg){W=cfg.W||1000;H=cfg.H||600;const own=cfg.own.map(o=>({...o})),foe=cfg.foe.map(o=>({...o}));
  if(own.some(o=>o.x==null))formation(own,cfg.form||'line',0);if(foe.some(o=>o.x==null))formation(foe,cfg.fform||'line',1);
- return{t:0,U:[...own.map((o,i)=>mk(0,i,o)),...foe.map((o,i)=>mk(1,i,o))],terr:cfg.terr||[],over:null,fx:[],ev:[],feed:cfg.feed==null?2:cfg.feed,W,H}}
-const terrAt=(st,u,t)=>!KIND[u.k].fly&&st.terr.some(f=>f.t===t&&Math.hypot(u.x-f.x,u.y-f.y)<f.r);
+ return{t:0,U:[...own.map((o,i)=>mk(0,i,o)),...foe.map((o,i)=>mk(1,i,o))],terr:cfg.terr||[],over:null,fx:[],ev:[],feed:cfg.feed==null?2:cfg.feed,drink:cfg.drink||0,shield:cfg.shield==null?1:cfg.shield,decoy:cfg.decoy==null?1:cfg.decoy,drunk:0,W,H,dimW:W,dimH:H}}
+/* 12/21 地形は表1つ（ユーザー「地形を追加できるように」「地形のペナルティも設計」）。新しい地形＝TERR に1行足すだけ。
+   spd 移動×（cls 別は sc）／take 受ける被害×（全部）／takeR 受ける射撃×／atkR 中から撃つ射撃×／rng 射程×／mor 士気 毎秒±／noChg 中では突撃できず、中の相手にも突撃が効かない／hi 高所（下へ斬り込むと×1.15）／nat この種族は罰なし／over この地形があると打ち消す地形
+   形：円 {x,y,r}・四角 {x,y,w,h}（中心）・帯 {pts:[[x,y]..],w}（川・道） */
+const TERR={
+ f:{nm:'숲',col:'#3f5e2e',spd:.85,sc:{cv:.6,gt:.6},takeR:.6,atkR:.8,noChg:1,note:'사격 피해 −40% · 기병·거수 느림 · 돌격 불가'},
+ h:{nm:'언덕',col:'#958856',spd:.85,take:.85,rng:1.3,hi:1,note:'받는 피해 −15% · 사거리 +30% · 내려치면 +15%'},
+ r:{nm:'여울',col:'#4f7fa8',spd:.45,take:1.3,atkR:.7,mor:-2,noChg:1,nat:['liz','nga'],note:'매우 느림 · 받는 피해 +30% · 사기 감소 · 돌격 불가 (리자드맨·나가는 무시)'},
+ b:{nm:'다리',col:'#8a6a44',spd:1,take:1.1,over:['r'],note:'강을 건너는 길 · 좁아서 받는 피해 +10%'},
+ s:{nm:'늪',col:'#55623a',spd:.55,sc:{cv:.35,gt:.4},take:1.15,noChg:1,mor:-1,nat:['liz','nga','bug'],note:'느림 · 받는 피해 +15% · 돌격 불가 (리자드맨·나가·벌레는 무시)'},
+ v:{nm:'폐허 마을',col:'#8c7a62',spd:.8,sc:{cv:.6},take:.8,takeR:.5,noChg:1,mor:1,note:'받는 피해 −20% · 사격 피해 −50% · 사기 회복 · 돌격 불가'},
+ k:{nm:'바위 지대',col:'#7c7a72',spd:.7,sc:{cv:.5,gt:.8},takeR:.75,note:'느림 · 사격 피해 −25%'},
+ d:{nm:'길',col:'#a08a5e',spd:1.25,note:'빠름 +25%'}};
+const segD=(px,py,a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1],l=dx*dx+dy*dy||1;let k=((px-a[0])*dx+(py-a[1])*dy)/l;k=Math.max(0,Math.min(1,k));return Math.hypot(px-a[0]-k*dx,py-a[1]-k*dy)};
+function inShape(f,x,y,pad=0){if(f.pts){const w=f.w/2+pad;for(let i=1;i<f.pts.length;i++)if(segD(x,y,f.pts[i-1],f.pts[i])<w)return true;return false}if(f.w!=null)return Math.abs(x-f.x)<f.w/2+pad&&Math.abs(y-f.y)<f.h/2+pad;return Math.hypot(x-f.x,y-f.y)<f.r+pad}
+function scaleTerr(terr,sx,sy){const sr=Math.sqrt(sx*sy);return terr.map(f=>f.pts?{...f,pts:f.pts.map(([x,y])=>[x*sx,y*sy]),w:f.w*sr}:f.w!=null?{...f,x:f.x*sx,y:f.y*sy,w:f.w*sx,h:f.h*sy}:{...f,x:f.x*sx,y:f.y*sy,r:f.r*sr})}
+function terrHere(terr,x,y){const s=new Set();for(const f of terr)if(TERR[f.t]&&inShape(f,x,y))s.add(f.t);for(const k of [...s])for(const o of TERR[k].over||[])s.delete(o);return[...s]}
+function terrOf(st,u){if(KIND[u.k].fly)return[];if(u._tt!==st.t){u._tt=st.t;u._tr=terrHere(st.terr,u.x,u.y).filter(k=>!(TERR[k].nat||[]).includes(u.k))}return u._tr}
+const terrAt=(st,u,t)=>terrOf(st,u).includes(t);
+const tf=(st,u,key)=>terrOf(st,u).reduce((m,k)=>m*(TERR[k][key]==null?1:TERR[k][key]),1);
+const tSpd=(st,u)=>terrOf(st,u).reduce((m,k)=>{const T=TERR[k];return m*((T.sc&&T.sc[u.cls])||T.spd||1)},1);
+const tMor=(st,u)=>terrOf(st,u).reduce((m,k)=>m+(TERR[k].mor||0),0);
+const tNoChg=(st,u)=>terrOf(st,u).some(k=>TERR[k].noChg);
+const tHi=(st,u)=>terrOf(st,u).some(k=>TERR[k].hi);
 function pick(st,u){let b=null,bs=1e9;const fast=u.cls==='cv'||u.cls==='bs'||u.cls==='fl';
  for(const e of st.U){if(e.side===u.side||!active(e))continue;const m=mult(u.cls,e.cls);let s=dist(u,e)*(m>1?.7:m<1?1.35:1);if(fast&&(e.cls==='rg'||e.cls==='mg'))s*=.6;if(s<bs){bs=s;b=e}}return b}
-function order(st,id,o){const u=st.U.find(x=>x.id===id);if(!u||!active(u))return;if(o.hold!=null){u.hold=!!o.hold;return}u.ord=o.t!=null?{t:o.t}:{x:Math.max(20,Math.min(W-20,o.x)),y:Math.max(20,Math.min(H-20,o.y))};u.tgt=o.t!=null?o.t:null;u.hold=false}
+function order(st,id,o){W=st.dimW||1000;H=st.dimH||600;const u=st.U.find(x=>x.id===id);if(!u||!active(u))return;if(o.hold!=null){u.hold=!!o.hold;return}u.ord=o.t!=null?{t:o.t}:{x:Math.max(20,Math.min(W-20,o.x)),y:Math.max(20,Math.min(H-20,o.y))};u.tgt=o.t!=null?o.t:null;u.hold=false}
 /* 確 12/17：部隊が負けると将（ヒロイン）は捕虜になる。捕まえた側の部隊が崩れればその場で救出、部隊戦に勝てば全員救出 */
 function broke(st,u){const U=st.U;if(u.pris.length){u.pris.forEach(p=>{p.st='resc';p.by=null;st.ev.push({k:'resc',cap:p,x:u.x,y:u.y,t:st.t})});u.pris=[]}
  if(u.ldr&&u.ldr.st==='ok'){let h=null,hd=1e9;for(const e of U)if(e.side!==u.side&&active(e)){const d=dist(e,u)-(e.tgt===u.id?400:0);if(d<hd){hd=d;h=e}}
   if(h){u.ldr.st='capt';u.ldr.by=h.id;/* 12/18 確：우리 장수는 적 대장 곁으로 끌려간다 → 부대를 깨도 못 구하고 별동대전에서 되찾는다 */if(u.side!==0)h.pris.push(u.ldr);st.ev.push({k:'capt',cap:u.ldr,by:h.id,from:u.id,x:u.x,y:u.y,t:st.t})}}}
-function step(st,dt){if(st.over)return;st.t+=dt;const U=st.U,by=id=>U.find(x=>x.id===id);
- for(const u of U){u.hitF=0;u.hitR=0;u.dmg=0;if(u.fedT>0)u.fedT-=dt}
+function step(st,dt){W=st.dimW||1000;H=st.dimH||600;if(st.over)return;st.t+=dt;const U=st.U,by=id=>U.find(x=>x.id===id);
+ for(const u of U){u.hitF=0;u.hitR=0;u.dmg=0;if(u.fedT>0)u.fedT-=dt;if(u.shT>0)u.shT-=dt}
  /* 1) 目標と移動 */
  for(const u of U){if(!alive(u))continue;const K=KIND[u.k],r=rad(u);
   if(u.st==='rout'){let ne=null,nd=1e9;for(const e of U)if(e.side!==u.side&&active(e)){const d=dist(u,e);if(d<nd){nd=d;ne=e}}
@@ -57,38 +79,38 @@ function step(st,dt){if(st.over)return;st.t+=dt;const U=st.U,by=id=>U.find(x=>x.
   let goal=null;
   if(u.ord&&u.ord.x!=null){if(touch&&active(near)){u.ord=null;t=near}else{goal=u.ord;t=null;if(Math.hypot(goal.x-u.x,goal.y-u.y)<8){u.ord=null;goal=null}}}
   if(!goal){if(touch&&active(near)&&!(t&&dist(u,t)-r-rad(t)<=3))t=near;
-   else if(!(u.ord&&u.ord.t!=null)){u.rp-=dt;if(!t||u.rp<=0){u.rp=1.5;const p=u.hold?null:pick(st,u);if(u.hold){const rg=K.rng?K.rng*(terrAt(st,u,'h')?1.3:1):0;t=near&&active(near)&&nd<=Math.max(3,rg)?near:null}else if(p&&!(t&&dist(u,t)-r-rad(t)<=3))t=p}}}
+   else if(!(u.ord&&u.ord.t!=null)){u.rp-=dt;if(!t||u.rp<=0){u.rp=1.5;const p=u.hold?null:pick(st,u);if(u.hold){const rg=K.rng?K.rng*tf(st,u,'rng'):0;t=near&&active(near)&&nd<=Math.max(3,rg)?near:null}else if(p&&!(t&&dist(u,t)-r-rad(t)<=3))t=p}}}
   u.tgt=t?t.id:null;let moved=0,aim=null;
   if(goal)aim=goal;
-  else if(t){const d=dist(u,t)-r-rad(t),rg=K.rng&&!touch?K.rng*(terrAt(st,u,'h')?1.3:1):0;
+  else if(t){const d=dist(u,t)-r-rad(t),rg=K.rng&&!touch?K.rng*tf(st,u,'rng'):0;
    if(d>Math.max(2,rg)&&!u.hold){aim={x:t.x,y:t.y};
     /* 速い兵は、組み合っている相手の背へ回る */
     if((u.cls==='cv'||u.cls==='bs'||u.cls==='fl')&&t.inC&&t.tgt!==u.id&&d>70)aim={x:t.x-Math.cos(t.fa)*(rad(t)+r+14),y:Math.max(20,Math.min(H-20,t.y-Math.sin(t.fa)*(rad(t)+r+14)))}}
    else u.fa+=Math.max(-3*dt,Math.min(3*dt,adiff(Math.atan2(t.y-u.y,t.x-u.x),u.fa)))}
-  if(aim){const dx=aim.x-u.x,dy=aim.y-u.y,l=Math.hypot(dx,dy)||1;let sp=K.spd;if(!K.fly){if(terrAt(st,u,'f')&&(u.cls==='cv'||u.cls==='gt'))sp*=.6;if(terrAt(st,u,'h'))sp*=.85}
+  if(aim){const dx=aim.x-u.x,dy=aim.y-u.y,l=Math.hypot(dx,dy)||1;let sp=K.spd*tSpd(st,u);
    const tr=(u.cls==='gt'||u.cls==='hv'?1.6:2.6)*dt,da=adiff(Math.atan2(dy,dx),u.fa);u.fa+=Math.max(-tr,Math.min(tr,da));
    const mv=Math.min(l,sp*dt*(Math.abs(da)>1.2?.45:1));u.x+=dx/l*mv;u.y+=dy/l*mv;moved=mv;u.st='move'}else u.st=t?'fight':'idle';
   u.run=moved?u.run+moved:Math.max(0,u.run-60*dt);
   /* 接触した瞬間：突撃か、槍に止められるか */
   const c=t&&dist(u,t)-r-rad(t)<=3?1:0;
-  if(c&&!u.inC&&K.chg&&u.run>110){const a=Math.abs(adiff(Math.atan2(u.y-t.y,u.x-t.x),t.fa));if(t.cls==='sp'&&a<1.05&&active(t)){u.brT=3;u.mor-=8}else{u.chT=3;t.mor-=a<1.05?10:18}u.run=0}
+  if(c&&!u.inC&&K.chg&&u.run>110&&!tNoChg(st,u)&&!tNoChg(st,t)){const a=Math.abs(adiff(Math.atan2(u.y-t.y,u.x-t.x),t.fa));if(t.cls==='sp'&&a<1.05&&active(t)){u.brT=3;u.mor-=8}else{u.chT=3;t.mor-=a<1.05?10:18}u.run=0}
   u.inC=c;if(u.chT>0)u.chT-=dt;if(u.brT>0)u.brT-=dt}
  /* 味方どうしは重ならない（飛行は越える） */
  for(let i=0;i<U.length;i++)for(let j=i+1;j<U.length;j++){const a=U[i],b=U[j];if(!active(a)||!active(b)||KIND[a.k].fly||KIND[b.k].fly)continue;const need=(rad(a)+rad(b))*(a.side===b.side?.82:.97),d=dist(a,b);if(d<need&&d>.01){const p=(need-d)/2*(a.side===b.side?.5:1),nx=(a.x-b.x)/d,ny=(a.y-b.y)/d;a.x+=nx*p;a.y+=ny*p;b.x-=nx*p;b.y-=ny*p}}
  for(const u of U)if(alive(u)&&u.st!=='rout'){u.x=Math.max(14,Math.min(W-14,u.x));u.y=Math.max(14,Math.min(H-14,u.y))}
  /* 2) 被害 */
- for(const u of U){if(!active(u)||u.tgt==null)continue;const t=by(u.tgt);if(!t||!alive(t))continue;const K=KIND[u.k],Kt=KIND[t.k],d=dist(u,t)-rad(u)-rad(t),melee=d<=3,rg=K.rng?K.rng*(terrAt(st,u,'h')?1.3:1):0;
-  if(!melee&&!(rg&&d<=rg))continue;let m=u.n*K.atk*u.q*(u.fedT>0?1.3:1)*mult(u.cls,t.cls)*PACE*(.75+.25*Math.max(0,u.mor)/100);
-  if(melee){if(K.rng&&!K.fly)m*=.4;const a=Math.abs(adiff(Math.atan2(u.y-t.y,u.x-t.x),t.fa));if(a>2.2){m*=1.6;t.hitR=1}else if(a>1.05){m*=1.3;t.hitF=1}if(u.chT>0)m*=2.2;if(t.brT>0&&t.tgt===u.id)m*=1.5}
-  else{if(terrAt(st,t,'f'))m*=.6;u.sc-=dt;if(u.sc<=0){u.sc=.22+Math.random()*.2;st.fx.push({x1:u.x,y1:u.y,x2:t.x+(Math.random()-.5)*rad(t),y2:t.y+(Math.random()-.5)*rad(t),t:st.t,side:u.side,big:K.aoe?1:0})}}
-  if(terrAt(st,t,'h'))m*=.85;if(t.st==='rout')m*=1.5;
+ for(const u of U){if(!active(u)||u.tgt==null)continue;const t=by(u.tgt);if(!t||!alive(t))continue;const K=KIND[u.k],Kt=KIND[t.k],d=dist(u,t)-rad(u)-rad(t),melee=d<=3,rg=K.rng?K.rng*tf(st,u,'rng'):0;
+  if(!melee&&!(rg&&d<=rg))continue;let m=u.n*K.atk*u.q*(u.fedT>0?1.3:1)*(u.side===0&&st.drunk?1.1:1)*(t.shT>0?.4:1)*mult(u.cls,t.cls)*PACE*(.75+.25*Math.max(0,u.mor)/100);
+  if(melee){if(K.rng&&!K.fly)m*=.4;const a=Math.abs(adiff(Math.atan2(u.y-t.y,u.x-t.x),t.fa));if(a>2.2){m*=1.6;t.hitR=1}else if(a>1.05){m*=1.3;t.hitF=1}if(u.chT>0)m*=2.2;if(tHi(st,u)&&!tHi(st,t))m*=1.15;if(t.brT>0&&t.tgt===u.id)m*=1.5}
+  else{m*=tf(st,t,'takeR')*tf(st,u,'atkR');u.sc-=dt;if(u.sc<=0){u.sc=.22+Math.random()*.2;st.fx.push({x1:u.x,y1:u.y,x2:t.x+(Math.random()-.5)*rad(t),y2:t.y+(Math.random()-.5)*rad(t),t:st.t,side:u.side,big:K.aoe?1:0})}}
+  m*=tf(st,t,'take');if(t.st==='rout')m*=1.5;
   const k=m*dt/(Kt.hp*t.q);t.dmg+=k;if(t.st==='rout')u.cap+=k*(K.chase?1:.5);
   if(K.aoe)for(const e of U)if(e!==t&&e.side===t.side&&alive(e)&&dist(e,t)<rad(t)+70)e.dmg+=m*.35*dt/(KIND[e.k].hp*e.q)}
  /* 3) 頭数・士気・敗走 */
  for(const u of U){if(!alive(u))continue;const K=KIND[u.k];
   if(u.dmg>0){const before=u.n;u.hpf+=u.dmg;const w=Math.floor(u.hpf);u.hpf-=w;u.n=Math.max(0,u.n-w);u.mor-=u.dmg/Math.max(4,before)*100*1.15}
   if(u.n<=0){u.st='dead';broke(st,u);continue}if(u.st==='rout')continue;
-  if(u.hitF)u.mor-=3.5*dt;if(u.hitR)u.mor-=7*dt;
+  {const tm=tMor(st,u);if(tm)u.mor=Math.min(u.mor0,u.mor+tm*dt)}if(u.hitF)u.mor-=3.5*dt;if(u.hitR)u.mor-=7*dt;
   if(!u.dmg){let nd=1e9;for(const e of U)if(e.side!==u.side&&active(e))nd=Math.min(nd,dist(u,e));if(nd>160)u.mor=Math.min(u.mor0,u.mor+3*dt)}
   if(K.heal)for(const a of U)if(a.side===u.side&&active(a)&&a!==u&&dist(a,u)<150){a.mor=Math.min(a.mor0,a.mor+4*dt);a.hpf-=a.n0*.004*dt;if(a.hpf<=-1&&a.n<a.n0){a.n++;a.hpf+=1}}
   if(K.nb)u.mor=Math.max(5,u.mor);
@@ -103,13 +125,24 @@ function result(st){const side=s=>st.U.filter(u=>u.side===s).map(u=>{const fled=
  return{win:st.over?st.over.win===0:false,t:Math.round(st.t),own:side(0),foe:side(1),caps,cap:Math.round(st.U.filter(u=>u.side===0).reduce((a,u)=>a+u.cap,0))}}
 /* 試作「모의전」の筋書き（自分の軍・地形・相手3つ） */
 const DEMO={"own":[{"k":"gob","n":120},{"k":"orc","n":80},{"k":"liz","n":70},{"k":"hrs","n":36},{"k":"hpy","n":40},{"k":"gun","n":50},{"k":"trl","n":12}],"terr":[{"t":"f","x":470,"y":120,"r":85},{"t":"h","x":570,"y":465,"r":95}],"foe":{"A":{"nm":"협회 토벌대","L":[{"k":"h_sw","n":60},{"k":"h_sw","n":60},{"k":"h_sp","n":55},{"k":"h_bw","n":50},{"k":"h_bw","n":40},{"k":"h_mg","n":20}]},"B":{"nm":"백은 기사단 · 성광 교회","L":[{"k":"h_sh","n":50},{"k":"h_sh","n":50},{"k":"h_sp","n":40},{"k":"h_cv","n":26},{"k":"h_cv","n":26},{"k":"h_bw","n":46},{"k":"h_pr","n":16}]},"C":{"nm":"금성 그룹 · 야타가라스","L":[{"k":"h_gn","n":36},{"k":"h_gn","n":36},{"k":"h_mc","n":6},{"k":"h_dr","n":32},{"k":"h_nj","n":28},{"k":"h_sw","n":50},{"k":"h_sh","n":26}]}}};
-/* 装備の段：体力（＝部隊の残り）66%を切ると装備破損、33%を切ると服が破れる。捕虜・救出は裸（3） */
+
+/* 12/21 戦場の地図（地形の組み合わせ）。DEMO.terr＝「숲과 언덕」。足す時はここに1つ */
+const MAPS={
+ forest:{nm:'숲과 언덕',terr:DEMO.terr},
+ river:{nm:'강과 다리',terr:[{t:'r',pts:[[520,-20],[490,150],[540,300],[480,460],[510,620]],w:70},{t:'b',x:497,y:150,w:110,h:50},{t:'b',x:497,y:455,w:110,h:50},{t:'d',pts:[[0,150],[1000,150]],w:34},{t:'f',x:300,y:470,r:80},{t:'h',x:720,y:300,r:85},{t:'k',x:640,y:540,r:55}]},
+ swamp:{nm:'늪지대',terr:[{t:'s',x:500,y:300,r:130},{t:'s',x:380,y:120,r:70},{t:'s',x:640,y:500,r:75},{t:'f',x:250,y:480,r:75},{t:'f',x:760,y:110,r:70},{t:'h',x:820,y:420,r:70},{t:'d',pts:[[0,560],[400,560],[600,40],[1000,40]],w:30}]},
+ ruins:{nm:'폐허 마을',terr:[{t:'v',x:500,y:300,w:200,h:170},{t:'d',pts:[[0,300],[1000,300]],w:36},{t:'d',pts:[[500,0],[500,600]],w:30},{t:'k',x:330,y:120,r:60},{t:'k',x:680,y:490,r:60},{t:'f',x:300,y:470,r:70},{t:'h',x:700,y:120,r:70}]}};/* 装備の段：体力（＝部隊の残り）66%を切ると装備破損、33%を切ると服が破れる。捕虜・救出は裸（3） */
 const gear=f=>f>.66?0:f>.33?1:2;
 /* 確 12/17「戦闘中に非常食を食べさせることもできる」：部隊に餌（ヒロイン）を食わせる＝士気 +40・12秒 攻め ×1.3・敗走中なら立ち直る（案） */
 /* 12/18 確：병력 쪼개기 — 절반을 떼어 새 부대로(장수는 원래 부대에 남는다). 10 명 미만은 못 쪼갠다 */
-function split(st,id){const u=st.U.find(x=>x.id===id);if(!u||st.over||!active(u)||u.n<10)return null;const h=Math.floor(u.n/2),k=Math.round(u.n0*h/u.n),ids=st.U.filter(x=>x.side===u.side).map(x=>x.id%100);
+function split(st,id){W=st.dimW||1000;H=st.dimH||600;const u=st.U.find(x=>x.id===id);if(!u||st.over||!active(u)||u.n<10)return null;const h=Math.floor(u.n/2),k=Math.round(u.n0*h/u.n),ids=st.U.filter(x=>x.side===u.side).map(x=>x.id%100);
  const v={...u,id:u.side*100+Math.max(...ids)+1,n:h,n0:Math.max(h,k),ldr:null,pris:[],q:u.q/(u.ldr?1.15:1),tgt:null,ord:null,hold:false,chT:0,brT:0,hpf:0,cap:0,x:Math.max(20,Math.min(W-20,u.x+Math.sin(u.fa)*40)),y:Math.max(20,Math.min(H-20,u.y-Math.cos(u.fa)*40)),st:'idle',spl:1};
  u.n-=h;u.n0-=v.n0;u.x=Math.max(20,Math.min(W-20,u.x-Math.sin(u.fa)*30));u.y=Math.max(20,Math.min(H-20,u.y+Math.cos(u.fa)*30));st.U.push(v);st.ev.push({k:'split',id:u.id,nid:v.id,x:v.x,y:v.y,t:st.t});return v}
+/* 12/21 持ち込み（企画_リアルタイム戦闘 §77-79・165、企画_体重と食糧 §42、企画_戦闘 §26）：酒＝全部隊 士気上限+20%・士気+20・その戦い攻め×1.1／盾（ヒロイン・オークとトロルだけ）＝受ける被害−60% 8秒／囮＝置いた所へ近くの敵1部隊を引き付ける */
+function drink(st){if(st.over||!(st.drink>0)||st.drunk)return false;st.drink--;st.drunk=1;for(const u of st.U)if(u.side===0&&alive(u)){u.mor0*=1.2;u.mor=Math.min(u.mor0,Math.max(0,u.mor)+20);if(u.st==='rout'){u.st='idle';u.ral=1;u.tgt=null}}st.ev.push({k:'drink',t:st.t});return true}
+function shieldOk(u){return u&&u.side===0&&active(u)&&(u.k==='orc'||u.k==='trl')}
+function shieldUse(st,id){const u=st.U.find(x=>x.id===id);if(st.over||!(st.shield>0)||!shieldOk(u))return false;st.shield--;u.shT=8;st.ev.push({k:'shield',f:u.id,t:st.t});return true}
+function decoy(st,x,y){if(st.over||!(st.decoy>0))return null;let b=null,bd=420;for(const e of st.U)if(e.side===1&&active(e)){const d=Math.hypot(e.x-x,e.y-y);if(d<bd){bd=d;b=e}}if(!b)return null;st.decoy--;order(st,b.id,{x,y});b.lureT=6;st.ev.push({k:'decoy',f:b.id,x,y,t:st.t});return b}
 function feed(st,id){const u=st.U.find(x=>x.id===id);if(!u||st.over||u.side!==0||!alive(u)||!(st.feed>0))return false;st.feed--;u.fedT=12;u.mor=Math.min(u.mor0,Math.max(0,u.mor)+40);/* 12/18 確：먹으면 버프(12초 공격 ×1.3)＋병력 회복(처음 수의 15%) */u.healN=Math.min(u.n0-u.n,Math.round(u.n0*.15));u.n+=u.healN;if(u.st==='rout'){u.st='idle';u.ral=1;u.tgt=null}return true}
 /* ── 別働隊戦＝名のある者どうしの戦闘（N対M・片側 最大10）── 12/17 ユーザー「もう少しリアルな感じの戦闘」「1対5・5対5・2:5・3:2 もある」「とりあえず10人まで」
    部隊戦と同じ戦場の上で、ヒロイン・特殊個体が自分で動いて自動で戦う（総力戦型。一騎打ち案・札を並べる案は不採用）。
@@ -118,7 +151,7 @@ function feed(st,id){const u=st.U.find(x=>x.id===id);if(!u||st.over||u.side!==0|
 const DBEAT={str:'agi',agi:'mag',mag:'str'},dMult=(a,b)=>DBEAT[a]===b?1.5:DBEAT[b]===a?.7:1,SKMAX=10;
 function sqStage(f){if(f.mon||f.nostage)return 0;if(f.down)return 3;return Math.max(f.st0||0,gear(f.hp/f.hp0))}
 const dRnd=st=>(st.seed=st.seed*16807%2147483647)/2147483647,clampN=(v,a,b)=>Math.max(a,Math.min(b,v));
-function skMake(own,foe,opt){opt=opt||{};let n=0;
+function skMake(own,foe,opt){W=1000;H=600;opt=opt||{};let n=0;
  const mk=(o,side,i,N)=>{const mag=o.ty==='mag'&&!o.boss,hp0=o.hp0||800,r=o.boss?56:o.mon?30:23,x=o.boss?700:side?(o.rng>300?880:mag?770:680):(o.rng>300?120:mag?230:320),y=o.boss?H/2:H*(i+1)/(N+1);
   const u={id:n++,side,hid:o.id,nm:o.nm,mon:o.mon||0,boss:o.boss||0,nostage:o.nostage||0,k:o.k,ty:o.ty||'str',hp0,hp:Math.max(1,Math.round(hp0*(o.hpf==null?1:o.hpf))),atk:o.atk||50,iv:o.iv||1.2,cd:.4+(i*.23)%1,
    spd:o.boss?32:o.mon?50:o.ty==='agi'?96:mag?54:64,rng:o.rng||(mag?190:o.boss?12:7)/*12/21 저격수 등은 o.rng 로 따로(사용자 「저격수는 사거리가 길어야」)*/,r,x,y,fa:side?PI:0,tgt:null,ord:null,holdT:0,g:0,gw:0,st0:o.st0||0,down:false,stun:0,grd:0,hitT:0,cast:null,pt:o.boss?2.4:0,pi:0,mv:0};
@@ -155,7 +188,7 @@ function skBoss(st,b){const F=st.U.filter(e=>e.side!==b.side&&!e.down);if(!F.len
  else if(k===1){const a=Math.atan2(t0.y-b.y,t0.x-b.x);b.fa=a;T({k:'cone',x:b.x,y:b.y,a,w:rage?1:.75,r:250,dur:1.3,mul:2.3});b.cast={dur:1.3}}
  else{let far=F[0];F.forEach(e=>{if(dist(e,b)>dist(far,b))far=e});const a=Math.atan2(far.y-b.y,far.x-b.x);b.fa=a;T({k:'line',x:b.x,y:b.y,a,len:560,w:62,dur:1.5,mul:2.8});b.cast={dur:1.5,dash:1}}
  st.ev.push({k:'warn',f:b.id,t:st.t})}
-function skStep(st,dt){if(st.over)return;st.t+=dt;st.fx=st.fx.filter(f=>st.t-f.t<.9);if(st.pause>0){st.pause-=dt;return}
+function skStep(st,dt){W=1000;H=600;if(st.over)return;st.t+=dt;st.fx=st.fx.filter(f=>st.t-f.t<.9);if(st.pause>0){st.pause-=dt;return}
  const U=st.U;for(const t of st.tele)t.t+=dt;
  const done=st.tele.filter(t=>t.t>=t.dur);st.tele=st.tele.filter(t=>t.t<t.dur);
  for(const t of done){const by=U.find(x=>x.id===t.by);if(!by||by.down)continue;st.fx.push({k:'land',tk:t.k,x:t.x,y:t.y,r:t.r,a:t.a,len:t.len,w:t.w,t:st.t,side:t.side});
@@ -193,4 +226,4 @@ function skAI(st){if(st.over||st.pause>0)return;st.auto=false;const U=st.U;
  const m=U.find(u=>!u.side&&u.mon&&!u.down);if(m&&st.feed>0&&m.hp/m.hp0<.5)skFeed(st)}
 function skRun(st,pol,max){while(!st.over&&st.t<(max||400)){if(pol==='smart')skAI(st);skStep(st,.05)}return st}
 function run(st,max){while(!st.over&&st.t<(max||300))step(st,.05);return result(st)}
-return{W,H,DEMO,gear,feed,split,sqStage,dMult,SKMAX,skMake,skStep,skUlt,skFeed,skOrder,skIn,skNear,skAI,skRun,CLS,GLY,STRONG,WEAK,KIND,mult,make,step,order,run,result,formation,rad,alive,active,power,dist}});
+return{W,H,DEMO,MAPS,TERR,terrHere,scaleTerr,inShape,gear,feed,drink,shieldOk,shieldUse,decoy,split,sqStage,dMult,SKMAX,skMake,skStep,skUlt,skFeed,skOrder,skIn,skNear,skAI,skRun,CLS,GLY,STRONG,WEAK,KIND,mult,make,step,order,run,result,formation,rad,alive,active,power,dist}});

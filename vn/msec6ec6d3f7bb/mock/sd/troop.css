@@ -48,3 +48,34 @@
 @media(max-width:620px){.cgp{height:34vh}.cgp.s2{margin-left:calc(34vh*-.342)}.cgl.s0,.cgl.s1{top:calc(7vh + 34vh - 30px)}.cgl.s2{top:calc(3vh + 34vh - 30px)}}
 .fz .cgp,.fz .cgl{transition:none}
 #res a.ret{border:1px solid #6b5a34;background:#17110c;color:#f5e2ab;border-radius:8px;padding:10px 24px;font:700 14px Pretendard,sans-serif;text-decoration:none}#res a.ret[hidden]{display:none}
+/* 12/21 문명식 깃발: 진영 색 방패 + 병종 글자 + 병력 수 */
+.ub{gap:0;padding:0 7px 0 0;border-radius:4px 10px 10px 4px;background:linear-gradient(#2c3f6e,#1e2c52);border:1.5px solid #e8b84a;box-shadow:0 2px 4px #0008;font-size:12px;height:20px}
+.ub.foe{background:linear-gradient(#7a2622,#561814);border-color:#ff8a70}
+.ub .g{width:20px;height:20px;line-height:20px;border-radius:3px 0 0 3px;background:#e8b84a;color:#2a1c08;font-size:11px;margin:-1.5px 5px -1.5px -1.5px}
+.ub.foe .g{background:#e06450;color:#fff}
+.ub img{width:20px;height:20px;border-radius:3px;margin:-1.5px 4px -1.5px -1.5px}
+.ub .m{width:26px;margin-left:5px}
+
+/* 12/21 AUTO 단추·비상식량 단추 */
+#ctl [data-a=auto].on{background:#e8b84a;color:#2a1c08;border-color:#e8b84a}
+#food{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:6;display:none;padding:9px 14px;border-radius:12px;border:1.5px solid #7fd08a;background:linear-gradient(#24402c,#16281c);color:#e6ffe9;font:700 14px Pretendard,sans-serif;box-shadow:0 3px 8px #0009}
+#food.on{display:block}#food b{color:#a5ebb7;font-size:16px;margin-left:4px}#food:disabled{opacity:.45}
+#food.pick{background:#3c8a52;box-shadow:0 0 14px #7fd08a}
+#fhint{position:fixed;left:50%;bottom:70px;transform:translateX(-50%);z-index:6;display:none;padding:6px 14px;border-radius:14px;background:#0a0d0bcc;color:#a5ebb7;font:700 13px Pretendard,sans-serif;pointer-events:none}
+#fhint.on{display:block}
+
+/* 12/21 持ち込み4つ */
+#items{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:6;display:none;gap:6px;flex-wrap:wrap;max-width:60vw}
+#items.on{display:flex}
+#items button{padding:8px 12px;border-radius:11px;border:1.5px solid #7fd08a;background:linear-gradient(#24402c,#16281c);color:#e6ffe9;font:700 13px Pretendard,sans-serif;box-shadow:0 3px 8px #0009}
+#items button b{color:#a5ebb7;font-size:15px;margin-left:3px}
+#items [data-a=drink]{border-color:#ffb040;background:linear-gradient(#4a3416,#2c1e0c)}#items [data-a=drink] b{color:#ffd08a}
+#items [data-a=shield]{border-color:#9ab4e8;background:linear-gradient(#26334e,#161f30)}#items [data-a=shield] b{color:#c8d8ff}
+#items [data-a=decoy]{border-color:#ff8aa0;background:linear-gradient(#4a2430,#2c141c)}#items [data-a=decoy] b{color:#ffc0cc}
+#items button:disabled{opacity:.4}#items button.pick{box-shadow:0 0 14px #fff8;filter:brightness(1.35)}
+.cgl.drink em{color:#ffd08a}.cgl.shield em{color:#c8d8ff}.cgl.decoy em{color:#ffc0cc}
+
+/* 12/21 지도 고르기·지형 정보 */
+#dep .maps button.on{background:#cfe8a8;color:#1c2a10}
+#tinfo{position:fixed;z-index:7;transform:translate(-50%,calc(-100% - 14px));display:none;max-width:300px;padding:7px 11px;border-radius:10px;background:#0b0e09e6;border:1px solid #cfe8a8;color:#e8f2dc;font:500 12px/1.55 Pretendard,sans-serif;pointer-events:none}
+#tinfo.on{display:block}#tinfo b{color:#cfe8a8;margin-right:4px}

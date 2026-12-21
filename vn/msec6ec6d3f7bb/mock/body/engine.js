@@ -144,7 +144,7 @@
     let bleed = (st.bleed || 0);                                            /* L/時 */
     for (const id in b.drug) { const Dg = DRUG[id]; if (Dg && Dg.bleed && b.drug[id] > 0.1) { bleed += Dg.bleed * b.drug[id] * (1 + 4 * (1 - O.skn.s)); ev(b, 'hemo', '피가 멎지 않는다', '독이 피를 굳지 못하게 한다'); } }
     if (b.par && b.par.worm > 0.05) b.R = Math.max(0.2, b.R - 0.004 * b.par.worm * dd);
-    if (b.wnd) { const hf = b.wndHalf || 0.25, k2 = Math.pow(0.5, dt / hf); bleed += b.wnd * hf / Math.LN2 * (1 - k2) / dt; b.wnd *= k2; if (b.wnd < 0.005) b.wnd = 0; }   /* 傷口の血：固まりながら減る（刻みに依らないよう積分）*/
+    if (b.wnd) { const hf = b.wndHalf || 0.25, k2 = Math.pow(0.5, dt / hf); bleed += b.wnd * hf / Math.LN2 * (1 - k2) / dt; b.wnd *= k2; if (b.wnd < 0.0005) b.wnd = 0; }   /* 傷口の血：固まりながら減る（刻みに依らないよう積分）*/
     mech.forEach(m => { if (m.mode === '절개' || m.mode === '관통') bleed += (m.I || 0) * (m.depth || 0.3) * 0.6; });
     const BV = b.P + b.R; if (bleed > 0 && BV > 0.2) { const out = Math.min(BV - 0.2, bleed * dt); b.M.b = Math.max(0, b.M.b - out / BV * b.M.b); b.P -= out * b.P / BV; b.R -= out * b.R / BV; }
     const Pt = b.P0 * clamp(1 - 4.5 * d2, 0.2, 1); b.P += (Pt - b.P) * clamp(dt / 36, 0, 1);
@@ -160,7 +160,7 @@
       const I = m.I || 0, depth = m.depth == null ? 0.2 : m.depth, duty = m.duty == null ? 1 : m.duty, layers = SITE[m.site] || SITE.whole;
       if (m.mode === '교살') { occl = Math.max(occl, I); choke = Math.max(choke, I * 0.8); }
       const kM = MODE[m.mode] == null ? 0.02 : MODE[m.mode], tol = (m.mode === '절개' || m.mode === '관통') ? 0 : 0.15;
-      layers.forEach(([k, at]) => { if (depth < at || I <= tol) return; hurt(b, k, (I - tol) * kM * duty * dt * wide(k, m.site), m.src || m.mode, (I - tol) * kM * duty * dt); if (tol === 0) O[k].w = clamp((O[k].w || 0) + I * dt, 0, 1); if (m.mode === '압박') local[k] = Math.max(local[k] || 0, I); });
+      layers.forEach(([k, at]) => { if (depth < at || I <= tol) return; hurt(b, k, (I - tol) * kM * duty * dt * wide(k, m.site), m.src || m.mode, (I - tol) * kM * duty * dt); if (tol === 0) O[k].w = clamp((O[k].w || 0) + I * dt, 0, 1); if (m.mode === '확장' && I > 0.7 && k !== 'skn') { O[k].w = clamp((O[k].w || 0) + (I - 0.7) * 3 * duty * dt, 0, 1); b.wnd = (b.wnd || 0) + (I - 0.7) * 0.8 * duty * dt; b.wndHalf = Math.max(b.wndHalf || 0.25, 0.5); ev(b, 'tear', '찢어짐', '버틸 수 있는 것보다 크게 벌어졌다'); }   /* 拡張：限度を越えると裂けて血が出る・菌の入口になる */ if (m.mode === '압박') local[k] = Math.max(local[k] || 0, I); });
       pain += I * (PAIN[m.mode] || 0.5) * duty;
     });
     /* 熱：皮の温度が 44℃ を越えると焼ける（1.5℃ごとに倍の速さ）。乾いた空気は伝わりにくい。焼けた面から水が漏れる */
@@ -200,8 +200,8 @@
     /* ── 感染（部位ごと。入口＝傷んだ皮・乳頭・自然の入口）── */
     const imm = clamp(b.inn.imm * bmF * nutr * sleepF * (1 - 0.5 * b.AL) * manaF * lerp(d2, 0.03, 0.1, 1, 0.6), 0.05, 1.3);
     const ports = [['skn', (1 - O.skn.s) * 2], ['brs', L.on ? (1 - O.brs.s) * 2 + (L.stasis > 12 ? 0.3 : 0) + (st.milk ? 0.15 : 0) : 0], ['int', st.food && st.food.germ ? st.food.germ : 0], ['lng', bio.damp || 0], ['ute', bio.ute || 0]];
-    for (const k in O) { const w = O[k].w; if (!w) continue; const leak = (k === 'int' || k === 'col' || k === 'stm') ? 0.6 : 0; ports.push([k, w * 2, leak * w]); if (leak) { b.sys = clamp(b.sys + leak * w * 0.05 * dt, 0, 1); ev(b, 'perit', '복막염', '터진 장에서 균이 배 안으로 샌다'); } O[k].w = w * Math.pow(0.5, dd / (5 / Math.max(0.3, h))); if (O[k].w < 0.02) O[k].w = 0; }   /* 開いた傷：治るまで菌の入口。腸が破れると中から漏れる */
-    ports.forEach(([k, open, self]) => { const o = O[k], e = (bio.dirt || 0) * open + (self || 0) + ((k === 'int' || k === 'lng') && self == null ? open : 0); if (o.p < 0.02 && e > 0 && rnd(b) < 1 - Math.exp(-0.02 * e * dt / imm)) o.p = 0.05; });
+    for (const k in O) { const w = O[k].w; if (!w) continue; const leak = (k === 'int' || k === 'col' || k === 'stm') ? 0.6 : 0; ports.push([k, w * 2, leak * w]); if (leak) { b.sys = clamp(b.sys + leak * w * 0.05 * dt, 0, 1); ev(b, 'perit', '복막염', '터진 장에서 균이 배 안으로 샌다'); } O[k].w = w * Math.pow(0.5, dd / (5 / Math.max(0.3, h))); if (O[k].w < 0.0005) O[k].w = 0; }   /* 開いた傷：治るまで菌の入口。腸が破れると中から漏れる */
+    ports.forEach(([k, open, self]) => { const o = O[k], e = (bio.dirt || 0) * open + (self || 0) + ((k === 'int' || k === 'lng') && self == null ? open : 0); if (o.p < 0.02 && e > 0 && rnd(b) < 1 - Math.exp(-0.02 * e * dt / imm)) o.p = 0.05; if (o.p > 0 && e > 0.2) o.p = clamp(o.p + 0.008 * e * dt, 0, 1); });   /* 入口が開いている間は入り続ける */
     /* 寄生：腸の虫（餌を横取り・血を吸う）と 마소충（마력を食う・마력が濃いほど増える＝創作）*/
     { const Pr = b.par = b.par || { worm: 0, mworm: 0 }, wIn = (st.food && st.food.worm || 0) + (bio.worm || 0), mIn = bio.mworm || 0, prs = b.M.b / (b.M.core * (b.P0 + b.R0));
       if (Pr.worm < 0.02 && wIn > 0 && rnd(b) < 1 - Math.exp(-wIn * dt)) Pr.worm = 0.02; if (Pr.mworm < 0.02 && mIn > 0 && rnd(b) < 1 - Math.exp(-mIn * dt)) Pr.mworm = 0.02;
@@ -271,7 +271,8 @@
   function strike(b, x) {
     const layers = SITE[x.site] || SITE.whole, depth = x.depth == null ? 0.3 : x.depth, I = x.I || 0, cut = x.mode === '절개' || x.mode === '관통';
     layers.forEach(([k, at]) => { if (depth >= at) { hurt(b, k, I * (cut ? 0.5 : 0.25) * wide(k, x.site), x.nm || x.mode, I); if (cut) b.org[k].w = clamp((b.org[k].w || 0) + I, 0, 1); } });
-    if (cut) { b.wnd = (b.wnd || 0) + I * depth * 4; b.wndHalf = 0.25 * (1 + 6 * I * depth); }
+    if (cut) { b.wnd = (b.wnd || 0) + I * depth * 4; b.wndHalf = Math.max(b.wndHalf || 0, 0.25 * (1 + 6 * I * depth)); }
+    else layers.forEach(([k, at]) => { if (depth >= at && (k === 'spl' || k === 'liv' || k === 'kid' || k === 'lng') && I > 0.6) { b.wnd = (b.wnd || 0) + (I - 0.6) * 0.8; b.wndHalf = Math.max(b.wndHalf || 0, 1); ev(b, 'inbleed', '내출혈', '맞아서 속이 터졌다'); } });   /* 殴って 脾・肝・腎・肺 が破れると中で血が出る（止まりにくい）*/
     b.X = clamp(b.X + I * (PAIN[x.mode] || 0.5) * b.inn.pain, 0, 1.5); b.ev.push({ t: Math.round(b.t * 1000) / 1000, k: 'strike', nm: (x.nm || x.mode), why: x.site }); return b;
   }
   /* 一度に入れる：薬・毒（濃さ 1＝効く量）／虫をうつす */

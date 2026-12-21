@@ -14,10 +14,10 @@ const T=u=>CFG.tier[u.t];let dtab='grow',ctab=0,jsort='v',dsort='room';const JFE
 const jimg=u=>codeCG(u.id,JFEED[(S&&C.feedLv(S,'jail')||{}).nm]||JFEED['보통'])||anyCG(u.id,['feeding'])||codeCG(u.id,['KD0f_kneel','KD5','KD8','KD10'])||anyCG(u.id,['intake'])||P(u.id);const hpw=(u,b,bg,close,img)=>`<div class="mdl" ${bg}><div class="mbox hp"><div class="hpL"><img src="${img}" alt=""><div class="hpN"><i class="gr ${T(u).cl}"></i>${u.nm}<small>${T(u).nm}${u.ty?' · '+u.ty:''}</small></div></div><div class="hpR">${b}<div class="pacts"><button class="btn" ${close}>닫기</button></div></div></div></div>`;const arow=(attr,nm,desc,val,cl)=>`<button class="arow" ${attr}><b class="${cl||''}">${nm}</b><small>${desc||''}</small><span class="n">${val||''}</span></button>`;const TORD={g:0,b:1,r3:2,r2:3,r1:4,o:5};
 const TABS=[['hub','던전',1],['jail','감옥',1],['dorm','숙소',1],['army','부대',1],['deck','전쟁',1]],SUB={bm:'hub',trade:'hub',items:'hub',log:'hub',room:'hub',train:'dorm',cond:'dorm',field:'deck',war:'deck'};
 const steps=()=>`<div class="steps">${[['deck','1 별동대'],['corps','2 본대'],['war','3 출격']].map(([k,t])=>`<button class="${cur===k?'on':''}" data-go="${k}">${t}${k==='war'&&typeof todo3==='function'?dot3(todo3().deck):''}</button>`).join('<i>→</i>')}</div>`;
-const md=d=>{const m=Math.floor((d-1)/30)%12+1,dd=(d-1)%30+1;return `${m}월 ${dd}일`};
+const md=d=>{const m=(Math.floor((d-1)/30)+2)%12+1,dd=(d-1)%30+1;return `${m}월 ${dd}일`};
 
 function top(){const f=C.forecast(S),nd=C.quotaNeed(S),foe=CFG.foes[Math.min(S.title,4)];
- return `<div><span class="lb">${S.day}일째</span><span class="v n">${md(S.day)} <b id="clk">${C.clock(S)}</b><span class="d" style="display:none">· 보름 ${S.moonD>0?'D-'+S.moonD:'중'}</span></span></div>
+ return `<div><span class="lb">${S.day}일째</span><span class="v n">${md(S.day)}${C.isWinter(S)?(C.stoveOn(S)?' · 겨울(난로)':' · <b style="color:#8cf">겨울</b>'):''} <b id="clk">${C.clock(S)}</b><span class="d" style="display:none">· 보름 ${S.moonD>0?'D-'+S.moonD:'중'}</span></span></div>
  <div><span class="lb">시간</span><span class="spd">${[[0,'멈춤'],[1,'×1'],[4,'×4'],[16,'×16']].map(([v,t])=>`<button class="${spd===v?'on':''}" data-spd="${v}">${t}</button>`).join('')}</span></div><div><span class="lb">자금</span><span class="v n">${N(S.gold)} G</span></div>
  <div class="hidem"><span class="lb">${S.stage===1?'침공 가능':'다음 습격 · '+foe[0]}</span><span class="v n">${S.stage===1?foe[1]:'D-'+S.raidD}</span></div><div><button class="btn" data-go="log" style="height:26px;font-size:11px">기록</button> <button class="btn" data-go="items" style="height:26px;font-size:11px">아이템</button></div>
  <div class="end"><button class="endbtn ${S.pending||S.B?'alert':''}" id="endday">${S.B?'싸우는 중':S.pending?'습격 발생 — 방어전 시작':(q=>`의뢰 ${q.filter(x=>x.done).length} / ${q.length}`)(C.quests(S))}</button></div>`}
@@ -823,6 +823,7 @@ V3P.bulk=()=>{const B=C.bulkOf(S),W=C.bulkWants(S),Q=C.preqOf(S);let t=btier;if(
  const herd=tl(n1?'data-bherd="1"':'disabled',timg,H[1].nm,[ln(`익힌 ×${N(Tm[1])}`)],(n1?'':'off')+(t==='o'?'':' gz'),n1?N(n1)+'마리':'')+tl(n2?'data-bherd="2"':'disabled',timg,H[2].nm,[ln(`익힌 ×${N(Tm[2])}`)],(n2?'':'off')+(t==='o'?' p2':' gz'),n2?N(n2)+'마리':'');
  const grind=t!=='o'?'':tl(n?'data-bmass="grind"':'disabled',mimg('grind'),'분쇄기',[ln(`고블린 +${N(n*3)}`)],(n?'':'off')+' x',n?N(n)+'마리':'');
  const kill=tl(n?'data-bmass="kill"':'disabled',BGI('MASS_gas'),'집단 도축',[ln(`+${N(qk.g)} G`),qk.gob?ln(`고블린 +${N(qk.gob)}`):''],(n?'':'off')+' x',n?N(n)+'마리':'');
+ const cal=C.calOf(S),sl=C.stoveLeft(S),stove=t!=='o'?'':tl(n?'data-bstove="1"':'disabled',BGI('MASS_bury'),'난로',[ln(cal.winter?(sl?`불 ${sl}일 남음`:'불 꺼짐 · 감옥이 춥다'):`겨울까지 ${cal.toWinter}일`+(sl?` · 불 ${sl}일`:'')),ln(`한 명에 ${C.STOVE.o}일`)],(n?'':'off')+' x'+(cal.winter&&!sl?' ok':''),n?N(n)+'마리':'');
  const tabs=C.BULKT.filter(x=>x==='o'||C.penN(S,x));
  const MX=bpeek?C.penMix(S,GD,t):{},ids=Object.keys(MX).sort((a,b)=>MX[b]-MX[a]),hn=id=>(GD.heroines.find(h=>h.id===id)||{}).name||id;if(bpeek&&!MX[pksel])pksel=ids[0]||null;
  const inside=!bpeek?'':`<h4 class="h4">수용<span class="bq ymt"><span class="n">1마리 고기 ${all?Math.round(C.bulkKg(S,t)/Math.max(1,have)):0} kg · 마력 ${all?Math.round(C.bulkMana(S,t)/Math.max(1,have)):0}</span><span class="n">조교 전 ×${N(B[t])}</span><span class="n">${H[1].nm} ×${N(Tm[1])}</span><span class="n">${H[2].nm} ×${N(Tm[2])}</span></span></h4>
@@ -834,7 +835,7 @@ V3P.bulk=()=>{const B=C.bulkOf(S),W=C.bulkWants(S),Q=C.preqOf(S);let t=btier;if(
   <div class="tabs3 t3b yv3"><button class="${bpeek?'':'on'}" data-bview="0">운용</button><button class="${bpeek?'on':''}" data-bview="1">명단 <span class="n">${N(all+S.pen.length)}</span></button></div>
   ${tabs.length>1?`<div class="tabs3 t3b">${tabs.map(x=>`<button class="${t===x?'on':''}" data-btier="${x}">${YN[x]} <span class="n">${N(C.penN(S,x))}</span></button>`).join('')}</div>`:''}
   ${bpeek?inside:`<h4 class="h4">납품</h4><div class="eas ey ${t==='o'?'':'e4'}">${army}${fert}${req}${trib}</div>
-  <h4 class="h4">조교 · 처분<span class="bq">${[1,10,50,100].map(v=>`<button class="${bqty===v?'on':''}" data-bqty="${v}">${v}</button>`).join('')}<button class="${bqty>=1e8?'on':''}" data-bqty="all">전부</button></span></h4><div class="eas ey ${t==='o'?'e4':''}">${herd}${grind}${kill}</div>
+  <h4 class="h4">조교 · 처분<span class="bq">${[1,10,50,100].map(v=>`<button class="${bqty===v?'on':''}" data-bqty="${v}">${v}</button>`).join('')}<button class="${bqty>=1e8?'on':''}" data-bqty="all">전부</button></span></h4><div class="eas ey ${t==='o'?'e4':''}">${herd}${grind}${stove}${kill}</div>
   <div class="row3"><button class="btn" data-bpull="${t}">감옥 이송</button><button class="btn" data-bview="1">명단</button>${S.pen.slice(0,10).map(x=>`<button class="ypk" data-rpick="${x.u}" title="${x.nm}"><img src="${P(x.id)}" alt=""><i class="ct ${T(x).cl}"></i>${ybar(x.dur,x.durMax,hcl(100*x.dur/x.durMax))}</button>`).join('')}</div>`}</div>`,'env3 bulk3')};
 /* 入荷の分類（確 12/16：身体検査→宿舎／牢／すぐ屠る）。汎用だけ「畜舎に縛っておく」を足す（案）。消耗品はここを通らない */
 V3P.in=()=>{const L=(dp.L||[]).filter(x=>[...S.jail,...S.pen].some(y=>y.u===x.u)&&!x.sorted),u=L[0];if(!u){dp=null;return ''}if(!u.insp)C.inspect(S,u.u);
@@ -958,6 +959,7 @@ function bind3g(on,res){
 
  const done=(img,lb,t,chips,seq)=>{cut={img,lb,t,l:[],res:chips,...(seq&&seq.length>1?{seq}:{})};save();draw()};
  on('[data-bqty]',b=>{bqty=b.dataset.bqty==='all'?1e9:+b.dataset.bqty;draw()});on('[data-btier]',b=>{btier=b.dataset.btier;draw()});
+ on('[data-bstove]',()=>{const r=C.stoveBurn(S,null,bqty>=1e8?C.bulkOf(S).o:bqty);toast=r.ok?`난로에 ${r.n}명 · ${r.days}일분 (남은 불 ${r.left}일)`:(r.msg||'');if(typeof save==='function')save();draw()});
  on('[data-bmass]',b=>{const k=b.dataset.bmass,sc=mscene(k,btier),r=C.bulkMass(S,btier,k,bqty);if(!r.ok){res(r);return}
   k==='grind'?done(sc?sc[0]:mimg('grind'),'분쇄기',`${YN[btier]} ${N(r.n)}마리`,[['고블린','+'+N(r.gob),'k']],sc):done(BGI('MASS_gas'),'집단 도축',`${YN[btier]} ${N(r.n)}마리`,[['자금','+'+N(r.g)+' G','k'],...(r.gob?[['고블린','+'+N(r.gob),'k']]:[])])});
  on('[data-bdel]',b=>{const k=b.dataset.bdel,sc=mscene(k,btier),r=C.bulkMass(S,btier,k);if(!r.ok){res(r);return}

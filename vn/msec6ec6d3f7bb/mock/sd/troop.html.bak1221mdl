@@ -1,0 +1,24 @@
+﻿<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>부대전</title>
+<link rel="stylesheet" href="sd.css?v=4">
+<link rel="stylesheet" href="troop.css?v=3">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/"}}</script>
+</head>
+<body>
+<div id="cgs"></div>
+<canvas id="gl"></canvas>
+<div id="ov"></div>
+<div id="top"><div id="tot"><b class="own"></b><i>:</i><b class="foe"></b></div><div id="ctl"><button data-a="pause">❚❚</button><button data-a="spd">×1</button><button data-a="new">다시</button></div></div>
+<div id="dep"><div class="seg"><button data-f="line" class="on">횡대</button><button data-f="wedge">쐐기</button><button data-f="wings">양익</button></div><button class="go" data-a="go">개전</button></div>
+<div id="sel"></div>
+<div id="res"><h1></h1><div class="caps"></div><div class="btns"><button data-a="new">다시</button><button data-a="cmd" class="m">보스전으로</button><a class="ret" href="../index.html" hidden>던전으로</a></div></div>
+<div id="err"></div>
+<script src="../rtb.js?v=tr2"></script>
+<script type="module" src="troop.js?v=9"></script>
+<script>if(new URLSearchParams(location.search).get("real"))document.write("<style>[data-a=new]{display:none!important}</style>")</script><script src="tut.js?v=1"></script>
+</body>
+</html>
