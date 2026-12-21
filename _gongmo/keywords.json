@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-21 20:00",
+ "updated": "2026-12-21 21:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -31682,6 +31682,19 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/low-income-credit-card-500k-limit-2027-seomin-finance/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "대구 1호선 영천(금호) 연장",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/daegu-metro-line1-yeongcheon-extension-2026-route-schedule/",
    "registered": "2026-12-21",
    "expires": ""
   },
