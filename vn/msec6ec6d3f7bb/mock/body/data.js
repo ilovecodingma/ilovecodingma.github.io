@@ -19,18 +19,22 @@
     교배기: { lay: '장소', nm: '교배기 고정', row: () => ({ move: 0.15, sleep: 0.75, social: 0.1, bio: { dirt: 0.4, ute: 0.02 }, work: 300, psych: [{ k: '공포', I: 0.3, ctrl: 0 }, { k: '수치', I: 0.3, ctrl: 0 }] }) },
     우리: { lay: '장소', nm: '우리', row: () => ({ move: 0.6, sleep: 0.9, social: 0.8, bio: { dirt: 0.6, damp: 0.002 }, psych: [{ k: '수치', I: 0.1, ctrl: 0 }] }) },
     독방: { lay: '장소', nm: '독방', row: () => ({ move: 0.1, sleep: 0.8, social: 0, bio: { dirt: 0.3 }, psych: [{ k: '고립', I: 0.3, ctrl: 0 }] }) },
+    찬감방: { lay: '장소', nm: '찬 감방(5도)', row: () => ({ move: 0.3, sleep: 0.6, social: 0.3, cold: { temp: 5 }, bio: { dirt: 0.4 }, psych: [{ k: '공포', I: 0.15, ctrl: 0 }] }) },
+    서늘한감방: { lay: '장소', nm: '서늘한 감방(15도)', row: () => ({ move: 0.3, sleep: 0.8, social: 0.3, cold: { temp: 15 }, bio: { dirt: 0.4 }, psych: [{ k: '공포', I: 0.15, ctrl: 0 }] }) },
+    냉수조: { lay: '장소', nm: '찬 물통(10도)', row: () => ({ move: 0.2, sleep: 0.2, social: 0.2, cold: { temp: 10, wet: 1 }, bio: { dirt: 0.2 }, psych: [{ k: '공포', I: 0.5, ctrl: 0 }] }) },
     /* 処遇 */
     급식_적게: { lay: '급식', nm: '급식 적게', row: () => ({ water: 0.8, food: { kcal: 700, kg: 0.4 } }) },
     급식_보통: { lay: '급식', nm: '급식 보통', row: () => ({ water: 2, food: { kcal: 1700, kg: 1 } }) },
     급식_넉넉: { lay: '급식', nm: '급식 넉넉', row: () => ({ water: 2.6, food: { kcal: 2600, kg: 1.5 } }) },
     급식_숙소: { lay: '급식', nm: '숙소 식사', row: () => ({ water: 2.5, food: { adlib: 1, kg: 1.2 } }) },
-    급식_오물: { lay: '급식', nm: '오물 급식', row: () => ({ water: 1.5, food: { kcal: 1500, kg: 1.2, abs: 0.55, germ: 0.05 }, psych: [{ k: '수치', I: 0.2, ctrl: 0 }] }) },
+    급식_오물: { lay: '급식', nm: '오물 급식', row: () => ({ water: 1.5, food: { kcal: 1500, kg: 1.2, abs: 0.55, germ: 0.05, worm: 0.002 }, psych: [{ k: '수치', I: 0.2, ctrl: 0 }] }) },
     /* 設備 */
     착유기: { lay: '설비', nm: '착유기 고정', knob: { 세기: [0.2, 1, 0.5] }, row: k => ({ move: 0.15, social: 0.2, sleep: 0.75, milk: { rate: 99, eff: 1 }, mech: [{ site: 'nipple', mode: '마찰', I: 0.15 + 0.3 * k.세기, duty: 0.08 }], bio: { dirt: 0.5 }, psych: [{ k: '수치', I: 0.2, ctrl: 0 }] }) },
     손착유: { lay: '설비', nm: '손으로 짜기', row: () => ({ milk: { rate: 99, eff: 0.9 }, mech: [{ site: 'nipple', mode: '마찰', I: 0.2, duty: 0.04 }], psych: [{ k: '수치', I: 0.1, ctrl: 0 }] }) },
     목줄: { lay: '구속', nm: '마력 목줄', row: () => ({ mana: { seal: 1 } }) },
     /* 投薬 */
     마력뽑기: { lay: '설비', nm: '마력 뽑기', knob: { 양: [0.1, 1.5, 0.8] }, row: k => ({ mana: { drain: k.양 }, move: 0.3, psych: [{ k: '공포', I: 0.2, ctrl: 0 }] }) },
+    마력주입: { lay: '설비', nm: '마력 주입', knob: { 양: [0.1, 1.5, 0.5], 맞음: [0, 1, 0.5] }, row: k => ({ mana: { inject: k.양, compat: k.맞음 }, psych: [{ k: '공포', I: 0.2, ctrl: 0 }] }) },
     착유약: { lay: '투약', nm: '착유약', row: () => ({ drug: [{ id: 'milk', mg: 1 }] }) },
     멍약: { lay: '투약', nm: '멍약', knob: { 양: [0.5, 4, 1] }, row: k => ({ drug: [{ id: 'sedate', mg: k.양 }] }) },
     수면박탈: { lay: '구속', nm: '잠 안 재우기', row: () => ({ sleep: 0.1, psych: [{ k: '공포', I: 0.2, ctrl: 0 }] }) },
@@ -42,6 +46,8 @@
     끓는물: { lay: '행위', nm: '끓는 물', h: 1 / 360, step: 1 / 3600, knob: { 부위: ['limb', 'limb', 'limb'] }, row: () => ({ heat: [{ site: 'limb', temp: 100, medium: '습' }], psych: [{ k: '공포', I: 1, ctrl: 0 }] }) },
     인두: { lay: '행위', nm: '달군 쇠', h: 1 / 720, step: 1 / 3600, row: () => ({ heat: [{ site: 'nipple', temp: 300, medium: '쇠' }], psych: [{ k: '공포', I: 1, ctrl: 0 }] }) },
     통구이: { lay: '행위', nm: '통구이', h: 1, step: 1 / 360, row: () => ({ heat: [{ site: 'whole', temp: 200, medium: '건' }], move: 0, psych: [{ k: '공포', I: 1, ctrl: 0 }] }) },
+    물고문: { lay: '행위', nm: '물고문', h: 1 / 6, step: 1 / 360, row: () => ({ sub: { duty: 0.5 }, psych: [{ k: '공포', I: 1, ctrl: 0 }] }) },
+    물에담금: { lay: '행위', nm: '물에 담금', h: 0.05, step: 1 / 360, knob: { 분: [0.5, 10, 3] }, row: () => ({ sub: { duty: 1 }, psych: [{ k: '공포', I: 1, ctrl: 0 }] }) },
     교살: { lay: '행위', nm: '교살', h: 0.2, step: 1 / 360, knob: { 세기: [0.3, 1, 1] }, row: k => ({ mech: [{ site: 'neck', mode: '교살', I: k.세기 }], psych: [{ k: '공포', I: 1, ctrl: 0 }] }) },
   };
   /* つまみに値を入れて刺激の行にする */
