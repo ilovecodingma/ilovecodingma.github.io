@@ -23,7 +23,7 @@
     서늘한감방: { lay: '장소', nm: '서늘한 감방(15도)', row: () => ({ move: 0.3, sleep: 0.8, social: 0.3, cold: { temp: 15 }, bio: { dirt: 0.4 }, psych: [{ k: '공포', I: 0.15, ctrl: 0 }] }) },
     냉수조: { lay: '장소', nm: '찬 물통(10도)', row: () => ({ move: 0.2, sleep: 0.2, social: 0.2, cold: { temp: 10, wet: 1 }, bio: { dirt: 0.2 }, psych: [{ k: '공포', I: 0.5, ctrl: 0 }] }) },
     겨울감옥: { lay: '장소', nm: '겨울 감옥(16도)', row: () => ({ move: 0.3, sleep: 0.7, social: 0.3, cold: { temp: 16 }, bio: { dirt: 0.4, damp: 0.004 }, psych: [{ k: '공포', I: 0.15, ctrl: 0 }, { k: '고립', I: 0.15, ctrl: 0 }] }) },
-    겨울우리: { lay: '장소', nm: '겨울 우리(18도)', row: () => ({ move: 0.6, sleep: 0.75, social: 0.8, cold: { temp: 18 }, bio: { dirt: 0.6, damp: 0.004 }, psych: [{ k: '수치', I: 0.1, ctrl: 0 }] }) },
+    겨울우리: { lay: '장소', nm: '겨울 우리(12도 · 바람)', row: () => ({ move: 0.6, sleep: 0.5, social: 0.8, cold: { temp: 12, wet: 0 }, bio: { dirt: 0.8, damp: 0.01 }, psych: [{ k: '수치', I: 0.1, ctrl: 0 }, { k: '공포', I: 0.2, ctrl: 0 }] }) },
     난로구경: { lay: '세계', nm: '난로 — 땔감이 타는 걸 봄', row: () => ({ psych: [{ k: '공포', I: 0.6, ctrl: 0 }] }) },
     /* 処遇 */
     급식_적게: { lay: '급식', nm: '급식 적게', row: () => ({ water: 0.8, food: { kcal: 700, kg: 0.4 } }) },

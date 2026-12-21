@@ -115,26 +115,30 @@ function pose(P,mode,t,ph){const s=Math.sin(t*10+ph),c=Math.cos(t*10+ph),r=P.r;r
 
 
 /* ── 12/21 히로인 장수 3D(사용자 「부대원과 히로인은 나오게」「전투 중에도 스킬」): 장수가 있는 부대 앞에 그 히로인 SD 모델이 서서 같이 움직인다. 동작은 보스전(sd.js)과 같은 값 */
-const HSRC={},HB=['hips','spine','chest','neck','head','upper_arm_L','upper_arm_R','lower_arm_L','lower_arm_R','upper_leg_L','upper_leg_R','lower_leg_L','lower_leg_R'],D2R=Math.PI/180,ARM=38,HE=new THREE.Euler();
+const HSC=1.9,HSRC={},HB=['hips','spine','chest','neck','head','upper_arm_L','upper_arm_R','lower_arm_L','lower_arm_R','upper_leg_L','upper_leg_R','lower_leg_L','lower_leg_R'],D2R=Math.PI/180,ARM=38,HE=new THREE.Euler();
 const KF=(t,ks)=>{if(t<=ks[0][0])return ks[0][1];for(let i=1;i<ks.length;i++)if(t<=ks[i][0]){const a=ks[i-1],b=ks[i],x=(t-a[0])/(b[0]-a[0]||1),s=x*x*(3-2*x);return a[1]+(b[1]-a[1])*s}return ks[ks.length-1][1]};
 const HP={idle:t=>{const s=Math.sin(t*TAU);return{root:[0,-.006+.006*Math.cos(t*TAU),0],chest:[2+1.5*s,0,0],head:[-2-s,0,0],upper_arm_L:[4,0,-ARM+2*s],upper_arm_R:[4,0,ARM-2*s]}},
  run:t=>{const p=t*TAU,s=Math.sin(p),c=Math.cos(p);return{root:[0,.025*Math.abs(s),0],spine:[12,0,0],chest:[4,10*s,0],head:[-10,-6*s,0],upper_leg_L:[-46*s,0,0],upper_leg_R:[46*s,0,0],lower_leg_L:[18+40*Math.max(0,c),0,0],lower_leg_R:[18+40*Math.max(0,-c),0,0],upper_arm_L:[44*s,0,-ARM+8],upper_arm_R:[-44*s,0,ARM-8],lower_arm_L:[-60,0,0],lower_arm_R:[-60,0,0]}},
  atk:t=>{const up=KF(t,[[0,0],[.28,1],[.5,0],[1,0]]),h=KF(t,[[0,0],[.28,0],[.5,1],[.75,1],[1,0]]);return{root:[0,0,.07*h],spine:[-6*up+14*h,0,0],chest:[0,-22*up+26*h,0],head:[0,10*up-12*h,0],upper_arm_R:[-150*up-55*h,0,ARM-20*up],lower_arm_R:[-30*up-10*h,0,0],upper_arm_L:[30*h,0,-ARM-10*h],upper_leg_L:[-22*h,0,0],upper_leg_R:[14*h,0,0],lower_leg_R:[16*h,0,0]}},
  ult:t=>{const j=Math.sin(Math.min(1,t/.7)*Math.PI),sp=KF(t,[[0,0],[.15,0],[.6,1],[1,1]]),h=KF(t,[[0,0],[.55,0],[.7,1],[.9,1],[1,0]]);return{root:[0,.32*j,.1*h],rootRot:[0,360*sp,0],spine:[16*h,0,0],upper_arm_R:[-160+110*h,0,ARM-20],lower_arm_R:[-20,0,0],upper_arm_L:[-160+110*h,0,-ARM+20],lower_arm_L:[-20,0,0],upper_leg_L:[-30*j,0,0],lower_leg_L:[50*j,0,0],upper_leg_R:[10*j,0,0],lower_leg_R:[40*j,0,0]}}};
 const HBASE={upper_arm_L:[4,0,-ARM],upper_arm_R:[4,0,ARM],lower_arm_L:[-14,0,0],lower_arm_R:[-14,0,0]};
-function heroSrc(id){return HSRC[id]||(HSRC[id]=new GLTFLoader().loadAsync('models/'+id+'.glb').then(g=>g.scene).catch(()=>null))}
-function heroMake(V){const L=V.u.ldr;V.heroP=1;heroSrc(L.id).then(src=>{if(!src||!VS.has(V.u.id))return;const rig=SkeletonUtils.clone(src),B={},add=[];
-  rig.traverse(o=>{if(o.isBone)B[o.name]=o;if(o.isSkinnedMesh){const m0=o.material;o.material=new THREE.MeshToonMaterial({map:m0.map||null,color:m0.map?0xffffff:m0.color,vertexColors:!!o.geometry.attributes.color&&!m0.map,gradientMap:grad});if(m0.transparent){o.material.transparent=true;o.material.alphaTest=m0.alphaTest}o.frustumCulled=false;if(!/^nol_/.test(o.name))add.push(o)}});
-  add.forEach(o=>{const ol=new THREE.SkinnedMesh(o.geometry,OL);ol.frustumCulled=false;o.parent.add(ol);ol.position.copy(o.position);ol.quaternion.copy(o.quaternion);ol.scale.copy(o.scale);ol.bind(o.skeleton,o.bindMatrix)});
-  const bb=new THREE.Box3().setFromObject(src),h=(bb.max.y-bb.min.y)||1.5,g=new THREE.Group();rig.scale.setScalar(1.05/h);g.add(rig);
+function heroSrc(id){return HSRC[id]||(HSRC[id]=new GLTFLoader().loadAsync('models/'+id+'.glb').then(g=>g.scene).catch(e=>{say('모델 '+id+' '+e.message);return null}))}
+function heroMake(V){const L=V.u.ldr;V.heroP=1;heroSrc(L.id).then(src=>{if(!src||!VS.has(V.u.id))return;const X=(src.userData&&src.userData.sd3d_rig)||{},rig=SkeletonUtils.clone(src),B={},add=[];
+  rig.traverse(o=>{if(o.isBone)B[o.name]=o;if(o.isSkinnedMesh){const m0=o.material,m=new THREE.MeshToonMaterial({map:m0.map||null,color:m0.map?0xffffff:m0.color,vertexColors:!!o.geometry.attributes.color&&!m0.map,gradientMap:grad});
+   if(X.keepmat){m.side=m0.side;m.transparent=m0.transparent;m.alphaTest=m0.alphaTest;m.depthWrite=!m0.transparent;const k=/^nol_(\d)/.exec(o.name);if(k)o.renderOrder=1+ +k[1]}o.material=m;o.frustumCulled=false;add.push([o,/^nol_/.test(o.name)?null:new THREE.SkinnedMesh(o.geometry,OL)])}});
+  add.forEach(([o,ol])=>{if(!ol)return;ol.frustumCulled=false;o.parent.add(ol);ol.position.copy(o.position);ol.quaternion.copy(o.quaternion);ol.scale.copy(o.scale);ol.bind(o.skeleton,o.bindMatrix)});
+  /* 파손 단계: 메쉬 이름 끝 _st012 = 그 단계에서만(0 멀쩡 1 장비 파손 2 옷 찢김). 히로인 체력으로 고른다 */
+  const SG=add.map(([o,ol])=>{const k=/_st(\d+)$/.exec(o.name);return k?[o,ol,k[1]]:null}).filter(Boolean),setStage=s=>SG.forEach(([o,ol,k])=>{o.visible=k.includes(String(s));if(ol)ol.visible=o.visible});setStage(0);
+  const bb=new THREE.Box3().setFromObject(src),h=(bb.max.y-bb.min.y)||1.5,g=new THREE.Group();rig.scale.setScalar(1.05/h);g.add(rig);g.scale.setScalar(HSC);
   const sh=new THREE.Mesh(G.shadow,new THREE.MeshBasicMaterial({color:0,transparent:true,opacity:.35,depthWrite:false}));sh.rotation.x=-Math.PI/2;sh.position.y=.006;sh.scale.setScalar(1.8);g.add(sh);
   const ring=new THREE.Mesh(G.rimg,new THREE.MeshBasicMaterial({color:V.u.side?0xff8a70:0xffe08a,transparent:true,opacity:.9,depthWrite:false}));ring.rotation.x=-Math.PI/2;ring.position.y=.01;ring.scale.setScalar(.2);g.add(ring);
-  V.g.add(g);V.hero={g,B,rig,sk:0,ph:Math.random(),ring}})}
+  V.g.add(g);V.hero={g,B,rig,sk:0,ph:Math.random(),ring,setStage,stg:0}})}
 function heroStep(V,mode,dt,t){const H=V.hero,u=V.u;if(!H)return;const ok=u.ldr&&u.ldr.st==='ok'&&RTB.alive(u);H.g.visible=ok;if(!ok)return;
- const R=RTB.rad(u)/100;H.g.position.set(Math.sin(V.yaw)*R*.75,0,Math.cos(V.yaw)*R*.75);H.g.rotation.y=V.yaw;
+ const R=RTB.rad(u)/100;H.g.position.set(Math.sin(V.yaw)*R*.95,0,Math.cos(V.yaw)*R*.95);H.g.rotation.y=V.yaw;
  let P;if(H.sk>0){H.sk-=dt;P=HP.ult(Math.min(1,1-H.sk/.9))}else if(mode===1||mode===3)P=HP.run((t/.44+H.ph)%1);else if(mode===2)P=HP.atk((t/.75+H.ph)%1);else P=HP.idle((t/1.6+H.ph)%1);
  P=Object.assign({},HBASE,P);for(const k of HB){const b=H.B[k];if(!b)continue;const v=P[k]||[0,0,0];HE.set(v[0]*D2R,v[1]*D2R,v[2]*D2R,'XYZ');b.quaternion.setFromEuler(HE)}
  const rt=H.B.root;if(rt){const r=P.rootRot||[0,0,0];HE.set(r[0]*D2R,r[1]*D2R,r[2]*D2R,'XYZ');rt.quaternion.setFromEuler(HE);const ro=P.root||[0,0,0];rt.position.set(ro[0],ro[1],ro[2])}
+ {const hp=u.ldr.hp==null?1:u.ldr.hp,s=hp>.6?0:hp>.3?1:2;if(s!==H.stg){H.stg=s;H.setStage(s);if(s){const [x,z]=ex(u.x,u.y);sparks(x,.5,z,14,0xe0e6f0,1.1);num(x,1.1,z,s===1?u.ldr.nm+' · 장비 파손':u.ldr.nm+' · 옷이 찢긴다','say')}}}
  const g=u.ldr.g||0;H.ring.material.opacity=g>=100?.6+.4*Math.sin(t*10):.5;H.ring.scale.setScalar(g>=100?.24:.2)}
 /* 奥義: 배너 + CG(UL1_skill → _battle) + 장수 필살 동작 + 대상에 큰 탄 → 폭발 */
 const ULB=document.createElement('div');ULB.id='tulb';document.body.appendChild(ULB);let ulbT=0;
@@ -150,7 +154,7 @@ const ARMY=(q.get('army')||'').split(',').filter(Boolean).map(s=>{const[k,n,qq]=
 const FOEX=+(q.get('foex')||1.2),own0=ARMY.length?ARMY:RTB.DEMO.own.map(o=>({...o})),SC=q.get('sc')||'B',LDR=ARMY.length?LDQ.map((x,i)=>x&&x[0]?[x[0],decodeURIComponent(x[1]||x[0]),i]:null).filter(Boolean):[['sakura','사쿠라',1],['hina','히나',2],['nana','나나',0]],FOOD0=q.get('food')!=null?+q.get('food'):3,FLDR=[['sena','세나',0],['saint','성녀',1],['priest','사제',2]];
 /* 12/21 사용자 「기본은 자동전투고 조작도 가능하게」「중간에 비상식량 먹이는 거 가능하게」: AUTO(기본 켬)=배치 후 5초 뒤 저절로 개전, 부대는 알아서 싸우고 누르면 그때만 명령. AUTO 끔=명령 없는 우리 부대는 제자리 버티기. 비상식량 단추는 늘 아래에 — 고른 부대에 바로, 안 골랐으면 먹일 부대를 누른다 */
 let AUTO=q.get('auto')!=='0',autoT=5,feedMode=false,pickMode=null;/* pickMode: food·shield·decoy = 다음에 누르는 곳에 쓴다 */
-let st=null,VS=new Map(),phase='dep',form=q.get('form')||'line',spd=1,paused=false,sel=null,FX=[],seenFx=new WeakSet(),evI=0,endT=0,res=null;
+let st=null,VS=new Map();if(q.get('dbg'))window.__VS=()=>VS;let phase='dep',form=q.get('form')||'line',spd=1,paused=false,sel=null,FX=[],seenFx=new WeakSet(),evI=0,endT=0,res=null;
 const NM=k=>RTB.KIND[k].nm||{gob:'고블린 보병',orc:'오크 중보병',liz:'리자드맨',dog:'마견',hrs:'마물 말',trl:'트롤',hpy:'하피',gun:'고블린 총병',nga:'나가',bug:'벌레 떼',wlf:'늑대',can:'대포',min:'미노타우로스'}[k]||k;
 const PER=20,MAXF=6,/* 12/21 위에서 볼 때 머리 더미 대신 또렷한 몇 명 */figN=u=>u.st==='dead'||u.st==='gone'?0:Math.max(1,Math.min(MAXF,Math.ceil(u.n/PER)));
 const ov=$('#ov');
@@ -223,7 +227,7 @@ function camFit(snap){const w=innerWidth,h=innerHeight,port=w<h*.8;renderer.setS
 function camAuto(){if(!st)return;const L=st.U.filter(u=>RTB.alive(u)&&u.st!=='gone'&&(phase!=='dep'||u.side===0||u.x<TW*.62));if(!L.length)return;let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;for(const u of L){x0=Math.min(x0,u.x);x1=Math.max(x1,u.x);y0=Math.min(y0,u.y);y1=Math.max(y1,u.y)}
  const [cx,cz]=ex((x0+x1)/2,(y0+y1)/2);camG.set(cx,0,cz);zoomG=Math.max(.42,Math.min(1,Math.max((x1-x0+260)/TW,(y1-y0+260)/TH*1.15)))}
 function camClamp(){const hw=W*zoom*.5,hd=D*zoom*.5;camT.x=Math.max(Math.min(hw,W/2),Math.min(W-Math.min(hw,W/2),camT.x));camT.z=Math.max(Math.min(hd,D/2),Math.min(D-Math.min(hd,D/2),camT.z))}
-function camApply(){camD=camFull*zoom;camClamp();cam.position.copy(camT).addScaledVector(camDir,camD);cam.lookAt(camT);cam.updateMatrixWorld()}
+function camApply(){const port=innerWidth<innerHeight*.8,k=Math.max(0,Math.min(1,(1-zoom)/.65));camDir=(port?new THREE.Vector3(-(.34+.32*k),.94-.2*k,0):new THREE.Vector3(0,.94-.2*k,.34+.32*k)).normalize();camD=camFull*zoom;camClamp();cam.position.copy(camT).addScaledVector(camDir,camD);cam.lookAt(camT);cam.updateMatrixWorld()}
 function camStep(dt){userT=Math.max(0,userT-dt);if(userT<=0){camAuto();const k=FZ?1:Math.min(1,dt*1.6);camT.lerp(camG,k);zoom+=(zoomG-zoom)*k}camApply()}
 {let drag=null,moved=0;const P=new Map();
  canvas.addEventListener('pointerdown',e=>{P.set(e.pointerId,[e.clientX,e.clientY]);if(P.size===1){drag=[e.clientX,e.clientY];moved=0}});
