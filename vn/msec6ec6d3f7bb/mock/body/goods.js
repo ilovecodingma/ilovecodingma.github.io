@@ -53,7 +53,8 @@
     { const pr = b.M.b / cap, q = clamp(0.5 + 0.5 * Math.min(1, pr) - 0.3 * b.H, 0, 1), flags = []; if (pr > 1.6) flags.push('넘침 — 마력열'); if (pr < 0.3) flags.push('바닥'); if (b.M.t > 1.3) flags.push('살에 뱀(숙성)'); if (b.H > 0.75) flags.push('묽게 샘'); if (b.X > 0.6) flags.push('짙게 뿜음');
       L.push({ k: 'mana', nm: '마력', amt: r1(b.M.b), unit: '단위', sub: `마핵 ${r2(b.M.c)} · 찬 정도 ${pc(pr)}% · 밴 정도 ${pc(b.M.t)}%`, q: r2(q), gr: grade(q), flags, why: [] }); }
     /* ── 통째（산 채 · 시체）── */
-    { const vit = ['hrt', 'lng', 'liv', 'kid', 'brn'].map(k => clamp(O[k].s * (1 - 0.5 * O[k].f) * (1 - 0.6 * O[k].p), 0, 1)), rd = B.read(b), flaw = L.filter(x => x.gr === '하' || x.gr === '폐기').map(x => x.nm);
+    { const m = B.mind(b); if (!dead) L.push({ k: 'mind', nm: '정신', amt: m.cog, unit: '', sub: `${m.type} · 뇌 ${m.brain}% · 따름 ${m.bond} · 무력 ${m.helpless}`, q: m.cog / 100, gr: '-', flags: [m.back === '돌아옴' ? '쉬면 돌아옴' : m.back === '일부만' ? '일부만 돌아옴' : '안 돌아옴'], why: Object.entries(b.org.brn.by || {}).sort((a, c) => c[1] - a[1]).slice(0, 2).map(x => x[0]) }); }
+    { const vit = ['hrt', 'lng', 'liv', 'kid'].map(k => clamp(O[k].s * (1 - 0.5 * O[k].f) * (1 - 0.6 * O[k].p), 0, 1)), rd = B.read(b), flaw = L.filter(x => x.gr === '하' || x.gr === '폐기').map(x => x.nm);
       const q = dead ? 0 : clamp(Math.min(rd.health / 100, ...vit) * (1 - 0.3 * O.skn.c) * (b.sys > 0.3 ? 0.3 : 1), 0, 1);
       L.unshift({ k: 'whole', nm: dead ? '시체' : '산 몸', amt: r1(kg), unit: 'kg', sub: dead ? `죽은 지 ${r1(hrs)}시간 · ${b.cause}` : `건강 ${rd.health} · ${rd.phase}`, q: r2(q), gr: dead ? '-' : grade(q), flags: flaw.length ? ['흠: ' + flaw.slice(0, 4).join(' · ')] : [], why: [] }); }
     return L;

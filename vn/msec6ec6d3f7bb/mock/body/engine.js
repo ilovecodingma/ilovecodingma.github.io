@@ -39,6 +39,7 @@
     tauW: 18.2, tauS: 4.2,                         /* 二過程モデル */
   };
 
+  const TOX = { milk: [0.0006, 0.00025], sedate: [0.00015, 0.00005] };   /* 薬ごとの 肝・腎 への害（1 時間・濃さ 1 あたり）*/
   function rnd(b) { b.seed = (b.seed * 1664525 + 1013904223) >>> 0; return b.seed / 4294967296; }
 
   /* 体を作る。o＝{kg,cm,fat(0-1),tier,traits[],seed}。特性は土台の数字を動かすだけ */
@@ -62,7 +63,7 @@
   const fn = (b, k) => { const o = b.org[k]; return o ? clamp(o.s * (1 - 0.5 * o.f) * (1 - 0.6 * o.p), 0, 1) : 1; };
   const ev = (b, k, nm, why) => { if (b.flags[k]) return; b.flags[k] = 1; b.ev.push({ t: Math.round(b.t * 1000) / 1000, k, nm, why: why || '' }); };
   const un = (b, k) => { delete b.flags[k]; };
-  const hurt = (b, k, d, why) => { const o = b.org[k]; if (!o || d <= 0) return; if (why) { o.by = o.by || {}; o.by[why] = (o.by[why] || 0) + d; } o.s = clamp(o.s - d, 0, 1); o.f = clamp(o.f + d * 2, 0, 1); if (d > 0.15) o.c = clamp(o.c + (d - 0.15) * 0.4, 0, 0.9); };
+  const hurt = (b, k, d, why) => { const o = b.org[k]; if (!o || d <= 0) return; if (why) { o.by = o.by || {}; o.by[why] = (o.by[why] || 0) + d; } o.s = clamp(o.s - d, 0, 1); o.f = clamp(o.f + d * 2, 0, 1); if (d > 0.15) o.c = clamp(o.c + (d - 0.15) * 0.4, 0, 0.9); if (k === 'brn') o.c = clamp(o.c + 0.5 * d, 0, 0.95); };
 
   /* 泌乳を始める（出産・薬）。cap＝1 日に作れる量 L */
   function lactate(b, on) { if (on) { b.lac.on = true; b.lac.day = 0; b.lac.cap = 0.75 * b.inn.gland * (b.kg0 / 55); b.lac.stasis = 0; } else b.lac.on = false; }
@@ -144,7 +145,7 @@
       const I = m.I || 0, depth = m.depth == null ? 0.2 : m.depth, duty = m.duty == null ? 1 : m.duty, layers = SITE[m.site] || SITE.whole;
       if (m.mode === '교살') { occl = Math.max(occl, I); choke = Math.max(choke, I * 0.8); }
       const kM = MODE[m.mode] == null ? 0.02 : MODE[m.mode], tol = (m.mode === '절개' || m.mode === '관통') ? 0 : 0.15;
-      layers.forEach(([k, at]) => { if (depth < at || I <= tol) return; hurt(b, k, (I - tol) * kM * duty * dt * wide(k, m.site), m.src || m.mode); if (m.mode === '압박') local[k] = Math.max(local[k] || 0, I); });
+      layers.forEach(([k, at]) => { if (depth < at || I <= tol) return; hurt(b, k, (I - tol) * kM * duty * dt * wide(k, m.site), m.src || m.mode); if (tol === 0) O[k].w = clamp((O[k].w || 0) + I * dt, 0, 1); if (m.mode === '압박') local[k] = Math.max(local[k] || 0, I); });
       pain += I * (PAIN[m.mode] || 0.5) * duty;
     });
     if (move < 0.15) { hurt(b, 'skn', 0.0006 * dt, '눌림'); if (O.skn.s < 0.8) ev(b, 'sore', '욕창', '같은 자세로 눌려 살이 상했다'); }
@@ -155,12 +156,12 @@
     const o2 = clamp(air * (1 - choke) * lngF / 0.6, 0, 1) * clamp((b.R / b.R0) / 0.55, 0, 1);
     const flowB = perf * hrtF * (1 - occl), neuro = lerp(d2, 0.09, 0.17, 1, 0);
     const DO2 = flowB * o2 * neuro, dtMin = dt * 60;
-    if (DO2 < 0.5) { if (b.conscious) { b.conscious = false; b.t += dt; ev(b, 'out', '의식을 잃었다', '뇌로 가는 산소가 끊겼다'); b.t -= dt; } O.brn.s = clamp(O.brn.s - (0.5 - DO2) / 0.5 * dtMin / ORG.brn[2], 0, 1); }
+    if (DO2 < 0.5) { if (b.conscious) { b.conscious = false; b.t += dt; ev(b, 'out', '의식을 잃었다', '뇌로 가는 산소가 끊겼다'); b.t -= dt; } const d = Math.min(O.brn.s, (0.5 - DO2) / 0.5 * dtMin / ORG.brn[2]); O.brn.s -= d; O.brn.c = clamp(O.brn.c + 0.7 * d, 0, 0.95); O.brn.by = O.brn.by || {}; const w = occl > 0.3 || choke > 0.3 ? '목 조르기' : '산소 부족'; O.brn.by[w] = (O.brn.by[w] || 0) + d; }   /* 脳は生え変わらない：失った分の 7 割は残る */
     else if (!b.conscious && O.brn.s > 0.5) { b.conscious = true; un(b, 'out'); }
     const sup = perf * hrtF * o2;
     for (const k in O) { if (k === 'brn') continue; const q = sup * (1 - (local[k] || 0)); if (q < 0.4) { const d = Math.min(O[k].s, (0.4 - q) / 0.4 * dtMin / ORG[k][2] * 0.5); O[k].s -= d; if (d > 0) { O[k].by = O[k].by || {}; O[k].by['피가 안 돎'] = (O[k].by['피가 안 돎'] || 0) + d; } } }
     if (O.brn.s < 0.2) {
-      const why = [[occl > 0.5 || choke > 0.5, '교살'], [air < 0.5, '질식'], [loss >= 0.35, '실혈'], [d2 >= 0.12, '탈수'], [b.sys >= 0.5, '패혈증'], [kidF < 0.25, '신부전'], [livF < 0.25, '간부전'], [cardiac < 0.6, '굶주림'], [fn(b, 'hrt') < 0.4, '심부전'], [lngF < 0.35, '호흡 부전']].find(x => x[0]);
+      const why = [[occl > 0.5 || choke > 0.5, '교살'], [air < 0.5, '질식'], [loss >= 0.35, '실혈'], [d2 >= 0.12, '탈수'], [b.sys >= 0.5, '패혈증'], [!!b.flags.mfever, '마력열'], [kidF < 0.25, '신부전'], [livF < 0.25, '간부전'], [cardiac < 0.6, '굶주림'], [fn(b, 'hrt') < 0.4, '심부전'], [lngF < 0.35, '호흡 부전']].find(x => x[0]);
       b.alive = false; b.cause = why ? why[1] : '쇠약'; b.atDeath = { X: b.X, AL: b.AL, bled: 1 - b.R / b.R0, sys: b.sys }; b.conscious = false; b.diedAt = b.t; b.ev.push({ t: Math.round(b.t * 1000) / 1000, k: 'dead', nm: '폐사 — ' + b.cause, why: b.cause }); b.t += dt; return b;
     }
 
@@ -171,15 +172,16 @@
     /* ── 感染（部位ごと。入口＝傷んだ皮・乳頭・自然の入口）── */
     const imm = clamp(b.inn.imm * bmF * nutr * sleepF * (1 - 0.5 * b.AL) * manaF * lerp(d2, 0.03, 0.1, 1, 0.6), 0.05, 1.3);
     const ports = [['skn', (1 - O.skn.s) * 2], ['brs', L.on ? (1 - O.brs.s) * 2 + (L.stasis > 12 ? 0.3 : 0) + (st.milk ? 0.15 : 0) : 0], ['int', st.food && st.food.germ ? st.food.germ : 0], ['lng', bio.damp || 0], ['ute', bio.ute || 0]];
-    ports.forEach(([k, open]) => { const o = O[k], e = (bio.dirt || 0) * open + (k === 'int' || k === 'lng' ? open : 0); if (o.p < 0.02 && e > 0 && rnd(b) < 1 - Math.exp(-0.02 * e * dt / imm)) o.p = 0.05; });
+    for (const k in O) { const w = O[k].w; if (!w) continue; const leak = (k === 'int' || k === 'col' || k === 'stm') ? 0.6 : 0; ports.push([k, w * 2, leak * w]); if (leak) { b.sys = clamp(b.sys + leak * w * 0.05 * dt, 0, 1); ev(b, 'perit', '복막염', '터진 장에서 균이 배 안으로 샌다'); } O[k].w = w * Math.pow(0.5, dd / (5 / Math.max(0.3, h))); if (O[k].w < 0.02) O[k].w = 0; }   /* 開いた傷：治るまで菌の入口。腸が破れると中から漏れる */
+    ports.forEach(([k, open, self]) => { const o = O[k], e = (bio.dirt || 0) * open + (self || 0) + ((k === 'int' || k === 'lng') && self == null ? open : 0); if (o.p < 0.02 && e > 0 && rnd(b) < 1 - Math.exp(-0.02 * e * dt / imm)) o.p = 0.05; });
     let sysIn = 0;
     for (const k in O) { const o = O[k]; if (o.p <= 0) { if (o.ab) o.ab = Math.max(0, o.ab - dt / (60 * 24)); continue; } o.ab = Math.min(2, (o.ab || 0) + 0.004 * dt * imm); o.p = clamp(o.p + (0.06 * o.p * (1 - o.p) - 0.09 * imm * (1 + o.ab) * o.p) * dt, 0, 1); if (o.p < 0.01) { o.p = 0; un(b, 'inf_' + k); continue; } hurt(b, k, o.p * 0.003 * dt, '감염'); if (o.p > 0.3) ev(b, 'inf_' + k, ORG[k][0] + ' 감염', k === 'brs' ? '유선에 균이 들어갔다' : '상한 곳으로 균이 들어갔다'); if (o.p > 0.6) sysIn += o.p - 0.6; }
-    b.sys = clamp(b.sys + (sysIn * 0.02 - 0.03 * imm * b.sys) * dt, 0, 1);
+    b.sys = clamp(b.sys + (sysIn * 0.02 + 0.015 * b.sys - 0.03 * imm * (1 - b.sys) * b.sys) * dt, 0, 1);   /* 血の中でも増える。広がるほど免疫が追いつかない＝一線（約 0.4）を越えると止まらない */
     if (b.sys > 0.3) { ev(b, 'sepsis', '패혈증', '균이 온몸으로 퍼졌다'); for (const k of ['kid', 'liv', 'lng', 'hrt']) hurt(b, k, b.sys * 0.002 * dt, '패혈증'); } else un(b, 'sepsis');
 
     /* ── 薬（肝・腎で抜ける）── */
     (st.drug || []).forEach(x => { b.drug[x.id] = (b.drug[x.id] || 0) + x.mg * dd; });
-    for (const id in b.drug) { b.drug[id] *= Math.pow(0.5, dt / (12 / Math.max(0.2, livF * 0.6 + kidF * 0.4))); if (b.drug[id] > 0.2) { hurt(b, 'liv', 0.0006 * b.drug[id] * dt, '약'); hurt(b, 'kid', 0.00025 * b.drug[id] * dt, '약'); ev(b, 'tox', '약에 간 · 신장이 상한다', '약을 걸러 내느라 간과 신장이 닳는다'); } if (b.drug[id] < 0.01) delete b.drug[id]; }
+    for (const id in b.drug) { b.drug[id] *= Math.pow(0.5, dt / (12 / Math.max(0.2, livF * 0.6 + kidF * 0.4))); if (b.drug[id] > 0.2) { const tx = TOX[id] || TOX.milk; hurt(b, 'liv', tx[0] * b.drug[id] * dt, '약'); hurt(b, 'kid', tx[1] * b.drug[id] * dt, '약'); ev(b, 'tox', '약에 간 · 신장이 상한다', '약을 걸러 내느라 간과 신장이 닳는다'); } if (id === 'sedate' && b.drug[id] > 1) hurt(b, 'brn', 0.00005 * (b.drug[id] - 1) * dt, '약'); if (b.drug[id] < 0.01) delete b.drug[id]; }
 
     /* ── 腎・肝が止まると毒が回る ── */
     if (kidF < 0.25) { ev(b, 'renal', '신부전', '신장이 걸러 내지 못한다'); hurt(b, 'hrt', (0.25 - kidF) * 0.02 * dt, '신부전'); hurt(b, 'brn', (0.25 - kidF) * 0.01 * dt, '신부전'); }
@@ -190,15 +192,18 @@
     b.debt = clamp(b.debt + ((hod >= 22 || hod < 6) ? (1 - sl) * dt : 0) - b.debt * dt / (14 * 24) - (sl > 0.95 ? 0.15 * dt : 0), 0, 80);   /* 足りない分が積もり、2 週の時定数で抜ける */
 
     /* ── 心 ── */
-    let drive = (pain + ache) * 0.8 + lerp(d2, 0.02, 0.1, 0, 0.5) + (EI < EE * 0.5 ? 0.15 : 0) + (1 - social) * 0.15 + (1 - sleepF) * 0.3 + (press > 1.5 ? 0.3 : 0), avers = 0, ctrlGood = 0;
-    psych.forEach(q => { const I = (q.I || 0) * (q.k === '공포' ? b.inn.fear : q.k === '수치' ? b.inn.shame : 1), good = q.k === '안심' || q.k === '쾌' || q.k === '유대'; if (good) { drive -= I * 0.5; return; } drive += I; const c = q.ctrl == null ? 0 : q.ctrl; avers += I * (1 - c); ctrlGood += I * c; });
+    let soothe = 0; let drive = (pain + ache) * 0.8 + lerp(d2, 0.02, 0.1, 0, 0.5) + (EI < EE * 0.5 ? 0.15 : 0) + (1 - social) * 0.15 + (1 - sleepF) * 0.3 + (press > 1.5 ? 0.3 : 0), avers = 0, ctrlGood = 0;
+    psych.forEach(q => { const I = (q.I || 0) * (q.k === '공포' ? b.inn.fear : q.k === '수치' ? b.inn.shame : 1), good = q.k === '안심' || q.k === '쾌' || q.k === '유대'; if (good) { drive -= I * 0.5; soothe += I; return; } drive += I; const c = q.ctrl == null ? 0 : q.ctrl; avers += I * (1 - c); ctrlGood += I * c; });
     avers += pain * (st.ctrl == null ? 1 : 1 - st.ctrl) + ache * 0.3 + (move < 0.2 ? 0.2 : 0);
     drive = clamp(drive / b.inn.resil, 0, 1.5) * (1 - 0.6 * clamp((b.H - 0.75) / 0.25, 0, 1));   /* 解離すると感じなくなる */
     b.X += (drive - b.X) * clamp(dt / (drive > b.X ? 0.5 : 3), 0, 1);
     b.AL = clamp(b.AL + (0.0012 * Math.max(0, b.X - 0.3) - b.AL / (60 * 24)) * dt, 0, 1);
     const hCap = b.inn.grit >= 1 ? 0.45 : 1;                                                    /* 無力にならない子がいる */
-    b.H = clamp(b.H + (0.005 * avers / b.inn.resil - 0.01 * ctrlGood - b.H / (20 * 24)) * dt, 0, hCap);
+    b.H = clamp(b.H + (0.005 * avers / b.inn.resil - 0.01 * ctrlGood - 0.03 * soothe * b.H - b.H / (20 * 24)) * dt, 0, hCap);   /* 달래면 풀린다（社会的緩衝）*/
+    if (soothe > 0) b.bond = clamp((b.bond || 0) + 0.06 * soothe * (1 + b.H + b.X) * (1 - (b.bond || 0)) * dt, 0, 1);                       /* 무너진 아이일수록 달래 주는 손에 매달린다 */
+    else if (b.bond) b.bond = Math.max(0, b.bond - b.bond * dt / (60 * 24));
     (st.cond || []).forEach(c => { const v = b.V[c.cue] || 0; b.V[c.cue] = v + (c.rate || 0.1) * ((c.lam == null ? 1 : c.lam) - v) * dt; });
+    b.numb = clamp((b.numb || 0) + (b.H >= 0.9 ? dd : -2 * dd), 0, 60);                                                  /* 無力が固まった日数 */
     const ph = (b.AL >= 0.9 || (b.H >= 0.9 && b.AL >= 0.6)) ? '붕괴' : (b.H >= 0.75 && b.AL >= 0.4) ? '해리' : b.H >= 0.5 ? '무력' : b.AL >= 0.35 ? '지침' : b.X >= 0.25 ? '저항' : '평온';
     if (ph !== b.phase) { const calm = x => x === '평온' || x === '저항'; if (!(calm(ph) && calm(b.phase))) b.ev.push({ t: Math.round(b.t * 1000) / 1000, k: 'phase', nm: ph, why: ph === '무력' ? '무엇을 해도 달라지지 않는다는 걸 배웠다' : ph === '지침' ? '오래 버티느라 닳았다' : '' }); b.phase = ph; }
 
@@ -225,16 +230,24 @@
   /* 一撃（切る・刺す・打つ）：その場で組織を壊し、傷口から血が出る。x＝{site,mode,I,depth} */
   function strike(b, x) {
     const layers = SITE[x.site] || SITE.whole, depth = x.depth == null ? 0.3 : x.depth, I = x.I || 0, cut = x.mode === '절개' || x.mode === '관통';
-    layers.forEach(([k, at]) => { if (depth >= at) hurt(b, k, I * (cut ? 0.5 : 0.25) * wide(k, x.site), x.nm || x.mode); });
+    layers.forEach(([k, at]) => { if (depth >= at) { hurt(b, k, I * (cut ? 0.5 : 0.25) * wide(k, x.site), x.nm || x.mode); if (cut) b.org[k].w = clamp((b.org[k].w || 0) + I, 0, 1); } });
     if (cut) { b.wnd = (b.wnd || 0) + I * depth * 4; b.wndHalf = 0.25 * (1 + 6 * I * depth); }
     b.X = clamp(b.X + I * (PAIN[x.mode] || 0.5) * b.inn.pain, 0, 1.5); b.ev.push({ t: Math.round(b.t * 1000) / 1000, k: 'strike', nm: (x.nm || x.mode), why: x.site }); return b;
   }
   const weight = b => b.F + b.Mu + b.Fix + (b.W - b.W0) + ((b.P + b.R) - (b.P0 + b.R0));
 
+  /* 心の形：同じ「壊れた」でも中身が違う。
+     천치＝頭が戻らない（脳の傷・長い負担）が、感情は生きている／텅 빔＝解離して反応が無い／의존＝無力＋絆／무력／멀쩡 */
+  function mind(b) {
+    const brn = fn(b, 'brn'), cogP = brn * (1 - 0.6 * b.AL) * b.inn.cog, sed = Math.min(1, (b.drug.sedate || 0)), cogNow = cogP * clamp(1 - b.debt / 100, 0.4, 1) * (1 - 0.5 * sed);
+    const empty = (b.H >= 0.75 && b.AL >= 0.4) || (b.numb || 0) >= 30, bond = b.bond || 0, perm = clamp(b.org.brn.c / 0.3 + (1 - b.org.brn.s - b.org.brn.c) * 0.5, 0, 1);
+    const type = !b.alive ? '죽음' : empty ? '텅 빔' : cogP < 0.45 ? (bond >= 0.4 ? '천치 · 따름' : b.X >= 0.3 ? '천치 · 겁쟁이' : '천치 · 멍함') : cogNow < 0.45 ? '멍함(일시)' : (b.H >= 0.5 && bond >= 0.5) ? '의존' : b.H >= 0.5 ? '무력' : bond >= 0.5 ? '따름' : b.X >= 0.25 ? '저항' : '멀쩡';
+    return { type, cog: Math.round(cogNow * 100), cogBase: Math.round(cogP * 100), brain: Math.round(brn * 100), scar: Math.round(b.org.brn.c * 100), back: perm < 0.2 ? '돌아옴' : perm < 0.6 ? '일부만' : '안 돌아옴', bond: Math.round(bond * 100), helpless: Math.round(b.H * 100), load: Math.round(b.AL * 100) };
+  }
   /* 体を読む：表示・値段・戦力はここから */
   function read(b) {
     const O = b.org, kg = weight(b), dehyd = clamp((b.W0 - b.W) / b.kg0, 0, 1), loss = 1 - (b.P + b.R) / (b.P0 + b.R0), cap = b.M.core * (b.P0 + b.R0);
-    const vit = ['brn', 'hrt', 'lng', 'liv', 'kid'].map(k => fn(b, k)), musR = b.Mu / b.Mu0;
+    const vit = ['hrt', 'lng', 'liv', 'kid'].map(k => fn(b, k)).concat(lerp(fn(b, 'brn'), 0.2, 0.4, 0, 1)), musR = b.Mu / b.Mu0;
     const reserve = Math.min(...vit, 1 - dehyd / 0.15, 1 - loss / 0.4, lerp(musR, 0.45, 1, 0, 1), 1 - b.sys);
     const worst = Object.keys(O).map(k => [k, fn(b, k)]).sort((a, b) => a[1] - b[1])[0];
     return {
@@ -242,7 +255,7 @@
       fat: Math.round(b.F * 10) / 10, muscle: Math.round(b.Mu * 10) / 10, fatPct: Math.round(b.F / kg * 100),
       health: Math.round(clamp(reserve, 0, 1) * 100), dehyd: Math.round(dehyd * 1000) / 10, bloodLoss: Math.round(loss * 100),
       worst: ORG[worst[0]][0], worstF: Math.round(worst[1] * 100), sepsis: Math.round(b.sys * 100),
-      stress: Math.round(b.X * 100), load: Math.round(b.AL * 100), helpless: Math.round(b.H * 100), phase: b.phase, conscious: b.conscious,
+      bond: Math.round((b.bond || 0) * 100), stress: Math.round(b.X * 100), load: Math.round(b.AL * 100), helpless: Math.round(b.H * 100), phase: b.phase, conscious: b.conscious,
       cog: Math.round(fn(b, 'brn') * clamp(1 - b.debt / 100, 0.4, 1) * (1 - 0.6 * b.AL) * b.inn.cog * 100),
       sleepDebt: Math.round(b.debt), milk: Math.round(b.lac.out * 100) / 100, lacOn: b.lac.on,
       mana: Math.round(b.M.b / cap * 100), steep: Math.round(b.M.t * 100), organs: Object.fromEntries(Object.keys(O).map(k => [k, Math.round(fn(b, k) * 100)])),
@@ -265,6 +278,6 @@
   /* 区間を渡る：hours 時間ぶん、stepH 刻みで */
   function run(b, layers, hours, stepH) { const st = Array.isArray(layers) ? compose(layers) : layers; stepH = stepH || 1; for (let i = 0, n = Math.round(hours / stepH); i < n; i++) step(b, st, stepH); return b; }
 
-  const API = { make, step, run, read, compose, lactate, strike, weight, ORG, SITE, K, CORE, DEP };
+  const API = { mind, make, step, run, read, compose, lactate, strike, weight, ORG, SITE, K, CORE, DEP };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.BODY = API;
 })(typeof window !== 'undefined' ? window : this);

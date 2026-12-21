@@ -1449,7 +1449,7 @@ function bodyTL(S,u){if(!u.btl){let kg=52,cm=158;try{const w=weigh0(u);kg=w.kg;c
 function bodyWant(S,u){const s=sheet(S,u),w=[];if(!BPLACE[s.place])return null;w.push(BPLACE[s.place]);
  let kind=null;try{const fw=s.place==='pen'?'pen':'jail',K=(s.place==='dorm'||s.place==='lab')?null:feedKind(S,fw);kind=K&&K.meal}catch(e){}
  w.push(s.place==='dorm'?'급식_숙소':kind==='meal_dung'?'급식_오물':BFEED[s.feed]||BFEED[1]);if(s.milk)w.push('착유기');if(s.drug)w.push('착유약');return w}
-const bodySan=b=>Math.max(0,Math.min(1,1-.6*b.H-.5*b.AL)),BSAN=90,BCAUSE={탈수:'탈수',굶주림:'굶주림',실혈:'실혈',패혈증:'패혈증',교살:'교살',질식:'질식',심부전:'심부전','호흡 부전':'폐렴',신부전:'신부전',간부전:'간부전',쇠약:'쇠약'};
+const bodySan=b=>Math.max(0,Math.min(1,1-.6*b.H-.5*b.AL)),BSAN=90,BCAUSE={탈수:'탈수',굶주림:'굶주림',실혈:'실혈',패혈증:'패혈증',교살:'교살',질식:'질식',심부전:'심부전','호흡 부전':'폐렴',신부전:'신부전',마력열:'마력열',간부전:'간부전',쇠약:'쇠약'};
 /* 毎日：体を 24 時間進め、ゲームの値（내구・지능・젖）へ「昨日からの変わり幅」で映す。死は体が決める */
 function bodyDay(S,R){if(!BODYON)return;const die=[],keep=S.intKeep>=S.day,lab=(S.lab||[]).map(m=>m.u);
  [S.jail,S.pen,S.dorm,lab].forEach(A=>(A||[]).slice().forEach(u=>{if(!u||typeof u!=='object'||!u.t)return;const tl=bodyTL(S,u),b=tl.body,t=b.t,want=bodyWant(S,u);if(!want||!b.alive)return;
@@ -1459,7 +1459,7 @@ function bodyDay(S,R){if(!BODYON)return;const die=[],keep=S.intKeep>=S.day,lab=(
   const res=BENG.read(b).health/100,san=bodySan(b),dM=b.tot.milk-m0;u.bR={res,san};u.bDh=Math.round((res-r0.res)*1000)/10;
   if(u.durMax)u.dur=Math.max(0,Math.min(u.durMax,Math.round((u.dur+u.durMax*(res-r0.res))*10)/10));
   if(typeof u.int==='number'&&!keep&&!(u.mindHold>=S.day)){const di=Math.round((san-r0.san)*BSAN*10)/10;u.bDi=di;u.int=Math.max(0,Math.min(100,Math.round((u.int+di)*10)/10))}else u.bDi=0;
-  u.bMilk=dM;u.bMilkD=S.day;if(dM>.01)u.bConc=(b.tot.milkM-mm0)/dM/b.M.core;
+  u.mindT=BENG.mind(b).type;u.bMilk=dM;u.bMilkD=S.day;if(dM>.01)u.bConc=(b.tot.milkM-mm0)/dM/b.M.core;
   if(u.lac&&!b.lac.on&&b.flags.dry){delete u.lac;delete u.mkOn;delete b.flags.dry;addLog(S,`${u.nm} — 젖이 말랐다`)}
   if(!b.alive&&A!==lab)die.push([u,BCAUSE[b.cause]||b.cause||'쇠약'])}));
  die.forEach(([u,why])=>{[S.jail,S.pen,S.dorm].forEach(A=>{const i=A.indexOf(u);if(i>=0)A.splice(i,1)});delete u.mkOn;corpseAdd(S,u,why);addLog(S,`${u.nm} — 폐사 (${why}) · 시체 보관소`,'r')});
