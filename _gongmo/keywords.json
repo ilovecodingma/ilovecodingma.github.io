@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-21 13:00",
+ "updated": "2026-12-21 14:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -31461,6 +31461,58 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/driving-civil-servant-2027-exam-subjects-schedule/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "손주 용돈·학비 증여세 한도",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/grandchild-allowance-gift-tax-limit-2027/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "한국은행 화폐박물관 관람 안내",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/bank-of-korea-money-museum-visit-hours/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "12~1월 눈꽃·상고대 산행지",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/winter-snow-rime-hiking-mountains-dec-jan/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "동지 풍습 정리",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/dongji-customs-2026-patjuk-wall-sock-calendar/",
    "registered": "2026-12-21",
    "expires": ""
   },
