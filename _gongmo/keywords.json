@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-21 12:00",
+ "updated": "2026-12-21 13:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -31435,6 +31435,32 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/yeouido-national-assembly-dec-23-2026-rally-traffic-control/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "2027 실손보험료 인상률",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/silson-insurance-premium-2027-by-generation/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "운전직 공무원 2027 시험",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/driving-civil-servant-2027-exam-subjects-schedule/",
    "registered": "2026-12-21",
    "expires": ""
   },
