@@ -3,6 +3,9 @@
    규칙은 rtb.js 의 부대전(make/step/order/feed/split/result) 그대로. 한 부대 = SD 병사 몇 명. 모델은 공용 임시(모델링 시험은 따로). */
 import * as THREE from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import * as SkeletonUtils from 'three/addons/utils/SkeletonUtils.js';
+import {KIT} from './kit.js?v=3';
 const q=new URLSearchParams(location.search),RTB=window.RTB,$=s=>document.querySelector(s),TAU=Math.PI*2,FZ=!!q.get('fz');
 const errBox=$('#err'),say=m=>{errBox.textContent+=m+'\n'};addEventListener('error',e=>say(e.message));addEventListener('unhandledrejection',e=>say(String(e.reason&&e.reason.message||e.reason)));
 if(FZ)document.body.classList.add('fz');
@@ -110,6 +113,37 @@ function pose(P,mode,t,ph){const s=Math.sin(t*10+ph),c=Math.cos(t*10+ph),r=P.r;r
   if(P.L.w==='bow'||P.L.w==='gun'||P.L.w==='staff'){if(mode===2){a[1].rotation.x=-1.4;a[0].rotation.x=-1.3}}}
  if(P.wg)P.wg.forEach((w,i)=>w.rotation.y=(i?-1:1)*(.3+.6*Math.sin(t*18+ph)))}
 
+
+/* ── 12/21 히로인 장수 3D(사용자 「부대원과 히로인은 나오게」「전투 중에도 스킬」): 장수가 있는 부대 앞에 그 히로인 SD 모델이 서서 같이 움직인다. 동작은 보스전(sd.js)과 같은 값 */
+const HSRC={},HB=['hips','spine','chest','neck','head','upper_arm_L','upper_arm_R','lower_arm_L','lower_arm_R','upper_leg_L','upper_leg_R','lower_leg_L','lower_leg_R'],D2R=Math.PI/180,ARM=38,HE=new THREE.Euler();
+const KF=(t,ks)=>{if(t<=ks[0][0])return ks[0][1];for(let i=1;i<ks.length;i++)if(t<=ks[i][0]){const a=ks[i-1],b=ks[i],x=(t-a[0])/(b[0]-a[0]||1),s=x*x*(3-2*x);return a[1]+(b[1]-a[1])*s}return ks[ks.length-1][1]};
+const HP={idle:t=>{const s=Math.sin(t*TAU);return{root:[0,-.006+.006*Math.cos(t*TAU),0],chest:[2+1.5*s,0,0],head:[-2-s,0,0],upper_arm_L:[4,0,-ARM+2*s],upper_arm_R:[4,0,ARM-2*s]}},
+ run:t=>{const p=t*TAU,s=Math.sin(p),c=Math.cos(p);return{root:[0,.025*Math.abs(s),0],spine:[12,0,0],chest:[4,10*s,0],head:[-10,-6*s,0],upper_leg_L:[-46*s,0,0],upper_leg_R:[46*s,0,0],lower_leg_L:[18+40*Math.max(0,c),0,0],lower_leg_R:[18+40*Math.max(0,-c),0,0],upper_arm_L:[44*s,0,-ARM+8],upper_arm_R:[-44*s,0,ARM-8],lower_arm_L:[-60,0,0],lower_arm_R:[-60,0,0]}},
+ atk:t=>{const up=KF(t,[[0,0],[.28,1],[.5,0],[1,0]]),h=KF(t,[[0,0],[.28,0],[.5,1],[.75,1],[1,0]]);return{root:[0,0,.07*h],spine:[-6*up+14*h,0,0],chest:[0,-22*up+26*h,0],head:[0,10*up-12*h,0],upper_arm_R:[-150*up-55*h,0,ARM-20*up],lower_arm_R:[-30*up-10*h,0,0],upper_arm_L:[30*h,0,-ARM-10*h],upper_leg_L:[-22*h,0,0],upper_leg_R:[14*h,0,0],lower_leg_R:[16*h,0,0]}},
+ ult:t=>{const j=Math.sin(Math.min(1,t/.7)*Math.PI),sp=KF(t,[[0,0],[.15,0],[.6,1],[1,1]]),h=KF(t,[[0,0],[.55,0],[.7,1],[.9,1],[1,0]]);return{root:[0,.32*j,.1*h],rootRot:[0,360*sp,0],spine:[16*h,0,0],upper_arm_R:[-160+110*h,0,ARM-20],lower_arm_R:[-20,0,0],upper_arm_L:[-160+110*h,0,-ARM+20],lower_arm_L:[-20,0,0],upper_leg_L:[-30*j,0,0],lower_leg_L:[50*j,0,0],upper_leg_R:[10*j,0,0],lower_leg_R:[40*j,0,0]}}};
+const HBASE={upper_arm_L:[4,0,-ARM],upper_arm_R:[4,0,ARM],lower_arm_L:[-14,0,0],lower_arm_R:[-14,0,0]};
+function heroSrc(id){return HSRC[id]||(HSRC[id]=new GLTFLoader().loadAsync('models/'+id+'.glb').then(g=>g.scene).catch(()=>null))}
+function heroMake(V){const L=V.u.ldr;V.heroP=1;heroSrc(L.id).then(src=>{if(!src||!VS.has(V.u.id))return;const rig=SkeletonUtils.clone(src),B={},add=[];
+  rig.traverse(o=>{if(o.isBone)B[o.name]=o;if(o.isSkinnedMesh){const m0=o.material;o.material=new THREE.MeshToonMaterial({map:m0.map||null,color:m0.map?0xffffff:m0.color,vertexColors:!!o.geometry.attributes.color&&!m0.map,gradientMap:grad});if(m0.transparent){o.material.transparent=true;o.material.alphaTest=m0.alphaTest}o.frustumCulled=false;if(!/^nol_/.test(o.name))add.push(o)}});
+  add.forEach(o=>{const ol=new THREE.SkinnedMesh(o.geometry,OL);ol.frustumCulled=false;o.parent.add(ol);ol.position.copy(o.position);ol.quaternion.copy(o.quaternion);ol.scale.copy(o.scale);ol.bind(o.skeleton,o.bindMatrix)});
+  const bb=new THREE.Box3().setFromObject(src),h=(bb.max.y-bb.min.y)||1.5,g=new THREE.Group();rig.scale.setScalar(1.05/h);g.add(rig);
+  const sh=new THREE.Mesh(G.shadow,new THREE.MeshBasicMaterial({color:0,transparent:true,opacity:.35,depthWrite:false}));sh.rotation.x=-Math.PI/2;sh.position.y=.006;sh.scale.setScalar(1.8);g.add(sh);
+  const ring=new THREE.Mesh(G.rimg,new THREE.MeshBasicMaterial({color:V.u.side?0xff8a70:0xffe08a,transparent:true,opacity:.9,depthWrite:false}));ring.rotation.x=-Math.PI/2;ring.position.y=.01;ring.scale.setScalar(.2);g.add(ring);
+  V.g.add(g);V.hero={g,B,rig,sk:0,ph:Math.random(),ring}})}
+function heroStep(V,mode,dt,t){const H=V.hero,u=V.u;if(!H)return;const ok=u.ldr&&u.ldr.st==='ok'&&RTB.alive(u);H.g.visible=ok;if(!ok)return;
+ const R=RTB.rad(u)/100;H.g.position.set(Math.sin(V.yaw)*R*.75,0,Math.cos(V.yaw)*R*.75);H.g.rotation.y=V.yaw;
+ let P;if(H.sk>0){H.sk-=dt;P=HP.ult(Math.min(1,1-H.sk/.9))}else if(mode===1||mode===3)P=HP.run((t/.44+H.ph)%1);else if(mode===2)P=HP.atk((t/.75+H.ph)%1);else P=HP.idle((t/1.6+H.ph)%1);
+ P=Object.assign({},HBASE,P);for(const k of HB){const b=H.B[k];if(!b)continue;const v=P[k]||[0,0,0];HE.set(v[0]*D2R,v[1]*D2R,v[2]*D2R,'XYZ');b.quaternion.setFromEuler(HE)}
+ const rt=H.B.root;if(rt){const r=P.rootRot||[0,0,0];HE.set(r[0]*D2R,r[1]*D2R,r[2]*D2R,'XYZ');rt.quaternion.setFromEuler(HE);const ro=P.root||[0,0,0];rt.position.set(ro[0],ro[1],ro[2])}
+ const g=u.ldr.g||0;H.ring.material.opacity=g>=100?.6+.4*Math.sin(t*10):.5;H.ring.scale.setScalar(g>=100?.24:.2)}
+/* 奥義: 배너 + CG(UL1_skill → _battle) + 장수 필살 동작 + 대상에 큰 탄 → 폭발 */
+const ULB=document.createElement('div');ULB.id='tulb';document.body.appendChild(ULB);let ulbT=0;
+function skillFx(e){const V=VS.get(e.f),T=VS.get(e.to);if(!V||!V.u.ldr)return;const L=V.u.ldr,KT=KIT[L.id]||[],nm=L.nm,sk=KT[4]||'필살기',col=KT[5]||0xffd98a;
+ if(V.hero)V.hero.sk=.9;const [x1,z1]=ex(V.u.x,V.u.y),[x2,z2]=ex(e.x,e.y);
+ const o=new THREE.Mesh(ORB,new THREE.MeshBasicMaterial({color:col}));o.scale.setScalar(2.6);FXQ.push({o,t:-.35,d:.5,a:[x1,.6,z1],b:[x2,.1,z2],big:1,col});
+ setTimeout(()=>{if(T){const [tx,tz]=ex(T.u.x,T.u.y);ringFx(tx,tz,1.8,col,.7);sparks(tx,.2,tz,24,col,1.8);num(tx,1,tz,`-${e.n}`,'big')}shk=Math.max(shk,.35)},FZ?0:900);
+ ULB.className='on'+(V.u.side?' foe':'');ULB.innerHTML=`<img src="../cg/${L.id}/_portrait.webp" alt=""><div><small>${nm}</small><b>${sk}</b></div>`;ulbT=1.8;
+ cgShow([`../cg/${L.id}/UL1_skill.webp`,`../cg/_battle/${L.id}.webp`],nm,sk,'skill',2.6,'sk'+L.id)}
 /* ── 부대 ── */
 /* 12/18 본편 전쟁 탭에서 넘겨받기（army・ld・food・det・dnm・ret）。없으면 시험용 DEMO */
 const ARMY=(q.get('army')||'').split(',').filter(Boolean).map(s=>{const[k,n,qq]=s.split(':');return{k,n:+n,q:+qq||1}}).filter(o=>RTB.KIND[o.k]&&o.n>0),FOEQ=(q.get('foe')||'').split(',').filter(Boolean).map(s=>{const[k,n]=s.split(':');return{k,n:+n}}).filter(o=>RTB.KIND[o.k]&&o.n>0),REAL=!!q.get('real'),LDQ=(q.get('ld')||'').split('|').map(s=>s?s.split('~'):null);
@@ -128,10 +162,11 @@ function unitView(u){const g=new THREE.Group();scene.add(g);const ring=new THREE
 function slots(n,k){const L=[],sp=1.3*FS*(LOOK[k]&&LOOK[k].sc||1)*.17*((LOOK[k]&&LOOK[k].mt)||(LOOK[k]&&LOOK[k].quad)?1.35:1),cols=Math.ceil(Math.sqrt(n*1.4));for(let i=0;i<n;i++){const r=Math.floor(i/cols),c=i%cols,rowN=Math.min(cols,n-r*cols);L.push([(c-(rowN-1)/2)*sp,(r-(Math.ceil(n/cols)-1)/2)*sp*.95])}return L}
 function syncUnit(V,dt,t){const u=V.u,[x,z]=ex(u.x,u.y);const dx=u.x-V.px,dy=u.y-V.py;V.mv=Math.hypot(dx,dy)/Math.max(dt,1e-3);V.px=u.x;V.py=u.y;
  V.g.position.set(x,0,z);let a=Math.PI/2-u.fa,d=a-V.yaw;d=Math.atan2(Math.sin(d),Math.cos(d));V.yaw+=d*Math.min(1,dt*6);
- const want=figN(u);while(V.F.length<want){const P=fig(u.k,u.side);V.g.add(P.g);V.F.push(P)}
+ if(u.ldr&&!V.heroP)heroMake(V);const want=figN(u);while(V.F.length<want){const P=fig(u.k,u.side);V.g.add(P.g);V.F.push(P)}
  while(V.F.length>want){const P=V.F.pop();P.dieT=0;V.dying.push(P)}
  const sl=slots(V.F.length,u.k),cy=Math.cos(V.yaw),sy=Math.sin(V.yaw),near=u.st!=='rout'&&st.U.some(e=>e.side!==u.side&&RTB.active(e)&&RTB.dist(u,e)<RTB.rad(u)+RTB.rad(e)+(RTB.KIND[u.k].rng||8)),mode=u.st==='rout'?3:near&&phase==='run'?2:V.mv>4&&phase==='run'?1:0;
  V.F.forEach((P,i)=>{const [ox,oz]=sl[i],jx=Math.sin(i*7.3)*.02,jz=Math.cos(i*3.1)*.02;P.g.position.set(ox*cy+oz*sy+jx,0,-ox*sy+oz*cy+jz);P.g.rotation.y=V.yaw;pose(P,mode,t,V.ph+i*.9)});
+ heroStep(V,mode,dt,t);
  V.dying=V.dying.filter(P=>{P.dieT+=dt;P.r.rotation.x=-Math.min(1.5,P.dieT*5);P.g.position.y=-Math.max(0,P.dieT-.6)*.3;if(P.dieT>1.4&&!FZ){V.g.remove(P.g);return false}return true});
  /* 12/21 연출: 근접 충돌 불꽃, 돌격 충격(먼지 고리·흔들림·글자), 창병 저지, 빠른 부대 흙먼지 */if(phase==='run'&&!paused){const fw=[Math.sin(V.yaw),Math.cos(V.yaw)],Rr=RTB.rad(u)/100,K0=RTB.KIND[u.k]||{};
   if(mode===2&&!(K0.rng>30)){V.sp=(V.sp||0)-dt;if(V.sp<=0){V.sp=.25+Math.random()*.45;sparks(x+fw[0]*Rr*1.05+(Math.random()-.5)*Rr,.18,z+fw[1]*Rr*1.05+(Math.random()-.5)*Rr*.6,6,0xffe08a,.9)}}
@@ -143,7 +178,7 @@ function syncUnit(V,dt,t){const u=V.u,[x,z]=ex(u.x,u.y);const dx=u.x-V.px,dy=u.y
  if(!RTB.alive(u)&&!V.dying.length)V.g.visible=false}
 function P2(x,y,z){const v=new THREE.Vector3(x,y,z).project(cam);return[(v.x+1)/2*innerWidth,(1-v.y)/2*innerHeight,v.z<1]}
 function badges(){VS.forEach(V=>{const u=V.u,[x,z]=ex(u.x,u.y),p=P2(x,.55*FS*((LOOK[u.k]||{}).sc||1)+.1,z);if(!RTB.alive(u)||!p[2]){V.ub.style.display='none';return}V.ub.style.display='';V.ub.style.left=p[0]+'px';V.ub.style.top=p[1]+'px';
-  const L=u.ldr&&u.ldr.st==='ok'?`<img src="../cg/${u.ldr.id}/_portrait.webp" alt="">`:'',mor=Math.max(0,Math.min(1,u.mor/u.mor0));
+  const L=u.ldr&&u.ldr.st==='ok'?`<span class="hr${(u.ldr.g||0)>=100?' full':''}"><img src="../cg/${u.ldr.id}/_portrait.webp" alt=""><i class="hp" style="width:${Math.round((u.ldr.hp==null?1:u.ldr.hp)*100)}%"></i><i class="sg" style="width:${Math.round(u.ldr.g||0)}%"></i></span>`:'',mor=Math.max(0,Math.min(1,u.mor/u.mor0));
   V.ub.className='ub'+(u.side?' foe':'')+(sel===u.id?' sel':'')+(u.st==='rout'?' rout':'');const h=`${L}<i class="g">${RTB.GLY[u.cls]}</i>${u.n}${u.fedT>0?'<span class="fd">▲</span>':''}<span class="m"><i style="width:${mor*100}%"></i></span>`;if(V.ub._h!==h){V.ub.innerHTML=h;V.ub._h=h}})}
 function syncAll(dt){const t=st.t+performance.now()/1000*(phase==='run'?0:1);st.U.forEach(u=>{const V=VS.get(u.id)||unitView(u);syncUnit(V,dt,phase==='run'?st.t:performance.now()/1000)});badges();tot()}
 function tot(){const s=k=>st.U.filter(u=>u.side===k&&RTB.alive(u)).reduce((a,u)=>a+u.n,0);$('#tot .own').textContent=s(0);$('#tot .foe').textContent=s(1)}
@@ -170,12 +205,13 @@ function healFx(u){const [x,z]=ex(u.x,u.y);for(let i=0;i<14;i++){const o=new THR
 const CGS=$('#cgs'),CGP=[0,1,2].map(s=>{const p=document.createElement('div');p.className='cgp s'+s;p.innerHTML='<img alt="">';CGS.appendChild(p);const l=document.createElement('div');l.className='cgl s'+s;l.innerHTML='<b></b><em></em>';document.body.appendChild(l);return{p,l,until:0,t0:0,key:''}});
 let clk=0;const cgOnN=()=>CGP.filter(x=>x.until>clk).length;
 function cgShow(src,nm,t,kind,dur=2.8,key=''){let s=CGP.find(x=>key&&x.key===key&&x.until>clk)||CGP.find(x=>x.until<=clk)||CGP.reduce((a,b)=>a.t0<b.t0?a:b);
- const im=s.p.querySelector('img');im.onerror=()=>{s.until=0};im.src=src;s.l.querySelector('b').textContent=nm;s.l.querySelector('em').textContent=t;s.l.className='cgl on '+kind+' s'+CGP.indexOf(s);s.p.className='cgp on s'+CGP.indexOf(s);s.until=clk+dur;s.t0=clk;s.key=key}
+ const im=s.p.querySelector('img'),L=Array.isArray(src)?src.slice():[src];im.onerror=()=>{if(L.length)im.src=L.shift();else s.until=0};im.src=L.shift();s.l.querySelector('b').textContent=nm;s.l.querySelector('em').textContent=t;s.l.className='cgl on '+kind+' s'+CGP.indexOf(s);s.p.className='cgp on s'+CGP.indexOf(s);s.until=clk+dur;s.t0=clk;s.key=key}
 function cgTick(dt){clk+=dt;CGP.forEach((x,i)=>{if(x.until<=clk&&x.p.className.includes(' on')&&!FZ){x.p.className='cgp s'+i;x.l.className='cgl s'+i}})}
 /* 비상식량 = 오나홀로 가공된 히로인. 먹이면 그 부대 마물에게 쓰이는 CG(G1x_<마물>) — 12/18 확 */
 const FOOD=['generic','generic_b','generic_m3','generic_s3','misaki','koharu','sling','sniper','shizuku','onmyo'],FOODNM={generic:'범용 히로인',generic_b:'범용 히로인',generic_m3:'범용 히로인',generic_s3:'범용 히로인',misaki:'미사키',koharu:'코하루',sling:'슬링',sniper:'스나이퍼',shizuku:'시즈쿠',onmyo:'음양사'};let foodI=0;
 function feedCG(u){const id=FOOD[foodI++%FOOD.length],m={gob:'goblin',orc:'orc',trl:'orc',min:'minotaur'}[u.k]||'goblin';cgShow(`../cg/${id}/G1x_${m}.webp`,FOODNM[id]||id,`비상식량 · ${NM(u.k)}에게 먹힌다`,'feed',3.2)}
 function events(){for(;evI<st.ev.length;evI++){const e=st.ev[evI];if(e.k==='capt'){const c=e.cap;if(c.side===0)cgShow(`../cg/${c.id}/GR1_hum.webp`,c.nm,'부대 붕괴 · 포로로 끌려간다','capt',3,c.id);else cgShow(`../cg/${c.id}/_portrait.webp`,c.nm,'포획','capt',2.4,c.id)}
+  else if(e.k==='skill')skillFx(e);
   else if(e.k==='resc'){const [x,z]=ex(e.x,e.y);num(x,.9,z,'구출 '+e.cap.nm,'say')}}}
 /* ── 카메라 ── */
 const camT=new THREE.Vector3(W/2,0,D/2),camG=new THREE.Vector3(W/2,0,D/2);let camD=12,camFull=12,zoom=1,zoomG=1,userT=0,camDir=new THREE.Vector3(0,.94,.34).normalize();
@@ -214,14 +250,14 @@ function tNames(u){const k=RTB.terrHere(st.terr,u.x,u.y);return k.length?' · <s
 let tiT=0;function tInfo(p,e){const k=RTB.terrHere(st.terr,p.x,p.y),box=$('#tinfo');if(!box)return;box.innerHTML=k.length?k.map(t=>`<b>${RTB.TERR[t].nm}</b> ${RTB.TERR[t].note}`).join('<br>'):'<b>평지</b> 효과 없음';box.style.left=e.clientX+'px';box.style.top=e.clientY+'px';box.className='on';clearTimeout(tiT);tiT=setTimeout(()=>box.className='',2600)}
 function selDraw(){const u=sel!=null&&st.U.find(x=>x.id===sel),box=$('#sel');if(!u||!RTB.alive(u)){box.className='';sel=null;return}
  box.className='on';box.innerHTML=`<div class="nm">${NM(u.k)} ${u.n}${u.ldr&&u.ldr.st==='ok'?` · <span style="color:#f5e2ab">장수 ${u.ldr.nm}</span>`:''}<small>${RTB.CLS[u.cls]}${u.spl?' · 쪼갠 부대':''}${u.fedT>0?' · 먹음(공격↑)':''}${tNames(u)}</small></div>
-  <button data-a="split" ${u.n<10||st.over?'disabled':''}>쪼개기</button><button data-a="feed" ${!(st.feed>0)||st.over||phase!=='run'?'disabled':''}>비상식량 ${st.feed}</button><button data-a="hold" class="${u.hold?'on':''}" ${phase!=='run'?'disabled':''}>버티기</button>`}
+  <button data-a="split" ${u.n<10||st.over?'disabled':''}>쪼개기</button><button data-a="feed" ${!(st.feed>0)||st.over||phase!=='run'?'disabled':''}>비상식량 ${st.feed}</button>${u.ldr&&u.ldr.st==='ok'?`<button data-a="skill" ${(u.ldr.g||0)<100||phase!=='run'?'disabled':''}>${(KIT[u.ldr.id]||[])[4]||'스킬'} ${Math.round(u.ldr.g||0)}%</button>`:''}<button data-a="hold" class="${u.hold?'on':''}" ${phase!=='run'?'disabled':''}>버티기</button>`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a],[data-f],[data-m]');if(!b)return;if(b.dataset.m){if(phase!=='dep')return;MAPK=b.dataset.m;document.querySelectorAll('[data-m]').forEach(x=>x.classList.toggle('on',x===b));buildMap(TERR0());newBattle();return}
  if(b.dataset.f){if(phase!=='dep')return;form=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===b));newBattle();return}
  const a=b.dataset.a,u=sel!=null&&st.U.find(x=>x.id===sel);
  if(a==='go')goRun();else if(a==='auto'){AUTO=!AUTO;if(AUTO&&st)st.U.forEach(x=>{if(x.side===0)x.hold=false});autoDraw()}else if(a==='food'||a==='shield'||a==='decoy'||a==='drink'){if(phase!=='run'||st.over)return;const su=sel!=null&&st.U.find(x=>x.id===sel&&x.side===0&&RTB.alive(x));
   if(a==='drink')doDrink();else if(a==='food'){if(!(st.feed>0))return;if(su)doFeed(su);else pickMode=pickMode==='food'?null:'food'}else if(a==='shield'){if(!(st.shield>0))return;if(su&&RTB.shieldOk(su))doShield(su);else pickMode=pickMode==='shield'?null:'shield'}else{if(!(st.decoy>0))return;pickMode=pickMode==='decoy'?null:'decoy'}foodDraw()}else if(a==='pause'){paused=!paused;b.textContent=paused?'▶':'❚❚'}else if(a==='spd'){spd=spd===1?2:spd===2?4:1;b.textContent='×'+spd}else if(a==='new')newBattle();
  else if(a==='split'&&u){const v=RTB.split(st,u.id);if(v){const V=unitView(v);syncUnit(V,0,st.t);sel=v.id}selDraw()}
- else if(a==='feed'&&u){doFeed(u)}else if(a==='hold'&&u){RTB.order(st,u.id,{hold:!u.hold});selDraw()}
+ else if(a==='feed'&&u){doFeed(u)}else if(a==='skill'&&u){RTB.ldrSkill(st,u.id);selDraw()}else if(a==='hold'&&u){RTB.order(st,u.id,{hold:!u.hold});selDraw()}
  else if(a==='cmd')preCut()});
 
 /* ── 결과 → 포로 CG → 별동대전 ── */
@@ -245,6 +281,7 @@ function frame(ts){requestAnimationFrame(frame);const dt=Math.min(.05,(ts-last)/
  if(phase==='run'&&!paused&&!st.over)for(let i=0;i<spd;i++)RTB.step(st,dt);
  if(phase==='run'){events();spawnFx()}stepFx(dt);syncAll(dt);cgTick(dt);cgK+=((cgOnN()?1:0)-cgK)*Math.min(1,dt*5);GROUND[0].material.opacity=1-.6*cgK;GROUND[1].material.opacity=1-.75*cgK;
  if(phase==='dep'&&AUTO&&autoT>0&&!paused){autoT-=dt;$('#dep .go').textContent='개전 '+Math.ceil(autoT);if(autoT<=0)goRun()}
+ if(st)st.autoSk=AUTO;if(ulbT>0){ulbT-=dt;if(ulbT<=0)ULB.className=''}
  if(phase==='run'&&!AUTO)st.U.forEach(x=>{if(x.side===0&&RTB.active(x)&&!x.ord)x.hold=true});
  for(let i=DECO.length-1;i>=0;i--){const d=DECO[i];if(phase==='run'&&!paused)d.t-=dt;d.o.rotation.z=Math.sin(ts/90)*.15;if(d.t<=0&&!FZ){scene.remove(d.o);DECO.splice(i,1)}}
  if(sel!=null&&ts%500<20)selDraw();if(ts%400<20)foodDraw();

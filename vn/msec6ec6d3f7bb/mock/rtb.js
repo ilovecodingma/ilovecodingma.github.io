@@ -106,9 +106,11 @@ function step(st,dt){W=st.dimW||1000;H=st.dimH||600;if(st.over)return;st.t+=dt;c
   m*=tf(st,t,'take');if(t.st==='rout')m*=1.5;
   const k=m*dt/(Kt.hp*t.q);t.dmg+=k;if(t.st==='rout')u.cap+=k*(K.chase?1:.5);
   if(K.aoe)for(const e of U)if(e!==t&&e.side===t.side&&alive(e)&&dist(e,t)<rad(t)+70)e.dmg+=m*.35*dt/(KIND[e.k].hp*e.q)}
+ for(const u of U)if(u.ldr)ldrGauge(st,u,dt);
  /* 3) 頭数・士気・敗走 */
  for(const u of U){if(!alive(u))continue;const K=KIND[u.k];
   if(u.dmg>0){const before=u.n;u.hpf+=u.dmg;const w=Math.floor(u.hpf);u.hpf-=w;u.n=Math.max(0,u.n-w);u.mor-=u.dmg/Math.max(4,before)*100*1.15}
+  if(u.ldr&&u.ldr.st==='ok'&&u.dmg>0){u.ldr.hp=Math.max(.1,(u.ldr.hp==null?1:u.ldr.hp)-u.dmg/Math.max(1,u.n0)*.6)}/* 12/21 히로인 체력: 부대가 잃는 만큼 조금씩 → 영웅전으로 이어진다 */
   if(u.n<=0){u.st='dead';broke(st,u);continue}if(u.st==='rout')continue;
   {const tm=tMor(st,u);if(tm)u.mor=Math.min(u.mor0,u.mor+tm*dt)}if(u.hitF)u.mor-=3.5*dt;if(u.hitR)u.mor-=7*dt;
   if(!u.dmg){let nd=1e9;for(const e of U)if(e.side!==u.side&&active(e))nd=Math.min(nd,dist(u,e));if(nd>160)u.mor=Math.min(u.mor0,u.mor+3*dt)}
@@ -121,7 +123,7 @@ function step(st,dt){W=st.dimW||1000;H=st.dimH||600;if(st.over)return;st.t+=dt;c
  else if(st.t>240){const p=s=>U.filter(u=>u.side===s&&active(u)).reduce((x,u)=>x+power(u),0)/U.filter(u=>u.side===s).reduce((x,u)=>x+u.n0*Math.sqrt(KIND[u.k].hp*KIND[u.k].atk)*u.q,0);st.over={win:p(0)>=p(1)?0:1,time:1}}}
 /* 結果：敗走した頭数の7割は戻る（案） */
 function result(st){const side=s=>st.U.filter(u=>u.side===s).map(u=>{const fled=u.st==='rout'||u.st==='gone',back=u.st==='dead'?0:fled?Math.round(u.n*.7):u.n;return{id:u.id,k:u.k,n0:u.n0,n:back,fled,dead:u.st==='dead'||back<=0}});
- const caps=st.U.filter(u=>u.ldr).map(u=>{const c=u.ldr,won=st.over&&st.over.win===u.side,f=u.st==='dead'?0:u.n/u.n0;let s=c.st;if(s==='capt')s=won?(u.side===0?'pris':'resc'):'lost';return{id:c.id,nm:c.nm,side:u.side,k:u.k,st:s,hp:s==='ok'?Math.max(.15,f):.3,stage:s==='ok'?gear(f):3}});
+ const caps=st.U.filter(u=>u.ldr).map(u=>{const c=u.ldr,won=st.over&&st.over.win===u.side,f=u.st==='dead'?0:u.n/u.n0;let s=c.st;if(s==='capt')s=won?(u.side===0?'pris':'resc'):'lost';return{id:c.id,nm:c.nm,side:u.side,k:u.k,st:s,hp:s==='ok'?Math.max(.15,c.hp!=null?Math.min(c.hp,Math.max(f,c.hp*.9)):f):.3,stage:s==='ok'?gear(f):3}});
  return{win:st.over?st.over.win===0:false,t:Math.round(st.t),own:side(0),foe:side(1),caps,cap:Math.round(st.U.filter(u=>u.side===0).reduce((a,u)=>a+u.cap,0))}}
 /* 試作「모의전」の筋書き（自分の軍・地形・相手3つ） */
 const DEMO={"own":[{"k":"gob","n":120},{"k":"orc","n":80},{"k":"liz","n":70},{"k":"hrs","n":36},{"k":"hpy","n":40},{"k":"gun","n":50},{"k":"trl","n":12}],"terr":[{"t":"f","x":470,"y":120,"r":85},{"t":"h","x":570,"y":465,"r":95}],"foe":{"A":{"nm":"협회 토벌대","L":[{"k":"h_sw","n":60},{"k":"h_sw","n":60},{"k":"h_sp","n":55},{"k":"h_bw","n":50},{"k":"h_bw","n":40},{"k":"h_mg","n":20}]},"B":{"nm":"백은 기사단 · 성광 교회","L":[{"k":"h_sh","n":50},{"k":"h_sh","n":50},{"k":"h_sp","n":40},{"k":"h_cv","n":26},{"k":"h_cv","n":26},{"k":"h_bw","n":46},{"k":"h_pr","n":16}]},"C":{"nm":"금성 그룹 · 야타가라스","L":[{"k":"h_gn","n":36},{"k":"h_gn","n":36},{"k":"h_mc","n":6},{"k":"h_dr","n":32},{"k":"h_nj","n":28},{"k":"h_sw","n":50},{"k":"h_sh","n":26}]}}};
@@ -143,6 +145,10 @@ function drink(st){if(st.over||!(st.drink>0)||st.drunk)return false;st.drink--;s
 function shieldOk(u){return u&&u.side===0&&active(u)&&(u.k==='orc'||u.k==='trl')}
 function shieldUse(st,id){const u=st.U.find(x=>x.id===id);if(st.over||!(st.shield>0)||!shieldOk(u))return false;st.shield--;u.shT=8;st.ev.push({k:'shield',f:u.id,t:st.t});return true}
 function decoy(st,x,y){if(st.over||!(st.decoy>0))return null;let b=null,bd=420;for(const e of st.U)if(e.side===1&&active(e)){const d=Math.hypot(e.x-x,e.y-y);if(d<bd){bd=d;b=e}}if(!b)return null;st.decoy--;order(st,b.id,{x,y});b.lureT=6;st.ev.push({k:'decoy',f:b.id,x,y,t:st.t});return b}
+/* 12/21 部隊戦のヒロイン奥義（ユーザー「部隊員とヒロインを出す・戦闘中にスキルも」）：将のいる部隊はゲージが溜まる（交戦中 毎秒6、それ以外2.5 ≒ 交戦17秒）。満タンで狙っている敵（無ければ300以内の一番近い敵）に奥義＝最初の頭数の12%（最低3）を倒し士気−22、自分の部隊は士気＋10。st.autoSk が偽なら満タンで待つ（プレイヤーが押す） */
+function ldrGauge(st,u,dt){const L=u.ldr;if(!L||L.st!=='ok'||!active(u))return;const eng=u.tgt!=null&&st.U.some(e=>e.id===u.tgt&&active(e)&&dist(u,e)-rad(u)-rad(e)<(KIND[u.k].rng||8)+6);L.g=Math.min(100,(L.g||0)+dt*(eng?6:2.5));if(L.g>=100&&(st.autoSk!==false||u.side===1))ldrSkill(st,u.id)}
+function ldrSkill(st,id){const u=st.U.find(x=>x.id===id);if(!u||!u.ldr||u.ldr.st!=='ok'||!active(u)||(u.ldr.g||0)<100||st.over)return false;let t=u.tgt!=null&&st.U.find(e=>e.id===u.tgt&&active(e));if(!t){let bd=300;for(const e of st.U)if(e.side!==u.side&&active(e)){const d=dist(u,e);if(d<bd){bd=d;t=e}}}if(!t)return false;
+ const k=Math.min(t.n,Math.max(3,Math.round(t.n0*.12)));t.n-=k;t.mor-=22;u.mor=Math.min(u.mor0,u.mor+10);u.ldr.g=0;st.ev.push({k:'skill',f:u.id,to:t.id,n:k,x:t.x,y:t.y,t:st.t});return true}
 function feed(st,id){const u=st.U.find(x=>x.id===id);if(!u||st.over||u.side!==0||!alive(u)||!(st.feed>0))return false;st.feed--;u.fedT=12;u.mor=Math.min(u.mor0,Math.max(0,u.mor)+40);/* 12/18 確：먹으면 버프(12초 공격 ×1.3)＋병력 회복(처음 수의 15%) */u.healN=Math.min(u.n0-u.n,Math.round(u.n0*.15));u.n+=u.healN;if(u.st==='rout'){u.st='idle';u.ral=1;u.tgt=null}return true}
 /* ── 別働隊戦＝名のある者どうしの戦闘（N対M・片側 最大10）── 12/17 ユーザー「もう少しリアルな感じの戦闘」「1対5・5対5・2:5・3:2 もある」「とりあえず10人まで」
    部隊戦と同じ戦場の上で、ヒロイン・特殊個体が自分で動いて自動で戦う（総力戦型。一騎打ち案・札を並べる案は不採用）。
@@ -226,4 +232,4 @@ function skAI(st){if(st.over||st.pause>0)return;st.auto=false;const U=st.U;
  const m=U.find(u=>!u.side&&u.mon&&!u.down);if(m&&st.feed>0&&m.hp/m.hp0<.5)skFeed(st)}
 function skRun(st,pol,max){while(!st.over&&st.t<(max||400)){if(pol==='smart')skAI(st);skStep(st,.05)}return st}
 function run(st,max){while(!st.over&&st.t<(max||300))step(st,.05);return result(st)}
-return{W,H,DEMO,MAPS,TERR,terrHere,scaleTerr,inShape,gear,feed,drink,shieldOk,shieldUse,decoy,split,sqStage,dMult,SKMAX,skMake,skStep,skUlt,skFeed,skOrder,skIn,skNear,skAI,skRun,CLS,GLY,STRONG,WEAK,KIND,mult,make,step,order,run,result,formation,rad,alive,active,power,dist}});
+return{W,H,ldrSkill,DEMO,MAPS,TERR,terrHere,scaleTerr,inShape,gear,feed,drink,shieldOk,shieldUse,decoy,split,sqStage,dMult,SKMAX,skMake,skStep,skUlt,skFeed,skOrder,skIn,skNear,skAI,skRun,CLS,GLY,STRONG,WEAK,KIND,mult,make,step,order,run,result,formation,rad,alive,active,power,dist}});
