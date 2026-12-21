@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-21 14:00",
+ "updated": "2026-12-21 15:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -31513,6 +31513,58 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/dongji-customs-2026-patjuk-wall-sock-calendar/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "드라이 재뉴어리 한 달 금주 효과",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/dry-january-one-month-quit-drinking-effects/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "스파이더맨 영화 보는 순서",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/spider-man-movies-watch-order/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "GTX-C 노선 현황·정차역",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/gtx-c-line-2026-status-opening-stations/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "2026 크리스마스 날씨·눈 전망",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/white-christmas-2026-seoul-snow-forecast-kma/",
    "registered": "2026-12-21",
    "expires": ""
   },
