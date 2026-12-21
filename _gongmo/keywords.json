@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-21 11:00",
+ "updated": "2026-12-21 12:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -31383,6 +31383,58 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/genesis-gv90-price-trim-release-2026/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "2027 자동차보험료 전망",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/car-insurance-premium-2027-outlook/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "금 투자 방법 비교 2026",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/gold-investment-methods-tax-fee-comparison-2026/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "12월 31일까지 돈 되는 일",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/year-end-dec-31-2026-deadline-checklist-money/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "12월 23일 국회 앞 행진 교통",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/yeouido-national-assembly-dec-23-2026-rally-traffic-control/",
    "registered": "2026-12-21",
    "expires": ""
   },
