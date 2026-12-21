@@ -141,9 +141,9 @@ function skUlt(st,id,tid){const u=st.U.find(x=>x.id===id);if(!u||st.over||u.down
  u.g=0;u.gw=0;u.tgt=t.id;u.ord=null;u.holdT=0;st.ev.push({k:'ult',f:u.id,t:st.t});
  const adj=back=>{const a=back?t.fa+PI:Math.atan2(u.y-t.y,u.x-t.x),d=u.r+t.r+4;u.x=clampN(t.x+Math.cos(a)*d,20,W-20);u.y=clampN(t.y+Math.sin(a)*d,20,H-20);u.fa=Math.atan2(t.y-u.y,t.x-u.x)};
  if(u.mon){u.grd=4;st.U.forEach(e=>{if(e.side!==u.side&&!e.down&&dist(e,u)<300)e.tgt=u.id});st.fx.push({k:'boom',x:u.x,y:u.y,r:130,t:st.t,side:u.side});adj(false);skCut(st,t,u);skHit(st,u,t,u.atk*1.8,{skill:1})}
- else if(u.ty==='mag'){const R=95;st.fx.push({k:'bolt',x1:u.x,y1:u.y,x2:t.x,y2:t.y,t:st.t,side:u.side,big:1},{k:'boom',x:t.x,y:t.y,r:R,t:st.t,side:u.side});for(const e of st.U)if(e.side!==u.side&&!e.down&&dist(e,t)<=R+e.r){skCut(st,e,u);skHit(st,u,e,u.atk*(e===t?2.2:1.7),{skill:1,aoe:1});if(st.over)break}}
- else if(u.ty==='agi'){adj(true);st.fx.push({k:'slash',x:t.x,y:t.y,a:u.fa,t:st.t,side:u.side,big:1});skCut(st,t,u);skHit(st,u,t,u.atk*2.3,{skill:1})}
- else{adj(false);st.fx.push({k:'slash',x:t.x,y:t.y,a:u.fa,t:st.t,side:u.side,big:1});skCut(st,t,u);skHit(st,u,t,u.atk*3,{skill:1});if(!t.boss&&!t.down){const a=Math.atan2(t.y-u.y,t.x-u.x);t.x=clampN(t.x+Math.cos(a)*34,20,W-20);t.y=clampN(t.y+Math.sin(a)*34,20,H-20);t.stun=Math.max(t.stun,.6)}}
+ else if(u.ty==='mag'){const R=95;st.fx.push({k:'bolt',x1:u.x,y1:u.y,x2:t.x,y2:t.y,t:st.t,side:u.side,big:1,f:u.id},{k:'boom',x:t.x,y:t.y,r:R,t:st.t,side:u.side,f:u.id});for(const e of st.U)if(e.side!==u.side&&!e.down&&dist(e,t)<=R+e.r){skCut(st,e,u);skHit(st,u,e,u.atk*(e===t?2.2:1.7),{skill:1,aoe:1});if(st.over)break}}
+ else if(u.ty==='agi'){adj(true);st.fx.push({k:'slash',x:t.x,y:t.y,a:u.fa,t:st.t,side:u.side,big:1,f:u.id});skCut(st,t,u);skHit(st,u,t,u.atk*2.3,{skill:1})}
+ else{adj(false);st.fx.push({k:'slash',x:t.x,y:t.y,a:u.fa,t:st.t,side:u.side,big:1,f:u.id});skCut(st,t,u);skHit(st,u,t,u.atk*3,{skill:1});if(!t.boss&&!t.down){const a=Math.atan2(t.y-u.y,t.x-u.x);t.x=clampN(t.x+Math.cos(a)*34,20,W-20);t.y=clampN(t.y+Math.sin(a)*34,20,H-20);t.stun=Math.max(t.stun,.6)}}
  return true}
 function skFeed(st){const m=st.U.find(u=>u.side===0&&u.mon&&!u.down);if(st.over||!m||!(st.feed>0))return false;st.feed--;const v=Math.round(m.hp0*.35);m.hp=Math.min(m.hp0,m.hp+v);m.g=100;st.fx.push({k:'num',x:m.x,y:m.y-m.r,v:'+'+v,t:st.t,side:0,heal:1});st.ev.push({k:'feed',f:m.id,v,t:st.t});return true}
 function skOrder(st,id,o){const u=st.U.find(x=>x.id===id);if(!u||u.down||u.side!==0)return;if(o.t!=null){const t=st.U.find(x=>x.id===o.t);if(t&&!t.down&&t.side===1){u.ord={t:t.id};u.tgt=t.id;u.holdT=0}}else u.ord={x:clampN(o.x,20,W-20),y:clampN(o.y,20,H-20)}}
@@ -178,7 +178,7 @@ function skStep(st,dt){if(st.over)return;st.t+=dt;st.fx=st.fx.filter(f=>st.t-f.t
   const inR=dist(u,t)<=reach+4;
   if(u.side===1&&!u.boss&&u.g>=100&&inR){u.g=0;u.cast={dur:1};st.tele.push({by:u.id,side:1,t:0,k:'circ',x:t.x,y:t.y,r:52,dur:1,mul:2.4});st.ev.push({k:'warn',f:u.id,t:st.t});continue}
   if(u.side===0&&u.g>=100){u.gw+=dt;if(st.auto&&u.gw>3){skUlt(st,u.id);if(st.over)return;continue}}
-  if(inR&&u.cd<=0){u.cd=u.iv;st.fx.push(u.rng>50?{k:'bolt',x1:u.x,y1:u.y,x2:t.x,y2:t.y,t:st.t,side:u.side}:{k:'slash',x:u.x+(t.x-u.x)*.7,y:u.y+(t.y-u.y)*.7,a:u.fa,t:st.t,side:u.side,big:u.boss?1:0});skHit(st,u,t,u.atk);if(st.over)return}}
+  if(inR&&u.cd<=0){u.cd=u.iv;st.fx.push(u.rng>50?{k:'bolt',x1:u.x,y1:u.y,x2:t.x,y2:t.y,t:st.t,side:u.side,f:u.id}:{k:'slash',x:u.x+(t.x-u.x)*.7,y:u.y+(t.y-u.y)*.7,a:u.fa,t:st.t,side:u.side,big:u.boss?1:0,f:u.id});skHit(st,u,t,u.atk);if(st.over)return}}
  for(let i=0;i<U.length;i++)for(let j=i+1;j<U.length;j++){const a=U[i],b=U[j];if(a.down||b.down)continue;const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||.01,m=a.r+b.r-d;if(m>0){const wa=a.boss||a.cast?0:b.boss||b.cast?1:.5,nx=dx/d,ny=dy/d;a.x-=nx*m*wa;a.y-=ny*m*wa;b.x+=nx*m*(1-wa);b.y+=ny*m*(1-wa)}}
  for(const u of U){u.x=clampN(u.x,u.r+4,W-u.r-4);u.y=clampN(u.y,u.r+4,H-u.r-4)}
  if(st.t>200){const f=s=>{const L=U.filter(u=>u.side===s);return L.reduce((a,u)=>a+u.hp,0)/L.reduce((a,u)=>a+u.hp0,0)};st.over={win:f(0)>=f(1)?0:1,time:1}}}

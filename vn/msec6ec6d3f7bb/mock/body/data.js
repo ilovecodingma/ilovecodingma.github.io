@@ -1,0 +1,45 @@
+/* 몸 엔진に渡すデータ：特性の係数と「掛け方」の行。
+   行を足す＝ジャンルを足す。エンジン（engine.js）には触らない。
+   行に書けるチャンネル：water・food{kcal,kg,abs,germ}・milk{rate,eff}・bleed・mech[{site,mode,I,depth,duty}]・
+   move・sleep・social・air・ctrl・bio{dirt,damp,ute}・psych[{k,I,ctrl}]・drug[{id,mg}]・mana{amb,seal,drain}・work・cond[{cue,lam,rate}] */
+(function (root) {
+  /* 特性 → 体の土台の数字（掛ける。fat・mus・grit は足す）。札の名前は data/traits.js と同じ */
+  const BTRAITS = {
+    살집: { fat: 0.07, metab: 0.95 }, 가녀림: { fat: -0.06, mus: -0.03 }, 거유: { gland: 1.4 }, 소형: {}, 장신: {},
+    튼튼: { heal: 1.3, imm: 1.3, resil: 1.1 }, 허약: { heal: 0.75, imm: 0.7, resil: 0.9 }, 다산: { pelvis: 1.2 },
+    엄살: { pain: 1.5 }, 고마나: { core: 1.5, valve: 1.2 },
+    순종: { resil: 0.8, fear: 1.1 }, 반항: { resil: 1.25, grit: 0 }, 울보: { fear: 1.5, resil: 0.85 }, 꿋꿋: { fear: 0.5, resil: 1.4, grit: 1 },
+    무지: { cog: 0.9, shame: 0.7 }, 총명: { cog: 1.1, shame: 1.2 },
+  };
+  /* 掛け方。lay＝層。knob＝つまみ（範囲と既定）。row(k)＝つまみから刺激を作る */
+  const SIT = {
+    /* 場所 */
+    숙소: { lay: '장소', nm: '숙소', row: () => ({ move: 1, sleep: 1, social: 1, bio: { dirt: 0.05 }, ctrl: 0.6 }) },
+    감옥: { lay: '장소', nm: '감옥', row: () => ({ move: 0.3, sleep: 0.85, social: 0.3, bio: { dirt: 0.4, damp: 0.002 }, psych: [{ k: '공포', I: 0.15, ctrl: 0 }, { k: '고립', I: 0.15, ctrl: 0 }] }) },
+    교배기: { lay: '장소', nm: '교배기 고정', row: () => ({ move: 0.15, sleep: 0.75, social: 0.1, bio: { dirt: 0.4, ute: 0.02 }, work: 300, psych: [{ k: '공포', I: 0.3, ctrl: 0 }, { k: '수치', I: 0.3, ctrl: 0 }] }) },
+    우리: { lay: '장소', nm: '우리', row: () => ({ move: 0.6, sleep: 0.9, social: 0.8, bio: { dirt: 0.6, damp: 0.002 }, psych: [{ k: '수치', I: 0.1, ctrl: 0 }] }) },
+    독방: { lay: '장소', nm: '독방', row: () => ({ move: 0.1, sleep: 0.8, social: 0, bio: { dirt: 0.3 }, psych: [{ k: '고립', I: 0.3, ctrl: 0 }] }) },
+    /* 処遇 */
+    급식_적게: { lay: '급식', nm: '급식 적게', row: () => ({ water: 0.8, food: { kcal: 700, kg: 0.4 } }) },
+    급식_보통: { lay: '급식', nm: '급식 보통', row: () => ({ water: 2, food: { kcal: 1700, kg: 1 } }) },
+    급식_넉넉: { lay: '급식', nm: '급식 넉넉', row: () => ({ water: 2.6, food: { kcal: 2600, kg: 1.5 } }) },
+    급식_숙소: { lay: '급식', nm: '숙소 식사', row: () => ({ water: 2.5, food: { adlib: 1, kg: 1.2 } }) },
+    급식_오물: { lay: '급식', nm: '오물 급식', row: () => ({ water: 1.5, food: { kcal: 1500, kg: 1.2, abs: 0.55, germ: 0.004 }, psych: [{ k: '수치', I: 0.2, ctrl: 0 }] }) },
+    /* 設備 */
+    착유기: { lay: '설비', nm: '착유기 고정', knob: { 세기: [0.2, 1, 0.5] }, row: k => ({ move: 0.15, social: 0.2, sleep: 0.75, milk: { rate: 99, eff: 1 }, mech: [{ site: 'nipple', mode: '마찰', I: 0.15 + 0.3 * k.세기, duty: 0.08 }], bio: { dirt: 0.5 }, psych: [{ k: '수치', I: 0.2, ctrl: 0 }] }) },
+    손착유: { lay: '설비', nm: '손으로 짜기', row: () => ({ milk: { rate: 99, eff: 0.9 }, mech: [{ site: 'nipple', mode: '마찰', I: 0.2, duty: 0.04 }], psych: [{ k: '수치', I: 0.1, ctrl: 0 }] }) },
+    목줄: { lay: '구속', nm: '마력 목줄', row: () => ({ mana: { seal: 1 } }) },
+    /* 投薬 */
+    착유약: { lay: '투약', nm: '착유약', row: () => ({ drug: [{ id: 'milk', mg: 1 }] }) },
+    /* 行為（決まった長さ）。h＝時間 */
+    채찍: { lay: '행위', nm: '채찍', h: 0.5, step: 1 / 12, knob: { 세기: [0.1, 1, 0.5], 멈춤: [0, 1, 0] }, row: k => ({ mech: [{ site: 'back', mode: '타격', I: k.세기, depth: 0.1 + 0.2 * k.세기, duty: 1 }], ctrl: k.멈춤, psych: [{ k: '공포', I: 0.5 * k.세기, ctrl: k.멈춤 }] }) },
+    본보기: { lay: '행위', nm: '본보기 구경', h: 0.5, step: 1 / 12, knob: { 세기: [0.1, 1, 0.7] }, row: k => ({ psych: [{ k: '공포', I: 0.8 * k.세기, ctrl: 0 }] }) },
+    쓰다듬기: { lay: '행위', nm: '달래기', h: 0.5, step: 1 / 12, row: () => ({ psych: [{ k: '안심', I: 0.6 }, { k: '유대', I: 0.3 }], ctrl: 1 }) },
+    채혈: { lay: '행위', nm: '채혈', h: 0.25, step: 1 / 12, knob: { 양: [0.1, 1.5, 0.4] }, row: k => ({ bleed: k.양 / 0.25, psych: [{ k: '공포', I: 0.2, ctrl: 0 }] }) },
+    교살: { lay: '행위', nm: '교살', h: 0.2, step: 1 / 360, knob: { 세기: [0.3, 1, 1] }, row: k => ({ mech: [{ site: 'neck', mode: '교살', I: k.세기 }], psych: [{ k: '공포', I: 1, ctrl: 0 }] }) },
+  };
+  /* つまみに値を入れて刺激の行にする */
+  function row(id, knobs) { const s = SIT[id]; if (!s) throw new Error('없는 상황: ' + id); const k = {}; for (const n in (s.knob || {})) k[n] = knobs && knobs[n] != null ? Math.max(s.knob[n][0], Math.min(s.knob[n][1], knobs[n])) : s.knob[n][2]; return s.row(k); }
+  const API = { BTRAITS, SIT, row };
+  if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.BODYDATA = API;
+})(typeof window !== 'undefined' ? window : this);
