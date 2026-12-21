@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-21 15:00",
+ "updated": "2026-12-21 16:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -31565,6 +31565,32 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/white-christmas-2026-seoul-snow-forecast-kma/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "주식 단타 거래 비용 계산",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/stock-day-trading-fee-tax-cost-calc/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "반값여행 2027 계획·신청",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/half-price-travel-2027-regional-tourism-support-apply/",
    "registered": "2026-12-21",
    "expires": ""
   },

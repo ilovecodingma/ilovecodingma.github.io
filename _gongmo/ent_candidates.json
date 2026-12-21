@@ -1,44 +1,7 @@
 {
- "at": "2026-12-21 14:30",
- "nitems": 518,
+ "at": "2026-12-21 15:30",
+ "nitems": 516,
  "cands": [
-  {
-   "kw": "둠스데이",
-   "nsrc": 8,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 19,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'둠스데이', 개봉주말 북미 5천억원 흥행 수입…할리우드 신기록",
-     "link": "https://www.yna.co.kr/view/AKR20261221002500075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 개봉 4일 차 200만 돌파…올해 최단 기록",
-     "link": "https://www.yna.co.kr/view/AKR20261219038000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[주말극장가] '어벤져스: 둠스데이' 흥행 독주…예매 관객 134만명",
-     "link": "https://www.yna.co.kr/view/AKR20261218041200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 개봉 이틀째 100만 돌파…평가는 엇갈려",
-     "link": "https://www.yna.co.kr/view/AKR20261217180200005"
-    }
-   ]
-  },
   {
    "kw": "결혼",
    "nsrc": 7,
@@ -51,8 +14,13 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 15,
+   "n": 25,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
+    },
     {
      "src": "연합뉴스",
      "title": "트로트 가수 김소유 결혼…\"평생 함께하기로 약속\"",
@@ -67,11 +35,42 @@
      "src": "연합뉴스",
      "title": "MC몽, 내년 1월 여자친구와 비공개로 결혼",
      "link": "https://www.yna.co.kr/view/AKR20261216094500005"
+    }
+   ]
+  },
+  {
+   "kw": "깜짝",
+   "nsrc": 7,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 12,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "딘, 새 싱글 '2:22' 깜짝 발표…서로 다른 면모 담아내",
+     "link": "https://www.yna.co.kr/view/AKR20261217175900005"
     },
     {
      "src": "동아일보",
      "title": "[전문] 허경환, 아빠 된다…결혼·혼전임신 깜짝 발표",
      "link": "https://sports.donga.com/ent/article/all/20261221/135238212/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
+     "link": "https://www.hankyung.com/article/2026120360937"
     }
    ]
   },
@@ -87,7 +86,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -112,22 +111,22 @@
    ]
   },
   {
-   "kw": "어벤져스",
+   "kw": "둠스데이",
    "nsrc": 6,
    "srcs": [
     "뉴시스",
-    "동아일보",
+    "세계일보",
     "연합뉴스",
     "조선일보",
-    "한국경제",
-    "헤럴드경제"
+    "한겨레",
+    "한국경제"
    ],
-   "n": 14,
+   "n": 17,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[박스오피스] '어벤져스' 첫 주말 172만명…'듄'과 극장가 양분",
-     "link": "https://www.yna.co.kr/view/AKR20261221031200005"
+     "title": "'둠스데이', 개봉주말 북미 5천억원 흥행 수입…할리우드 신기록",
+     "link": "https://www.yna.co.kr/view/AKR20261221002500075"
     },
     {
      "src": "연합뉴스",
@@ -182,22 +181,26 @@
    ]
   },
   {
-   "kw": "깜짝",
-   "nsrc": 6,
+   "kw": "허경환",
+   "nsrc": 5,
    "srcs": [
     "SBS",
+    "뉴시스",
     "동아일보",
-    "세계일보",
     "연합뉴스",
-    "조선일보",
-    "한국경제"
+    "조선일보"
    ],
-   "n": 7,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "딘, 새 싱글 '2:22' 깜짝 발표…서로 다른 면모 담아내",
-     "link": "https://www.yna.co.kr/view/AKR20261217175900005"
+     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "허경환, 열애설도 없이 결혼·임신 동시 발표…“저희 세 식구 응원해 달라” [전문]",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135238608/1"
     },
     {
      "src": "동아일보",
@@ -205,14 +208,9 @@
      "link": "https://sports.donga.com/ent/article/all/20261221/135238212/1"
     },
     {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
-     "link": "https://www.hankyung.com/article/2026120360937"
+     "src": "SBS",
+     "title": "허경환, 품절남 된다…비연예인 연인과 결혼·혼전임신 깜짝 발표",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902868&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -226,7 +224,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 12,
+   "n": 10,
    "headlines": [
     {
      "src": "세계일보",
@@ -247,40 +245,6 @@
      "src": "뉴시스",
      "title": "39세 스테파니, 62세 애인과 교제 전 동거 4개월 \"난 사귀는 줄\"",
      "link": "https://www.newsis.com/view/NISX20261221_0003916685"
-    }
-   ]
-  },
-  {
-   "kw": "원이",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "리센느 원이 \"혼란스럽다\"…유튜브서 눈물 고백한 이유",
-     "link": "https://www.hankyung.com/article/202612211904H"
-    },
-    {
-     "src": "세계일보",
-     "title": "리센느 원이 눈물의 휴방 선언…‘안원잘부’ 중단에 팬들 “가장 중요한 걸 놓쳤다”",
-     "link": "https://www.segye.com/newsView/20261221502748"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "리센느 역주행 이끈 ‘안원잘부’ 결국 휴방…원이 “스케줄 내 마음대로 안 돼”",
-     "link": "https://biz.heraldcorp.com/article/10975267"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "리센느 원이 건강 문제로 팬사인회 불참…“갑작스러운 소식, 감기·발열로 휴식 필요”",
-     "link": "https://biz.heraldcorp.com/article/10974742"
     }
    ]
   },
@@ -319,6 +283,108 @@
    ]
   },
   {
+   "kw": "아이유",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "페이커·아이유, 내달 JTBC '냉장고를 부탁해' 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261221069300005"
+    },
+    {
+     "src": "한국경제",
+     "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
+     "link": "https://www.hankyung.com/article/202612147881H"
+    },
+    {
+     "src": "한국경제",
+     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
+     "link": "https://www.hankyung.com/article/202612113787H"
+    },
+    {
+     "src": "SBS",
+     "title": "아이유, 정규 6집 타이틀곡은 'Good girl recipe'…12곡 전곡 단독 작사",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902688&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "데뷔",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 신인 발라드 가수 김아연, 20일 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261218083100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "주우재, 오늘 가수 데뷔…첫 미니앨범 '마이 시트' 발매",
+     "link": "https://www.yna.co.kr/view/AKR20261218053900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] KBS 공채 코미디언 15명 선발…20일 '개그콘서트' 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261217035500005"
+    },
+    {
+     "src": "동아일보",
+     "title": "킥플립, 데뷔 첫 단독 콘서트 투어…오늘(21일) 선예매",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135238942/1"
+    }
+   ]
+  },
+  {
+   "kw": "윤경호",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "윤경호, ‘핑계고’ 접수하고 ‘고딩형사’로 돌아온다",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135238428/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'47세 아역' 윤경호·액션배우 김혜윤…기세 넘치는 '고딩형사' [종합]",
+     "link": "https://www.hankyung.com/article/202612150812H"
+    },
+    {
+     "src": "한국경제",
+     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
+     "link": "https://www.hankyung.com/article/202612150634H"
+    },
+    {
+     "src": "SBS",
+     "title": "새해 첫 코믹 액션 '고딩 형사'…19살 고등학생이 된 윤경호",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894718&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "개월",
    "nsrc": 5,
    "srcs": [
@@ -353,36 +419,36 @@
    ]
   },
   {
-   "kw": "윤경호",
+   "kw": "원이",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "동아일보",
+    "세계일보",
     "조선일보",
-    "한국경제"
+    "한국경제",
+    "헤럴드경제"
    ],
    "n": 8,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "‘핑계고’ 대상 윤경호, 새해엔 ‘고딩형사’로 기세 이어간다",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135235907/1"
-    },
-    {
      "src": "한국경제",
-     "title": "'47세 아역' 윤경호·액션배우 김혜윤…기세 넘치는 '고딩형사' [종합]",
-     "link": "https://www.hankyung.com/article/202612150812H"
+     "title": "리센느 원이 \"혼란스럽다\"…유튜브서 눈물 고백한 이유",
+     "link": "https://www.hankyung.com/article/202612211904H"
     },
     {
-     "src": "한국경제",
-     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
-     "link": "https://www.hankyung.com/article/202612150634H"
+     "src": "세계일보",
+     "title": "리센느 원이 눈물의 휴방 선언…‘안원잘부’ 중단에 팬들 “가장 중요한 걸 놓쳤다”",
+     "link": "https://www.segye.com/newsView/20261221502748"
     },
     {
-     "src": "SBS",
-     "title": "새해 첫 코믹 액션 '고딩 형사'…19살 고등학생이 된 윤경호",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894718&plink=RSSLINK&cooper=RSSREADER"
+     "src": "헤럴드경제",
+     "title": "리센느 역주행 이끈 ‘안원잘부’ 결국 휴방…원이 “스케줄 내 마음대로 안 돼”",
+     "link": "https://biz.heraldcorp.com/article/10975267"
+    },
+    {
+     "src": "뉴시스",
+     "title": "리센느 원이, 결국 유튜브 장기 휴방 \"갑자기 잘돼 너무 혼란\" 눈물",
+     "link": "https://www.newsis.com/view/NISX20261220_0003916595"
     }
    ]
   },
@@ -421,36 +487,36 @@
    ]
   },
   {
-   "kw": "결별",
+   "kw": "고백",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
-    "연합뉴스",
+    "세계일보",
+    "조선일보",
     "한국경제"
    ],
    "n": 7,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "정은채·김충재, 공개 연애 약 3년 만에 결별…\"앞날 응원\"",
-     "link": "https://www.yna.co.kr/view/AKR20261218072300005"
-    },
-    {
      "src": "동아일보",
-     "title": "우주소녀 은서, 결별 후 과감한 시스루 비키니 ‘이 정도였어?’",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135236562/1"
+     "title": "‘손풍기남’ 영수, 13세 연하 여친과 이별 위기 고백 (물어보살)",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135238948/1"
     },
     {
      "src": "한국경제",
-     "title": "정은채·김충재, 공개 연애 3년 만에 '결별'",
-     "link": "https://www.hankyung.com/article/202612188653H"
+     "title": "홍신애 \"난 자랑스러운 암 생존자\" 투병 고백",
+     "link": "https://www.hankyung.com/article/202612036358H"
     },
     {
-     "src": "SBS",
-     "title": "정은채·김충재, 공개 열애 3년 만에 결별…\"서로 응원하는 관계로\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899146&plink=RSSLINK&cooper=RSSREADER"
+     "src": "세계일보",
+     "title": "백지영, 정석원과 결혼 전 임신 고백…“유산 아픔 겪어”",
+     "link": "https://www.segye.com/newsView/20261221502184"
+    },
+    {
+     "src": "뉴시스",
+     "title": "\"자다 깨 울 때도 많았다\"는 한승연…투병 고백 이후 밝은 근황",
+     "link": "https://www.newsis.com/view/NISX20261221_0003917548"
     }
    ]
   },
@@ -489,36 +555,70 @@
    ]
   },
   {
-   "kw": "기록",
+   "kw": "결별",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "정은채·김충재, 공개 연애 약 3년 만에 결별…\"앞날 응원\"",
+     "link": "https://www.yna.co.kr/view/AKR20261218072300005"
+    },
+    {
+     "src": "동아일보",
+     "title": "우주소녀 은서, 결별 후 과감한 시스루 비키니 ‘이 정도였어?’",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135236562/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "정은채·김충재, 공개 연애 3년 만에 '결별'",
+     "link": "https://www.hankyung.com/article/202612188653H"
+    },
+    {
+     "src": "SBS",
+     "title": "정은채·김충재, 공개 열애 3년 만에 결별…\"서로 응원하는 관계로\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899146&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "소속사",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
     "연합뉴스",
     "조선일보",
-    "한겨레",
+    "한국경제",
     "헤럴드경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 개봉 4일 차 200만 돌파…올해 최단 기록",
-     "link": "https://www.yna.co.kr/view/AKR20261219038000005"
+     "title": "[가요소식] 엔플라잉 김재현 사칭 주의보…소속사 \"법적 대응\"",
+     "link": "https://www.yna.co.kr/view/AKR20261216087000005"
     },
     {
-     "src": "한겨레",
-     "title": "‘둠스데이’ 개봉 4일차 200만 돌파…올해 최단 기록",
-     "link": "https://www.hani.co.kr/arti/culture/movie/1292736.html"
+     "src": "한국경제",
+     "title": "\"난 한 마디도\"…지드래곤, 소속사 이적설 부인 속 SNS 보니",
+     "link": "https://www.hankyung.com/article/202612114046H"
     },
     {
      "src": "헤럴드경제",
-     "title": "벌써 200만명? ‘어벤져스: 둠스데이’ 개봉 4일차 흥행몰이…올해 최단 기록",
-     "link": "https://biz.heraldcorp.com/article/10974715"
+     "title": "김윤식, 첫 단독 팬 미팅인데…팬들끼리 ‘난투극’에 소속사 “심려 끼쳐 죄송”",
+     "link": "https://biz.heraldcorp.com/article/10975253"
     },
     {
      "src": "뉴시스",
-     "title": "올리비아 로드리고, '빌보드 200' 통산 6주 1위…자체 최고 기록",
-     "link": "https://www.newsis.com/view/NISX20261221_0003916659"
+     "title": "초유의 팬미팅 난투극…김윤식 소속사 \"진심으로 사과\"",
+     "link": "https://www.newsis.com/view/NISX20261220_0003916472"
     }
    ]
   },
@@ -565,7 +665,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 16,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -590,35 +690,35 @@
    ]
   },
   {
-   "kw": "대상",
+   "kw": "어벤져스",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
-    "동아일보",
     "연합뉴스",
-    "조선일보"
+    "조선일보",
+    "한국경제"
    ],
-   "n": 8,
+   "n": 12,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "울주군민 대상 '신나는 가요무대' 8천300명에 웃음 선사",
-     "link": "https://www.yna.co.kr/view/AKR20261217136300057"
+     "title": "[박스오피스] '어벤져스' 첫 주말 172만명…'듄'과 극장가 양분",
+     "link": "https://www.yna.co.kr/view/AKR20261221031200005"
     },
     {
-     "src": "동아일보",
-     "title": "‘핑계고’ 대상 윤경호, 새해엔 ‘고딩형사’로 기세 이어간다",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135235907/1"
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 개봉 4일 차 200만 돌파…올해 최단 기록",
+     "link": "https://www.yna.co.kr/view/AKR20261219038000005"
     },
     {
-     "src": "뉴시스",
-     "title": "강산에 완벽 오마주 로이킴, 95서울가요제 대상 \"이렇게 긴장한 것 처음\"",
-     "link": "https://www.newsis.com/view/NISX20261220_0003916524"
+     "src": "연합뉴스",
+     "title": "[주말극장가] '어벤져스: 둠스데이' 흥행 독주…예매 관객 134만명",
+     "link": "https://www.yna.co.kr/view/AKR20261218041200005"
     },
     {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스]대상 엉엉 윤경호, 시청률 훨훨 장나라",
-     "link": "https://www.newsis.com/view/NISX20261220_0003916453"
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 개봉 이틀째 100만 돌파…평가는 엇갈려",
+     "link": "https://www.yna.co.kr/view/AKR20261217180200005"
     }
    ]
   },
@@ -656,72 +756,6 @@
    ]
   },
   {
-   "kw": "만명",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[박스오피스] '어벤져스' 첫 주말 172만명…'듄'과 극장가 양분",
-     "link": "https://www.yna.co.kr/view/AKR20261221031200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[주말극장가] '어벤져스: 둠스데이' 흥행 독주…예매 관객 134만명",
-     "link": "https://www.yna.co.kr/view/AKR20261218041200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "빅뱅, 日 도쿄돔서 3일간 16만명 동원…\"소중한 기적\"",
-     "link": "https://www.yna.co.kr/view/AKR20261216077400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이'·'듄 3' 오늘 개봉…208만명 예매",
-     "link": "https://www.yna.co.kr/view/AKR20261216017000005"
-    }
-   ]
-  },
-  {
-   "kw": "데뷔",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 신인 발라드 가수 김아연, 20일 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261218083100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "주우재, 오늘 가수 데뷔…첫 미니앨범 '마이 시트' 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261218053900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] KBS 공채 코미디언 15명 선발…20일 '개그콘서트' 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261217035500005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'음악성 입증' ATRP 1호 걸그룹 나온다…\"내년 1월 데뷔\"",
-     "link": "https://www.hankyung.com/article/202612150197H"
-    }
-   ]
-  },
-  {
    "kw": "연속",
    "nsrc": 4,
    "srcs": [
@@ -751,39 +785,6 @@
      "src": "한국경제",
      "title": "최재명, 팬들과 선한 영향력…2년 연속 장수군에 장학금 전달",
      "link": "https://www.hankyung.com/article/202612189516H"
-    }
-   ]
-  },
-  {
-   "kw": "까지",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "H.O.T.부터 BTS·코르티스까지…K팝 아이돌 30년史 백과사전",
-     "link": "https://www.yna.co.kr/view/AKR20261217060800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "규현, 시각장애 연주자와 4년째 인연…“안내보행까지 완벽하게 해줘”",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135237440/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "김경욱, 베드신 한 번 찍었다가 불륜남 취급…김혜선에 단속 요청 DM까지",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135235884/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"살찌니 노래도 잘 안 돼\"…조째즈, 108㎏까지 찍었더니",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907882"
     }
    ]
   },
@@ -821,40 +822,73 @@
    ]
   },
   {
-   "kw": "아이유",
+   "kw": "임영웅",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
+    "동아일보",
     "연합뉴스",
     "조선일보",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] 임영웅, KBS '더 시즌즈' 신년특집 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261221036500005"
+    },
+    {
+     "src": "동아일보",
+     "title": "임영웅X성시경 듀엣 성사… ‘고막남친’ 대표 코너 ‘두 사람’으로 특급 하모니",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135236028/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "임영웅, 성시경과 드디어 만났다…새해 첫날 특별한 듀엣 (더 시즌즈)",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135236041/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "갤럽 ‘올해를 빛낸 가수’ BTS·임영웅…리센느는 첫 10위권 진입",
+     "link": "https://www.hani.co.kr/arti/culture/music/1292943.html"
+    }
+   ]
+  },
+  {
+   "kw": "흥행",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
     "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "페이커·아이유, 내달 JTBC '냉장고를 부탁해' 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261221069300005"
+     "title": "'둠스데이', 개봉주말 북미 5천억원 흥행 수입…할리우드 신기록",
+     "link": "https://www.yna.co.kr/view/AKR20261221002500075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[주말극장가] '어벤져스: 둠스데이' 흥행 독주…예매 관객 134만명",
+     "link": "https://www.yna.co.kr/view/AKR20261218041200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "누가 나올지 몰라도 지갑 연다…페스티벌 새 흥행 공식 ‘블라인드 티켓’",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135238792/1"
     },
     {
      "src": "한국경제",
-     "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
-     "link": "https://www.hankyung.com/article/202612147881H"
-    },
-    {
-     "src": "한국경제",
-     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
-     "link": "https://www.hankyung.com/article/202612113787H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "아이유, 정규 6집 트랙리스트 공개…타이틀 '굿 걸 레시피'",
-     "link": "https://www.newsis.com/view/NISX20261221_0003916918"
+     "title": "베스티, 또 일내나…'땡큐 베리 머치' 흥행 조짐",
+     "link": "https://www.hankyung.com/article/202612212318H"
     }
    ]
   },
   {
-   "kw": "주말",
+   "kw": "까지",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -866,23 +900,56 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[박스오피스] '어벤져스' 첫 주말 172만명…'듄'과 극장가 양분",
-     "link": "https://www.yna.co.kr/view/AKR20261221031200005"
+     "title": "H.O.T.부터 BTS·코르티스까지…K팝 아이돌 30년史 백과사전",
+     "link": "https://www.yna.co.kr/view/AKR20261217060800005"
     },
     {
      "src": "동아일보",
-     "title": "‘어벤져스: 둠스데이’ 개봉 첫 주말 전체 1위…누적 277만 [DA박스]",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135235888/1"
+     "title": "규현, 시각장애 연주자와 4년째 인연…“안내보행까지 완벽하게 해줘”",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135237440/1"
     },
     {
      "src": "뉴시스",
-     "title": "SBS '8뉴스' 새해 앵커 개편…평일 김용태·주시은, 주말 박현석·박서경",
-     "link": "https://www.newsis.com/view/NISX20261221_0003917107"
+     "title": "\"살찌니 노래도 잘 안 돼\"…조째즈, 108㎏까지 찍었더니",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907882"
     },
     {
-     "src": "뉴시스",
-     "title": "주말 극장 싹쓸이한 '어벤져스:둠스데이' 성탄절 400만 넘는다",
-     "link": "https://www.newsis.com/view/NISX20261221_0003917093"
+     "src": "조선일보",
+     "title": "몬스타엑스, 'K팝 불모지' 캄보디아까지 뚫었다…'믿듣퍼' 확장력 네버엔딩[종합]",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/21/GVSDKNBSGRSTONJTHFSDCYZRGU/"
+    }
+   ]
+  },
+  {
+   "kw": "크리스마",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "임형주, 크리스마스이브 독창회…캐럴·K팝 등 장르 망라",
+     "link": "https://www.yna.co.kr/view/AKR20261217051700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "크리스마스 공연 여는 나윤선 \"음악이 점점 더 좋아져요\"",
+     "link": "https://www.yna.co.kr/view/AKR20261216143700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "美 빌보드 휩쓴 캐럴…'크리스마스 여왕' 머라이어 캐리 또 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261216065600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘아이돌픽’ 강다니엘, 크리스마스를 함께 보내고 싶은 아이돌 1위",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135236930/2"
     }
    ]
   },
@@ -920,35 +987,35 @@
    ]
   },
   {
-   "kw": "촬영",
+   "kw": "공연",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
     "동아일보",
-    "세계일보",
-    "연합뉴스"
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "BTS 촬영·나영석 가교…이상용 대표, 강원 고성 명예군민 됐다",
-     "link": "https://www.yna.co.kr/view/AKR20261221067100062"
+     "title": "소아암 투병했던 가수 에반, 서울대어린이병원에 공연 선물",
+     "link": "https://www.yna.co.kr/view/AKR20261218048000530"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "크리스마스 공연 여는 나윤선 \"음악이 점점 더 좋아져요\"",
+     "link": "https://www.yna.co.kr/view/AKR20261216143700005"
     },
     {
      "src": "동아일보",
-     "title": "아내, 이혼 요구하더니 촬영 중단까지…“솔루션 안 받을 것” (결혼 지옥)",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135235880/1"
+     "title": "하하·사이먼 도미닉도 울상…공연 시장도 ‘부익부 빈익빈’",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135238825/1"
     },
     {
-     "src": "동아일보",
-     "title": "‘결혼지옥’ 아내, 촬영 중 이혼 선언…“프로그램 끝나면 서류 정리하자”",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135235866/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "여자친구 소원, 연습생 시절 아세톤 테러 당했다…“촬영 못 가게 하려고”",
-     "link": "https://www.segye.com/newsView/20261218504258"
+     "src": "한국경제",
+     "title": "방탄소년단, 내년 日 국립경기장서 7회 공연…'사상 최초'",
+     "link": "https://www.hankyung.com/article/202612147238H"
     }
    ]
   },
@@ -986,6 +1053,105 @@
    ]
   },
   {
+   "kw": "파격",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "머리부터 발끝까지 한껏 꾸몄네…이세돌, 파격 변신 (어른왕자)",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135238813/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "오선, 뮤직비디오 무려 5개…'숨, 을' 파격 프로모션",
+     "link": "https://www.hankyung.com/article/202612212292H"
+    },
+    {
+     "src": "세계일보",
+     "title": "스테파니, 23살 연상 남친과 파격 러브스토리 “사귀기 전 이미 4개월 동거”",
+     "link": "https://www.segye.com/newsView/20261221501903"
+    },
+    {
+     "src": "세계일보",
+     "title": "송혜교·공유, 결국 선 넘었다…파격 베드신에 시청자 '깜짝'",
+     "link": "https://www.segye.com/newsView/20261221501826"
+    }
+   ]
+  },
+  {
+   "kw": "직접",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "“직접 노래 배달 왔어요”…장한별, 팬 이름 부르고 노래 선물",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135238774/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "비밀 모임 폭로했다가 유튜브 중단?…타일러, 직접 입 열었다",
+     "link": "https://www.hankyung.com/article/202612100928H"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
+     "link": "https://www.hankyung.com/article/2026120360727"
+    },
+    {
+     "src": "뉴시스",
+     "title": "태연 \"친오빠 군에서 내 이야기 안 해…내가 직접 공개\"",
+     "link": "https://www.newsis.com/view/NISX20261220_0003916404"
+    }
+   ]
+  },
+  {
+   "kw": "혼전임신",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[전문] 허경환, 아빠 된다…결혼·혼전임신 깜짝 발표",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135238212/1"
+    },
+    {
+     "src": "SBS",
+     "title": "허경환, 품절남 된다…비연예인 연인과 결혼·혼전임신 깜짝 발표",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902868&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "\"너 여자 있잖아\" 설운도, 허경환 결혼·혼전임신 예견 적중",
+     "link": "https://www.newsis.com/view/NISX20261221_0003917676"
+    },
+    {
+     "src": "조선일보",
+     "title": "[단독] '혼전임신' 허경환♥예비신부, 예식장도 안 구했다..\"양가 상견례만 마쳐\"",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/21/HE4GCZDEMZQWCZJXHEZDGMRXMI/"
+    }
+   ]
+  },
+  {
    "kw": "사과",
    "nsrc": 4,
    "srcs": [
@@ -1015,105 +1181,6 @@
      "src": "뉴시스",
      "title": "서장훈, '싸구려 식당' 발언 후 결국 90도 사과",
      "link": "https://www.newsis.com/view/NISX20261221_0003916712"
-    }
-   ]
-  },
-  {
-   "kw": "이유",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "40살 넘어 “입대할게요”…페미니스트 평화주의자가 총 든 이유 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1292559.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "리센느 원이 \"혼란스럽다\"…유튜브서 눈물 고백한 이유",
-     "link": "https://www.hankyung.com/article/202612211904H"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
-    },
-    {
-     "src": "뉴시스",
-     "title": "K팝이 이끈 美 CD 부활…Z세대가 음반 사 모으는 이유",
-     "link": "https://www.newsis.com/view/NISX20261221_0003917581"
-    }
-   ]
-  },
-  {
-   "kw": "파격",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "오선, 뮤직비디오 무려 5개…'숨, 을' 파격 프로모션",
-     "link": "https://www.hankyung.com/article/202612212292H"
-    },
-    {
-     "src": "세계일보",
-     "title": "스테파니, 23살 연상 남친과 파격 러브스토리 “사귀기 전 이미 4개월 동거”",
-     "link": "https://www.segye.com/newsView/20261221501903"
-    },
-    {
-     "src": "세계일보",
-     "title": "송혜교·공유, 결국 선 넘었다…파격 베드신에 시청자 '깜짝'",
-     "link": "https://www.segye.com/newsView/20261221501826"
-    },
-    {
-     "src": "SBS",
-     "title": "진지해서 더 웃기다…'SBS연예대상' MC 주우재, 단발 휘날리며 '최성곤' 파격 변신",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894418&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "만원",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
-    },
-    {
-     "src": "세계일보",
-     "title": "조혜련에게 축의금으로 건넨 1020만원 알고 보니…강호동 재력 재조명",
-     "link": "https://www.segye.com/newsView/20261218512255"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "김선근, 아나운서 퇴사 후 카드론 8900만원…“전업주부 아내는 쓰리잡”",
-     "link": "https://biz.heraldcorp.com/article/10975241"
-    },
-    {
-     "src": "뉴시스",
-     "title": "박경혜, 14평 성북구 집 월세 71만원 \"주차비 포함\"",
-     "link": "https://www.newsis.com/view/NISX20261221_0003916842"
     }
    ]
   },
@@ -1151,6 +1218,39 @@
    ]
   },
   {
+   "kw": "임신",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "허경환, 열애설도 없이 결혼·임신 동시 발표…“저희 세 식구 응원해 달라” [전문]",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135238608/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "백지영, 정석원과 결혼 전 임신 고백…“유산 아픔 겪어”",
+     "link": "https://www.segye.com/newsView/20261221502184"
+    },
+    {
+     "src": "조선일보",
+     "title": "허경환, 비연예인과 결혼·혼전 임신 깜짝 발표…“결혼 준비 중 새 생명 찾아와”",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/21/G5RTANJTHFSDQZBUMFSTKZRRMU/"
+    }
+   ]
+  },
+  {
    "kw": "신기록",
    "nsrc": 4,
    "srcs": [
@@ -1184,6 +1284,39 @@
    ]
   },
   {
+   "kw": "기록",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 개봉 4일 차 200만 돌파…올해 최단 기록",
+     "link": "https://www.yna.co.kr/view/AKR20261219038000005"
+    },
+    {
+     "src": "한겨레",
+     "title": "‘둠스데이’ 개봉 4일차 200만 돌파…올해 최단 기록",
+     "link": "https://www.hani.co.kr/arti/culture/movie/1292736.html"
+    },
+    {
+     "src": "뉴시스",
+     "title": "올리비아 로드리고, '빌보드 200' 통산 6주 1위…자체 최고 기록",
+     "link": "https://www.newsis.com/view/NISX20261221_0003916659"
+    },
+    {
+     "src": "조선일보",
+     "title": "'둠스데이' 첫 주말 277만명 돌파..'왕사남' '오디세이' 첫 주말 기록 뛰어 넘었다",
+     "link": "https://www.chosun.com/entertainments/movie/2026/12/21/GFQTAMRQMU3DSYZQMMZDEMRUGQ/"
+    }
+   ]
+  },
+  {
    "kw": "성시경",
    "nsrc": 4,
    "srcs": [
@@ -1213,138 +1346,6 @@
      "src": "조선일보",
      "title": "임영웅, 성시경 만났다..새해 첫 '고막남친' 출격[공식]",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/21/MY2DOY3DGQ4DGM3FGJRDAYJUMY/"
-    }
-   ]
-  },
-  {
-   "kw": "받았다",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "건강정보프로그램 관련 상품 구매자 85% \"방송 영향 받았다\"",
-     "link": "https://www.yna.co.kr/view/AKR20261217181200017"
-    },
-    {
-     "src": "한국경제",
-     "title": "전도연, 또 '여우주연상' 받았다…'가능한 사랑' NYFCO 3관왕",
-     "link": "https://www.hankyung.com/article/2026121506557"
-    },
-    {
-     "src": "뉴시스",
-     "title": "생일 맞은 양세찬, 55만원짜리 순금 케이크 받았다",
-     "link": "https://www.newsis.com/view/NISX20261221_0003916971"
-    },
-    {
-     "src": "조선일보",
-     "title": "유재석이 주는 현금, '신세계 재벌 3세' 애니가 받았다..\"다 쓸어가네\" [핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/21/HBRDQYZYHEYTMYTBMRSWEZDFMI/"
-    }
-   ]
-  },
-  {
-   "kw": "김충재",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "정은채·김충재, 공개 연애 약 3년 만에 결별…\"앞날 응원\"",
-     "link": "https://www.yna.co.kr/view/AKR20261218072300005"
-    },
-    {
-     "src": "한국경제",
-     "title": "정은채·김충재, 공개 연애 3년 만에 '결별'",
-     "link": "https://www.hankyung.com/article/202612188653H"
-    },
-    {
-     "src": "SBS",
-     "title": "정은채·김충재, 공개 열애 3년 만에 결별…\"서로 응원하는 관계로\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899146&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "정은채와 헤어진 김충재…결별 보도 하루 만에 '활짝'",
-     "link": "https://www.newsis.com/view/NISX20261220_0003916185"
-    }
-   ]
-  },
-  {
-   "kw": "세계",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "작년 韓 음악 저작권료 징수액 약 4천억원…2년 연속 세계 11위",
-     "link": "https://www.yna.co.kr/view/AKR20261218053600005"
-    },
-    {
-     "src": "한겨레",
-     "title": "“세계 고서적상과 수집가들이 찾는 ‘삼례’ 꿈꿉니다”",
-     "link": "https://www.hani.co.kr/arti/culture/book/1292833.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "이브, 전 세계 30개 도시 물들였다…서울서 투어 피날레",
-     "link": "https://www.hankyung.com/article/202612012830H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김준호♥김지민, 결혼식 하객 1200명 \"전 세계 재혼 중 가장 화려\"",
-     "link": "https://www.newsis.com/view/NISX20261221_0003916942"
-    }
-   ]
-  },
-  {
-   "kw": "이야기",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "전무송이 들려주는 충무로 이야기…'서울 액터스 나이트'",
-     "link": "https://www.yna.co.kr/view/AKR20261218053300005"
-    },
-    {
-     "src": "한겨레",
-     "title": "고자극 설정? 만만찮은 십대 속내 파고든 꽉 짜인 이야기",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1292734.html"
-    },
-    {
-     "src": "SBS",
-     "title": "61만 원 빼앗으려 일면식 없는 여성 살해…'궁금한 이야기Y', 강도 살인범 지성오 행적 추적",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899077&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "태연 \"친오빠 군에서 내 이야기 안 해…내가 직접 공개\"",
-     "link": "https://www.newsis.com/view/NISX20261220_0003916404"
     }
    ]
   }
