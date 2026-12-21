@@ -9,8 +9,8 @@ export const KIT={
  nana:['나나','agi','dagger','dagger','정령 난무',0x8fe8d4],      // 정령사, _battle: 쌍단검
  shizuku:['시즈쿠','mag','staff','','물의 장막',0x5aa8ff],        // 水無月: 물
  saint:['성녀','mag','cross','','성광',0xffe28a],                 // 은 십자가
- priest:['사제','mag','rosary','','기도의 빛',0xffc4dc],          // 나무 묵주
- slayer:['슬레이어','str','katana','','발도 일섬',0xf4f0ff],      // 검술 도장
+ priest:['사제','mag','rosary','','기도의 빛',0xffc4dc,'heal'],  // 기도 → 전원 22% + 기절 풀기          // 나무 묵주
+ slayer:['슬레이어','str','sword','','대검 돌격',0x5aa0ff],      // UL1: 푸른 대검 돌진      // 검술 도장
  onmyo:['음양사','mag','talis','','식신 소환',0xff5a4a],          // 式札
  koharu:['코하루','mag','wand','','봄바람',0xffd2a0],
  lieutenant:['클레어','agi','pistol','','일제 사격',0xe8c070],    // 군복 부관
@@ -23,7 +23,7 @@ export const KIT={
  hero:['국민 용사','str','holy','','성검 해방',0xffe07a],         // 빛나는 성검
  sniper:['저격수 시온','mag','rifle','','헤드샷',0xc9a0ff,'','',640], // 9번째 칸=사거리(기본 원거리 190, 전장 폭 1000)       // 라이플
  misaki:['교관 미사키','str','baton','','특훈 지도',0xf0f0f0],    // 교관, 호루라기
- ayame:['零式 아야메','mag','','','폭주',0xd070ff,'magic'],               // 맨손 초능력
+ ayame:['零式 아야메','str','','','파쇄권',0xd070ff,'smash'],      // UL1: 맨주먹 타격·바닥 깨짐(육체파, 마법 없음)               // 맨손 초능력
  mecha_y:['킨조 아이리','mag','cannon','','레일건',0xffd23a],
  mecha_r:['모미지 카렌','str','mblade','','플라즈마 블레이드',0xff3a3a],
  mecha_b:['아오이 시온','agi','mblade','mblade','쌍검 돌격',0x3a8aff],
@@ -39,31 +39,31 @@ export const KIT={
  generic_s:['범용 고급 1','mag','staff','','마력 폭발',0xb0a0ff],
  generic_s2:['범용 고급 2','mag','staff','','마력 폭발',0xb0a0ff],
  generic_s3:['범용 고급 3','mag','staff','','마력 폭발',0xb0a0ff],
- nurse:['간호사','mag','syringe','','응급 주사',0xff9ab0],
+ nurse:['간호사','mag','pistol','','회복진',0x7aff9a,'heal'],     // UL1: 두 팔 올려 초록 회복진 → 아군 전원 30% 회복
  researcher:['연구원','mag','board','','분석 폭발',0x7ae0ff],
- doctor:['의사','agi','scalpel','scalpel','집도',0xe8f0ff],
+ doctor:['의사','mag','scalpel','','재생 시술',0xb070ff,'heal'], // UL1: 손바닥 보라 섬광 → 가장 다친 아군 60% + 전원 10%
  // 프리(하청·알바)
- cleaner:['던전 청소부','str','mop','','대청소',0x9ad0e0],
+ cleaner:['던전 청소부','str','mop','','대청소',0xb070ff],     // UL1: 보라 밀대
  errand:['심부름꾼','agi','knife','','배달 완료',0xe0e0e0],
  bait:['미끼꾼','agi','knife','','도발',0xffb0a0],
  porter:['짐꾼','str','club','','짐 내던지기',0xc8a070],
  carver:['해체사','agi','cleaver','knife','해체',0xff6a5a],
- subject:['치험 알바','agi','','','발버둥',0xc0e0ff],
+ subject:['치험 알바','str','','','약물 폭주',0xc0e0ff],
  intern:['인턴','mag','book','','교본 낭독',0x8ab4ff],
  scout:['정찰','str','pole','','장대 휘두르기',0xc8b080],
  streamer:['스트리머','agi','stick','','생방송 플래시',0xff6ad0],
  reporter:['기자','mag','camera','','특종 플래시',0xffffff],
- debtor:['채무자','agi','','','몸부림',0xd0d0d0],
+ debtor:['채무자','str','','','빚더미 몸빵',0xd0d0d0],
  indie:['무소속 헌터','agi','sword','','속도 베기',0xd8e4f0],
  looter:['전리품 줍기','str','club','','자루 휘두르기',0xb8a070],
- medic:['응급 하청','mag','syringe','','진통 주사',0xff7a7a],
+ medic:['응급 하청','mag','pistol','','응급 처치',0xffe060,'heal'], // UL1: 무릎 꿇고 바닥 짚어 노란 빛기둥 → 전원 20% + 기절 풀기
  mapper:['지도 작성','mag','board','','측량',0xe0d090],
  trapper:['함정 밟기','agi','knife','','함정 발동',0xd0a060],
- cook:['취사 일당','str','ladle','pot','냄비 강타',0xffb060],
+ cook:['취사 일당','str','ladle','pot','국자 강타',0xffd040],   // UL1: 노란 국자
  sweeper:['오물 처리','str','shovel','','삽질',0xc8b040],
  tamer:['먹이 견습','agi','whip','','사역마 돌격',0xd07050,'beast','wolf'], // 魔物使い見習い
  runner:['게이트 전령','agi','','','질주 차기',0xff5a5a],
- healer_f:['F급 힐러','mag','staff','','싸구려 축복',0xfff0b0],
+ healer_f:['F급 힐러','mag','staff','','싸구려 축복',0xfff0b0,'heal'], // 플라스틱 지팡이 → 전원 12%
  archer_f:['F급 궁수','mag','','bow','마지막 세 발',0x9ad080],
  tank_f:['F급 몸빵','str','club','shield','몸통 박치기',0xc0a080],
  washer:['장비 세척','str','brush','','박박 문지르기',0x80c8ff],
@@ -73,8 +73,8 @@ export const KIT={
  runaway_h:['무등록 헌터','agi','knife','','막찌르기',0xc0c0c0],
  gambler:['빚쟁이','mag','cards','','올인',0xffd040],
  trainee_f:['낙제생','str','bokken','','연습 베기',0xe0c890],
- toy_s:['휴게실 비품','agi','','','발버둥',0xffc0d0],
- toy_s2:['레이드 알바','agi','','','발버둥',0xffc0d0],
+ toy_s:['휴게실 비품','mag','','','응원 파티',0xffc0d0],
+ toy_s2:['레이드 알바','agi','pistol','','조명탄 일제사격',0xffc0d0],
  gymnast:['체조선수','agi','','','회전 차기',0xff9ad0,'spin'],
  warden:['간수장','str','','','',0xffd040]
 };

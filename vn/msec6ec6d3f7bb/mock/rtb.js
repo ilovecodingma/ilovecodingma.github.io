@@ -146,8 +146,10 @@ function shieldOk(u){return u&&u.side===0&&active(u)&&(u.k==='orc'||u.k==='trl')
 function shieldUse(st,id){const u=st.U.find(x=>x.id===id);if(st.over||!(st.shield>0)||!shieldOk(u))return false;st.shield--;u.shT=8;st.ev.push({k:'shield',f:u.id,t:st.t});return true}
 function decoy(st,x,y){if(st.over||!(st.decoy>0))return null;let b=null,bd=420;for(const e of st.U)if(e.side===1&&active(e)){const d=Math.hypot(e.x-x,e.y-y);if(d<bd){bd=d;b=e}}if(!b)return null;st.decoy--;order(st,b.id,{x,y});b.lureT=6;st.ev.push({k:'decoy',f:b.id,x,y,t:st.t});return b}
 /* 12/21 部隊戦のヒロイン奥義（ユーザー「部隊員とヒロインを出す・戦闘中にスキルも」）：将のいる部隊はゲージが溜まる（交戦中 毎秒6、それ以外2.5 ≒ 交戦17秒）。満タンで狙っている敵（無ければ300以内の一番近い敵）に奥義＝最初の頭数の12%（最低3）を倒し士気−22、自分の部隊は士気＋10。st.autoSk が偽なら満タンで待つ（プレイヤーが押す） */
-function ldrGauge(st,u,dt){const L=u.ldr;if(!L||L.st!=='ok'||!active(u))return;const eng=u.tgt!=null&&st.U.some(e=>e.id===u.tgt&&active(e)&&dist(u,e)-rad(u)-rad(e)<(KIND[u.k].rng||8)+6);L.g=Math.min(100,(L.g||0)+dt*(eng?6:2.5));if(L.g>=100&&(st.autoSk!==false||u.side===1))ldrSkill(st,u.id)}
+function ldrGauge(st,u,dt){const L=u.ldr;if(!L||L.st!=='ok'||!active(u))return;const eng=u.tgt!=null&&st.U.some(e=>e.id===u.tgt&&active(e)&&dist(u,e)-rad(u)-rad(e)<(KIND[u.k].rng||8)+6);L.g=Math.min(100,(L.g||0)+dt*(eng?11:5));/* 12/21 사용자「부대전에도 스킬을」: 싸우는 중 약 9초, 이동 중 20초 */if(L.g>=100&&(st.autoSk!==false||u.side===1))ldrSkill(st,u.id)}
 function ldrSkill(st,id){const u=st.U.find(x=>x.id===id);if(!u||!u.ldr||u.ldr.st!=='ok'||!active(u)||(u.ldr.g||0)<100||st.over)return false;let t=u.tgt!=null&&st.U.find(e=>e.id===u.tgt&&active(e));if(!t){let bd=300;for(const e of st.U)if(e.side!==u.side&&active(e)){const d=dist(u,e);if(d<bd){bd=d;t=e}}}if(!t)return false;
+ const E=SKEF[u.ldr.id];if(E&&E.k==='heal'){if(!st.U.some(o=>o.side===u.side&&active(o)&&dist(o,u)<260&&o.n<o.n0*.9))return false;/* 다친 아군이 없으면 아껴 둔다 */let tot=0;for(const o of st.U)if(o.side===u.side&&active(o)&&dist(o,u)<260){const h=Math.min(o.n0-o.n,Math.max(1,Math.round(o.n0*(E.all||.1)*.6)));o.n+=h;tot+=h;o.mor=Math.min(o.mor0,o.mor+12)}u.ldr.g=0;st.ev.push({k:'skill',f:u.id,to:u.id,n:tot,heal:1,x:u.x,y:u.y,t:st.t});return true}/* 12/21 회복 장수: 주변 아군 부대 병력·사기 회복 */
+ if(E&&(E.k==='rain'||E.k==='flash')){for(const o of st.U)if(o.side!==u.side&&active(o)&&o!==t&&dist(o,t)<180){o.n-=Math.min(o.n,Math.max(1,Math.round(o.n0*.05)));o.mor-=E.k==='flash'?18:8}}
  const k=Math.min(t.n,Math.max(3,Math.round(t.n0*.12)));t.n-=k;t.mor-=22;u.mor=Math.min(u.mor0,u.mor+10);u.ldr.g=0;st.ev.push({k:'skill',f:u.id,to:t.id,n:k,x:t.x,y:t.y,t:st.t});return true}
 function feed(st,id){const u=st.U.find(x=>x.id===id);if(!u||st.over||u.side!==0||!alive(u)||!(st.feed>0))return false;st.feed--;u.fedT=12;u.mor=Math.min(u.mor0,Math.max(0,u.mor)+40);/* 12/18 確：먹으면 버프(12초 공격 ×1.3)＋병력 회복(처음 수의 15%) */u.healN=Math.min(u.n0-u.n,Math.round(u.n0*.15));u.n+=u.healN;if(u.st==='rout'){u.st='idle';u.ral=1;u.tgt=null}return true}
 /* ── 別働隊戦＝名のある者どうしの戦闘（N対M・片側 最大10）── 12/17 ユーザー「もう少しリアルな感じの戦闘」「1対5・5対5・2:5・3:2 もある」「とりあえず10人まで」
@@ -157,18 +159,105 @@ function feed(st,id){const u=st.U.find(x=>x.id===id);if(!u||st.over||u.side!==0|
 const DBEAT={str:'agi',agi:'mag',mag:'str'},dMult=(a,b)=>DBEAT[a]===b?1.5:DBEAT[b]===a?.7:1,SKMAX=10;
 function sqStage(f){if(f.mon||f.nostage)return 0;if(f.down)return 3;return Math.max(f.st0||0,gear(f.hp/f.hp0))}
 const dRnd=st=>(st.seed=st.seed*16807%2147483647)/2147483647,clampN=(v,a,b)=>Math.max(a,Math.min(b,v));
+/* 12/21 스킬 효과(사용자「간호사는 회복, CG 에 맞춰 스킬을 짜」, 개발 UL1 장면 기준). 표에 없는 히로인은 형(힘·속·마)대로 공격.
+   heal=아군 회복(all 전원·one 가장 다친 한 명), holy=공격+아군 회복, rain=넓은 범위 공격, flash=범위 기절, stun 풀기 cl */
+const SKEF={nurse:{k:'heal',all:.3},doctor:{k:'heal',one:.6,all:.1},medic:{k:'heal',all:.2,cl:1},healer_f:{k:'heal',all:.12},priest:{k:'heal',all:.22,cl:1},
+ saint:{k:'holy',all:.12},miko2:{k:'rain'},archer_f:{k:'rain'},mecha_o:{k:'rain'},lamp:{k:'flash'},reporter:{k:'flash'},streamer:{k:'flash'}};
+/* 12/21 합동 스킬·클래스 조합: 표는 sd/skills.js (브라우저는 전역 SKL, node 는 require) */
+function SKLget(){if(typeof SKL!=='undefined')return SKL;try{return typeof require==='function'?require('./sd/skills.js'):null}catch(e){return null}}
+function skJointTry(st,u){const K=SKLget();if(!K||!st.joint||!st.joint.length||u.side||u.mon)return false;
+ for(const k of st.joint){const j=K.JOINT.find(x=>x.k===k);if(!j||!j.m.includes(u.hid))continue;const P=j.m.map(h=>st.U.find(x=>!x.side&&x.hid===h));if(P.some(p=>!p||p.down)||(st.jUsed||(st.jUsed={}))[k]||!P.some(p=>p.hp/p.hp0<.35))continue;/* 12/21 사용자「합동은 한 번만」「한쪽이 위험할 때」: 짝 중 한 명 체력 35% 밑이면 게이지 상관없이, 한 전투 한 번 */st.jUsed[k]=1;
+  const t=st.U.find(x=>x.id===u.tgt&&!x.down&&x.side)||skNear(st,u);if(!t)return false;P.forEach(p=>{p.tgt=t.id;p.ord=null;p.stun=0});
+  st.ev.push({k:'joint',f:P[0].id,f2:P[1].id,j:j.k,nm:j.nm,to:t.id,t:st.t});st.pause=Math.max(st.pause,.6);const atk=(P[0].atk+P[1].atk)/2,al=st.U.filter(e=>!e.side&&!e.down);
+  for(const part of j.ef.split(';')){const [e,a,b]=part.split(':');
+   if(e==='hit'){skCut(st,t,u);skHit(st,u,t,atk*+a,{skill:1});st.fx.push({k:'slash',x:t.x,y:t.y,a:u.fa,t:st.t,side:0,big:1,f:u.id})}
+   else if(e==='aoe'){const R=+b||120;st.fx.push({k:'boom',x:t.x,y:t.y,r:R,t:st.t,side:0,f:u.id});for(const x of st.U)if(x.side&&!x.down&&dist(x,t)<=R+x.r){skCut(st,x,u);skHit(st,u,x,atk*+a,{skill:1,aoe:1});if(st.over)break}}
+   else if(e==='heal'){const H=(x,f)=>{const v=Math.min(x.hp0-x.hp,Math.round(x.hp0*f*(st.healM||1)));if(v>0){x.hp+=v;st.fx.push({k:'num',x:x.x,y:x.y-x.r,v,t:st.t,side:0,heal:1,big:1})}};if(a==='one'){const lo=al.slice().sort((p,q)=>p.hp/p.hp0-q.hp/q.hp0)[0];if(lo)H(lo,+b)}else al.forEach(x=>H(x,+b))}
+   else if(e==='cl')al.forEach(x=>x.stun=0);
+   else if(e==='stun'||e==='slow'){for(const x of st.U)if(x.side&&!x.down&&dist(x,t)<=140)x.stun=Math.max(x.stun,(+a||1)*(e==='slow'?.4:1)*(x.boss?.6:1))}
+   else if(e==='buf')al.forEach(x=>{x.atk=Math.round(x.atk*Math.min(1.15,+a||1))});
+   if(st.over)break}
+  return true}
+ return false}
+/* 12/21 스킬1·스킬2(skills.js SK): 쿨이 돌면 알아서 씀. 효과 코드는 skills.js 머리말과 같다. 상태는 u.bf={atk,grd,mk:[배율,끝시각]}, 지속 피해 u.dot, 느림 u.slowT */
+const SKCD=[0,8,14];
+function bfv(st,u,k){const b=u.bf&&u.bf[k];return b&&b[1]>st.t?b[0]:1}
+function skEfOk(st,u,t,ef){const al=st.U.filter(e=>e.side===u.side&&!e.down);if(/^heal:one/.test(ef))return al.some(e=>e.hp/e.hp0<.7);if(/^heal/.test(ef))return al.filter(e=>e.hp/e.hp0<.85).length>=Math.min(2,al.length);if(/^(hit|aoe|stun|mark|slow|dash|pet)/.test(ef))return t&&dist(u,t)<=u.r+t.r+Math.max(u.rng,40)+30;return t&&dist(u,t)<260}
+function skEf(st,u,t,ef,atk){const al=st.U.filter(e=>e.side===u.side&&!e.down),foe=st.U.filter(e=>e.side!==u.side&&!e.down);
+ for(const part of ef.split(';')){const [e,a,b]=part.split(':');
+  if(e==='hit'&&t){skHit(st,u,t,atk*+a,{skill:1})}
+  else if(e==='aoe'&&t){const R=+b||100;st.fx.push({k:'boom',x:t.x,y:t.y,r:R,t:st.t,side:u.side,f:u.id,sk:1});for(const x of foe)if(dist(x,t)<=R+x.r){skHit(st,u,x,atk*+a,{skill:1,aoe:1});if(st.over)return}}
+  else if(e==='heal'){const H=(x,f)=>{st.healT=st.t;if(st.lk&&st.lk.wall&&x.cls==='guard'&&bfv(st,x,'grd')<1){f*=1.5;skLink(st,u,'wall')}const v=Math.min(x.hp0-x.hp,Math.round(x.hp0*f*(st.healM||1)));if(v>0){x.hp+=v;st.fx.push({k:'num',x:x.x,y:x.y-x.r,v,t:st.t,side:x.side,heal:1});const ns=sqStage(x);if(ns<x.stage&&!x.st0)x.stage=ns}};if(a==='one'){const lo=al.slice().sort((p,q)=>p.hp/p.hp0-q.hp/q.hp0)[0];if(lo)H(lo,+b)}else al.forEach(x=>H(x,+b))}
+  else if(e==='buf'){al.forEach(x=>{x.bf=x.bf||{};x.bf.atk=[+a,st.t+(+b||5)]})}
+  else if(e==='grd'){const who=/heal|support|mage/.test(u.cls||'')?al:[u];who.forEach(x=>{x.bf=x.bf||{};x.bf.grd=[+a,st.t+(+b||4)]})}
+  else if(e==='taunt'){for(const x of foe)if(dist(x,u)<280&&!x.boss){x.tgt=u.id;x.ord=null}u.bf=u.bf||{};u.bf.grd=[Math.min(bfv(st,u,'grd'),.75),st.t+(+a||3)]}
+  else if(e==='stun'){const tg=t&&/support/.test(u.cls||'')?foe.filter(x=>dist(x,t)<=90):t?[t]:[];const ex=st.lk&&st.lk.mix&&u.cls==='support'?2:0;if(ex)skLink(st,u,'mix');tg.forEach(x=>{x.stun=Math.max(x.stun,((+a||1)+ex*.5)*(x.boss?.5:1));skCut(st,x,u)})}
+  else if(e==='mark'&&t){t.bf=t.bf||{};t.bf.mk=[+a,st.t+(+b||4)+(st.lk&&st.lk.mix&&u.cls==='support'?2:0)]}
+  else if(e==='slow'&&t){foe.filter(x=>dist(x,t)<=90).forEach(x=>x.slowT=st.t+(+a||3))}
+  else if(e==='dot'&&t){t.dot=[atk*.25,st.t+(+a||3),u.id];t.dotA=0}
+  else if(e==='dash'&&t){const ba=t.fa+Math.PI,d=u.r+t.r+4;u.x=clampN(t.x+Math.cos(ba)*d,20,W-20);u.y=clampN(t.y+Math.sin(ba)*d,20,H-20);u.fa=Math.atan2(t.y-u.y,t.x-u.x)}
+  else if(e==='pet'&&t){skHit(st,u,t,atk*1.4,{skill:1});t.stun=Math.max(t.stun,t.boss?.4:.8);st.fx.push({k:'boom',x:t.x,y:t.y,r:60,t:st.t,side:u.side,f:u.id,sk:1})}
+  else if(e==='cl')al.forEach(x=>{x.stun=0;x.dot=null});
+  if(st.over)return}}
+/* 12/21 클래스 조합 연계(skills.js SYN 의 lk). 터지면 ev link(같은 이·같은 연계는 2.5초에 한 번 표시) */
+const MEL_=['sword','fist','guard','crush','rogue','tamer'],RAN_=['gun','mage','heal','support','mecha'];
+function skLink(st,a,k){st.lkT=st.lkT||{};const key=a.id+k;if(st.t-(st.lkT[key]==null?-9:st.lkT[key])<2.5)return;st.lkT[key]=st.t;st.ev.push({k:'link',f:a.id,lk:k,t:st.t})}
+function skLinkM(st,a,d,o){o=o||{};let f=1;const L=st.lk,c=a.cls;
+ if(!a.side&&!a.mon){
+  if(L.twin&&c==='sword'){if(d.lsw&&d.lsw.by!==a.id&&st.t-d.lsw.t<1.5){f*=1.35;skLink(st,a,'twin')}d.lsw={by:a.id,t:st.t}}
+  if(L.reso&&c==='mage'&&(d.stun>0||d.slowT>st.t)){f*=1.4;skLink(st,a,'reso')}
+  if(L.bait&&c==='rogue'){const g=st.U.find(x=>x.id===d.tgt);if(g&&g.cls==='guard'){f*=1.45;skLink(st,a,'bait')}}
+  if(L.spot&&c==='gun'&&bfv(st,d,'mk')>1){f*=1.45;skLink(st,a,'spot')}
+  if(L.hunt&&(c==='crush'||c==='tamer')&&d.stun>0){f*=1.35;skLink(st,a,'hunt')}
+  const gT=()=>{const g=st.U.find(x=>x.id===d.tgt);return g&&g.cls};const co=cs=>st.U.some(x=>x!==a&&!x.side&&!x.down&&cs.includes(x.cls)&&x.tgt===d.id);
+  if(L.shield&&c==='sword'&&gT()==='guard'){f*=1.3;skLink(st,a,'shield')}
+  if(L.brawl&&c==='fist'){if(d.lfi&&d.lfi.by!==a.id&&st.t-d.lfi.t<1.5){f*=1.3;skLink(st,a,'brawl')}d.lfi={by:a.id,t:st.t}}
+  if(L.amp&&c==='mage'&&o.skill){f*=1.3;skLink(st,a,'amp')}
+  if(L.cross&&c==='gun'&&co(['gun'])){f*=1.25;skLink(st,a,'cross')}
+  if(L.shade&&c==='rogue'&&(d.stun>0||d.slowT>st.t)){f*=1.5;skLink(st,a,'shade')}
+  if(L.exec&&c==='rogue'&&d.hp/d.hp0<=.3){f*=1.6;skLink(st,a,'exec')}
+  if(L.breach&&c==='crush'&&d.hp/d.hp0>=.7){f*=1.35;skLink(st,a,'breach')}
+  if(L.quake&&c==='crush'&&o.aoe){f*=1.3;skLink(st,a,'quake')}
+  if(L.fire&&(c==='mecha'||c==='gun')&&co([c==='gun'?'mecha':'gun'])){f*=1.25;skLink(st,a,'fire')}
+  if(L.chant&&c==='mage'&&st.healT&&st.t-st.healT<3){f*=1.25;skLink(st,a,'chant')}
+  if(L.counter&&c==='fist'&&a.hitAt&&st.t-a.hitAt<1.5){f*=1.3;skLink(st,a,'counter')}
+  if(L.pack&&c==='rogue'&&d.tmT&&st.t-d.tmT<3){f*=1.35;skLink(st,a,'pack')}
+  if(L.turret&&c==='mecha'&&st.U.some(x=>!x.side&&!x.down&&x.cls==='guard'&&Math.hypot(x.x-a.x,x.y-a.y)<200)){f*=1.25;skLink(st,a,'turret')}
+  if(L.wing&&c==='mecha'&&st.U.some(x=>x!==a&&!x.side&&!x.down&&x.cls==='mecha'&&x.tgt===d.id)){f*=1.25;skLink(st,a,'wing')}}
+ if(!d.side&&!d.mon){if(L.herd&&d.cls==='tamer'&&st.U.some(x=>!x.side&&!x.down&&x.cls==='guard'&&Math.hypot(x.x-d.x,x.y-d.y)<170)){f*=.75;skLink(st,d,'herd')}if(L.hold&&d.cls==='sword'&&d.hp/d.hp0<=.5){f*=.8;skLink(st,d,'hold')}}
+ if(L.front&&!d.side&&RAN_.includes(d.cls)&&st.U.some(x=>!x.side&&!x.down&&MEL_.includes(x.cls)&&x.tgt!=null))f*=.8;
+ return f}
+function skSkill(st,u,t,dt){if(!u.sk||u.side||u.mon)return false;u.s1=(u.s1==null?3+u.id*.7:u.s1)-dt;u.s2=(u.s2==null?7+u.id*.9:u.s2)-dt;
+ for(const n of [2,1]){const S=u.sk[n];if(!S||u['s'+n]>0)continue;if(!skEfOk(st,u,t,S[1])){u['s'+n]=.6;continue}
+  u['s'+n]=SKCD[n];if(st.lk&&st.lk.ward&&/^heal/.test(S[1])){let hit=0;st.U.forEach(x=>{if(x!==u&&!x.side&&!x.down&&x.cls==='heal'){x.s1=(x.s1||0)-2;x.s2=(x.s2||0)-2;hit=1}});if(hit)skLink(st,u,'ward')}st.ev.push({k:'sk',f:u.id,n,nm:S[0],ef:S[1],to:t?t.id:null,t:st.t});skEf(st,u,t,S[1],u.atk);return true}
+ return false}
 function skMake(own,foe,opt){W=1000;H=600;opt=opt||{};let n=0;
  const mk=(o,side,i,N)=>{const mag=o.ty==='mag'&&!o.boss,hp0=o.hp0||800,r=o.boss?56:o.mon?30:23,x=o.boss?700:side?(o.rng>300?880:mag?770:680):(o.rng>300?120:mag?230:320),y=o.boss?H/2:H*(i+1)/(N+1);
   const u={id:n++,side,hid:o.id,nm:o.nm,mon:o.mon||0,boss:o.boss||0,nostage:o.nostage||0,k:o.k,ty:o.ty||'str',hp0,hp:Math.max(1,Math.round(hp0*(o.hpf==null?1:o.hpf))),atk:o.atk||50,iv:o.iv||1.2,cd:.4+(i*.23)%1,
-   spd:o.boss?32:o.mon?50:o.ty==='agi'?96:mag?54:64,rng:o.rng||(mag?190:o.boss?12:7)/*12/21 저격수 등은 o.rng 로 따로(사용자 「저격수는 사거리가 길어야」)*/,r,x,y,fa:side?PI:0,tgt:null,ord:null,holdT:0,g:0,gw:0,st0:o.st0||0,down:false,stun:0,grd:0,hitT:0,cast:null,pt:o.boss?2.4:0,pi:0,mv:0};
+   spd:o.boss?32:o.mon?50:o.ty==='agi'?96:mag?54:64,rng:o.rng||(mag?190:o.boss?12:7)/*12/21 저격수 등은 o.rng 로 따로(사용자 「저격수는 사거리가 길어야」)*/,r,x,y,fa:side?PI:0,tgt:null,ord:null,holdT:0,g:0,gw:0,st0:o.st0||0,ef:o.boss||o.mon?null:SKEF[o.id]||null,down:false,stun:0,grd:0,hitT:0,cast:null,pt:o.boss?2.4:0,pi:0,mv:0};
   u.stage=sqStage(u);return u};
  const A=own.slice(0,SKMAX),B=foe.slice(0,SKMAX);
- return{t:0,U:[...A.map((o,i)=>mk(o,0,i,A.length)),...B.map((o,i)=>mk(o,1,i,B.length))],tele:[],fx:[],ev:[],over:null,pause:0,auto:opt.auto!==false,feed:opt.feed==null?1:opt.feed,seed:opt.seed||7,W,H}}
+ const UU=[...A.map((o,i)=>mk(o,0,i,A.length)),...B.map((o,i)=>mk(o,1,i,B.length))],K=SKLget(),ids=A.map(o=>o.id);let syn=[],healM=1;
+ /* 12/21 클래스 조합: 편성에 맞으면 시작부터 효과(skills.js SYN) */
+ if(K)for(const u of UU){if(u.side||u.mon)continue;const s=K.SK[u.hid];if(s){u.sk=[null,s[1],s[2]];u.cls=s[0]}}
+ if(K&&K.WEAK)for(const u of UU){const w=!u.side&&K.WEAK[u.hid];if(w){u.atk=Math.round(u.atk*w);u.hp0=Math.round(u.hp0*w);u.hp=Math.min(u.hp,u.hp0)}}/* 소모품 히로인은 약하게 */
+ UU.forEach(u=>u.atkB=u.atk);
+ if(K&&!opt.nosyn){syn=K.syn(ids);for(const s of syn){if(s.heal)healM*=s.heal;for(const u of UU){if(u.side||u.mon)continue;const c=K.SK[u.hid]&&K.SK[u.hid][0];if(!(s.to.includes('*')||s.to.includes(c)||(s.to.includes('@ranged')&&K.RANGED.includes(c))||(s.to.includes('@same')&&(s.same||[]).includes(c))))continue;if(s.ef.atk)u.atk=Math.round(u.atk*s.ef.atk);if(s.ef.grd)u.grdM=(u.grdM||1)*s.ef.grd;if(s.ef.hp){const f=u.hp/u.hp0;u.hp0=Math.round(u.hp0*s.ef.hp);u.hp=Math.max(1,Math.round(u.hp0*f))}}}}
+ let fac=[];/* 12/21 소속 덱 단계(skills.js FAC2): 덱 전체에 걸림 */
+ if(K&&K.facStage&&!opt.nosyn){fac=K.facStage(ids);for(const f of fac){const E={},mul=(k,v)=>{E[k]=(E[k]||1)*v};for(const k in f.st)for(let i=0;i<f.stage;i++)mul(k,f.st[k]);if(f.full)for(const k in f.full)if(k!=='revive')mul(k,f.full[k]);
+  if(E.heal)healM*=E.heal;for(const u of UU){if(u.side||u.mon)continue;if(E.atk)u.atk=Math.round(u.atk*E.atk);if(E.grd)u.grdM=(u.grdM||1)*E.grd;if(E.hp){const q=u.hp/u.hp0;u.hp0=Math.round(u.hp0*E.hp);u.hp=Math.max(1,Math.round(u.hp0*q))}if(E.gauge)u.gM=(u.gM||1)*E.gauge;if(E.first)u.first=(u.first||1)*E.first}}}
+ const facRev=(fac.find(f=>f.full&&f.full.revive)||{}).full;
+ UU.forEach(u=>{if(u.side)return;u.atk=Math.min(u.atk,Math.round(u.atkB*1.3));if(u.grdM)u.grdM=Math.max(u.grdM,.8)});/* 12/21 조합 상한: 공격 x1.3, 받는 피해 x0.8 (기획 확정) */
+ const lk={};syn.forEach(s=>{if(s.lk)lk[s.k]=1});
+ return{fac:fac.map(f=>({k:f.k,nm:f.nm,n:f.n,max:f.max,stage:f.stage,flag:f.flag,full:!!f.full})),facRev:facRev?facRev.revive:0,lk,syn:syn.map(s=>s.k),healM,joint:K?K.joints(ids).map(j=>j.k):[],t:0,U:UU,tele:[],fx:[],ev:[],over:null,pause:0,auto:opt.auto!==false,feed:opt.feed==null?1:opt.feed,seed:opt.seed||7,W,H}}
+/* 12/21 전투 결과(기획 세션 몸 엔진으로 넘김): 누가 쓰러졌고, 무엇에 몇 번 맞았나. 상처·사망 판정은 몸 엔진 */
+function skResult(st){const T=st.t;return st.U.filter(u=>!u.side&&u.hid).map(u=>({id:u.hid,down:!!u.down,downT:u.downT!=null?+u.downT.toFixed(1):null,lyingFor:u.down&&u.downT!=null?+(T-u.downT).toFixed(1):0,hp:Math.max(0,Math.round(u.hp)),hp0:u.hp0,dmg:u.hd||0,hits:u.hl||{},last:u.lastBlow||null,revived:!!u.revived,stage:u.stage||0}))}
 function skNear(st,u){let b=null,bd=1e9;for(const e of st.U){if(e.side===u.side||e.down)continue;const d=dist(u,e)-e.r;if(d<bd){bd=d;b=e}}return b}
-function skHit(st,a,d,base,o){o=o||{};if(d.down)return 0;let m=dMult(a.ty,d.ty);if(!o.aoe&&a.rng<50&&Math.abs(adiff(Math.atan2(a.y-d.y,a.x-d.x),d.fa))>2.2)m*=1.3;if(d.grd>0)m*=.5;
- const v=Math.max(1,Math.round(base*m*(.9+.2*dRnd(st))));d.hp-=v;d.hitT=.14;if(!o.skill&&!o.tele)a.g=Math.min(100,a.g+18);d.g=Math.min(100,d.g+8);
+function skHit(st,a,d,base,o){o=o||{};if(d.down)return 0;let m=dMult(a.ty,d.ty)*(d.grdM||1)*bfv(st,a,'atk')*bfv(st,d,'grd')*bfv(st,d,'mk');if(st.lk&&!o.dot&&!o.cov)m*=skLinkM(st,a,d,o);if(a.first&&!a.firstUsed&&!o.dot){m*=a.first;a.firstUsed=1}if(!o.aoe&&a.rng<50&&Math.abs(adiff(Math.atan2(a.y-d.y,a.x-d.x),d.fa))>2.2)m*=1.3;if(d.grd>0)m*=.5;
+ const v=Math.max(1,Math.round(base*m*(.9+.2*dRnd(st))));d.hp-=v;d.hitAt=st.t;if(!d.side&&d.hid){const by=a.boss?'boss':a.mon?'mob':a.hid||a.nm,kd=o.tele?'ult':o.dot?'dot':o.skill?(o.aoe?'skill_aoe':'skill'):'atk',key=by+':'+kd;d.hl=d.hl||{};d.hl[key]=(d.hl[key]||0)+1;d.hd=(d.hd||0)+v;d.lastBlow={by,kd,v,t:st.t}}if(a.cls==='tamer')d.tmT=st.t;if(st.lk&&st.lk.iron&&a.cls==='fist'&&!a.side&&!a.down){a.hp=Math.min(a.hp0,a.hp+Math.round(v*.1));skLink(st,a,'iron')}d.hitT=.14;if(!o.skill&&!o.tele)a.g=Math.min(100,a.g+18*(a.gM||1));d.g=Math.min(100,d.g+8);
  st.fx.push({k:'num',x:d.x,y:d.y-d.r,v,t:st.t,side:d.side,big:o.skill||o.tele?1:0,eff:m>1.2?1:m<.8?-1:0});
- if(d.hp<=0){d.hp=0;d.down=true;d.g=0;d.cast=null;d.stage=sqStage(d);st.tele=st.tele.filter(t=>t.by!==d.id);st.ev.push({k:d.side?'capt':'down',f:d.id,t:st.t});if(!d.side||d.boss)st.pause=Math.max(st.pause,.5);
+ if(d.hp<=0&&!d.side&&st.facRev&&!st.facRevU){st.facRevU=1;d.hp=Math.round(d.hp0*st.facRev);d.revived=1;st.ev.push({k:'rev',f:d.id,t:st.t})}
+ if(d.hp<=0){d.hp=0;d.down=true;if(!d.side)d.downT=st.t;d.g=0;d.cast=null;d.stage=sqStage(d);st.tele=st.tele.filter(t=>t.by!==d.id);st.ev.push({k:d.side?'capt':'down',f:d.id,t:st.t});if(!d.side||d.boss)st.pause=Math.max(st.pause,.5);
   const s0=st.U.some(u=>u.side===0&&!u.down),s1=st.U.some(u=>u.side===1&&!u.down);if(!s0||!s1)st.over={win:s0?0:1}}
  else{const ns=sqStage(d);if(ns>d.stage){d.stage=ns;st.ev.push({k:'brk',f:d.id,stage:ns,t:st.t});if(!d.side||d.boss)st.pause=Math.max(st.pause,.35)}}
  return v}
@@ -179,6 +268,10 @@ function skUlt(st,id,tid){const u=st.U.find(x=>x.id===id);if(!u||st.over||u.down
  let t=tid!=null?st.U.find(x=>x.id===tid):null;if(!t||t.down||t.side===u.side)t=st.U.find(x=>x.id===u.tgt&&!x.down&&x.side!==u.side)||skNear(st,u);if(!t)return false;
  u.g=0;u.gw=0;u.tgt=t.id;u.ord=null;u.holdT=0;st.ev.push({k:'ult',f:u.id,t:st.t});
  const adj=back=>{const a=back?t.fa+PI:Math.atan2(u.y-t.y,u.x-t.x),d=u.r+t.r+4;u.x=clampN(t.x+Math.cos(a)*d,20,W-20);u.y=clampN(t.y+Math.sin(a)*d,20,H-20);u.fa=Math.atan2(t.y-u.y,t.x-u.x)};
+ if(u.ef){const E=u.ef,al=st.U.filter(e=>e.side===u.side&&!e.down),heal=(e,f)=>{const v=Math.min(e.hp0-e.hp,Math.round(e.hp0*f*(st.healM||1)));if(v>0){e.hp+=v;st.fx.push({k:'num',x:e.x,y:e.y-e.r,v,t:st.t,side:e.side,heal:1,big:1})}if(E.cl)e.stun=0;const ns=sqStage(e);if(ns<e.stage&&!e.st0)e.stage=ns};
+  if(E.k==='heal'){if(E.one){const lo=al.slice().sort((a,b)=>a.hp/a.hp0-b.hp/b.hp0)[0];if(lo)heal(lo,E.one)}if(E.all)al.forEach(e=>heal(e,E.all));st.fx.push({k:'boom',x:u.x,y:u.y,r:120,t:st.t,side:u.side,f:u.id,heal:1});return true}
+  if(E.k==='holy'){al.forEach(e=>heal(e,E.all))}
+  if(E.k==='rain'||E.k==='flash'){const R=E.k==='rain'?160:150;st.fx.push({k:'boom',x:t.x,y:t.y,r:R,t:st.t,side:u.side,f:u.id});for(const e of st.U)if(e.side!==u.side&&!e.down&&dist(e,t)<=R+e.r){if(E.k==='flash'){e.stun=Math.max(e.stun,e.boss?1:1.6);skCut(st,e,u)}skHit(st,u,e,u.atk*(E.k==='rain'?1.6:1.1),{skill:1,aoe:1});if(st.over)break}return true}}
  if(u.mon){u.grd=4;st.U.forEach(e=>{if(e.side!==u.side&&!e.down&&dist(e,u)<300)e.tgt=u.id});st.fx.push({k:'boom',x:u.x,y:u.y,r:130,t:st.t,side:u.side});adj(false);skCut(st,t,u);skHit(st,u,t,u.atk*1.8,{skill:1})}
  else if(u.ty==='mag'){const R=95;st.fx.push({k:'bolt',x1:u.x,y1:u.y,x2:t.x,y2:t.y,t:st.t,side:u.side,big:1,f:u.id},{k:'boom',x:t.x,y:t.y,r:R,t:st.t,side:u.side,f:u.id});for(const e of st.U)if(e.side!==u.side&&!e.down&&dist(e,t)<=R+e.r){skCut(st,e,u);skHit(st,u,e,u.atk*(e===t?2.2:1.7),{skill:1,aoe:1});if(st.over)break}}
  else if(u.ty==='agi'){adj(true);st.fx.push({k:'slash',x:t.x,y:t.y,a:u.fa,t:st.t,side:u.side,big:1,f:u.id});skCut(st,t,u);skHit(st,u,t,u.atk*2.3,{skill:1})}
@@ -201,7 +294,8 @@ function skStep(st,dt){W=1000;H=600;if(st.over)return;st.t+=dt;st.fx=st.fx.filte
   for(const e of U)if(e.side!==t.side&&!e.down&&skIn(t,e)){skHit(st,by,e,by.atk*t.mul,{tele:1,aoe:1});if(st.over)return}
   if(by.cast&&by.cast.dash){let L=t.len*.62;const ca=Math.cos(t.a),sa=Math.sin(t.a);by.x=clampN(by.x+ca*L,70,W-70);by.y=clampN(by.y+sa*L,70,H-70)}
   if(!st.tele.some(x=>x.by===by.id))by.cast=null}
- for(const u of U){if(u.down)continue;if(u.hitT>0)u.hitT-=dt;if(u.grd>0)u.grd-=dt;u.mv=0;if(u.stun>0){u.stun-=dt;continue}if(u.cast)continue;
+ if(st.joint&&st.joint.length)for(const u of U){if(!u.side&&!u.down&&skJointTry(st,u)){if(st.over)return;break}}
+ for(const u of U){if(u.down)continue;if(u.dot&&u.dot[1]>st.t){u.dotA+=dt;if(u.dotA>=1){u.dotA-=1;const sr=U.find(x=>x.id===u.dot[2])||u;skHit(st,sr,u,u.dot[0],{aoe:1,dot:1});if(st.over)return;if(u.down)continue}}if(u.hitT>0)u.hitT-=dt;if(u.grd>0)u.grd-=dt;u.mv=0;if(u.stun>0){u.stun-=dt;continue}if(u.cast)continue;
   let t=u.tgt!=null?U.find(x=>x.id===u.tgt):null;if(t&&(t.down||t.side===u.side))t=null;
   if(u.ord&&u.ord.t!=null){const o=U.find(x=>x.id===u.ord.t);if(o&&!o.down)t=o;else u.ord=null}
   if(!t)t=skNear(st,u);u.tgt=t?t.id:null;
@@ -209,14 +303,15 @@ function skStep(st,dt){W=1000;H=600;if(st.over)return;st.t+=dt;st.fx=st.fx.filte
   if(moving){gx=u.ord.x;gy=u.ord.y;if(Math.hypot(gx-u.x,gy-u.y)<6){u.ord=null;u.holdT=1.4;gx=null}}
   else if(u.holdT>0)u.holdT-=dt;
   else if(t&&dist(u,t)>reach){gx=t.x;gy=t.y;if(u.ty==='agi'&&!u.mon&&!u.boss&&t.tgt!==u.id){gx=t.x-Math.cos(t.fa)*(t.r+u.r);gy=t.y-Math.sin(t.fa)*(t.r+u.r)}}
-  if(gx!=null){const dx=gx-u.x,dy=gy-u.y,l=Math.hypot(dx,dy)||1,v=Math.min(l,u.spd*dt);u.x+=dx/l*v;u.y+=dy/l*v;u.mv=1;if(moving||!t)u.fa=Math.atan2(dy,dx)}
+  if(gx!=null){const dx=gx-u.x,dy=gy-u.y,l=Math.hypot(dx,dy)||1,v=Math.min(l,u.spd*(u.slowT>st.t?.5:1)*dt);u.x+=dx/l*v;u.y+=dy/l*v;u.mv=1;if(moving||!t)u.fa=Math.atan2(dy,dx)}
   if(t&&!moving)u.fa=Math.atan2(t.y-u.y,t.x-u.x);
+  if(!moving&&skSkill(st,u,t,dt)){if(st.over)return;continue}/* 12/21 스킬1·2 */
   u.cd-=dt;
   if(u.boss){u.pt-=dt;if(u.pt<=0&&t){u.pt=4.4;skBoss(st,u);continue}}
   if(moving||!t)continue;
   const inR=dist(u,t)<=reach+4;
   if(u.side===1&&!u.boss&&u.g>=100&&inR){u.g=0;u.cast={dur:1};st.tele.push({by:u.id,side:1,t:0,k:'circ',x:t.x,y:t.y,r:52,dur:1,mul:2.4});st.ev.push({k:'warn',f:u.id,t:st.t});continue}
-  if(u.side===0&&u.g>=100){u.gw+=dt;if(st.auto&&u.gw>3){skUlt(st,u.id);if(st.over)return;continue}}
+  if(u.side===0&&u.g>=100){u.gw+=dt;if(st.auto&&u.gw>3){if(skJointTry(st,u))continue;skUlt(st,u.id);if(st.over)return;continue}}
   if(inR&&u.cd<=0){u.cd=u.iv;st.fx.push(u.rng>50?{k:'bolt',x1:u.x,y1:u.y,x2:t.x,y2:t.y,t:st.t,side:u.side,f:u.id}:{k:'slash',x:u.x+(t.x-u.x)*.7,y:u.y+(t.y-u.y)*.7,a:u.fa,t:st.t,side:u.side,big:u.boss?1:0,f:u.id});skHit(st,u,t,u.atk);if(st.over)return}}
  for(let i=0;i<U.length;i++)for(let j=i+1;j<U.length;j++){const a=U[i],b=U[j];if(a.down||b.down)continue;const dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||.01,m=a.r+b.r-d;if(m>0){const wa=a.boss||a.cast?0:b.boss||b.cast?1:.5,nx=dx/d,ny=dy/d;a.x-=nx*m*wa;a.y-=ny*m*wa;b.x+=nx*m*(1-wa);b.y+=ny*m*(1-wa)}}
  for(const u of U){u.x=clampN(u.x,u.r+4,W-u.r-4);u.y=clampN(u.y,u.r+4,H-u.r-4)}
@@ -228,8 +323,8 @@ function skEsc(t,u){const m=u.r+16;if(t.k==='circ'){const a=Math.atan2(u.y-t.y,u
 function skAI(st){if(st.over||st.pause>0)return;st.auto=false;const U=st.U;
  for(const u of U){if(u.side||u.down)continue;
   if(!(u.ord&&u.ord.x!=null)){const T=st.tele.find(t=>t.side===1&&skIn(t,u));if(T){const p=skEsc(T,u);skOrder(st,u.id,p)}}
-  if(u.g>=100&&u.stun<=0){const c=U.find(e=>e.side===1&&!e.down&&e.cast&&(u.ty!=='mag'||dist(u,e)<420));if(c)skUlt(st,u.id,c.id);else{u.gw+=.05;if(u.gw>1.6&&!(u.ord&&u.ord.x!=null))skUlt(st,u.id)}if(st.over)return}}
+  if(u.g>=100&&u.stun<=0){const c=U.find(e=>e.side===1&&!e.down&&e.cast&&(u.ty!=='mag'||dist(u,e)<420));if(skJointTry(st,u)){}else if(c)skUlt(st,u.id,c.id);else{u.gw+=.05;if(u.gw>1.6&&!(u.ord&&u.ord.x!=null))skUlt(st,u.id)}if(st.over)return}}
  const m=U.find(u=>!u.side&&u.mon&&!u.down);if(m&&st.feed>0&&m.hp/m.hp0<.5)skFeed(st)}
 function skRun(st,pol,max){while(!st.over&&st.t<(max||400)){if(pol==='smart')skAI(st);skStep(st,.05)}return st}
 function run(st,max){while(!st.over&&st.t<(max||300))step(st,.05);return result(st)}
-return{W,H,ldrSkill,DEMO,MAPS,TERR,terrHere,scaleTerr,inShape,gear,feed,drink,shieldOk,shieldUse,decoy,split,sqStage,dMult,SKMAX,skMake,skStep,skUlt,skFeed,skOrder,skIn,skNear,skAI,skRun,CLS,GLY,STRONG,WEAK,KIND,mult,make,step,order,run,result,formation,rad,alive,active,power,dist}});
+return{W,H,SKEF,skJointTry,skResult,ldrSkill,DEMO,MAPS,TERR,terrHere,scaleTerr,inShape,gear,feed,drink,shieldOk,shieldUse,decoy,split,sqStage,dMult,SKMAX,skMake,skStep,skUlt,skFeed,skOrder,skIn,skNear,skAI,skRun,CLS,GLY,STRONG,WEAK,KIND,mult,make,step,order,run,result,formation,rad,alive,active,power,dist}});

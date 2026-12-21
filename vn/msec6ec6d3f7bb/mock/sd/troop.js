@@ -5,7 +5,7 @@ import * as THREE from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import * as SkeletonUtils from 'three/addons/utils/SkeletonUtils.js';
-import {KIT} from './kit.js?v=3';
+import {KIT} from './kit.js?v=4';
 const q=new URLSearchParams(location.search),RTB=window.RTB,$=s=>document.querySelector(s),TAU=Math.PI*2,FZ=!!q.get('fz');
 const errBox=$('#err'),say=m=>{errBox.textContent+=m+'\n'};addEventListener('error',e=>say(e.message));addEventListener('unhandledrejection',e=>say(String(e.reason&&e.reason.message||e.reason)));
 if(FZ)document.body.classList.add('fz');
@@ -146,19 +146,28 @@ function heroStep(V,mode,dt,t){const H=V.hero,u=V.u;if(!H)return;
  const g=u.ldr.g||0;H.ring.material.opacity=g>=100?.6+.4*Math.sin(t*10):.5;H.ring.scale.setScalar(g>=100?.24:.2)}
 /* 奥義: 배너 + CG(UL1_skill → _battle) + 장수 필살 동작 + 대상에 큰 탄 → 폭발 */
 const ULB=document.createElement('div');ULB.id='tulb';document.body.appendChild(ULB);let ulbT=0;
+/* 12/21 땅 갈라짐(사용자「스킬 쓰면 땅 갈라지는 것도」): 중심에서 들쭉날쭉한 금 7~9갈래 + 틈 속 스킬 색 빛 + 그을린 자국. 퍼지며 생겼다가 서서히 사라짐 */
+function mkCrack(col,s){const g=new THREE.Group(),PG=mkCrack.G||(mkCrack.G=new THREE.PlaneGeometry(1,1)),D=new THREE.Color(0x0e0906),C=new THREE.Color(col);
+ const seg=(x1,z1,x2,z2,w,y,c,add,op)=>{const m=new THREE.Mesh(PG,new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:op,depthWrite:false,blending:add?THREE.AdditiveBlending:THREE.NormalBlending}));const L=Math.hypot(x2-x1,z2-z1);m.scale.set(L+w*.6,w,1);m.rotation.x=-Math.PI/2;m.rotation.z=-Math.atan2(z2-z1,x2-x1);m.position.set((x1+x2)/2,y,(z1+z2)/2);m.userData.op=op;g.add(m)};
+ const sc=new THREE.Mesh(new THREE.CircleGeometry(.7*s,20),new THREE.MeshBasicMaterial({color:0x140c08,transparent:true,opacity:.6,depthWrite:false}));sc.rotation.x=-Math.PI/2;sc.position.y=.012;sc.userData.op=.6;g.add(sc);
+ const n=7+Math.floor(Math.random()*3);for(let i=0;i<n;i++){let a=i/n*Math.PI*2+Math.random()*.5,x=0,z=0,w=.2*s;const k=3+Math.floor(Math.random()*2),len=(.38+Math.random()*.42)*s;
+  for(let j=0;j<k;j++){a+=(Math.random()-.5)*.9;const l=len/k,nx=x+Math.cos(a)*l,nz=z+Math.sin(a)*l;seg(x,z,nx,nz,w,.015,D,0,.95);seg(x,z,nx,nz,w*.22,.02,C,1,.55);
+   if(j>0&&Math.random()<.45){const b=a+(Math.random()<.5?1:-1)*(.6+Math.random()*.5),bl=l*.7;seg(nx,nz,nx+Math.cos(b)*bl,nz+Math.sin(b)*bl,w*.6,.015,D,0,.9)}x=nx;z=nz;w*=.72}}
+ return g}
 function skillFx(e){const V=VS.get(e.f),T=VS.get(e.to);if(!V||!V.u.ldr)return;const L=V.u.ldr,KT=KIT[L.id]||[],nm=L.nm,sk=KT[4]||'필살기',col=KT[5]||0xffd98a;
  if(V.hero)V.hero.sk=.9;const [x1,z1]=ex(V.u.x,V.u.y),[x2,z2]=ex(e.x,e.y);
  const o=new THREE.Mesh(ORB,new THREE.MeshBasicMaterial({color:col}));o.scale.setScalar(2.6);FXQ.push({o,t:-.35,d:.5,a:[x1,.6,z1],b:[x2,.1,z2],big:1,col});
- setTimeout(()=>{if(T){const [tx,tz]=ex(T.u.x,T.u.y);ringFx(tx,tz,1.8,col,.7);sparks(tx,.2,tz,24,col,1.8);num(tx,1,tz,`-${e.n}`,'big')}shk=Math.max(shk,.35)},FZ?0:900);
+ if(e.heal){VS.forEach(W2=>{const u=W2.u;if(u.side!==V.u.side||!RTB.alive(u)||Math.hypot(u.x-V.u.x,u.y-V.u.y)>=260)return;const [tx,tz]=ex(u.x,u.y);ringFx(tx,tz,1.6,col,.8);sparks(tx,.2,tz,18,col,1.4)});num(x1,1.2,z1,`+${e.n}`,'big heal')}/* 12/21 회복 장수: 주변 아군 부대마다 고리 + 회복 숫자 */
+ else setTimeout(()=>{if(T){const [tx,tz]=ex(T.u.x,T.u.y);{const cr=mkCrack(col,3.2);cr.position.set(tx,0,tz);cr.visible=false;FXQ.push({o:cr,t:0,d:2.6,k:'crack'})}ringFx(tx,tz,1.8,col,.7);sparks(tx,.2,tz,24,col,1.8);num(tx,1,tz,`-${e.n}`,'big')}shk=Math.max(shk,.35)},FZ?0:900);
  ULB.className='on'+(V.u.side?' foe':'');ULB.innerHTML=`<img src="../cg/${L.id}/_portrait.webp" alt=""><div><small>${nm}</small><b>${sk}</b></div>`;ulbT=1.8;
- cgShow([`../cg/${L.id}/UL1_skill.webp`,`../cg/_battle/${L.id}.webp`],nm,sk,'skill',2.6,'sk'+L.id)}
+ cgShow([...((L.hp==null?1:L.hp)<=.6?[`../cg/${L.id}/UL2_torn.webp`]:[]),`../cg/${L.id}/UL1_skill.webp`,`../cg/_battle/${L.id}.webp`],nm,sk,'skill',2.6,'sk'+L.id)}
 /* ── 부대 ── */
 /* 12/18 본편 전쟁 탭에서 넘겨받기（army・ld・food・det・dnm・ret）。없으면 시험용 DEMO */
 const ARMY=(q.get('army')||'').split(',').filter(Boolean).map(s=>{const[k,n,qq]=s.split(':');return{k,n:+n,q:+qq||1}}).filter(o=>RTB.KIND[o.k]&&o.n>0),FOEQ=(q.get('foe')||'').split(',').filter(Boolean).map(s=>{const[k,n]=s.split(':');return{k,n:+n}}).filter(o=>RTB.KIND[o.k]&&o.n>0),REAL=!!q.get('real'),LDQ=(q.get('ld')||'').split('|').map(s=>s?s.split('~'):null);
 const FOEX=+(q.get('foex')||1.2),own0=ARMY.length?ARMY:RTB.DEMO.own.map(o=>({...o})),SC=q.get('sc')||'B',LDR=ARMY.length?LDQ.map((x,i)=>x&&x[0]?[x[0],decodeURIComponent(x[1]||x[0]),i]:null).filter(Boolean):[['sakura','사쿠라',1],['hina','히나',2],['nana','나나',0]],FOOD0=q.get('food')!=null?+q.get('food'):3,FLDR=[['sena','세나',0],['saint','성녀',1],['priest','사제',2]];
 /* 12/21 사용자 「기본은 자동전투고 조작도 가능하게」「중간에 비상식량 먹이는 거 가능하게」: AUTO(기본 켬)=배치 후 5초 뒤 저절로 개전, 부대는 알아서 싸우고 누르면 그때만 명령. AUTO 끔=명령 없는 우리 부대는 제자리 버티기. 비상식량 단추는 늘 아래에 — 고른 부대에 바로, 안 골랐으면 먹일 부대를 누른다 */
 let AUTO=q.get('auto')!=='0',autoT=5,feedMode=false,pickMode=null;/* pickMode: food·shield·decoy = 다음에 누르는 곳에 쓴다 */
-let st=null,VS=new Map();if(q.get('dbg'))window.__VS=()=>VS;let phase='dep',form=q.get('form')||'line',spd=1,paused=false,sel=null,FX=[],seenFx=new WeakSet(),evI=0,endT=0,res=null;
+let st=null,VS=new Map();if(q.get('dbg'))window.__VS=()=>VS;window.__SK=e=>skillFx(e);window.__ST=()=>st;let phase='dep',form=q.get('form')||'line',spd=1,paused=false,sel=null,FX=[],seenFx=new WeakSet(),evI=0,endT=0,res=null;
 const NM=k=>RTB.KIND[k].nm||{gob:'고블린 보병',orc:'오크 중보병',liz:'리자드맨',dog:'마견',hrs:'마물 말',trl:'트롤',hpy:'하피',gun:'고블린 총병',nga:'나가',bug:'벌레 떼',wlf:'늑대',can:'대포',min:'미노타우로스'}[k]||k;
 const PER=20,MAXF=6,/* 12/21 위에서 볼 때 머리 더미 대신 또렷한 몇 명 */figN=u=>u.st==='dead'||u.st==='gone'?0:Math.max(1,Math.min(MAXF,Math.ceil(u.n/PER)));
 const ov=$('#ov');
@@ -201,7 +210,7 @@ function sparks(x,y,z,n,col,sp){for(let i=0;i<n;i++){const o=new THREE.Mesh(SPK,
 function ringFx(x,z,r,col,d=.5){const o=new THREE.Mesh(RNG,new THREE.MeshBasicMaterial({color:col,transparent:true,depthWrite:false,side:THREE.DoubleSide}));o.rotation.x=-Math.PI/2;o.position.set(x,.03,z);FXQ.push({o,t:0,d,k:'ring',r})}
 function dust(x,z,s=1){const o=new THREE.Mesh(DST,new THREE.MeshLambertMaterial({color:0xb8a27a,transparent:true,opacity:.55,depthWrite:false}));o.position.set(x+(Math.random()-.5)*.1,.05,z+(Math.random()-.5)*.1);o.scale.setScalar(s);FXQ.push({o,t:0,d:.7,k:'dust',s})}
 
-function stepFx(dt){FXQ.forEach(f=>scene.add(f.o));FX.push(...FXQ.splice(0));shk=Math.max(0,shk-dt);FX=FX.filter(f=>{f.t+=dt;if(f.t<0)return true;f.o.visible=true;const p=Math.min(1,f.t/f.d);if(f.k==='heal'){f.o.position.y+=dt*.6;f.o.material.opacity=1-p}else if(f.k==='spk'){f.v[1]-=dt*3;f.o.position.x+=f.v[0]*dt;f.o.position.y=Math.max(.02,f.o.position.y+f.v[1]*dt);f.o.position.z+=f.v[2]*dt;f.o.material.opacity=1-p}else if(f.k==='ring'){f.o.scale.setScalar(.1+f.r*p);f.o.material.opacity=.85*(1-p)}else if(f.k==='dust'){f.o.scale.setScalar(f.s*(1+p*1.6));f.o.position.y+=dt*.12;f.o.material.opacity=.55*(1-p)}else{const x=f.a[0]+(f.b[0]-f.a[0])*p,z=f.a[2]+(f.b[2]-f.a[2])*p,y=f.a[1]+(f.b[1]-f.a[1])*p+Math.sin(p*Math.PI)*.5;f.o.lookAt(x,y,z);f.o.position.set(x,y,z)}
+function stepFx(dt){FXQ.forEach(f=>scene.add(f.o));FX.push(...FXQ.splice(0));shk=Math.max(0,shk-dt);FX=FX.filter(f=>{f.t+=dt;if(f.t<0)return true;f.o.visible=true;const p=Math.min(1,f.t/f.d);if(f.k==='heal'){f.o.position.y+=dt*.6;f.o.material.opacity=1-p}else if(f.k==='spk'){f.v[1]-=dt*3;f.o.position.x+=f.v[0]*dt;f.o.position.y=Math.max(.02,f.o.position.y+f.v[1]*dt);f.o.position.z+=f.v[2]*dt;f.o.material.opacity=1-p}else if(f.k==='crack'){f.o.scale.setScalar(.25+.75*Math.min(1,p/.12));const q=p<.6?1:1-(p-.6)/.4;f.o.children.forEach(c=>c.material.opacity=c.userData.op*q)}else if(f.k==='ring'){f.o.scale.setScalar(.1+f.r*p);f.o.material.opacity=.85*(1-p)}else if(f.k==='dust'){f.o.scale.setScalar(f.s*(1+p*1.6));f.o.position.y+=dt*.12;f.o.material.opacity=.55*(1-p)}else{const x=f.a[0]+(f.b[0]-f.a[0])*p,z=f.a[2]+(f.b[2]-f.a[2])*p,y=f.a[1]+(f.b[1]-f.a[1])*p+Math.sin(p*Math.PI)*.5;f.o.lookAt(x,y,z);f.o.position.set(x,y,z)}
   if(f.t>=f.d&&f.big&&!f.done){f.done=1;const [x,,z]=f.b;ringFx(x,z,.9,f.col,.5);sparks(x,.1,z,12,f.col,1.2);shk=Math.max(shk,.12)}/* 마법 폭발 */
   if(f.t>=f.d&&!FZ){scene.remove(f.o);return false}return true})}
 function num(x,y,z,txt,cls){const e=document.createElement('span');e.className='num '+cls;e.textContent=txt;const p=P2(x,y,z);e.style.left=p[0]+'px';e.style.top=p[1]+'px';ov.appendChild(e);if(!FZ)setTimeout(()=>e.remove(),900)}

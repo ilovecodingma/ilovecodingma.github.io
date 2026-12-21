@@ -70,3 +70,18 @@ html{background:radial-gradient(ellipse at 50% 30%,#221a2a,#0d0a10 70%) fixed #0
 #ulf{position:fixed;inset:0;z-index:4;pointer-events:none;opacity:0;mix-blend-mode:screen}
 
 /* 12/21 흰 배경을 지운 CG: 뒤는 어두운 바탕+색 빛, 캐릭터에 테두리 빛 */#cg.cut{background:radial-gradient(ellipse at 70% 55%,rgba(120,90,140,.55),rgba(13,10,16,.96) 70%)}#cg.cut.foe{background:radial-gradient(ellipse at 30% 55%,rgba(90,110,150,.55),rgba(13,10,16,.96) 70%)}#cg.cut::before{display:none}#cg.cut img{filter:drop-shadow(0 0 10px rgba(255,240,250,.55)) drop-shadow(0 6px 18px rgba(0,0,0,.7));-webkit-mask-image:none;mask-image:none}
+/* 12/21 편성 효과 */
+#synb{position:fixed;left:10px;top:40px;z-index:5;display:flex;flex-direction:column;gap:3px;font-size:12px;pointer-events:auto}
+#synb b{color:#e8b84a;font-size:11px;margin-top:4px}
+#synb span{background:rgba(20,16,26,.8);color:#eee;padding:3px 8px;border-radius:5px;border-left:3px solid #6fd36f}
+#synb span.j{border-left-color:#9fd4ff}
+/* 12/21 스킬1·2 작은 컷인(UA CG, 없으면 초상) */
+#skc{position:fixed;right:-360px;bottom:120px;z-index:6;width:330px;height:110px;display:flex;align-items:center;gap:10px;background:linear-gradient(90deg,rgba(14,10,18,0),rgba(14,10,18,.9) 30%);transition:right .18s ease-out;pointer-events:none}
+#skc.on{right:0}
+#skc img{width:110px;height:110px;object-fit:cover;object-position:top;border-left:3px solid var(--c,#fff)}
+#skc em{display:block;font-style:normal;font-size:12px;color:#ccc}
+#skc b{display:block;font-size:20px;color:#fff;text-shadow:0 0 8px var(--c,#fff)}
+.num.lnk{color:#ffd24a;font-size:15px;font-weight:800;text-shadow:0 0 6px #000,0 0 10px #c08a10}
+#synb span small{display:block;font-size:10px;color:#bbb}
+#synb .trw{border-left-color:#ff8a4a;color:#ffc9a8;font-size:11px;max-width:230px}
+#synb .fac{border-left-color:#7ab8ff}

@@ -684,6 +684,8 @@ tr[data-j]{cursor:pointer}
 .sh{display:grid;gap:5px;padding:14px 16px;background:#0e1013e6;border:1px solid var(--ln2);text-align:left;transition:transform .1s,border-color .1s}
 .sh:hover{transform:translateY(-2px);border-color:var(--gl)}.sh b{font:400 15px/1.2 var(--serif);letter-spacing:.06em}.sh small{font-size:11px;color:var(--tx3);min-height:28px;line-height:1.3}.sh span{font-size:15px;color:var(--gl)}.sh.off{opacity:.4}
 @media(max-width:860px){.bm3{grid-template-rows:170px minmax(0,1fr)}.bmtabs{overflow-x:auto;padding:0 8px}.bmtabs button{padding:9px 10px;white-space:nowrap}.mcs.big .mc{width:118px;height:166px}}
+/* 12/21 덱の名前と소속の段（별동대 편성）*/
+.dkf3{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:8px 0 10px;padding:8px 12px;border:1px solid rgba(255,255,255,.12);border-radius:8px;background:rgba(0,0,0,.28);font-size:14px}.dkf3 b{font-weight:600;color:var(--tx)}.dkf3 b small{color:var(--tx2);font-weight:400;margin-left:4px}.dkf3 em.r{font-style:normal;color:#ffb35c;flex-basis:100%}.dkf3 span.n{color:var(--tx2);flex-basis:100%;font-size:13px}
 
 /* ===== v3-f：自動戦闘・モバイル ===== */
 .wr3{position:relative;height:100%;min-height:0;display:flex;flex-direction:column;gap:12px;padding:16px 20px 18px;background-size:cover;background-position:center;overflow:auto}

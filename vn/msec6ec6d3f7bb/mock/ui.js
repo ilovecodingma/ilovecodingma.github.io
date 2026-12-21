@@ -711,7 +711,12 @@ function deck3(){const D=C.deckOf(S),where=id=>['f','b','r'].find(k=>D[k].includ
  const row=k=>{const L=D[k].map(id=>S.dorm.find(u=>u.u===id)).filter(Boolean),lead=D.lead==='b'?'b':'f';
   return `<div class="fr3 ${dksel&&L.length<CAP[k]?'open':''}"><b class="frl">${NM[k]}<small class="n">${L.length} / ${CAP[k]}</small></b><div class="fsl">${k===lead?me(k):''}${L.map(u=>fc(u,`data-slot="" data-u="${u.u}"`)).join('')}${Array.from({length:Math.max(0,CAP[k]-L.length)},()=>`<button class="fk3 empty" ${dksel?`data-slot="${k}" data-u="${dksel}"`:'disabled'}></button>`).join('')}</div></div>`};
  const rest=S.dorm.filter(u=>!where(u.u));
+ /* 12/21 確：덱は소속で組む・超越は 1 덱に 1 人が推奨（企画_関係の組み合わせ §8）。段の計算は戦闘側 sd/skills.js の SKL.facStage を読むだけ */
+ const dkInfo=(()=>{const K=window.SKL;if(!K||!K.facStage)return'';const ids=['f','b','r'].flatMap(k=>D[k]).map(id=>(S.dorm.find(u=>u.u===id)||{}).id).filter(Boolean),all=S.dorm.map(u=>u.id),FL={rin:'검성덱',hero:'용사덱',ayame:'零式덱'},dn=f=>(f.k==='silver'&&FL[f.flag])||(/메카/.test(f.nm)?'메카덱':f.nm+'덱');
+  const now=K.facStage(ids).filter(f=>f.stage>0).sort((x,y)=>y.stage-x.stage||y.n-x.n),can=K.facStage(all).filter(f=>f.n>0).sort((x,y)=>y.n/y.max-x.n/x.max),tr=ids.filter(i=>(K.TR||[]).includes(i)).length;
+  return `<div class="dkf3"><b>${now.length?now.map(f=>`${dn(f)} <small class="n">${f.nm} ${f.full?'완성':f.stage+'단'}</small>`).join(' · '):'소속 조합 없음'}</b>${tr>=2?`<em class="r">초월급은 한 덱에 1명을 권장합니다 — 초월급끼리는 조합이 붙지 않습니다</em>`:''}${can.length?`<span class="n">짤 수 있는 덱: ${can.map(f=>`${dn(f)} ${f.n}/${f.max}명`).join(' · ')}</span>`:''}</div>`})();
  return `<div class="dm3 dk3">${steps()}<div class="dmh"><h1>별동대</h1><span class="n">${['f','b','r'].reduce((a,k)=>a+D[k].length,0)+1} / 10</span><i class="sp"></i><button class="b3i" data-pp="foe">상대</button><button class="b3i" data-pp="carry">비상식량 ${Object.values(cr).filter(Boolean).length} / 3</button><button class="b3i on" data-go="corps">본대 ${ic('next',12)}</button></div>
+  ${dkInfo}
   <div class="fboard">${row('f')}${row('b')}${row('r')}</div>
   <h4 class="h4">숙소 <span class="n">${rest.length}</span></h4><div class="mcs">${rest.map(u=>fc(u,`data-dks="${u.u}"`)).join('')||(S.dorm.length?'<i class="none3">전원 편성됨</i>':`<div class="emp3"><b>숙소가 비어 있음</b><button class="btn m" data-pp="pick">숙소 배정</button></div>`)}</div></div>`}
 SCR.deck=deck3;
