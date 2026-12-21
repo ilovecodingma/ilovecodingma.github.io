@@ -17,7 +17,8 @@
     숙소: { lay: '장소', nm: '숙소', row: () => ({ move: 1, sleep: 1, social: 1, bio: { dirt: 0.05 }, ctrl: 0.6 }) },
     감옥: { lay: '장소', nm: '감옥', row: () => ({ move: 0.3, sleep: 0.85, social: 0.3, bio: { dirt: 0.4, damp: 0.002 }, psych: [{ k: '공포', I: 0.15, ctrl: 0 }, { k: '고립', I: 0.15, ctrl: 0 }] }) },
     교배기: { lay: '장소', nm: '교배기 고정', row: () => ({ move: 0.15, sleep: 0.75, social: 0.1, bio: { dirt: 0.4, ute: 0.02 }, work: 300, psych: [{ k: '공포', I: 0.3, ctrl: 0 }, { k: '수치', I: 0.3, ctrl: 0 }] }) },
-    우리: { lay: '장소', nm: '우리', row: () => ({ move: 0.6, sleep: 0.9, social: 0.8, bio: { dirt: 0.6, damp: 0.002 }, psych: [{ k: '수치', I: 0.1, ctrl: 0 }] }) },
+    /* 우리＝家畜の囲い。詰め込み・糞尿・餌の奪い合い・踏まれる・眠れない → 早く肉にしないと値が落ちる（ユーザー 12/21）*/
+    우리: { lay: '장소', nm: '우리', row: () => ({ move: 0.6, sleep: 0.55, social: 0.8, crowd: 1, bio: { dirt: 0.9, damp: 0.012, worm: 0.012 }, mech: [{ site: 'limb', mode: '타격', I: 0.35, depth: 0.3, duty: 0.05, src: '우리에서 밟히고 물림' }, { site: 'back', mode: '마찰', I: 0.4, depth: 0.1, duty: 0.3, src: '젖은 바닥' }], psych: [{ k: '수치', I: 0.1, ctrl: 0 }, { k: '공포', I: 0.45, ctrl: 0 }] }) },
     독방: { lay: '장소', nm: '독방', row: () => ({ move: 0.1, sleep: 0.8, social: 0, bio: { dirt: 0.3 }, psych: [{ k: '고립', I: 0.3, ctrl: 0 }] }) },
     찬감방: { lay: '장소', nm: '찬 감방(5도)', row: () => ({ move: 0.3, sleep: 0.6, social: 0.3, cold: { temp: 5 }, bio: { dirt: 0.4 }, psych: [{ k: '공포', I: 0.15, ctrl: 0 }] }) },
     서늘한감방: { lay: '장소', nm: '서늘한 감방(15도)', row: () => ({ move: 0.3, sleep: 0.8, social: 0.3, cold: { temp: 15 }, bio: { dirt: 0.4 }, psych: [{ k: '공포', I: 0.15, ctrl: 0 }] }) },

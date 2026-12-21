@@ -309,7 +309,7 @@ autoDraw();document.querySelectorAll('[data-m]').forEach(b=>b.classList.toggle('
 newBattle();
 /* 검사: ?go=1&t=20 (시작 후 t 초) &end=1 (결과) &sel=1 (부대 선택) &split=1 &feed=1 &fz=1 */
 if(q.get('go')){phase='run';$('#dep').className='';const T=+(q.get('t')||0);if(q.get('split')){const v=RTB.split(st,1);if(v)unitView(v)}
- while(st.t<T&&!st.over){RTB.step(st,.05);if(st.t>T-1.2){events();spawnFx();stepFx(.05);syncAll(.05)}}
+ let skf=0;while(st.t<T&&!st.over){if(q.get('skill')&&!skf&&st.t>T-1.0){skf=1;st.U.forEach(u=>{if(u.ldr)u.ldr.g=100})}/* 검사: 끝나기 1초 전 장수 게이지 가득 */RTB.step(st,.05);if(st.t>T-1.2){events();spawnFx();stepFx(.05);syncAll(.05)}}
  if(q.get('feed')){const u=st.U[0];if(RTB.feed(st,u.id)){healFx(u);feedCG(u)}}if(q.get('cgs')){const c0=st.U.find(u=>u.ldr&&u.side===0);cgShow('../cg/sakura/GR1_hum.webp','사쿠라','부대 붕괴 · 포로로 끌려간다','capt',3,'sakura');feedCG(st.U[1])}if(q.get('sel'))sel=+q.get('sel');
  if(q.get('end')){RTB.run(st);phase='end';syncAll(.05);showRes()}selDraw()}
 if(FZ){syncAll(.05);userT=0;camStep(1);if(cgOnN()){GROUND[0].material.opacity=.4;GROUND[1].material.opacity=.25}renderer.render(scene,cam);setTimeout(()=>{badges();renderer.render(scene,cam);const im=new Image();im.src=canvas.toDataURL('image/png');im.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none';canvas.after(im);document.title='ready';

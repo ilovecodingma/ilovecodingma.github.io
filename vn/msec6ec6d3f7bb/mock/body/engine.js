@@ -120,7 +120,7 @@
     const BMR = (370 + 21.6 * (b.Mu + b.Fix)) * b.inn.metab * b.adapt;
     const EE = BMR * (1.1 + 0.35 * move * act + coldMul) + pregKcal + (st.work || 0) * act + milkOut / dt * 24 * K.milkKcal + BMR * 0.3 * b.sys;
     const abs = (st.food ? (st.food.abs == null ? 1 : st.food.abs) : 1) * lerp(gutF, 0.3, 1, 0.4, 1) * (1 - 0.4 * (b.par ? b.par.worm : 0));
-    const EI = st.food && st.food.adlib ? EE * (b.F < b.F0 || b.Mu < b.Mu0 ? 1.12 : 1) : (st.food ? st.food.kcal : 0) * abs,   /* adlib＝欲しいだけ食べる */ bal = (EI - EE) * dd, p = K.forbes / (K.forbes + Math.max(b.F, 0.1));
+    const EI = st.food && st.food.adlib ? EE * (b.F < b.F0 || b.Mu < b.Mu0 ? 1.12 : 1) : (st.food ? st.food.kcal : 0) * abs * (1 - 0.3 * (st.crowd || 0)),   /* adlib＝欲しいだけ食べる */ bal = (EI - EE) * dd, p = K.forbes / (K.forbes + Math.max(b.F, 0.1));
     if (bal < 0) {
       let dF = (1 - p) * bal / K.rhoF, dL = p * bal / K.rhoL;
       if (b.F + dF < b.Fmin) { const rest = (b.Fmin - (b.F + dF)) * K.rhoF; dF = b.Fmin - b.F; dL -= rest / K.rhoL; }
@@ -313,7 +313,7 @@
   function compose(layers) {
     const s = { water: 0, mech: [], psych: [], drug: [], cond: [], heat: [], bio: { dirt: 0, damp: 0 } };
     layers.filter(Boolean).forEach(l => {
-      if (l.water != null) s.water += l.water; if (l.food) s.food = { ...l.food }; if (l.work) s.work = (s.work || 0) + l.work; if (l.bleed) s.bleed = (s.bleed || 0) + l.bleed;
+      if (l.water != null) s.water += l.water; if (l.food) s.food = { ...l.food }; if (l.crowd) s.crowd = Math.max(s.crowd || 0, l.crowd); if (l.work) s.work = (s.work || 0) + l.work; if (l.bleed) s.bleed = (s.bleed || 0) + l.bleed;
       ['move', 'sleep', 'social', 'air', 'ctrl'].forEach(k => { if (l[k] != null) s[k] = s[k] == null ? l[k] : Math.min(s[k], l[k]); });
       ['mech', 'psych', 'drug', 'cond', 'heat'].forEach(k => { if (l[k]) s[k].push(...l[k]); });
       if (l.bio) { s.bio.dirt = Math.max(s.bio.dirt, l.bio.dirt || 0); s.bio.damp = Math.max(s.bio.damp, l.bio.damp || 0); if (l.bio.ute) s.bio.ute = l.bio.ute; }
