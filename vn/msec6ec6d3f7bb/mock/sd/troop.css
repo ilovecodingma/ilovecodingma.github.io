@@ -88,3 +88,23 @@
 #tulb img{width:54px;height:54px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:2px solid #ffd84a}
 #tulb small{display:block;color:#ffe7a8;font:700 13px Pretendard,sans-serif}#tulb b{display:block;color:#fff;font:900 24px Hahmlet,serif;letter-spacing:1px;text-shadow:0 2px 6px #000}
 .cgl.skill em{color:#ffe08a}
+/* 12/21 보스전 준비 */
+#prep{position:fixed;inset:0;z-index:9;background:rgba(10,8,14,.92);display:none;align-items:center;justify-content:center;font-family:inherit;color:#eee}
+#prep.on{display:flex}
+#prep .pw{width:min(920px,94vw)}
+#prep h2{margin:0 0 4px;font-size:26px;color:#e8b84a}
+#prep p{margin:0 0 16px;font-size:13px;opacity:.75}
+#prep .pl{display:flex;gap:14px;flex-wrap:wrap}
+#prep .pc{flex:1 1 200px;background:#1c1822;border:1px solid #3a3242;border-radius:10px;padding:12px;text-align:center;transition:box-shadow .3s}
+#prep .pc.heal{box-shadow:0 0 22px #6fd36f}
+#prep .pc img{width:110px;height:110px;object-fit:cover;object-position:top;border-radius:50%;border:2px solid #e8b84a}
+#prep .pc b{display:block;margin:6px 0}
+#prep .bar{height:10px;background:#333;border-radius:5px;overflow:hidden}
+#prep .bar i{display:block;height:100%;transition:width .4s}
+#prep .pc small{display:block;margin:4px 0 8px;font-size:12px}
+#prep .pb{display:flex;gap:6px}
+#prep .pb button{flex:1;padding:7px 0;border:0;border-radius:6px;background:#3d6b4a;color:#fff;cursor:pointer;font-size:13px}
+#prep .pb button[data-k=food]{background:#6b5a3d}
+#prep .pb button:disabled{opacity:.3;cursor:default}
+#prep .pf{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+#prep .go{padding:11px 30px;border:0;border-radius:8px;background:#d8443a;color:#fff;font-size:17px;cursor:pointer}

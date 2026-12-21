@@ -110,7 +110,7 @@ function step(st,dt){W=st.dimW||1000;H=st.dimH||600;if(st.over)return;st.t+=dt;c
  /* 3) 頭数・士気・敗走 */
  for(const u of U){if(!alive(u))continue;const K=KIND[u.k];
   if(u.dmg>0){const before=u.n;u.hpf+=u.dmg;const w=Math.floor(u.hpf);u.hpf-=w;u.n=Math.max(0,u.n-w);u.mor-=u.dmg/Math.max(4,before)*100*1.15}
-  if(u.ldr&&u.ldr.st==='ok'&&u.dmg>0){u.ldr.hp=Math.max(.1,(u.ldr.hp==null?1:u.ldr.hp)-u.dmg/Math.max(1,u.n0)*.6)}/* 12/21 히로인 체력: 부대가 잃는 만큼 조금씩 → 영웅전으로 이어진다 */
+  if(u.ldr&&u.ldr.st==='ok'){u.ldr.hp=Math.max(.1,Math.min(1,u.n/Math.max(1,u.n0)))}/* 12/21 히로인 체력 = 부대 남은 비율(사용자「부대 체력 비례로 보스전」) → 영웅전으로 이어진다 */
   if(u.n<=0){u.st='dead';broke(st,u);continue}if(u.st==='rout')continue;
   {const tm=tMor(st,u);if(tm)u.mor=Math.min(u.mor0,u.mor+tm*dt)}if(u.hitF)u.mor-=3.5*dt;if(u.hitR)u.mor-=7*dt;
   if(!u.dmg){let nd=1e9;for(const e of U)if(e.side!==u.side&&active(e))nd=Math.min(nd,dist(u,e));if(nd>160)u.mor=Math.min(u.mor0,u.mor+3*dt)}
