@@ -68,3 +68,5 @@ html{background:radial-gradient(ellipse at 50% 30%,#221a2a,#0d0a10 70%) fixed #0
 #ulb em{font:700 17px Pretendard,sans-serif;font-style:normal;color:#e8dcd0;letter-spacing:.1em}
 #ulb b{font:800 40px Hahmlet,serif;color:#fff;letter-spacing:.06em;text-shadow:0 0 14px var(--c,#fff),0 2px 4px #000}
 #ulf{position:fixed;inset:0;z-index:4;pointer-events:none;opacity:0;mix-blend-mode:screen}
+
+/* 12/21 흰 배경을 지운 CG: 뒤는 어두운 바탕+색 빛, 캐릭터에 테두리 빛 */#cg.cut{background:radial-gradient(ellipse at 70% 55%,rgba(120,90,140,.55),rgba(13,10,16,.96) 70%)}#cg.cut.foe{background:radial-gradient(ellipse at 30% 55%,rgba(90,110,150,.55),rgba(13,10,16,.96) 70%)}#cg.cut::before{display:none}#cg.cut img{filter:drop-shadow(0 0 10px rgba(255,240,250,.55)) drop-shadow(0 6px 18px rgba(0,0,0,.7));-webkit-mask-image:none;mask-image:none}

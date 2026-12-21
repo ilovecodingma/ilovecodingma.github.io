@@ -39,7 +39,7 @@
     교살: { lay: '행위', nm: '교살', h: 0.2, step: 1 / 360, knob: { 세기: [0.3, 1, 1] }, row: k => ({ mech: [{ site: 'neck', mode: '교살', I: k.세기 }], psych: [{ k: '공포', I: 1, ctrl: 0 }] }) },
   };
   /* つまみに値を入れて刺激の行にする */
-  function row(id, knobs) { const s = SIT[id]; if (!s) throw new Error('없는 상황: ' + id); const k = {}; for (const n in (s.knob || {})) k[n] = knobs && knobs[n] != null ? Math.max(s.knob[n][0], Math.min(s.knob[n][1], knobs[n])) : s.knob[n][2]; return s.row(k); }
+  function row(id, knobs) { const s = SIT[id]; if (!s) throw new Error('없는 상황: ' + id); const k = {}; for (const n in (s.knob || {})) k[n] = knobs && knobs[n] != null ? Math.max(s.knob[n][0], Math.min(s.knob[n][1], knobs[n])) : s.knob[n][2]; const r = s.row(k); (r.mech || []).forEach(m => { m.src = s.nm; }); return r; }
   const API = { BTRAITS, SIT, row };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.BODYDATA = API;
 })(typeof window !== 'undefined' ? window : this);

@@ -25,6 +25,9 @@
     pelvis: [['skn', 0], ['bld', 0.4], ['ute', 0.5]], genital: [['ute', 0.3]],
     back: [['skn', 0], ['mus', 0.2], ['kid', 0.7]], limb: [['skn', 0], ['mus', 0.2]], whole: [['skn', 0]],
   };
+  /* 部位が体の表面・筋に占める割合（皮・筋は全身の組織なので、傷は面積ぶんだけ）*/
+  const AREA = { head: 0.07, neck: 0.02, chest: 0.12, breast: 0.04, nipple: 0.005, belly: 0.12, pelvis: 0.08, genital: 0.01, back: 0.18, limb: 0.36, whole: 1 };
+  const wide = (k, site) => (k === 'skn' || k === 'mus') ? (AREA[site] || 1) : 1;
   const MODE = { 압박: 0.02, 마찰: 0.03, 견인: 0.03, 타격: 0.12, 절개: 0.6, 관통: 0.6, 확장: 0.05, 교살: 0 };   /* 強さ 1 で 1 時間あたりに壊す割合 */
   const PAIN = { 압박: 0.3, 마찰: 0.4, 견인: 0.5, 타격: 0.8, 절개: 1, 관통: 1, 확장: 0.6, 교살: 0.7 };
   const CORE = { o: 0.3, r1: 0.6, r2: 1, r3: 1.5, b: 3, g: 8 };     /* 마핵の大きさ（創作） */
@@ -59,7 +62,7 @@
   const fn = (b, k) => { const o = b.org[k]; return o ? clamp(o.s * (1 - 0.5 * o.f) * (1 - 0.6 * o.p), 0, 1) : 1; };
   const ev = (b, k, nm, why) => { if (b.flags[k]) return; b.flags[k] = 1; b.ev.push({ t: Math.round(b.t * 1000) / 1000, k, nm, why: why || '' }); };
   const un = (b, k) => { delete b.flags[k]; };
-  const hurt = (b, k, d, why) => { const o = b.org[k]; if (!o || d <= 0) return; o.s = clamp(o.s - d, 0, 1); o.f = clamp(o.f + d * 2, 0, 1); if (d > 0.15) o.c = clamp(o.c + (d - 0.15) * 0.4, 0, 0.9); };
+  const hurt = (b, k, d, why) => { const o = b.org[k]; if (!o || d <= 0) return; if (why) { o.by = o.by || {}; o.by[why] = (o.by[why] || 0) + d; } o.s = clamp(o.s - d, 0, 1); o.f = clamp(o.f + d * 2, 0, 1); if (d > 0.15) o.c = clamp(o.c + (d - 0.15) * 0.4, 0, 0.9); };
 
   /* 泌乳を始める（出産・薬）。cap＝1 日に作れる量 L */
   function lactate(b, on) { if (on) { b.lac.on = true; b.lac.day = 0; b.lac.cap = 0.75 * b.inn.gland * (b.kg0 / 55); b.lac.stasis = 0; } else b.lac.on = false; }
@@ -141,10 +144,10 @@
       const I = m.I || 0, depth = m.depth == null ? 0.2 : m.depth, duty = m.duty == null ? 1 : m.duty, layers = SITE[m.site] || SITE.whole;
       if (m.mode === '교살') { occl = Math.max(occl, I); choke = Math.max(choke, I * 0.8); }
       const kM = MODE[m.mode] == null ? 0.02 : MODE[m.mode], tol = (m.mode === '절개' || m.mode === '관통') ? 0 : 0.15;
-      layers.forEach(([k, at]) => { if (depth < at || I <= tol) return; hurt(b, k, (I - tol) * kM * duty * dt); if (m.mode === '압박') local[k] = Math.max(local[k] || 0, I); });
+      layers.forEach(([k, at]) => { if (depth < at || I <= tol) return; hurt(b, k, (I - tol) * kM * duty * dt * wide(k, m.site), m.src || m.mode); if (m.mode === '압박') local[k] = Math.max(local[k] || 0, I); });
       pain += I * (PAIN[m.mode] || 0.5) * duty;
     });
-    if (move < 0.15) { hurt(b, 'skn', 0.0006 * dt); if (O.skn.s < 0.8) ev(b, 'sore', '욕창', '같은 자세로 눌려 살이 상했다'); }
+    if (move < 0.15) { hurt(b, 'skn', 0.0006 * dt, '눌림'); if (O.skn.s < 0.8) ev(b, 'sore', '욕창', '같은 자세로 눌려 살이 상했다'); }
     for (const k in O) ache += O[k].f * 0.25;
     const pk = b.inn.pain * (b.drug.sedate ? 0.4 : 1); pain *= pk; ache *= pk;
 
@@ -155,10 +158,10 @@
     if (DO2 < 0.5) { if (b.conscious) { b.conscious = false; b.t += dt; ev(b, 'out', '의식을 잃었다', '뇌로 가는 산소가 끊겼다'); b.t -= dt; } O.brn.s = clamp(O.brn.s - (0.5 - DO2) / 0.5 * dtMin / ORG.brn[2], 0, 1); }
     else if (!b.conscious && O.brn.s > 0.5) { b.conscious = true; un(b, 'out'); }
     const sup = perf * hrtF * o2;
-    for (const k in O) { if (k === 'brn') continue; const q = sup * (1 - (local[k] || 0)); if (q < 0.4) O[k].s = clamp(O[k].s - (0.4 - q) / 0.4 * dtMin / ORG[k][2] * 0.5, 0, 1); }
+    for (const k in O) { if (k === 'brn') continue; const q = sup * (1 - (local[k] || 0)); if (q < 0.4) { const d = Math.min(O[k].s, (0.4 - q) / 0.4 * dtMin / ORG[k][2] * 0.5); O[k].s -= d; if (d > 0) { O[k].by = O[k].by || {}; O[k].by['피가 안 돎'] = (O[k].by['피가 안 돎'] || 0) + d; } } }
     if (O.brn.s < 0.2) {
       const why = [[occl > 0.5 || choke > 0.5, '교살'], [air < 0.5, '질식'], [loss >= 0.35, '실혈'], [d2 >= 0.12, '탈수'], [b.sys >= 0.5, '패혈증'], [kidF < 0.25, '신부전'], [livF < 0.25, '간부전'], [cardiac < 0.6, '굶주림'], [fn(b, 'hrt') < 0.4, '심부전'], [lngF < 0.35, '호흡 부전']].find(x => x[0]);
-      b.alive = false; b.cause = why ? why[1] : '쇠약'; b.conscious = false; b.diedAt = b.t; b.ev.push({ t: Math.round(b.t * 1000) / 1000, k: 'dead', nm: '폐사 — ' + b.cause, why: b.cause }); b.t += dt; return b;
+      b.alive = false; b.cause = why ? why[1] : '쇠약'; b.atDeath = { X: b.X, AL: b.AL, bled: 1 - b.R / b.R0, sys: b.sys }; b.conscious = false; b.diedAt = b.t; b.ev.push({ t: Math.round(b.t * 1000) / 1000, k: 'dead', nm: '폐사 — ' + b.cause, why: b.cause }); b.t += dt; return b;
     }
 
     /* ── 治り・炎症・残る傷 ── */
@@ -170,17 +173,17 @@
     const ports = [['skn', (1 - O.skn.s) * 2], ['brs', L.on ? (1 - O.brs.s) * 2 + (L.stasis > 12 ? 0.3 : 0) + (st.milk ? 0.15 : 0) : 0], ['int', st.food && st.food.germ ? st.food.germ : 0], ['lng', bio.damp || 0], ['ute', bio.ute || 0]];
     ports.forEach(([k, open]) => { const o = O[k], e = (bio.dirt || 0) * open + (k === 'int' || k === 'lng' ? open : 0); if (o.p < 0.02 && e > 0 && rnd(b) < 1 - Math.exp(-0.02 * e * dt / imm)) o.p = 0.05; });
     let sysIn = 0;
-    for (const k in O) { const o = O[k]; if (o.p <= 0) { if (o.ab) o.ab = Math.max(0, o.ab - dt / (60 * 24)); continue; } o.ab = Math.min(2, (o.ab || 0) + 0.004 * dt * imm); o.p = clamp(o.p + (0.06 * o.p * (1 - o.p) - 0.09 * imm * (1 + o.ab) * o.p) * dt, 0, 1); if (o.p < 0.01) { o.p = 0; un(b, 'inf_' + k); continue; } hurt(b, k, o.p * 0.003 * dt); if (o.p > 0.3) ev(b, 'inf_' + k, ORG[k][0] + ' 감염', k === 'brs' ? '유선에 균이 들어갔다' : '상한 곳으로 균이 들어갔다'); if (o.p > 0.6) sysIn += o.p - 0.6; }
+    for (const k in O) { const o = O[k]; if (o.p <= 0) { if (o.ab) o.ab = Math.max(0, o.ab - dt / (60 * 24)); continue; } o.ab = Math.min(2, (o.ab || 0) + 0.004 * dt * imm); o.p = clamp(o.p + (0.06 * o.p * (1 - o.p) - 0.09 * imm * (1 + o.ab) * o.p) * dt, 0, 1); if (o.p < 0.01) { o.p = 0; un(b, 'inf_' + k); continue; } hurt(b, k, o.p * 0.003 * dt, '감염'); if (o.p > 0.3) ev(b, 'inf_' + k, ORG[k][0] + ' 감염', k === 'brs' ? '유선에 균이 들어갔다' : '상한 곳으로 균이 들어갔다'); if (o.p > 0.6) sysIn += o.p - 0.6; }
     b.sys = clamp(b.sys + (sysIn * 0.02 - 0.03 * imm * b.sys) * dt, 0, 1);
-    if (b.sys > 0.3) { ev(b, 'sepsis', '패혈증', '균이 온몸으로 퍼졌다'); for (const k of ['kid', 'liv', 'lng', 'hrt']) hurt(b, k, b.sys * 0.002 * dt); } else un(b, 'sepsis');
+    if (b.sys > 0.3) { ev(b, 'sepsis', '패혈증', '균이 온몸으로 퍼졌다'); for (const k of ['kid', 'liv', 'lng', 'hrt']) hurt(b, k, b.sys * 0.002 * dt, '패혈증'); } else un(b, 'sepsis');
 
     /* ── 薬（肝・腎で抜ける）── */
     (st.drug || []).forEach(x => { b.drug[x.id] = (b.drug[x.id] || 0) + x.mg * dd; });
-    for (const id in b.drug) { b.drug[id] *= Math.pow(0.5, dt / (12 / Math.max(0.2, livF * 0.6 + kidF * 0.4))); if (b.drug[id] > 0.2) { hurt(b, 'liv', 0.0006 * b.drug[id] * dt); hurt(b, 'kid', 0.00025 * b.drug[id] * dt); ev(b, 'tox', '약에 간 · 신장이 상한다', '약을 걸러 내느라 간과 신장이 닳는다'); } if (b.drug[id] < 0.01) delete b.drug[id]; }
+    for (const id in b.drug) { b.drug[id] *= Math.pow(0.5, dt / (12 / Math.max(0.2, livF * 0.6 + kidF * 0.4))); if (b.drug[id] > 0.2) { hurt(b, 'liv', 0.0006 * b.drug[id] * dt, '약'); hurt(b, 'kid', 0.00025 * b.drug[id] * dt, '약'); ev(b, 'tox', '약에 간 · 신장이 상한다', '약을 걸러 내느라 간과 신장이 닳는다'); } if (b.drug[id] < 0.01) delete b.drug[id]; }
 
     /* ── 腎・肝が止まると毒が回る ── */
-    if (kidF < 0.25) { ev(b, 'renal', '신부전', '신장이 걸러 내지 못한다'); hurt(b, 'hrt', (0.25 - kidF) * 0.02 * dt); hurt(b, 'brn', (0.25 - kidF) * 0.01 * dt); }
-    if (livF < 0.25) { ev(b, 'hepat', '간부전', '간이 독을 풀지 못한다'); hurt(b, 'brn', (0.25 - livF) * 0.02 * dt); }
+    if (kidF < 0.25) { ev(b, 'renal', '신부전', '신장이 걸러 내지 못한다'); hurt(b, 'hrt', (0.25 - kidF) * 0.02 * dt, '신부전'); hurt(b, 'brn', (0.25 - kidF) * 0.01 * dt, '신부전'); }
+    if (livF < 0.25) { ev(b, 'hepat', '간부전', '간이 독을 풀지 못한다'); hurt(b, 'brn', (0.25 - livF) * 0.02 * dt, '간부전'); }
     /* ── 眠り（二過程）── */
     const sl = asleep * clamp(1 - 0.5 * b.X - 0.3 * (pain + ache), 0.2, 1);
     b.S += (sl * (-b.S / K.tauS) + (1 - sl) * ((1 - b.S) / K.tauW)) * dt;
@@ -206,7 +209,7 @@
     if (!seal && b.M.b > cap) b.M.b -= (b.M.b - cap) * clamp(0.2 * dt, 0, 1);
     if (st.mana && st.mana.drain) b.M.b = Math.max(0, b.M.b - st.mana.drain * cap * dd);
     const pr = b.M.b / cap; b.M.t += (clamp(pr, 0, 2.5) - b.M.t) * clamp(dd / 14, 0, 1);
-    if (pr > 1.6) { ev(b, 'mfever', '마력열', '만든 마력을 내보내지 못해 몸에 찼다'); for (const k of ['hrt', 'liv', 'brn']) hurt(b, k, (pr - 1.6) * 0.0008 * dt); if (b.M.b > cap * 2.5) b.M.b = cap * 2.5; } else un(b, 'mfever');
+    if (pr > 1.6) { ev(b, 'mfever', '마력열', '만든 마력을 내보내지 못해 몸에 찼다'); for (const k of ['hrt', 'liv', 'brn']) hurt(b, k, (pr - 1.6) * 0.0008 * dt, '마력열'); if (b.M.b > cap * 2.5) b.M.b = cap * 2.5; } else un(b, 'mfever');
     if (pr < 0.3) ev(b, 'mlow', '저마증', '마력이 빠져나가는 만큼 만들지 못한다'); else un(b, 'mlow');
 
     b.t += dt; return b;
@@ -222,7 +225,7 @@
   /* 一撃（切る・刺す・打つ）：その場で組織を壊し、傷口から血が出る。x＝{site,mode,I,depth} */
   function strike(b, x) {
     const layers = SITE[x.site] || SITE.whole, depth = x.depth == null ? 0.3 : x.depth, I = x.I || 0, cut = x.mode === '절개' || x.mode === '관통';
-    layers.forEach(([k, at]) => { if (depth >= at) hurt(b, k, I * (cut ? 0.5 : 0.25)); });
+    layers.forEach(([k, at]) => { if (depth >= at) hurt(b, k, I * (cut ? 0.5 : 0.25) * wide(k, x.site), x.nm || x.mode); });
     if (cut) { b.wnd = (b.wnd || 0) + I * depth * 4; b.wndHalf = 0.25 * (1 + 6 * I * depth); }
     b.X = clamp(b.X + I * (PAIN[x.mode] || 0.5) * b.inn.pain, 0, 1.5); b.ev.push({ t: Math.round(b.t * 1000) / 1000, k: 'strike', nm: (x.nm || x.mode), why: x.site }); return b;
   }
