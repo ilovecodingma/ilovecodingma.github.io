@@ -29,6 +29,7 @@
   function act(tl, t, id, knob) { tl.q.push({ t, id, knob }); tl.log.push({ t, k: 'act', id, knob }); return tl; }
   function strike(tl, t, x) { at(tl, t); B.strike(tl.body, x); tl.log.push({ t, k: 'strike', x }); return tl; }
   function lactate(tl, t, on) { at(tl, t); B.lactate(tl.body, on); tl.log.push({ t, k: 'lactate', on: on ? 1 : 0 }); return tl; }
+  function conceive(tl, t, x) { at(tl, t); const ok = B.conceive(tl.body, x); if (ok) tl.log.push({ t, k: 'conceive', x }); return ok; }
   /* 予想：今のまま hours 時間たったら。at＝[時間…] の時点の読みを返す */
   function forecast(tl, hours, marks) {
     const f = clone(tl), t0 = f.body.t, n0 = f.body.ev.length, out = [];
@@ -36,7 +37,7 @@
     return { marks: out, events: f.body.ev.slice(n0).map(e => ({ ...e, inH: Math.round((e.t - t0) * 10) / 10 })) };
   }
   /* 記録だけから体を作り直す（保存データの検算・式を直した後のやり直し）*/
-  function replay(opt, log, t) { const tl = create(opt); log.forEach(e => { if (e.k === 'put') put(tl, e.t, e.id, e.knob); else if (e.k === 'off') off(tl, e.t, e.id); else if (e.k === 'act') act(tl, e.t, e.id, e.knob); else if (e.k === 'strike') strike(tl, e.t, e.x); else if (e.k === 'lactate') lactate(tl, e.t, e.on); }); at(tl, t); return tl; }
-  const API = { create, at, put, off, act, strike, lactate, forecast, replay, read: tl => B.read(tl.body) };
+  function replay(opt, log, t) { const tl = create(opt); log.forEach(e => { if (e.k === 'put') put(tl, e.t, e.id, e.knob); else if (e.k === 'off') off(tl, e.t, e.id); else if (e.k === 'act') act(tl, e.t, e.id, e.knob); else if (e.k === 'strike') strike(tl, e.t, e.x); else if (e.k === 'lactate') lactate(tl, e.t, e.on); else if (e.k === 'conceive') conceive(tl, e.t, e.x); }); at(tl, t); return tl; }
+  const API = { conceive, create, at, put, off, act, strike, lactate, forecast, replay, read: tl => B.read(tl.body) };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.BODYTL = API;
 })(typeof window !== 'undefined' ? window : this);

@@ -1,5 +1,5 @@
 /* 12/21 SD 전투 — 캐릭터별 무기·필살기 표 (정본: D:\majo_data\named_roster_1215.md, genre/heroines.json 복장·소지품, 물語_全ヒロイン.md, cg/_battle 전투 그림)
-   한 줄 = id:[이름, 형(str 힘·agi 속·mag 마=원거리), 오른손 무기, 왼손 무기, 필살기 이름, 색, (연출 갈래 따로 정할 때), (테이머 짐승: cow·wolf)]
+   한 줄 = id:[이름, 형(str 힘·agi 속·mag 마=원거리), 오른손 무기, 왼손 무기, 필살기 이름, 색, (연출 갈래 따로 정할 때), (테이머 짐승: cow·wolf), (사거리 따로)]
    무기 종류는 sd.js wMesh() 에, 필살기 연출 갈래(베기·회전·내려치기·화살비·사격·마법)는 무기에서 정해진다(ULTC). */
 export const KIT={
  // 네임드
@@ -21,7 +21,7 @@ export const KIT={
  sling:['새총 소녀','agi','sling','','연속 사격',0xff8a3a],
  berserker:['광전사','str','axe2','','광폭 회전',0xff3a3a],       // 양날 전투 도끼
  hero:['국민 용사','str','holy','','성검 해방',0xffe07a],         // 빛나는 성검
- sniper:['저격수 시온','mag','rifle','','헤드샷',0xc9a0ff],       // 라이플
+ sniper:['저격수 시온','mag','rifle','','헤드샷',0xc9a0ff,'','',640], // 9번째 칸=사거리(기본 원거리 190, 전장 폭 1000)       // 라이플
  misaki:['교관 미사키','str','baton','','특훈 지도',0xf0f0f0],    // 교관, 호루라기
  ayame:['零式 아야메','mag','','','폭주',0xd070ff,'magic'],               // 맨손 초능력
  mecha_y:['킨조 아이리','mag','cannon','','레일건',0xffd23a],

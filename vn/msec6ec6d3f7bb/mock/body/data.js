@@ -24,12 +24,13 @@
     급식_보통: { lay: '급식', nm: '급식 보통', row: () => ({ water: 2, food: { kcal: 1700, kg: 1 } }) },
     급식_넉넉: { lay: '급식', nm: '급식 넉넉', row: () => ({ water: 2.6, food: { kcal: 2600, kg: 1.5 } }) },
     급식_숙소: { lay: '급식', nm: '숙소 식사', row: () => ({ water: 2.5, food: { adlib: 1, kg: 1.2 } }) },
-    급식_오물: { lay: '급식', nm: '오물 급식', row: () => ({ water: 1.5, food: { kcal: 1500, kg: 1.2, abs: 0.55, germ: 0.004 }, psych: [{ k: '수치', I: 0.2, ctrl: 0 }] }) },
+    급식_오물: { lay: '급식', nm: '오물 급식', row: () => ({ water: 1.5, food: { kcal: 1500, kg: 1.2, abs: 0.55, germ: 0.05 }, psych: [{ k: '수치', I: 0.2, ctrl: 0 }] }) },
     /* 設備 */
     착유기: { lay: '설비', nm: '착유기 고정', knob: { 세기: [0.2, 1, 0.5] }, row: k => ({ move: 0.15, social: 0.2, sleep: 0.75, milk: { rate: 99, eff: 1 }, mech: [{ site: 'nipple', mode: '마찰', I: 0.15 + 0.3 * k.세기, duty: 0.08 }], bio: { dirt: 0.5 }, psych: [{ k: '수치', I: 0.2, ctrl: 0 }] }) },
     손착유: { lay: '설비', nm: '손으로 짜기', row: () => ({ milk: { rate: 99, eff: 0.9 }, mech: [{ site: 'nipple', mode: '마찰', I: 0.2, duty: 0.04 }], psych: [{ k: '수치', I: 0.1, ctrl: 0 }] }) },
     목줄: { lay: '구속', nm: '마력 목줄', row: () => ({ mana: { seal: 1 } }) },
     /* 投薬 */
+    마력뽑기: { lay: '설비', nm: '마력 뽑기', knob: { 양: [0.1, 1.5, 0.8] }, row: k => ({ mana: { drain: k.양 }, move: 0.3, psych: [{ k: '공포', I: 0.2, ctrl: 0 }] }) },
     착유약: { lay: '투약', nm: '착유약', row: () => ({ drug: [{ id: 'milk', mg: 1 }] }) },
     멍약: { lay: '투약', nm: '멍약', knob: { 양: [0.5, 4, 1] }, row: k => ({ drug: [{ id: 'sedate', mg: k.양 }] }) },
     수면박탈: { lay: '구속', nm: '잠 안 재우기', row: () => ({ sleep: 0.1, psych: [{ k: '공포', I: 0.2, ctrl: 0 }] }) },
@@ -38,10 +39,13 @@
     본보기: { lay: '행위', nm: '본보기 구경', h: 0.5, step: 1 / 12, knob: { 세기: [0.1, 1, 0.7] }, row: k => ({ psych: [{ k: '공포', I: 0.8 * k.세기, ctrl: 0 }] }) },
     쓰다듬기: { lay: '행위', nm: '달래기', h: 0.5, step: 1 / 12, row: () => ({ psych: [{ k: '안심', I: 0.6 }, { k: '유대', I: 0.3 }], ctrl: 1 }) },
     채혈: { lay: '행위', nm: '채혈', h: 0.25, step: 1 / 12, knob: { 양: [0.1, 1.5, 0.4] }, row: k => ({ bleed: k.양 / 0.25, psych: [{ k: '공포', I: 0.2, ctrl: 0 }] }) },
+    끓는물: { lay: '행위', nm: '끓는 물', h: 1 / 360, step: 1 / 3600, knob: { 부위: ['limb', 'limb', 'limb'] }, row: () => ({ heat: [{ site: 'limb', temp: 100, medium: '습' }], psych: [{ k: '공포', I: 1, ctrl: 0 }] }) },
+    인두: { lay: '행위', nm: '달군 쇠', h: 1 / 720, step: 1 / 3600, row: () => ({ heat: [{ site: 'nipple', temp: 300, medium: '쇠' }], psych: [{ k: '공포', I: 1, ctrl: 0 }] }) },
+    통구이: { lay: '행위', nm: '통구이', h: 1, step: 1 / 360, row: () => ({ heat: [{ site: 'whole', temp: 200, medium: '건' }], move: 0, psych: [{ k: '공포', I: 1, ctrl: 0 }] }) },
     교살: { lay: '행위', nm: '교살', h: 0.2, step: 1 / 360, knob: { 세기: [0.3, 1, 1] }, row: k => ({ mech: [{ site: 'neck', mode: '교살', I: k.세기 }], psych: [{ k: '공포', I: 1, ctrl: 0 }] }) },
   };
   /* つまみに値を入れて刺激の行にする */
-  function row(id, knobs) { const s = SIT[id]; if (!s) throw new Error('없는 상황: ' + id); const k = {}; for (const n in (s.knob || {})) k[n] = knobs && knobs[n] != null ? Math.max(s.knob[n][0], Math.min(s.knob[n][1], knobs[n])) : s.knob[n][2]; const r = s.row(k); (r.mech || []).forEach(m => { m.src = s.nm; }); return r; }
+  function row(id, knobs) { const s = SIT[id]; if (!s) throw new Error('없는 상황: ' + id); const k = {}; for (const n in (s.knob || {})) k[n] = knobs && knobs[n] != null ? Math.max(s.knob[n][0], Math.min(s.knob[n][1], knobs[n])) : s.knob[n][2]; const r = s.row(k); (r.mech || []).forEach(m => { m.src = s.nm; }); (r.heat || []).forEach(m => { m.src = s.nm; }); return r; }
   const API = { BTRAITS, SIT, row };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.BODYDATA = API;
 })(typeof window !== 'undefined' ? window : this);

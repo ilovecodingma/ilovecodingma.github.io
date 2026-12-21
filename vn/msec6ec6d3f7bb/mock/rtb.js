@@ -119,9 +119,9 @@ const DBEAT={str:'agi',agi:'mag',mag:'str'},dMult=(a,b)=>DBEAT[a]===b?1.5:DBEAT[
 function sqStage(f){if(f.mon||f.nostage)return 0;if(f.down)return 3;return Math.max(f.st0||0,gear(f.hp/f.hp0))}
 const dRnd=st=>(st.seed=st.seed*16807%2147483647)/2147483647,clampN=(v,a,b)=>Math.max(a,Math.min(b,v));
 function skMake(own,foe,opt){opt=opt||{};let n=0;
- const mk=(o,side,i,N)=>{const mag=o.ty==='mag'&&!o.boss,hp0=o.hp0||800,r=o.boss?56:o.mon?30:23,x=o.boss?700:side?(mag?770:680):(mag?230:320),y=o.boss?H/2:H*(i+1)/(N+1);
+ const mk=(o,side,i,N)=>{const mag=o.ty==='mag'&&!o.boss,hp0=o.hp0||800,r=o.boss?56:o.mon?30:23,x=o.boss?700:side?(o.rng>300?880:mag?770:680):(o.rng>300?120:mag?230:320),y=o.boss?H/2:H*(i+1)/(N+1);
   const u={id:n++,side,hid:o.id,nm:o.nm,mon:o.mon||0,boss:o.boss||0,nostage:o.nostage||0,k:o.k,ty:o.ty||'str',hp0,hp:Math.max(1,Math.round(hp0*(o.hpf==null?1:o.hpf))),atk:o.atk||50,iv:o.iv||1.2,cd:.4+(i*.23)%1,
-   spd:o.boss?32:o.mon?50:o.ty==='agi'?96:mag?54:64,rng:mag?190:o.boss?12:7,r,x,y,fa:side?PI:0,tgt:null,ord:null,holdT:0,g:0,gw:0,st0:o.st0||0,down:false,stun:0,grd:0,hitT:0,cast:null,pt:o.boss?2.4:0,pi:0,mv:0};
+   spd:o.boss?32:o.mon?50:o.ty==='agi'?96:mag?54:64,rng:o.rng||(mag?190:o.boss?12:7)/*12/21 저격수 등은 o.rng 로 따로(사용자 「저격수는 사거리가 길어야」)*/,r,x,y,fa:side?PI:0,tgt:null,ord:null,holdT:0,g:0,gw:0,st0:o.st0||0,down:false,stun:0,grd:0,hitT:0,cast:null,pt:o.boss?2.4:0,pi:0,mv:0};
   u.stage=sqStage(u);return u};
  const A=own.slice(0,SKMAX),B=foe.slice(0,SKMAX);
  return{t:0,U:[...A.map((o,i)=>mk(o,0,i,A.length)),...B.map((o,i)=>mk(o,1,i,B.length))],tele:[],fx:[],ev:[],over:null,pause:0,auto:opt.auto!==false,feed:opt.feed==null?1:opt.feed,seed:opt.seed||7,W,H}}
