@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-21 10:00",
+ "updated": "2026-12-21 11:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -31318,6 +31318,71 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/climate-companion-card-2027-price-coverage-guide/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "퇴직연금 수익률 비교",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/retirement-pension-return-comparison-guide/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "나홀로 소송 방법",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/solo-lawsuit-without-lawyer-2026-guide/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "산업인력공단 개인정보 유출 대응",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/hrdk-personal-data-leak-2026-check-response/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "민생지원금 2027 최신 상황",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/minsaeng-support-fund-2027-latest-status/",
+   "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "제네시스 GV90 가격·트림",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/genesis-gv90-price-trim-release-2026/",
    "registered": "2026-12-21",
    "expires": ""
   },
