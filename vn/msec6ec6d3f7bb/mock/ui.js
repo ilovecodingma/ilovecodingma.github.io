@@ -281,7 +281,7 @@ let bgNow='';function setBg(){const k=(dp&&POPBG[dp.t])?'p_'+dp.t:cur,f=(dp&&POP
 let lastUse=0;
 function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')ttlTick();if(typeof fateTick==='function')fateTick();if(typeof g1Tick==='function')g1Tick();if(S)document.body.classList.toggle('night',C.isNight(S));if(S&&typeof regSeen==="function")regSeen();/* 12/18 難易度を序章の前に */if(S&&S.pro===1&&!S.diff&&cur!=='title'&&!dp){dp={t:'diff'}}if(typeof chSnap==='function')chSnap();if(S&&S.pro===1&&S.diff&&cur!=='title'){S.pro=2;cut={img:'cg/x_bg/BG42.webp',lb:'서장',t:'간수장',l:C.LORD.pro}}/* 12/18 骨組み §10 ②選ぶ：序章のあと、最初の在庫も 신체검사 を通す（入荷の瞬間に 1 回） *//* 12/18【確】序章のすぐあとに必ず勝つ戦い（v3-t） */if(S&&S.pro===2&&!S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut'}}if(S&&S.pro===2&&S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))&&S.jail.length){S.pro=3;dp={t:'in',L:[...S.jail]}}/* 12/18 2 戦目＝必ず負ける → 初めての환생（환생 保留中は止める） */if(C.RB_ON&&S&&S.pro===3&&S.tut===1&&!S.rb&&!cut&&!dp&&!modal&&!S.over&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut2'}}if(S.event&&!dp&&!cut&&!S.over){dp={t:'ev',s:'',a:''};envIntro()}if(!cut&&!dp&&!S.over&&cur!=='title'){const st=C.relNews(S);if(st){cut={img:'cg/x_npc/'+st.img+'.webp',lb:'헌터 협회 · 관계 '+st.at,t:st.who,l:[st.open+' 개방']};save()}}setBg();if(cut&&cut.img&&cut.img.startsWith('cg/')&&!cut.img.includes('/_')){const m=cut.img.split('/');S.seen=S.seen||{};(S.seen[m[1]]=S.seen[m[1]]||{})[m[2]]=1}document.getElementById('top').innerHTML=top();
  document.getElementById('tabs').innerHTML=tabs3();
- const m=document.getElementById('main');m.innerHTML=SCR[cur]()+bus3()+(S.over?overv():modal==='settle'?settle():'')+(dp?dpv():'')+(typeof drep!=='undefined'&&drep&&!cut?drepv():'')+(typeof raid!=='undefined'&&raid?raidv():'')+(cut?cutv():'')+(toast?`<div class="toast">${toast}</div>`:'');toast='';
+ const m=document.getElementById('main');m.innerHTML=(typeof lnk3==='function'?lnk3():'')+SCR[cur]()+bus3()+(S.over?overv():modal==='settle'?settle():'')+(dp?dpv():'')+(typeof drep!=='undefined'&&drep&&!cut?drepv():'')+(typeof raid!=='undefined'&&raid?raidv():'')+(cut?cutv():'')+(toast?`<div class="toast">${toast}</div>`:'');toast='';
  const on=(sel,fn)=>document.querySelectorAll(sel).forEach(b=>b.onclick=e=>fn(b,e));
  document.querySelectorAll('.arow,.cr,.vl.act').forEach(e=>{const t=e.querySelector('small,.dd');if(t&&!e.title)e.title=t.textContent.trim()});document.querySelectorAll('.hd').forEach(e=>{const t=e.querySelector('.d:not(.n)');if(t)e.title=t.textContent.trim()});
  on('[data-tomap]',()=>{carry=jsel;cur='hub';draw()});on('[data-carryx]',()=>{carry=null;cur='jail';draw()});
@@ -1924,6 +1924,17 @@ function g1Hi(){let f=document.getElementById('gd3f');const h=(cut||modal||(type
  if(!f){f=document.createElement('div');f.id='gd3f';document.body.appendChild(f)}f.innerHTML=h;const b=f.querySelector('[data-g1go]');if(b)b.onclick=()=>{const g=G1.find(x=>x.id===b.dataset.g1go);if(g){g.go();draw()}};
  if(!S||!S.g1||S.g1.end)return;const cu=G1.find(g=>!S.g1['d_'+g.id]);if(!cu)return;setTimeout(()=>{document.querySelectorAll('.gd-hi').forEach(e=>e.classList.remove('gd-hi'));const e=document.querySelector(cu.hi);if(e)e.classList.add('gd-hi')},30)}
 function bind3y(on){on('[data-g1go]',b=>{const g=G1.find(x=>x.id===b.dataset.g1go);if(g){g.go();draw()}})}
+
+/* 12/21 つながりの帯（企画_画面の組み直し_1221 §1）：재고 ▶ 난로 ▶ 숙소 ▶ 덱 ▶ 다음 전투。物→人→덱→戦い をいつも見せる。足りない所だけ赤。 */
+function lnk3(){if(!S||cur==='title'||S.B||S.over)return'';try{
+ const o=C.penN(S,'o'),gen=(typeof GENT!=='undefined'?GENT:['r1','r2','r3']).reduce((a,t)=>a+C.penN(S,t),0);
+ const w=C.isWinter(S),left=C.stoveLeft?C.stoveLeft(S):0,yd=((S.day-1)%360)+1,toW=271-yd;
+ const stove=w?[`겨울 · 연료 <b>${left}일분</b>`,left<=0]:toW<=30?[`겨울까지 <b>${toW}일</b> · 연료 <b>${left}일분</b>`,left<=0]:null;
+ const seat=C.dLvOf?C.dLvOf(S).seat:0,top=S.dorm.filter(u=>C.conq&&C.conq(u)>=80).length;
+ const D=C.deckOf(S),ids=['f','b','r'].flatMap(k=>D[k]).map(id=>(S.dorm.find(u=>u.u===id)||{}).id).filter(Boolean);
+ let dk=`별동대 <b>${ids.length}명</b>`;const K=window.SKL;if(K&&K.facStage&&ids.length){const f=K.facStage(ids).filter(x=>x.n>=2).sort((a,b)=>b.n-a.n)[0];if(f)dk=`${f.nm} <b>${f.n} / ${f.max}</b>`}
+ const P=[['jail',`재고 <b>소모품 ${N(o)} · 범용 ${N(gen)}</b> · 감옥 <b>${S.jail.length}</b>`,0],stove&&['jail',stove[0],stove[1]],['dorm',`숙소 <b>${S.dorm.length}${seat?' / '+seat:''}</b>${top?` · 마음까지 <b>${top}</b>`:''}`,0],['deck',dk,!ids.length],['war',S.stage===1?'<b>침공 가능</b>':`다음 전투 <b>D-${S.raidD}</b>`,S.raidD<=3&&S.stage!==1]].filter(Boolean);
+ return `<div class="lnk3">${P.map(([g,t,h])=>`<button data-go="${g}" class="${h?'hot':''}${cur===g?' on':''}">${t}</button>`).join('<i>▶</i>')}</div>`}catch(e){return''}}
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}

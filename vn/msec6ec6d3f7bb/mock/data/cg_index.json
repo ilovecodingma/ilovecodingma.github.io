@@ -988,6 +988,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM1_vag_pov",
 "WM1b_vag_blood",
 "WM1c_breast_crush",
@@ -1481,14 +1482,7 @@
 "SEQ_ZS_12cord"
 ],
 "strangle": [
-"ST_d0a_wait_glass",
-"ST_d0c_what_glass",
-"ST_d0d_touch_glass",
-"ST_d0e_puppet_glass",
-"ST_d0f_present_glass",
-"ST_d0h_glass",
-"ST_p6_glass_glass",
-"ST_p7_wet_glass"
+"ST_d0h_glass"
 ],
 "butcher": [
 "BC1_drag",
@@ -2070,6 +2064,8 @@
 ],
 "x": [
 "TR_cage",
+"BT0_gear",
+"BT3_down",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -2535,6 +2531,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "BM2_cageM"
 ]
 }
@@ -2787,6 +2784,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -2804,7 +2802,11 @@
 "generic_b": {
 "portrait": null,
 "hog": null,
-"genres": {}
+"genres": {
+"x": [
+"UL1_skill"
+]
+}
 },
 "generic_c": {
 "portrait": "cg/generic_c/_portrait.webp",
@@ -3103,6 +3105,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -3286,6 +3289,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -3463,6 +3467,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -3639,6 +3644,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -3874,6 +3880,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "BM2_cageM",
 "ED_banquet"
 ]
@@ -4043,6 +4050,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -4212,6 +4220,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -4439,6 +4448,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "BM2_cageM",
 "ED_banquet"
 ]
@@ -4595,9 +4605,6 @@
 "FP3_pit",
 "FP4_bury"
 ],
-"strangle": [
-"ST_d0a_wait_glass"
-],
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
@@ -4649,6 +4656,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -4807,28 +4815,6 @@
 "SEQ_ZS_r2_bench",
 "SEQ_ZS_r3_pillory",
 "SEQ_ZS_12cord"
-],
-"strangle": [
-"ST_d0a_wait_glass",
-"ST_d0c_what_glass",
-"ST_d0d_touch_glass",
-"ST_d0e_puppet_glass",
-"ST_d0f_present_glass",
-"ST_d0g_tease_glass",
-"ST_d0h_glass",
-"ST_p1_fella_glass",
-"ST_p2_deep_glass",
-"ST_p3_facerub_glass",
-"ST_p4_paizuri_glass",
-"ST_p5_grope_glass",
-"ST_p6_glass_glass",
-"ST_p7_wet_glass",
-"ST_p8_spent_glass",
-"ST_d1_tight",
-"ST_d1b_struggle",
-"ST_d2_fade",
-"ST_d3_dead",
-"ST_d4_finale"
 ],
 "butcher": [
 "BC1_drag",
@@ -5061,6 +5047,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -5152,6 +5139,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -5168,13 +5156,6 @@
 "portrait": null,
 "hog": null,
 "genres": {
-"strangle": [
-"ST_d0a_wait_glass",
-"ST_d0c_what_glass",
-"ST_d0f_present_glass",
-"ST_p6_glass_glass",
-"ST_p7_wet_glass"
-],
 "butcher": [
 "BC1_drag",
 "KP1_check_d",
@@ -5254,6 +5235,7 @@
 ],
 "x": [
 "BT0_gear",
+"UL1_skill",
 "BM2_cageM",
 "ED_banquet",
 "GR_1_calf",
@@ -5315,6 +5297,7 @@
 ],
 "x": [
 "BT0_gear",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -5652,6 +5635,7 @@
 "x": [
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -5936,6 +5920,7 @@
 ],
 "x": [
 "BT0_gear",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -6104,6 +6089,7 @@
 "x": [
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -6253,7 +6239,6 @@
 "BT0_gear",
 "BT3_down",
 "UL1_skill",
-"UL2_torn",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -6744,6 +6729,7 @@
 "x": [
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -6853,6 +6839,7 @@
 "x": [
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "BM2_cageM",
 "ED_banquet"
 ]
@@ -6945,6 +6932,7 @@
 ],
 "x": [
 "BT0_gear",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -7143,6 +7131,7 @@
 "x": [
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -7370,6 +7359,7 @@
 ],
 "x": [
 "BT0_gear",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -7469,6 +7459,7 @@
 "x": [
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -7810,6 +7801,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "BM2_cageM"
 ]
 }
@@ -7860,6 +7852,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "ED_banquet"
 ]
 }
@@ -7923,6 +7916,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -8053,6 +8047,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -8406,6 +8401,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",
@@ -9004,6 +9000,7 @@
 "TR_cage",
 "BT0_gear",
 "BT3_down",
+"UL1_skill",
 "WM2b_anal_prolapse",
 "WM2c_anal_prolapse",
 "WM2d_prolapse_fuck",

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>간수장 출격</title>
+<style>
+html,body{margin:0;height:100%;background:#07060a;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;font-family:'Noto Sans KR','Malgun Gothic',sans-serif;color:#eee}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block}
+.ov{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(5,3,8,.72);gap:14px;text-align:center}
+.ov h1{margin:0;font-size:34px;letter-spacing:.08em;color:#ff4a4a;text-shadow:0 0 18px #900}
+.ov p{margin:0;color:#cbb;font-size:15px;line-height:1.7}
+.ov .row{display:flex;gap:12px;margin-top:8px}
+.ov button{font:inherit;font-size:17px;padding:12px 26px;border:1px solid #a33;background:#2a0c0e;color:#fdd;border-radius:6px;cursor:pointer}
+.ov button.sub{border-color:#555;background:#18161c;color:#bbb}
+.ov small{color:#887;font-size:12px}
+.hide{display:none!important}
+#help{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);font-size:12px;color:#998;pointer-events:none}
+</style></head><body>
+<canvas id="c"></canvas>
+<div id="pre" class="ov"><h1 id="preH">침입</h1><p id="preT"></p><div class="row"><button id="go">간수장 출격</button><button id="back" class="sub">물러나기</button></div><small>물러나면 간수장은 무사하지만, 쓰러진 아이들은 적에게 빼앗깁니다</small></div>
+<div id="res" class="ov hide"><h1 id="resH"></h1><p id="resT"></p><div class="row"><button id="again" class="sub">다시</button><button id="ret">돌아가기</button></div></div>
+<script src="../data/game_data.js"></script><script src="skills.js?v=5"></script><script src="mc.js?v=11"></script>
+</body></html>
