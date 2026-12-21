@@ -1,32 +1,32 @@
 {
- "at": "2026-12-14 09:41",
+ "at": "2026-12-21 09:41",
  "sample": 90,
  "errors": 0,
- "sitemap_urls": 2566,
- "indexed_in_sample": 54,
- "indexed_pct": 60.0,
+ "sitemap_urls": 1916,
+ "indexed_in_sample": 17,
+ "indexed_pct": 18.9,
  "states": [
   [
-   "Submitted and indexed",
-   54
-  ],
-  [
-   "Discovered - currently not indexed",
-   21
-  ],
-  [
    "URL is unknown to Google",
-   15
+   46
+  ],
+  [
+   "Crawled - currently not indexed",
+   27
+  ],
+  [
+   "Submitted and indexed",
+   17
   ]
  ],
  "top3_not_indexed": [
   [
-   "Discovered - currently not indexed",
-   21
+   "URL is unknown to Google",
+   46
   ],
   [
-   "URL is unknown to Google",
-   15
+   "Crawled - currently not indexed",
+   27
   ]
  ],
  "note": "표본(사이트맵 주소를 분야별로 약 90개 골라 URL 검사)이라 서치콘솔 「페이지」 보고서의 전체 숫자와 달라요.",
@@ -79,6 +79,11 @@
   {
    "at": "2026-12-14 09:41",
    "indexed_pct": 60.0,
+   "sample": 90
+  },
+  {
+   "at": "2026-12-21 09:41",
+   "indexed_pct": 18.9,
    "sample": 90
   }
  ]

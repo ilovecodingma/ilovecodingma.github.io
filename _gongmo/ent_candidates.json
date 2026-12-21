@@ -1,6 +1,6 @@
 {
- "at": "2026-12-21 08:30",
- "nitems": 492,
+ "at": "2026-12-21 09:30",
+ "nitems": 503,
  "cands": [
   {
    "kw": "둠스데이",
@@ -15,7 +15,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 16,
+   "n": 18,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -41,16 +41,17 @@
   },
   {
    "kw": "결혼",
-   "nsrc": 6,
+   "nsrc": 7,
    "srcs": [
     "SBS",
     "뉴시스",
+    "동아일보",
     "세계일보",
     "연합뉴스",
     "조선일보",
     "한국경제"
    ],
-   "n": 14,
+   "n": 15,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -63,63 +64,29 @@
      "link": "https://www.yna.co.kr/view/AKR20261216094500005"
     },
     {
+     "src": "동아일보",
+     "title": "아내, 이혼 요구하더니 촬영 중단까지…“솔루션 안 받을 것” (결혼 지옥)",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135235880/1"
+    },
+    {
      "src": "한국경제",
      "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
      "link": "https://www.hankyung.com/article/2026120510567"
-    },
-    {
-     "src": "세계일보",
-     "title": "백지영, 정석원과 결혼 전 임신 고백…“유산 아픔 겪어”",
-     "link": "https://www.segye.com/newsView/20261221502184"
-    }
-   ]
-  },
-  {
-   "kw": "깜짝",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "딘, 새 싱글 '2:22' 깜짝 발표…서로 다른 면모 담아내",
-     "link": "https://www.yna.co.kr/view/AKR20261217175900005"
-    },
-    {
-     "src": "동아일보",
-     "title": "권상우♥손태영, 딸 리오 얼굴이 이 정도였어?…어린 시절 사진 깜짝 공개",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135232766/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
-     "link": "https://www.hankyung.com/article/2026120360937"
     }
    ]
   },
   {
    "kw": "어벤져스",
-   "nsrc": 5,
+   "nsrc": 6,
    "srcs": [
     "뉴시스",
     "동아일보",
     "연합뉴스",
+    "조선일보",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 11,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -144,6 +111,76 @@
    ]
   },
   {
+   "kw": "스테파니",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 12,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘39세’ 스테파니, 62세 남친과 母 나이 차 고작 4살…“엄마랑 친구잖아”",
+     "link": "https://sports.donga.com/ent/article/all/20261220/135235359/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "스테파니, 23살 연상 남친과 파격 러브스토리 “사귀기 전 이미 4개월 동거”",
+     "link": "https://www.segye.com/newsView/20261221501903"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "39세 스테파니, 62세 미국인 남친 공개…엄마와 4살 차",
+     "link": "https://biz.heraldcorp.com/article/10975396"
+    },
+    {
+     "src": "SBS",
+     "title": "[스브스夜] '미우새' 스테파니, 23살 연상의 남친 공개···전설의 메이저리거 브레디 앤더슨과 '장거리 연애'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901983&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "윤경호",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "19살 연기한 윤경호 \"콤플렉스였던 노안, 선물로 돌아왔죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261215098500005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘핑계고’ 대상 윤경호, 새해엔 ‘고딩형사’로 기세 이어간다",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135235907/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'47세 아역' 윤경호·액션배우 김혜윤…기세 넘치는 '고딩형사' [종합]",
+     "link": "https://www.hankyung.com/article/202612150812H"
+    },
+    {
+     "src": "한국경제",
+     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
+     "link": "https://www.hankyung.com/article/202612150634H"
+    }
+   ]
+  },
+  {
    "kw": "유튜브",
    "nsrc": 5,
    "srcs": [
@@ -153,7 +190,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
     {
      "src": "동아일보",
@@ -178,7 +215,7 @@
    ]
   },
   {
-   "kw": "스테파니",
+   "kw": "리센느",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -187,163 +224,27 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "‘39세’ 스테파니, 62세 남친과 母 나이 차 고작 4살…“엄마랑 친구잖아”",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135235359/1"
+     "title": "리센느 원이 오열, 유튜브 활동 중단+장기 휴방 결정",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135235788/1"
     },
     {
      "src": "세계일보",
-     "title": "스테파니, 23살 연상 남친과 파격 러브스토리 “사귀기 전 이미 4개월 동거”",
-     "link": "https://www.segye.com/newsView/20261221501903"
+     "title": "리센느 원이 눈물의 휴방 선언…‘안원잘부’ 중단에 팬들 “가장 중요한 걸 놓쳤다”",
+     "link": "https://www.segye.com/newsView/20261221502748"
     },
     {
      "src": "헤럴드경제",
-     "title": "39세 스테파니, 62세 미국인 남친 공개…엄마와 4살 차",
-     "link": "https://biz.heraldcorp.com/article/10975396"
+     "title": "리센느 역주행 이끈 ‘안원잘부’ 결국 휴방…원이 “스케줄 내 마음대로 안 돼”",
+     "link": "https://biz.heraldcorp.com/article/10975267"
     },
     {
-     "src": "뉴시스",
-     "title": "39세 스테파니, 62세 애인과 교제 전 동거 4개월 \"난 사귀는 줄\"",
-     "link": "https://www.newsis.com/view/NISX20261221_0003916685"
-    }
-   ]
-  },
-  {
-   "kw": "데뷔",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 신인 발라드 가수 김아연, 20일 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261218083100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "주우재, 오늘 가수 데뷔…첫 미니앨범 '마이 시트' 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261218053900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] KBS 공채 코미디언 15명 선발…20일 '개그콘서트' 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261217035500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "송혜교, 데뷔 30주년에 신인상…“영광을 공유에게”",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135233846/1"
-    }
-   ]
-  },
-  {
-   "kw": "공연",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "소아암 투병했던 가수 에반, 서울대어린이병원에 공연 선물",
-     "link": "https://www.yna.co.kr/view/AKR20261218048000530"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "크리스마스 공연 여는 나윤선 \"음악이 점점 더 좋아져요\"",
-     "link": "https://www.yna.co.kr/view/AKR20261216143700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "조승우, 목 나간 상태로 첫 공연 올랐다…“저질스러운 면역력, 제 탓”",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135235271/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "82메이저, 뉴욕·댈러스 등 美 주요 도시 공연 매진",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135234066/1"
-    }
-   ]
-  },
-  {
-   "kw": "윤경호",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "19살 연기한 윤경호 \"콤플렉스였던 노안, 선물로 돌아왔죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261215098500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "윤경호, 대상 욕심 없었다는 말에 터진 “거짓말”…11만 표 몰렸다",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135232570/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'47세 아역' 윤경호·액션배우 김혜윤…기세 넘치는 '고딩형사' [종합]",
-     "link": "https://www.hankyung.com/article/202612150812H"
-    },
-    {
-     "src": "한국경제",
-     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
-     "link": "https://www.hankyung.com/article/202612150634H"
-    }
-   ]
-  },
-  {
-   "kw": "연말",
-   "nsrc": 5,
-   "srcs": [
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "이찬원, 트로트부터 팝·국악까지…230분 꽉 채운 연말 콘서트",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135235818/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "올 연말, 내 곁의 누군가에게 ‘구멍청’을 대접하고 싶다",
-     "link": "https://www.hani.co.kr/arti/culture/book/1292757.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
-     "link": "https://www.hankyung.com/article/202612023787H"
-    },
-    {
-     "src": "세계일보",
-     "title": "소녀시대 최수영, 웃음으로 가득한 근황 인증 \"다정한 연말 되세요\"",
-     "link": "https://www.segye.com/newsView/20261219506484"
+     "src": "헤럴드경제",
+     "title": "리센느 원이 건강 문제로 팬사인회 불참…“갑작스러운 소식, 감기·발열로 휴식 필요”",
+     "link": "https://biz.heraldcorp.com/article/10974742"
     }
    ]
   },
@@ -357,7 +258,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 7,
+   "n": 9,
    "headlines": [
     {
      "src": "한국경제",
@@ -378,6 +279,176 @@
      "src": "헤럴드경제",
      "title": "리센느 역주행 이끈 ‘안원잘부’ 결국 휴방…원이 “스케줄 내 마음대로 안 돼”",
      "link": "https://biz.heraldcorp.com/article/10975267"
+    }
+   ]
+  },
+  {
+   "kw": "연말",
+   "nsrc": 5,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "추영우, 연말 무대 첫 MC 활약…진행부터 챌린지까지 소화",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135236160/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "이찬원, 트로트부터 팝·국악까지…230분 꽉 채운 연말 콘서트",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135235818/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "올 연말, 내 곁의 누군가에게 ‘구멍청’을 대접하고 싶다",
+     "link": "https://www.hani.co.kr/arti/culture/book/1292757.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "스트레이 키즈, 빌보드 연말 결산 '톱 앨범 세일즈 아티스트' 1위…K팝 최초",
+     "link": "https://www.hankyung.com/article/202612023787H"
+    }
+   ]
+  },
+  {
+   "kw": "원이",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "리센느 원이 오열, 유튜브 활동 중단+장기 휴방 결정",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135235788/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "리센느 원이 눈물의 휴방 선언…‘안원잘부’ 중단에 팬들 “가장 중요한 걸 놓쳤다”",
+     "link": "https://www.segye.com/newsView/20261221502748"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "리센느 역주행 이끈 ‘안원잘부’ 결국 휴방…원이 “스케줄 내 마음대로 안 돼”",
+     "link": "https://biz.heraldcorp.com/article/10975267"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "리센느 원이 건강 문제로 팬사인회 불참…“갑작스러운 소식, 감기·발열로 휴식 필요”",
+     "link": "https://biz.heraldcorp.com/article/10974742"
+    }
+   ]
+  },
+  {
+   "kw": "공연",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "소아암 투병했던 가수 에반, 서울대어린이병원에 공연 선물",
+     "link": "https://www.yna.co.kr/view/AKR20261218048000530"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "크리스마스 공연 여는 나윤선 \"음악이 점점 더 좋아져요\"",
+     "link": "https://www.yna.co.kr/view/AKR20261216143700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "조승우, 목 나간 상태로 첫 공연 올랐다…“저질스러운 면역력, 제 탓”",
+     "link": "https://sports.donga.com/ent/article/all/20261220/135235271/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "방탄소년단, 내년 日 국립경기장서 7회 공연…'사상 최초'",
+     "link": "https://www.hankyung.com/article/202612147238H"
+    }
+   ]
+  },
+  {
+   "kw": "만원",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "세계일보",
+     "title": "조혜련에게 축의금으로 건넨 1020만원 알고 보니…강호동 재력 재조명",
+     "link": "https://www.segye.com/newsView/20261218512255"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "김선근, 아나운서 퇴사 후 카드론 8900만원…“전업주부 아내는 쓰리잡”",
+     "link": "https://biz.heraldcorp.com/article/10975241"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박경혜, 14평 성북구 집 월세 71만원 \"주차비 포함\"",
+     "link": "https://www.newsis.com/view/NISX20261221_0003916842"
+    }
+   ]
+  },
+  {
+   "kw": "깜짝",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "딘, 새 싱글 '2:22' 깜짝 발표…서로 다른 면모 담아내",
+     "link": "https://www.yna.co.kr/view/AKR20261217175900005"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"이창동 감독님, 제발 도와주세요\"…美 배우, 시상식서 깜짝 한국어 [영상]",
+     "link": "https://www.hankyung.com/article/2026120360937"
+    },
+    {
+     "src": "세계일보",
+     "title": "송혜교·공유, 결국 선 넘었다…파격 베드신에 시청자 '깜짝'",
+     "link": "https://www.segye.com/newsView/20261221501826"
     }
    ]
   },
@@ -416,70 +487,36 @@
    ]
   },
   {
-   "kw": "개월",
+   "kw": "휴방",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
     "세계일보",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘AOA 출신’ 권민아, 팬미팅 무산 11개월 만에 또…“너무 당혹스럽다”",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135235099/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "스테파니, 23살 연상 남친과 파격 러브스토리 “사귀기 전 이미 4개월 동거”",
-     "link": "https://www.segye.com/newsView/20261221501903"
-    },
-    {
-     "src": "세계일보",
-     "title": "이청아, 교통사고 후 10개월 만에 근황…“이젠 혼자 걸어요”",
-     "link": "https://www.segye.com/newsView/20261218508422"
-    },
-    {
-     "src": "SBS",
-     "title": "안효섭, 2년 2개월 만에 국내 팬미팅…팬과 새해 연다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896197&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "만원",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
     "조선일보",
-    "한국경제",
     "헤럴드경제"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
-     "link": "https://www.hankyung.com/article/2026121009267"
+     "src": "동아일보",
+     "title": "리센느 원이 오열, 유튜브 활동 중단+장기 휴방 결정",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135235788/1"
     },
     {
      "src": "세계일보",
-     "title": "조혜련에게 축의금으로 건넨 1020만원 알고 보니…강호동 재력 재조명",
-     "link": "https://www.segye.com/newsView/20261218512255"
+     "title": "리센느 원이 눈물의 휴방 선언…‘안원잘부’ 중단에 팬들 “가장 중요한 걸 놓쳤다”",
+     "link": "https://www.segye.com/newsView/20261221502748"
     },
     {
      "src": "헤럴드경제",
-     "title": "김선근, 아나운서 퇴사 후 카드론 8900만원…“전업주부 아내는 쓰리잡”",
-     "link": "https://biz.heraldcorp.com/article/10975241"
+     "title": "리센느 역주행 이끈 ‘안원잘부’ 결국 휴방…원이 “스케줄 내 마음대로 안 돼”",
+     "link": "https://biz.heraldcorp.com/article/10975267"
     },
     {
      "src": "뉴시스",
-     "title": "민폐 하객 이관희·유시은, 3160만원 커플 팔찌 \"너무 행복했다\"",
-     "link": "https://www.newsis.com/view/NISX20261220_0003916160"
+     "title": "리센느 원이, 결국 유튜브 장기 휴방 \"갑자기 잘돼 너무 혼란\" 눈물",
+     "link": "https://www.newsis.com/view/NISX20261220_0003916595"
     }
    ]
   },
@@ -493,7 +530,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 5,
+   "n": 6,
    "headlines": [
     {
      "src": "동아일보",
@@ -518,35 +555,70 @@
    ]
   },
   {
-   "kw": "리센느",
-   "nsrc": 4,
+   "kw": "세계",
+   "nsrc": 5,
    "srcs": [
     "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
+    "세계일보",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
    ],
-   "n": 9,
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "작년 韓 음악 저작권료 징수액 약 4천억원…2년 연속 세계 11위",
+     "link": "https://www.yna.co.kr/view/AKR20261218053600005"
+    },
+    {
+     "src": "한겨레",
+     "title": "“세계 고서적상과 수집가들이 찾는 ‘삼례’ 꿈꿉니다”",
+     "link": "https://www.hani.co.kr/arti/culture/book/1292833.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "이브, 전 세계 30개 도시 물들였다…서울서 투어 피날레",
+     "link": "https://www.hankyung.com/article/202612012830H"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘K팝 위상 무색’ 한국 음악 저작권료, 2년 연속 세계 11위…일본은 한국 3.5배",
+     "link": "https://www.segye.com/newsView/20261218509520"
+    }
+   ]
+  },
+  {
+   "kw": "개월",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 5,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "리센느 원이 오열, 유튜브 활동 중단+장기 휴방 결정",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135235788/1"
+     "title": "‘AOA 출신’ 권민아, 팬미팅 무산 11개월 만에 또…“너무 당혹스럽다”",
+     "link": "https://sports.donga.com/ent/article/all/20261220/135235099/1"
     },
     {
-     "src": "헤럴드경제",
-     "title": "리센느 역주행 이끈 ‘안원잘부’ 결국 휴방…원이 “스케줄 내 마음대로 안 돼”",
-     "link": "https://biz.heraldcorp.com/article/10975267"
+     "src": "세계일보",
+     "title": "스테파니, 23살 연상 남친과 파격 러브스토리 “사귀기 전 이미 4개월 동거”",
+     "link": "https://www.segye.com/newsView/20261221501903"
     },
     {
-     "src": "헤럴드경제",
-     "title": "리센느 원이 건강 문제로 팬사인회 불참…“갑작스러운 소식, 감기·발열로 휴식 필요”",
-     "link": "https://biz.heraldcorp.com/article/10974742"
+     "src": "SBS",
+     "title": "안효섭, 2년 2개월 만에 국내 팬미팅…팬과 새해 연다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896197&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "리센느 유튜브 중단에 팬 비난 초토화 \"뜨더니 유튜브 버려\" 폭발",
-     "link": "https://www.newsis.com/view/NISX20261221_0003916707"
+     "title": "39세 스테파니, 62세 애인과 교제 전 동거 4개월 \"난 사귀는 줄\"",
+     "link": "https://www.newsis.com/view/NISX20261221_0003916685"
     }
    ]
   },
@@ -559,7 +631,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -584,106 +656,73 @@
    ]
   },
   {
-   "kw": "전도연",
+   "kw": "연속",
    "nsrc": 4,
    "srcs": [
-    "SBS",
-    "동아일보",
+    "세계일보",
     "연합뉴스",
+    "조선일보",
     "한국경제"
    ],
    "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "전도연 이어 설경구도 美비평가단체서 수상…플로리다協 주연상",
-     "link": "https://www.yna.co.kr/view/AKR20261219003400075"
+     "title": "작년 韓 음악 저작권료 징수액 약 4천억원…2년 연속 세계 11위",
+     "link": "https://www.yna.co.kr/view/AKR20261218053600005"
     },
     {
      "src": "연합뉴스",
-     "title": "'가능한 사랑' 전도연, 美팜스프링스국제영화제 공로상 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261217027000075"
+     "title": "박보검, 2년 연속 올해를 빛낸 탤런트…한국갤럽 조사",
+     "link": "https://www.yna.co.kr/view/AKR20261216121300005"
     },
     {
-     "src": "동아일보",
-     "title": "전도연 이어 설경구도 첫 美비평가협회 남우주연상…오스카 동반 후보 오를까",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135231012/1"
+     "src": "연합뉴스",
+     "title": "황가람 '나는 반딧불', 금영노래방 연간 차트 2년 연속 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261216082600005"
     },
     {
-     "src": "한국경제",
-     "title": "전도연, 美 영화제서 공로상…\"세계서 가장 존경받는 배우\"",
-     "link": "https://www.hankyung.com/article/2026121754107"
+     "src": "연합뉴스",
+     "title": "유재석, 15년 연속 올해를 빛낸 예능방송인…한국갤럽 조사",
+     "link": "https://www.yna.co.kr/view/AKR20261215123100005"
     }
    ]
   },
   {
-   "kw": "원이",
+   "kw": "만명",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "조선일보",
+    "연합뉴스",
     "헤럴드경제"
    ],
-   "n": 7,
+   "n": 6,
    "headlines": [
     {
+     "src": "연합뉴스",
+     "title": "[주말극장가] '어벤져스: 둠스데이' 흥행 독주…예매 관객 134만명",
+     "link": "https://www.yna.co.kr/view/AKR20261218041200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "빅뱅, 日 도쿄돔서 3일간 16만명 동원…\"소중한 기적\"",
+     "link": "https://www.yna.co.kr/view/AKR20261216077400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이'·'듄 3' 오늘 개봉…208만명 예매",
+     "link": "https://www.yna.co.kr/view/AKR20261216017000005"
+    },
+    {
      "src": "동아일보",
-     "title": "리센느 원이 오열, 유튜브 활동 중단+장기 휴방 결정",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135235788/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "리센느 역주행 이끈 ‘안원잘부’ 결국 휴방…원이 “스케줄 내 마음대로 안 돼”",
-     "link": "https://biz.heraldcorp.com/article/10975267"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "리센느 원이 건강 문제로 팬사인회 불참…“갑작스러운 소식, 감기·발열로 휴식 필요”",
-     "link": "https://biz.heraldcorp.com/article/10974742"
-    },
-    {
-     "src": "뉴시스",
-     "title": "리센느 원이, 결국 유튜브 장기 휴방 \"갑자기 잘돼 너무 혼란\" 눈물",
-     "link": "https://www.newsis.com/view/NISX20261220_0003916595"
+     "title": "‘어벤져스: 둠스데이’, 첫 주말 172만명 동원…‘왕사남’·‘오디세이’ 넘어섰다",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135235777/1"
     }
    ]
   },
   {
-   "kw": "송혜교",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "송혜교, 데뷔 30주년에 신인상…“영광을 공유에게”",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135233846/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘30주년 무계획’ 농담 한 달 만에…송혜교, 제4회 핑계고 시상식 신인상",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135232107/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "송혜교·공유, 결국 선 넘었다…파격 베드신에 시청자 '깜짝'",
-     "link": "https://www.segye.com/newsView/20261221501826"
-    },
-    {
-     "src": "뉴시스",
-     "title": "송혜교 데뷔 30주년에 신인상 \"이 영광 공유에게 돌려\"",
-     "link": "https://www.newsis.com/view/NISX20261220_0003916437"
-    }
-   ]
-  },
-  {
-   "kw": "김우빈",
+   "kw": "대상",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -695,41 +734,46 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "김우빈 '기프트' 인기에 원작 웹툰 매출 27배 상승",
-     "link": "https://www.yna.co.kr/view/AKR20261216092000005"
+     "title": "울주군민 대상 '신나는 가요무대' 8천300명에 웃음 선사",
+     "link": "https://www.yna.co.kr/view/AKR20261217136300057"
     },
     {
      "src": "동아일보",
-     "title": "김우빈, 우승 선언하더니… 첫 실전에 긴장했네 (기프트)",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135233901/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "김우빈, 학부모 반발에 승부수…5주간 지옥 훈련 (기프트)",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135233891/1"
+     "title": "‘핑계고’ 대상 윤경호, 새해엔 ‘고딩형사’로 기세 이어간다",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135235907/1"
     },
     {
      "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스]김우빈 피지컬 와우, 팬미팅 난투극 아휴",
-     "link": "https://www.newsis.com/view/NISX20261220_0003916310"
+     "title": "강산에 완벽 오마주 로이킴, 95서울가요제 대상 \"이렇게 긴장한 것 처음\"",
+     "link": "https://www.newsis.com/view/NISX20261220_0003916524"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스]대상 엉엉 윤경호, 시청률 훨훨 장나라",
+     "link": "https://www.newsis.com/view/NISX20261220_0003916453"
     }
    ]
   },
   {
-   "kw": "넷플릭스",
+   "kw": "까지",
    "nsrc": 4,
    "srcs": [
-    "SBS",
+    "뉴시스",
     "동아일보",
     "연합뉴스",
-    "한국경제"
+    "조선일보"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "수지와 다섯 후궁의 궁중 판타지…넷플릭스 '하렘의 남자들'",
-     "link": "https://www.yna.co.kr/view/AKR20261216053800005"
+     "title": "H.O.T.부터 BTS·코르티스까지…K팝 아이돌 30년史 백과사전",
+     "link": "https://www.yna.co.kr/view/AKR20261217060800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "김경욱, 베드신 한 번 찍었다가 불륜남 취급…김혜선에 단속 요청 DM까지",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135235884/1"
     },
     {
      "src": "동아일보",
@@ -737,14 +781,75 @@
      "link": "https://sports.donga.com/ent/article/all/20261221/135235787/1"
     },
     {
+     "src": "뉴시스",
+     "title": "\"살찌니 노래도 잘 안 돼\"…조째즈, 108㎏까지 찍었더니",
+     "link": "https://www.newsis.com/view/NISX20261214_0003907882"
+    }
+   ]
+  },
+  {
+   "kw": "사과",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
      "src": "동아일보",
-     "title": "넷플릭스, 월드컵까지 품었다",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135231368/1"
+     "title": "김준호, 하객 1200명 결혼식서 무슨 일?…권상우에 공개 사과 (옥문아)",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135236205/1"
     },
     {
      "src": "한국경제",
-     "title": "넷플릭스, '하렘의 남자들' 제작 확정…수지와 다섯 남자 공개",
-     "link": "https://www.hankyung.com/article/202612162911H"
+     "title": "나영희 모친상 빈소 영상 올렸다가…한지일 결국 사과",
+     "link": "https://www.hankyung.com/article/202612175605H"
+    },
+    {
+     "src": "SBS",
+     "title": "사과 건네며 팩트 요구한 이상민, \"미안하단 말 받아들인다\" 화답한 이혜영…갈등 봉합될까",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898068&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "서장훈, '싸구려 식당' 발언 후 결국 90도 사과",
+     "link": "https://www.newsis.com/view/NISX20261221_0003916712"
+    }
+   ]
+  },
+  {
+   "kw": "파격",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "스테파니, 23살 연상 남친과 파격 러브스토리 “사귀기 전 이미 4개월 동거”",
+     "link": "https://www.segye.com/newsView/20261221501903"
+    },
+    {
+     "src": "세계일보",
+     "title": "송혜교·공유, 결국 선 넘었다…파격 베드신에 시청자 '깜짝'",
+     "link": "https://www.segye.com/newsView/20261221501826"
+    },
+    {
+     "src": "SBS",
+     "title": "진지해서 더 웃기다…'SBS연예대상' MC 주우재, 단발 휘날리며 '최성곤' 파격 변신",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894418&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "송혜교·공유, 파격 베드신…\"이렇게 길 줄 몰랐다\"",
+     "link": "https://www.newsis.com/view/NISX20261221_0003916772"
     }
    ]
   },
@@ -848,6 +953,39 @@
    ]
   },
   {
+   "kw": "연애",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "정은채·김충재, 공개 연애 약 3년 만에 결별…\"앞날 응원\"",
+     "link": "https://www.yna.co.kr/view/AKR20261218072300005"
+    },
+    {
+     "src": "동아일보",
+     "title": "이시아, 35만 게임 유튜버 됐지만 뜻밖의 부작용…“연애 시작도 쉽지 않아”",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135235804/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "정은채·김충재, 공개 연애 3년 만에 '결별'",
+     "link": "https://www.hankyung.com/article/202612188653H"
+    },
+    {
+     "src": "SBS",
+     "title": "[스브스夜] '미우새' 스테파니, 23살 연상의 남친 공개···전설의 메이저리거 브레디 앤더슨과 '장거리 연애'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901983&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "결별",
    "nsrc": 4,
    "srcs": [
@@ -910,6 +1048,39 @@
      "src": "헤럴드경제",
      "title": "김윤식, 첫 단독 팬 미팅인데…팬들끼리 ‘난투극’에 소속사 “심려 끼쳐 죄송”",
      "link": "https://biz.heraldcorp.com/article/10975253"
+    }
+   ]
+  },
+  {
+   "kw": "넷플릭스",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "수지와 다섯 후궁의 궁중 판타지…넷플릭스 '하렘의 남자들'",
+     "link": "https://www.yna.co.kr/view/AKR20261216053800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "텔레그램 마약방부터 ‘제2의 버닝썬’까지…넷플릭스 ‘하이 코리아’, 韓마약 실태 추적",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135235787/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "넷플릭스, '하렘의 남자들' 제작 확정…수지와 다섯 남자 공개",
+     "link": "https://www.hankyung.com/article/202612162911H"
+    },
+    {
+     "src": "한국경제",
+     "title": "나홍진 '호프', 넷플릭스서 본다…9일 공개",
+     "link": "https://www.hankyung.com/article/202612023694H"
     }
    ]
   },
@@ -980,72 +1151,6 @@
    ]
   },
   {
-   "kw": "싶다",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "최강창민, 여동생에 신혼집까지 사줬다…허경환도 “여동생이 되고 싶다”",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135232656/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "올 연말, 내 곁의 누군가에게 ‘구멍청’을 대접하고 싶다",
-     "link": "https://www.hani.co.kr/arti/culture/book/1292757.html"
-    },
-    {
-     "src": "한겨레",
-     "title": "“당신은 식물성 있는 사람”, 이런 말을 듣고 싶다 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1292730.html"
-    },
-    {
-     "src": "SBS",
-     "title": "이혜영 \"사과받고 싶다\" vs 이상민 \"모든 채무 내가 갚아\"…이혼 21년 만에 터진 진실공방",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894314&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "없는",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "임영웅이 연말을 채우는 법… ‘영웅시대’의 쉼표 없는 12월",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135232540/1"
-    },
-    {
-     "src": "SBS",
-     "title": "61만 원 빼앗으려 일면식 없는 여성 살해…'궁금한 이야기Y', 강도 살인범 지성오 행적 추적",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899077&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "39세 스테파니, 62세 남친과 거침 없는 스킨십…\"남자 다 똑같아\"",
-     "link": "https://www.newsis.com/view/NISX20261221_0003916675"
-    },
-    {
-     "src": "뉴시스",
-     "title": "윤남노, 황당한 AI 사칭 피해 \"간 적 없는 식당에 내 사인이\"",
-     "link": "https://www.newsis.com/view/NISX20261219_0003916105"
-    }
-   ]
-  },
-  {
    "kw": "보니",
    "nsrc": 4,
    "srcs": [
@@ -1079,6 +1184,39 @@
    ]
   },
   {
+   "kw": "기부",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "솔비·이규한, 결혼 앞두고 훈훈한 미담…14년 인연 보육원에 기부",
+     "link": "https://www.segye.com/newsView/20261221502344"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘200억 기부’ 장나라, 정작 집 대출 3억8000만원은 23년 걸렸다",
+     "link": "https://biz.heraldcorp.com/article/10975202"
+    },
+    {
+     "src": "뉴시스",
+     "title": "솔비·이규한, 구독자 10만명 기념 기부 \"더 좋은 데 쓰고 싶다\"",
+     "link": "https://www.newsis.com/view/NISX20261221_0003916933"
+    },
+    {
+     "src": "조선일보",
+     "title": "\"광고 들어오니 기부\" 구성환, 혼자 잘 먹고 잘 살지 않겠다 선언('꽃분이')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/20/MMZDOOBZMJRGMYJSMUZDIZTGMI/"
+    }
+   ]
+  },
+  {
    "kw": "김충재",
    "nsrc": 4,
    "srcs": [
@@ -1108,72 +1246,6 @@
      "src": "뉴시스",
      "title": "정은채와 헤어진 김충재…결별 보도 하루 만에 '활짝'",
      "link": "https://www.newsis.com/view/NISX20261220_0003916185"
-    }
-   ]
-  },
-  {
-   "kw": "연애",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "정은채·김충재, 공개 연애 약 3년 만에 결별…\"앞날 응원\"",
-     "link": "https://www.yna.co.kr/view/AKR20261218072300005"
-    },
-    {
-     "src": "동아일보",
-     "title": "이시아, 35만 게임 유튜버 됐지만 뜻밖의 부작용…“연애 시작도 쉽지 않아”",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135235804/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "정은채·김충재, 공개 연애 3년 만에 '결별'",
-     "link": "https://www.hankyung.com/article/202612188653H"
-    },
-    {
-     "src": "SBS",
-     "title": "[스브스夜] '비서진' 장한나, \"연애 상대로 음악가는 싫어\"···음악가와 사귈 수 없다고 밝힌 이유는?",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900453&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "세계",
-   "nsrc": 4,
-   "srcs": [
-    "세계일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "작년 韓 음악 저작권료 징수액 약 4천억원…2년 연속 세계 11위",
-     "link": "https://www.yna.co.kr/view/AKR20261218053600005"
-    },
-    {
-     "src": "한겨레",
-     "title": "“세계 고서적상과 수집가들이 찾는 ‘삼례’ 꿈꿉니다”",
-     "link": "https://www.hani.co.kr/arti/culture/book/1292833.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "이브, 전 세계 30개 도시 물들였다…서울서 투어 피날레",
-     "link": "https://www.hankyung.com/article/202612012830H"
-    },
-    {
-     "src": "세계일보",
-     "title": "‘K팝 위상 무색’ 한국 음악 저작권료, 2년 연속 세계 11위…일본은 한국 3.5배",
-     "link": "https://www.segye.com/newsView/20261218509520"
     }
    ]
   },
@@ -1244,101 +1316,35 @@
    ]
   },
   {
-   "kw": "까지",
+   "kw": "사람",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
+    "SBS",
     "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "H.O.T.부터 BTS·코르티스까지…K팝 아이돌 30년史 백과사전",
-     "link": "https://www.yna.co.kr/view/AKR20261217060800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "텔레그램 마약방부터 ‘제2의 버닝썬’까지…넷플릭스 ‘하이 코리아’, 韓마약 실태 추적",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135235787/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"살찌니 노래도 잘 안 돼\"…조째즈, 108㎏까지 찍었더니",
-     "link": "https://www.newsis.com/view/NISX20261214_0003907882"
-    },
-    {
-     "src": "조선일보",
-     "title": "\"공유에게 공 돌려\" 송혜교 케미 터지더니..'19금 베드신'까지 화제[Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/20/HBRTMNZZGY3WCMBZGEYTSYRTGI/"
-    }
-   ]
-  },
-  {
-   "kw": "휴방",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
+    "한겨레",
+    "한국경제"
    ],
    "n": 4,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "리센느 원이 오열, 유튜브 활동 중단+장기 휴방 결정",
-     "link": "https://sports.donga.com/ent/article/all/20261221/135235788/1"
+     "title": "임영웅X성시경 듀엣 성사… ‘고막남친’ 대표 코너 ‘두 사람’으로 특급 하모니",
+     "link": "https://sports.donga.com/ent/article/all/20261221/135236028/1"
     },
     {
-     "src": "헤럴드경제",
-     "title": "리센느 역주행 이끈 ‘안원잘부’ 결국 휴방…원이 “스케줄 내 마음대로 안 돼”",
-     "link": "https://biz.heraldcorp.com/article/10975267"
+     "src": "한겨레",
+     "title": "“당신은 식물성 있는 사람”, 이런 말을 듣고 싶다 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1292730.html"
     },
     {
-     "src": "뉴시스",
-     "title": "리센느 원이, 결국 유튜브 장기 휴방 \"갑자기 잘돼 너무 혼란\" 눈물",
-     "link": "https://www.newsis.com/view/NISX20261220_0003916595"
+     "src": "한국경제",
+     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
+     "link": "https://www.hankyung.com/article/2026120510567"
     },
     {
-     "src": "조선일보",
-     "title": "리센느 원이 때문 아니다..눈믈의 '휴방' 선언 속, 섣부른 추측은 경계해야 [핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/20/MY4DEZDBMYYGKZJXHA2WGMRSGE/"
-    }
-   ]
-  },
-  {
-   "kw": "손태영",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "권상우♥손태영, 딸 리오 얼굴이 이 정도였어?…어린 시절 사진 깜짝 공개",
-     "link": "https://sports.donga.com/ent/article/all/20261220/135232766/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "손태영, 11살 딸 리호 어린 시절 사진 첫 공개…권상우 붕어빵 외모 눈길",
-     "link": "https://www.segye.com/newsView/20261221501721"
-    },
-    {
-     "src": "뉴시스",
-     "title": "와, 진짜 붕어빵이네…손태영·권상우 11살 딸 최초 공개",
-     "link": "https://www.newsis.com/view/NISX20261220_0003916479"
-    },
-    {
-     "src": "조선일보",
-     "title": "인형이야? '뉴욕대 합격' 아들은 권상우, 딸은 손태영 '똑닮'..붕어빵 가족 [핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/20/G42DSZDGGM4GIZTEGA2GGMZUGI/"
+     "src": "SBS",
+     "title": "MC몽, 내년 1월 결혼 깜짝 발표…\"힘든 시기에 위로가 되어준 사람\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897160&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   }
