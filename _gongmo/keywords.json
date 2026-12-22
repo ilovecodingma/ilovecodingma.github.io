@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-22 17:00",
+ "updated": "2026-12-22 18:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -27171,6 +27171,32 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/new-year-jan-1-2027-open-hospital-pharmacy-how-to-find/",
+   "registered": "2026-12-22",
+   "expires": ""
+  },
+  {
+   "query": "디에이치 반포124 청약·분양가",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/the-h-banpo-124-subscription-price-schedule-guide/",
+   "registered": "2026-12-22",
+   "expires": ""
+  },
+  {
+   "query": "군무원 봉급표 2027",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/military-civilian-pay-2027-salary-table/",
    "registered": "2026-12-22",
    "expires": ""
   },
