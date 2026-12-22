@@ -2389,11 +2389,13 @@ function icyl(x,y,z,r,h,c,top){const[cx,cy]=ip(x,y,z),rx=r*45.2,ry=r*22.6,hh=h*I
 /* 四角錐（天幕・尖塔） */
 function ipyr(x,y,z,w,d,h,c){const P=ip(x+w/2,y+d/2,z+h),B=ip(x+w,y,z),Cc=ip(x+w,y+d,z),D=ip(x,y+d,z);return ipoly([D,Cc,P],imul(c,.8))+ipoly([B,Cc,P],imul(c,.5))}
 /* 人：立ち（看守・魔物・商人）と、縛られて寝かされた子 */
-function ifig(x,y,z,c,s,head){s=(s||1)*1.45;const[px,py]=ip(x,y,z);return `<ellipse cx="${f1(px)}" cy="${f1(py)}" rx="${f1(5*s)}" ry="${f1(2.4*s)}" fill="#000" opacity=".45"/><rect x="${f1(px-2.8*s)}" y="${f1(py-12*s)}" width="${f1(5.6*s)}" height="${f1(11.5*s)}" rx="${f1(2.8*s)}" fill="${c}"/><circle cx="${f1(px)}" cy="${f1(py-14.2*s)}" r="${f1(3.2*s)}" fill="${head||imul(c,1.25)}"/>`}
+/* 사람（看守・兵・子）は izFig が有る時は別に集める：塗った絵（cg/x_iso）に差し替えた部屋では、絵の上に人だけ載せる */
+let izFig=null;const ifg=s=>izFig?(izFig.push(s),''):s;
+function ifig(x,y,z,c,s,head){if(IZBARE)return '';s=(s||1)*1.45;const[px,py]=ip(x,y,z);return ifg(`<ellipse cx="${f1(px)}" cy="${f1(py)}" rx="${f1(5*s)}" ry="${f1(2.4*s)}" fill="#000" opacity=".45"/><rect x="${f1(px-2.8*s)}" y="${f1(py-12*s)}" width="${f1(5.6*s)}" height="${f1(11.5*s)}" rx="${f1(2.8*s)}" fill="${c}"/><circle cx="${f1(px)}" cy="${f1(py-14.2*s)}" r="${f1(3.2*s)}" fill="${head||imul(c,1.25)}"/>`)}
 const IHAIR=['#e9d38a','#5b3a29','#c94f4f','#3d4f8a','#dfe3ea','#8a5fb0','#2f2a2a','#d98f5a'];
 /* 子：髪の色で見分けが付く小さな人。寝かされた子（감옥）と、立っている子（우리・노역・숙소） */
-function ilie(x,y,z,k){const[px,py]=ip(x,y,z),h=IHAIR[k%IHAIR.length],fl=k%2?1:-1,hx=px+fl*8.2,hy=py-5.6;
- return `<ellipse cx="${f1(px)}" cy="${f1(py)}" rx="11" ry="4.2" fill="#000" opacity=".42"/><ellipse cx="${f1(hx+fl*2.6)}" cy="${f1(hy+1.6)}" rx="3.6" ry="2.6" fill="${h}"/><rect x="${f1(px-7)}" y="${f1(py-7)}" width="14" height="6.4" rx="3.2" fill="#ecc3a6"/><circle cx="${f1(px-fl*6.2)}" cy="${f1(py-8.6)}" r="2.5" fill="#ecc3a6"/><path d="M${f1(px-fl*4.2)} ${f1(py-9.4)}L${f1(px+fl*1.5)} ${f1(py-6.2)}M${f1(px-fl*1.6)} ${f1(py-7.2)}v6.6M${f1(px+fl*2.4)} ${f1(py-7.2)}v6.6" stroke="#7a5a34" stroke-width="1.1" fill="none"/><circle cx="${f1(hx)}" cy="${f1(hy)}" r="3.7" fill="#f4d6c0"/><path d="M${f1(hx-3.8)} ${f1(hy+.4)}a3.8 3.8 0 0 1 7.6 0z" fill="${h}"/>`}
+function ilie(x,y,z,k){if(IZBARE)return '';const[px,py]=ip(x,y,z),h=IHAIR[k%IHAIR.length],fl=k%2?1:-1,hx=px+fl*8.2,hy=py-5.6;
+ return ifg(`<ellipse cx="${f1(px)}" cy="${f1(py)}" rx="11" ry="4.2" fill="#000" opacity=".42"/><ellipse cx="${f1(hx+fl*2.6)}" cy="${f1(hy+1.6)}" rx="3.6" ry="2.6" fill="${h}"/><rect x="${f1(px-7)}" y="${f1(py-7)}" width="14" height="6.4" rx="3.2" fill="#ecc3a6"/><circle cx="${f1(px-fl*6.2)}" cy="${f1(py-8.6)}" r="2.5" fill="#ecc3a6"/><path d="M${f1(px-fl*4.2)} ${f1(py-9.4)}L${f1(px+fl*1.5)} ${f1(py-6.2)}M${f1(px-fl*1.6)} ${f1(py-7.2)}v6.6M${f1(px+fl*2.4)} ${f1(py-7.2)}v6.6" stroke="#7a5a34" stroke-width="1.1" fill="none"/><circle cx="${f1(hx)}" cy="${f1(hy)}" r="3.7" fill="#f4d6c0"/><path d="M${f1(hx-3.8)} ${f1(hy+.4)}a3.8 3.8 0 0 1 7.6 0z" fill="${h}"/>`)}
 const ifig0=(c,s,head)=>{s=(s||1)*1.45;return `<ellipse cx="0" cy="0" rx="${f1(5*s)}" ry="${f1(2.4*s)}" fill="#000" opacity=".45"/><rect x="${f1(-2.8*s)}" y="${f1(-12*s)}" width="${f1(5.6*s)}" height="${f1(11.5*s)}" rx="${f1(2.8*s)}" fill="${c}"/><circle cx="0" cy="${f1(-14.2*s)}" r="${f1(3.2*s)}" fill="${head||imul(c,1.25)}"/>`};
 function iwalk(G,a,b,c,head,s,dur){const A=ip(a[0],a[1],a[2]),B=ip(b[0],b[1],b[2]);G.walk.push({x:A[0],y:A[1],dx:B[0]-A[0],dy:B[1]-A[1],c,head,s:s||1,dur:dur||8});return ''}
 const iember=(G,x,y,z,c)=>{const p=ip(x,y,z);G.ember.push([p[0],p[1],c]);return ''};
@@ -2402,7 +2404,7 @@ const ismoke=(G,x,y,z,c)=>{const p=ip(x,y,z);G.ember.push([p[0],p[1],c||'#b9b2a8
 const irnd=k=>{const v=Math.sin(k*127.1+311.7)*43758.5453;return v-Math.floor(v)};
 function irock(x,y,z,w,d,h,c,k){const a=.12+irnd(k)*.2,b=.1+irnd(k+1)*.22,e=.14+irnd(k+2)*.2,g=.1+irnd(k+3)*.2,A=ip(x+w*a,y+d*b,z+h),B=ip(x+w*(1-e),y+d*g,z+h*(.8+irnd(k+4)*.2)),Cc=ip(x+w*(1-g),y+d*(1-a),z+h*(.72+irnd(k+5)*.2)),D=ip(x+w*b,y+d*(1-e),z+h*(.85+irnd(k+6)*.15)),b0=ip(x+w,y,z),c0=ip(x+w,y+d,z),d0=ip(x,y+d,z);
  return ipoly([D,Cc,c0,d0],imul(c,.74))+ipoly([B,Cc,c0,b0],imul(c,.48))+ipoly([A,B,Cc,D],imul(c,1.12))}
-const istd=(x,y,z,k)=>{const[px,py]=ip(x,y,z),h=IHAIR[k%IHAIR.length];return `<ellipse cx="${f1(px)}" cy="${f1(py)}" rx="5.6" ry="2.6" fill="#000" opacity=".45"/><rect x="${f1(px-4.2)}" y="${f1(py-18.6)}" width="8.4" height="11" rx="3.6" fill="${h}"/><rect x="${f1(px-3)}" y="${f1(py-13.4)}" width="6" height="12.8" rx="3" fill="#ecc3a6"/><circle cx="${f1(px)}" cy="${f1(py-16.4)}" r="3.8" fill="#f4d6c0"/><path d="M${f1(px-3.9)} ${f1(py-16)}a3.9 3.9 0 0 1 7.8 0z" fill="${h}"/>`};
+const istd=(x,y,z,k)=>{if(IZBARE)return '';const[px,py]=ip(x,y,z),h=IHAIR[k%IHAIR.length];return ifg(`<ellipse cx="${f1(px)}" cy="${f1(py)}" rx="5.6" ry="2.6" fill="#000" opacity=".45"/><rect x="${f1(px-4.2)}" y="${f1(py-18.6)}" width="8.4" height="11" rx="3.6" fill="${h}"/><rect x="${f1(px-3)}" y="${f1(py-13.4)}" width="6" height="12.8" rx="3" fill="#ecc3a6"/><circle cx="${f1(px)}" cy="${f1(py-16.4)}" r="3.8" fill="#f4d6c0"/><path d="M${f1(px-3.9)} ${f1(py-16)}a3.9 3.9 0 0 1 7.8 0z" fill="${h}"/>`)};
 /* 鉄格子（x 沿い・y 沿い） */
 const ibarx=(x,y,z,w,h)=>iwx(x,y,z,`<path d="${Array.from({length:Math.round(w/.22)+1},(_,i)=>`M${f1(i*.22)} 0V${h}`).join('')}M0 ${h}H${w}M0 ${f1(h*.5)}H${w}" stroke="#15171a" stroke-width=".06" fill="none"/><path d="${Array.from({length:Math.round(w/.22)+1},(_,i)=>`M${f1(i*.22+.02)} 0V${h}`).join('')}" stroke="#6f7780" stroke-width=".02" fill="none" opacity=".6"/>`);
 const ibary=(x,y,z,d,h)=>iwy(x,y,z,`<path d="${Array.from({length:Math.round(d/.22)+1},(_,i)=>`M${f1(i*.22)} 0V${h}`).join('')}M0 ${h}H${d}M0 ${f1(h*.5)}H${d}" stroke="#101214" stroke-width=".06" fill="none"/>`);
@@ -2598,17 +2600,29 @@ const IDECO={
   const p=ip(x+2.5,y+2.5,z);G.glow.push([p[0],p[1],hot?170:90,hot?c:'#2a7a8a','pu']);if(hot){iember(G,x+1.8,y+2,z+.1,T.cry?'#d9b8ff':'#ffc04a');iember(G,x+3,y+2.9,z+.1,T.cry?'#b78aff':'#ff8a3a')}else ibub(G,x+2.4,y+2.5,z+.05,'#7fd0e0');[[.4,.4,.9],[3.8,.6,.7],[.5,3.8,.6],[3.9,3.9,.5]].forEach(([a,b,h],i)=>{s+=irock(x+a,y+b,z,.75,.75,h,imul(T.rock,1.5),k*3+i)});return s}};
 
 /* 場面を組む：状態（St）が同じなら前に組んだ物をそのまま返す。返り値 {svg, glow[], hot[], W, H, minX, minY, rb, sig} */
-const IZQ=new URLSearchParams(location.search),izOff=IZQ.get('flat')==='1';let izRankOv=IZQ.get('rank')!=null?+IZQ.get('rank'):null;
+const IZQ=new URLSearchParams(location.search),izOff=IZQ.get('flat')==='1',IZBARE=IZQ.get('bare')==='1',IZZB=IZQ.get('zb')!=null?+IZQ.get('zb'):null;let izRankOv=IZQ.get('rank')!=null?+IZQ.get('rank'):null;
 /* 試験：?rankup=1 ＝ 開いて 2.4 秒後に 작위 を 1 つ上げた見た目にする（上がった瞬間の演出を見る・保存しない） */
 if(IZQ.get('rankup'))setTimeout(()=>{izRankOv=Math.min(6,(izRankOv!=null?izRankOv:S.title|0)+1);draw()},2400);
 let izB=null;
+/* 塗った絵の名簿（data/iso_art.js・無ければ空）。?art=0 でコードの絵に戻す。絵の場所は字のまま 'cg/x_iso/'（配備で置き換わる） */
+const IZART=window.ISOART||{},izArtOn=IZQ.get('art')!=='0'&&!IZBARE,izArtSrc=f=>'cg/x_iso/'+f+'.webp',izArtOk={};
+/* 絵は読めてから使う：無い・遅い時はコードの絵のまま、読めたら描き直す */
+let izArtPend=0;
+/* 絵はまとめて読む：全部そろってから 1 回だけ描き直す（部屋が 1 つずつ箱から絵に変わるのを見せない） */
+function izArtNeed(f){if(izArtOk[f]!=null)return izArtOk[f]===true;izArtOk[f]=false;izArtPend++;const im=new Image(),done=ok=>{izArtOk[f]=ok;if(--izArtPend<=0){izArtPend=0;izB=null;if(typeof cur!=='undefined'&&cur==='hub')draw()}};im.onload=()=>done(true);im.onerror=()=>done(0);im.src=izArtSrc(f);return false}
+/* その작위の絵が無い部屋は、いちばん近い작위（下を先）の絵を使う */
+function izArtPick(rank){const U=IZART.unit||{},d=r=>r<=rank?rank-r:100+r-rank,o={};Object.keys(U).map(k=>+k.slice(1)).sort((a,b)=>d(b)-d(a)).forEach(r=>Object.assign(o,U['r'+r]));return o}
+const izBgOf=mob=>izArtOn&&IZART.bg&&IZART.bg[mob?'m':'pc']||null;
+if(izArtOn)try{Object.values(IZART.unit||{}).forEach(o=>Object.values(o).forEach(a=>izArtNeed(a.f)));const b0=izBgOf(MOB());if(b0)izArtNeed(b0.f)}catch(e){}
 function isoBuild(F,mob){
  const rank=Math.max(0,Math.min(6,izRankOv!=null?izRankOv:S.title|0)),T=ITH[rank],G={glow:[],walk:[],ember:[]};T.r=rank;
  const rooms={};[...F.top,...F.b1,...F.b2,...F.deep].forEach(o=>{rooms[(o.go||o.pp||'').replace(/:+/g,'')]=o});
  const job=ex=>S.jobs.filter(j=>j.ex===ex).length,troops=Object.values(S.troops).reduce((a,b)=>a+b,0),penN=C.penN(S,'o')+GENT.reduce((a,t)=>a+C.penN(S,t),0)+S.pen.length;
  const St={rank,jail:S.jail.length,pen:penN?Math.min(14,3+Math.round(Math.log10(penN+1)*3.2)):0,dorm:S.dorm.length,dormCap:C.dormCap(S),army:troops?Math.min(9,2+Math.round(Math.log10(troops+1)*1.7)):0,cook:job('cook'),ext:job('ext'),farm:S.out.filter(o=>!o.dorm&&o.ex!=='teach').length,work:(S.disp||[]).length,warn:!!(S.pending||S.raidD<=7),
   gold:Math.max(0,Math.min(6,Math.floor(Math.log10((S.gold||0)+1))-2)),item:Math.min(6,Math.ceil((S.items||[]).length/2)),alien:(S.alien||[]).length,acap:izRankOv!=null?(rank>=3?6:rank>=1?4:2):C.alienCap(S)};
- const sig=JSON.stringify([mob?1:0,St,Object.keys(rooms).sort()]);
+ const AK=(mob?'m':'pc')+'_r'+rank,BA0=izArtOn&&IZART.board&&IZART.board[AK]||null,BA=BA0&&izArtNeed(BA0.f)?BA0:null,UA0=izArtOn&&IZART.unit?izArtPick(rank):null,UA={};
+ if(UA0)Object.keys(UA0).forEach(k=>{if(izArtNeed(UA0[k].f))UA[k]=UA0[k]});
+ const sig=JSON.stringify([mob?1:0,St,Object.keys(rooms).sort(),BA?BA.f:0,Object.keys(UA).join()]);
  if(izB&&izB.sig===sig){izB.rooms=rooms;izB.hot.forEach(h=>h.o=rooms[h.k]);return izB}
  const units=[];/* {key 行, cells[[r,c]], z, draw()} */
  const has=k=>k==='jail'||k==='pen'||!!rooms[k];let L,X;if(mob){const M=izMob(rank,has);L=M.L;X=M.X}else{L=ILD;X=ILDX.filter(e=>e[0]<=rank).map(e=>e.slice(1))}
@@ -2616,16 +2630,18 @@ function isoBuild(F,mob){
  const used=new Set();units.forEach(U=>U.cells.forEach(([r,c])=>used.add(r+','+c)));
  X.forEach(([r,c,z,kind],i)=>{if(used.has(r+','+c))return;used.add(r+','+c);units.push({k:'_'+kind+'_'+r+'_'+c,deco:kind,r,cells:[[r,c]],z,n:1,rc:[r,c],i})});
  units.sort((a,b)=>a.r-b.r||a.rc[1]-b.rc[1]);
- let svg='',minX=1e9,maxX=-1e9,minY=1e9,maxY=-1e9;const hot=[],ZB=-6.4;
+ let svg='',minX=1e9,maxX=-1e9,minY=1e9,maxY=-1e9;const hot=[],org={};
+ let figs='';
  const ext=(p)=>{minX=Math.min(minX,p[0]);maxX=Math.max(maxX,p[0]);minY=Math.min(minY,p[1]);maxY=Math.max(maxY,p[1])};
- units.forEach(U=>{const sky=U.z>1,g0=G.glow.length,w0=G.walk.length,e0=G.ember.length;let s='';
+ units.forEach(U=>{const sky=U.z>1,g0=G.glow.length,w0=G.walk.length,e0=G.ember.length,ZB=IZZB!=null?U.z-IZZB:-6.4;let s='';
+  const inB=!!(BA&&BA.has.indexOf(U.k)>=0),ua=!inB&&UA[U.deco?'_'+U.deco:U.k]||null;/* 飾りの区画は種類（_store 等）で引く */izFig=inB||ua?[]:null;
   U.cells.forEach(([r,c])=>{const[x0,y0]=icell(r,c),base=sky?'#3a3d42':T.cor,rock=sky?'#2c2a2a':T.rock;
    s+=ibox(x0,y0,ZB,IA,IA,U.z-ZB,base,{l:imul(rock,.92),r:imul(rock,.6),t:base});
    s+=iwx(x0,y0+IA,ZB,irc(0,0,IA,U.z-ZB,'url(#iw-strata)')+irc(0,0,IA,U.z-ZB,'url(#icl)'))+iwy(x0+IA,y0,ZB,irc(0,0,IA,U.z-ZB,'url(#iw-strata)')+irc(0,0,IA,U.z-ZB,'url(#icl)'));
    if(!sky)s+=ifl(x0,y0,U.z,irc(0,0,IA,IA,'url(#if-flag)'));
    if(T.lava&&!sky&&U.z<0)s+=iwx(x0,y0+IA,U.z-.5,irc(0,0,IA,.09,T.cry?'#b77bff':'#ff6a1f','opacity=".8"'));
    ext(ip(x0,y0,U.z+(U.deco==='spire'?8.6:U.deco==='tower'?5.8:U.k==='assoc'?4.9+rank*.2:4.6)));ext(ip(x0+IA,y0,U.z));ext(ip(x0,y0+IA,U.z));ext(ip(x0+IA,y0+IA,U.z-2.6))});
-  const[r,c]=U.rc,[x0,y0]=icell(r,c),x=x0+.5,y=y0+.5;
+  const[r,c]=U.rc,[x0,y0]=icell(r,c),x=x0+.5,y=y0+.5,sCol=s;org[U.k]=ip(x0,y0,U.z);
   if(U.deco){s+=IDECO[U.deco](G,T,x0,y0,U.z,St,U.i)}
   else{const open=U.k==='assoc'||U.k==='bm'||U.k==='sor'||U.k==='pen'||U.k==='moon'||U.k==='gate'||U.k==='rm31'||U.k==='trib'||U.k==='castle'||U.k==='army';
    const o={open,wall:U.k==='dorm'?'#8a6a5a':U.k==='rm12'?imul(T.wall,.92):U.k==='rm16'?'#5a5a3a':T.wall,flr:U.k==='dorm'?'#6a4a34':U.k==='rm12'?'#4a3a38':U.k==='rm16'?'#3a3a26':U.k==='rm13'?'#3a3432':T.flr,fp:U.k==='dorm'?'plank':U.k==='jail'&&T.chk?'chk':U.k==='jail'?'flag':null,pat:U.k==='dorm'?'paper':null};
@@ -2636,9 +2652,14 @@ function isoBuild(F,mob){
    const w=IA*U.n,pc=ip(x0+w/2,y0+w/2,U.z),pl=ip(x0,y0+w,U.z),pr=ip(x0+w,y0,U.z),pt=ip(x0,y0,U.z),pb=ip(x0+w,y0+w,U.z);
    hot.push({k:U.k,o:rooms[U.k],cx:pc[0],cy:pc[1],l:pl[0],r:pr[0],t:pt[1],b:pb[1],n:U.n,z:U.z})}
   for(let i=g0;i<G.glow.length;i++)G.glow[i][5]=U.k;for(let i=w0;i<G.walk.length;i++)G.walk[i].k=U.k;for(let i=e0;i<G.ember.length;i++)G.ember[i][3]=U.k;
+  const fg=izFig?izFig.join(''):'';izFig=null;
+  /* 盤の絵に入っている部屋：人だけ（絵の上の層へ）／部屋の絵が有る：下の岩＋絵＋人／無い：今までどおり */
+  if(inB){figs+=`<g class="iu" data-u="${U.k}">${fg}</g>`;return}
+  if(ua){const o=org[U.k];s=sCol+`<image href="${izArtSrc(ua.f)}" x="${f1(o[0]+ua.dx)}" y="${f1(o[1]+ua.dy)}" width="${f1(ua.w)}" height="${f1(ua.h)}" preserveAspectRatio="none"/>`+fg}
   svg+=`<g class="iu" data-u="${U.k}">${s}</g>`});
+ if(BA)svg=`<image class="izbd" href="${izArtSrc(BA.f)}" x="${BA.box[0]}" y="${BA.box[1]}" width="${BA.box[2]}" height="${BA.box[3]}" preserveAspectRatio="none"/>`+svg+figs;
  const pad=26;minX-=pad;maxX+=pad;minY-=pad;maxY+=mob?10:pad;
- return izB={svg,glow:G.glow,walk:G.walk,ember:G.ember,hot,minX,minY,W:maxX-minX,H:maxY-minY,T,rank,St,sig,rooms,rb:(Math.max(...hot.map(h=>h.b))+14-minY)/(maxY-minY)}}
+ return izB={org,art:BA?AK:Object.keys(UA).length?'unit':'',svg,glow:G.glow,walk:G.walk,ember:G.ember,hot,minX,minY,W:maxX-minX,H:maxY-minY,T,rank,St,sig,rooms,rb:(Math.max(...hot.map(h=>h.b))+14-minY)/(maxY-minY)}}
 const IDEFS=T=>`<defs>
  <linearGradient id="icy" x1="0" x2="1"><stop offset="0" stop-color="currentColor"/><stop offset=".35" stop-color="currentColor"/><stop offset="1" stop-color="#000"/></linearGradient>
  <linearGradient id="ish" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#000" stop-opacity=".42"/></linearGradient>
@@ -2664,9 +2685,9 @@ function hubIso(X){if(izOff)return '';const{F,u,cells,side,corH,list}=X,mob=MOB(
   pen:{nm:'우리',pp:'bulk::o',st:`<b class="n">×${N(penN)}</b> · 건강 <b class="n ${hcl(co)}">${Math.round(co)}</b>`,drop:x=>S.pen.includes(x)?null:{attr:`data-bput="${x.u}"`,val:'묶어 둔다'}}};
  const hs=B.hot.map(h=>{const o=SP[h.k]||h.o;if(!o)return '';let cls=o.cls||'',attr=o.pp?`data-pp="${o.pp}"`:o.go?`data-go="${o.go}"`:'',val='';
   if(u){if(h.k==='jail'){attr='';cls+=' here'}else{const d=o.drop&&o.drop(u);if(d&&!d.lock){cls+=' drop';attr=d.attr;val=d.val}else{cls+=' dim';attr='disabled';val=d&&d.lock?`${ic('lock',12)} ${d.lock}`:''}}}
-  return `<button class="ih ${cls}" data-k="ih-${h.k}" ${attr} aria-label="${o.nm}" style="left:${px(h.l)}%;top:${py(h.t)}%;width:${f1((h.r-h.l)/B.W*100)}%;height:${f1((h.b-h.t)/B.H*100)}%"><svg viewBox="0 0 100 50" preserveAspectRatio="none"><polygon points="50,1.4 98.6,25 50,48.6 1.4,25"/></svg></button><span class="il ${cls} ${h.n>1?'big':''}" data-k="il-${h.k}" style="left:${px(h.cx)}%;top:${py(h.cy+(h.n>1?52:30))}%"><b>${o.nm}</b>${u?(val?`<i class="iv n">${val}</i>`:''):`<i class="is">${o.st||''}</i>`}${!u&&o.tag?`<em class="it ${o.tc||''}">${o.tag}</em>`:''}${!u&&o.pg!=null?`<i class="ipg"><i style="width:${Math.min(100,o.pg)}%"></i></i>`:''}${!u&&o.go&&typeof TILEDOT!=='undefined'&&TILEDOT[o.go]?dot3(TILEDOT[o.go](todo3()),'할 일'):''}</span>`}).join('');
- const fl='';
- return `<div class="home izo ${u?'picking':''} r${B.rank}"><section class="dmap"><div class="izv"><div class="izw" style="--ar:${f1(B.W)/f1(B.H)};--rb:${Math.round(B.rb*1000)/1000}"><div class="izs" data-keep="iso"></div><div class="izh">${fl}${hs}</div></div></div>
+  return `<button class="ih ${cls}" data-k="ih-${h.k}" ${attr} aria-label="${o.nm}" style="left:${px(h.l)}%;top:${py(h.t)}%;width:${f1((h.r-h.l)/B.W*100)}%;height:${f1((h.b-h.t)/B.H*100)}%"><svg viewBox="0 0 100 50" preserveAspectRatio="none"><polygon points="50,1.4 98.6,25 50,48.6 1.4,25"/></svg></button><span class="il ${cls} ${h.n>1?'big':''}" data-k="il-${h.k}" style="left:${px(h.cx)}%;top:${py(h.b-(h.n>1?20:10))}%"><b>${o.nm}</b>${u?(val?`<i class="iv n">${val}</i>`:''):`<i class="is">${o.st||''}</i>`}${!u&&o.tag?`<em class="it ${o.tc||''}">${o.tag}</em>`:''}${!u&&o.pg!=null?`<i class="ipg"><i style="width:${Math.min(100,o.pg)}%"></i></i>`:''}${!u&&o.go&&typeof TILEDOT!=='undefined'&&TILEDOT[o.go]?dot3(TILEDOT[o.go](todo3()),'할 일'):''}</span>`}).join('');
+ const fl='',bg0=izBgOf(mob),bgOn=!!(bg0&&izArtNeed(bg0.f));
+ return `<div class="home izo ${u?'picking':''} r${B.rank}"><section class="dmap"><div class="izv ${bgOn?'hasbg':''} ${B.art?'art':''}">${bgOn?`<i class="izbg" style="background-image:url(${izArtSrc(bg0.f)})"></i>`:''}<div class="izw ${izArtPend>0?'wait':''}" style="--ar:${f1(B.W)/f1(B.H)};--rb:${Math.round(B.rb*1000)/1000}"><div class="izs" data-keep="iso"></div><div class="izh">${fl}${hs}</div></div></div>
   <div class="cor izd">${corH}<div class="cells one ${list.length>14?'many':''}">${cells}</div></div>
  </section><aside class="hs3">${side}<button class="reset3" id="reset">새 게임</button></aside></div>`}
 /* 絵は自分で入れ替える（毎回の描き直しに乗せない）。状態が変わった時だけ SVG を作り直す */
@@ -2683,6 +2704,7 @@ function isoSync(){const el=document.querySelector('.izs'),B=izB;if(!el||!B)retu
   if(up){const w=el.parentNode;w.classList.remove('up');void w.offsetWidth;w.classList.add('up');if(nNew){const X=window.SFX;if(X&&X.ok){try{X.play(X.has('quake')?'quake':X.has('stone')?'stone':'gate',{vol:.7})}catch(e){}}}}}
  const dim={};document.querySelectorAll('.izh .ih.dim').forEach(b=>dim[b.dataset.k.slice(3)]=1);
  el.querySelectorAll('.iu,.ig,.iw,.ie').forEach(g=>g.classList.toggle('dim',!!dim[g.dataset.u]))}
+if(IZBARE)window.__iz=()=>izB&&{org:izB.org,box:[izB.minX,izB.minY,izB.W,izB.H],keys:Object.keys(izB.org)};
 const draw0zo=draw;draw=function(){draw0zo();try{isoSync()}catch(e){console.error('iso',e)}};
 
 /* ═══ 12/23 殻の仕上げ【案】（ユーザー「목업수준이 아니라 실제 게임같이」「소리도 그렇고 게임전체」）
