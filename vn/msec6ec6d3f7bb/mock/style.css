@@ -2042,6 +2042,11 @@ body.ttl0 #gd3f{display:none}
 .pick3 .pk3{width:auto;display:block;padding:22px 24px;background:none;border:0;box-shadow:none}
 .pick3 .pkg{grid-auto-rows:max-content;max-height:calc(100vh - 170px)}
 @media(min-width:1100px){.bmb .mcs.big{gap:14px}.bmb .mcs.big .mc{width:226px;height:316px}.bmb .mcs.big .cn{font-size:15px;padding:30px 10px 10px 12px}.bmb .mcs.big .cv{font-size:13.5px}}
+/* 12/22 좁은 PC·태블릿 가로(861~1180): 위 띠가 넘치지 않게 저울은 아이콘+숫자만, 글자는 줄바꿈 금지 */
+@media(min-width:861px) and (max-width:1180px){#top>div,#top>.t3{padding:0 10px!important;gap:8px!important}.t3.rank{min-width:0!important;padding:0 12px!important}
+ .t3.date b,.t3.date #clk,.t3.gold b,.t3.raid{white-space:nowrap}.t3.gs{gap:10px!important}.t3.gs .tg span,.t3.gs .tg .tb{display:none!important}.t3.gold b{font-size:19px}
+ #top>.t3.raid{min-width:0;flex:0 1 auto;overflow:hidden}#top>.t3.raid span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.t3.tools button{width:36px;height:36px;margin:0 2px}
+ .corh{flex-wrap:wrap;row-gap:6px}.corh b,.corh .n{white-space:nowrap}}
 @media(max-width:860px){
  html,body{overscroll-behavior:none}
  #app{grid-template:"top" auto "main" minmax(0,1fr) "tabs" calc(58px + env(safe-area-inset-bottom,0px)) / minmax(0,1fr)!important}
@@ -2173,4 +2178,15 @@ body.ttl0 #gd3f{display:none}
  .dlv3w .st{grid-column:2;text-align:right!important;padding:6px 10px 8px!important;border-top:0!important}.dlv3w .dlc button{grid-column:2;justify-self:end;margin:0 10px 8px!important;padding:8px 14px!important}
  .m3 .bx3.dexb{display:block!important;height:100%!important;max-height:none!important;overflow:auto}.dexb .dex3{max-height:none!important;overflow:visible!important;padding:14px 10px calc(16px + env(safe-area-inset-bottom,0px))!important}.dexb .dex3 .wkh{flex-wrap:wrap;gap:8px!important;padding-right:44px}
  .dexb .dxg{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ /* 12/22 옛 창(mbox)의 표: 휴대폰에서는 한 줄 = 카드 한 장(넘치면 줄바꿈) */
+ .mbox{overflow-x:hidden!important}
+ .mbox table{display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;border-spacing:0!important}
+ .mbox thead{display:none!important}.mbox tbody{display:grid!important;gap:6px}
+ .mbox tbody tr{display:flex!important;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:9px 10px;background:linear-gradient(180deg,#2a2119,#1b150f);border:1px solid #4a3a22;border-left:3px solid #7b5b27;border-radius:3px}
+ .mbox td{display:block!important;width:auto!important;min-width:0;padding:0!important;border:0!important;background:none!important;white-space:normal!important;height:auto!important;line-height:1.45}
+ .mbox td:first-child{flex:0 1 auto}.mbox td:last-child{margin-left:auto}.mbox td:empty{display:none!important}
+ .mbox td:only-child,.mbox td:empty+td:last-child{flex:1 1 100%;margin-left:0}
+ .mbox .hd{gap:6px 10px!important}.mbox .hd .d{flex-basis:100%;font-size:12px;line-height:1.45}
+ .mbox .btn{white-space:normal}.mbox [style*="display:flex"]{flex-wrap:wrap}.mbox [style*="flex:1"]{flex:1 1 100%!important;min-width:0}
+ .mbox .seat{max-width:100%;min-width:0}.mbox .seat>*{min-width:0;overflow-wrap:anywhere}
 }
