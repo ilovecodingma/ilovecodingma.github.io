@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-22 09:00",
+ "updated": "2026-12-22 10:01",
  "items": [
   {
    "query": "내일 날씨",
@@ -31709,6 +31709,19 @@
    "status": "작성",
    "page": "/money/guide/selective-volunteer-military-technical-nco-3year-2027/",
    "registered": "2026-12-21",
+   "expires": ""
+  },
+  {
+   "query": "설날 상차림·탕국",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/seollal-charye-table-standard-sungkyunkwan-tangguk-guide/",
+   "registered": "2026-12-22",
    "expires": ""
   },
   {
