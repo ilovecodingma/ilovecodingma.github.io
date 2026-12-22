@@ -14,7 +14,7 @@ GROUPS = [
     ('review', '평론', '🖋️', re.compile(r'^/review/[^/]+/$')),
     ('en', 'English guides', '🌐', re.compile(r'^/en/guide/[^/]+/$')),
 ]
-START = ['/money/guide/energy-voucher/', '/money/guide/eitc/', '/money/guide/naeil-card/', '/money/guide/first-meeting-voucher/', '/money/guide/severance/']
+START = ['/money/guide/energy-voucher/', '/money/guide/eitc/', '/money/guide/naeil-card/', '/money/guide/severance/']
 E = lambda t: H.escape(str(t), quote=True)
 
 
