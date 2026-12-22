@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>살아 있는 CG 미리보기</title>
+<style>html,body{margin:0;background:#120e16;height:100%;overflow:hidden}canvas{display:block;margin:0 auto}</style></head><body>
+<canvas id="c" width="720" height="720"></canvas>
+<script src="live.js?v=5"></script>
+<script>
+/* live.html?id=hero&k=BT0_gear&a=1  — 한 장을 크게 움직여 보기 */
+const q=new URLSearchParams(location.search),id=q.get('id')||'hero',k=q.get('k')||'BT0_gear',A=+(q.get('a')||1);
+const cv=document.getElementById('c'),g=cv.getContext('2d');
+function cut(im){const w=im.naturalWidth,h=im.naturalHeight,c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.drawImage(im,0,0);
+ const D=x.getImageData(0,0,w,h),p=D.data,seen=new Uint8Array(w*h),sk=[],wh=i=>p[i*4]>226&&p[i*4+1]>226&&p[i*4+2]>226;
+ for(let i=0;i<w;i++)sk.push(i,(h-1)*w+i);for(let j=0;j<h;j++)sk.push(j*w,j*w+w-1);
+ while(sk.length){const i=sk.pop();if(seen[i]||!wh(i))continue;seen[i]=1;p[i*4+3]=0;const X=i%w,Y=(i/w)|0;if(X>0)sk.push(i-1);if(X<w-1)sk.push(i+1);if(Y>0)sk.push(i-w);if(Y<h-1)sk.push(i+w)}
+ x.putImageData(D,0,0);return c}
+const im=new Image();im.onload=()=>{const c=cut(im),L=LIVE(c,id+'/'+k),t0=performance.now();window.__ready=1;
+ (function f(){const t=(performance.now()-t0)/1000,h=700,w=h*c.width/c.height;g.clearRect(0,0,720,720);L.draw(g,360-w/2,10,w,h,t,A);requestAnimationFrame(f)})()};
+im.src='../cg/'+id+'/'+k+'.webp';
+</script></body></html>
