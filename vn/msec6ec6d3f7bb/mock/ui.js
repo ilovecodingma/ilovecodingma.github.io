@@ -279,7 +279,7 @@ const PLBG={hub:'BG40',jail:'BG40',dorm:'BG41',room:'BG41',army:'BG31',deck:'BG3
 let bgNow='';function setBg(){const k=(dp&&POPBG[dp.t])?'p_'+dp.t:cur,f=(dp&&POPBG[dp.t])||PLBG[cur]||'BG40';if(k===bgNow)return;bgNow=k;let a=document.getElementById('bgA'),b=document.getElementById('bgB');if(!a){for(const id of['bgA','bgB']){const e=document.createElement('div');e.id=id;e.className='plbg';document.body.prepend(e)}a=document.getElementById('bgA');b=document.getElementById('bgB')}
  const on=a.classList.contains('on')?b:a,off=on===a?b:a,pl=`cg/x_bg/PL_${cur}.webp`,src=`cg/x_bg/${f}.webp`;const im=new Image();im.onload=()=>{on.style.backgroundImage=`url(${pl})`};im.src=pl;on.style.backgroundImage=`url(${src})`;on.classList.add('on');off.classList.remove('on')}
 let lastUse=0;
-function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')ttlTick();if(typeof fateTick==='function')fateTick();if(typeof g1Tick==='function')g1Tick();if(S)document.body.classList.toggle('night',C.isNight(S));if(S&&typeof regSeen==="function")regSeen();/* 12/18 難易度を序章の前に */if(S&&S.pro===1&&!S.diff&&cur!=='title'&&!dp){dp={t:'diff'}}if(typeof chSnap==='function')chSnap();if(S&&S.pro===1&&S.diff&&cur!=='title'){S.pro=2;cut={img:'cg/x_bg/BG42.webp',lb:'서장',t:'간수장',l:C.LORD.pro}}/* 12/18 骨組み §10 ②選ぶ：序章のあと、最初の在庫も 신체검사 を通す（入荷の瞬間に 1 回） *//* 12/18【確】序章のすぐあとに必ず勝つ戦い（v3-t） */if(S&&S.pro===2&&!S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut'}}if(S&&S.pro===2&&S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))&&S.jail.length){S.pro=3;dp={t:'in',L:[...S.jail]}}/* 12/18 2 戦目＝必ず負ける → 初めての환생（환생 保留中は止める） */if(C.RB_ON&&S&&S.pro===3&&S.tut===1&&!S.rb&&!cut&&!dp&&!modal&&!S.over&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut2'}}if(S.event&&!dp&&!cut&&!S.over){dp={t:'ev',s:'',a:''};envIntro()}if(!cut&&!dp&&!S.over&&cur!=='title'){const st=C.relNews(S);if(st){cut={img:'cg/x_npc/'+st.img+'.webp',lb:'헌터 협회 · 관계 '+st.at,t:st.who,l:[st.open+' 개방']};save()}}setBg();if(cut&&cut.img&&cut.img.startsWith('cg/')&&!cut.img.includes('/_')){const m=cut.img.split('/');S.seen=S.seen||{};(S.seen[m[1]]=S.seen[m[1]]||{})[m[2]]=1}document.getElementById('top').innerHTML=top();
+function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')ttlTick();if(typeof fateTick==='function')fateTick();if(typeof g1Tick==='function')g1Tick();if(S)document.body.classList.toggle('night',C.isNight(S));if(S&&typeof regSeen==="function")regSeen();/* 12/18 難易度を序章の前に */if(S&&S.pro===1&&!S.diff&&cur!=='title'&&!dp){dp={t:'diff'}}if(typeof chSnap==='function')chSnap();if(S&&S.pro===1&&S.diff&&cur!=='title'){S.pro=2;cut={img:'cg/x_bg/BG42.webp',lb:'서장',t:'간수장',l:C.LORD.pro}}/* 12/18 骨組み §10 ②選ぶ：序章のあと、最初の在庫も 신체검사 を通す（入荷の瞬間に 1 回） *//* 12/18【確】序章のすぐあとに必ず勝つ戦い（v3-t） */if(S&&S.pro===2&&!S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut'}}if(S&&S.pro===2&&S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))&&S.jail.length){S.pro=3;dp={t:'in',L:[...S.jail]}}/* 12/18 2 戦目＝必ず負ける → 初めての환생（환생 保留中は止める） */if(C.RB_ON&&S&&S.pro===3&&S.tut===1&&!S.rb&&!cut&&!dp&&!modal&&!S.over&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut2'}}if(S.event&&!dp&&!cut&&!S.over){dp={t:'ev',s:'',a:''};envIntro()}if(!cut&&!dp&&!S.over&&cur!=='title'){const st=C.relNews(S);if(st){cut={img:'cg/x_npc/'+st.img+'.webp',lb:'헌터 협회 · 관계 '+st.at,t:st.who,l:[st.open+' 개방']};save()}}if(typeof hallIntro==='function')hallIntro();setBg();if(cut&&cut.img&&cut.img.startsWith('cg/')&&!cut.img.includes('/_')){const m=cut.img.split('/');S.seen=S.seen||{};(S.seen[m[1]]=S.seen[m[1]]||{})[m[2]]=1}document.getElementById('top').innerHTML=top();
  document.getElementById('tabs').innerHTML=tabs3();
  const m=document.getElementById('main');m.innerHTML=(typeof lnk3==='function'?lnk3():'')+SCR[cur]()+bus3()+(S.over?overv():modal==='settle'?settle():'')+(dp?dpv():'')+(typeof drep!=='undefined'&&drep&&!cut?drepv():'')+(typeof raid!=='undefined'&&raid?raidv():'')+(cut?cutv():'')+(toast?`<div class="toast">${toast}</div>`:'');toast='';
  const on=(sel,fn)=>document.querySelectorAll(sel).forEach(b=>b.onclick=e=>fn(b,e));
@@ -330,7 +330,7 @@ function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')tt
  on('[data-jgift]',()=>{dp={t:'gh',s:'',a:String(jsel)};jsel=null;jstep='file';draw()});on('[data-jmoon]',()=>{const r=C.moonGive(S,jsel);if(r.ok){const M=C.moonOf(S);cut={img:anyCG(r.id,['fullmoon']),lb:'보름밤',t:r.nm,l:[r.dead?'버티지 못했다':`받아냈다 (${r.use})`,`오늘 밤 ${M.got} / ${M.need}`]};jsel=null;jstep='file'}res(r)});
  on('[data-tv]',()=>res(C.setTv(S,!(S.tv==null?1:S.tv))));
  on('#mclose',()=>{modal=null;if(S.over){S=C.newGame(GD,(Date.now()>>>0)%100000);save()}draw()});
- on('#reset',()=>{S=C.newGame(GD,(Date.now()>>>0)%100000);save();cur='hub';draw()});bind3(on,res);if(typeof bind3l==='function')bind3l(on,res);bind3b(on,res);bind3c(on,res);bind3e(on,res);bind3f(on,res);bind3g(on,res);bind3h(on,res);bind3k(on,res)}
+ on('#reset',()=>{S=C.newGame(GD,(Date.now()>>>0)%100000);save();cur='hub';draw()});bind3(on,res);if(typeof bind3l==='function')bind3l(on,res);bind3b(on,res);bind3c(on,res);bind3e(on,res);bind3f(on,res);bind3g(on,res);bind3h(on,res);bind3k(on,res);if(typeof bind3z2==='function')bind3z2(on,res)}
 
 /* ===== v3 ===== */
 
@@ -555,7 +555,7 @@ function assoc3(){
    {k:'order',nm:'납품 주문',img:NPCI('N04_broker'),pp:'ord',free:1,st:(()=>{const B=C.orderBoard(S);return B.L.filter(o=>o.done).length+' / '+B.L.length})(),nosel:1},
    {k:'show',nm:'품평회',img:BGI('BM_girl'),pp:'con',st:C.contestOn(S)?'열림':'',nosel:1},
    {k:'verdict',nm:'판결 전시회',img:u&&codeCG(u.id,['SL2_dispMast','SL2_market'])||NPCI('N02_assoc_chairman'),attr:'data-verdict="1"',val:()=>N(vq.live)+' ~ '+N(vq.die)+' G',st:S.showD===S.day?'내일':'유명인 · 네임드'},
-   {k:'ship',nm:'교살 쇼 · 전속',img:NPCI('N02_assoc_chairman'),go:'dorm',st:'숙소에서',nosel:1}];
+   {k:'ship',nm:'교살 쇼 · 전속',img:NPCI('N02_assoc_chairman'),go:'dorm',st:'숙소에서',nosel:1},...(typeof hallTile==='function'?hallTile():[])];
  const rt=o=>{const lock=o.free?'':C.aLock(S,o.k);let cls='at',attr='',val='';
    if(o.req&&!lock)cls+=' req';
    if(lock){cls+=' lock';attr='disabled'}
@@ -1936,6 +1936,43 @@ function lnk3(){if(!S||cur==='title'||S.B||S.over)return'';try{
  const P=[['jail',`재고 <b>소모품 ${N(o)} · 범용 ${N(gen)}</b> · 감옥 <b>${S.jail.length}</b>`,0],stove&&['jail',stove[0],stove[1]],['dorm',`숙소 <b>${S.dorm.length}${seat?' / '+seat:''}</b>${top?` · 마음까지 <b>${top}</b>`:''}`,0],['deck',dk,!ids.length],['war',S.stage===1?'<b>침공 가능</b>':`다음 전투 <b>D-${S.raidD}</b>`,S.raidD<=3&&S.stage!==1]].filter(Boolean);
  return `<div class="lnk3">${P.map(([g,t,h])=>`<button data-go="${g}" class="${h?'hot':''}${cur===g?' on':''}">${t}</button>`).join('<i>▶</i>')}</div>`}catch(e){return''}}
 
+/* ===== v3-z2：쇼장（直営のショー場）12/22 ユーザー「간수가 인간세계에 쇼장을 만들어서 운영」「목업에 구현」。規則は core.js HALL／HSHOW／hall*。企画_ショー場.md ===== */
+let hsk='mast',hsu=null;
+/* その子・その演目の絵の並び（無ければ空） */
+function hallSeq(u,k){const X=C.HSHOW[k],h=GD.heroines.find(x=>x.id===u.id),cg=(h&&h.cg)||{};let L=[];
+ const A=[...new Set(X.gen.flatMap(g=>cg[g]||[]))],pick=W=>(W||[]).filter(c=>A.includes(c));
+ if(X.cg2){const b=u.breed||{},zs=(b.hrs||0)>(b.dog||0),a1=pick(zs?X.cg2:X.cg);L=a1.length?a1:pick(zs?X.cg:X.cg2)}   /* 말과 더 많이 붙인 子는 말 쪽 */
+ else L=pick(X.cg);
+ return L.map(c=>`cg/${u.id}/${c}.webp`)}
+const hallPic=(u,k)=>hallSeq(u,k)[0]||anyCG(u.id,C.HSHOW[k].gen)||P(u.id);
+/* 協会の画面の札（使者の申し出の後だけ出る） */
+function hallTile(){const H=C.hallOf(S);if(!H)return[];return[{k:'hall',nm:'쇼장',img:BGI('BG38'),pp:'hall',free:1,nosel:1,tag:H.L&&!H.today?'오늘':'',st:H.L?`${H.L.nm} · 공연 ${H.n}`:'개장 전'}]}
+/* 使者の申し出（関係 40・1 回だけ） */
+function hallIntro(){if(!S||cut||dp||S.over||cur==='title')return;const n=C.hallNews(S);if(!n)return;
+ cut={img:NPCI(n.img),lb:'헌터 협회 · 지상',t:n.who,l:['「납품만 받기엔 아깝습니다. 지상에 무대를 하나 내 드리지요.」','「장소와 손님은 협회가 댑니다. 무대에 무엇을 올릴지는 그쪽이 정하십시오.」','「수입의 3할은 협회 몫입니다.」'],res:[['쇼장','열림','k']]};save()}
+const hallLad=H=>`<div class="hlad">${C.HALL.map((L,i)=>`<span class="${i<H.lv?'on':i===H.lv?'nx':''}"><b>${L.nm}</b><small class="n">객석 ${L.seat}</small><em class="n">${i<H.lv?'':N(L.g)+' G'}${i>=H.lv&&(S.rel||0)<L.rel?` · 관계 ${L.rel}`:''}</em></span>`).join('')}</div>`;
+V3P.hall=()=>{const H=C.hallOf(S);if(!H){dp=null;return ''}
+ if(!H.L)return box3(`<div class="r3L"><img src="${NPCI('N03_envoy')}" alt=""><div class="r3n"><small>헌터 협회 · 지상</small><b>쇼장</b><div class="r3c"><span>관계</span><b class="n">${S.rel||0}</b></div></div></div>
+  <div class="r3R">${xbtn('data-pp=""')}<div class="mnh"><h1>쇼장</h1><span class="n">개장 전</span></div>
+   <div class="hl0"><p>「장소와 손님은 협회가 댑니다.」</p><p>「수입의 3할은 협회 몫입니다.」</p></div>${hallLad(H)}
+   <div class="row3 mng"><i class="sp"></i><button class="btn m" data-hallup="1"><b>${H.nx.nm} 개장</b><small class="n">${N(H.nx.g)} G</small></button></div></div>`,'hall3');
+ const KS=Object.keys(C.HSHOW);if(!KS.includes(hsk))hsk=KS[0];const X=C.HSHOW[hsk],lockK=H.lv<X.lv;
+ const cand=C.hallCand(S).map(u=>[u,C.hallQuote(S,u,hsk)]).sort((a,b)=>b[1].g-a[1].g),sel=cand.find(x=>x[0].u===hsu)||null;if(!sel)hsu=null;const u=sel&&sel[0],q=sel&&sel[1];
+ const progs=KS.map(k=>{const Pg=C.HSHOW[k],lk=H.lv<Pg.lv;return `<button class="lbk hpk ${hsk===k?'on':''} ${lk?'lk':''}" data-hallk="${k}"><b>${Pg.nm}</b><span class="${Pg.die?'r':''}">${Pg.die?'돌아오지 않음':'돌아옴'}</span>${lk?`<em>${ic('lock',12)}</em><span>${C.HALL[Pg.lv-1].nm}</span>`:(ht=>ht<1?`<em class="n r">${Math.round(ht*100)}%</em>`:'')(C.hallHeat(S,k))}</button>`}).join('');
+ const cards=cand.map(([x,y])=>`<button class="mc lbc ${hsu===x.u?'sel':''}" data-hallu="${x.u}"><img src="${P(x.id)}" alt="" loading="lazy"><i class="ct ${T(x).cl}"></i>${x.yan?'<em class="eq n hy">얀데레</em>':''}<span class="cn">${x.nm}</span><span class="cv n">+${N(y.g)}</span></button>`).join('');
+ return box3(`<div class="r3L"><img src="${u?hallPic(u,hsk):BGI('BG38')}" alt=""><div class="r3n"><small>헌터 협회 · 지상</small><b>${H.L.nm}</b><div class="r3c"><span>관계</span><b class="n">${S.rel||0}</b></div><div class="r3c"><span>객석</span><b class="n">${H.L.seat}</b></div><div class="r3c"><span>열기</span><b class="n ${H.heat<1?'r':''}">${Math.round(H.heat*100)}%</b></div></div></div>
+  <div class="r3R">${xbtn('data-pp=""')}
+   <div class="mnh"><h1>쇼장</h1>${H.today?'<span class="n r">오늘 공연 끝</span>':''}<i class="sp"></i>${H.nx?`<button class="btn hup" data-hallup="1"><b>증축 · ${H.nx.nm}</b><small class="n ${S.gold<H.nx.g||(S.rel||0)<H.nx.rel?'r':''}">${N(H.nx.g)} G${(S.rel||0)<H.nx.rel?` · 관계 ${H.nx.rel}`:''}</small></button>`:''}</div>
+   <div class="lbks hpks">${progs}</div>
+   <div class="mcs mnl">${cards||'<i class="none3">—</i>'}</div>
+   <div class="row3 mng">${q?`<span class="lbq"><b class="n">${q.aud} / ${q.seat}</b><small>관객</small></span>${X.ls||X.br?`<span class="lbq"><b class="n ${q.pr?'':'r'}">${q.pr}</b><small>연습</small></span>`:''}${q.yan?'<span class="lbq"><b class="n g">×2</b><small>얀데레</small></span>':''}${q.heat<1?`<span class="lbq"><b class="n r">${Math.round(q.heat*100)}%</b><small>열기</small></span>`:''}<span class="lbq"><b class="n r">−${N(q.cut)}</b><small>협회 몫</small></span>`:''}<i class="sp"></i><button class="btn m" ${u&&!lockK&&!H.today?`data-hallgo="${u.u}"`:'disabled'}><b>무대에 올린다</b>${q?`<small class="n">+${N(q.g)} G</small>`:''}</button></div></div>`,'hall3')};
+function bind3z2(on,res){
+ on('[data-hallk]',b=>{hsk=b.dataset.hallk;draw()});
+ on('[data-hallu]',b=>{const id=+b.dataset.hallu;hsu=hsu===id?null:id;draw()});
+ on('[data-hallup]',()=>{const r=C.hallUp(S);if(r.ok){toast=`쇼장 — ${r.nm} · −${N(r.g)} G`;save();draw()}else res(r)});
+ on('[data-hallgo]',b=>{const u=C.hallCand(S).find(x=>x.u===+b.dataset.hallgo);if(!u)return;const seq=hallSeq(u,hsk),one=hallPic(u,hsk),r=C.hallShow(S,u.u,hsk);if(!r.ok){res(r);return}
+  dp=null;hsu=null;cut={img:one,lb:'쇼장 · '+r.pn,t:r.nm,l:[],res:[['관객',`${r.aud} / ${r.seat}`,''],...(r.yan?[['얀데레','×2','g']]:[]),...(r.heat<1?[['열기',Math.round(r.heat*100)+'%','r']]:[]),['협회 몫','−'+N(r.cut),'r'],['수입','+'+N(r.g)+' G','k']]};if(seq.length>1)cut.seq=seq;save();draw()})}
+
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
 if(q.get('w')||q.get('wt')){S.gold=50000;[...S.jail].forEach(u=>{if(S.dorm.length<8)C.toDorm(S,u.u)});S.dorm.forEach(u=>{u.obe=55});S.dorm.slice(0,2).forEach(u=>C.setSlot(S,u.u,'f'));S.dorm.slice(2,5).forEach(u=>C.setSlot(S,u.u,'b'));S.dorm.slice(5,8).forEach(u=>C.setSlot(S,u.u,'r'));S.raidD=0;S.pending=1;C.buyTroop(S,'orc',200);C.place(S,'gob',6,1);C.place(S,'orc',6,4);C.place(S,'sq',5,4);for(let i=0;i<4;i++)C.endDay0&&0;for(let i=0;i<3;i++)C.feedTroop(S,'orc',0);C.eatNow(S,'orc');for(let i=0;i<12;i++){const h=GD.heroines.filter(x=>x.name)[i*3];S.jail.push({...JSON.parse(JSON.stringify(S.dorm[0])),u:S.uid++,id:h.id,nm:h.name,t:C.tierOf?C.tierOf(h):'b',entry:0})}C.spawnSpec(S,'gob','오래 살아남음');C.spawnSpec(S,'orc','싸움에서 살아남음');{const j=S.jail.find(u=>u.t!=='o');if(j)C.feedSpec(S,S.specials[1].i,j.u)}C.feedTroop(S,'gob',0);C.feedTroop(S,'gob',0);if(q.get('a'))asel=S.jail.find(u=>u.t==='r1').u;C.buyLiquor(S);C.buyLiquor(S);C.setLiq(S,'gob');C.setLiq(S,'sq');if(q.get('w')>1){C.startBattle(S);C.order(S,'shield',S.B.f[0].u);C.turn(S);C.turn(S)}}
@@ -1969,5 +2006,11 @@ if(!q.get('t')&&!q.get('w'))setInterval(()=>{if(!spd||modal||cut||pop||dp||drep|
 if(q.get('wt')){const J=S.jail.slice(-2);if(J[0])C.setCarry(S,'ration',J[0].u);if(J[1])C.setCarry(S,'shield',J[1].u);save()}
 /* 12/22 場面へ直行：?w=1&cgv=<id>:<ジャンル>:<始めのコード>（保存しない。動く絵の確認用） */
 if(q.get('w')&&q.get('cgv')){const [id,g,st]=q.get('cgv').split(':'),SH=id==='bg',h=SH?{name:st||''}:GD.heroines.find(x=>x.id===id),L=SH?(g||'').split(','):h&&h.cg&&h.cg[g||'strangle']||[];if(L.length){const sq=L.map(c=>SH?`cg/x_bg/${c}.webp`:`cg/${id}/${c}.webp`),i=st&&!SH?Math.max(0,L.findIndex(c=>c.startsWith(st))):0;S.pro=3;S.diff=S.diff||'normal';S.tut=1;dp=null;cut={seq:sq,i,img:sq[i],lb:'장면 보기',t:h.name,l:['']};draw()}}
+/* 12/22 検査用：?w=1&hall=<段 0〜5>&hrel=<関係> ＝ 쇼장の窓を開く（保存しない）。hall=x＝協会の画面だけ／hall=i＝使者の申し出の場面。hsk=<演目>&hsu=<何番目の子>&hallgo=1 でその場で 1 回上げる。hw=<最近の公演数>＝열기の確認 */
+if(q.get('w')&&q.get('hall')!=null){S.pro=3;S.diff=S.diff||'normal';S.tut=1;S.raidD=99;for(let i=0;i<4;i++){S.pending=0;S.event=null;C.endDay(S,GD)}S.event=null;S.pact=1;S.rel=+(q.get('hrel')||70);S.relSeen=S.rel;S.gold=50000;S.hall=q.get('hall')==='i'?null:{lv:+q.get('hall')||0,d:S.day,n:0,sum:0};
+ const J=[...S.jail];if(J[0])J[0].lesson={mast:3,choke:3};if(J[1]){C.toDorm(S,J[1].u);const d=S.dorm[S.dorm.length-1];if(d){d.yan=1;d.lesson={choke:2,mast:1}}}
+ if(S.hall&&q.get('hw'))S.hall.log=Array.from({length:+q.get('hw')},(_,i)=>[S.day-1-i,i%2?'choke':'mast']);
+ cut=null;cur='assoc';dp=/^[xi]$/.test(q.get('hall'))?null:{t:'hall'};if(q.get('hsk'))hsk=q.get('hsk');if(q.get('hsu')){const c=C.hallCand(S)[+q.get('hsu')-1];if(c)hsu=c.u}draw();
+ if(q.get('hallgo')){const b=document.querySelector('[data-hallgo]');if(b)b.click()}}
 })();
 

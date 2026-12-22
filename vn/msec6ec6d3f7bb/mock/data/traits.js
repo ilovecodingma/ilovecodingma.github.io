@@ -26,6 +26,7 @@ const TRAITS=[
  {id:'명기·가슴',kind:'after',when:u=>u.part.breast>=100,fx:'연회 · 접대 ×1.5 · 마왕 +10',src:'既'},
  {id:'명기·질',kind:'after',when:u=>u.part.vag>=100,fx:'연회 · 접대 ×1.5 · 마왕 +10',src:'既'},
  {id:'명기·항문',kind:'after',when:u=>u.part.anal>=100,fx:'연회 · 접대 ×1.5 · 마왕 +10',src:'既'},
+ {id:'얀데레',kind:'after',when:u=>!!u.yan,fx:'쇼 수입 ×2 · 쇼용 출하 웃돈',src:'確 12/22（同室の子を殺した）'},
  {id:'텅 빔',kind:'after',when:u=>u.empty||u.int<=9,fx:'싸우지 못하고 말하지 않는다 · 가축지기 · 여왕은 반긴다',src:'既'},
  {id:'천치',kind:'after',when:u=>/^천치/.test(u.mindT||''),fx:'머리가 돌아오지 않는다 · 감정은 남아 있다 · 찾는 손님이 따로 있다',src:'案 12/21 체 엔진'},
  {id:'절대복종',kind:'after',when:u=>!(u.empty||u.int<=9)&&u.obe>=80,fx:'달아나지 않는다 · 명령 하나로 처분',src:'既'},
