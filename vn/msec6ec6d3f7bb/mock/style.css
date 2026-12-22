@@ -2214,7 +2214,7 @@ body.ttl0 #gd3f{display:none}
  background:
   radial-gradient(circle at 84% 9%,#f4efe0 0 1.05cqh,#f4efe055 1.15cqh,#cfd6ff22 3cqh,transparent 7cqh),
   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='120'%3E%3Cg fill='%23121724'%3E%3Cpath d='M0 120V70h24V48h30v22h18V30h36v40h22V58h28V18h34v52h20V44h30v26h26V62h24V26h40v44h18V52h30v18h22V38h32v32h18V60h28v60z'/%3E%3C/g%3E%3Cg fill='%23ffd98a' opacity='.5'%3E%3Cpath d='M30 56h4v4h-4zM42 64h4v4h-4zM80 40h4v4h-4zM92 52h4v4h-4zM166 28h4v4h-4zM178 44h4v4h-4zM170 58h4v4h-4zM226 52h4v4h-4zM300 36h4v4h-4zM314 50h4v4h-4zM306 62h4v4h-4zM370 60h4v4h-4zM424 48h4v4h-4zM436 60h4v4h-4zM480 68h4v4h-4z'/%3E%3C/g%3E%3C/svg%3E") 0 calc(17cqh - 120px)/520px 120px repeat-x,
-  linear-gradient(180deg,#1a2236 0,#161b2c 17cqh,#0a0a10 17.2cqh,#070608 40%,#050404 80%)}
+  linear-gradient(180deg,#1a2236 0,#161b2c 16cqh,#10131f 17.2cqh,#0b0c13 24cqh,#070608 42%,#050404 80%)}
 .izv::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 100% at 50% 38%,transparent 52%,#000c 100%);z-index:4}
 .izw{position:relative;flex:none;width:min(100cqw,calc((100cqh - 196px)*var(--ar)/var(--rb)));aspect-ratio:var(--ar)}
 .izs,.izh,.izg{position:absolute;inset:0}
@@ -2308,3 +2308,46 @@ body.ttl0 #gd3f{display:none}
  .cor.izd .cells.one .cell,.cor.izd .cells.one.many .cell{flex:0 0 58px!important;aspect-ratio:80/106}
  .cor.izd .cells.one .cell.empty{flex:0 0 30px!important}
 }
+
+/* ═══ 12/23 殻の仕上げ：題の画面・画面の入れ替わり・金額の数え上げ ═══ */
+@font-face{font-family:"MajoLogo";src:url(fonts/logo.woff2) format("woff2");font-display:block}
+#main>[data-k^="s-"]{animation:scrin .28s ease-out}
+@keyframes scrin{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.t3.gold.cu-up b{animation:cuup .7s ease-out}.t3.gold.cu-dn b{animation:cudn .7s ease-out}
+@keyframes cuup{0%{color:#b8f5d6;text-shadow:0 0 14px #72d3abcc;transform:scale(1.09)}100%{transform:none}}
+@keyframes cudn{0%{color:#ffb3a8;text-shadow:0 0 14px #f07062cc;transform:scale(.95)}100%{transform:none}}
+.t3.gold b{display:inline-block;transform-origin:0 60%}
+
+/* 題の画面 */
+.ttz .ttb{filter:brightness(.74) saturate(.9) contrast(1.06);animation:ttkb 46s ease-in-out infinite alternate;transform-origin:50% 62%}
+@keyframes ttkb{from{transform:scale(1.02)}to{transform:scale(1.13) translateY(-1.2%)}}
+.ttz::after{background:radial-gradient(120% 90% at 62% 44%,#0000 30%,#000c 100%),linear-gradient(180deg,#0000 30%,#000e 96%),linear-gradient(90deg,#000c,#0000 62%)}
+.ttz .ttray{position:absolute;left:38%;top:-10%;width:46%;height:120%;z-index:1;pointer-events:none;background:linear-gradient(98deg,transparent 30%,#9fd3ff14 46%,#cfe6ff22 50%,#9fd3ff10 54%,transparent 70%);filter:blur(10px);animation:ttray 9s ease-in-out infinite alternate;transform-origin:50% 0}
+@keyframes ttray{from{opacity:.45;transform:rotate(-3deg)}to{opacity:1;transform:rotate(2deg)}}
+.ttz .ttem{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.ttz .ttem>i{position:absolute;bottom:-12px;width:3px;height:3px;border-radius:50%;background:#ffb45a;box-shadow:0 0 7px 1px #ff8a2a;opacity:0;animation:ttem 9s linear infinite}
+.ttz .ttem>i:nth-child(3n){width:2px;height:2px;background:#ffd98a}.ttz .ttem>i:nth-child(4n){background:#d8b56c;box-shadow:0 0 6px #d8b56c}
+@keyframes ttem{0%{opacity:0;transform:translate(0,0)}8%{opacity:.9}70%{opacity:.5}100%{opacity:0;transform:translate(38px,-78vh)}}
+.ttz .ttin{gap:12px}
+.ttz .ttin small{letter-spacing:.34em;color:#cdbf9f;font-size:12.5px;text-shadow:0 1px 4px #000;animation:ttup .9s .15s both}
+.ttz .ttlg{font:400 104px/1.08 "MajoLogo",var(--serif);letter-spacing:.11em;margin:0;background:none;color:inherit;-webkit-background-clip:border-box;background-clip:border-box;filter:drop-shadow(0 6px 18px #000) drop-shadow(0 0 26px #d8b56c33);animation:ttlg 1.5s cubic-bezier(.2,.8,.2,1) both}
+.ttz .ttlg span{display:inline-block;background:linear-gradient(105deg,#0000 42%,#fffbe6 50%,#0000 58%) 180% 0/220% 100% no-repeat,linear-gradient(180deg,#fff6d8 6%,#f1d596 34%,#c79a4a 62%,#7d5a22 96%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1px #5a3f1766;animation:ttsh 6.5s 1.6s ease-in-out infinite}
+@keyframes ttlg{0%{opacity:0;letter-spacing:.3em;filter:blur(8px)}100%{opacity:1}}
+@keyframes ttsh{0%,62%{background-position:180% 0,0 0}100%{background-position:-80% 0,0 0}}
+.ttz .ttor{display:block;width:min(430px,78vw);height:13px;margin:2px 0 20px;background:linear-gradient(90deg,#d8b56c,#d8b56c 34%,#0000 34%,#0000 66%,#d8b56c00 66%) 0 6px/100% 1px no-repeat,linear-gradient(90deg,#f5e2ab,#d8b56c99 30%,#0000 86%) 0 6px/100% 1px no-repeat;position:relative;animation:ttup .9s .5s both}
+.ttz .ttor::before{content:"";position:absolute;left:0;top:2px;width:9px;height:9px;background:#f5e2ab;transform:rotate(45deg);box-shadow:0 0 10px #d8b56c}
+.ttz .ttps{font:600 17px/1 var(--serif);font-style:normal;letter-spacing:.46em;color:#f5e2ab;text-shadow:0 0 14px #d8b56c99,0 1px 3px #000;padding:16px 4px;animation:ttps 1.7s ease-in-out infinite}
+@keyframes ttps{0%,100%{opacity:.25}50%{opacity:1}}
+.ttz.boot{cursor:pointer}
+.ttz.open .ttbs .btn{animation:ttup .5s both}.ttz.open .ttbs .btn:nth-child(2){animation-delay:.07s}.ttz.open .ttbs .btn:nth-child(3){animation-delay:.14s}.ttz.open .ttbs .btn:nth-child(4){animation-delay:.21s}
+@keyframes ttup{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.ttz .ttbs .btn{height:56px;border-radius:2px;background:linear-gradient(180deg,#2b2118e8,#120d0af2);backdrop-filter:blur(3px)}
+.ttz .ttbs .btn.m{background:linear-gradient(180deg,#c43a2f,#7a1a14 70%,#5b120e)}
+.ttz .ttbs .btn:hover{transform:translateX(6px);filter:brightness(1.18)}
+@media(max-width:860px){
+ .ttz .ttlg{font-size:66px;letter-spacing:.07em}.ttz .ttin{gap:9px}.ttz .ttin small{font-size:10.5px;letter-spacing:.2em}
+ .ttz .ttor{margin:2px auto 16px;background:linear-gradient(90deg,#0000,#d8b56c 30%,#f5e2ab 50%,#d8b56c 70%,#0000) 0 6px/100% 1px no-repeat}.ttz .ttor::before{left:calc(50% - 4px)}
+ .ttz .ttps{font-size:15px;letter-spacing:.38em}.ttz .ttray{left:10%;width:80%}
+ .ttz .ttbs .btn:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){.ttz .ttb,.ttz .ttray,.ttz .ttem>i,.ttz .ttlg span,#main>[data-k^="s-"]{animation:none!important}}

@@ -2391,14 +2391,16 @@ function ipyr(x,y,z,w,d,h,c){const P=ip(x+w/2,y+d/2,z+h),B=ip(x+w,y,z),Cc=ip(x+w
 /* 人：立ち（看守・魔物・商人）と、縛られて寝かされた子 */
 function ifig(x,y,z,c,s,head){s=(s||1)*1.45;const[px,py]=ip(x,y,z);return `<ellipse cx="${f1(px)}" cy="${f1(py)}" rx="${f1(5*s)}" ry="${f1(2.4*s)}" fill="#000" opacity=".45"/><rect x="${f1(px-2.8*s)}" y="${f1(py-12*s)}" width="${f1(5.6*s)}" height="${f1(11.5*s)}" rx="${f1(2.8*s)}" fill="${c}"/><circle cx="${f1(px)}" cy="${f1(py-14.2*s)}" r="${f1(3.2*s)}" fill="${head||imul(c,1.25)}"/>`}
 const IHAIR=['#e9d38a','#5b3a29','#c94f4f','#3d4f8a','#dfe3ea','#8a5fb0','#2f2a2a','#d98f5a'];
-function ilie(x,y,z,k){const[px,py]=ip(x,y,z),h=IHAIR[k%IHAIR.length],fl=k%2?1:-1,q=1.5,n=v=>f1(v*q);return `<ellipse cx="${f1(px)}" cy="${f1(py)}" rx="${n(6.4)}" ry="${n(2.6)}" fill="#000" opacity=".4"/><ellipse cx="${f1(px)}" cy="${f1(py-2.2*q)}" rx="${n(5.6)}" ry="${n(2.5)}" fill="#e9c5ab"/><circle cx="${f1(px+fl*5.4*q)}" cy="${f1(py-3.4*q)}" r="${n(2.5)}" fill="#f0d0b8"/><path d="M${f1(px+fl*3.2*q)} ${f1(py-4.4*q)}a${n(2.7)} ${n(2.7)} 0 0 1 ${f1(fl*4.8*q)} 0" stroke="${h}" stroke-width="${n(1.8)}" fill="none"/><path d="M${f1(px-fl*1*q)} ${f1(py-4.4*q)}v${n(4.4)}M${f1(px-fl*3.4*q)} ${f1(py-4*q)}v${n(3.6)}" stroke="#7a5a34" stroke-width="1.1"/>`}
+/* 子：髪の色で見分けが付く小さな人。寝かされた子（감옥）と、立っている子（우리・노역・숙소） */
+function ilie(x,y,z,k){const[px,py]=ip(x,y,z),h=IHAIR[k%IHAIR.length],fl=k%2?1:-1,hx=px+fl*8.2,hy=py-5.6;
+ return `<ellipse cx="${f1(px)}" cy="${f1(py)}" rx="11" ry="4.2" fill="#000" opacity=".42"/><ellipse cx="${f1(hx+fl*2.6)}" cy="${f1(hy+1.6)}" rx="3.6" ry="2.6" fill="${h}"/><rect x="${f1(px-7)}" y="${f1(py-7)}" width="14" height="6.4" rx="3.2" fill="#ecc3a6"/><circle cx="${f1(px-fl*6.2)}" cy="${f1(py-8.6)}" r="2.5" fill="#ecc3a6"/><path d="M${f1(px-fl*4.2)} ${f1(py-9.4)}L${f1(px+fl*1.5)} ${f1(py-6.2)}M${f1(px-fl*1.6)} ${f1(py-7.2)}v6.6M${f1(px+fl*2.4)} ${f1(py-7.2)}v6.6" stroke="#7a5a34" stroke-width="1.1" fill="none"/><circle cx="${f1(hx)}" cy="${f1(hy)}" r="3.7" fill="#f4d6c0"/><path d="M${f1(hx-3.8)} ${f1(hy+.4)}a3.8 3.8 0 0 1 7.6 0z" fill="${h}"/>`}
 const ifig0=(c,s,head)=>{s=(s||1)*1.45;return `<ellipse cx="0" cy="0" rx="${f1(5*s)}" ry="${f1(2.4*s)}" fill="#000" opacity=".45"/><rect x="${f1(-2.8*s)}" y="${f1(-12*s)}" width="${f1(5.6*s)}" height="${f1(11.5*s)}" rx="${f1(2.8*s)}" fill="${c}"/><circle cx="0" cy="${f1(-14.2*s)}" r="${f1(3.2*s)}" fill="${head||imul(c,1.25)}"/>`};
 function iwalk(G,a,b,c,head,s,dur){const A=ip(a[0],a[1],a[2]),B=ip(b[0],b[1],b[2]);G.walk.push({x:A[0],y:A[1],dx:B[0]-A[0],dy:B[1]-A[1],c,head,s:s||1,dur:dur||8});return ''}
 const iember=(G,x,y,z,c)=>{const p=ip(x,y,z);G.ember.push([p[0],p[1],c]);return ''};
 const irnd=k=>{const v=Math.sin(k*127.1+311.7)*43758.5453;return v-Math.floor(v)};
 function irock(x,y,z,w,d,h,c,k){const a=.12+irnd(k)*.2,b=.1+irnd(k+1)*.22,e=.14+irnd(k+2)*.2,g=.1+irnd(k+3)*.2,A=ip(x+w*a,y+d*b,z+h),B=ip(x+w*(1-e),y+d*g,z+h*(.8+irnd(k+4)*.2)),Cc=ip(x+w*(1-g),y+d*(1-a),z+h*(.72+irnd(k+5)*.2)),D=ip(x+w*b,y+d*(1-e),z+h*(.85+irnd(k+6)*.15)),b0=ip(x+w,y,z),c0=ip(x+w,y+d,z),d0=ip(x,y+d,z);
  return ipoly([D,Cc,c0,d0],imul(c,.74))+ipoly([B,Cc,c0,b0],imul(c,.48))+ipoly([A,B,Cc,D],imul(c,1.12))}
-const istd=(x,y,z,k)=>ifig(x,y,z,'#e9c5ab',.82,IHAIR[k%IHAIR.length]);
+const istd=(x,y,z,k)=>{const[px,py]=ip(x,y,z),h=IHAIR[k%IHAIR.length];return `<ellipse cx="${f1(px)}" cy="${f1(py)}" rx="5.6" ry="2.6" fill="#000" opacity=".45"/><rect x="${f1(px-4.2)}" y="${f1(py-18.6)}" width="8.4" height="11" rx="3.6" fill="${h}"/><rect x="${f1(px-3)}" y="${f1(py-13.4)}" width="6" height="12.8" rx="3" fill="#ecc3a6"/><circle cx="${f1(px)}" cy="${f1(py-16.4)}" r="3.8" fill="#f4d6c0"/><path d="M${f1(px-3.9)} ${f1(py-16)}a3.9 3.9 0 0 1 7.8 0z" fill="${h}"/>`};
 /* 鉄格子（x 沿い・y 沿い） */
 const ibarx=(x,y,z,w,h)=>iwx(x,y,z,`<path d="${Array.from({length:Math.round(w/.22)+1},(_,i)=>`M${f1(i*.22)} 0V${h}`).join('')}M0 ${h}H${w}M0 ${f1(h*.5)}H${w}" stroke="#15171a" stroke-width=".06" fill="none"/><path d="${Array.from({length:Math.round(w/.22)+1},(_,i)=>`M${f1(i*.22+.02)} 0V${h}`).join('')}" stroke="#6f7780" stroke-width=".02" fill="none" opacity=".6"/>`);
 const ibary=(x,y,z,d,h)=>iwy(x,y,z,`<path d="${Array.from({length:Math.round(d/.22)+1},(_,i)=>`M${f1(i*.22)} 0V${h}`).join('')}M0 ${h}H${d}M0 ${f1(h*.5)}H${d}" stroke="#101214" stroke-width=".06" fill="none"/>`);
@@ -2674,6 +2676,28 @@ function isoSync(){const el=document.querySelector('.izs'),B=izB;if(!el||!B)retu
  const dim={};document.querySelectorAll('.izh .ih.dim').forEach(b=>dim[b.dataset.k.slice(3)]=1);
  el.querySelectorAll('.iu,.ig,.iw,.ie').forEach(g=>g.classList.toggle('dim',!!dim[g.dataset.u]))}
 const draw0zo=draw;draw=function(){draw0zo();try{isoSync()}catch(e){console.error('iso',e)}};
+
+/* ═══ 12/23 殻の仕上げ【案】（ユーザー「목업수준이 아니라 실제 게임같이」「소리도 그렇고 게임전체」）
+   ① 題の画面：最初は題と「눌러서 시작」だけ。押すと音が鳴り始めて（ブラウザは押すまで音を出せない）ボタンが出る。題の 4 字は専用の書体（fonts/logo.woff2＝Zen Old Mincho Black から 4 字だけ・OFL）
+   ② 画面が替わる時にふわっと入る（setH が根を入れ替えた時だけ＝CSS）  ③ 金額は数え上げる  ④ クレジットに書体 */
+CREDIT.push(['글꼴',[['Pretendard','Kil Hyung-jin · SIL OFL 1.1'],['Hahmlet','The Hahmlet Project Authors · SIL OFL 1.1'],['Cinzel','The Cinzel Project Authors · SIL OFL 1.1'],['Zen Old Mincho','The Zen Old Mincho Project Authors · SIL OFL 1.1 · 제목 네 글자']]]);
+let tboot=cur==='title'&&!/[?&]w=1/.test(location.search)?1:0;
+SCR.title=()=>{const has=!!localStorage.getItem(KEY);
+ return `<div class="tt0 ttz ${tboot?'boot':'open'}"${tboot?' data-tboot="1"':''}><img class="ttb" src="cg/x_bg/BG40.webp" alt=""><i class="ttray"></i><i class="ttem">${Array.from({length:16},(_,i)=>`<i style="left:${(i*37+11)%100}%;animation-delay:-${(i*1.7%9).toFixed(1)}s;animation-duration:${(7+i%5*1.3).toFixed(1)}s"></i>`).join('')}</i>
+  <div class="ttin"><small>던전 감옥 구역 · 간수장 업무 일지</small><h1 class="ttlg"><span>魔装戦姫</span></h1><i class="ttor"></i>
+  ${tboot?`<em class="ttps">눌러서 시작</em>`:`<div class="ttbs">${has?`<button class="btn m" data-go="hub"><b>이어하기</b><span class="n">${CFG.titles[S.title]} · ${md(S.day)} · ${N(S.gold)} G</span></button>`:''}
+   <button class="btn ${has?(tnew?'eno':''):'m'}" data-tnew="1"><b>새 게임</b>${has&&tnew?'<span>확인</span>':''}</button>
+   <button class="btn" data-mfull="1"><b>전체 화면</b>${document.fullscreenElement?'<span>켬</span>':''}</button>${window.BGM&&window.BGM.ok?`<button class="btn" data-mbgm="1"><b>BGM</b><span>${window.BGM.on()?'켬':'끔'}</span></button>`:''}</div>`}</div><i class="ttv n">${VERZ}</i></div>`};
+/* 金額の数え上げ：描き直しの後、前に見せた額から今の額へ */
+let cuShown=null,cuRaf=0;
+function goldTick(){const el=document.querySelector('#top .t3.gold b');if(!el)return;const to=S.gold;if(cuShown==null||cur==='title'){cuShown=to;return}
+ if(to===cuShown)return;const from=cuShown,t0=performance.now(),dur=Math.min(900,280+Math.abs(to-from)/30);cuShown=to;cancelAnimationFrame(cuRaf);
+ const step=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3),b=document.querySelector('#top .t3.gold b');if(b)b.textContent=N(Math.round(from+(to-from)*e));if(k<1)cuRaf=requestAnimationFrame(step)};
+ el.textContent=N(from);cuRaf=requestAnimationFrame(step);const p=el.parentNode;p.classList.remove('cu-up','cu-dn');void p.offsetWidth;p.classList.add(to>from?'cu-up':'cu-dn')}
+/* 最初の一押し：どこを押しても（鍵盤でも）門の音がしてボタンが出る。音の機械はこの一押しで目を覚ます（data/sfx.js の unlock） */
+function tbootGo(){if(!tboot||cur!=='title')return;tboot=0;const X=window.SFX;if(X&&X.ok){try{X.play(X.has('gate')?'gate':'confirm',{vol:.8})}catch(e){}}draw()}
+document.addEventListener('keydown',e=>{if(tboot&&cur==='title'&&!e.metaKey&&!e.ctrlKey&&!e.altKey)tbootGo()});
+const draw0zp=draw;draw=function(){draw0zp();try{document.querySelectorAll('[data-tboot]').forEach(b=>b.onclick=tbootGo);goldTick()}catch(e){console.error('zp',e)}};
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
