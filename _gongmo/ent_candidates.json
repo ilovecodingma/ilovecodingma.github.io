@@ -1,6 +1,6 @@
 {
- "at": "2026-12-22 20:30",
- "nitems": 517,
+ "at": "2026-12-22 21:30",
+ "nitems": 515,
  "cands": [
   {
    "kw": "이혼",
@@ -121,7 +121,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 13,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -190,7 +190,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 43,
+   "n": 33,
    "headlines": [
     {
      "src": "동아일보",
@@ -224,7 +224,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 20,
+   "n": 21,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -245,6 +245,40 @@
      "src": "연합뉴스",
      "title": "원주시 근로자종합복지관, 내년 야간 필라테스·방송댄스 신설",
      "link": "https://www.yna.co.kr/view/AKR20261221033600062"
+    }
+   ]
+  },
+  {
+   "kw": "어벤져스",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[박스오피스] '어벤져스' 첫 주말 172만명…'듄'과 극장가 양분",
+     "link": "https://www.yna.co.kr/view/AKR20261221031200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 개봉 4일 차 200만 돌파…올해 최단 기록",
+     "link": "https://www.yna.co.kr/view/AKR20261219038000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[주말극장가] '어벤져스: 둠스데이' 흥행 독주…예매 관객 134만명",
+     "link": "https://www.yna.co.kr/view/AKR20261218041200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 개봉 이틀째 100만 돌파…평가는 엇갈려",
+     "link": "https://www.yna.co.kr/view/AKR20261217180200005"
     }
    ]
   },
@@ -351,40 +385,6 @@
    ]
   },
   {
-   "kw": "민지",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "어도어 \"뉴진스 민지, 배우 전문 매니지먼트사에 위탁할 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222179700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "뉴진스 민지 ‘배우 겸업 성공’ 위한 어도어의 선택은 이것",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135250614/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 뉴진스 민지, 본격 배우 준비?…어도어 “전문 매니지먼트사와 논의”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135250602/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "뉴진스, 내년 해린·혜인 2인 컴백…민지 배우·하니 솔로로",
-     "link": "https://www.hankyung.com/article/202612086618H"
-    }
-   ]
-  },
-  {
    "kw": "뉴진스",
    "nsrc": 5,
    "srcs": [
@@ -394,7 +394,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -413,8 +413,110 @@
     },
     {
      "src": "한국경제",
-     "title": "뉴진스, 내년 해린·혜인 2인 컴백…민지 배우·하니 솔로로",
-     "link": "https://www.hankyung.com/article/202612086618H"
+     "title": "뉴진스 민지, 배우 소속사 물색?…어도어 \"업무 위탁 예정\"",
+     "link": "https://www.hankyung.com/article/202612226376H"
+    }
+   ]
+  },
+  {
+   "kw": "민지",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "어도어 \"뉴진스 민지, 배우 전문 매니지먼트사에 위탁할 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261222179700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "뉴진스 민지 ‘배우 겸업 성공’ 위한 어도어의 선택은 이것",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135250614/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 뉴진스 민지, 본격 배우 준비?…어도어 “전문 매니지먼트사와 논의”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135250602/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "뉴진스 민지, 배우 소속사 물색?…어도어 \"업무 위탁 예정\"",
+     "link": "https://www.hankyung.com/article/202612226376H"
+    }
+   ]
+  },
+  {
+   "kw": "연말",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 성현, 무릎 부상…안무 없이 연말 무대 소화",
+     "link": "https://www.yna.co.kr/view/AKR20261222173400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
+     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "“혼자 와서 보셨으면”…수지·이진욱이 전하는 연말 위로 ‘실조찬’ (종합)[DA현장]",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135248286/2"
+    },
+    {
+     "src": "동아일보",
+     "title": "“케이팝에 꼭 필요했던 시도” 키키 ‘404’, 美 할리우드리포터 연말 결산 선정",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135247735/1"
+    }
+   ]
+  },
+  {
+   "kw": "허경환",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "허경환, 김영철 표정에 임신 소식도 말 못 했다…“지금 총각들은 다 그런 반응”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135247861/1"
+    },
+    {
+     "src": "SBS",
+     "title": "허경환, 결혼·2세 소식 동시에…\"예비 신부는 비연예인\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903639&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "허경환, 품절남 된다…비연예인 연인과 결혼·혼전임신 깜짝 발표",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902868&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -428,7 +530,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -449,6 +551,40 @@
      "src": "뉴시스",
      "title": "김구라, 아들 그리 결혼 기사 나오면 깜짝…난감한 이유는",
      "link": "https://www.newsis.com/view/NISX20261222_0003919655"
+    }
+   ]
+  },
+  {
+   "kw": "어도어",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "어도어 \"뉴진스 민지, 배우 전문 매니지먼트사에 위탁할 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261222179700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 뉴진스 민지, 본격 배우 준비?…어도어 “전문 매니지먼트사와 논의”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135250602/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "뉴진스 민지, 배우 소속사 물색?…어도어 \"업무 위탁 예정\"",
+     "link": "https://www.hankyung.com/article/202612226376H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "어도어 \"뉴진스 민지, 배우 전문 매니지먼트 위탁 논의 중\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003920114"
     }
    ]
   },
@@ -487,40 +623,6 @@
    ]
   },
   {
-   "kw": "결국",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[전문] 아옳이, ‘택갈이’ 의혹에 결국 고개 숙였다…“100% 전액 환불”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135246108/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "나영희 모친상 빈소 영상 올렸다가…한지일 결국 사과",
-     "link": "https://www.hankyung.com/article/202612175605H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "리센느 역주행 이끈 ‘안원잘부’ 결국 휴방…원이 “스케줄 내 마음대로 안 돼”",
-     "link": "https://biz.heraldcorp.com/article/10975267"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이지혜, 딸·리센느 합동 무대 결국 취소…\"특혜 비칠 점 인지\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003918524"
-    }
-   ]
-  },
-  {
    "kw": "실조찬",
    "nsrc": 4,
    "srcs": [
@@ -529,7 +631,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 20,
+   "n": 19,
    "headlines": [
     {
      "src": "동아일보",
@@ -562,7 +664,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 12,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -578,105 +680,6 @@
      "src": "동아일보",
      "title": "한효주, 연하남 공명과 로맨스 호흡? “외모에 최선 다했죠” [현장]",
      "link": "https://sports.donga.com/ent/article/all/20261222/135246676/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘너의 그라운드’ 한효주 “‘연하’ 공명과 로맨스 호흡, 편하고 즐겁게 촬영”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135246682/1"
-    }
-   ]
-  },
-  {
-   "kw": "어벤져스",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[박스오피스] '어벤져스' 첫 주말 172만명…'듄'과 극장가 양분",
-     "link": "https://www.yna.co.kr/view/AKR20261221031200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 개봉 4일 차 200만 돌파…올해 최단 기록",
-     "link": "https://www.yna.co.kr/view/AKR20261219038000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[주말극장가] '어벤져스: 둠스데이' 흥행 독주…예매 관객 134만명",
-     "link": "https://www.yna.co.kr/view/AKR20261218041200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 개봉 이틀째 100만 돌파…평가는 엇갈려",
-     "link": "https://www.yna.co.kr/view/AKR20261217180200005"
-    }
-   ]
-  },
-  {
-   "kw": "미소",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "오예주 광기 미소 섬뜩…무언가에 홀렸나 (각성)",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135247176/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 수지 '미소 천사'",
-     "link": "https://www.segye.com/newsView/20261222514665"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 수지 '화사한 미소'",
-     "link": "https://www.segye.com/newsView/20261222514464"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 김국희 '매력적인 미소'",
-     "link": "https://www.segye.com/newsView/20261222506911"
-    }
-   ]
-  },
-  {
-   "kw": "로맨스",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "한효주 \"야구에 로맨스·성장·힐링 한 스푼씩 더했죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222151100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "한효주, 연하남 공명과 로맨스 호흡? “외모에 최선 다했죠” [현장]",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135246676/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "강훈, 4년 만에 사극 복귀…채원빈과 로맨스 [화보]",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135246722/1"
     },
     {
      "src": "동아일보",
@@ -752,101 +755,101 @@
    ]
   },
   {
-   "kw": "연말",
+   "kw": "미소",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "연합뉴스",
-    "한겨레"
+    "세계일보",
+    "조선일보"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "코르티스 성현, 무릎 부상…안무 없이 연말 무대 소화",
-     "link": "https://www.yna.co.kr/view/AKR20261222173400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
-     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
-    },
-    {
      "src": "동아일보",
-     "title": "“혼자 와서 보셨으면”…수지·이진욱이 전하는 연말 위로 ‘실조찬’ (종합)[DA현장]",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135248286/2"
+     "title": "오예주 광기 미소 섬뜩…무언가에 홀렸나 (각성)",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135247176/1"
     },
     {
-     "src": "동아일보",
-     "title": "“케이팝에 꼭 필요했던 시도” 키키 ‘404’, 美 할리우드리포터 연말 결산 선정",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135247735/1"
+     "src": "세계일보",
+     "title": "[포토] 수지 '미소 천사'",
+     "link": "https://www.segye.com/newsView/20261222514665"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 수지 '화사한 미소'",
+     "link": "https://www.segye.com/newsView/20261222514464"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 김국희 '매력적인 미소'",
+     "link": "https://www.segye.com/newsView/20261222506911"
     }
    ]
   },
   {
-   "kw": "허경환",
+   "kw": "있어",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
-    "연합뉴스"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "허경환, 김영철 표정에 임신 소식도 말 못 했다…“지금 총각들은 다 그런 반응”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135247861/1"
-    },
-    {
-     "src": "SBS",
-     "title": "허경환, 결혼·2세 소식 동시에…\"예비 신부는 비연예인\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903639&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "허경환, 품절남 된다…비연예인 연인과 결혼·혼전임신 깜짝 발표",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902868&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "아이유",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
+    "조선일보",
     "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "페이커·아이유, 내달 JTBC '냉장고를 부탁해' 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261221069300005"
+     "src": "동아일보",
+     "title": "‘너의 그라운드’ 공명 “김우빈 주연 ‘기프트’ 재밌게 보고 있어” [현장]",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135246201/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘너의 그라운드’ 공명 “‘기프트’ 재밌게 보고 있어…차별점은 로맨스”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135246561/1"
     },
     {
      "src": "한국경제",
-     "title": "아이유, 정규 6집 전곡 가사 홀로 썼다…타이틀곡은 '언노운 퍼슨'",
-     "link": "https://www.hankyung.com/article/202612212886H"
+     "title": "'1박 2일' 딘딘·이기택, 밤샘 꽃게잡이 벌칙에도…\"낭만 있어\"",
+     "link": "https://www.hankyung.com/article/202612074552H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "설현, 송혜교와 몸싸움에 \"합 달라지면 맞을 수 있어\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919667"
+    }
+   ]
+  },
+  {
+   "kw": "윤경호",
+   "nsrc": 4,
+   "srcs": [
+    "세계일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "'47세 아역' 윤경호·액션배우 김혜윤…기세 넘치는 '고딩형사' [종합]",
+     "link": "https://www.hankyung.com/article/202612150812H"
     },
     {
      "src": "한국경제",
-     "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
-     "link": "https://www.hankyung.com/article/202612147881H"
+     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
+     "link": "https://www.hankyung.com/article/202612150634H"
     },
     {
-     "src": "한국경제",
-     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
-     "link": "https://www.hankyung.com/article/202612113787H"
+     "src": "세계일보",
+     "title": "[포토] 윤경호 '강렬한 눈빛'",
+     "link": "https://www.segye.com/newsView/20261222508051"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "배우 윤경호 ‘핑계고’ 대상 수상 소감 끝내지 않았다…“2절은 내일”",
+     "link": "https://biz.heraldcorp.com/article/10977284"
     }
    ]
   },
@@ -917,39 +920,6 @@
    ]
   },
   {
-   "kw": "평생",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "트로트 가수 김소유 결혼…\"평생 함께하기로 약속\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221039900005"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이규한 \"솔비 웨딩드레스 본 순간 결혼 실감…평생 지켜줄 것\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919061"
-    },
-    {
-     "src": "뉴시스",
-     "title": "폐업 직전 반찬가게 사장 \"유재석은 내 평생 은인\"",
-     "link": "https://www.newsis.com/view/NISX20261221_0003918071"
-    }
-   ]
-  },
-  {
    "kw": "한국",
    "nsrc": 4,
    "srcs": [
@@ -1016,39 +986,6 @@
    ]
   },
   {
-   "kw": "있어",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘너의 그라운드’ 공명 “김우빈 주연 ‘기프트’ 재밌게 보고 있어” [현장]",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135246201/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘너의 그라운드’ 공명 “‘기프트’ 재밌게 보고 있어…차별점은 로맨스”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135246561/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'1박 2일' 딘딘·이기택, 밤샘 꽃게잡이 벌칙에도…\"낭만 있어\"",
-     "link": "https://www.hankyung.com/article/202612074552H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "설현, 송혜교와 몸싸움에 \"합 달라지면 맞을 수 있어\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919667"
-    }
-   ]
-  },
-  {
    "kw": "주장",
    "nsrc": 4,
    "srcs": [
@@ -1078,72 +1015,6 @@
      "src": "조선일보",
      "title": "챤미나 “딸 7개월째 못 봤다” 충격 주장..애쉬 아일랜드 측 “법적 대응” 반박 [Oh!쎈 이슈]",
      "link": "https://www.chosun.com/entertainments/music/2026/12/22/HA3DINBZMVQTCNTFG5QTSZRQGU/"
-    }
-   ]
-  },
-  {
-   "kw": "윤경호",
-   "nsrc": 4,
-   "srcs": [
-    "세계일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "'47세 아역' 윤경호·액션배우 김혜윤…기세 넘치는 '고딩형사' [종합]",
-     "link": "https://www.hankyung.com/article/202612150812H"
-    },
-    {
-     "src": "한국경제",
-     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
-     "link": "https://www.hankyung.com/article/202612150634H"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 윤경호 '강렬한 눈빛'",
-     "link": "https://www.segye.com/newsView/20261222508051"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "배우 윤경호 ‘핑계고’ 대상 수상 소감 끝내지 않았다…“2절은 내일”",
-     "link": "https://biz.heraldcorp.com/article/10977284"
-    }
-   ]
-  },
-  {
-   "kw": "어도어",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "어도어 \"뉴진스 민지, 배우 전문 매니지먼트사에 위탁할 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222179700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 뉴진스 민지, 본격 배우 준비?…어도어 “전문 매니지먼트사와 논의”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135250602/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "어도어 \"뉴진스 민지, 배우 전문 매니지먼트 위탁 논의 중\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003920114"
-    },
-    {
-     "src": "조선일보",
-     "title": "어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/22/GRRWENTCME3TGZBXGM2WKZRTGU/"
     }
    ]
   },
@@ -1214,39 +1085,6 @@
    ]
   },
   {
-   "kw": "표현하고",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘실조찬’ 수지 “첫 영화 기획…좋아하는 원작 잘 표현하고 싶었다”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135248019/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'실조찬' 수지 \"기획자 도전, 원작 좋아해 잘 표현하고 싶었다\"",
-     "link": "https://www.hankyung.com/article/202612225759H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "수지가 기획하고 지킨 영화는…\"원작 잘 표현하고 싶었죠\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919979"
-    },
-    {
-     "src": "조선일보",
-     "title": "'실조찬' 수지 \"첫 영화 기획 참여..누구보다 좋아하던 원작 잘 표현하고파\"",
-     "link": "https://www.chosun.com/entertainments/movie/2026/12/22/HAYDGYZUMJQWGZLGGQYDQNTDGA/"
-    }
-   ]
-  },
-  {
    "kw": "원작",
    "nsrc": 4,
    "srcs": [
@@ -1280,35 +1118,68 @@
    ]
   },
   {
-   "kw": "소속사",
+   "kw": "표현하고",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
+    "동아일보",
     "조선일보",
-    "한국경제",
-    "헤럴드경제"
+    "한국경제"
    ],
    "n": 4,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "\"난 한 마디도\"…지드래곤, 소속사 이적설 부인 속 SNS 보니",
-     "link": "https://www.hankyung.com/article/202612114046H"
+     "src": "동아일보",
+     "title": "‘실조찬’ 수지 “첫 영화 기획…좋아하는 원작 잘 표현하고 싶었다”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135248019/1"
     },
     {
-     "src": "헤럴드경제",
-     "title": "김윤식, 첫 단독 팬 미팅인데…팬들끼리 ‘난투극’에 소속사 “심려 끼쳐 죄송”",
-     "link": "https://biz.heraldcorp.com/article/10975253"
+     "src": "한국경제",
+     "title": "'실조찬' 수지 \"기획자 도전, 원작 좋아해 잘 표현하고 싶었다\"",
+     "link": "https://www.hankyung.com/article/202612225759H"
     },
     {
      "src": "뉴시스",
-     "title": "다음달 전역 차은우…소속사 평가는? \"활동 불가 판단\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003920011"
+     "title": "수지가 기획하고 지킨 영화는…\"원작 잘 표현하고 싶었죠\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919979"
     },
     {
      "src": "조선일보",
-     "title": "다음달 전역 차은우… 소속사 평가는? “활동 불가 판단”",
-     "link": "https://www.chosun.com/entertainments/2026/12/22/Y3RRJ2OFXZDMLNBHJJSS546SAA/"
+     "title": "'실조찬' 수지 \"첫 영화 기획 참여..누구보다 좋아하던 원작 잘 표현하고파\"",
+     "link": "https://www.chosun.com/entertainments/movie/2026/12/22/HAYDGYZUMJQWGZLGGQYDQNTDGA/"
+    }
+   ]
+  },
+  {
+   "kw": "결국",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[전문] 아옳이, ‘택갈이’ 의혹에 결국 고개 숙였다…“100% 전액 환불”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135246108/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "나영희 모친상 빈소 영상 올렸다가…한지일 결국 사과",
+     "link": "https://www.hankyung.com/article/202612175605H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이지혜, 딸·리센느 합동 무대 결국 취소…\"특혜 비칠 점 인지\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918524"
+    },
+    {
+     "src": "조선일보",
+     "title": "45세 브라이언, 노화에 결국 성형 결심..2월 ‘눈썹하거상술’ 예약까지 (더브라이언)",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/22/HE3TCNLDG4ZTEOBUGY4DENDGG4/"
     }
    ]
   },
@@ -1342,6 +1213,136 @@
      "src": "조선일보",
      "title": "'이혼' 에일리·최시훈 팔로우 안 끊었다..유튜브 무더기 삭제와 '극과 극' 행보 [핫피플]",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/22/MU4TOMTCMVRDOZBYG5SDIY3EMQ/"
+    }
+   ]
+  },
+  {
+   "kw": "흑백요리",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "'흑백요리사3' 내년 1월 5일 공개",
+     "link": "https://www.hankyung.com/article/202612086332H"
+    },
+    {
+     "src": "SBS",
+     "title": "40개 식당·160인 요리사 맞붙는다…'흑백요리사3', 예고만 봐도 '역대급 스케일'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008904752&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이연복 '목란' 대 60년 경력 '웍통령'…'흑백요리사3', 간판 걸고 붙는다",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919156"
+    },
+    {
+     "src": "조선일보",
+     "title": "‘흑백요리사3’ 예고편 뜨자마자 저격당했다…“공개모집 해놓고 답변도 안 주냐”[SC이슈]",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/22/MI4WCNLFMM3TENTBHFRDIZRTHA/"
+    }
+   ]
+  },
+  {
+   "kw": "해명",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "소유, 삼전닉스 1억→67억 대박설 해명…\"집 살 정도로 번 것 아냐\"",
+     "link": "https://www.segye.com/newsView/20261222502931"
+    },
+    {
+     "src": "SBS",
+     "title": "'안원잘부' 유튜브 휴방 공지…비판 일자 해명 나서",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903640&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "소유 \"10년 전 하이닉스에 넣었으면 연예인 안 해\"…1억 투자 '대박설' 해명",
+     "link": "https://www.newsis.com/view/NISX20261222_0003920111"
+    },
+    {
+     "src": "조선일보",
+     "title": "성형외과 찾은 브라이언, ‘쌍수 논란’ 해명..“1000% 안해, 주름 때문” (더브라이언)",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/22/MRSGKYZQMQ4TOOLEMQ3DGNJQGU/"
+    }
+   ]
+  },
+  {
+   "kw": "이진욱",
+   "nsrc": 3,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 16,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘실조찬’ 이진욱, 수지 미모 극찬 “영화에선 다 표현 안 돼”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135248143/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘실조찬’ 이진욱 “이별 받아들이고 완전히 놓아줄 때까지가 사랑”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135247898/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 이진욱 '영화 재밌게 보셨나요?'",
+     "link": "https://www.segye.com/newsView/20261222514952"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 이진욱 '멋짐 폭발'",
+     "link": "https://www.segye.com/newsView/20261222514782"
+    }
+   ]
+  },
+  {
+   "kw": "별세",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "인기 일드 '고독한 미식가' 성우 노다 게이이치 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261222114200009"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'에이리언2' 안드로이드役 배우 랜스 헨릭슨 별세…향년 86세",
+     "link": "https://www.yna.co.kr/view/AKR20261222005300075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'캔트 테이크 마이 아이즈 오프 유' 프랭키 밸리 별세…향년92세",
+     "link": "https://www.yna.co.kr/view/AKR20261221107800009"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'천일의 앤'·'죽음의 가스' 캐나다 배우 준비에브 뷔조 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261219032000075"
     }
    ]
   }
