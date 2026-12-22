@@ -2203,6 +2203,30 @@ function bind3zm(on,res){
 /* ふつうに開いた時（試験の引数なし）は表紙から */
 if(!location.search)cur='title';
 
+/* ===== 12/22 옛 표 화면 셋(아이템·기록·간수실)을 금테 판으로 다시 짠다【案】 — 규칙·버튼의 data-* 는 그대로, 모양만 ===== */
+let itab='all';
+const IKZ={dish:['요리','feed'],ext:['엑기스','flame'],stone:['마석','pick'],gear:['장비','army'],heal:['약','heart'],tdrug:['약','heart']},ikz=it=>IKZ[it.k]||['술','gift'];
+SCR.items=()=>{const IT=S.items,M=new Map();
+ IT.forEach(it=>{const key=it.k==='gear'?'g'+it.i:[it.k,it.nm,it.t||'',it.st||'',it.gain||'',it.g].join('|'),e=M.get(key);if(e)e.n++;else M.set(key,{it,n:1})});
+ const A=[...M.values()],kinds=[...new Set(A.map(x=>ikz(x.it)[0]))];if(itab!=='all'&&!kinds.includes(itab))itab='all';
+ const L=A.filter(x=>itab==='all'||ikz(x.it)[0]===itab),cnt=k=>A.filter(x=>ikz(x.it)[0]===k).reduce((a,x)=>a+x.n,0);
+ const ef=it=>it.k==='gear'?C.GSLOT[it.sl]+' +'+it.v+(it.up?' · 벼림 '+it.up:''):it.st?SN[it.st]+' +'+it.gain:it.k==='stone'?'마력 훈련 1회':'';
+ return `<div class="zs3"><div class="zsp"><div class="wkh"><h1>아이템</h1><span class="n">${N(IT.length)}</span><span class="sp"></span><button class="b3i" data-pp="shop">구매</button></div>
+  ${kinds.length>1?`<div class="ztb"><button class="${itab==='all'?'on':''}" data-itab="all">전체<i class="n">${N(IT.length)}</i></button>${kinds.map(k=>`<button class="${itab===k?'on':''}" data-itab="${k}">${k}<i class="n">${N(cnt(k))}</i></button>`).join('')}</div>`:''}
+  ${L.length?`<div class="zig">${L.map(({it,n})=>`<div class="zi"><span class="zic">${ic(ikz(it)[1],22)}</span><div class="zin"><b>${it.t?`<i class="gr ${CFG.tier[it.t].cl}"></i>`:''}${it.nm}${n>1?`<em class="n">×${N(n)}</em>`:''}</b><small>${ikz(it)[0]}${ef(it)?` · <u class="n">${ef(it)}</u>`:''}</small></div><b class="zig0 n">${N(it.g)} G</b><div class="zia">${it.k==='gear'?`<button class="b3i" data-rf="${it.i}">강화 ${N(1000*(it.up+1))} G</button>`:''}<button class="b3i" data-sell="${it.i}">판매</button></div></div>`).join('')}</div>`:'<p class="zemp">비어 있음</p>'}</div></div>`};
+SCR.log=()=>{const G=[];S.log.slice(0,400).forEach(l=>{const g=G[G.length-1];if(g&&g.d===l.d)g.L.push(l);else G.push({d:l.d,L:[l]})});
+ return `<div class="zs3"><div class="zsp"><div class="wkh"><h1>기록</h1><span class="n">${N(S.log.length)}</span><span class="sp"></span><button class="b3i" data-pp="led">결산</button><button class="b3i" data-pp="tags">헌터증 서랍 ${(S.tags||[]).length}</button><button class="b3i" data-pp="dex">도감</button></div>
+  <div class="lg3">${G.map(g=>`<div class="lgd"><b class="n">${md(g.d)}</b><ul>${g.L.map(l=>`<li class="${l.c||''}">${l.t}</li>`).join('')}</ul></div>`).join('')||'<p class="zemp">비어 있음</p>'}</div></div></div>`};
+SCR.room=()=>{const me=S.me,D=S.demons||[],m=C.meOf(S),sp=C.skPt(S),EF={lead:'약탈 병력 +5',talk:'협회 쪽 값 +0.2%',spi:'보름밤에 필요한 양 −',vit:'체력',str:'공격',agi:'선공',mag:'먹어서 얻는 양'};
+ return `<div class="zs3"><div class="zsp"><div class="wkh"><h1>간수실</h1><span class="n">간수장 Lv ${me.lv}</span><span class="n">${CFG.titles[S.title]}</span></div>
+  <div class="zxp"><small>경험치</small>${bar(me.exp,C.need(me.lv),'g')}<b class="n">${N(me.exp)} / ${N(C.need(me.lv))}</b></div>
+  <div class="zcol"><section><h3>능력<span class="n ${m.pt?'k':''}">남은 점수 ${m.pt}</span><span class="n">약탈 병력 ${C.sortieCap(S)}</span></h3>
+    <div class="zrs">${Object.entries(C.MEST).map(([k,n])=>`<div class="zr"><b>${n}</b><i class="n">${m.st[k]}</i><small>${EF[k]||''}</small>${m.pt?`<button class="b3i" data-mest="${k}">+1</button>`:'<span></span>'}</div>`).join('')}</div></section>
+   <section><h3>스킬<span class="n ${sp?'k':''}">남은 점수 ${sp}</span>${(me.blood||[]).length?`<span class="n">피의 기억 ${me.blood.join(' · ')}</span>`:''}</h3>
+    <div class="zrs">${Object.entries(C.SKILL).map(([k,[g,n,e]])=>`<div class="zr sk"><b><em>${g}</em>${n}</b><i class="n">${C.sk(S,k)} / 3</i><small>${e}</small>${sp&&C.sk(S,k)<3?`<button class="b3i" data-sk="${k}">+1</button>`:'<span></span>'}</div>`).join('')}</div></section></div>
+  <section><h3>곁에 둔 마족<span class="n">${D.length}</span></h3>${D.length?`<div class="zdm">${D.map(d=>`<button class="zd" data-pp="dm::${d.id}"><b>${d.nm}</b><small>${d.noble?'전 귀족':'포로'}</small><i class="n">${d.loy}</i><span>${C.loyStage(d.loy)}</span><em class="${d.seat?'k':''}">${d.seat?C.SEATS[d.seat][0]:'—'}</em></button>`).join('')}</div>`:'<p class="zemp">비어 있음</p>'}</section></div></div>`};
+const bind3zm0=bind3zm;bind3zm=function(on,res){bind3zm0(on,res);on('[data-itab]',b=>{itab=b.dataset.itab;draw()})};
+
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
 if(q.get('w')||q.get('wt')){S.gold=50000;[...S.jail].forEach(u=>{if(S.dorm.length<8)C.toDorm(S,u.u)});S.dorm.forEach(u=>{u.obe=55});S.dorm.slice(0,2).forEach(u=>C.setSlot(S,u.u,'f'));S.dorm.slice(2,5).forEach(u=>C.setSlot(S,u.u,'b'));S.dorm.slice(5,8).forEach(u=>C.setSlot(S,u.u,'r'));S.raidD=0;S.pending=1;C.buyTroop(S,'orc',200);C.place(S,'gob',6,1);C.place(S,'orc',6,4);C.place(S,'sq',5,4);for(let i=0;i<4;i++)C.endDay0&&0;for(let i=0;i<3;i++)C.feedTroop(S,'orc',0);C.eatNow(S,'orc');for(let i=0;i<12;i++){const h=GD.heroines.filter(x=>x.name)[i*3];S.jail.push({...JSON.parse(JSON.stringify(S.dorm[0])),u:S.uid++,id:h.id,nm:h.name,t:C.tierOf?C.tierOf(h):'b',entry:0})}C.spawnSpec(S,'gob','오래 살아남음');C.spawnSpec(S,'orc','싸움에서 살아남음');{const j=S.jail.find(u=>u.t!=='o');if(j)C.feedSpec(S,S.specials[1].i,j.u)}C.feedTroop(S,'gob',0);C.feedTroop(S,'gob',0);if(q.get('a'))asel=S.jail.find(u=>u.t==='r1').u;C.buyLiquor(S);C.buyLiquor(S);C.setLiq(S,'gob');C.setLiq(S,'sq');if(q.get('w')>1){C.startBattle(S);C.order(S,'shield',S.B.f[0].u);C.turn(S);C.turn(S)}}
