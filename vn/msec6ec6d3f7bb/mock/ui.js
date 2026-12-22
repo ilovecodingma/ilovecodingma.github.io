@@ -1945,33 +1945,43 @@ function hallSeq(u,k){const X=C.HSHOW[k],h=GD.heroines.find(x=>x.id===u.id),cg=(
  else L=pick(X.cg);
  return L.map(c=>`cg/${u.id}/${c}.webp`)}
 const hallPic=(u,k)=>hallSeq(u,k)[0]||anyCG(u.id,C.HSHOW[k].gen)||P(u.id);
+/* 돌발（VVIP の気まぐれ）の絵・台詞。絵は今ある分だけ（organ＝腹を割く／strangle／auction の窯／auction の市） */
+const HEVCG={cut:['SK_org3_what','SK_org4_scream','SK_org5_dead'],choke:['ST_d1_tight','ST_d1b_struggle','ST_d2_fade','ST_d3_dead'],roast:['SL2_ovenS1','SL2_ovenS3','SL2_ovenS5','SL2_tableR'],buy:['SL2_market']},
+ HEVSAY={cut:'「저년, 배 한번 갈라 봐라.」',choke:'「저년, 목 한번 졸라 봐라.」',roast:'「저거, 구워서 내와라.」',buy:'「저 아이, 내가 사지.」'},
+ HEVEND={cut:'무대 위에서 배를 갈랐다.',choke:'무대 위에서 숨이 끊겼다.',roast:'그날 밤 상에 올랐다.',buy:'쇼가 끝나기 전에 팔려 갔다.'};
+function hevSeq(u,kind){const h=GD.heroines.find(x=>x.id===u.id),A=Object.values((h&&h.cg)||{}).flat();return (HEVCG[kind]||[]).filter(c=>A.includes(c)).map(c=>`cg/${u.id}/${c}.webp`)}
+const hevCan=u=>['cut','choke','roast'].filter(k=>hevSeq(u,k).length);
+let hevForce=null;   /* 検査用：?hev=buy|cut|choke|roast|none */
 /* 協会の画面の札（使者の申し出の後だけ出る） */
-function hallTile(){const H=C.hallOf(S);if(!H)return[];return[{k:'hall',nm:'쇼장',img:BGI('BG38'),pp:'hall',free:1,nosel:1,tag:H.L&&!H.today?'오늘':'',st:H.L?`${H.L.nm} · 공연 ${H.n}`:'개장 전'}]}
+function hallTile(){const H=C.hallOf(S);if(!H)return[];return[{k:'hall',nm:'쇼장',img:BGI('BG38'),pp:'hall',free:1,nosel:1,tag:H.L&&!H.today?'오늘':'',st:H.L?`${H.L.nm} · 쇼 ${H.n}회`:'개장 전'}]}
 /* 使者の申し出（関係 40・1 回だけ） */
 function hallIntro(){if(!S||cut||dp||S.over||cur==='title')return;const n=C.hallNews(S);if(!n)return;
- cut={img:NPCI(n.img),lb:'헌터 협회 · 지상',t:n.who,l:['「납품만 받기엔 아깝습니다. 지상에 무대를 하나 내 드리지요.」','「장소와 손님은 협회가 댑니다. 무대에 무엇을 올릴지는 그쪽이 정하십시오.」','「수입의 3할은 협회 몫입니다.」'],res:[['쇼장','열림','k']]};save()}
+ cut={img:NPCI(n.img),lb:'헌터 협회 · 지상',t:n.who,l:['「납품만 받기엔 아깝습니다. 지상에 무대를 하나 내 드리지요.」','「장소와 관객은 협회가 댑니다. 무대에 무엇을 올릴지는 그쪽이 정하십시오.」','「수입의 3할은 협회 몫입니다.」'],res:[['쇼장','열림','k']]};save()}
 const hallLad=H=>`<div class="hlad">${C.HALL.map((L,i)=>`<span class="${i<H.lv?'on':i===H.lv?'nx':''}"><b>${L.nm}</b><small class="n">객석 ${L.seat}</small><em class="n">${i<H.lv?'':N(L.g)+' G'}${i>=H.lv&&(S.rel||0)<L.rel?` · 관계 ${L.rel}`:''}</em></span>`).join('')}</div>`;
 V3P.hall=()=>{const H=C.hallOf(S);if(!H){dp=null;return ''}
  if(!H.L)return box3(`<div class="r3L"><img src="${NPCI('N03_envoy')}" alt=""><div class="r3n"><small>헌터 협회 · 지상</small><b>쇼장</b><div class="r3c"><span>관계</span><b class="n">${S.rel||0}</b></div></div></div>
   <div class="r3R">${xbtn('data-pp=""')}<div class="mnh"><h1>쇼장</h1><span class="n">개장 전</span></div>
-   <div class="hl0"><p>「장소와 손님은 협회가 댑니다.」</p><p>「수입의 3할은 협회 몫입니다.」</p></div>${hallLad(H)}
+   <div class="hl0"><p>「장소와 관객은 협회가 댑니다.」</p><p>「수입의 3할은 협회 몫입니다.」</p></div>${hallLad(H)}
    <div class="row3 mng"><i class="sp"></i><button class="btn m" data-hallup="1"><b>${H.nx.nm} 개장</b><small class="n">${N(H.nx.g)} G</small></button></div></div>`,'hall3');
  const KS=Object.keys(C.HSHOW);if(!KS.includes(hsk))hsk=KS[0];const X=C.HSHOW[hsk],lockK=H.lv<X.lv;
  const cand=C.hallCand(S).map(u=>[u,C.hallQuote(S,u,hsk)]).sort((a,b)=>b[1].g-a[1].g),sel=cand.find(x=>x[0].u===hsu)||null;if(!sel)hsu=null;const u=sel&&sel[0],q=sel&&sel[1];
- const progs=KS.map(k=>{const Pg=C.HSHOW[k],lk=H.lv<Pg.lv;return `<button class="lbk hpk ${hsk===k?'on':''} ${lk?'lk':''}" data-hallk="${k}"><b>${Pg.nm}</b><span class="${Pg.die?'r':''}">${Pg.die?'돌아오지 않음':'돌아옴'}</span>${lk?`<em>${ic('lock',12)}</em><span>${C.HALL[Pg.lv-1].nm}</span>`:(ht=>ht<1?`<em class="n r">${Math.round(ht*100)}%</em>`:'')(C.hallHeat(S,k))}</button>`}).join('');
+ const progs=KS.map(k=>{const Pg=C.HSHOW[k],lk=H.lv<Pg.lv;return `<button class="lbk hpk ${hsk===k?'on':''} ${lk?'lk':''}" data-hallk="${k}"><b>${Pg.nm}</b><span class="${Pg.die?'r':''}">${Pg.die?'처분':`귀환 <i class="n">${Math.round(C.hallRisk(S,u||{t:'r1'},k).back*100)}%</i>`}</span>${lk?`<em>${ic('lock',12)}</em><span>${C.HALL[Pg.lv-1].nm}</span>`:(ht=>`<span class="hht ${ht<1?'r':''}">열기 <i class="n">${Math.round(ht*100)}%</i></span>`)(C.hallHeat(S,k))}</button>`}).join('');
  const cards=cand.map(([x,y])=>`<button class="mc lbc ${hsu===x.u?'sel':''}" data-hallu="${x.u}"><img src="${P(x.id)}" alt="" loading="lazy"><i class="ct ${T(x).cl}"></i>${x.yan?'<em class="eq n hy">얀데레</em>':''}<span class="cn">${x.nm}</span><span class="cv n">+${N(y.g)}</span></button>`).join('');
- return box3(`<div class="r3L"><img src="${u?hallPic(u,hsk):BGI('BG38')}" alt=""><div class="r3n"><small>헌터 협회 · 지상</small><b>${H.L.nm}</b><div class="r3c"><span>관계</span><b class="n">${S.rel||0}</b></div><div class="r3c"><span>객석</span><b class="n">${H.L.seat}</b></div><div class="r3c"><span>열기</span><b class="n ${H.heat<1?'r':''}">${Math.round(H.heat*100)}%</b></div></div></div>
+ return box3(`<div class="r3L"><img src="${u?hallPic(u,hsk):BGI('BG38')}" alt=""><div class="r3n"><small>헌터 협회 · 지상</small><b>${H.L.nm}</b><div class="r3c"><span>관계</span><b class="n">${S.rel||0}</b></div><div class="r3c"><span>객석</span><b class="n">${H.L.seat}</b></div><div class="r3c"><span>열기</span><b class="n ${C.hallHeat(S,hsk)<1?'r':''}">${Math.round(C.hallHeat(S,hsk)*100)}%</b></div></div></div>
   <div class="r3R">${xbtn('data-pp=""')}
-   <div class="mnh"><h1>쇼장</h1>${H.today?'<span class="n r">오늘 공연 끝</span>':''}<i class="sp"></i>${H.nx?`<button class="btn hup" data-hallup="1"><b>증축 · ${H.nx.nm}</b><small class="n ${S.gold<H.nx.g||(S.rel||0)<H.nx.rel?'r':''}">${N(H.nx.g)} G${(S.rel||0)<H.nx.rel?` · 관계 ${H.nx.rel}`:''}</small></button>`:''}</div>
+   <div class="mnh"><h1>쇼장</h1>${H.today?'<span class="n r">오늘 쇼 끝</span>':''}<i class="sp"></i>${H.nx?`<button class="btn hup" data-hallup="1"><b>증축 · ${H.nx.nm}</b><small class="n ${S.gold<H.nx.g||(S.rel||0)<H.nx.rel?'r':''}">${N(H.nx.g)} G${(S.rel||0)<H.nx.rel?` · 관계 ${H.nx.rel}`:''}</small></button>`:''}</div>
    <div class="lbks hpks">${progs}</div>
    <div class="mcs mnl">${cards||'<i class="none3">—</i>'}</div>
-   <div class="row3 mng">${q?`<span class="lbq"><b class="n">${q.aud} / ${q.seat}</b><small>관객</small></span>${X.ls||X.br?`<span class="lbq"><b class="n ${q.pr?'':'r'}">${q.pr}</b><small>연습</small></span>`:''}${q.yan?'<span class="lbq"><b class="n g">×2</b><small>얀데레</small></span>':''}${q.heat<1?`<span class="lbq"><b class="n r">${Math.round(q.heat*100)}%</b><small>열기</small></span>`:''}<span class="lbq"><b class="n r">−${N(q.cut)}</b><small>협회 몫</small></span>`:''}<i class="sp"></i><button class="btn m" ${u&&!lockK&&!H.today?`data-hallgo="${u.u}"`:'disabled'}><b>무대에 올린다</b>${q?`<small class="n">+${N(q.g)} G</small>`:''}</button></div></div>`,'hall3')};
+   <div class="row3 mng">${q?`<span class="lbq"><b class="n">${q.aud} / ${q.seat}</b><small>관객</small></span>${X.ls||X.br?`<span class="lbq"><b class="n ${q.pr?'':'r'}">${q.pr}</b><small>연습</small></span>`:''}${q.yan?'<span class="lbq"><b class="n g">×2</b><small>얀데레</small></span>':''}${q.heat<1?`<span class="lbq"><b class="n r">${Math.round(q.heat*100)}%</b><small>열기</small></span>`:''}<span class="lbq"><b class="n r">−${N(q.cut)}</b><small>협회 몫</small></span>${X.die?'':`<span class="lbq"><b class="n ${q.back<.9?'r':'k'}">${Math.round(q.back*100)}%</b><small>귀환</small></span>`}`:''}<i class="sp"></i><button class="btn m" ${u&&!lockK&&!H.today?`data-hallgo="${u.u}"`:'disabled'}><b>올린다</b>${q?`<small class="n">+${N(q.g)} G</small>`:''}</button></div></div>`,'hall3')};
 function bind3z2(on,res){
  on('[data-hallk]',b=>{hsk=b.dataset.hallk;draw()});
  on('[data-hallu]',b=>{const id=+b.dataset.hallu;hsu=hsu===id?null:id;draw()});
  on('[data-hallup]',()=>{const r=C.hallUp(S);if(r.ok){toast=`쇼장 — ${r.nm} · −${N(r.g)} G`;save();draw()}else res(r)});
- on('[data-hallgo]',b=>{const u=C.hallCand(S).find(x=>x.u===+b.dataset.hallgo);if(!u)return;const seq=hallSeq(u,hsk),one=hallPic(u,hsk),r=C.hallShow(S,u.u,hsk);if(!r.ok){res(r);return}
-  dp=null;hsu=null;cut={img:one,lb:'쇼장 · '+r.pn,t:r.nm,l:[],res:[['관객',`${r.aud} / ${r.seat}`,''],...(r.yan?[['얀데레','×2','g']]:[]),...(r.heat<1?[['열기',Math.round(r.heat*100)+'%','r']]:[]),['협회 몫','−'+N(r.cut),'r'],['수입','+'+N(r.g)+' G','k']]};if(seq.length>1)cut.seq=seq;save();draw()})}
+ on('[data-hallgo]',b=>{const u=C.hallCand(S).find(x=>x.u===+b.dataset.hallgo);if(!u)return;let seq=hallSeq(u,hsk);const one=hallPic(u,hsk),r=C.hallShow(S,u.u,hsk,{can:hevCan(u),force:hevForce});if(!r.ok){res(r);return}
+  const R=[['관객',`${r.aud} / ${r.seat}`,''],...(r.yan?[['얀데레','×2','g']]:[]),...(r.heat<1?[['열기',Math.round(r.heat*100)+'%','r']]:[]),['협회 몫','−'+N(r.cut),'r'],['수입','+'+N(r.g)+' G','k']];let L=[],tt=null;
+  if(r.ev){const kind=r.ev.t==='buy'?'buy':r.ev.k,es=hevSeq(u,kind),head=(seq.length?seq:[one]).slice(0,2);seq=[...head,...es];tt=seq.map((_,i)=>i>=head.length?'VVIP '+HEVSAY[kind]:null);
+   L=['','VVIP '+HEVSAY[kind],HEVEND[kind]];R.push(r.ev.t==='buy'?['VVIP 매입','+'+N(r.ev.g)+' G','g']:['VVIP 요구 · '+r.ev.nm,'+'+N(r.ev.g)+' G','g'])}
+  dp=null;hsu=null;cut={img:seq[0]||one,lb:'쇼장 · '+r.pn,t:r.nm,l:L,res:R};if(tt)cut.tt=tt;if(seq.length>1)cut.seq=seq;save();draw()})}
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
@@ -2006,11 +2016,11 @@ if(!q.get('t')&&!q.get('w'))setInterval(()=>{if(!spd||modal||cut||pop||dp||drep|
 if(q.get('wt')){const J=S.jail.slice(-2);if(J[0])C.setCarry(S,'ration',J[0].u);if(J[1])C.setCarry(S,'shield',J[1].u);save()}
 /* 12/22 場面へ直行：?w=1&cgv=<id>:<ジャンル>:<始めのコード>（保存しない。動く絵の確認用） */
 if(q.get('w')&&q.get('cgv')){const [id,g,st]=q.get('cgv').split(':'),SH=id==='bg',h=SH?{name:st||''}:GD.heroines.find(x=>x.id===id),L=SH?(g||'').split(','):h&&h.cg&&h.cg[g||'strangle']||[];if(L.length){const sq=L.map(c=>SH?`cg/x_bg/${c}.webp`:`cg/${id}/${c}.webp`),i=st&&!SH?Math.max(0,L.findIndex(c=>c.startsWith(st))):0;S.pro=3;S.diff=S.diff||'normal';S.tut=1;dp=null;cut={seq:sq,i,img:sq[i],lb:'장면 보기',t:h.name,l:['']};draw()}}
-/* 12/22 検査用：?w=1&hall=<段 0〜5>&hrel=<関係> ＝ 쇼장の窓を開く（保存しない）。hall=x＝協会の画面だけ／hall=i＝使者の申し出の場面。hsk=<演目>&hsu=<何番目の子>&hallgo=1 でその場で 1 回上げる。hw=<最近の公演数>＝열기の確認 */
+/* 12/22 検査用：?w=1&hall=<段 0〜5>&hrel=<関係> ＝ 쇼장の窓を開く（保存しない）。hall=x＝協会の画面だけ／hall=i＝使者の申し出の場面。hsk=<演目>&hsu=<何番目の子>&hallgo=1 でその場で 1 回上げる。hw=<最近の公演数>＝열기の確認。hev=buy|cut|choke|roast|none＝돌발を決め打ち */
 if(q.get('w')&&q.get('hall')!=null){S.pro=3;S.diff=S.diff||'normal';S.tut=1;S.raidD=99;for(let i=0;i<4;i++){S.pending=0;S.event=null;C.endDay(S,GD)}S.event=null;S.pact=1;S.rel=+(q.get('hrel')||70);S.relSeen=S.rel;S.gold=50000;S.hall=q.get('hall')==='i'?null:{lv:+q.get('hall')||0,d:S.day,n:0,sum:0};
  const J=[...S.jail];if(J[0])J[0].lesson={mast:3,choke:3};if(J[1]){C.toDorm(S,J[1].u);const d=S.dorm[S.dorm.length-1];if(d){d.yan=1;d.lesson={choke:2,mast:1}}}
  if(S.hall&&q.get('hw'))S.hall.log=Array.from({length:+q.get('hw')},(_,i)=>[S.day-1-i,i%2?'choke':'mast']);
- cut=null;cur='assoc';dp=/^[xi]$/.test(q.get('hall'))?null:{t:'hall'};if(q.get('hsk'))hsk=q.get('hsk');if(q.get('hsu')){const c=C.hallCand(S)[+q.get('hsu')-1];if(c)hsu=c.u}draw();
- if(q.get('hallgo')){const b=document.querySelector('[data-hallgo]');if(b)b.click()}}
+ cut=null;cur='assoc';dp=/^[xi]$/.test(q.get('hall'))?null:{t:'hall'};if(q.get('hsk'))hsk=q.get('hsk');if(q.get('hev'))hevForce=q.get('hev');if(q.get('hsu')){const c=C.hallCand(S)[+q.get('hsu')-1];if(c)hsu=c.u}draw();
+ if(q.get('hallgo')){const b=document.querySelector('[data-hallgo]');if(b)b.click();if(q.get('cuti')&&cut&&cut.seq){cut.i=Math.min(cut.seq.length-1,+q.get('cuti'));draw()}}}
 })();
 

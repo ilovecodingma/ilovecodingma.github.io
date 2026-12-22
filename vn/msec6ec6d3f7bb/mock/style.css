@@ -1862,5 +1862,11 @@ body:has(.m3) #gd3f .gdc .btn{opacity:.5}
 .hlad b{font-size:13px;font-weight:500}
 .hlad small{font-size:11px;color:var(--tx2)}
 .hlad em{font-style:normal;font-size:11px;color:var(--gl);min-height:14px}
-.hpk em.r{color:var(--red2,#d06a5a);font-size:12px}
+.hpk .hht{justify-self:end;gap:4px}
+.hpk .hht i{font-style:normal;color:var(--tx)}
+.hpk .hht.r i{color:var(--red2,#d06a5a)}
+.hpk{min-width:168px;padding-right:12px}
+.hpk.lk{padding-right:34px}
 .hall3 .r3c b.r{color:var(--red2,#d06a5a)}
+.hpk span i{font-style:normal;color:var(--tx)}
+.hpk span.r i{color:var(--red2,#d06a5a)}
