@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-22 15:00",
+ "updated": "2026-12-22 16:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -31747,6 +31747,45 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/belongings-cleanup-after-death-inheritance-caution-guide/",
+   "registered": "2026-12-22",
+   "expires": ""
+  },
+  {
+   "query": "전기요금 지역별 차등(산업용)",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/electricity-regional-differential-rate-2027-april-industrial/",
+   "registered": "2026-12-22",
+   "expires": ""
+  },
+  {
+   "query": "도시가스 명의변경·이사 정산",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/city-gas-name-change-move-settlement-guide/",
+   "registered": "2026-12-22",
+   "expires": ""
+  },
+  {
+   "query": "수도 명의변경·이사 정산",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/water-bill-name-change-move-settlement-guide/",
    "registered": "2026-12-22",
    "expires": ""
   },
