@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-23 00:00",
+ "updated": "2026-12-23 01:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -27198,6 +27198,19 @@
    "status": "작성",
    "page": "/money/guide/military-civilian-pay-2027-salary-table/",
    "registered": "2026-12-22",
+   "expires": ""
+  },
+  {
+   "query": "양도소득세율표 2027",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/capital-gains-tax-rate-2027-table/",
+   "registered": "2026-12-23",
    "expires": ""
   },
   {
