@@ -1,6 +1,6 @@
 {
- "at": "2026-12-22 15:30",
- "nitems": 518,
+ "at": "2026-12-22 16:30",
+ "nitems": 519,
  "cands": [
   {
    "kw": "이혼",
@@ -14,7 +14,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 16,
+   "n": 17,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -50,43 +50,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 15,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222036100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "에일리·최시훈, 이혼 사유에 쏠린 시선…“누구의 잘못도 아닌 결정”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135246418/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "에일리, “아내 돈 뜯어먹고 산다”는 남편 루머까지 해명했는데…결국 파경",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135245072/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "에일리·최시훈 이혼…\"오랜 논의 끝 합의\" [공식]",
-     "link": "https://www.hankyung.com/article/202612224421H"
-    }
-   ]
-  },
-  {
-   "kw": "최시훈",
-   "nsrc": 7,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 11,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -111,17 +75,86 @@
    ]
   },
   {
-   "kw": "결혼",
-   "nsrc": 6,
+   "kw": "최시훈",
+   "nsrc": 7,
    "srcs": [
     "SBS",
     "뉴시스",
+    "동아일보",
     "세계일보",
     "연합뉴스",
     "조선일보",
     "한국경제"
    ],
-   "n": 19,
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
+     "link": "https://www.yna.co.kr/view/AKR20261222036100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "에일리·최시훈, 이혼 사유에 쏠린 시선…“누구의 잘못도 아닌 결정”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135246418/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "에일리·최시훈 이혼…\"오랜 논의 끝 합의\" [공식]",
+     "link": "https://www.hankyung.com/article/202612224421H"
+    },
+    {
+     "src": "세계일보",
+     "title": "에일리·최시훈, 결혼 1년 8개월 만에 파경…“서로의 앞날 응원”",
+     "link": "https://www.segye.com/newsView/20261222503266"
+    }
+   ]
+  },
+  {
+   "kw": "크로스",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 18,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "황정민·염정아 '크로스 2'로 재회…이번엔 국보급 문화재 찾아",
+     "link": "https://www.yna.co.kr/view/AKR20261222099700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘크로스 2’로 웃으며 돌아온 황정민, 사생활 논란엔 입 닫았다(종합)",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135245661/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘크로스2’ 윤경호, 웃음기 빼고 빌런 변신 “귀엽고 러블리한 모습 없어”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135245519/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘크로스2’ 황정민 “1편에선 염정아 눈치보고 서먹…이번엔 찰떡궁합”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135245463/1"
+    }
+   ]
+  },
+  {
+   "kw": "결혼",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 18,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -146,17 +179,84 @@
    ]
   },
   {
+   "kw": "황정민",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "황정민·염정아 '크로스 2'로 재회…이번엔 국보급 문화재 찾아",
+     "link": "https://www.yna.co.kr/view/AKR20261222099700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘크로스 2’로 웃으며 돌아온 황정민, 사생활 논란엔 입 닫았다(종합)",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135245661/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘크로스2’ 황정민 “1편에선 염정아 눈치보고 서먹…이번엔 찰떡궁합”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135245463/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 황정민-염정아 '크로스2'",
+     "link": "https://www.segye.com/newsView/20261222508142"
+    }
+   ]
+  },
+  {
+   "kw": "윤경호",
+   "nsrc": 5,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘크로스2’ 윤경호, 웃음기 빼고 빌런 변신 “귀엽고 러블리한 모습 없어”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135245519/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'47세 아역' 윤경호·액션배우 김혜윤…기세 넘치는 '고딩형사' [종합]",
+     "link": "https://www.hankyung.com/article/202612150812H"
+    },
+    {
+     "src": "한국경제",
+     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
+     "link": "https://www.hankyung.com/article/202612150634H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 윤경호 '강렬한 눈빛'",
+     "link": "https://www.segye.com/newsView/20261222508051"
+    }
+   ]
+  },
+  {
    "kw": "어벤져스",
-   "nsrc": 6,
+   "nsrc": 5,
    "srcs": [
     "SBS",
     "뉴시스",
-    "동아일보",
     "연합뉴스",
     "조선일보",
     "한국경제"
    ],
-   "n": 10,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -182,16 +282,15 @@
   },
   {
    "kw": "둠스데이",
-   "nsrc": 6,
+   "nsrc": 5,
    "srcs": [
     "뉴시스",
-    "동아일보",
     "연합뉴스",
     "조선일보",
     "한겨레",
     "한국경제"
    ],
-   "n": 10,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -216,142 +315,6 @@
    ]
   },
   {
-   "kw": "크로스",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 24,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "황정민·염정아 '크로스 2'로 재회…이번엔 국보급 문화재 찾아",
-     "link": "https://www.yna.co.kr/view/AKR20261222099700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘크로스 2’로 웃으며 돌아온 황정민, 사생활 논란엔 입 닫았다(종합)",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135245661/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘크로스2’ 윤경호, 웃음기 빼고 빌런 변신 “귀엽고 러블리한 모습 없어”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135245519/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘크로스2’ 황정민 “1편에선 염정아 눈치보고 서먹…이번엔 찰떡궁합”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135245463/1"
-    }
-   ]
-  },
-  {
-   "kw": "내년",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 20,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "영진위 내년 사업비 1천89억원 역대 최대…올해보다 23.4%↑",
-     "link": "https://www.yna.co.kr/view/AKR20261222075000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "이병헌 첩보물에 '운명전쟁49' 시즌2…내년 디즈니+ 라인업",
-     "link": "https://www.yna.co.kr/view/AKR20261222056700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "윤계상·최대훈의 강렬한 장르물…SBS '피라밋' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261222036300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "원주시 근로자종합복지관, 내년 야간 필라테스·방송댄스 신설",
-     "link": "https://www.yna.co.kr/view/AKR20261221033600062"
-    }
-   ]
-  },
-  {
-   "kw": "윤경호",
-   "nsrc": 5,
-   "srcs": [
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 19,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘크로스2’ 윤경호, 웃음기 빼고 빌런 변신 “귀엽고 러블리한 모습 없어”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135245519/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'47세 아역' 윤경호·액션배우 김혜윤…기세 넘치는 '고딩형사' [종합]",
-     "link": "https://www.hankyung.com/article/202612150812H"
-    },
-    {
-     "src": "한국경제",
-     "title": "'고딩형사' 윤경호 \"47세에 고등학생 연기, 대본 보고 당혹\"",
-     "link": "https://www.hankyung.com/article/202612150634H"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 윤경호 '강렬한 눈빛'",
-     "link": "https://www.segye.com/newsView/20261222508051"
-    }
-   ]
-  },
-  {
-   "kw": "황정민",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 16,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "황정민·염정아 '크로스 2'로 재회…이번엔 국보급 문화재 찾아",
-     "link": "https://www.yna.co.kr/view/AKR20261222099700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘크로스 2’로 웃으며 돌아온 황정민, 사생활 논란엔 입 닫았다(종합)",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135245661/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘크로스2’ 황정민 “1편에선 염정아 눈치보고 서먹…이번엔 찰떡궁합”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135245463/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 황정민-염정아 '크로스2'",
-     "link": "https://www.segye.com/newsView/20261222508142"
-    }
-   ]
-  },
-  {
    "kw": "깜짝",
    "nsrc": 5,
    "srcs": [
@@ -361,7 +324,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 10,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -420,6 +383,40 @@
    ]
   },
   {
+   "kw": "결국",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[전문] 아옳이, ‘택갈이’ 의혹에 결국 고개 숙였다…“100% 전액 환불”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135246108/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘생활고 고백’ 가희, 발리서 돌아와 차린 학원 결국 폐업…“진심으로 죄송”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135245310/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "나영희 모친상 빈소 영상 올렸다가…한지일 결국 사과",
+     "link": "https://www.hankyung.com/article/202612175605H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "리센느 역주행 이끈 ‘안원잘부’ 결국 휴방…원이 “스케줄 내 마음대로 안 돼”",
+     "link": "https://biz.heraldcorp.com/article/10975267"
+    }
+   ]
+  },
+  {
    "kw": "이야기",
    "nsrc": 5,
    "srcs": [
@@ -429,7 +426,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -442,81 +439,80 @@
      "link": "https://sports.donga.com/ent/article/all/20261222/135245686/1"
     },
     {
-     "src": "동아일보",
-     "title": "치타, 화가되더니 “잭팟 터질 기회 5가지” (귀묘한 이야기2)",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135244755/1"
-    },
-    {
      "src": "한겨레",
      "title": "고자극 설정? 만만찮은 십대 속내 파고든 꽉 짜인 이야기",
      "link": "https://www.hani.co.kr/arti/culture/culture_general/1292734.html"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“유재석이 매주 반찬 50만원 주문” 또 미담 터졌다…망할 뻔한 자영업자 살린 이야기 화제",
+     "link": "https://biz.heraldcorp.com/article/10976350"
     }
    ]
   },
   {
-   "kw": "시간",
-   "nsrc": 5,
+   "kw": "내년",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 19,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "영진위 내년 사업비 1천89억원 역대 최대…올해보다 23.4%↑",
+     "link": "https://www.yna.co.kr/view/AKR20261222075000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "이병헌 첩보물에 '운명전쟁49' 시즌2…내년 디즈니+ 라인업",
+     "link": "https://www.yna.co.kr/view/AKR20261222056700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "윤계상·최대훈의 강렬한 장르물…SBS '피라밋' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261222036300005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "원주시 근로자종합복지관, 내년 야간 필라테스·방송댄스 신설",
+     "link": "https://www.yna.co.kr/view/AKR20261221033600062"
+    }
+   ]
+  },
+  {
+   "kw": "수지",
+   "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
     "세계일보",
-    "조선일보",
-    "한겨레"
+    "조선일보"
    ],
-   "n": 6,
+   "n": 19,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "핑클, 완전체 파급력 이 정도였어? 15시간 만에 250만 뷰",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135246507/1"
+     "title": "‘실조찬’ 수지 “첫 영화 기획…좋아하는 원작 잘 표현하고 싶었다”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135248019/1"
     },
     {
-     "src": "한겨레",
-     "title": "뉴진스가 잃어버린 시간…경영권 분쟁과 ‘호사레루’의 그림자 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1292758.html"
+     "src": "동아일보",
+     "title": "‘실조찬’ 수지 “실연 극복법? 힘든 마음 인정하고 시간 흐르길 기다려야”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135247822/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘실조찬’ 수지 “이별 극복에 정답은 없어…시간 흐르면 괜찮아”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135247875/1"
     },
     {
      "src": "세계일보",
-     "title": "이현이, 모델 시절 군기 폭로…“티팬티 안 입었다고 한 시간 혼나”",
-     "link": "https://www.segye.com/newsView/20261222502654"
-    },
-    {
-     "src": "뉴시스",
-     "title": "음주운전 낸시랭, 외제차 앞에서 \"행복한 시간\" 자숙은 어디로",
-     "link": "https://www.newsis.com/view/NISX20261221_0003917664"
-    }
-   ]
-  },
-  {
-   "kw": "허경환",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
-    },
-    {
-     "src": "SBS",
-     "title": "허경환, 결혼·2세 소식 동시에…\"예비 신부는 비연예인\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903639&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "허경환, 품절남 된다…비연예인 연인과 결혼·혼전임신 깜짝 발표",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902868&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김영철, 허경환 결혼에 충격 컸나…\"미묘한 표정\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003918938"
+     "title": "[포토] 수지 '영화 기획에 참여했어요!'",
+     "link": "https://www.segye.com/newsView/20261222514987"
     }
    ]
   },
@@ -529,7 +525,7 @@
     "세계일보",
     "조선일보"
    ],
-   "n": 11,
+   "n": 12,
    "headlines": [
     {
      "src": "동아일보",
@@ -538,51 +534,84 @@
     },
     {
      "src": "세계일보",
+     "title": "[포토] 수지 '미소 천사'",
+     "link": "https://www.segye.com/newsView/20261222514665"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 수지 '화사한 미소'",
+     "link": "https://www.segye.com/newsView/20261222514464"
+    },
+    {
+     "src": "세계일보",
      "title": "[포토] 김국희 '매력적인 미소'",
      "link": "https://www.segye.com/newsView/20261222506911"
-    },
-    {
-     "src": "뉴시스",
-     "title": "10년째 두드러기에 목 디스크까지…미소 되찾은 한승연",
-     "link": "https://www.newsis.com/view/NISX20261221_0003917977"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]성준, '미소 머금고'",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/22/GUZWEMZQMFSDIOBRHE4WKNZQGI/"
     }
    ]
   },
   {
-   "kw": "염정아",
+   "kw": "별세",
    "nsrc": 4,
    "srcs": [
-    "동아일보",
-    "세계일보",
+    "뉴시스",
     "연합뉴스",
-    "조선일보"
+    "조선일보",
+    "한국경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "황정민·염정아 '크로스 2'로 재회…이번엔 국보급 문화재 찾아",
-     "link": "https://www.yna.co.kr/view/AKR20261222099700005"
+     "title": "인기 일드 '고독한 미식가' 성우 노다 게이이치 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261222114200009"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'에이리언2' 안드로이드役 배우 랜스 헨릭슨 별세…향년 86세",
+     "link": "https://www.yna.co.kr/view/AKR20261222005300075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'캔트 테이크 마이 아이즈 오프 유' 프랭키 밸리 별세…향년92세",
+     "link": "https://www.yna.co.kr/view/AKR20261221107800009"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'천일의 앤'·'죽음의 가스' 캐나다 배우 준비에브 뷔조 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261219032000075"
+    }
+   ]
+  },
+  {
+   "kw": "허경환",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
     },
     {
      "src": "동아일보",
-     "title": "‘크로스2’ 황정민 “1편에선 염정아 눈치보고 서먹…이번엔 찰떡궁합”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135245463/1"
+     "title": "허경환, 김영철 표정에 임신 소식도 말 못 했다…“지금 총각들은 다 그런 반응”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135247861/1"
     },
     {
-     "src": "세계일보",
-     "title": "[포토] 황정민-염정아 '크로스2'",
-     "link": "https://www.segye.com/newsView/20261222508142"
+     "src": "SBS",
+     "title": "허경환, 결혼·2세 소식 동시에…\"예비 신부는 비연예인\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903639&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "세계일보",
-     "title": "[포토] 염정아 '강렬한 카리스마'",
-     "link": "https://www.segye.com/newsView/20261222507616"
+     "src": "SBS",
+     "title": "허경환, 품절남 된다…비연예인 연인과 결혼·혼전임신 깜짝 발표",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902868&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -595,7 +624,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 8,
+   "n": 9,
    "headlines": [
     {
      "src": "동아일보",
@@ -620,91 +649,190 @@
    ]
   },
   {
-   "kw": "크리스마",
+   "kw": "시간",
    "nsrc": 4,
    "srcs": [
-    "세계일보",
-    "연합뉴스",
+    "뉴시스",
+    "동아일보",
     "조선일보",
     "한겨레"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘실조찬’ 수지 “실연 극복법? 힘든 마음 인정하고 시간 흐르길 기다려야”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135247822/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘실조찬’ 수지 “이별 극복에 정답은 없어…시간 흐르면 괜찮아”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135247875/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "핑클, 완전체 파급력 이 정도였어? 15시간 만에 250만 뷰",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135246507/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "뉴진스가 잃어버린 시간…경영권 분쟁과 ‘호사레루’의 그림자 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1292758.html"
+    }
+   ]
+  },
+  {
+   "kw": "염정아",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "황정민·염정아 '크로스 2'로 재회…이번엔 국보급 문화재 찾아",
+     "link": "https://www.yna.co.kr/view/AKR20261222099700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘크로스2’ 황정민 “1편에선 염정아 눈치보고 서먹…이번엔 찰떡궁합”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135245463/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 황정민-염정아 '크로스2'",
+     "link": "https://www.segye.com/newsView/20261222508142"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 염정아 '강렬한 카리스마'",
+     "link": "https://www.segye.com/newsView/20261222507616"
+    }
+   ]
+  },
+  {
+   "kw": "향년",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[가요소식] 빅스 켄, 24∼25일 크리스마스 콘서트",
-     "link": "https://www.yna.co.kr/view/AKR20261221128100005"
+     "title": "'에이리언2' 안드로이드役 배우 랜스 헨릭슨 별세…향년 86세",
+     "link": "https://www.yna.co.kr/view/AKR20261222005300075"
     },
     {
      "src": "연합뉴스",
-     "title": "임형주, 크리스마스이브 독창회…캐럴·K팝 등 장르 망라",
-     "link": "https://www.yna.co.kr/view/AKR20261217051700005"
+     "title": "'캔트 테이크 마이 아이즈 오프 유' 프랭키 밸리 별세…향년92세",
+     "link": "https://www.yna.co.kr/view/AKR20261221107800009"
     },
     {
      "src": "연합뉴스",
-     "title": "크리스마스 공연 여는 나윤선 \"음악이 점점 더 좋아져요\"",
-     "link": "https://www.yna.co.kr/view/AKR20261216143700005"
+     "title": "'비버리힐즈의 아이들'·'V' 배우 마이클 더렐 별세…향년 87세",
+     "link": "https://www.yna.co.kr/view/AKR20261218084200075"
     },
     {
-     "src": "한겨레",
-     "title": "크리스마스에 ‘토토로’와 탱고를…‘인생의 회전목마’에 맞춰 춤을",
-     "link": "https://www.hani.co.kr/arti/culture/music/1292940.html"
+     "src": "한국경제",
+     "title": "한국전 참전한 '배트맨 집사', 마이클 케인 별세…향년 93세",
+     "link": "https://www.hankyung.com/article/2026120255341"
     }
    ]
   },
   {
-   "kw": "결국",
+   "kw": "외도",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "한국경제",
+    "조선일보",
     "헤럴드경제"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "[전문] 아옳이, ‘택갈이’ 의혹에 결국 고개 숙였다…“100% 전액 환불”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135246108/1"
+     "title": "[공식] 애쉬 아일랜드 측, 챤미나 외도 주장에 “일방적 주장…법적대응”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135246588/1"
     },
     {
      "src": "동아일보",
-     "title": "‘생활고 고백’ 가희, 발리서 돌아와 차린 학원 결국 폐업…“진심으로 죄송”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135245310/1"
+     "title": "챤미나, 애쉬 아일랜드 외도 주장…“7개월째 딸 못 만나” 눈물 [DA이슈]",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135242854/2"
     },
     {
-     "src": "동아일보",
-     "title": "에일리, “아내 돈 뜯어먹고 산다”는 남편 루머까지 해명했는데…결국 파경",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135245072/1"
+     "src": "헤럴드경제",
+     "title": "“남편 외도·딸 못만나” VS “일방 주장, 법적 대응”…한일 래퍼 부부 파탄",
+     "link": "https://biz.heraldcorp.com/article/10977540"
     },
     {
-     "src": "한국경제",
-     "title": "나영희 모친상 빈소 영상 올렸다가…한지일 결국 사과",
-     "link": "https://www.hankyung.com/article/202612175605H"
+     "src": "뉴시스",
+     "title": "父 외도 부추긴 자식들…무슨 사연?",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919773"
     }
    ]
   },
   {
-   "kw": "열애",
+   "kw": "평생",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "트로트 가수 김소유 결혼…\"평생 함께하기로 약속\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221039900005"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
+     "link": "https://www.hankyung.com/article/2026120510567"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이규한 \"솔비 웨딩드레스 본 순간 결혼 실감…평생 지켜줄 것\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919061"
+    },
+    {
+     "src": "뉴시스",
+     "title": "폐업 직전 반찬가게 사장 \"유재석은 내 평생 은인\"",
+     "link": "https://www.newsis.com/view/NISX20261221_0003918071"
+    }
+   ]
+  },
+  {
+   "kw": "결별",
    "nsrc": 4,
    "srcs": [
     "SBS",
-    "뉴시스",
-    "세계일보",
+    "연합뉴스",
+    "조선일보",
     "한국경제"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "'아이돌 출신' 김종현·이현주, 열애 인정…동거설엔 \"사실 아냐\"",
-     "link": "https://www.hankyung.com/article/202612159743H"
+     "src": "연합뉴스",
+     "title": "정은채·김충재, 공개 연애 약 3년 만에 결별…\"앞날 응원\"",
+     "link": "https://www.yna.co.kr/view/AKR20261218072300005"
     },
     {
-     "src": "세계일보",
-     "title": "이현이, 송해나·백지훈 열애 의심했다…“둘 다 머리 젖은 채 와”",
-     "link": "https://www.segye.com/newsView/20261222502462"
+     "src": "한국경제",
+     "title": "정은채·김충재, 공개 연애 3년 만에 '결별'",
+     "link": "https://www.hankyung.com/article/202612188653H"
     },
     {
      "src": "SBS",
@@ -719,6 +847,105 @@
    ]
   },
   {
+   "kw": "주장",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[공식] 애쉬 아일랜드 측, 챤미나 외도 주장에 “일방적 주장…법적대응”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135246588/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "챤미나, 애쉬 아일랜드 외도 주장…“7개월째 딸 못 만나” 눈물 [DA이슈]",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135242854/2"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“남편 외도·딸 못만나” VS “일방 주장, 법적 대응”…한일 래퍼 부부 파탄",
+     "link": "https://biz.heraldcorp.com/article/10977540"
+    },
+    {
+     "src": "뉴시스",
+     "title": "챤미나 '외도·딸 7개월 못 만나' 주장…애쉬 아일랜드 측 \"법적 대응\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919413"
+    }
+   ]
+  },
+  {
+   "kw": "만원",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "한겨레",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "‘어도어와 분쟁’ 다니엘, 독립유공자 후손 주거개선에 815만원 기부",
+     "link": "https://www.hani.co.kr/arti/culture/music/1293079.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“유재석이 매주 반찬 50만원 주문” 또 미담 터졌다…망할 뻔한 자영업자 살린 이야기 화제",
+     "link": "https://biz.heraldcorp.com/article/10976350"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "김선근, 아나운서 퇴사 후 카드론 8900만원…“전업주부 아내는 쓰리잡”",
+     "link": "https://biz.heraldcorp.com/article/10975241"
+    }
+   ]
+  },
+  {
+   "kw": "개월",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "르세라핌, 교세라돔서 5개월 여정 마침표…\"성장 이룬 소중한 챕터\"",
+     "link": "https://www.hankyung.com/article/202612213740H"
+    },
+    {
+     "src": "세계일보",
+     "title": "에일리·최시훈, 결혼 1년 8개월 만에 파경…“서로의 앞날 응원”",
+     "link": "https://www.segye.com/newsView/20261222503266"
+    },
+    {
+     "src": "뉴시스",
+     "title": "챤미나 '외도·딸 7개월 못 만나' 주장…애쉬 아일랜드 측 \"법적 대응\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919413"
+    },
+    {
+     "src": "뉴시스",
+     "title": "에일리, '3세 연하' 최시훈과 결혼 1년8개월 만에 이혼(종합)",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918569"
+    }
+   ]
+  },
+  {
    "kw": "유튜브",
    "nsrc": 4,
    "srcs": [
@@ -727,7 +954,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
      "src": "한국경제",
@@ -752,167 +979,35 @@
    ]
   },
   {
-   "kw": "올해를",
+   "kw": "연말",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "30대 이하는 BTS·40대 이상은 임영웅…올해를 빛낸 가수 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261221143300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "박보검, 2년 연속 올해를 빛낸 탤런트…한국갤럽 조사",
-     "link": "https://www.yna.co.kr/view/AKR20261216121300005"
-    },
-    {
-     "src": "한겨레",
-     "title": "갤럽 ‘올해를 빛낸 가수’ BTS·임영웅…리센느는 첫 10위권 진입",
-     "link": "https://www.hani.co.kr/arti/culture/music/1292943.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "BTS, 30대 이하 꼽은 올해를 빛낸 가수…40대 이상은 ‘7년 연속’ 임영웅",
-     "link": "https://www.segye.com/newsView/20261221517226"
-    }
-   ]
-  },
-  {
-   "kw": "빛낸",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "30대 이하는 BTS·40대 이상은 임영웅…올해를 빛낸 가수 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261221143300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "박보검, 2년 연속 올해를 빛낸 탤런트…한국갤럽 조사",
-     "link": "https://www.yna.co.kr/view/AKR20261216121300005"
-    },
-    {
-     "src": "한겨레",
-     "title": "갤럽 ‘올해를 빛낸 가수’ BTS·임영웅…리센느는 첫 10위권 진입",
-     "link": "https://www.hani.co.kr/arti/culture/music/1292943.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "BTS, 30대 이하 꼽은 올해를 빛낸 가수…40대 이상은 ‘7년 연속’ 임영웅",
-     "link": "https://www.segye.com/newsView/20261221517226"
-    }
-   ]
-  },
-  {
-   "kw": "임영웅",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "30대 이하는 BTS·40대 이상은 임영웅…올해를 빛낸 가수 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261221143300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 임영웅, KBS '더 시즌즈' 신년특집 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261221036500005"
-    },
-    {
-     "src": "한겨레",
-     "title": "갤럽 ‘올해를 빛낸 가수’ BTS·임영웅…리센느는 첫 10위권 진입",
-     "link": "https://www.hani.co.kr/arti/culture/music/1292943.html"
-    },
-    {
-     "src": "세계일보",
-     "title": "BTS, 30대 이하 꼽은 올해를 빛낸 가수…40대 이상은 ‘7년 연속’ 임영웅",
-     "link": "https://www.segye.com/newsView/20261221517226"
-    }
-   ]
-  },
-  {
-   "kw": "아냐",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "'아이돌 출신' 김종현·이현주, 열애 인정…동거설엔 \"사실 아냐\"",
-     "link": "https://www.hankyung.com/article/202612159743H"
-    },
-    {
-     "src": "세계일보",
-     "title": "소유, 삼전닉스 1억→67억 대박설 해명…\"집 살 정도로 번 것 아냐\"",
-     "link": "https://www.segye.com/newsView/20261222502931"
-    },
-    {
-     "src": "뉴시스",
-     "title": "소유, '신기' 고백 \"귀신 본다…무당은 아냐\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919265"
-    },
-    {
-     "src": "조선일보",
-     "title": "소유, '신기' 고백 \"귀신 본다…무당은 아냐\"",
-     "link": "https://www.chosun.com/entertainments/2026/12/22/PUVAKSU7I5DLVIGPD6UKDLZEFM/"
-    }
-   ]
-  },
-  {
-   "kw": "파경",
-   "nsrc": 4,
-   "srcs": [
     "동아일보",
-    "세계일보",
     "연합뉴스",
-    "조선일보"
+    "한겨레"
    ],
    "n": 4,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222036100005"
+     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
+     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
     },
     {
      "src": "동아일보",
-     "title": "에일리, “아내 돈 뜯어먹고 산다”는 남편 루머까지 해명했는데…결국 파경",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135245072/1"
+     "title": "“케이팝에 꼭 필요했던 시도” 키키 ‘404’, 美 할리우드리포터 연말 결산 선정",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135247735/1"
     },
     {
-     "src": "세계일보",
-     "title": "에일리·최시훈, 결혼 1년 8개월 만에 파경…“서로의 앞날 응원”",
-     "link": "https://www.segye.com/newsView/20261222503266"
+     "src": "한겨레",
+     "title": "올 연말, 내 곁의 누군가에게 ‘구멍청’을 대접하고 싶다",
+     "link": "https://www.hani.co.kr/arti/culture/book/1292757.html"
     },
     {
-     "src": "조선일보",
-     "title": "에일리·최시훈 파경, 1년 전 예견됐다?..\"배우자 복 없고 100% 이혼\" 재조명[Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/22/MM2TMZLGMVSDINRSGBRGIOBRMI/"
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스] 에일리·챤미나…연말 덮친 이별 소식",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919120"
     }
    ]
   },
@@ -983,35 +1078,68 @@
    ]
   },
   {
-   "kw": "노래",
+   "kw": "리센느",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "조선일보",
-    "한겨레",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "리센느 원이 \"혼란스럽다\"…유튜브서 눈물 고백한 이유",
+     "link": "https://www.hankyung.com/article/202612211904H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "리센느 역주행 이끈 ‘안원잘부’ 결국 휴방…원이 “스케줄 내 마음대로 안 돼”",
+     "link": "https://biz.heraldcorp.com/article/10975267"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이지혜, 딸·리센느 합동 무대 결국 취소…\"특혜 비칠 점 인지\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918524"
+    },
+    {
+     "src": "조선일보",
+     "title": "이지혜, 딸·리센느 합동 무대 결국 취소…\"특혜 비칠 점 인지\"",
+     "link": "https://www.chosun.com/entertainments/2026/12/22/HFRTENBUGI2GIZRZGA4WCMTGHA/"
+    }
+   ]
+  },
+  {
+   "kw": "아냐",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
     "한국경제"
    ],
    "n": 4,
    "headlines": [
     {
-     "src": "한겨레",
-     "title": "2026년을 돌아보며 듣는 네곡의 노래 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1292711.html"
+     "src": "한국경제",
+     "title": "'아이돌 출신' 김종현·이현주, 열애 인정…동거설엔 \"사실 아냐\"",
+     "link": "https://www.hankyung.com/article/202612159743H"
     },
     {
-     "src": "한국경제",
-     "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
-     "link": "https://www.hankyung.com/article/202612147881H"
+     "src": "세계일보",
+     "title": "소유, 삼전닉스 1억→67억 대박설 해명…\"집 살 정도로 번 것 아냐\"",
+     "link": "https://www.segye.com/newsView/20261222502931"
     },
     {
      "src": "뉴시스",
-     "title": "'혈액암 완치' 진성, 성대 물혹 발견…\"노래 못 할까 봐 수술 미뤄\"",
-     "link": "https://www.newsis.com/view/NISX20261221_0003917834"
+     "title": "소유, '신기' 고백 \"귀신 본다…무당은 아냐\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919265"
     },
     {
      "src": "조선일보",
-     "title": "조혜련, '수준 미달'이라더니 20년 만에 대반전…“'전국노래자랑' 대부분이 내 노래”('아침마당')",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/22/MVRTIYZXMFSTANBXME4DSZJTMM/"
+     "title": "소유, '신기' 고백 \"귀신 본다…무당은 아냐\"",
+     "link": "https://www.chosun.com/entertainments/2026/12/22/PUVAKSU7I5DLVIGPD6UKDLZEFM/"
     }
    ]
   },
@@ -1049,98 +1177,34 @@
    ]
   },
   {
-   "kw": "별세",
+   "kw": "소유",
    "nsrc": 3,
    "srcs": [
     "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "인기 일드 '고독한 미식가' 성우 노다 게이이치 별세",
-     "link": "https://www.yna.co.kr/view/AKR20261222114200009"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'에이리언2' 안드로이드役 배우 랜스 헨릭슨 별세…향년 86세",
-     "link": "https://www.yna.co.kr/view/AKR20261222005300075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'캔트 테이크 마이 아이즈 오프 유' 프랭키 밸리 별세…향년92세",
-     "link": "https://www.yna.co.kr/view/AKR20261221107800009"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'천일의 앤'·'죽음의 가스' 캐나다 배우 준비에브 뷔조 별세",
-     "link": "https://www.yna.co.kr/view/AKR20261219032000075"
-    }
-   ]
-  },
-  {
-   "kw": "대상",
-   "nsrc": 3,
-   "srcs": [
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
+    "세계일보",
+    "조선일보"
    ],
    "n": 7,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "울주군민 대상 '신나는 가요무대' 8천300명에 웃음 선사",
-     "link": "https://www.yna.co.kr/view/AKR20261217136300057"
+     "src": "세계일보",
+     "title": "소유, 삼전닉스 1억→67억 대박설 해명…\"집 살 정도로 번 것 아냐\"",
+     "link": "https://www.segye.com/newsView/20261222502931"
     },
     {
-     "src": "헤럴드경제",
-     "title": "배우 윤경호 ‘핑계고’ 대상 수상 소감 끝내지 않았다…“2절은 내일”",
-     "link": "https://biz.heraldcorp.com/article/10977284"
+     "src": "뉴시스",
+     "title": "소유, '신기' 고백 \"귀신 본다…무당은 아냐\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919265"
     },
     {
-     "src": "조선일보",
-     "title": "‘핑계고 대상’ 윤경호, 새해부터 관객 만난다..‘고딩형사’ 개봉 전 무대인사 확정",
-     "link": "https://www.chosun.com/entertainments/movie/2026/12/22/MU4DAYJZMRSGEMLDGE2TKOLDGM/"
+     "src": "뉴시스",
+     "title": "소유, 금수저설 입 연 뒤 \"지금은 공격형 주식도 한다\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919259"
     },
     {
-     "src": "조선일보",
-     "title": "윤경호 \"'핑계고' 대상 소감? 솔직히 너무 좋아…들뜨지 않으려고 노력 중\"('크로스2')",
-     "link": "https://www.chosun.com/entertainments/movie/2026/12/22/GE2DMZJQMMZTOMTDGAYDMMRZGQ/"
-    }
-   ]
-  },
-  {
-   "kw": "공식",
-   "nsrc": 3,
-   "srcs": [
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[공식] 유노윤호·트와이스 나연, ‘음중 in JAPAN’ MC 확정",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135246992/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 애쉬 아일랜드 측, 챤미나 외도 주장에 “일방적 주장…법적대응”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135246588/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "에일리·최시훈 이혼…\"오랜 논의 끝 합의\" [공식]",
-     "link": "https://www.hankyung.com/article/202612224421H"
-    },
-    {
-     "src": "조선일보",
-     "title": "크리스 에반스X헴스워스X에스파, 오늘(22일) 존박 유튜브 뜬다..'초특급 만남' 공개[공식]",
-     "link": "https://www.chosun.com/entertainments/movie/2026/12/22/GI3DQZDBMEZDMMZRGEZGINZTMQ/"
+     "src": "뉴시스",
+     "title": "소유 \"10년 전 하이닉스 투자? 그랬으면 연예인 안해\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919255"
     }
    ]
   },
@@ -1209,130 +1273,66 @@
    ]
   },
   {
-   "kw": "아일랜드",
+   "kw": "기프트",
    "nsrc": 3,
    "srcs": [
-    "뉴시스",
     "동아일보",
+    "연합뉴스",
     "조선일보"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "[공식] 애쉬 아일랜드 측, 챤미나 외도 주장에 “일방적 주장…법적대응”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135246588/1"
+     "src": "연합뉴스",
+     "title": "김우빈 '기프트' 인기에 원작 웹툰 매출 27배 상승",
+     "link": "https://www.yna.co.kr/view/AKR20261216092000005"
     },
     {
      "src": "동아일보",
-     "title": "“7개월째 딸 못 봐”…韓日 래퍼 부부 애쉬 아일랜드·챤미나 진실 공방",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135246030/1"
+     "title": "김우빈에 감정 터졌던 이봉련, 아들 미소에 달라졌다 (기프트)",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135247716/1"
     },
     {
      "src": "동아일보",
-     "title": "챤미나, 애쉬 아일랜드 외도 주장…“7개월째 딸 못 만나” 눈물 [DA이슈]",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135242854/2"
+     "title": "차승우, D+ 등급의 성장통 (기프트)",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135246913/1"
     },
     {
-     "src": "뉴시스",
-     "title": "챤미나 '외도·딸 7개월 못 만나' 주장…애쉬 아일랜드 측 \"법적 대응\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919413"
+     "src": "동아일보",
+     "title": "‘너의 그라운드’ 공명 “김우빈 주연 ‘기프트’ 재밌게 보고 있어” [현장]",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135246201/1"
     }
    ]
   },
   {
-   "kw": "애쉬",
+   "kw": "실조찬",
    "nsrc": 3,
    "srcs": [
-    "뉴시스",
     "동아일보",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[공식] 애쉬 아일랜드 측, 챤미나 외도 주장에 “일방적 주장…법적대응”",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135246588/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "“7개월째 딸 못 봐”…韓日 래퍼 부부 애쉬 아일랜드·챤미나 진실 공방",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135246030/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "챤미나, 애쉬 아일랜드 외도 주장…“7개월째 딸 못 만나” 눈물 [DA이슈]",
-     "link": "https://sports.donga.com/ent/article/all/20261222/135242854/2"
-    },
-    {
-     "src": "뉴시스",
-     "title": "챤미나 '외도·딸 7개월 못 만나' 주장…애쉬 아일랜드 측 \"법적 대응\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919413"
-    }
-   ]
-  },
-  {
-   "kw": "이유",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "리센느 원이 \"혼란스럽다\"…유튜브서 눈물 고백한 이유",
-     "link": "https://www.hankyung.com/article/202612211904H"
-    },
-    {
-     "src": "한국경제",
-     "title": "\"즉시 중단하시기 바란다\"…박보검이 직접 경고한 이유",
-     "link": "https://www.hankyung.com/article/2026120360727"
-    },
-    {
-     "src": "뉴시스",
-     "title": "공효진, 무쇠솥 고집하는 이유 \"전기밥솥 멋 없어\"",
-     "link": "https://www.newsis.com/view/NISX20261221_0003917810"
-    },
-    {
-     "src": "뉴시스",
-     "title": "노희경이 송혜교를 계속 찾는 이유 \"교만하지 않아\"",
-     "link": "https://www.newsis.com/view/NISX20261221_0003917646"
-    }
-   ]
-  },
-  {
-   "kw": "소유",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
     "세계일보",
     "조선일보"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "세계일보",
-     "title": "소유, 삼전닉스 1억→67억 대박설 해명…\"집 살 정도로 번 것 아냐\"",
-     "link": "https://www.segye.com/newsView/20261222502931"
+     "src": "동아일보",
+     "title": "‘실조찬’ 수지 “첫 영화 기획…좋아하는 원작 잘 표현하고 싶었다”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135248019/1"
     },
     {
-     "src": "뉴시스",
-     "title": "소유, '신기' 고백 \"귀신 본다…무당은 아냐\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919265"
+     "src": "동아일보",
+     "title": "‘실조찬’ 이진욱 “이별 받아들이고 완전히 놓아줄 때까지가 사랑”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135247898/1"
     },
     {
-     "src": "뉴시스",
-     "title": "소유, 금수저설 입 연 뒤 \"지금은 공격형 주식도 한다\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919259"
+     "src": "동아일보",
+     "title": "‘실조찬’ 수지 “실연 극복법? 힘든 마음 인정하고 시간 흐르길 기다려야”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135247822/1"
     },
     {
-     "src": "뉴시스",
-     "title": "소유 \"10년 전 하이닉스 투자? 그랬으면 연예인 안해\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919255"
+     "src": "동아일보",
+     "title": "‘실조찬’ 수지 “이별 극복에 정답은 없어…시간 흐르면 괜찮아”",
+     "link": "https://sports.donga.com/ent/article/all/20261222/135247875/1"
     }
    ]
   }
