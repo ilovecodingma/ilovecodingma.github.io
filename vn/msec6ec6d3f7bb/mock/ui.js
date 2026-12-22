@@ -2179,7 +2179,7 @@ function tabs3(){const T=todo3(),bk=Math.floor((S.day-1)/5);if(cur==='bm')bmSeen
  const bd={hub:T.hub||'',dorm:T.dorm||'',army:T.army||'',deck:T.deck,assoc:T.env?'!':T.assoc||'',bm:(S.day-1)%5===0&&bmSeen!==bk?'·':''};
  return TABS.map(([k,n])=>`<button class="${k===cur||SUB[cur]===k?'on':''}" data-s="${k}">${ic(TABIC[k],22)}<span>${n}</span>${bd[k]?`<em class="${bd[k]==='·'?'dot':bd[k]==='!'||k==='hub'||k==='army'?'r':''}">${bd[k]==='·'?'':bd[k]}</em>`:''}</button>`).join('')}
 /* 上の帯：道具の列に 메뉴。表紙では帯と主メニューを隠す */
-const top0zm=top;top=function(){document.body.classList.toggle('ttl0',cur==='title');if(!dp||dp.t!=='menu')mnew=0;if(cur!=='title')tnew=0;
+const top0zm=top;top=function(){document.body.classList.toggle('ttl0',cur==='title');if(!dp||dp.t!=='menu')mnew=0;if(cur!=='title')tnew=0;if(window.BGM)window.BGM.set(bgmPick());
  return top0zm().replace(/<\/div>\s*$/,`<button data-pp="menu" title="메뉴">${ic('gear')}</button></div>`)};
 /* 表紙：続き（작위・日・金）／새 게임（保存がある時は 2 度押し）／전체 화면 */
 const VERZ=(()=>{try{const s=document.querySelector('script[src*="ui.js"]');return s?'v'+(s.getAttribute('src').split('v=')[1]||''):''}catch(e){return''}})();
@@ -2187,17 +2187,18 @@ SCR.title=()=>{const has=!!localStorage.getItem(KEY);
  return `<div class="tt0"><img class="ttb" src="cg/x_bg/BG40.webp" alt=""><div class="ttin"><small>던전 감옥 구역 · 간수장 업무 일지</small><h1>魔装戦姫</h1>
   <div class="ttbs">${has?`<button class="btn m" data-go="hub"><b>이어하기</b><span class="n">${CFG.titles[S.title]} · ${md(S.day)} · ${N(S.gold)} G</span></button>`:''}
    <button class="btn ${has?(tnew?'eno':''):'m'}" data-tnew="1"><b>새 게임</b>${has&&tnew?'<span>확인</span>':''}</button>
-   <button class="btn" data-mfull="1"><b>전체 화면</b>${document.fullscreenElement?'<span>켬</span>':''}</button></div></div><i class="ttv n">${VERZ}</i></div>`};
+   <button class="btn" data-mfull="1"><b>전체 화면</b>${document.fullscreenElement?'<span>켬</span>':''}</button>${window.BGM&&window.BGM.ok?`<button class="btn" data-mbgm="1"><b>BGM</b><span>${window.BGM.on()?'켬':'끔'}</span></button>`:''}</div></div><i class="ttv n">${VERZ}</i></div>`};
 /* 메뉴：아이템・기록・전체 화면・타이틀・새 게임 */
 V3P.menu=()=>{const D=C.DIFF[S.diff||'normal']||{nm:''};
  const b=(attr,icn,nm,v,cls)=>`<button class="mb3 ${cls||''}" ${attr}>${ic(icn,24)}<b>${nm}</b>${v!==''&&v!=null?`<span class="n">${v}</span>`:''}</button>`;
  return box3(`<div class="mn3"><button class="x3" data-pp="">${ic('x',16)}</button><div class="wkh"><h1>메뉴</h1><span class="n">${CFG.titles[S.title]} · ${md(S.day)} · ${D.nm}</span></div>
-  <div class="mng3">${b('data-go="items"','bag','아이템',S.items.length||'')}${b('data-go="log"','log','기록','')}${b('data-go="room"','crown','간수실','Lv '+S.me.lv)}${b('data-mfull="1"','full','전체 화면',document.fullscreenElement?'켬':'')}${b('data-go="title"','door','타이틀','')}${b('data-mnew="1"','x','새 게임',mnew?'확인':'',mnew?'r':'')}</div>${typeof window.liveOn==='function'&&window.LIVE&&Object.keys(window.LIVE).length?`<div class="mno3"><button class="mo3 ${window.liveOn()?'on':''}" data-mlive="1"><span>움짤</span><b>${window.liveOn()?'켬':'끔'}</b></button></div>`:''}</div>`,'mnb3','')};
+  <div class="mng3">${b('data-go="items"','bag','아이템',S.items.length||'')}${b('data-go="log"','log','기록','')}${b('data-go="room"','crown','간수실','Lv '+S.me.lv)}${b('data-mfull="1"','full','전체 화면',document.fullscreenElement?'켬':'')}${b('data-go="title"','door','타이틀','')}${b('data-mnew="1"','x','새 게임',mnew?'확인':'',mnew?'r':'')}</div><div class="mno3">${window.LIVE&&Object.keys(window.LIVE).length&&typeof window.liveOn==='function'?`<button class="mo3 ${window.liveOn()?'on':''}" data-mlive="1"><span>움짤</span><b>${window.liveOn()?'켬':'끔'}</b></button>`:''}${window.BGM&&window.BGM.ok?`<button class="mo3 ${window.BGM.on()?'on':''}" data-mbgm="1"><span>BGM</span><b>${window.BGM.on()?'켬':'끔'}</b></button><button class="mo3 ${window.BGM.on()?'on':''}" data-mvol="1"><span>음량</span><b>${['작게','보통','크게'][window.BGM.vol()]}</b></button>`:''}</div></div>`,'mnb3','')};
 function newGameZm(){S=C.newGame(GD,(Date.now()>>>0)%100000);save();dp=null;cut=null;modal=null;jsel=null;mnew=0;tnew=0;cur='hub';draw()}
 function bind3zm(on,res){
  on('[data-mfull]',()=>{const d=document;try{if(d.fullscreenElement)d.exitFullscreen();else d.documentElement.requestFullscreen()}catch(e){}if(dp&&dp.t==='menu')dp=null;setTimeout(draw,180)});
  on('[data-mnew]',()=>{if(!mnew){mnew=1;draw();return}newGameZm()});
  on('[data-mlive]',()=>{if(window.liveSet)window.liveSet(!window.liveOn());draw()});
+ on('[data-mbgm]',()=>{if(window.BGM)window.BGM.toggle();draw()});on('[data-mvol]',()=>{if(window.BGM)window.BGM.setVol((window.BGM.vol()+1)%3);draw()});
  on('[data-tnew]',()=>{if(localStorage.getItem(KEY)&&!tnew){tnew=1;draw();return}newGameZm()});
 }
 /* ふつうに開いた時（試験の引数なし）は表紙から */
@@ -2226,6 +2227,13 @@ SCR.room=()=>{const me=S.me,D=S.demons||[],m=C.meOf(S),sp=C.skPt(S),EF={lead:'�
     <div class="zrs">${Object.entries(C.SKILL).map(([k,[g,n,e]])=>`<div class="zr sk"><b><em>${g}</em>${n}</b><i class="n">${C.sk(S,k)} / 3</i><small>${e}</small>${sp&&C.sk(S,k)<3?`<button class="b3i" data-sk="${k}">+1</button>`:'<span></span>'}</div>`).join('')}</div></section></div>
   <section><h3>곁에 둔 마족<span class="n">${D.length}</span></h3>${D.length?`<div class="zdm">${D.map(d=>`<button class="zd" data-pp="dm::${d.id}"><b>${d.nm}</b><small>${d.noble?'전 귀족':'포로'}</small><i class="n">${d.loy}</i><span>${C.loyStage(d.loy)}</span><em class="${d.seat?'k':''}">${d.seat?C.SEATS[d.seat][0]:'—'}</em></button>`).join('')}</div>`:'<p class="zemp">비어 있음</p>'}</section></div></div>`};
 const bind3zm0=bind3zm;bind3zm=function(on,res){bind3zm0(on,res);on('[data-itab]',b=>{itab=b.dataset.itab;draw()})};
+
+/* ===== 12/22 BGM 고르기【案】(「BGM도 넣고」): 소리는 data/bgm.js, 여기는 어느 화면·상황에 어느 곡인지만 =====
+   타이틀=title / 전투 중=battle / 긴 장면(그림 4장 이상)·보름밤·운명의 저울=scene(숙소 장면은 숙소 곡 그대로) / 그 밖은 화면별 */
+const BGMSCR={hub:'dungeon',jail:'dungeon',items:'dungeon',log:'dungeon',room:'dungeon',dorm:'dorm',train:'dorm',cond:'dorm',army:'war',deck:'war',field:'war',war:'war',assoc:'assoc',trade:'assoc',bm:'market'};
+function bgmPick(){if(cur==='title')return 'title';if(S&&S.B&&!S.B.over)return 'battle';
+ if(cut&&cut.seq&&cut.seq.length>=4)return cur==='dorm'||/\/DM_/.test(cut.img||cut.seq[0]||'')?'dorm':'scene';
+ if(dp&&(dp.t==='moon'||dp.t==='fate3'))return 'scene';return BGMSCR[cur]||'dungeon'}
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
