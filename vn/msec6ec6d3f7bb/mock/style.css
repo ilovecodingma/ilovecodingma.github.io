@@ -2016,6 +2016,7 @@ body.ttl0 #gd3f{display:none}
 .mb3{position:relative;display:grid;justify-items:center;gap:9px;padding:20px 6px 15px;border:1px solid #6b5230;border-radius:4px;background:linear-gradient(180deg,#261d15,#0e0b09);color:#fff3d6;box-shadow:inset 0 1px 0 #ffffff14,0 4px 10px #000a;transition:border-color .12s,filter .12s}
 .mb3 b{font:700 14px/1 var(--sans);letter-spacing:.04em}.mb3 .ic{color:var(--gl2)}
 .mb3 span{position:absolute;top:7px;right:9px;font-size:11px;color:var(--gl2);font-weight:700}
+.mno3{display:flex;gap:8px}.mo3{display:flex;align-items:center;gap:10px;height:38px;padding:0 16px;border:1px solid #6b5230;border-radius:19px;background:#120e0b;color:var(--tx2);font-size:13px}.mo3 b{color:var(--tx3);font-weight:700}.mo3.on{border-color:#d8b56c}.mo3.on b{color:var(--gl2)}
 .mb3:hover{border-color:#f5e2ab;filter:brightness(1.15)}.mb3.r{border-color:#e5493d}.mb3.r b,.mb3.r span,.mb3.r .ic{color:#ff9a86}
 
 /* ---- 携帯（〜860px）：上の帯 2 行・下に主メニュー 6 つ ---- */

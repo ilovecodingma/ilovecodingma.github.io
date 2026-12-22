@@ -2192,11 +2192,12 @@ SCR.title=()=>{const has=!!localStorage.getItem(KEY);
 V3P.menu=()=>{const D=C.DIFF[S.diff||'normal']||{nm:''};
  const b=(attr,icn,nm,v,cls)=>`<button class="mb3 ${cls||''}" ${attr}>${ic(icn,24)}<b>${nm}</b>${v!==''&&v!=null?`<span class="n">${v}</span>`:''}</button>`;
  return box3(`<div class="mn3"><button class="x3" data-pp="">${ic('x',16)}</button><div class="wkh"><h1>메뉴</h1><span class="n">${CFG.titles[S.title]} · ${md(S.day)} · ${D.nm}</span></div>
-  <div class="mng3">${b('data-go="items"','bag','아이템',S.items.length||'')}${b('data-go="log"','log','기록','')}${b('data-go="room"','crown','간수실','Lv '+S.me.lv)}${b('data-mfull="1"','full','전체 화면',document.fullscreenElement?'켬':'')}${b('data-go="title"','door','타이틀','')}${b('data-mnew="1"','x','새 게임',mnew?'확인':'',mnew?'r':'')}</div></div>`,'mnb3','')};
+  <div class="mng3">${b('data-go="items"','bag','아이템',S.items.length||'')}${b('data-go="log"','log','기록','')}${b('data-go="room"','crown','간수실','Lv '+S.me.lv)}${b('data-mfull="1"','full','전체 화면',document.fullscreenElement?'켬':'')}${b('data-go="title"','door','타이틀','')}${b('data-mnew="1"','x','새 게임',mnew?'확인':'',mnew?'r':'')}</div>${typeof window.liveOn==='function'&&window.LIVE&&Object.keys(window.LIVE).length?`<div class="mno3"><button class="mo3 ${window.liveOn()?'on':''}" data-mlive="1"><span>움짤</span><b>${window.liveOn()?'켬':'끔'}</b></button></div>`:''}</div>`,'mnb3','')};
 function newGameZm(){S=C.newGame(GD,(Date.now()>>>0)%100000);save();dp=null;cut=null;modal=null;jsel=null;mnew=0;tnew=0;cur='hub';draw()}
 function bind3zm(on,res){
  on('[data-mfull]',()=>{const d=document;try{if(d.fullscreenElement)d.exitFullscreen();else d.documentElement.requestFullscreen()}catch(e){}if(dp&&dp.t==='menu')dp=null;setTimeout(draw,180)});
  on('[data-mnew]',()=>{if(!mnew){mnew=1;draw();return}newGameZm()});
+ on('[data-mlive]',()=>{if(window.liveSet)window.liveSet(!window.liveOn());draw()});
  on('[data-tnew]',()=>{if(localStorage.getItem(KEY)&&!tnew){tnew=1;draw();return}newGameZm()});
 }
 /* ふつうに開いた時（試験の引数なし）は表紙から */
