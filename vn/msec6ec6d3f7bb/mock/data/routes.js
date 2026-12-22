@@ -32,7 +32,15 @@ const ROUTES={
   {id:'latr',grp:'lend',place:'farm',nm:'변소',ex:'rent',m:1,genres:['latrine'],src:'確 L584⑥'},
   {id:'plant',grp:'lend',place:'farm',nm:'식물 대여',ex:'rent',m:1,genres:['plant_rent'],need:1,src:'案・絵がまだ無い'},
   {id:'fish',grp:'lend',place:'lake',nm:'낚시',ex:'rent',m:1,genres:['fishing'],src:'案（L584③ 魔物の巣・地底湖。貸し出しかどうか未確認）'},
-  {id:'teach',grp:'lend',place:'assoc',nm:'교재 대여',ex:'teach',genres:['textbook','assoc_toilet'],src:'確 L974 関係0'},
+  /* 協会への貸し出し＝方式 6 つ（12/22 ユーザー「저 대여 종류도 많이 만들자 그 보면 강아지 신부 사진도 있을건데 그것도 하고」「협회대여도 많이해서 기획해봐」）。
+     use＝core TEACHUSE の鍵（数はそこ）。絵は 出来ている物だけ：교재・변기＝開発の正本ジャンル／전시・애완・신부・목장＝LD の系列（確 12/14：生体展示・VVIP の屋敷・反려동물 신부・번식 농장。対象は 범용 일반・소모품）。
+     codes は 場面の順。신부 の LD38_* は 물려 죽는 場面（戻らなかった時だけ見せる） */
+  {id:'teach',grp:'lend',place:'assoc',nm:'교재',ex:'teach',use:'class',genres:['textbook'],src:'確 L974 関係0・12/22 ユーザー「VVIP 아들성교육 수업」'},
+  {id:'toilet',grp:'lend',place:'assoc',nm:'변기',ex:'teach',use:'toilet',genres:['assoc_toilet'],src:'確 L974・12/22 ユーザー「변기로도 가고」'},
+  {id:'ldshow',grp:'lend',place:'assoc',nm:'전시',ex:'teach',use:'show',codes:['LD1b_showroom_v2','LD34_row','LD34_check','LD34_case','LD34_buyer','LD34_sold'],genres:[],src:'確 12/14 生体展示（ショールームのガラスケース→SOLD）・貸し出しの方式にしたのは 案 12/22'},
+  {id:'ldpet',grp:'lend',place:'assoc',nm:'애완',ex:'teach',use:'pet',codes:['LD3_house_slave','LD13_kennel_tied','LD13_kennel_treat','LD13_kennel_scraps','LD13_kennel_poop','LD13_kennel_favorite'],genres:[],src:'確 12/14 屋敷の普段＝犬小屋（LD13）・案 12/22'},
+  {id:'ldbride',grp:'lend',place:'assoc',nm:'신부',ex:'teach',use:'bride',codes:['LD12_walk','LD8_bride_altar_v2','LD8_bride_pose_v2','LD12_bowl','LD12_shock','LD14_bride_mount_rottweiler','LD8_bride_night_v2','LD38_post','LD38_cross','LD38_floor','LD38_drag'],genres:[],src:'確 12/14 反려동물 신부（LD8/12/14/38）・12/22 ユーザー「강아지 신부 사진도 있을건데 그것도 하고」'},
+  {id:'ldfarm',grp:'lend',place:'assoc',nm:'목장',ex:'teach',use:'farm',codes:['LD9_farm_bull_v2','LD9_farm_pig_v2','LD9_farm_horse_v2','LD9_farm_stud_v2','LD4_breeding'],genres:[],src:'確 12/14 VVIP 번식 농장（LD9）・案 12/22'},
   {id:'disp',grp:'lend',place:'work',nm:'노동',ex:'disp',genres:[],src:'案 企画_労働'},
 
   /* 闇市：売る時に「そのまま梱包／オナホに加工して」を選ぶ（確 12/10・12/17）。梱包＝SK_trunk0a〜2、加工＝SK_trunkX0〜X2 */
@@ -59,9 +67,10 @@ const ROUTES={
   {id:'body',nm:'물 · 관장',genres:['water_feed','enema']},
   {id:'moon',nm:'보름밤 (25단계 전부)',genres:['fullmoon'],codes:['WM1_vag_pov','WM1b_vag_blood','WM1c_breast_crush','WM2_anal_pov','WM2b_anal_prolapse','WM2c_anal_prolapse','WM2d_prolapse_fuck','WM3_throat','WM3b_throat_choke','WM3x_dt_close','WM6_bite','WM7_goblin_drag','WM8_ds','WM8_m','WM8_m2','WM8_p','WM8b_hang_dry','WM9_back_choke','WM11_punch','WM11b_claw','WM12_slam','WM13_creampie'],src:'訂正 12/17 開発経由ユーザー「なぜ3カットなのか」＝genres.json fullmoon の25段階ぜんぶ'},
   {id:'gift',nm:'선물',genres:['gift']},
+  {id:'revive',nm:'소생 (거대 뱀 — 제물을 삼키고 엑기스를 토한다)',genres:['revive'],src:'確 네임드 소생＝거대 뱀・4 段階。絵は開発がまだ出していない（12/22 時点 0 匹）'},
   /* 12/18：gk＝ゴブリンの調理（주방へ）・tx＝剥製・pet／pet_after＝愛玩の売却とその後＝出荷の絵。調教の絵ではない（企画_行為の台帳 §7）。調教の専用の絵は data/acts.js の want */
   {id:'train',nm:'조교',genres:['torture','bug_service','bugs','egg','breeding']},
-  {id:'shipout',nm:'출하 · 박제 · 애완',genres:['tx','pet','pet_after'],src:'案 12/18'},
+  {id:'shipout',nm:'출하 · 박제 · 애완',genres:['tx','pet','pet_after'],codes:['TX2_taxidermy','TX4b_taxidermy_vvip','TX5_taxidermy_vip'],src:'案 12/18・12/22 박제＝장기 의뢰 の後の体を 던전 で作って売る（ユーザー）。絵は 범용＝TX2・TX4b_vvip／소모품＝TX5_vip（確 12/14）'},
   {id:'dorm',nm:'숙소',genres:['romance','profile']},
   {id:'end',nm:'폐기 · 처형',genres:['disposal','execution','misc']},
   {id:'show',nm:'교살 쇼 · 납품 주문(VVIP · 명기) · 대회 · 판결 전시회',genres:['strangle'],src:'確 L974 関係80。競売の札からは外した（12/17：競売は競売の絵だけ）'},

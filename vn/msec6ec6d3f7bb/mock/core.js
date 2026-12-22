@@ -8,7 +8,7 @@ const CFG={
  /* 出口：mult=値に掛ける率、drop=1回流すと相場が下がる%、keep=戻るか */
  exits:{
   rent:{nm:'대여',to:'농장',mult:.12,drop:3,keep:1,back:2,wear:25,note:'이틀 빌려줍니다. 내구 −25, 돌아옵니다'},
-  teach:{nm:'교재 대여',to:'협회 교육원',mult:.16,drop:3,keep:1,back:3,wear:12,karma:.2,note:'협회 교육원에 사흘 빌려줍니다. 내구 −12, 돌아옵니다'},
+  teach:{nm:'협회 대여',to:'협회',mult:.16,drop:3,keep:1,back:3,wear:12,karma:.2,note:'협회에 빌려줍니다. 교재 · 변기 · 전시 · 애완 · 신부 · 목장. 대여 중에 팔리거나 죽을 수 있습니다'},
   auction:{nm:'경매',to:'협회 · VVIP',mult:.8,drop:10,karma:1,note:'협회 VVIP 경매에 내놓습니다. 카르마 +1, 돌아오지 않습니다'},
   organ:{nm:'장기 의뢰',to:'매수된 의사',mult:0,drop:0,karma:.5,note:'의뢰가 왔을 때만 넘깁니다. 장기 값과 고기 값을 따로 받습니다. 돌아오지 않습니다'},
   meat:{nm:'고기',to:'도축장',mult:.4,drop:5,note:'돌아오지 않음'},
@@ -140,6 +140,36 @@ function prepOf(S,u,ex){if(ex!=='cook'&&ex!=='ext')return{m:1,L:[]};const L=[],w
 const aMult=(S,u)=>(1+meOf(S).st.talk/500)*(1+sk(S,'deal')*.03)*(S.pact?1+(S.terms||0)/100:1)*(u.erased?.8:1);
 function price(S,u,ex){return Math.round(price0(S,u,ex)*(1+.06*rbL(S,'sale')))}
 function price0(S,u,ex){if(ex==='organ'){const q=orgQuote(S,u);return q?q.g:0}const E=CFG.exits[ex],hk=EXHEAD[ex],a=ASSOC[ex];return Math.max(1,Math.round((ex==='meat'?1+Math.min(.2,.05*dispOf(S,'butcher').length):1)*SALE*prepOf(S,u,ex).m*value(u)*E.mult*(1+(S.market[ex]||0)/100)*(hk?coopMult(coopOf(S,hk)):1)*(a?aMult(S,u):1)))}
+/* ===== 협회 대여＝協会へ貸す。方式は 6 つ（12/22 ユーザー「그 VVIP 아들성교육 수업일건데? 그리고 변기로도 가고」「대여했다가 팔릴수도 있는걸로 가격도 책정하고」「저 대여 종류도 많이 만들자 그 보면 강아지 신부 사진도 있을건데 그것도 하고」「협회대여도 많이해서 기획해봐」）=====
+   絵で決めた（開発の指定と 出来た絵を見た）。方式ごとに 場所・日数・席・得る物 が違う。数は全部【案】：
+   ・교재（교실 3 日・席 2）＝textbook：VVIP 자제 の性教育の授業。金は 値打ちに比例・처녀 ×1.5・내구 −12・처녀を失う・관계 ＋2・授業で気に入られれば 매입（10％〜・경매 の 2.5 倍）
+   ・변기（화장실 3 日・席 3）＝assoc_toilet：幹部専用の便所。1 日 5 G の定額・내구 −6・관계 ＋3（유명인・네임드・초월 ＋5）・매입 無し
+   ・전시（전시장 5 日・席 2）＝LD1b/LD34：ショールームのガラスケース。1 日 2 G の定額・내구 −2・관계 ＋1・매입 30％（경매 の 1.25 倍＝確 L677 愛玩 肉値×2.5 と同じ桁）
+   ・애완（저택 7 日・席 2）＝LD3/LD13：VVIP の屋敷で 猟犬の玩具。金は 교재 の 1.5 倍・내구 −16・관계 0・매입 15％（경매 の 1.6 倍）・폐사 5％
+   ・신부（예식장 2 日・席 1）＝LD8/12/14：猟犬との結婚式の余興。金は 교재 の 3 倍（처녀 ×1.5）・내구 −20・처녀を失う・관계 0・폐사 15％（確 12/14：月経の血→狩りの本能→LD38）
+   ・목장（목장 10 日・席 2）＝LD9/LD4：VVIP の繁殖農場。金は 교재 の 4 倍・내구 −22・처녀を失う・관계 0・戻ると 출산＝젖이 돈다（착유약 300 G が要らない）
+   관계 は 協会の施設（교실・화장실・전시장）でだけ上がる。屋敷の仕事（애완・신부・목장）は VVIP 個人の趣味（確 12/14）なので 協会との 관계 は動かない＝方式を増やしても 관계 の速さは ほぼ変わらない（席が全部埋まって 1 日 +4.7。2 方式の時は +4.3）。
+   cap:1 の方式（전시・애완・신부・목장）＝VVIP の個人の趣味（確 12/14：対象は 범용 일반・소모품。中級以上は 경매）。禁止にはしない（確：ハードロック無し）。
+     代わりに 金と 매입가 と 배상 は「범용 일반 の値打ち（TEACHCAP）まで」しか見ない＝高い子を送っても 安い子と同じ金で、体だけ傷む。
+   폐사＝戻らない。배상＝その子の 고기 の値 × TEACHCOMP（cap の方式は 上の天井つき）。
+   席＝物の数（埋まっていれば送れない）。送る時に ％ と 値 を控える（見せた数のまま 戻る日に決まる）。乱数は本編の rng を使わない（他の結果を変えない）＝種・子・日 から決める */
+const TEACHBUY={p:.1,virgin:1.5,fame:1.5,cap:.4,m:2.5,karma:.5},TEACHV=1.5,TEACHCOMP=2,TEACHCAP='r1';
+const TEACHUSE={
+ class:{nm:'교재',at:'교실',seat:2,days:3,wear:12,rel:2,fk:1,vg:TEACHV,p:TEACHBUY.p,pv:TEACHBUY.virgin,pf:TEACHBUY.fame,pm:TEACHBUY.m,lose:1,cg:'textbook'},
+ toilet:{nm:'변기',at:'화장실',seat:3,days:3,wear:6,rel:3,relF:5,day:5,cg:'assoc_toilet'},
+ show:{nm:'전시',at:'전시장',seat:2,days:5,wear:2,rel:1,day:2,p:.3,pm:1.25,cap:1},
+ pet:{nm:'애완',at:'저택',seat:2,days:7,wear:16,rel:0,fk:1.5,p:.15,pm:1.6,d:.05,cap:1},
+ bride:{nm:'신부',at:'예식장',seat:1,days:2,wear:20,rel:0,fk:3,vg:TEACHV,d:.15,cap:1,lose:1},
+ farm:{nm:'목장',at:'목장',seat:2,days:10,wear:22,rel:0,fk:4,cap:1,lose:1,milk:1}};
+const hash01=(a,b,c)=>{let x=(Math.imul(a|0,2654435761)^Math.imul((b|0)+7,40503)^Math.imul((c|0)+13,69069))>>>0;x^=x>>>15;x=Math.imul(x,2246822519)>>>0;x^=x>>>13;x=Math.imul(x,3266489917)>>>0;x^=x>>>16;return(x>>>0)/4294967296};
+const teachUse=o=>TEACHUSE[o.use]?o.use:'class',teachOut=(S,use)=>S.out.filter(o=>!o.dorm&&o.ex==='teach'&&teachUse(o)===use);
+function teachSeats(S){const r={};Object.keys(TEACHUSE).forEach(k=>{const L=teachOut(S,k);r[k]={n:L.length,cap:TEACHUSE[k].seat,L}});return r}
+function teachQuote(S,u,use){use=TEACHUSE[use]?use:'class';const U=TEACHUSE[use],T=traits(u),lk=looksOf(u),vg=T.includes('처녀'),fm=u.t==='b'||u.t==='g'||T.includes('유명인'),n=teachOut(S,use).length,
+  tf=T.includes('튼튼')?.8:T.includes('허약')?1.2:1,wear=Math.round(U.wear*tf),k=U.cap?Math.min(1,CFG.tier[TEACHCAP].base/Math.max(1,value(u))):1;
+ const g=Math.max(1,Math.round(U.day?U.day*U.days*aMult(S,u)*(1+(S.market.teach||0)/100):price(S,u,'teach')*U.fk*k*lk*(vg&&U.vg?U.vg:1))),
+  p=U.p?Math.min(TEACHBUY.cap,Math.round(U.p*lk*(vg&&U.pv?U.pv:1)*(fm&&U.pf?U.pf:1)*1000)/1000):0,buy=U.p?Math.round(price(S,u,'auction')*U.pm*k):0,
+  d=U.d?Math.round(U.d*tf*1000)/1000:0,comp=U.d?Math.max(1,Math.round(price(S,u,'meat')*TEACHCOMP*k)):0;
+ return{use,nm:U.nm,at:U.at,days:U.days,wear,dead:u.dur-wear<=0?1:0,n,cap:U.seat,full:n>=U.seat?1:0,g,rel:fm&&U.relF?U.relF:U.rel,p,buy,d,comp,ev:Math.round(g+p*buy+d*comp),virgin:vg&&U.lose?1:0,milk:U.milk?1:0,k:Math.round(k*100)/100}}
 function best(S,u){let b='rent',bv=-1;['rent','auction','meat','cook','ext'].forEach(k=>{if(CFG.exits[k].slots&&slotsUsed(S,k)>=slotsOf(S,k))return;let v=price(S,u,k);if(k==='rent')v*=Math.max(1,Math.floor(u.dur/25))*.8;if(v>bv){bv=v;b=k}});return b}
 function slotsUsed(S,ex){return ex==='lab'?labOf(S).length:S.jobs.filter(j=>j.ex===ex).length}
 /* 確 12/17：施設長との関係が良いほど、その施設にもっと多くのヒロインを入れられる。
@@ -219,7 +249,7 @@ function jobsDue(S,ev){S.jobs=S.jobs.filter(j=>{if((j.end!=null?j.end:(j.done-1)
 function tick(S,GD,mins){const ev=[];if(S.over||S.pending||S.B)return{ev,stop:1};let rest=mins,last=null;while(rest>0&&!S.over&&!S.pending){const step=Math.min(rest,1440-S.hm);bodyTick(S,S.hm,S.hm+step);flyTick(S,S.hm,S.hm+step,ev);S.hm+=step;rest-=step;if(S.hm>=1440){S.hm=0;last=dayRoll(S,GD);[...last.done,...last.notes,...(last.fed||[])].forEach(t=>ev.push(t));if(last.in&&last.in.length)ev.push(`입하 ${last.in.length}마리`)}jobsDue(S,ev)}
  questCheck(S,ev);return{ev,last}}
 function endDay(S,GD){if(S.over)return null;if(S.pending||S.B)return{blocked:1};(S.dorm||[]).forEach(u=>finGrant(S,u));const r=tick(S,GD,1440);return r.last||S.last}
-/* 案 12/17：協会側の出口は関係で開く */const AGATE={teach:0,organ:20,auction:30,lab:40,lendAssoc:40,order:50,show:60,verdict:70,ship:80},ASTEP=[{at:20,who:'매수된 의사',img:'N05_doctor',open:'장기 의뢰'},{at:30,who:'브로커',img:'N04_broker',open:'VVIP 경매'},{at:40,who:'협회의 사자',img:'N03_envoy',open:'협회 접대 · 연구소'},{at:60,who:'브로커',img:'N04_broker',open:'품평회'},{at:70,who:'협회장',img:'N02_assoc_chairman',open:'판결 전시회'},{at:80,who:'협회장',img:'N02_assoc_chairman',open:'교살 쇼 · VVIP 전속'}];function aNeed(k){return AGATE[k]||0}function aOpen(S,k){return !!S.pact&&S.rel>=aNeed(k)}function aLock(S,k){return aOpen(S,k)?'':!S.pact?'밀약 필요':'관계 '+aNeed(k)}function aMsg(S,k){return{ok:0,msg:S.pact?`협회 관계 ${aNeed(k)} 필요`:'협회와 밀약을 맺어야 합니다'}}function relNews(S){if(!S.pact)return null;if(S.relSeen==null)S.relSeen=S.rel;const st=ASTEP.find(x=>x.at>S.relSeen&&x.at<=S.rel);if(!st)return null;S.relSeen=st.at;addLog(S,`협회 관계 ${st.at} — ${st.open} 개방`);return st}
+/* 案 12/17：協会側の出口は関係で開く */const AGATE={teach:0,organ:20,auction:30,lab:40,lendAssoc:40,order:50,show:60,verdict:70,ship:80},ASTEP=[{at:20,who:'매수된 의사',img:'N05_doctor',open:'장기 의뢰'},{at:30,who:'브로커',img:'N04_broker',open:'VVIP 경매'},{at:40,who:'협회의 사자',env:1,open:'협회 접대 · 연구소'},{at:60,who:'브로커',img:'N04_broker',open:'품평회'},{at:70,who:'협회장',img:'N02_assoc_chairman',open:'판결 전시회'},{at:80,who:'협회장',img:'N02_assoc_chairman',open:'교살 쇼 · VVIP 전속'}];function aNeed(k){return AGATE[k]||0}function aOpen(S,k){return !!S.pact&&S.rel>=aNeed(k)}function aLock(S,k){return aOpen(S,k)?'':!S.pact?'밀약 필요':'관계 '+aNeed(k)}function aMsg(S,k){return{ok:0,msg:S.pact?`협회 관계 ${aNeed(k)} 필요`:'협회와 밀약을 맺어야 합니다'}}function relNews(S){if(!S.pact)return null;if(S.relSeen==null)S.relSeen=S.rel;const st=ASTEP.find(x=>x.at>S.relSeen&&x.at<=S.rel);if(!st)return null;S.relSeen=st.at;addLog(S,`협회 관계 ${st.at} — ${st.open} 개방`);return st}
 /* 確（12/17）：貸し出しの途中にも死ぬ確率がある。施設の満腹度やストレスなどで決まる。
    満腹度＝労働と同じ物（確 L956：餌を入れておくと上がる・1日−15・50以上で食われない）。
    ストレス＝案：その施設に同時にいる数（3匹目から+15ずつ）＋満月+25＋施設長が冷たい+15（0〜100）。
@@ -275,10 +305,11 @@ function ogCut(S,u,H,sl){const L=ogOf(u)[H.og];if(H.part)L.forEach(s=>{if(s)s.h=
  if(H.og==='eye'){const left=L.filter(Boolean).length;u.st.agi=Math.max(1,Math.round(u.st.agi*(left?.85:.5/.85)))}
  if(H.og==='kid')u.durMax=Math.round(u.durMax*.95);if(H.og==='ute')u.ogSterile=1;
  u.dur=Math.min(u.durMax,Math.round(u.dur-u.durMax*.25));return u.dur<=0}
-function orgGive(S,uid){if(!aOpen(S,'organ'))return aMsg(S,'organ');const inD=S.dorm.find(x=>x.u===uid),u=find(S,uid)||inD,q=S.orgReq;if(!q)return{ok:0,msg:'장기 의뢰가 없습니다'};if(!u)return{ok:0,msg:'없음'};const Q=orgQuote(S,u);if(!Q.ok)return{ok:0,msg:`${Q.hnm} — ${Q.why}`};
+function orgGive(S,uid,body){if(!aOpen(S,'organ'))return aMsg(S,'organ');const inD=S.dorm.find(x=>x.u===uid),u=find(S,uid)||inD,q=S.orgReq;if(!q)return{ok:0,msg:'장기 의뢰가 없습니다'};if(!u)return{ok:0,msg:'없음'};const Q=orgQuote(S,u);if(!Q.ok)return{ok:0,msg:`${Q.hnm} — ${Q.why}`};
  const H=HARV[Q.hk],sl=ogSlot(u,Q.hk),out=()=>{if(inD)S.dorm.splice(S.dorm.indexOf(u),1);else take(S,uid)};dexAdd(S,u.id,'organ');bump(S,'organ');ogSatAdd(S,H.og);S.gold+=Q.g;gmv(S,'karma',(CFG.exits.organ.karma),'장기 출하');S.rel=Math.max(0,Math.min(100,(S.rel||0)+Q.rel));S.orgReq=null;
  const base={ok:1,g:Q.g,fee:Q.fee,meat:Q.meat,rel:Q.rel,low:Q.low,nm:u.nm,id:u.id,u:u.u,hk:Q.hk,hnm:H.nm};
- if(Q.kill){out();S.market.meat=Math.max(CFG.marketMin,(S.market.meat||0)-CFG.exits.meat.drop);addLog(S,`${u.nm} ${H.nm} +${Q.fee}G · 고기 +${Q.meat}G`);return Object.assign(base,{kill:1})}
+ if(Q.kill){let tx=null;if(body==='tx'){const tq=txQuote(S,u,{cut:1});if(tq.ok&&S.gold>=tq.cost){const m2=Math.round(Q.meat*TX.meatX);S.gold-=Q.meat-m2;base.meat=m2;base.g=Q.fee+m2;tx=txMake(S,u,{cut:1})}}
+  out();S.market.meat=Math.max(CFG.marketMin,(S.market.meat||0)-CFG.exits.meat.drop);addLog(S,`${u.nm} ${H.nm} +${Q.fee}G · 고기 +${base.meat}G`);return Object.assign(base,{kill:1},tx&&tx.ok?{tx}:{})}
  if(ogCut(S,u,H,sl)){corpseAdd(S,u,'수술');out();addLog(S,`${u.nm} ${H.nm} 적출 — 수술 중에 죽었다 · +${Q.fee}G · 시체 보관소`,'r');return Object.assign(base,{dead:1})}
  addLog(S,`${u.nm} ${H.nm} 적출 · 살아 있다 · +${Q.fee}G`);return Object.assign(base,{live:1})}
 function orgRefuse(S,why){if(!S.orgReq)return{ok:0};S.orgReq=null;S.rel=Math.max(0,(S.rel||0)+ORGREL.no);addLog(S,`장기 의뢰 ${why||'거절'} · 협회 관계 ${ORGREL.no}`);return{ok:1,rel:ORGREL.no}}
@@ -290,9 +321,11 @@ function labDay(S,R){const L=labOf(S);if(!L.length)return;S.lab=L.filter(m=>{if(
   const end=q.max&&m.n>=q.max;(R.lab=R.lab||[]).push({id:m.u.id,nm:m.u.nm,kind:k,n:q.n,q:q.q,hero,dead:end?1:0,i:m.n,max:q.max});R.notes.push(`연구소 — ${m.u.nm}: ${LABKIND[k].nm} +${q.n}${hero?' · 영웅 개체':''}${end?' · 모체는 버티지 못했다':''}`);addLog(S,`연구소 — ${m.u.nm}: ${LABKIND[k].nm} +${q.n}`);if(end){R.dead.push(m.u);return false}return true})}
 function send(S,uid,ex,m,hk){if(S.over)return{ok:0,msg:'게임이 이미 끝났습니다'};if(ex==='lab')return labPut(S,uid,m&&LABKIND[m]?m:'dog');if(ex==='organ')return orgGive(S,uid);if(AGATE[ex]!=null&&!aOpen(S,ex))return aMsg(S,ex);const E=CFG.exits[ex],u=find(S,uid);if(!u)return{ok:0,msg:'없음'};
  if(E.slots&&slotsUsed(S,ex)>=slotsOf(S,ex))return{ok:0,msg:E.nm+'에 빈자리가 없습니다'};
- const g=price(S,u,ex);if(E.keep)u.lentN=(u.lentN||0)+1;take(S,uid);dexAdd(S,u.id,ex);S.market[ex]=Math.max(CFG.marketMin,(S.market[ex]||0)-E.drop);if(ARELUP[ex])relUp(S,ARELUP[ex]);
+ const tu=ex==='teach'?(TEACHUSE[m]?m:'class'):null,tq=tu?teachQuote(S,u,tu):null;if(tq&&tq.full)return{ok:0,msg:tq.at+'에 빈자리가 없습니다'};
+ const g=tq?tq.g:price(S,u,ex);if(E.keep)u.lentN=(u.lentN||0)+1;take(S,uid);dexAdd(S,u.id,ex);S.market[ex]=Math.max(CFG.marketMin,(S.market[ex]||0)-E.drop);if(ARELUP[ex])relUp(S,tq?tq.rel:ARELUP[ex]);
+ if(tu&&TEACHUSE[tu].lose&&u.tr)u.tr=u.tr.filter(t=>t!=='처녀');if(tu)bump(S,'teach_'+tu);
  if(E.karma)gmv(S,'karma',(E.karma),(E.nm||ex));
- bump(S,ex);if(E.keep){S.gold+=g;S.out.push({u,back:S.day+(E.back||1),wear:E.wear,ex,...(m?{m}:{}),...(ex==='rent'?{hk:HEADS[hk]?hk:'queen'}:{})});if(m)S.cnt['rent_'+m]=(S.cnt['rent_'+m]||0)+1;addLog(S,`${u.nm} ${E.nm} +${g}G`)}
+ bump(S,ex);if(E.keep){S.gold+=g;S.out.push({u,back:S.day+(tq?tq.days:(E.back||1)),wear:tq?TEACHUSE[tu].wear:E.wear,ex,...(tq?{use:tu,p:tq.p,buy:tq.buy,d:tq.d,comp:tq.comp}:m?{m}:{}),...(ex==='rent'?{hk:HEADS[hk]?hk:'queen'}:{})});if(m&&!tu)S.cnt['rent_'+m]=(S.cnt['rent_'+m]||0)+1;addLog(S,`${u.nm} ${E.nm}${tu?' · '+TEACHUSE[tu].nm:''} +${g}G`)}
  else if(E.days){S.jobs.push({u,ex,done:S.day+E.days,end:now(S)+E.days*1440,g});addLog(S,`${u.nm} → ${E.to}`)}
  else{S.gold+=g;addLog(S,`${u.nm} ${E.nm} +${g}G`)}
  return{ok:1,g}}
@@ -314,12 +347,15 @@ function dayRoll(S,GD){const R={day:S.day,back:[],dead:[],done:[],gold0:S.gold,i
  const up=dormUpSum(S);S.gold-=up;R.upkeep=up;
  R.idle=S.jail.length;if(S.day%30===0)Object.keys(TROOP).forEach(k=>{if(S.troops[k]>0&&vetOf(S,k)>0&&rng(S)<.25)spawnSpec(S,k,'오래 살아남음')});R.fed=[];Object.keys(TROOP).forEach(k=>{if(S.troops[k]>0&&larderOf(S,k)<=0&&(foodOf(S)[k]||[]).length){const r=eatNow(S,k,1);if(r.ok)R.fed.push(`${TROOP[k].nm} — 배가 고파 ${r.nm}을(를) 잡아먹었다`)}});R.feed=feedCost(S)+upkeep(S);for(const k in (S.larder||{}))if(S.larder[k]>0)S.larder[k]=Math.max(0,Math.round((S.larder[k]-daily(S,k))*10)/10);S.gold-=R.feed;S.dorm.forEach(u=>{u.busy=0;if(!u.empty)u.int=Math.min(100,u.int+.5);u.dormD=(u.dormD||0)+1;if(!u.empty&&!u.broken)u.aff=Math.min(100,u.aff+.5)});
  S.day++;S.acts=3;
- S.out=S.out.filter(o=>{if(!o.dorm&&o.ex==='rent'&&rng(S)<lendRisk(S,o)){const hk=o.hk||'queen',g=Math.round(price(S,o.u,'meat')*.5);S.gold+=g;S.full=S.full||{};S.full[hk]=Math.min(100,fullAt(S,hk)+FULLV[o.u.t]);dexAdd(S,o.u.id,'eaten');R.dead.push(o.u);R.notes.push(`${o.u.nm} — 대여 중 ${HEADS[hk].at}에서 먹혔다 · 보상금 +${g} G`);addLog(S,`${o.u.nm} — 대여 중 ${HEADS[hk].at}에서 먹혔다`,'r');return false}if(o.back>S.day)return true;bodyOf(o.u);o.u.bd.f=Math.max(-o.u.bd.f-99,o.u.bd.f-.4);o.u.bd.stom=0;o.u.bd.dung=.2;if(!o.dorm)o.u.dur-=Math.round((o.wear||CFG.exits.rent.wear)*((o.u.tr||[]).includes('튼튼')?.8:(o.u.tr||[]).includes('허약')?1.2:1));if(o.u.dur<=0){R.dead.push(o.u);addLog(S,`${o.u.nm} 대여 중 소진`,'r')}else if(o.dorm){o.u.busy=0;S.dorm.push(o.u);R.back.push(o.u)}else if(o.u.pen){S.pen.push(o.u);R.back.push(o.u)}else if(S.jail.length<CFG.jailCap){S.jail.push(o.u);R.back.push(o.u)}else{R.dead.push(o.u)}return false});
+ S.out=S.out.filter(o=>{if(!o.dorm&&o.ex==='rent'&&rng(S)<lendRisk(S,o)){const hk=o.hk||'queen',g=Math.round(price(S,o.u,'meat')*.5);S.gold+=g;S.full=S.full||{};S.full[hk]=Math.min(100,fullAt(S,hk)+FULLV[o.u.t]);dexAdd(S,o.u.id,'eaten');R.dead.push(o.u);R.notes.push(`${o.u.nm} — 대여 중 ${HEADS[hk].at}에서 먹혔다 · 보상금 +${g} G`);addLog(S,`${o.u.nm} — 대여 중 ${HEADS[hk].at}에서 먹혔다`,'r');return false}if(o.back>S.day)return true;if(!o.dorm&&o.ex==='teach'){const tu=teachUse(o),U=TEACHUSE[tu],q0=(o.p==null||o.d==null)?teachQuote(S,o.u,tu):null,p=o.p!=null?o.p:q0.p,buy=o.buy!=null?o.buy:q0.buy,d=o.d!=null?o.d:q0.d,comp=o.comp!=null?o.comp:q0.comp;
+  if(d&&hash01(S.seed,o.u.u+7919,S.day)<d){S.gold+=comp;dexAdd(S,o.u.id,'lost');tagAdd(S,o.u,U.nm+' 대여 · 폐사');bump(S,'teachDead');R.dead.push(o.u);(R.comp=R.comp||[]).push({u:o.u,g:comp,use:tu});R.notes.push(`${o.u.nm} — ${U.nm} 대여 중 폐사 · 배상 +${comp} G`);addLog(S,`${o.u.nm} — ${U.nm} 대여 중 폐사 · 배상 +${comp} G`,'r');return false}
+  if(p&&hash01(S.seed,o.u.u,S.day)<p){S.gold+=buy;gmv(S,'karma',TEACHBUY.karma,'협회 대여');dexAdd(S,o.u.id,'sold');tagAdd(S,o.u,U.nm+' 대여 · VVIP 매입');bump(S,'teachSold');(R.sold=R.sold||[]).push({u:o.u,g:buy,use:tu});R.notes.push(`${o.u.nm} — ${U.nm} 대여 중 VVIP 매입 · +${buy} G`);addLog(S,`${o.u.nm} — ${U.nm} 대여 중 VVIP 매입 · +${buy} G`);return false}
+  if(U.milk&&o.u.dur-Math.round((o.wear||0)*((o.u.tr||[]).includes('튼튼')?.8:(o.u.tr||[]).includes('허약')?1.2:1))>0){ogOf(o.u);o.u.ogBirth=(o.u.ogBirth||0)+1;ogHit(o.u,'c_breedB');lacOn(S,o.u,'출산');(R.milk=R.milk||[]).push(o.u);R.notes.push(`${o.u.nm} — 목장에서 출산 · 젖이 돈다`)}}bodyOf(o.u);o.u.bd.f=Math.max(-o.u.bd.f-99,o.u.bd.f-.4);o.u.bd.stom=0;o.u.bd.dung=.2;if(!o.dorm)o.u.dur-=Math.round((o.wear||CFG.exits.rent.wear)*((o.u.tr||[]).includes('튼튼')?.8:(o.u.tr||[]).includes('허약')?1.2:1));if(o.u.dur<=0){R.dead.push(o.u);addLog(S,`${o.u.nm} 대여 중 소진`,'r')}else if(o.dorm){o.u.busy=0;S.dorm.push(o.u);R.back.push(o.u)}else if(o.u.pen){S.pen.push(o.u);R.back.push(o.u)}else if(S.jail.length<CFG.jailCap){S.jail.push(o.u);R.back.push(o.u)}else{R.dead.push(o.u);R.notes.push(`${o.u.nm} — 귀환 · 감옥 가득 · 처분`);addLog(S,`${o.u.nm} — 귀환했지만 감옥이 가득 차 처분됐다`,'r')}return false});
  jobsDue(S,R.done);
  Object.keys(S.market).forEach(k=>{S.market[k]=Math.min(CFG.marketMax,S.market[k]+CFG.marketRecover)});
  if(S.day%5===0)gmv(S,'karma',-(1),null);if(S.day%3===0)gmv(S,'aggr',-(1),null);
  if(S.bulkOn)R.pen=penDay(S);R.in=intake(S,GD);if(S.bulkOn){R.bulk={o:(S.fly&&S.fly.d===R.day?S.fly.n:0),r1:0,r2:0,r3:0};for(const t in(R.in.bulk||{}))R.bulk[t]+=R.in.bulk[t];const gn=R.bulk.r1+R.bulk.r2+R.bulk.r3;addLog(S,`어제 기어든 소모품 ${R.bulk.o}마리${gn?` · 잡힌 범용 ${gn}마리`:''} — 가축 우리`);preqTick(S)}
- moonNight(S,R);S.moonD--;if(S.moonD<-2)S.moonD=27;if(S.moonD===0&&S.me.lv>=5)R.notes.push('보름이 떴다 — 사흘 동안 밤마다 상대를 대 줘야 한다');tvDay(S,R);envoyDay(S);alertDay(S);fdefDay(S);outDaily(S,R);labDay(S,R);ogDay(S,R);sickDay(S,R);bodyDay(S,R);vitalDay(S,R);milkDay(S,R);mindDay(S,R);ogRejDay(S,R);ogSatDay(S);fertSatDay(S);orgDay(S,R);dispDay(S,R);hostDay(S,R);feastDay(S,R);monthDay(S);ransomDay(S);arriveDay(S,GD);fiefDay(S);if(S.watch>0)S.watch--;
+ moonNight(S,R);S.moonD--;if(S.moonD<-2)S.moonD=27;if(S.moonD===0&&S.me.lv>=5)R.notes.push('보름이 떴다 — 사흘 동안 밤마다 상대를 대 줘야 한다');tvDay(S,R);envoyDay(S);tripDay(S);alertDay(S);fdefDay(S);outDaily(S,R);labDay(S,R);ogDay(S,R);sickDay(S,R);bodyDay(S,R);vitalDay(S,R);milkDay(S,R);mindDay(S,R);ogRejDay(S,R);ogSatDay(S);fertSatDay(S);txDay(S,R);orgDay(S,R);dispDay(S,R);hostDay(S,R);feastDay(S,R);monthDay(S);ransomDay(S);arriveDay(S,GD);fiefDay(S);if(S.watch>0)S.watch--;
  if((S.day-1)%30===0){const nd=quotaNeed(S);if(S.quota.done<nd){S.raidD=Math.max(1,S.raidD-CFG.quotaLatePenalty);R.notes.push(`상납 ${S.quota.done}/${nd} — 모자랐다. 위 귀족이 거두러 온다 (습격 ${CFG.quotaLatePenalty}일 당겨짐)`)}else{R.notes.push(`상납 ${S.quota.done}/${nd} — 할당을 채웠다 · 마왕의 비호 (귀족 적의 −${TRIBHOST}) · 결투 허가`);hostAdd(S,-TRIBHOST);S.quota.streak=(S.quota.streak||0)+1;if(S.quota.streak%GRANTN===0){const n=20*(S.title+1);S.troops.orc=(S.troops.orc||0)+n;R.notes.push(`${GRANTN}달 연속 — 마왕의 하사: 오크 병사 ${n}`)}}S.quota.ok=S.quota.done>=nd?1:0;if(!S.quota.ok)S.quota.streak=0;S.quota.done=0}
  if(S.raidD>0&&S.stage===0)S.raidD--;(S.demons||[]).forEach(d=>{if(S.day%6===0&&d.nightD!==S.day)d.loy=Math.max(d.noble?40:0,d.loy-1)});
  if(S.raidD===0&&S.stage===0&&S.title<5&&!S.pending){S.pending=1;R.notes.push(`${CFG.foes[S.title][0]}이(가) 감옥으로 쳐들어왔다 — 편성하고 전장에 배치해 맞아 싸운다`)}
@@ -418,8 +454,8 @@ function feed(S,dUid,id,tell){const d=dormU(S,dUid),it=item(S,id);if(!d||!it||!i
 function power(u){const s=u.st;return Math.round((s.str+s.vit+s.mag+s.agi+s.spi+gearOf(u))*(1+(u.obe>=80?.25:u.obe>=50?.1:0)+u.aff/100+Math.min(.15,u.eve||0))*ogFit(u)*(u.empty||u.broken||u.limbless?0:1)*(u.fear>60?.8:1))}
 /* 高級貸し出し＝魔族の宴か協会の接待。オレンジは受け取ってもらえない */
 const LEND={banquet:{nm:'마족 연회',mult:1,note:'귀족 적의가 낮아지고 습격이 하루 늦춰집니다 (한 달에 5번까지)'},assoc:{nm:'협회 접대',mult:1.3,note:'협회 관계 +1, 카르마 +0.5. 협회 증오가 40 이상이면 사고가 납니다'},
- /* 12/18 ジャンル textbook（교보재・協会側）の出口。헌터 양성소の解剖・実習の教材として貸す */
- tbook:{nm:'협회 교보재',mult:1.15,note:'헌터 양성소의 해부 · 실습 시간에 교재로 빌려준다. 복종 50 이상 · 협회 관계 +1 · 수치 −8'}};
+ /* 12/18 ジャンル textbook（교보재・協会側）の出口。12/22 ユーザー「그 VVIP 아들성교육 수업일건데?」→ 協会教育院の VVIP の息子（白い制服の若い貴族の男たち・開発の絵の指定どおり）の性教育の授業の教材（前の「헌터 양성소の解剖・実習」は間違い） */
+ tbook:{nm:'협회 교보재',mult:1.15,note:'협회 교육원의 VVIP 자제 성교육 수업에 교재로 빌려준다. 복종 50 이상 · 협회 관계 +1 · 수치 −8'}};
 function lendPrice(S,u,w){return Math.round(lendPrice0(S,u,w)*(1+.1*rbL(S,'lend')))}
 function lendPrice0(S,u,w){const pt=(u.part.mouth+u.part.breast+u.part.vag+u.part.anal)/4;return Math.round(value(u)*.3*(1+pt/50)*(1+(100-u.shame)/300)*(1+S.market.rent/100)*LEND[w||'banquet'].mult*(has(u,'처녀')?1.2:1)*(has(u,'거유')?1.1:1)*(traits(u).some(t=>t.startsWith('명기'))?1.5:1)*(u.int>=70?1:.7)*owM(u))}
 function lend(S,uid,w){w=w||'banquet';if((w==='assoc'||w==='tbook')&&!aOpen(S,'lendAssoc'))return aMsg(S,'lendAssoc');if(w==='tbook'&&(dormU(S,uid)||{}).obe<50)return{ok:0,msg:'복종 50(순종) 이상이어야 교재로 얌전히 누워 있는다'};const i=S.dorm.findIndex(u=>u.u===uid);if(i<0)return{ok:0};const u=S.dorm[i];if(u.t==='o')return{ok:0,msg:'주황 등급은 연회와 접대에 보낼 수 없습니다'};if((u.busyT||0)>now(S))return{ok:0,msg:`다른 일을 하는 중입니다 (${left(S,u.busyT)} 남음)`};if(u.dur<=30)return{ok:0,msg:'내구가 부족합니다. 체력 훈련으로 올릴 수 있습니다'};
@@ -753,11 +789,14 @@ function setTv(S,on){S.tv=on?1:0;return{ok:1}}
 /* 協会の使者 3人（物語_全体 序章〜1年目前半）。1人目は固定、2人目から「聞く／聞かない」 */
 const ENVOY=[{d:6,nm:'협회의 사자 — 첫 번째',fix:1,v:1},{d:36,nm:'협회의 사자 — 두 번째',v:2},{d:66,nm:'협회의 사자 — 세 번째',v:3}];
 /* 確：使者は月1回。何人処分しても次が来る。密約は最短2か月目 */function envOf(i){return ENVOY[i]||{d:66+30*(i-2),nm:'협회의 사자',v:2+(i%2)}}
+/* 協会の使者は女 3 人（12/14 確）。密約を結んだ人（2 人目か 3 人目）がその後も窓口として来る。密約の前は 今来ている／最後に来た人。
+   12/22 ユーザー「협회사자 쟤 아냐… 사자도 3명임」「사자이벤트도 CG가 있는거임」→ 黒い背広の男（N03_envoy）は使者ではない。使者の場面は cg/x_envoy の絵を使う */
+const envV=S=>S.pact?(S.pactV===3?3:2):envOf(Math.max(0,(S.env||0)-1)).v;
 function envoyDay(S){if(S.event||S.pact)return;S.env=S.env||0;const E=envOf(S.env);if(E&&S.day>=E.d){S.event={t:'envoy',i:S.env,sta:100,terms:0,n:0};S.env++}}
 /* 確：1人目は固定で粉砕機。2人目から ①すぐ処分（金なし・魔王軍+4）②拷問で交渉（1回 体力−25・条件+7%、最大28%、3回目で秘密、体力0で死亡＝条件も消える）③解放＝密約。3人目だけ汎用とのレズ（体力−10・条件+4%） */
 function envoy(S,ch,uid){const e=S.event;if(!e||e.t!=='envoy')return{ok:0};const E=envOf(e.i);if(e.sta==null){e.sta=100;e.terms=0;e.n=0}if(ch==='hear')ch='release';
  if(E.fix||ch==='kill'){S.event=null;S.troops.gob=(S.troops.gob||0)+4;addLog(S,`${E.nm} — ${E.fix?'분쇄기로 보냈다':'처분했다'} · 고블린 +4`);return{ok:1,end:E.fix?'grind':'kill',v:E.v}}
- if(ch==='release'){S.event=null;S.pact=1;S.terms=e.terms;S.rel=0;S.relSeen=0;S.pactDay=S.day;addLog(S,`${E.nm} — 밀약을 맺었다${e.terms?` · 협회 쪽 값 +${e.terms}%`:''}`);return{ok:1,end:'pact',terms:e.terms,v:E.v}}
+ if(ch==='release'){S.event=null;S.pact=1;S.pactV=E.v;S.terms=e.terms;S.rel=0;S.relSeen=0;S.pactDay=S.day;addLog(S,`${E.nm} — 밀약을 맺었다${e.terms?` · 협회 쪽 값 +${e.terms}%`:''}`);return{ok:1,end:'pact',terms:e.terms,v:E.v}}
  const die=()=>{S.event=null;gmv(S,'karma',(2),'협회 사절이 죽었다');addLog(S,`${E.nm} — 버티지 못하고 죽었다 · 카르마 +2`,'r');return{ok:1,end:'dead',v:E.v,n:e.n}};
  if(ch==='lez'){if(E.v!==3)return{ok:0};const g=S.jail.find(u=>u.u===uid)||S.jail.find(u=>u.t!=='b'&&u.t!=='g'&&!u.named);if(!g)return{ok:0,msg:'감옥에 범용 히로인이 없습니다'};e.lez=(e.lez||0)+1;e.sta-=10;e.terms=Math.min(28,e.terms+4);if(e.sta<=0)return die();return{ok:1,lez:e.lez,sta:e.sta,terms:e.terms,v:E.v,g}}
  if(ch==='torture'){e.n++;e.sta-=25;e.terms=Math.min(28,e.terms+7);let sec=0;if(e.n===3&&!e.sec){e.sec=1;sec=1;S.secrets=(S.secrets||0)+1}if(e.sta<=0)return die();return{ok:1,n:e.n,sta:e.sta,terms:e.terms,sec,v:E.v}}
@@ -903,7 +942,7 @@ function monthEv(S,GD,ch){const e=S.event;if(!e||e.t!=='month')return{ok:0};cons
  const n=Math.min(5,S.pen.length);S.pen.splice(0,n);S.gold+=n*120;S.gateSold=(S.gateSold||0)+n;addLog(S,`다른 던전에 주황 ${n}마리를 팔았다 +${n*120}G`);return{ok:1,line:`주황 ${n}마리 +${n*120} G`}}
 /* 図鑑：その子に何をしたかの記録（企画_長期コンテンツ） */
 function dexAdd(S,id,k){S.dex=S.dex||{};const d=S.dex[id]=S.dex[id]||{};d[k]=(d[k]||0)+1}
-const DEXK={in:'입하',rent:'대여',cook:'요리',ext:'엑기스',meat:'고기',auction:'경매',organ:'장기',lab:'연구소',trib:'상납',eat:'먹음',ship:'출하',ord:'납품',con:'대회',barter:'교환',die:'명령으로 죽음',use:'시식',insp:'신체검사',smelt:'제련',gift:'선물',bm:'암시장',ona:'오나홀 가공',moon:'보름밤',show:'전시회',disp:'파견'};
+const DEXK={in:'입하',rent:'대여',cook:'요리',ext:'엑기스',meat:'고기',auction:'경매',organ:'장기',lab:'연구소',trib:'상납',eat:'먹음',ship:'출하',ord:'납품',con:'대회',barter:'교환',die:'명령으로 죽음',use:'시식',insp:'신체검사',smelt:'제련',gift:'선물',bm:'암시장',ona:'오나홀 가공',moon:'보름밤',show:'전시회',disp:'파견',sold:'매입',lost:'폐사',tx:'박제'};
 /* 施設長の祝いの日・お返し・特別な貢ぎ（企画_施設長との関係 §8b・§8c） */
 const FEAST={cook:5,troll:9,smith:13,lich:17,queen:21,butcher:25,herd:29};
 const feastOn=(S,hk)=>((S.day-1)%30)+1===FEAST[hk];
@@ -1106,7 +1145,7 @@ function goalCheck(S,u){const k=u.goal;if(!k||!GOAL[k])return null;const L=GOAL[
 /* 売るか残すか：今売ればいくら／残せば魔王城でいくつの戦力か */
 function sellOrKeep(S,u){let best=null;Object.keys(SHIP).forEach(k=>{const q=shipQuote(S,u,k);if(q.ok&&(!best||q.g>best.g))best={k,g:q.g,nm:shipNm(u,k)}});const c=conq(u),m=c>=80?2:c>=50?1:.5;return{sell:best,keep:Math.round(power(u)*m),m,chest:warChest(S.castle||0)}}
 /* ===== 月の決算（案）：API を通った金の出入りを道ごとに記す ===== */
-const LEDNM={ship:'출하',lend:'대여',hiLend:'대여',contestEnter:'대회',orderFill:'납품 주문',sellItem:'물건 판매',train:'훈련·조련',cond:'훈련·조련',boost:'특훈',extend:'훈련·조련',endDay:'유지비·상납·그날 정산',tick:'유지비·급식·그날 정산',castle:'군자금',ransomPay:'몸값',barter:'거래',fiefSet:'영지',hallShow:'쇼장',hallUp:'쇼장'};
+const LEDNM={ship:'출하',lend:'대여',hiLend:'대여',contestEnter:'대회',orderFill:'납품 주문',sellItem:'물건 판매',train:'훈련·조련',cond:'훈련·조련',boost:'특훈',extend:'훈련·조련',endDay:'유지비·상납·그날 정산',tick:'유지비·급식·그날 정산',castle:'군자금',ransomPay:'몸값',barter:'거래',fiefSet:'영지',hallShow:'쇼장',hallUp:'쇼장',tripGo:'연회 출장',galaGo:'연회 개최'};
 function ledCat(k,a){if(k==='send'&&CFG.exits[a[1]])return CFG.exits[a[1]].nm;if(LEDNM[k])return LEDNM[k];if(/^buy|^bm/i.test(k))return '암시장';return '그 밖'}
 function ledNote(S,k,a,d){const m=Math.floor((S.day-1)/30);if(!S.led||S.led.m!==m){S.ledPrev=S.led||null;S.led={m,i:{},o:{}}}const c=ledCat(k,a),T=d>0?S.led.i:S.led.o;T[c]=(T[c]||0)+Math.abs(d)}
 function ledger(S){const f=L=>{if(!L)return null;const i=Object.entries(L.i).sort((a,b)=>b[1]-a[1]),o=Object.entries(L.o).sort((a,b)=>b[1]-a[1]),si=i.reduce((a,x)=>a+x[1],0),so=o.reduce((a,x)=>a+x[1],0);return{m:L.m,i,o,si,so,net:si-so}};let need=0;for(let f2=(S.castle||0);f2<5;f2++)need+=warChest(f2);return{now:f(S.led),prev:f(S.ledPrev),need,gold:S.gold}}
@@ -1363,22 +1402,47 @@ function ogStripPlan(u,hrs){const O=ogOf(u),out=[];OGSTRIP.forEach(([hk,side])=>
   const late=lim!=null&&hrs>lim,gr=late?0:ogGrade(u,x.hk,x.h);return Object.assign(x,{nm:H.nm,og:H.og,gr,late,lim})})}
 function ogStripQuote(S,uid){const u=find(S,uid);if(!u)return null;const M=OGM(),P=ogStripPlan(u),keep=P.filter(x=>x.gr>0),mq=meatQuote(S,u,'carcass'),ab=aboOf(u);
  const est=keep.reduce((a,x)=>a+ogNice(ogPrice(S,x.hk,u.t,x.gr)*M.bm*(ab==='O'?M.O:1)),0);
- return{ok:1,plan:P,keep:keep.length,waste:P.length-keep.length,est,meat:mq.g,kg:mq.kg}}
+ return{ok:1,plan:P,keep:keep.length,waste:P.length-keep.length,est,meat:mq.g,kg:mq.kg,tx:txQuote(S,u,{cut:1})}}
 /* 보관고に入れる 1 つ分 */
 function ogBankPut(S,u,x,hrs){const H=HARV[x.hk],dec=hrs?Math.max(.55,1-hrs/(((OGDEAD[H.og]||1))*4)):1;
  const it={i:(S.ogBankN=(S.ogBankN||0)+1),hk:x.hk,og:H.og,h:Math.max(1,Math.round(x.h*dec)),abo:aboOf(u),t:u.t,from:u.nm,id:u.id,n:x.n,exp:now(S)+(OGKEEP[H.og]||12)*60};
  ogBankOf(S).push(it);return it}
-function ogStrip(S,uid){if(!aOpen(S,'organ'))return aMsg(S,'organ');const u=find(S,uid);if(!u)return{ok:0,msg:S.dorm.some(x=>x.u===uid)?'숙소 아이는 감옥으로 옮긴 뒤':'없음'};
- const Q=ogStripQuote(S,uid),its=[],nm=u.nm,id=u.id;Q.plan.filter(x=>x.gr>0).forEach(x=>its.push(ogBankPut(S,u,x)));
- Q.plan.filter(x=>x.gr>0).forEach(x=>{const L=ogOf(u)[x.og];if(x.side!=null)L[x.side]=null;else L.forEach((s,i)=>{L[i]=null})});
+function ogStrip(S,uid,body){if(!aOpen(S,'organ'))return aMsg(S,'organ');const u=find(S,uid);if(!u)return{ok:0,msg:S.dorm.some(x=>x.u===uid)?'숙소 아이는 감옥으로 옮긴 뒤':'없음'};
+ const Q=ogStripQuote(S,uid),its=[],nm=u.nm,id=u.id,tx=body==='tx'&&Q.tx.ok&&S.gold>=Q.tx.cost,P=Q.plan.filter(x=>x.gr>0&&!(tx&&x.og==='skn'));P.forEach(x=>its.push(ogBankPut(S,u,x)));
+ P.forEach(x=>{const L=ogOf(u)[x.og];if(x.side!=null)L[x.side]=null;else L.forEach((s,i)=>{L[i]=null})});const txr=tx?txMake(S,u,{cut:1}):null;
  dexAdd(S,u.id,'organ');bump(S,'organ');addLog(S,`${nm} 해체 — 장기 ${its.length}개 → 보관고${Q.waste?` · 못 쓰는 것 ${Q.waste}개 폐기`:''}`,'r');
- const m=sendMeat(S,uid,'carcass');return{ok:1,its,waste:Q.waste,meat:m.ok?m.g:0,kg:m.kg||0,nm,id,est:Q.est}}
+ const m=sendMeat(S,uid,'carcass');return{ok:1,its,waste:Q.waste,meat:m.ok?m.g:0,kg:m.kg||0,nm,id,est:Q.est,tx:txr&&txr.ok?txr:null}}
 /* 臓器を抜いた体は고기が減る・値も落ちる（지육は内臓をもとから外すので、効くのは가죽と骨） */
 const OGMASS={hrt:.3,lng:.5,liv:1.5,kid:.15,pan:.1,int:1.8,ute:.08,eye:.01,skn:3.5,bm:.3,stm:.3},OGMASSC={skn:3.5,bm:.3};
 function ogMeatX(S,u){if(!u||!u.og)return{x:1,lost:0,lostC:0,cuts:0};const O=ogOf(u);let lost=0,lostC=0,cuts=0;
  for(const k in ORGANS){const L=O[k];if(!L)continue;const n=L.length;L.forEach(s=>{if(s)return;cuts++;lost+=(OGMASS[k]||0)/n;lostC+=(OGMASSC[k]||0)/n})}
  const sk=ogVal(u,'skn'),x=Math.max(.5,1-.05*cuts)*(sk!=null&&sk<70?.9:1)*(u.sick?.7:1);
  return{x:Math.round(x*100)/100,lost:Math.round(lost*10)/10,lostC:Math.round(lostC*10)/10,cuts}}
+/* ===== 박제（12/22 ユーザー「박제는 장기 판매등을 하고 던전에서 제작 판매하는 방식으로 가자」「장기매매 이후 가죽 벗겨서 하면 되니 가격 정책 정하고」）=====
+   貸し出しではない。臓器を売った後の体から 가죽 を剥ぎ、던전 の 작업대 で作って、VVIP の収集家へ売る。残った体は そのまま 고기 に出せる（1 体から 장기 → 가죽 → 고기）。
+   入口は 3 つ：장기 의뢰 で死ぬ子（orgGive の body='tx'）／해체（ogStrip の body='tx'）／시체 보관소（corpseStuff・死後 24 時間まで＝皮膚の限り OGDEAD.skn）。
+   値の決まり【案】：박제가＝等級の基準値（CFG.tier.base）× TX.k
+        × 가죽（皮膚の状態：우량 1.2・표준 1・한계 0.6・불가 0.25。매질・화상・보름밤 で落ちる＝臓器の表と同じ段）
+        × 흉（臓器を抜いた体は 腹を縫った跡が残る ×0.8。手を付けていない体は ×1）
+        × 외모（looksOf）× 명성（소모품 0.5＝VIP しか買わない・범용 1・네임드 1.5・초월 2＝헌터증 の名札が値）
+        × 신선（死後 6 時間まで 1、24 時間で 0.6。過ぎれば 가죽 が傷んで作れない）
+        × 수요（収集家は少ない：1 つ出すごとに 1/(1+0.5×n)。日ごとに戻る ×0.95＝確 L678「月1」を禁止ではなく値で）× 協会の倍率
+   제작비 TX.cost（定額）・TX.days 日・작업대 TX.seat 台（物の数）。値は 作り始めに決まり、出来上がった日に入る。
+   桁の根拠：臓器の表（피부 표준＝소모품 65・범용 일반 130・네임드 1,550・초월 6,500）より上、숙소 の 박제용 출하（가꾼 산 몸＝値打ち × 2.5〜5）の半分ほど。
+   狙い：소모품 は 赤字（確：庶民は買わない＝禁止ではなく 値で）。범용 일반 は 가죽 が良くて本전。중급から 儲け。네임드・초월 は 1 体が大金（だから 수요 を安い体で潰さない） */
+const TX={k:1.2,days:5,cost:60,seat:1,skin:[.25,.6,1,1.2],scar:.8,fame:{o:.5,r1:1,r2:1,r3:1,b:1.5,g:2},fresh:6,late:24,lateX:.6,sat:.5,decay:.95,min:.3,meatX:.9,karma:.5};
+const TXINN=['hrt','lng','liv','kid','pan','int','ute','stm'],txOf=S=>(S.txq=S.txq||[]),txX=S=>Math.max(TX.min,1/(1+TX.sat*(S.txSat||0)));
+function txQuote(S,u,o){o=o||{};const hrs=o.hrs||0,O=ogOf(u),h=ogVal(u,'skn'),gr=h==null?0:h>=90?3:h>=75?2:h>=60?1:0,opened=!!o.cut||TXINN.some(k=>(O[k]||[]).some(x=>!x)),
+  late=hrs>TX.late,fr=hrs<=TX.fresh?1:Math.max(TX.lateX,1-(1-TX.lateX)*(hrs-TX.fresh)/(TX.late-TX.fresh)),n=txOf(S).length,full=n>=TX.seat,lk=looksOf(u),fm=TX.fame[u.t]||1,dem=txX(S);
+ const g=h==null||late?0:Math.max(1,Math.round(CFG.tier[u.t].base*TX.k*TX.skin[gr]*(opened?TX.scar:1)*lk*fm*fr*dem*aMult(S,u))),lock=aLock(S,'organ');
+ const why=lock?lock:h==null?'가죽 없음':late?'가죽이 상했다':full?'작업대 가득':'';
+ return{ok:!why,why,g,cost:TX.cost,net:g-TX.cost,days:TX.days,gr,grn:OGQ[gr].nm,h:h==null?0:Math.round(h),skinX:TX.skin[gr],scar:opened?TX.scar:1,looks:Math.round(lk*100)/100,fame:fm,fresh:Math.round(fr*100)/100,dem:Math.round(dem*100)/100,n,cap:TX.seat,full:full?1:0}}
+function txMake(S,u,o){const Q=txQuote(S,u,o);if(!Q.ok)return{ok:0,msg:Q.why};if(S.gold<Q.cost)return{ok:0,msg:'자금이 부족합니다'};S.gold-=Q.cost;const L=ogOf(u).skn;if(L)L.forEach((x,i)=>{L[i]=null});
+ S.txSat=(S.txSat||0)+1;txOf(S).push({i:(S.txN=(S.txN||0)+1),id:u.id,nm:u.nm,t:u.t,uu:u.u,g:Q.g,gr:Q.gr,day:S.day,done:S.day+TX.days});bump(S,'tx');
+ addLog(S,`${u.nm} 가죽 → 작업대 · 박제 ${TX.days}일 · −${Q.cost}G`);return{ok:1,g:Q.g,cost:Q.cost,net:Q.net,days:TX.days,nm:u.nm,id:u.id,gr:Q.gr,grn:Q.grn}}
+function txDay(S,R){if(S.txSat){S.txSat*=TX.decay;if(S.txSat<.05)delete S.txSat}const L=txOf(S);if(!L.length)return;
+ S.txq=L.filter(j=>{if(j.done>S.day)return true;S.gold+=j.g;gmv(S,'karma',TX.karma,'박제');dexAdd(S,j.id,'tx');tagAdd(S,{id:j.id,nm:j.nm,t:j.t,u:j.uu},'박제 · VVIP 수집가');bump(S,'txSold');
+  if(R){(R.tx=R.tx||[]).push({id:j.id,nm:j.nm,t:j.t,g:j.g});R.notes.push(`${j.nm} 박제 완성 — VVIP 수집가 · +${j.g} G`)}addLog(S,`${j.nm} 박제 완성 — VVIP 수집가 · +${j.g} G`);return false})}
 /* ── 시체 보관소：ただ死んだ子 ──
    死んでから取れるまでの時間（医学どおり・心と肺は心臓が止まった時点でもう使えない） */
 const OGDEAD={hrt:0,lng:0,liv:.5,pan:.5,int:.5,stm:0,kid:1,ute:1,vag:1,ana:1,thr:1,brn:0,eye:24,skn:24,bm:24},CORPSEMAX=12,CORPSEROT=72;
@@ -1392,11 +1456,14 @@ function corpseQuote(S,i){const c=corpseFind(S,i);if(!c)return null;const M=OGM(
  const est=keep.reduce((a,x)=>a+ogNice(ogPrice(S,x.hk,c.u.t,x.gr)*M.bm*(ab==='O'?M.O:1)),0);
  const MX=ogMeatX(S,c.u),w=weigh(c.u),rot=Math.max(0,1-c.hrs/48),kg=Math.max(.1,Math.round((w.carcass-MX.lostC)*10)/10);
  const meat=c.hrs>=24?0:Math.max(1,Math.round(price(S,{...c.u,int:MEATINT},'meat')*kg/w.kg0*1.36*MX.x*rot));
- return{c,plan:P,keep:keep.length,est,meat,kg,rot:Math.round(rot*100),hrs:c.hrs,mx:MX,fert:corpseFertG(S,c),mana:corpseFertG(S,c)}}
-function corpseTake(S,i){if(!aOpen(S,'organ'))return aMsg(S,'organ');const Q=corpseQuote(S,i);if(!Q)return{ok:0,msg:'없음'};const c=Q.c,its=[];
- Q.plan.filter(x=>x.gr>0).forEach(x=>{its.push(ogBankPut(S,c.u,x,c.hrs));const L=ogOf(c.u)[x.og];if(x.side!=null)L[x.side]=null;else L.forEach((s,k)=>{L[k]=null})});
+ const sk=keep.find(x=>x.og==='skn'),skg=sk?ogNice(ogPrice(S,sk.hk,c.u.t,sk.gr)*M.bm*(ab==='O'?M.O:1)):0;
+ return{c,plan:P,keep:keep.length,est,meat,kg,rot:Math.round(rot*100),hrs:c.hrs,mx:MX,fert:corpseFertG(S,c),mana:corpseFertG(S,c),tx:txQuote(S,c.u,{hrs:c.hrs}),skin:sk?{h:sk.h,gr:sk.gr,g:skg}:null,keepIn:keep.length-(sk?1:0),estIn:est-skg}}
+function corpseTake(S,i,o){if(!aOpen(S,'organ'))return aMsg(S,'organ');const Q=corpseQuote(S,i);if(!Q)return{ok:0,msg:'없음'};const c=Q.c,its=[],noSkin=o&&o.skin===0,only=o&&o.only;
+ Q.plan.filter(x=>x.gr>0&&!(noSkin&&x.og==='skn')&&(!only||x.og===only)).forEach(x=>{its.push(ogBankPut(S,c.u,x,c.hrs));const L=ogOf(c.u)[x.og];if(x.side!=null)L[x.side]=null;else L.forEach((s,k)=>{L[k]=null})});
  if(!its.length)return{ok:0,msg:'쓸 수 있는 장기가 없습니다'};dexAdd(S,c.u.id,'organ');bump(S,'organ');
- addLog(S,`${c.u.nm} 시체 — 장기 ${its.length}개 → 보관고 (죽은 지 ${c.hrs}시간)`);return{ok:1,its,nm:c.u.nm,id:c.u.id,est:Q.est}}
+ addLog(S,`${c.u.nm} 시체 — 장기 ${its.length}개 → 보관고 (죽은 지 ${c.hrs}시간)`);return{ok:1,its,nm:c.u.nm,id:c.u.id,est:only==='skn'?(Q.skin?Q.skin.g:0):noSkin?Q.estIn:Q.est}}
+/* 시체 の 가죽 を 작업대 へ（박제）。体は 보관소 に残る＝そのあと 도축장 にも出せる */
+function corpseStuff(S,i){const c=corpseFind(S,i);if(!c)return{ok:0,msg:'없음'};return txMake(S,c.u,{hrs:c.hrs})}
 function corpseMeat(S,i){const Q=corpseQuote(S,i);if(!Q)return{ok:0,msg:'없음'};if(!Q.meat)return{ok:0,msg:'너무 오래됐다 — 도축장이 받지 않는다'};
  const c=corpseDrop(S,i);S.gold+=Q.meat;S.market.meat=Math.max(CFG.marketMin,(S.market.meat||0)-CFG.exits.meat.drop);dexAdd(S,c.u.id,'meat');
  addLog(S,`${c.u.nm} 시체 → 도축장 지육 ${Q.kg}kg · +${Q.meat}G${Q.mx.cuts?` (적출 흔적 ×${Q.mx.x})`:''}`);return{ok:1,g:Q.meat,kg:Q.kg,nm:c.u.nm,id:c.u.id,mx:Q.mx}}
@@ -1486,59 +1553,222 @@ const BGOODS=(typeof window!=='undefined'&&window.BODYGOODS)||require('./body/go
 function bodyGoods(S,u){return u?BGOODS.goods(bodyTL(S,u).body):[]}
 function bodyEv(S,u){return u&&u.btl?u.btl.body.ev:[]}
 function bodyForecast(S,u,days){if(!u||!u.btl)return null;return BTL.forecast(u.btl,24*(days||30),[24*7,24*(days||30)])}
-/* ===== 12/22 쇼장（直営のショー場）。ユーザー「간수가 인간세계에 쇼장을 만들어서 운영」「협회와 협의하여 돈벌이 수단으로」
-   「협회 의뢰 뿐 아니라 직접 운영하는 것도 오픈되게 사자제의 받은후」「쇼장도 점점 업그레이드 가능하게, 협회와 관계에 따라 더 수입이 많아지고」
-   「쇼도 다양하게 올릴수 있게하고 유저가 선택해서」「(얀데레) 쇼에 판매했을때 반응이 좋아서 비싸게 팔림」。企画_ショー場.md。数は全部 案 ===== */
-const HALLAT=40,HALLCUT=.3;      /* 使者が話を持ってくる関係／協会の取り分 */
-const HALL=[{nm:'천막 무대',seat:40,g:2000,rel:40},{nm:'소극장',seat:80,g:6000,rel:50},{nm:'극장',seat:150,g:15000,rel:60},{nm:'대극장',seat:300,g:35000,rel:75},{nm:'VVIP 전용관',seat:500,g:80000,rel:90}];
-/* 演目：lv＝要る舞台の段／die＝出た子は戻らない／m＝値打ちに掛ける倍／dur＝내구の減り／ls＝稽古（lesson）／br＝교배 훈련／cg＝絵のコード（この順）／gen＝絵のジャンル */
+/* ===== 12/22 쇼장・연회（人間の世界で自分の判を開く）。企画_ショー場.md。数は全部 案 =====
+   ユーザー：「그 간수가 인간세계에 쇼장을 만들어서 운영」「협회와 협의하여 돈벌이 수단으로」「협회 의뢰 뿐 아니라 직접 운영하는 것도 오픈되게 사자제의 받은후」
+   「쇼장도 점점 업그레이드 가능하게, 협회와 관계에 따라 더 수입이 많아지고」「쇼도 다양하게 올릴수 있게하고 유저가 선택해서」「너무 쇼도 자주하면 수입이 떨어지게」
+   「쇼 처음 할때도 비용들고 그 비용 대비 수익률 나오고 연회는 더 많은 돈이들고 대신 더 많은 돈을 벌수도 있게」
+   「쇼도 쇼에 출품하면 돈이 안들고 연회도 그냥 출장 보내주면 돈 안들고 우리가 연회 개최 하면 돈들고」「연회는 우리가 기획하는거고」
+   「쇼는 협회와 관계가 좋아질수록 좋은거지 그리고 초대장도 발송하고, 협회 간부별로 좋아하는 스타일이 있게 하고」
+   「거기서 갑자기 협회 간부가 저 히로인 사고 싶다거나 그냥 한번 죽는거 보고싶다 이러면서 돈을 뿌리기도 하는 시스템으로」
+   「많은사람이 와야 성공이 아니라 초대한 간부들이 만족을 하면 성공인거지」「이런 히로인을 준비했으니 이 간부들을 부르면 성공적으로 연회를 해서 돈이 들어오겠지 이런 부분도 고민하는 맛」
+   「거기에 맞춰서 숙소 낮은 레벨 애들 훈련시키던가 우리에 있는애들 훈련시켜서 보내는거고」
+   ＝ 人の判に出す（출품・출장）は 비용 無し／自分で開く（쇼장 の 쇼・연회 개최）は 비용 が掛かる。
+     金を落とすのは 협회 간부。간부 ごとに 취향（종목＋스타일）が有り、それに合う子を 연습 させて出すと 만족 して 금일봉 を置く。手も出す（매입／요구）。 */
+const HALLAT=0,HALLCUT=.3;      /* 使者が話を持ってくる関係（12/22：密約そのものが引き金なので 0）／協会の取り分（客席の수입 から） */
+const HALL=[{nm:'천막 무대',seat:40,g:2000,rel:0},{nm:'소극장',seat:80,g:6000,rel:50},{nm:'극장',seat:150,g:15000,rel:60},{nm:'대극장',seat:300,g:35000,rel:75},{nm:'VVIP 전용관',seat:500,g:80000,rel:90}];
+/* 종목（연회 の 부품）：kind＝종류（여흥・처형・요리・거래）／min＝掛かる分／hp＝솜씨 は 건강（稽古の要らない 종목）／glv＝연회 で要る舞台の段（無ければ lv）／gone＝居なくなるが死なない（경매）／gala＝연회 だけ
+   lv＝要る舞台の段／die＝出た子は戻らない（처분）／m＝値打ちに掛ける倍（客席の수입）／c・cv＝준비비（舞台の分・その子の値打ちの分）／dur＝내구の減り／ls＝稽古（lesson）／br＝교배 훈련／cg＝絵のコード（この順）／gen＝絵のジャンル */
 const HSHOW={
- mast:{nm:'자위 쇼',lv:1,die:0,m:.18,dur:20,ls:'mast',cg:['SL2_walk','SL2_walkLine','SL2_dispMast','SL2_market'],gen:['auction']},
- beast:{nm:'이종 교배 쇼',lv:2,die:0,m:.3,dur:35,br:1,gen:['breeding'],
+ mast:{nm:'자위 쇼',kind:'여흥',min:30,lv:1,die:0,m:.18,c:1,cv:.04,dur:20,ls:'mast',cg:['SL2_walk','SL2_walkLine','SL2_dispMast','SL2_market'],gen:['auction']},
+ beast:{nm:'이종 교배 쇼',kind:'여흥',min:45,lv:2,die:0,m:.3,c:2,cv:.07,dur:35,br:1,gen:['breeding'],
   cg:['SEQ_HH_01_drag','SEQ_HH_p_chain','SEQ_HH_v_lick','SEQ_HH_03xy','SEQ_HH_v_knot','SEQ_HH_v_cumback','SEQ_HH_p_bench','SEQ_HH_b05_prone','SEQ_HH_b06_anal','SEQ_HH_b11_fella'],
   cg2:['SEQ_ZS_01_drag','SEQ_ZS_b01_strap','SEQ_ZS_p_chain','SEQ_ZS_b02_lick','SEQ_ZS_b04_in','SEQ_ZS_b05_prone','SEQ_ZS_b06_anal','SEQ_ZS_b08_spit','SEQ_ZS_b07_legsup','SEQ_ZS_b10_after']},
- choke:{nm:'교살 쇼',lv:3,die:1,m:2.2,ls:'choke',gen:['strangle'],
+ choke:{nm:'교살 쇼',kind:'처형',min:30,lv:3,die:1,m:2.2,c:3,cv:.35,ls:'choke',gen:['strangle'],
   cg:['ST_d0a_wait_glass','ST_d0f_present_glass','ST_d0g_tease_glass','ST_p2_deep_glass','ST_p5_grope_glass','ST_d1_tight','ST_d1b_struggle','ST_d2_fade','ST_d3_dead','ST_d4_finale']},
- feast:{nm:'만찬 쇼',lv:4,die:1,m:2.8,cg:['SL1_wash','SL2_prep','SL2_cookA','SL2_ovenS1','SL2_ovenS2','SL2_ovenS3','SL2_ovenS4','SL2_ovenS5','SL2_prepCooked','SL2_tableR'],gen:['auction']}};
+ feast:{nm:'만찬 쇼',dish:'주요리',kind:'요리',min:90,hp:1,lv:4,glv:1,die:1,m:2.8,c:4,cv:.45,cg:['SL1_wash','SL2_prep','SL2_cookA','SL2_ovenS1','SL2_ovenS2','SL2_ovenS3','SL2_ovenS4','SL2_ovenS5','SL2_prepCooked','SL2_tableR'],gen:['auction']},
+ /* 연회 だけの 종목（gala:1）。絵は今ある分：개복＝organ（人の手のメス）／초벌구이＝roast（火の上に吊る）／경매＝auction の行進と市 */
+ cut:{nm:'개복',gala:1,kind:'처형',min:40,hp:1,lv:3,die:1,m:2.2,c:3,cv:.35,gen:['organ'],cg:['SK_org1_teary','SK_org2_photo','SK_org3_what','SK_org4_scream','SK_org5_dead']},
+ grill:{nm:'초벌구이',gala:1,kind:'요리',min:60,hp:1,lv:1,die:1,m:2.4,c:3,cv:.4,gen:['roast','spit_series'],cg:['RR0_raw','RR1_roast','RR2_board1111','SR6_served']},
+ sale:{nm:'경매',gala:1,kind:'거래',min:20,hp:1,lv:1,die:0,gone:1,m:1,c:1,cv:.05,gen:['auction'],cg:['SL2_walk','SL2_walkLine','SL2_market']}};
 const HWANT={o:20,r1:30,r2:50,r3:80,b:200,g:500};   /* その級を売り切るのに要る客席 */
-/* 열기（客の熱）12/22 ユーザー「너무 쇼도 자주하면 수입이 떨어지게」：最近 HEATD 日の公演 1 回ごとに −0.1、同じ演目ならもう −0.1。下限 HEATMIN。休めば戻る。止めはしない */
+/* 준비비：上げる時に先に払う。舞台の段の分（HRUN×c）＋その子の値打ちの分（value×cv＝衣装・警護）。수익률＝(入る金−비용)÷비용 */
+const HRUN=[20,30,40,60,80];
+const hallCost=(S,u,k)=>{const h=S.hall,X=HSHOW[k];return h&&h.lv&&X?Math.round(HRUN[h.lv-1]*X.c+value(u)*X.cv):0};
+const roiOf=(g,c)=>c>0?Math.round((g-c)/c*1000)/1000:0;
+/* 열기（客席の熱）：最近 HEATD 日の 쇼 1 回ごとに −0.1、同じ 종목 ならもう −0.1、同じ日にもう 1 回は −0.3。下限 HEATMIN。休めば戻る。止めはしない */
 const HEATD=7,HEATMIN=.2;
 const hallLog=S=>((S.hall||{}).log||[]).filter(x=>S.day-x[0]<HEATD);
-const hallHeat=(S,k)=>{const L=hallLog(S),same=k?L.filter(x=>x[1]===k).length:0;return Math.max(HEATMIN,Math.round((1-.1*(L.length+same))*100)/100)};
-function hallOf(S){const h=S.hall;if(!h)return null;return{lv:h.lv,L:h.lv>0?HALL[h.lv-1]:null,nx:HALL[h.lv]||null,n:h.n||0,sum:h.sum||0,today:h.day===S.day,last:h.last||null,heat:hallHeat(S),wk:hallLog(S).length}}
-/* 使者の申し出：密約のあと 関係 HALLAT で 1 回だけ。受けると 쇼장の札が開く（建てるのは別） */
-function hallNews(S){if(!S.pact||S.hall||(S.rel||0)<HALLAT)return null;S.hall={lv:0,d:S.day,n:0,sum:0};addLog(S,'협회의 사자 — 지상에 쇼장을 내자고 제의했다');return{who:'협회의 사자',img:'N03_envoy'}}
-function hallUp(S){const h=S.hall;if(!h)return{ok:0,msg:'협회의 제의가 아직 없습니다'};const nx=HALL[h.lv];if(!nx)return{ok:0,msg:'더 넓힐 수 없습니다'};if((S.rel||0)<nx.rel)return{ok:0,msg:`협회 관계 ${nx.rel} 필요`};if(S.gold<nx.g)return{ok:0,msg:`자금이 부족합니다 (필요: ${nx.g} G)`};S.gold-=nx.g;h.lv++;addLog(S,`쇼장 — ${nx.nm} ${h.lv===1?'개장':'증축'} · −${nx.g} G`);return{ok:1,lv:h.lv,nm:nx.nm,g:nx.g}}
+const hallHeat=(S,k)=>{const L=hallLog(S),same=k?L.filter(x=>x[1]===k).length:0,td=L.filter(x=>x[0]===S.day).length;return Math.max(HEATMIN,Math.round((1-.1*(L.length+same)-.3*td)*100)/100)};
+function hallOf(S){const h=S.hall;if(!h)return null;return{lv:h.lv,L:h.lv>0?HALL[h.lv-1]:null,nx:HALL[h.lv]||null,n:h.n||0,gn:h.gn||0,tn:h.tn||0,sum:h.sum||0,today:hallLog(S).filter(x=>x[0]===S.day).length,last:h.last||null,heat:hallHeat(S),wk:hallLog(S).length,cap:h.lv>0?INVCAP[h.lv-1]:0}}
+/* 使者の申し出：密約を結んだ次の日に 1 回だけ（帰した使者が協会の返事を持って戻る）。受けると 쇼장の札が開く（建てるのは別）。
+   12/22 ユーザー「쇼와 연회는 사자와 밀약을 맺고 그래서 진행되는거」→ 前の「関係 40 で申し出」はやめた。천막 무대 も関係 0 で建つ（育つのは関係しだい） */
+function hallNews(S){if(!S.pact||S.hall||(S.rel||0)<HALLAT||S.day<=(S.pactDay||0)||S.day<(S.envAt||0))return null;S.hall={lv:0,d:S.day,n:0,sum:0};addLog(S,'협회의 사자 — 지상에 쇼장을 내자고 제의했다');return{who:'협회의 사자',v:envV(S)}}
+function hallUp(S){const h=S.hall;if(!h)return{ok:0,msg:'협회의 제의가 아직 없습니다'};const nx=HALL[h.lv];if(!nx)return{ok:0,msg:'더 넓힐 수 없습니다'};if((S.rel||0)<nx.rel)return{ok:0,msg:`협회 관계 ${nx.rel} 필요`};if(S.gold<nx.g)return{ok:0,msg:`자금이 부족합니다 (필요: ${nx.g} G)`};S.gold-=nx.g;h.lv++;if(h.lv===1)h.tripAt=S.day+2;addLog(S,`쇼장 — ${nx.nm} ${h.lv===1?'개장':'증축'} · −${nx.g} G`);return{ok:1,lv:h.lv,nm:nx.nm,g:nx.g}}
 const hallPrac=(u,X)=>X.ls?Math.min(8,lsN(u,X.ls)):X.br?Math.min(8,Math.floor(Object.values(u.breed||{}).reduce((a,b)=>a+b,0)/2)):0;
-/* 収入＝値打ち × 演目 × 客席の埋まり × 協会との関係 × 客の反応（稽古・얀데레）。3 割は協会 */
-/* 돌발（VVIP の気まぐれ）12/22 ユーザー「자위쇼 하다가도 vvip가 사갈수도 있고 갑자기 저년 한번 배갈라봐라 이런것도 발생할수 있게해」「(돌아옴 퍼센트) 그것도 있고」
-   戻る演目でも必ず戻るとは限らない。돌아옴 %＝1 −（買われる＋殺せと言われる）。舞台が大きい・인기 がある・얀데레 ほど目に付く。級が低いほど「殺せ」、高いほど「買う」。値は VVIP が払う。数は 案 */
-const HEVB=[.04,.06,.08,.10,.12],HEVKILL={o:.7,r1:.6,r2:.5,r3:.4,b:.25,g:.15},HEVBUYM=2.5,HEVKILLM=1.5,
- HEVK={cut:{nm:'개복',w:3},choke:{nm:'교살',w:1},roast:{nm:'통구이',w:1}};
-function hallRisk(S,u,k){const X=HSHOW[k],h=S.hall;if(!X||!h||!h.lv)return null;if(X.die)return{back:0,buy:0,kill:0};
- const p=Math.min(.5,HEVB[h.lv-1]+.02*(u.pop||0)+(u.yan?.05:0)),kill=Math.round(p*HEVKILL[u.t]*1000)/1000,buy=Math.round((p-kill)*1000)/1000;return{back:Math.round((1-buy-kill)*1000)/1000,buy,kill}}
-function hallQuote(S,u,k){const X=HSHOW[k],H=hallOf(S);if(!X||!H||!H.L)return null;const pop=u.pop||0,v=value(u)*X.m*looksOf(u)*(1+.2*pop),pr=hallPrac(u,X),want=Math.round(HWANT[u.t]*(1+.15*pop)),fill=Math.min(1,H.L.seat/want),rel=1+(S.rel||0)/100,
-  react=(X.ls||X.br?(pr?1+.1*pr:.6):1)*(u.yan?2:1),   /* 稽古の要る演目は 稽古 0 回だと客が冷める（×0.6）。止めはしない */
-  heat=hallHeat(S,k),gross=Math.round(v*fill*rel*react*heat),cut=Math.round(gross*HALLCUT);
- const R=hallRisk(S,u,k),vv=value(u)*rel*(u.yan?2:1);
- return{ok:H.lv>=X.lv,k,seat:H.L.seat,want,aud:Math.round(Math.min(H.L.seat,want)*heat),fill,pr,react,heat,yan:!!u.yan,gross,cut,g:gross-cut,back:R.back,pBuy:R.buy,pKill:R.kill,buyG:Math.round(vv*HEVBUYM),killG:Math.round(vv*HEVKILLM)}}
+/* 客席の수입 の元：値打ち×종목×顔×인기×관계×稽古×얀데레 */
+const showVal=(S,u,X)=>{const pr=hallPrac(u,X),react=(X.ls||X.br?(pr?1+.1*pr:.6):1)*(u.yan?2:1);return value(u)*X.m*looksOf(u)*(1+.2*(u.pop||0))*(1+(S.rel||0)/100)*react};
+/* ===== 협회 간부（金を落とす客）=====
+   12/22 ユーザー「의사가 어케 간부가 되누… 좀 간부면 간부답게 가자」→ 의사・브로커・사자 を幹部に充てるのをやめ、協会の役員にした：
+   재무이사（金庫番。売れる物を見る目＝자위 쇼・매입）／사무총장（協会の宴を仕切る美食家＝주요리・개복）／감찰국장（懲戒と処分＝교살 쇼・교살）／협회장（頂点＝이종 교배 쇼・매입）。
+   顔は 협회장（N02）だけ有る。残り 3 人は 素材リクエスト.md に依頼（N06_assoc_finance・N07_assoc_secretary・N08_assoc_inspector）。届いたら img に名前を入れるだけ。無い間は頭文字の丸。
+   rel＝この関係で半分の確率で来る（関係が上がるほど来る。+30 で必ず）／pay＝만족 した時に置く 금일봉 の元（초대장 の値はその INVC＝4 割。쇼 は 연회 の 2 割の商い）
+   pk＝好きな 종목／like＝好きな 스타일（特性。1 つでも合えば合う）／act＝手を出す時にする事（buy＝매입・cut＝개복・choke＝교살）
+   만족（0〜100）＝스타일 30 ＋（好きな 종목 なら 30＋솜씨 40／他の 종목 なら 솜씨 20）。솜씨＝연습 5 回で満点（자위・교살＝숙소 の稽古／교배＝우리 の 교배 훈련 10 回）、주요리 は 건강（50% 以下は 0）。
+   70 以上＝만족（금일봉 ×1）・90 以上＝대만족（×1.6）・40 以上＝보통（×0.2＝초대장 の元が取れない）・それ未満＝불만（0）。
+   → 「この 간부 を呼ぶなら、こういう子を こう仕込んで出す」が主人公の考え所。等級は少ししか効かない（GRADEM）＝숙소 の低い子・우리 の子を仕込んで出せる。
+   w＝종목 ごとの好み（3＝大好き・2＝好き・1＝どうでもいい・0＝嫌い。재무이사 は「商品を殺すのは惜しい」＝처형 が嫌い）／pat＝인내（分。これを過ぎると 기분 が下がり、やがて帰る）
+   点（その出し物 1 つの受け。0〜100）＝스타일 30 ＋ 종목 10×好み ＋ 솜씨 40×SW[好み]（SW＝0・.5・.75・1）。大好きな 종목 は今までの式と同じ。50 点が「可もなく不可もなく」。
+   hand＝体のエンジン（body/out.js CLIENT）の客の型。今は決め打ち、外出エンジンに繋ぐ時の対応 ===== */
+const EXEC={
+ fin:{nm:'재무이사',img:null,rel:10,pay:1500,pat:150,w:{mast:3,beast:2,choke:0,cut:0,feast:2,grill:1,sale:3},act:'buy',pk:'mast',like:['거유','유명인'],host:'재무이사의 별장',hand:'협회간부'},
+ sec:{nm:'사무총장',img:null,rel:30,pay:2500,pat:240,w:{mast:2,beast:1,choke:2,cut:2,feast:3,grill:3,sale:1},act:'cut',pk:'feast',like:['살집','튼튼'],host:'사무총장의 만찬회',hand:'베는손'},
+ insp:{nm:'감찰국장',img:null,rel:45,pay:2500,pat:150,w:{mast:1,beast:2,choke:3,cut:3,feast:1,grill:2,sale:1},act:'choke',pk:'choke',like:['반항','꿋꿋'],host:'감찰국장의 야회',hand:'조르는손'},
+ chair:{nm:'협회장',img:'N02_assoc_chairman',rel:65,pay:6000,pat:120,w:{mast:2,beast:3,choke:1,cut:1,feast:2,grill:1,sale:2},act:'buy',pk:'beast',like:['가녀림','순종'],host:'협회장의 저택',hand:'다정한손'}},
+ EXK=Object.keys(EXEC),EXDROP=.15,ACTP=[.02,.2],INVCAP=[1,2,3,4,4],HALLP=[1,1.3,1.7,2.2,3],PLACE={show:.2,gala:1,trip:.5},TRIPP=1.5,INVC=.4,GRADEM={o:.5,r1:.85,r2:1,r3:1.2,b:1.6,g:2},EXD=7,
+ SATW={prog:30,style:30,skill:40},SATN=10,SATL=[{nm:'불만',at:0,m:0},{nm:'보통',at:40,m:.2},{nm:'만족',at:70,m:1},{nm:'대만족',at:90,m:1.6}],HEVBUYM=2.5,HEVKILLM=1.5,HEVK={cut:{nm:'개복'},choke:{nm:'교살'}};
+const r3=v=>Math.round(v*1000)/1000,c01=v=>Math.max(0,Math.min(1,v));
+const exAtt=(S,e)=>Math.max(.05,Math.min(1,Math.round(((S.rel||0)-EXEC[e].rel+30)/60*100)/100));
+const exLike=(e,u)=>{const T=traits(u);return EXEC[e].like.some(t=>T.includes(t))?1:0};
+/* 간부 の飽き：うちの 쇼・연회 に来てから EXD 日は 来にくい（来た日 0 → EXD 日で元どおり）。초대장 は出せる（止めない）が、来なければ値は戻らない＝同じ人を続けて呼ぶと損
+   12/22：金を細らせる形（下限 40%）だと 대만족 の子を並べて同じ日に何度も開くのが得になった → 참석 を下げる形に直した */
+const exHeat=(S,e)=>{const x=((S.hall||{}).exd||{})[e],d=x==null?99:S.day-x;return d>=EXD?1:Math.round(d/EXD*100)/100};
+const exCome=(S,e,on)=>on?Math.max(.05,r3(exAtt(S,e)*exHeat(S,e))):r3(exAtt(S,e)*EXDROP*exHeat(S,e));
+const skillOf=(u,k)=>HSHOW[k].hp?c01((u.dur/u.durMax-.5)*2):Math.min(1,hallPrac(u,HSHOW[k])/5);
+const SW=[0,.5,.75,1],exW=(e,k)=>{const w=(EXEC[e].w||{})[k];return w!=null?w:EXEC[e].pk===k?3:1};
+const exSat=(e,u,k)=>{const w=exW(e,k);return Math.max(0,Math.min(100,Math.round((exLike(e,u)?SATW.style:0)+SATW.prog*w/3+SATW.skill*SW[w]*skillOf(u,k))))};
+const satLv=s=>s>=SATL[3].at?3:s>=SATL[2].at?2:s>=SATL[1].at?1:0;
+/* その日の機嫌で 만족 は ±SATN 振れる。P＝4 段それぞれの確率 */
+const satP=s=>{const lo=s-SATN,hi=s+SATN,B=[-1e9,SATL[1].at,SATL[2].at,SATL[3].at,1e9];return SATL.map((_,i)=>r3(Math.max(0,Math.min(hi,B[i+1])-Math.max(lo,B[i]))/(2*SATN)))};
+const satM=s=>satP(s).reduce((a,p,i)=>a+p*SATL[i].m,0);
+/* ===== 간부 が 차림 を順に見る（12/22 ユーザー「연회 과정도 좀 리얼하게 해서 다 부품화 한다음 조립 가능하고 몇시간인지」「유동적으로 고객들이 반응하게도 로직으로 짜봐」）=====
+   차림＝종목（부품）を順に並べた物。간부 は 1 つ見るたびに 기분（0〜100）が動き、その場で金を撒き（즉석 の 금일봉）、気に入らなければ席を立つ。終わりの 기분 が 만족 の段になり、마무리 の 금일봉 を置く。
+   연회：기분 は MOOD0（50＝普通）から始まり、出し物ごとに (点−50)×UPK（50 点以上）／×DNK（50 点未満＝退屈は軽い）だけ動く。同じ 종목 の 2 回目からは効きが落ちる（REP）。
+     その人の 인내（居られる分。舞台が良いほど長く居る COMF）を過ぎて終わる出し物は見ずに先に帰る（귀가。そこまでの 기분 で払う）。
+     기분 が LEAVE 未満になったら怒って席を立つ（퇴장＝불만）。2 つ以上見た時、最後に見た物が 70 点以上なら 여운 ＋ENDB、40 点未満なら −ENDB。
+     ＝ 満点の出し物で ＋15・嫌いな物で −10。1 皿では 보통 止まり、好きな物を 2 つで 만족、3 つで 대만족。嫌いな物・退屈な物が続くと下がる。早く帰る人の好物は前に置く。
+   쇼・출장（出し物 1 つ）：만족＝その出し物の点＝前の式のまま。
+   金：즉석＝財布 × TH × (点−50)/50 × REP ×（처분 の出し物は KILLT）／마무리＝財布 × FIN[段]（一番気に入った出し物の子の等級で）。財布＝pay × 場 × 舞台の格 × (1＋関係/100)。
+   その子の等級：戻る出し物は GRADEM（少ししか効かない＝숙소 の低い子・우리 の子を仕込んで出せる）／처분 の出し物は GRADEK（네임드 3・초월 8＝使い切る値）。요리 は顔（体重）を見ない。 */
+const GALAH=[100,200,400,800,1600],GALAN=6,GAP=10,REP=[1,.6,.4,.3],COMF=[1,1.1,1.2,1.35,1.5],MOOD0=50,UPK=.3,DNK=.2,LEAVE=25,ENDB=5,DENYP=15,
+ TH=.25,KILLT=1.5,FIN=[0,.1,.6,1.2],SALEM=[0,1.5,2.2,3,3.5],SALEAT=60,RIVM=.25,GRADEK={o:.5,r1:.85,r2:1,r3:1.3,b:3,g:8},NSN=20;
+const exScale=(S,e,place)=>EXEC[e].pay*PLACE[place]*(place==='trip'?TRIPP:HALLP[((S.hall||{}).lv||1)-1])*(1+(S.rel||0)/100);
+const girlM=(u,X)=>(X&&X.die?GRADEK:GRADEM)[u.t]*(X&&X.kind==='요리'?1:looksOf(u))*(u.yan?2:1);
+const mktOf=(S,u)=>value(u)*(1+(S.rel||0)/100)*looksOf(u)*(u.yan?2:1);   /* 시세＝値打ち × 関係 × 顔 × 얀데레。경매・매입・요구 の元 */
+const exPay=(S,e,u,place,k)=>Math.round(exScale(S,e,place)*girlM(u,k?HSHOW[k]:null));
+const patOf=(S,e,place)=>Math.round(EXEC[e].pat*(place==='gala'?COMF[((S.hall||{}).lv||1)-1]:1));
+const invG=(S,e,place)=>Math.round(EXEC[e].pay*PLACE[place]*INVC*HALLP[((S.hall||{}).lv||1)-1]);
+const invOf=(inv,cap)=>[...new Set((inv||[]).filter(e=>EXEC[e]))].slice(0,cap);
+/* 간부 1 人が items＝[{u,k}] を順に見る。n＝その日の機嫌（−SATN〜＋SATN）。x＝金の倍（지명 など）
+   戻り＝{steps:[出し物ごと {s 点,rep,mood その後の 기분,d 動き,thr 즉석 の金,left 1＝怒って帰る,t 終わりの分}｜null＝もう居ない],mood,lv,top 一番気に入った出し物,left 0｜1 怒って｜2 黙って,thr,fs 마무리 の元,fin,tip} */
+function guestWalk(S,e,items,place,n,x){const sc=exScale(S,e,place)*(x||1),gala=place==='gala',pat=patOf(S,e,place),cnt={},steps=[];n=n||0;
+ let t=0,m=gala?MOOD0+n:0,left=0,thr=0,top=-1,ts=-1,seen=0,ls=50;
+ items.forEach((it,i)=>{const X=HSHOW[it.k],c=cnt[it.k]||0,rep=REP[Math.min(REP.length-1,c)];cnt[it.k]=c+1;t+=(X.min||30)+(i?GAP:0);
+  if(left){steps.push(null);return}
+  if(gala&&seen&&t>pat){left=2;steps.push(null);return}
+  const s0=exSat(e,it.u,it.k),s=gala?s0:Math.max(0,Math.min(100,Math.round(s0+n))),m2=gala?Math.max(0,Math.min(100,m+(s>=50?UPK:DNK)*(s-50)*rep)):s,
+   g=X.gone?0:Math.round(sc*TH*Math.max(0,(s-50)/50)*rep*(X.die?KILLT:1)*girlM(it.u,X)),lf=gala&&Math.round(m2)<LEAVE?1:0;
+  steps.push({s,rep,mood:Math.round(m2),d:Math.round(m2)-Math.round(m),thr:g,left:lf,t});thr+=g;m=m2;seen++;ls=s;if(s>ts){ts=s;top=i}if(lf)left=1});
+ if(gala&&left!==1&&seen>1)m=Math.max(0,Math.min(100,m+(ls>=70?ENDB:ls<40?-ENDB:0)));
+ const mood=Math.round(m),lv=left===1?0:satLv(mood),fs=top>=0?sc*girlM(items[top].u,HSHOW[items[top].k]):0,fin=Math.round(fs*FIN[lv]);return{steps,mood,lv,top,left,thr,fs,fin,tip:thr+fin}}
+/* 見立て：간부 1 人 × 차림。att＝居る確率／sat・lv＝機嫌が普通の日の 만족／P＝4 段それぞれの確率／pay＝마무리 の元／exp＝金の期待値（機嫌の振れを NSN 点で均す） */
+function exRow(S,e,items,place,att,inv,x){const E=EXEC[e];if(!items.length)return{e,nm:E.nm,inv:inv?1:0,att,x:x||1,top:-1,sat:0,lv:0,P:[1,0,0,0],pay:0,exp:0,steps:[],thr:0,fin:0,left:0};
+ const w=guestWalk(S,e,items,place,0,x),P=[0,0,0,0];let m=0;for(let k=0;k<NSN;k++){const a=guestWalk(S,e,items,place,(-1+(2*k+1)/NSN)*SATN,x);P[a.lv]+=1/NSN;m+=a.tip/NSN}
+ return{e,nm:E.nm,inv:inv?1:0,att,x:x||1,top:w.top,sat:w.mood,lv:w.lv,P:place==='gala'?P.map(r3):satP(w.mood),pay:Math.round(w.fs),exp:Math.round(att*m),steps:w.steps,thr:w.thr,fin:w.fin,left:w.left}}
+/* 귀환 %＝その子に どの 간부 も手を出さない確率。스타일 が合う子ほど、機嫌が良い 간부 ほど手を出す（×(0.5＋기분/100)）。x＝人の屋敷では大胆 */
+const actP=(e,u,x,mood)=>Math.min(.6,ACTP[exLike(e,u)]*(x||1)*(mood==null?1:.5+mood/100));
+function exRisk(rows,u,x,i){let stay=1,buy=0,kill=0;rows.forEach(r=>{const st=r.steps&&i!=null?r.steps[i]:null;if(i!=null&&r.steps&&r.steps.length&&!st)return;const p=r.att*actP(r.e,u,x,st?st.mood:null);if(EXEC[r.e].act==='buy')buy+=stay*p;else kill+=stay*p;stay*=1-p});return{back:r3(stay),buy:r3(buy),kill:r3(kill)}}
+const evPay=(S,e,u,place,m)=>Math.round(value(u)*(1+(S.rel||0)/100)*(u.yan?2:1)*m+exPay(S,e,u,place)*.5);
+/* 1 回振る。戻り＝{G:[간부ごと{came,sat,lv,tip,thr,fin,steps,left}],tips,evs:[出し物ごと ev|null]}
+   ev＝매입・요구（その子は居なくなる）／낙찰・유찰（경매）／거절（opt.deny＝手を出されても断る。その 간부 の 기분 −DENYP）。同じ子を欲しがる人がもう居れば値が競り上がる（×(1＋RIVM×人数)）。
+   opt.force＝検査・見本用：'none'＝呼んだ人は来て見立てどおり・誰も手を出さない／'buy'・'cut'・'choke'＝その事をする 간부 が最初の子に必ずする */
+function exPlay(S,rows,items,place,x,opt){const f=opt&&opt.force,deny=opt&&opt.deny,G=[],evs=items.map(()=>null);
+ rows.forEach(r=>{const g={e:r.e,nm:r.nm,inv:r.inv,came:0,sat:0,lv:0,tip:0,thr:0,fin:0,fs:0,top:r.top,steps:[],left:0};G.push(g);g.came=f?(r.inv||r.att>=1||EXEC[r.e].act===f?1:0):rng(S)<r.att?1:0;if(!g.came||!items.length)return;
+  const w=guestWalk(S,r.e,items,place,f?0:(rng(S)*2-1)*SATN,r.x),k=f?1:.8+.4*rng(S);g.sat=w.mood;g.lv=w.lv;g.top=w.top;g.left=w.left;g.fs=w.fs*k;g.steps=w.steps.map(s=>s?Object.assign({},s,{thr:Math.round(s.thr*k)}):null);
+  g.thr=g.steps.reduce((a,s)=>a+(s?s.thr:0),0);g.fin=Math.round(g.fs*FIN[g.lv]);g.tip=g.thr+g.fin});
+ let done=0;items.forEach((it,i)=>{const X=HSHOW[it.k],here=G.filter(g=>g.came&&g.steps[i]);
+  if(X.gone){const B=here.filter(g=>g.steps[i].s>=SALEAT).sort((a,b)=>b.steps[i].s-a.steps[i].s||EXEC[b.e].pay-EXEC[a.e].pay);
+   evs[i]=B.length?{t:'sale',nm:'낙찰',by:B[0].e,who:B[0].nm,riv:B.length-1,g:Math.round(mktOf(S,it.u)*SALEM[Math.min(4,B.length)])}:{t:'pass',nm:'유찰',g:0};if(B.length)B[0].act=1;return}
+  if(X.die||it.u.dur<=X.dur)return;   /* 처분 の出し物・倒れる子には手を出さない */
+  for(const g of here){const E=EXEC[g.e],hit=f?(f===E.act&&!done):rng(S)<actP(g.e,it.u,x,g.steps[i].mood);if(!hit)continue;done=1;
+   if(deny){g.deny=(g.deny||0)+1;g.sat=Math.max(0,g.sat-DENYP);g.lv=g.left===1?0:satLv(g.sat);g.fin=Math.round(g.fs*FIN[g.lv]);g.tip=g.thr+g.fin;evs[i]={t:'deny',nm:'거절',by:g.e,who:E.nm,g:0};break}
+   const riv=here.filter(o=>o!==g&&exLike(o.e,it.u)).length,m=1+RIVM*riv;g.act=1;
+   evs[i]=E.act==='buy'?{t:'buy',nm:'매입',by:g.e,who:E.nm,riv,g:Math.round(evPay(S,g.e,it.u,place,HEVBUYM)*m)}:{t:'kill',k:E.act,nm:HEVK[E.act].nm,by:g.e,who:E.nm,riv,g:Math.round(evPay(S,g.e,it.u,place,HEVKILLM)*m)};break}});
+ const h=S.hall;if(place!=='trip'){h.exd=h.exd||{};G.forEach(g=>{if(g.came)h.exd[g.e]=S.day})}
+ return{G,tips:G.reduce((a,g)=>a+g.tip,0),evs}}
+const hallRows=(S,u,k,inv)=>EXK.map(e=>{const on=inv.includes(e);return exRow(S,e,[{u,k}],'show',exCome(S,e,on),on)});
+function hallRisk(S,u,k,inv){const X=HSHOW[k],H=hallOf(S);if(!X||!H||!H.L)return null;if(X.die)return{back:0,buy:0,kill:0};if(u.dur!=null&&u.dur<=X.dur)return{back:0,buy:0,kill:0,worn:1};   /* 내구 が足りない子も上げられる。倒れて戻らない（止めない・先に 귀환 0% を見せる） */
+ return exRisk(hallRows(S,u,k,invOf(inv,H.cap)),u,1,0)}
+/* 쇼장 の 쇼：客席の수입（자리 の値 × 埋まり × 열기 − 協会の取り分）＋ 간부 の 금일봉（期待値）。수익률＝(수입＋금일봉 − 비용)÷비용 */
+function hallQuote(S,u,k,inv){const X=HSHOW[k],H=hallOf(S);if(!X||!H||!H.L)return null;inv=invOf(inv,H.cap);const pop=u.pop||0,pr=hallPrac(u,X),want=Math.round(HWANT[u.t]*(1+.15*pop)),fill=Math.min(1,H.L.seat/want),heat=hallHeat(S,k),
+  gross=Math.round(showVal(S,u,X)*fill*heat),cut=Math.round(gross*HALLCUT),ex=hallRows(S,u,k,inv),tip=ex.reduce((a,r)=>a+r.exp,0),R=hallRisk(S,u,k,inv),cost=hallCost(S,u,k)+inv.reduce((a,e)=>a+invG(S,e,'show'),0);
+ return{ok:H.lv>=X.lv,k,inv,ex,seat:H.L.seat,want,aud:Math.round(Math.min(H.L.seat,want)*heat),fill,pr,skill:skillOf(u,k),heat,yan:!!u.yan,gross,cut,g:gross-cut,cost,tip,net:gross-cut+tip-cost,roi:roiOf(gross-cut+tip,cost),back:R.back,worn:R.worn||0,pBuy:R.buy,pKill:R.kill}}
 const hallCand=S=>{const R=reserved(S);return[...S.dorm,...S.jail,...S.pen].filter(u=>!R.has(u.u))};
 const hallGone=(S,u)=>{const i=S.dorm.indexOf(u);if(i>=0)S.dorm.splice(i,1);else take(S,u.u)};
-/* opt.can＝絵のある「殺せ」の種類（画面が渡す）／opt.force＝検査用（'none'・'buy'・'cut'・'choke'・'roast'） */
-function hallShow(S,uid,k,opt){opt=opt||{};const h=S.hall,X=HSHOW[k];if(!h||!h.lv)return{ok:0,msg:'쇼장 개장 전입니다'};if(!X)return{ok:0};if(h.lv<X.lv)return{ok:0,msg:`${HALL[X.lv-1].nm}부터 가능합니다`};if(h.day===S.day)return{ok:0,msg:'오늘 쇼는 끝났습니다'};
- const u=hallCand(S).find(x=>x.u===uid);if(!u)return{ok:0,msg:'올릴 히로인이 없습니다'};if((u.busyT||0)>now(S))return{ok:0,msg:`다른 일을 하는 중입니다 (${left(S,u.busyT)} 남음)`};if(!X.die&&u.dur<=X.dur)return{ok:0,msg:'내구가 부족합니다'};
- const q=hallQuote(S,u,k);S.gold+=q.g;h.day=S.day;h.log=hallLog(S);h.log.push([S.day,k]);h.n=(h.n||0)+1;h.sum=(h.sum||0)+q.g;h.last={d:S.day,k,nm:u.nm,id:u.id,g:q.g};relUp(S,1);gmv(S,'karma',X.die?2:.5,'쇼장');dexAdd(S,u.id,'show');bump(S,'show');
- let ev=null;
- if(X.die){hallGone(S,u);tagAdd(S,u,`${X.nm} 무대에서`);addLog(S,`쇼장 — ${u.nm} · ${X.nm} · 관객 ${q.aud} · +${q.g} G · 처분`)}
- else{const r=rng(S),f=opt.force,t=f?(f==='none'?null:f==='buy'?'buy':'kill'):r<q.pKill?'kill':r<q.pKill+q.pBuy?'buy':null;
-  if(t==='kill'){const K=Object.keys(HEVK),C2=(opt.can||[]).filter(x=>HEVK[x]),P=C2.length?C2:K;let kk=f&&HEVK[f]?f:null;if(!kk){let w=rng(S)*P.reduce((a,x)=>a+HEVK[x].w,0);kk=P.find(x=>(w-=HEVK[x].w)<0)||P[0]}
-   ev={t,k:kk,nm:HEVK[kk].nm,g:q.killG}}
-  else if(t==='buy')ev={t,nm:'매입',g:q.buyG};
-  if(ev){S.gold+=ev.g;h.sum+=ev.g;h.ev=(h.ev||0)+1;hallGone(S,u);gmv(S,'karma',t==='kill'?1.5:.5,'쇼장');tagAdd(S,u,t==='kill'?`쇼 도중 VVIP 요구 · ${ev.nm}`:'쇼 도중 VVIP 매입');
-   addLog(S,`쇼장 — ${u.nm} · ${X.nm} · 돌발 ${t==='kill'?`VVIP 요구(${ev.nm})`:'VVIP 매입'} · +${q.g+ev.g} G`)}
-  else{u.dur=Math.max(1,u.dur-X.dur);u.shame=Math.max(0,(u.shame||0)-10);u.pop=Math.min(5,(u.pop||0)+1);u.busyT=now(S)+DUR.night;addLog(S,`쇼장 — ${u.nm} · ${X.nm} · 관객 ${q.aud} · +${q.g} G`)}}
- return{ok:1,k,nm:u.nm,id:u.id,t:u.t,die:X.die,g:q.g,gross:q.gross,cut:q.cut,aud:q.aud,seat:q.seat,heat:q.heat,yan:q.yan,pn:X.nm,ev}}
-const API={HALL,HSHOW,HALLAT,HALLCUT,hallOf,hallNews,hallUp,hallQuote,hallCand,hallShow,hallHeat,hallRisk,HEVK,stoveNeed,stoveDay,stoveWood,burnKcal,YEAR,WINTER,STOVE,isWinter,calOf,stoveOn,stoveLeft,stoveDays,stoveBurn,bodyGoods,bodyTL,bodyWant,bodyDay,bodyRead,bodyEv,bodyForecast,sheet,RULES,VIEW,ruleSum,viewX,vitalDay,milkQ,milkWear,milkLeft,MILKW,MILKGR,MSTG,MIND,mindStage,mindRate,mindDay,MILKP,MILKDRUG,milkCap,milkX,milkList,lacOn,milkYield,milkG,milkSet,milkDrug,milkDay,sickDay,SICK,dungX,coldDays,ogStripPlan,ogStripQuote,ogStrip,ogMeatX,corpseOf,corpseAdd,corpseQuote,corpseTake,corpseMeat,corpseFert,fertX,fertSatDay,OGDEAD,ogPrice,ogPriceTable,ogMktX,ogSatAdd,ogSatDay,ogSellQuote,ogSell,ogFit,ogWar,ogCureCost,ogCure,ogBankOf,ogTake,orgQuoteBank,orgGiveBank,ogGraftQuote,ogGraft,ogRejDay,ogSeen,OGSHIP,OGKEEP,OGVIS,ogCut,bulkArmyTo,ORGANS,HARV,OGX,OGQ,FEEDKIND,feedKind,setFeedKind,aboOf,aboOk,ogOf,ogVal,ogHit,ogRegen,ogFail,ogDay,ogSlot,ogGrade,ogSheet,DLV,dLv,dLvOf,rtOpen,rtNeed,dormLvUp,dLine,DMR,ROUT,NSTG,nStage,obeNm,dmList,dmScan,dmWatch,visit,routine,nightServe,trainWar,warTips,RB_ON,soulMax,soulThr,soulOk,soulList,rbReq,RBB,aimG,RB,rbL,rbCost,rbGain,rbOpen,rbBuy,rebirth,ngPlus,condPrev,DIFF,DF,setDiff,isNight,AIM,aimOk,aimFree,owM,TT,titleScan,ACTS,TRAITS,trFx,finV,finNm,finReq,finGrant,tgrp,BRN,trMul,vetGain,meatBy,CUTOFF,eraOf,TREAS,DOMG,wardenPw,warNeed,warYield,KPW,heroPw,NOBGEN,NOBARMY,warReal,warFoe,warOurs,warOdds,warApply,orgOf,orgNew,orgIn,orgQuote,orgGive,orgRefuse,orgDay,ORGCYC,ORGDUE,ORGX,ORGLOW,ORGREL,ORGWHO,ONAX,ONAXT,ONADEV,holeAvg,aMult,envOf,AGATE,ASTEP,aNeed,aOpen,aLock,relNews,relUp,ARELUP,BULKT,BULKKG,BULKMANA,FERT,PENROT,PENDIE,bulkOf,bulkStart,bulkIn,bulkPull,bulkPut,penOut,penRot,bulkWants,bulkHeads,bulkKg,bulkMana,bulkQuote,bulkMass,penN,penAll,penCond,penAdd,penDay,flyTick,penMix,facStress,lendRisk,LENDDIE,forceOf,moonPlan,moonBulk,moonPenCap,LABKIND,LABCYC,labLitter,labSlots,tqAdd,coopRoom,slotsOf,facRoom,KEEPG,keepOf,labOf,labQuote,labPut,labDay,tqOf,captEat,captFree,STORYONLY,bmStage,BMDAY,BMPOW,BMP,HERD,herdOf,tameOf,herdTrain,PREQ,preqOf,preqHave,preqTick,preqFill,slavePay,pool,wageOf,eatRisk,feedPut,fullAt,feedAt,dispOut,WORK,apt,duelOk,TRIBX,GOAL,goalNm,setGoal,goalCheck,sellOrKeep,ledger,looksOf,topNm,shipNm,boostCost,boost,paths,wornOf,grownOf,NOWEAR,prepOf,SHIP,shipQuote,ship:(S,u,k)=>{const r=ship(S,u,k);if(r.ok&&SHIP[k]&&SHIP[k].assoc)relUp(S,3);return r},warChest,ORDER,orderBoard,orderPick,orderFill:(S,i)=>{const o=orderBoard(S).L[i],r=orderFill(S,i);if(r.ok&&o&&ORDER[o.k]&&ORDER[o.k].assoc)relUp(S,3);return r},CPOOL,contestList,contestOn,contestDone,CONTEST,contestNow,contestScore,contestBar,contestEnter:(S,u,k)=>{const kk=k||contestNow(S),r=contestEnter(S,u,k);if(r.ok&&CONTEST[kk]&&CONTEST[kk].assoc)relUp(S,2);return r},conqCap,PAIR,mateAlive,pairMult,GUILD,comboOf,ARRIVE,REGYEAR,regOpen,tagAdd,BARTER,barter,showPaper,fiefSet,LORD,extend,appoint,ransomPay,trainCost,orderDie,conq,conqNm,useEat,inspect,alienUse,USE,usePrev,useHer,BMCAT,useDrug,bmOf,bmBuy,bmSellQuote,bmSell,useHeal,SKILL,sk,skPt,skUp,BLOOD,rankOf,HILEND,hiQuote,hiLend,facLv,facCost,facUp,dispCap,DISP,dispOf,dispYield,dispatch,recall,verdictQuote,verdict:(S,u)=>{const r=verdict(S,u);if(r.ok)relUp(S,2);return r},alienCap,gateQuote,gateRaid,alienTame,alienSend,castleQuote,castle,nobleGift,SEATS,seatOn,MONTH,monthEv,DEXK,FEAST,feastOn,SPECIAL,specialHave,special,mateOf,yanRate,twoOne,fdef,fdefDay,guildOf,GUILDS,REGG,alertOf,alertAdd,coalOf,coalMult,WORKX,workAt,workJob,fortOf,fortCut,fortTerr,rationOf,rationCap,rationUse,nurseCut,gangOf,gangSet,dormCap,MEST,meOf,meSpend,sortieCap,HEADS,coopOf,coopAdd,coopStage,coopMult,giftScore,gift,bribe,bribeCost,allyPower,moonOn,moonOf,moonNm,moonCap,moonGive,TRUTH,setTv,ENVOY,envoy,REGION,sortiePlan,sortieQuote,sortie,GSLOT,smelt,equip,unequip,reforge,gearOf,worth,MEATFORM,favOf,FEEDLV,feedLv,setFeedLv,feedCost,BODYACT,bodyAct,bodyOf,bodyTick,meatQuote,sendMeat,tierOf,now,clock,left,DUR,tick,quests,questCheck,QDEF,KILLCG,KILL,PREF,prefM,larderOf,daily,VETM,SPECP,HEROB,VETCAP,heroesOf,heroPct,specOf,spawnSpec,feedSpec,weigh,BODY,autoOf,setAuto,headNeed,vetOf,fullOf,troopCost,upkeep,dormUpOf,dormUpSum,makeUnit,eatNow,stockCap,stockN,eatPlan,PARTS,DIET,dietPct,dietNm,parts,body,MANA,meat,meatNeed,meatHave,EAT,liqOf,setLiq,buyLiquor,FOODPCT,foodOf,foodBonus,feedTroop,reserved,CARRY,setCarry,carryOf,setLead,TROOP,MAPS,BOSS,SYN,warInfo,enemies,canPlace,place,lanes,buyTroop,deckOf,setSlot,synergy,startBattle,order,turn,endBattle,night,bestow,seat,loyStage,fighter,traits,condCalc,condCost,condLine,temper,STAGE,LEND,sellItem,buyStone,item,SNM,condBlock,TRAIN,COND,train,trainPrev,cond,talk,feed,power,lend,lendPrice,CFG,newGame,endDay,send,tribute,eat,toDorm,toJail,setEntry,value,price,best,forecast,idleLoss,quotaNeed,slotsUsed,need,tierOf};
+/* 出た後：처분 の 종목・내구 切れ・간부 の 매입／요구・경매 の 낙찰 なら居なくなる。そうでなければ 내구・수치・인기 が動いて戻る。金は呼び手が足す */
+function hallAfter(S,u,X,ev,place){const h=S.hall,worn=!X.die&&!X.gone&&u.dur<=X.dur;
+ if(X.die){hallGone(S,u);tagAdd(S,u,`${place} · ${X.dish&&place!=='쇼'?X.dish:X.nm}`);return null}
+ if(X.gone){if(ev&&ev.t==='sale'){hallGone(S,u);tagAdd(S,u,`${place} 경매 · ${ev.who} 낙찰`)}else u.busyT=now(S)+DUR.night;return ev||null}
+ if(worn){hallGone(S,u);tagAdd(S,u,`${place} 도중 쓰러졌다`);return{t:'worn',nm:'과로',g:0}}
+ if(ev&&ev.t!=='deny'){h.ev=(h.ev||0)+1;hallGone(S,u);gmv(S,'karma',ev.t==='kill'?1.5:.5,'쇼장');tagAdd(S,u,ev.t==='kill'?`${place} 도중 ${ev.who} 요구 · ${ev.nm}`:`${place} 도중 ${ev.who} 매입`);return ev}
+ u.dur=Math.max(1,u.dur-X.dur);u.shame=Math.max(0,(u.shame||0)-10);u.pop=Math.min(5,(u.pop||0)+1);u.busyT=now(S)+DUR.night;return ev||null}
+const evLog=ev=>!ev?'':ev.t==='worn'?' · 과로':ev.t==='kill'?` · ${ev.who} 요구(${ev.nm})`:ev.t==='sale'?` · ${ev.who} 낙찰`:ev.t==='pass'?' · 유찰':ev.t==='deny'?` · ${ev.who} 요구 거절`:` · ${ev.who} 매입`;
+/* opt.inv＝초대장 を出す 간부（舞台の段で人数の上限）／opt.deny＝手を出されても断る／opt.force＝検査用 */
+function hallShow(S,uid,k,opt){opt=opt||{};const h=S.hall,X=HSHOW[k];if(!h||!h.lv)return{ok:0,msg:'쇼장 개장 전입니다'};if(!X||X.gala)return{ok:0};if(h.lv<X.lv)return{ok:0,msg:`${HALL[X.lv-1].nm}부터 가능합니다`};
+ const u=hallCand(S).find(x=>x.u===uid);if(!u)return{ok:0,msg:'올릴 히로인이 없습니다'};if((u.busyT||0)>now(S))return{ok:0,msg:`다른 일을 하는 중입니다 (${left(S,u.busyT)} 남음)`};
+ const q=hallQuote(S,u,k,opt.inv);if(S.gold<q.cost)return{ok:0,msg:`자금이 부족합니다 (필요: ${q.cost} G)`};
+ h.day=S.day;h.log=hallLog(S);h.log.push([S.day,k]);h.n=(h.n||0)+1;h.last={d:S.day,k,nm:u.nm,id:u.id,g:q.g};gmv(S,'karma',X.die?2:.5,'쇼장');dexAdd(S,u.id,'show');bump(S,'show');
+ const A=exPlay(S,q.ex,[{u,k}],'show',1,opt);relUp(S,1);const ev=hallAfter(S,u,X,A.evs[0],'쇼'),gain=q.g+A.tips+(ev?ev.g:0);S.gold+=gain-q.cost;h.sum=(h.sum||0)+gain-q.cost;
+ addLog(S,`쇼장 — ${u.nm} · ${X.nm} · 관객 ${q.aud}${X.die?' · 처분':''}${A.tips?` · 금일봉 ${A.tips}`:''}${evLog(ev)} · +${gain} G · 비용 ${q.cost} G`);
+ return{ok:1,k,nm:u.nm,id:u.id,t:u.t,die:X.die,g:q.g,gross:q.gross,cut:q.cut,aud:q.aud,seat:q.seat,heat:q.heat,yan:q.yan,pn:X.nm,ev,guests:A.G,tips:A.tips,gain,cost:q.cost,roi:roiOf(gain,q.cost)}}
+/* ===== 연회 출장（간부 の屋敷の宴へ 1 匹出すだけ）。비용 無し。의뢰 は 쇼장 を開いた後、前の 의뢰 が片付いてから (7−段) 日ごと。知り合いの 간부（참석 30% 以上）から来る。使者が伝えに来る。
+   主人が欲しがるのは自分の好きな 종목（사무총장 は 주요리＝처분）。誰を送るかが主人公の選び：만족 すれば 금일봉、스타일 が合う子は 手も出されやすい（人の屋敷なので ×TRIPRISK）。
+   지명＝名指しの子を送れば 금일봉 ×TRIPNAME。불만 なら関係が下がる ===== */
+const TRIPRISK=1.5,TRIPDUE=3,TRIPNAME=1.5;
+const tripGap=S=>Math.max(2,7-((S.hall||{}).lv||1));
+function tripOf(S){const h=S.hall;if(!h||!h.lv)return null;const t=h.trip;return t&&!t.done&&S.day<=t.due?t:null}
+function tripDay(S){const h=S.hall;if(!h||!h.lv)return;const t=h.trip;
+ if(t&&(t.done||S.day>t.due)){if(!t.done)addLog(S,`연회 출장 — ${EXEC[t.host].host}의 의뢰가 지나갔다`);h.tripAt=S.day+tripGap(S);h.trip=null}
+ if(!h.trip&&S.day>=(h.tripAt||0)&&S.day>=(S.envAt||0)){const H=EXK.filter(e=>exAtt(S,e)>=.3),host=H.length?H[ri(S,0,H.length-1)]:EXK[0],st=hallCand(S).filter(u=>(u.pop||0)>=2),nm=st.length&&rng(S)<.3?st[ri(S,0,st.length-1)]:null;
+  h.trip={d:S.day,due:S.day+TRIPDUE,host,k:EXEC[host].pk,name:nm?nm.u:null,nameNm:nm?nm.nm:null,isNew:1};h.tripN=(h.tripN||0)+1;addLog(S,`연회 출장 — ${EXEC[host].host}에서 의뢰가 왔다`)}}
+function tripQuote(S,u){const t=tripOf(S);if(!t||!u)return null;const X=HSHOW[t.k],named=t.name===u.u?1:0,row=exRow(S,t.host,[{u,k:t.k}],'trip',1,1,named?TRIPNAME:1),worn=!X.die&&u.dur<=X.dur?1:0,R=X.die||worn?{back:0,buy:0,kill:0}:exRisk([row],u,TRIPRISK,0);
+ return{k:t.k,host:t.host,ex:[row],sat:row.sat,lv:row.lv,pay:row.pay,tip:row.exp,g:row.exp,named,pr:hallPrac(u,X),skill:skillOf(u,t.k),die:X.die,back:R.back,worn,pBuy:R.buy,pKill:R.kill}}
+function tripGo(S,uid,opt){opt=opt||{};const h=S.hall,t=tripOf(S);if(!t)return{ok:0,msg:'의뢰가 없습니다'};const u=hallCand(S).find(x=>x.u===uid);if(!u)return{ok:0,msg:'보낼 히로인이 없습니다'};
+ if((u.busyT||0)>now(S))return{ok:0,msg:`다른 일을 하는 중입니다 (${left(S,u.busyT)} 남음)`};
+ const X=HSHOW[t.k],q=tripQuote(S,u),E=EXEC[t.host],A=exPlay(S,q.ex,[{u,k:t.k}],'trip',TRIPRISK,opt),g0=A.G[0];t.done=1;h.tn=(h.tn||0)+1;gmv(S,'karma',X.die?2:.5,'연회 출장');bump(S,'trip');dexAdd(S,u.id,'show');
+ if(g0.lv>=2)relUp(S,2);else if(g0.lv===1)relUp(S,1);else S.rel=Math.max(0,(S.rel||0)-1);
+ const ev=hallAfter(S,u,X,A.evs[0],'연회'),gain=A.tips+(ev?ev.g:0);S.gold+=gain;h.sum=(h.sum||0)+gain;
+ addLog(S,`연회 출장 — ${E.host} · ${X.dish||X.nm} ${u.nm} · ${SATL[g0.lv].nm}${evLog(ev)} · +${gain} G`);
+ return{ok:1,k:t.k,pn:X.dish||X.nm,host:E.host,hostK:t.host,hostNm:E.nm,img:E.img,u:u.u,id:u.id,nm:u.nm,die:X.die,named:q.named,sat:g0.sat,lv:g0.lv,lvNm:SATL[g0.lv].nm,tips:A.tips,gain,ev,guests:A.G}}
+/* ===== 使者を断って粉砕機へ（12/22 ユーザー「거절하고 사자 갈아버리는 것도 추가하고」）=====
+   密約の後の使者（窓口）が持って来た話（쇼장 の申し出・출장 の 의뢰）を断り、その場で粉砕機に掛ける。止めない。
+   値【案】：協会関係 −ENVGR.rel／カルマ ＋2（既定「협회 사절이 죽었다」）／ゴブリン ＋4（既定：使者の処分）。もう 1 人の顔の使者が ENVGR.d 日後に窓口を継ぐ。その間 의뢰 は来ない。
+   쇼장 の申し出を断った時は、次の使者がまた申し出る（何度でも）。密約は切れない */
+const ENVGR={rel:10,d:3,karma:2,gob:4};
+function envGrind(S,what){if(!S.pact)return{ok:0};const v=envV(S),h=S.hall;if(what==='hall'){if(!h||h.lv)return{ok:0};S.hall=null}else if(what==='trip'){if(!h||!tripOf(S))return{ok:0};h.trip=null;h.tripAt=S.day+Math.max(ENVGR.d,tripGap(S))}else return{ok:0};
+ S.troops.gob=(S.troops.gob||0)+ENVGR.gob;gmv(S,'karma',ENVGR.karma,'협회 사절이 죽었다');S.rel=Math.max(0,(S.rel||0)-ENVGR.rel);S.pactV=v===2?3:2;S.envN=(S.envN||0)+1;S.envAt=S.day+ENVGR.d;bump(S,'envGrind');
+ addLog(S,`협회의 사자 — ${what==='hall'?'쇼장 제의':'출장 의뢰'}를 거절하고 분쇄기로 보냈다 · 관계 −${ENVGR.rel} · 고블린 +${ENVGR.gob}`,'r');return{ok:1,what,v,next:S.pactV,rel:-ENVGR.rel,gob:ENVGR.gob,karma:ENVGR.karma,d:ENVGR.d}}
+/* ===== 연회 개최（こちらが宴を企画して開く）。場所＝自分の 쇼장。초대장 を出す 간부 と 차림（종목 を順に GALAN 個まで）を主人公が組む。
+   客席は関係ない。入る金＝来た 간부 の 금일봉（즉석＋마무리）＋ 경매 の 낙찰 ＋ 매입・요구 の値。
+   비용＝개최비（GALAH／時間 × 宴の長さ。最低 1 時間）＋ 초대장（接待込み＝財布の元の 4 割）＋ 出し物ごとの 준비비。時間＝종목 の分の合計＋幕間 GAP 分。
+   結果：来た 간부 が全員 만족 以上＝성공（全員 대만족＝대성공）／誰か 불만＝실패（関係が下がる）。止めない ===== */
+const GALAR=[{nm:'불참',rel:0},{nm:'실패',rel:-2},{nm:'무난',rel:1},{nm:'성공',rel:3},{nm:'대성공',rel:5}];
+const galaLv=X=>X.glv||X.lv;
+const galaMin=items=>items.reduce((a,it,i)=>a+(HSHOW[it.k].min||30)+(i?GAP:0),0);
+/* P＝{items:[{u:uid,k}…順番どおり],inv:[간부…],deny:0|1}。k＝HSHOW の鍵（여흥 mast・beast／처형 choke・cut／요리 feast・grill／거래 sale） */
+function galaItems(S,P){const h=S.hall,L=hallCand(S),used=new Set(),out=[];((P||{}).items||[]).forEach(x=>{if(!x||out.length>=GALAN)return;const u=L.find(y=>y.u===x.u),X=HSHOW[x.k];if(!u||!X||used.has(u.u)||h.lv<galaLv(X))return;used.add(u.u);out.push({u,k:x.k})});return out}
+/* 경매 の見立て：入札しそうな人（その子の点が SALEAT 以上）が居る確率から */
+function saleExp(S,it,i,ex){const B=ex.filter(r=>r.steps[i]&&r.steps[i].s>=SALEAT),n=B.length;let e=0;for(let m=1;m<1<<n;m++){let p=1,c=0;B.forEach((r,j)=>{if(m>>j&1){p*=r.att;c++}else p*=1-r.att});e+=p*SALEM[Math.min(4,c)]}return{g:Math.round(mktOf(S,it.u)*e),n,p:r3(1-B.reduce((a,r)=>a*(1-r.att),1))}}
+function galaQuote(S,P){const h=S.hall;if(!h||!h.lv)return null;P=P||{};const items=galaItems(S,P),inv=invOf(P.inv,INVCAP[h.lv-1]),ex=inv.map(e=>exRow(S,e,items,'gala',exCome(S,e,1),1)),min=galaMin(items),
+  base=Math.round(GALAH[h.lv-1]*Math.max(60,min)/60),prep=items.reduce((a,it)=>a+hallCost(S,it.u,it.k),0),invS=inv.reduce((a,e)=>a+invG(S,e,'gala'),0),cost=base+invS+prep;let sale=0;
+  const rows=items.map((it,i)=>{const X=HSHOW[it.k],worn=!X.die&&!X.gone&&it.u.dur<=X.dur?1:0,R=X.die||worn||X.gone?{back:0,buy:0,kill:0}:exRisk(ex,it.u,1,i),sg=X.gone?saleExp(S,it,i,ex):null;if(sg)sale+=sg.g;
+   return{u:it.u.u,id:it.u.id,nm:it.u.nm,t:it.u.t,k:it.k,pn:X.dish||X.nm,kind:X.kind,min:X.min||30,die:X.die,gone:X.gone?1:0,worn,back:sg?r3(1-sg.p):R.back,pBuy:R.buy,pKill:R.kill,skill:skillOf(it.u,it.k),sale:sg?sg.g:0,bid:sg?sg.n:0,
+    exp:Math.round(ex.reduce((a,r)=>a+(r.steps[i]?r.att*r.steps[i].thr:0),0)+(sg?sg.g:0)),
+    re:ex.map(r=>r.steps[i]?{e:r.e,s:r.steps[i].s,d:r.steps[i].d,mood:r.steps[i].mood,thr:r.steps[i].thr,left:r.steps[i].left}:null)}}),
+  tip=ex.reduce((a,r)=>a+r.exp,0)+sale,dead=rows.filter(r=>r.die||r.worn).length,
+  pOk=ex.length&&items.length?r3(ex.reduce((a,r)=>a*(1-r.att+r.att*(r.P[2]+r.P[3])),1)-ex.reduce((a,r)=>a*(1-r.att),1)):0;   /* 성공 の確率＝来た人が全員 만족 以上（誰も来ないのは除く） */
+ return{inv,items:rows,n:rows.length,ex,min,base,invG:invS,prep,cost,tip,sale,dead,pOk,net:tip-cost,roi:roiOf(tip,cost)}}
+function galaGo(S,P,opt){opt=Object.assign({},opt||{});if((P||{}).deny)opt.deny=1;const h=S.hall;if(!h||!h.lv)return{ok:0,msg:'쇼장 개장 전입니다'};const items=galaItems(S,P),q=galaQuote(S,P);if(!items.length)return{ok:0,msg:'차림이 비었습니다'};if(!q.inv.length)return{ok:0,msg:'초대장을 보내지 않았습니다'};
+ for(const it of items)if((it.u.busyT||0)>now(S))return{ok:0,msg:`다른 일을 하는 중입니다 (${left(S,it.u.busyT)} 남음)`};
+ if(S.gold<q.cost)return{ok:0,msg:`자금이 부족합니다 (필요: ${q.cost} G)`};
+ const A=exPlay(S,q.ex,items,'gala',1,opt),came=A.G.filter(g=>g.came),res=!came.length?0:came.some(g=>g.lv===0)?1:came.every(g=>g.lv===3)?4:came.every(g=>g.lv>=2)?3:2,RS=GALAR[res];
+ h.gd=S.day;h.gn=(h.gn||0)+1;bump(S,'gala');if(RS.rel>0)relUp(S,RS.rel);else if(RS.rel<0)S.rel=Math.max(0,(S.rel||0)+RS.rel);
+ let evG=0;const out=items.map((it,i)=>{const X=HSHOW[it.k],o={u:it.u.u,id:it.u.id,nm:it.u.nm,t:it.u.t,k:it.k,pn:X.dish||X.nm,kind:X.kind,min:X.min||30,die:X.die,ev:null,gone:0,
+   re:came.map(g=>g.steps[i]?{e:g.e,nm:g.nm,s:g.steps[i].s,d:g.steps[i].d,mood:g.steps[i].mood,thr:g.steps[i].thr,left:g.steps[i].left}:{e:g.e,nm:g.nm,out:1})};
+  dexAdd(S,it.u.id,'show');gmv(S,'karma',X.die?2:.5,'연회');o.ev=hallAfter(S,it.u,X,A.evs[i],'연회');if(X.die||(o.ev&&o.ev.t!=='deny'&&o.ev.t!=='pass'))o.gone=1;if(o.ev)evG+=o.ev.g||0;return o});
+ const gain=A.tips+evG,dead=out.filter(o=>o.die||(o.ev&&(o.ev.t==='kill'||o.ev.t==='worn'))).length;S.gold+=gain-q.cost;h.sum=(h.sum||0)+gain-q.cost;
+ addLog(S,`연회 개최 — ${RS.nm} · ${A.G.map(g=>g.came?`${g.nm} ${SATL[g.lv].nm}`:`${g.nm} 불참`).join(' · ')}${out.map(o=>evLog(o.ev)).join('')} · +${gain} G · 비용 ${q.cost} G`);
+ return{ok:1,res,resNm:RS.nm,rel:RS.rel,guests:A.G,tips:A.tips,evG,gain,cost:q.cost,roi:roiOf(gain,q.cost),rows:out,inv:q.inv,min:q.min,dead}}
+const API={teachQuote,teachSeats,TEACHUSE,TEACHBUY,TEACHV,TEACHCOMP,TEACHCAP,TX,txOf,txX,txQuote,txMake,txDay,corpseStuff,envV,envGrind,ENVGR,EXEC,EXK,INVCAP,EXDROP,ACTP,HALLP,PLACE,GRADEM,GRADEK,SATL,SATN,SATW,EXD,GALAH,GAP,REP,COMF,TH,KILLT,FIN,SALEM,SALEAT,LEAVE,DENYP,MOOD0,UPK,DNK,ENDB,SW,exW,exScale,patOf,mktOf,girlM,guestWalk,galaMin,galaLv,actP,evPay,INVC,invG,GALAN,GALAR,TRIPRISK,TRIPNAME,exAtt,exCome,exLike,exHeat,exSat,exPay,exRow,exRisk,satP,satM,satLv,skillOf,hallPrac,showVal,galaItems,galaQuote,galaGo,hallCost,tripOf,tripDay,tripQuote,tripGo,tripGap,HALL,HSHOW,HALLAT,HALLCUT,hallOf,hallNews,hallUp,hallQuote,hallCand,hallShow,hallHeat,hallRisk,HEVK,stoveNeed,stoveDay,stoveWood,burnKcal,YEAR,WINTER,STOVE,isWinter,calOf,stoveOn,stoveLeft,stoveDays,stoveBurn,bodyGoods,bodyTL,bodyWant,bodyDay,bodyRead,bodyEv,bodyForecast,sheet,RULES,VIEW,ruleSum,viewX,vitalDay,milkQ,milkWear,milkLeft,MILKW,MILKGR,MSTG,MIND,mindStage,mindRate,mindDay,MILKP,MILKDRUG,milkCap,milkX,milkList,lacOn,milkYield,milkG,milkSet,milkDrug,milkDay,sickDay,SICK,dungX,coldDays,ogStripPlan,ogStripQuote,ogStrip,ogMeatX,corpseOf,corpseAdd,corpseQuote,corpseTake,corpseMeat,corpseFert,fertX,fertSatDay,OGDEAD,ogPrice,ogPriceTable,ogMktX,ogSatAdd,ogSatDay,ogSellQuote,ogSell,ogFit,ogWar,ogCureCost,ogCure,ogBankOf,ogTake,orgQuoteBank,orgGiveBank,ogGraftQuote,ogGraft,ogRejDay,ogSeen,OGSHIP,OGKEEP,OGVIS,ogCut,bulkArmyTo,ORGANS,HARV,OGX,OGQ,FEEDKIND,feedKind,setFeedKind,aboOf,aboOk,ogOf,ogVal,ogHit,ogRegen,ogFail,ogDay,ogSlot,ogGrade,ogSheet,DLV,dLv,dLvOf,rtOpen,rtNeed,dormLvUp,dLine,DMR,ROUT,NSTG,nStage,obeNm,dmList,dmScan,dmWatch,visit,routine,nightServe,trainWar,warTips,RB_ON,soulMax,soulThr,soulOk,soulList,rbReq,RBB,aimG,RB,rbL,rbCost,rbGain,rbOpen,rbBuy,rebirth,ngPlus,condPrev,DIFF,DF,setDiff,isNight,AIM,aimOk,aimFree,owM,TT,titleScan,ACTS,TRAITS,trFx,finV,finNm,finReq,finGrant,tgrp,BRN,trMul,vetGain,meatBy,CUTOFF,eraOf,TREAS,DOMG,wardenPw,warNeed,warYield,KPW,heroPw,NOBGEN,NOBARMY,warReal,warFoe,warOurs,warOdds,warApply,orgOf,orgNew,orgIn,orgQuote,orgGive,orgRefuse,orgDay,ORGCYC,ORGDUE,ORGX,ORGLOW,ORGREL,ORGWHO,ONAX,ONAXT,ONADEV,holeAvg,aMult,envOf,AGATE,ASTEP,aNeed,aOpen,aLock,relNews,relUp,ARELUP,BULKT,BULKKG,BULKMANA,FERT,PENROT,PENDIE,bulkOf,bulkStart,bulkIn,bulkPull,bulkPut,penOut,penRot,bulkWants,bulkHeads,bulkKg,bulkMana,bulkQuote,bulkMass,penN,penAll,penCond,penAdd,penDay,flyTick,penMix,facStress,lendRisk,LENDDIE,forceOf,moonPlan,moonBulk,moonPenCap,LABKIND,LABCYC,labLitter,labSlots,tqAdd,coopRoom,slotsOf,facRoom,KEEPG,keepOf,labOf,labQuote,labPut,labDay,tqOf,captEat,captFree,STORYONLY,bmStage,BMDAY,BMPOW,BMP,HERD,herdOf,tameOf,herdTrain,PREQ,preqOf,preqHave,preqTick,preqFill,slavePay,pool,wageOf,eatRisk,feedPut,fullAt,feedAt,dispOut,WORK,apt,duelOk,TRIBX,GOAL,goalNm,setGoal,goalCheck,sellOrKeep,ledger,looksOf,topNm,shipNm,boostCost,boost,paths,wornOf,grownOf,NOWEAR,prepOf,SHIP,shipQuote,ship:(S,u,k)=>{const r=ship(S,u,k);if(r.ok&&SHIP[k]&&SHIP[k].assoc)relUp(S,3);return r},warChest,ORDER,orderBoard,orderPick,orderFill:(S,i)=>{const o=orderBoard(S).L[i],r=orderFill(S,i);if(r.ok&&o&&ORDER[o.k]&&ORDER[o.k].assoc)relUp(S,3);return r},CPOOL,contestList,contestOn,contestDone,CONTEST,contestNow,contestScore,contestBar,contestEnter:(S,u,k)=>{const kk=k||contestNow(S),r=contestEnter(S,u,k);if(r.ok&&CONTEST[kk]&&CONTEST[kk].assoc)relUp(S,2);return r},conqCap,PAIR,mateAlive,pairMult,GUILD,comboOf,ARRIVE,REGYEAR,regOpen,tagAdd,BARTER,barter,showPaper,fiefSet,LORD,extend,appoint,ransomPay,trainCost,orderDie,conq,conqNm,useEat,inspect,alienUse,USE,usePrev,useHer,BMCAT,useDrug,bmOf,bmBuy,bmSellQuote,bmSell,useHeal,SKILL,sk,skPt,skUp,BLOOD,rankOf,HILEND,hiQuote,hiLend,facLv,facCost,facUp,dispCap,DISP,dispOf,dispYield,dispatch,recall,verdictQuote,verdict:(S,u)=>{const r=verdict(S,u);if(r.ok)relUp(S,2);return r},alienCap,gateQuote,gateRaid,alienTame,alienSend,castleQuote,castle,nobleGift,SEATS,seatOn,MONTH,monthEv,DEXK,FEAST,feastOn,SPECIAL,specialHave,special,mateOf,yanRate,twoOne,fdef,fdefDay,guildOf,GUILDS,REGG,alertOf,alertAdd,coalOf,coalMult,WORKX,workAt,workJob,fortOf,fortCut,fortTerr,rationOf,rationCap,rationUse,nurseCut,gangOf,gangSet,dormCap,MEST,meOf,meSpend,sortieCap,HEADS,coopOf,coopAdd,coopStage,coopMult,giftScore,gift,bribe,bribeCost,allyPower,moonOn,moonOf,moonNm,moonCap,moonGive,TRUTH,setTv,ENVOY,envoy,REGION,sortiePlan,sortieQuote,sortie,GSLOT,smelt,equip,unequip,reforge,gearOf,worth,MEATFORM,favOf,FEEDLV,feedLv,setFeedLv,feedCost,BODYACT,bodyAct,bodyOf,bodyTick,meatQuote,sendMeat,tierOf,now,clock,left,DUR,tick,quests,questCheck,QDEF,KILLCG,KILL,PREF,prefM,larderOf,daily,VETM,SPECP,HEROB,VETCAP,heroesOf,heroPct,specOf,spawnSpec,feedSpec,weigh,BODY,autoOf,setAuto,headNeed,vetOf,fullOf,troopCost,upkeep,dormUpOf,dormUpSum,makeUnit,eatNow,stockCap,stockN,eatPlan,PARTS,DIET,dietPct,dietNm,parts,body,MANA,meat,meatNeed,meatHave,EAT,liqOf,setLiq,buyLiquor,FOODPCT,foodOf,foodBonus,feedTroop,reserved,CARRY,setCarry,carryOf,setLead,TROOP,MAPS,BOSS,SYN,warInfo,enemies,canPlace,place,lanes,buyTroop,deckOf,setSlot,synergy,startBattle,order,turn,endBattle,night,bestow,seat,loyStage,fighter,traits,condCalc,condCost,condLine,temper,STAGE,LEND,sellItem,buyStone,item,SNM,condBlock,TRAIN,COND,train,trainPrev,cond,talk,feed,power,lend,lendPrice,CFG,newGame,endDay,send,tribute,eat,toDorm,toJail,setEntry,value,price,best,forecast,idleLoss,quotaNeed,slotsUsed,need,tierOf};
 Object.keys(API).forEach(k=>{const f=API[k];if(typeof f!=='function')return;API[k]=function(S){const g=S&&typeof S==='object'&&typeof S.gold==='number'&&S.jail?S.gold:null,r=f.apply(this,arguments);if(g!==null&&S.gold!==g)ledNote(S,k,arguments,S.gold-g);return r}});
 if(typeof module!=='undefined'&&module.exports)module.exports=API;else root.Core=API;
 })(typeof window!=='undefined'?window:globalThis);
