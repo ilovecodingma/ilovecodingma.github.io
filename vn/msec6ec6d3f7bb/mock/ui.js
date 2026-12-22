@@ -2595,7 +2595,9 @@ const IDECO={
   const p=ip(x+2.5,y+2.5,z);G.glow.push([p[0],p[1],hot?170:90,hot?c:'#2a7a8a','pu']);[[.4,.4,.9],[3.8,.6,.7],[.5,3.8,.6],[3.9,3.9,.5]].forEach(([a,b,h],i)=>{s+=irock(x+a,y+b,z,.75,.75,h,imul(T.rock,1.5),k*3+i)});return s}};
 
 /* 場面を組む：状態（St）が同じなら前に組んだ物をそのまま返す。返り値 {svg, glow[], hot[], W, H, minX, minY, rb, sig} */
-const IZQ=new URLSearchParams(location.search),izRankOv=IZQ.get('rank')!=null?+IZQ.get('rank'):null,izOff=IZQ.get('flat')==='1';
+const IZQ=new URLSearchParams(location.search),izOff=IZQ.get('flat')==='1';let izRankOv=IZQ.get('rank')!=null?+IZQ.get('rank'):null;
+/* 試験：?rankup=1 ＝ 開いて 2.4 秒後に 작위 を 1 つ上げた見た目にする（上がった瞬間の演出を見る・保存しない） */
+if(IZQ.get('rankup'))setTimeout(()=>{izRankOv=Math.min(6,(izRankOv!=null?izRankOv:S.title|0)+1);draw()},2400);
 let izB=null;
 function isoBuild(F,mob){
  const rank=Math.max(0,Math.min(6,izRankOv!=null?izRankOv:S.title|0)),T=ITH[rank],G={glow:[],walk:[],ember:[]};T.r=rank;
@@ -2665,14 +2667,17 @@ function hubIso(X){if(izOff)return '';const{F,u,cells,side,corH,list}=X,mob=MOB(
   <div class="cor izd">${corH}<div class="cells one ${list.length>14?'many':''}">${cells}</div></div>
  </section><aside class="hs3">${side}<button class="reset3" id="reset">새 게임</button></aside></div>`}
 /* 絵は自分で入れ替える（毎回の描き直しに乗せない）。状態が変わった時だけ SVG を作り直す */
+let izSeen=null;
 function isoSync(){const el=document.querySelector('.izs'),B=izB;if(!el||!B)return;
- if(el._sig!==B.sig){const up=el._rank!=null&&B.rank>el._rank;
+ if(el._sig!==B.sig){const up=!!izSeen&&B.rank>izSeen.rank;
   const X=v=>f1((v-B.minX)/B.W*100),Y=v=>f1((v-B.minY)/B.H*100),P=v=>Math.round(v/B.W*10000)/100,sm=MOB();/* 携帯：小さい明かりは揺らさない（層を減らす） */
   el.innerHTML=`<svg viewBox="${f1(B.minX)} ${f1(B.minY)} ${f1(B.W)} ${f1(B.H)}" preserveAspectRatio="xMidYMin meet" aria-hidden="true">${IDEFS(B.T)}${B.svg}</svg>
    <div class="iza">${B.walk.map((w,i)=>`<i class="iw" data-u="${w.k}" style="left:${X(w.x)}%;top:${Y(w.y)}%;width:${P(24*w.s)}%;--dx:${P(w.dx)};--dy:${P(w.dy)};--t:${w.dur}s;--d:-${(i*2.3%w.dur).toFixed(1)}s"><i><svg viewBox="-12 -32 24 36">${ifig0(w.c,w.s,w.head)}</svg></i></i>`).join('')}${B.ember.map(([x,y,c,k],i)=>[0,1,2].map(j=>`<i class="ie" data-u="${k}" style="left:${X(x+(j-1)*5)}%;top:${Y(y)}%;--c:${c};animation-delay:-${((i+j)*.83%2.4).toFixed(2)}s"></i>`).join('')).join('')}</div>
    <div class="izg">${B.glow.map(([x,y,r,c,k,u],i)=>`<i class="ig ${sm&&r<60?'':k||''}" data-u="${u||''}" style="left:${X(x)}%;top:${Y(y)}%;width:${f1(r*2/B.W*100)}%;--c:${c};animation-delay:-${(i*.37%3).toFixed(2)}s"></i>`).join('')}</div>`;
-  const pv=el._units,nw={};el.querySelectorAll('.iu').forEach(g=>{nw[g.dataset.u]=1;if(pv&&!pv[g.dataset.u])g.classList.add('new')});el._units=nw;
-  el._sig=B.sig;el._rank=B.rank;if(up){const w=el.parentNode;w.classList.remove('up');void w.offsetWidth;w.classList.add('up')}}
+  /* 前に見せた盤（izSeen）は画面を出入りしても覚えておく：작위 は戦の画面で上がるので、던전 に戻った時に新しい区画がせり上がる */
+  const pv=izSeen&&izSeen.mob===sm?izSeen.units:null,nw={};let nNew=0;el.querySelectorAll('.iu').forEach(g=>{nw[g.dataset.u]=1;if(pv&&!pv[g.dataset.u]){g.classList.add('new');nNew++}});
+  izSeen={units:nw,rank:B.rank,mob:sm};el._sig=B.sig;
+  if(up){const w=el.parentNode;w.classList.remove('up');void w.offsetWidth;w.classList.add('up');if(nNew){const X=window.SFX;if(X&&X.ok){try{X.play(X.has('quake')?'quake':X.has('stone')?'stone':'gate',{vol:.7})}catch(e){}}}}}
  const dim={};document.querySelectorAll('.izh .ih.dim').forEach(b=>dim[b.dataset.k.slice(3)]=1);
  el.querySelectorAll('.iu,.ig,.iw,.ie').forEach(g=>g.classList.toggle('dim',!!dim[g.dataset.u]))}
 const draw0zo=draw;draw=function(){draw0zo();try{isoSync()}catch(e){console.error('iso',e)}};
@@ -2697,7 +2702,8 @@ function goldTick(){const el=document.querySelector('#top .t3.gold b');if(!el)re
 /* 最初の一押し：どこを押しても（鍵盤でも）門の音がしてボタンが出る。音の機械はこの一押しで目を覚ます（data/sfx.js の unlock） */
 function tbootGo(){if(!tboot||cur!=='title')return;tboot=0;const X=window.SFX;if(X&&X.ok){try{X.play(X.has('gate')?'gate':'confirm',{vol:.8})}catch(e){}}draw()}
 document.addEventListener('keydown',e=>{if(tboot&&cur==='title'&&!e.metaKey&&!e.ctrlKey&&!e.altKey)tbootGo()});
-const draw0zp=draw;draw=function(){draw0zp();try{document.querySelectorAll('[data-tboot]').forEach(b=>b.onclick=tbootGo);goldTick()}catch(e){console.error('zp',e)}};
+/* 読み込み中の幕（index.html の #boot0）は最初の描画で消す */
+const draw0zp=draw;draw=function(){draw0zp();try{if(window.boot0off){window.boot0off();window.boot0off=null}document.querySelectorAll('[data-tboot]').forEach(b=>b.onclick=tbootGo);goldTick()}catch(e){console.error('zp',e)}};
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
