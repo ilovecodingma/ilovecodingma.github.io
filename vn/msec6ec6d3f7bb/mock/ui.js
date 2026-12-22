@@ -1967,5 +1967,7 @@ if(q.get('k'))for(const sel of q.get('k').split('|')){const e=sel[0]==='~'?[...d
 if(!q.get('t')&&!q.get('w'))setInterval(()=>{if(!spd||modal||cut||pop||dp||drep||raid||jsel||sc||S.B||S.pending||S.over)return;const d0=S.day,f0=S.fly&&S.fly.d===S.day?S.fly.n:0,r=C.tick(S,GD,10*spd);document.body.classList.toggle('night',C.isNight(S));if(S.day!==d0&&S.last){S.last.flow=dayFlow();drepBan(S.last);const bk=S.last.bulk,g=bk?bk.r1+bk.r2+bk.r3:0;if(g)arrive3(0,g,bk);if(S.last.in&&S.last.in.length)dp={t:'in',L:S.last.in};{const ln=!cut&&labNews();if(ln)cut=ln}if(cut||dp){save();draw();return}}else if(S.fly&&S.fly.d===S.day&&S.fly.n>f0&&S.flyCut!==S.day){S.flyCut=S.day;arrive3(S.fly.n-f0,0);save();draw();return}const c=document.getElementById('clk');if(r.ev.length){toast=r.ev[r.ev.length-1];save();draw()}else if(c)c.textContent=C.clock(S);if(S.hm%60===0)save()},1000);
 /* 検査用：?wt=1 ＝ ?w=1 と同じ準備＋保存あり（出撃→戦い→本編へ戻るまでを通す）。비상식량 2 */
 if(q.get('wt')){const J=S.jail.slice(-2);if(J[0])C.setCarry(S,'ration',J[0].u);if(J[1])C.setCarry(S,'shield',J[1].u);save()}
+/* 12/22 場面へ直行：?w=1&cgv=<id>:<ジャンル>:<始めのコード>（保存しない。動く絵の確認用） */
+if(q.get('w')&&q.get('cgv')){const [id,g,st]=q.get('cgv').split(':'),h=GD.heroines.find(x=>x.id===id),L=h&&h.cg&&h.cg[g||'strangle']||[];if(L.length){const sq=L.map(c=>`cg/${id}/${c}.webp`),i=st?Math.max(0,L.findIndex(c=>c.startsWith(st))):0;S.pro=3;S.diff=S.diff||'normal';S.tut=1;dp=null;cut={seq:sq,i,img:sq[i],lb:'장면 보기',t:h.name,l:['']};draw()}}
 })();
 

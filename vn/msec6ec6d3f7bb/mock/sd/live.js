@@ -18,9 +18,18 @@ const HINT={
  'sakura/BT0_gear':{scene:1},
 };
 const NP=6,P0=4;
-const VS=`attribute vec2 p;attribute float hw;uniform float t,a,asp,nk,cape,scn,W,hwd,sp,kick,trem,brf;uniform vec2 c;uniform vec4 hbx;uniform vec4 pin[${NP}];varying vec2 uv;
+const VS=`attribute vec2 p;attribute float hw;uniform float t,a,asp,nk,cape,scn,W,hwd,sp,kick,trem,brf,lo,lr;uniform vec2 lg[6];uniform vec2 c;uniform vec4 hbx;uniform vec4 pin[${NP}];varying vec2 uv;
 float ss(float e0,float e1,float x){x=clamp((x-e0)/(e1-e0),0.,1.);return x*x*(3.-2.*x);}
 float box(vec4 r,vec2 u){float m=.025;return ss(r.x-m,r.x+m,u.x)*(1.-ss(r.z-m,r.z+m,u.x))*ss(r.y-m,r.y+m,u.y)*(1.-ss(r.w-m,r.w+m,u.y));}
+vec2 rot(vec2 q,vec2 o,float an,float asp){vec2 r=vec2((q.x-o.x)*asp,q.y-o.y);vec2 rr=vec2(r.x*cos(an)-r.y*sin(an),r.x*sin(an)+r.y*cos(an));return vec2((rr.x-r.x)/asp,rr.y-r.y);}
+float seg(vec2 q,vec2 a0,vec2 b0,float asp,out float u){vec2 A=vec2(a0.x*asp,a0.y),B=vec2(b0.x*asp,b0.y),Q=vec2(q.x*asp,q.y),e=B-A;u=clamp(dot(Q-A,e)/max(dot(e,e),1e-6),0.,1.);return length(Q-A-e*u);}
+/* 12/22 v6 진짜 다리(자세 찾기 점)만: 허벅지는 엉덩이를 축으로, 정강이는 무릎을 축으로 흔듦 */
+vec2 legs(vec2 q,float T){vec2 o=vec2(0.);for(int i=0;i<2;i++){vec2 h=lg[i*3],k=lg[i*3+1],an=lg[i*3+2];if(h.x<-1.)continue;float ph=float(i)*3.1416;
+  float u1,u2;float d1=seg(q,h,k,asp,u1),d2=seg(q,k,an,asp,u2);
+  float w1=(1.-ss(lr*.55,lr,d1))*ss(.05,.45,u1),w2=(1.-ss(lr*.5,lr*.9,d2));
+  float a1=kick*a*.045*sin(T*2.+ph),a2=kick*a*(.08*sin(T*2.+ph+.9)+.02*sp*sin(T*5.+ph));
+  vec2 dk=rot(k,h,a1,asp);/* 허벅지가 돌면 무릎도 따라감 */
+  vec2 m1=rot(q,h,a1,asp)*w1,m2=(dk+rot(q,k,a2,asp))*w2;o+=length(m2)>length(m1)?m2:m1;}return o;}
 void main(){vec2 d=vec2(0.);float v=p.y,dx=abs(p.x-c.x),sd=sign(p.x-c.x),T=t*W;
  float br=sin(T*2.);
  if(scn>.5){
@@ -29,18 +38,19 @@ void main(){vec2 d=vec2(0.);float v=p.y,dx=abs(p.x-c.x),sd=sign(p.x-c.x),T=t*W;
   float ch=exp(-pow((v-c.y)/.12,2.))*(1.-ss(.06,.25,dx));q.x+=(p.x-c.x)*.012*a*br*ch;q.y-=.003*a*br*(1.-ss(c.y-.05,c.y+.2,v))*(1.-ss(.1,.3,dx));
   uv=p;gl_Position=vec4(q.x*2.-1.,1.-q.y*2.,0.,1.);return;}
  /* 12/22 동작 종류: sp=목 졸릴 때 경련(발작 묶음+헐떡임), kick=다리 버둥, trem=떨림, brf=숨 세기(0=시신) */
- float bur=pow(max(0.,sin(T)),3.);/* 한 주기에 한 번 몰아치는 발작 */
- float jit=sin(T*13.)+.6*sin(T*19.+1.1)+.4*sin(T*29.+2.3);
- br=mix(br,sin(T*4.),min(1.,sp*1.5))*brf+sp*.8*bur*sin(T*8.);/* 숨 막혀 빠르게 들썩 */
+ /* v5(12/22 사용자 「너무 이상하게 흔들림」): 빠른 떨림은 10장/초에서 덜덜 튐 → 한 바퀴에 5번 이하 느린 물결만, 폭도 줄임 */
+ float bur=pow(max(0.,sin(T)),2.);/* 한 바퀴에 한 번 몰아치는 발작 */
+ float jit=sin(T*5.)+.4*sin(T*3.+1.1);
+ br=mix(br,sin(T*3.),min(1.,sp*1.2))*brf;/* 숨 막혀 가쁘게 */
  float body=(1.-ss(c.y+.3,c.y+.45,v));/* 허리 위 */
- d.x+=a*(sp*.006*bur*jit+trem*.0025*sin(T*23.+v*3.))*body;d.y+=a*(sp*.005*bur*sin(T*11.)+trem*.0015*sin(T*31.))*body;
- float leg=ss(c.y+.2,c.y+.5,v);d.x+=a*kick*leg*ss(.0,.25,dx*0.+v-c.y-.2)*(.018*sin(T*3.+sd*1.6)+.008*sin(T*7.+sd)+.012*sp*bur*jit);d.y-=a*kick*leg*.006*max(0.,sin(T*3.+sd*1.6));
+ d.x+=a*(sp*.0025*bur*jit+trem*.001*sin(T*6.+v*2.))*body;d.y+=a*(sp*.003*bur*sin(T*4.)+trem*.0007*sin(T*5.))*body;
+ float leg=ss(c.y+.2,c.y+.5,v);vec2 dl=vec2(a*kick*leg*(.011*sin(T*2.+sd*1.6)+.004*sp*bur*sin(T*5.+sd)),-a*kick*leg*.004*max(0.,sin(T*2.+sd*1.6)));d+=dl;
  /* 숨: 가슴 둘레(c.y) 가로로 부풀고, 가슴 위는 함께 오르내림 */
  /* 몸통 폭 = 머리 반폭(hwd)의 1.6배 안쪽만 → 가슴을 가로지르는 무기는 덜 휨 */
  float ch=exp(-pow((v-c.y)/.08,2.))*(1.-ss(hwd*.9,hwd*1.6,dx));d.x+=(p.x-c.x)*.022*a*br*ch;
  d.y-=.004*a*br*(1.-ss(c.y-.05,c.y+.15,v))*(1.-ss(hwd*1.2,hwd*2.,dx));
  /* 머리: 목(c.x,nk)을 축으로 살짝 돌기 + 끄덕임. 머리 폭 안쪽만. 가로세로 비율(asp) 보정 회전 */
- float hd=(1.-ss(nk-.02,nk+.05,v))*ss(hbx.x-hwd*.3,hbx.x,p.x)*(1.-ss(hbx.z,hbx.z+hwd*.3,p.x))*ss(hbx.y-hwd*.6,hbx.y,v);/* 머리 상자 안만 */float ang=a*hd*((.018*sin(T)+.007*sin(T*2.+.6))*max(brf,.15)+sp*.03*bur*sin(T*17.)+trem*.006*sin(T*27.));
+ float hd=(1.-ss(nk-.02,nk+.05,v))*ss(hbx.x-hwd*.3,hbx.x,p.x)*(1.-ss(hbx.z,hbx.z+hwd*.3,p.x))*ss(hbx.y-hwd*.6,hbx.y,v);/* 머리 상자 안만 */float ang=a*hd*((.018*sin(T)+.007*sin(T*2.+.6))*max(brf,.15)+sp*.008*bur*sin(T*4.)+trem*.003*sin(T*6.));
  vec2 r=vec2((p.x-c.x)*asp,v-nk);vec2 rr=vec2(r.x*cos(ang)-r.y*sin(ang),r.x*sin(ang)+r.y*cos(ang));
  d+=vec2((rr.x-r.x)/asp,rr.y-r.y)+vec2(0.,hd*a*.003*(.5-.5*br));
  /* 머리카락: 정수리 색과 같은 곳(hw)만. 뿌리 고정, 끝으로 갈수록 크게, 늦게 따라옴 */
@@ -48,8 +58,10 @@ void main(){vec2 d=vec2(0.);float v=p.y,dx=abs(p.x-c.x),sd=sign(p.x-c.x),T=t*W;
  /* 망토·치마 자락 (cape 일 때만): 아래쪽, 다리(가운데)보다 바깥일수록 */
  float wind=sin(T-v*5.)+.45*sin(T*2.-v*9.+1.3)+.25*sin(T+p.x*3.);
  float cp=cape*ss(.4,.9,v)*ss(.14,.3,dx);d.x+=cp*a*.02*wind;d.y+=cp*a*.004*sin(T*2.-p.x*5.);
+ /* lo=1: 다리만 움직임(사용자 12/22 「다리만 움직여야지」) — 숨·머리·머리카락·몸 떨림 전부 끔 */
+ if(lo>.5)d=lg[0].x<-1.&&lg[3].x<-1.?vec2(0.):legs(p,T);
  /* 고정: 발(맨 아래 가운데) + pins */
- float fix=ss(.84,.92,v)*(1.-ss(.2,.32,dx))*(1.-min(1.,kick));
+ float fix=lo>.5?0.:ss(.84,.92,v)*(1.-ss(.2,.32,dx))*(1.-min(1.,kick));
  for(int i=0;i<${NP};i++)fix=max(fix,box(pin[i],p));
  vec2 q=p+d*(1.-fix);
  uv=p;gl_Position=vec4(q.x*2.-1.,1.-q.y*2.,0.,1.);}`;
@@ -66,7 +78,7 @@ function init(){gc=document.createElement('canvas');gl=gc.getContext('webgl',{pr
  V=new Float32Array(A);nIdx=V.length/2;buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,V,gl.STATIC_DRAW);
  const l=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);aW=gl.getAttribLocation(pr,'hw');gl.enableVertexAttribArray(aW);
  gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);
- ['t','a','asp','nk','c','pin','cape','scn','W','hbx','hwd','sp','kick','trem','brf'].forEach(k=>U[k]=gl.getUniformLocation(pr,k));return true}
+ ['t','a','asp','nk','c','pin','cape','scn','W','hbx','hwd','sp','kick','trem','brf','lo','lr','lg'].forEach(k=>U[k]=gl.getUniformLocation(pr,k));return true}
 /* 몸 중심·가슴·목 높이, 장면 여부, 머리카락 지도: 작게 줄인 그림으로 어림 */
 function measure(img,H){const w=96,h=Math.max(8,Math.round(96*img.height/img.width)),c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.drawImage(img,0,0,w,h);
  const M={cx:.5,cy:.45,nk:.2,scene:0,hair:null,w,h};let d;try{d=x.getImageData(0,0,w,h).data}catch(e){return M}
@@ -100,12 +112,13 @@ G.LIVE=function(img,key,mm){/* mm: 다른 LIVE 의 .m 을 넘기면 같은 몸 �
  [gl.TEXTURE_MIN_FILTER,gl.TEXTURE_MAG_FILTER].forEach(k=>gl.texParameteri(gl.TEXTURE_2D,k,gl.LINEAR));[gl.TEXTURE_WRAP_S,gl.TEXTURE_WRAP_T].forEach(k=>gl.texParameteri(gl.TEXTURE_2D,k,gl.CLAMP_TO_EDGE));
  const H=HINT[key]||{},M=mm||measure(img,H),C=[H.cx??M.cx,H.cy??M.cy],NK=H.neck??M.nk,asp=img.width/img.height,SC=H.scene??M.scene;
  const HB=new Float32Array(H.head||[C[0]-.12,Math.max(0,NK-.2),C[0]+.12,NK]);
+ const LG=new Float32Array(12).fill(-9);(H.legs||[]).slice(0,2).forEach((l,i)=>LG.set(l,i*6));
  const PIN=new Float32Array(NP*4).fill(-9);(H.pins||[]).slice(0,NP).forEach((r,i)=>PIN.set(r,i*4));
  const hb=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,hb);gl.bufferData(gl.ARRAY_BUFFER,SC?new Float32Array(nIdx):hairW(M,C[0]),gl.STATIC_DRAW);
  return {c:C,neck:NK,m:M,scene:SC,draw(g,x,y,w,h,t,a,P){w=Math.round(w);h=Math.round(h);if(gc.width!==w||gc.height!==h){gc.width=w;gc.height=h}gl.viewport(0,0,w,h);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
   gl.useProgram(pr);gl.bindBuffer(gl.ARRAY_BUFFER,hb);gl.vertexAttribPointer(aW,1,gl.FLOAT,false,0,0);gl.bindTexture(gl.TEXTURE_2D,tx);
   gl.uniform1f(U.t,t);gl.uniform1f(U.a,a==null?1:a);gl.uniform1f(U.asp,asp);gl.uniform1f(U.nk,NK);gl.uniform2f(U.c,C[0],C[1]);gl.uniform4fv(U.pin,PIN);
-  gl.uniform1f(U.cape,H.cape?1:0);gl.uniform4fv(U.hbx,HB);gl.uniform1f(U.hwd,(HB[2]-HB[0])/2);gl.uniform1f(U.scn,SC===2?2:SC?1:0);gl.uniform1f(U.W,6.2832/(P||P0));gl.uniform1f(U.sp,H.sp||0);gl.uniform1f(U.kick,H.kick||0);gl.uniform1f(U.trem,H.trem||0);gl.uniform1f(U.brf,H.brf??1);
+  gl.uniform1f(U.cape,H.cape?1:0);gl.uniform4fv(U.hbx,HB);gl.uniform1f(U.hwd,(HB[2]-HB[0])/2);gl.uniform1f(U.scn,SC===2?2:SC?1:0);gl.uniform1f(U.W,6.2832/(P||P0));gl.uniform1f(U.sp,H.sp||0);gl.uniform1f(U.kick,H.kick||0);gl.uniform1f(U.trem,H.trem||0);gl.uniform1f(U.brf,H.brf??1);gl.uniform1f(U.lo,H.lo||0);gl.uniform1f(U.lr,H.lr||.06);gl.uniform2fv(U.lg,LG);
   gl.drawArrays(gl.TRIANGLES,0,nIdx);g.drawImage(gc,x,y,w,h)}}};
 G.LIVE.HINT=HINT;
 })(window);
