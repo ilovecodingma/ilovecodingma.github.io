@@ -24,12 +24,16 @@ float box(vec4 r,vec2 u){float m=.025;return ss(r.x-m,r.x+m,u.x)*(1.-ss(r.z-m,r.
 vec2 rot(vec2 q,vec2 o,float an,float asp){vec2 r=vec2((q.x-o.x)*asp,q.y-o.y);vec2 rr=vec2(r.x*cos(an)-r.y*sin(an),r.x*sin(an)+r.y*cos(an));return vec2((rr.x-r.x)/asp,rr.y-r.y);}
 float seg(vec2 q,vec2 a0,vec2 b0,float asp,out float u){vec2 A=vec2(a0.x*asp,a0.y),B=vec2(b0.x*asp,b0.y),Q=vec2(q.x*asp,q.y),e=B-A;u=clamp(dot(Q-A,e)/max(dot(e,e),1e-6),0.,1.);return length(Q-A-e*u);}
 /* 12/22 v6 진짜 다리(자세 찾기 점)만: 허벅지는 엉덩이를 축으로, 정강이는 무릎을 축으로 흔듦 */
-vec2 legs(vec2 q,float T){vec2 o=vec2(0.);for(int i=0;i<2;i++){vec2 h=lg[i*3],k=lg[i*3+1],an=lg[i*3+2];if(h.x<-1.)continue;float ph=float(i)*3.1416;
+/* v7(12/23 사용자 「더 이상해짐」): 허벅지를 엉덩이 축으로 돌리면 무릎이 바닥에서 미끄러지고 사타구니가 찌그러짐.
+   → 엉덩이·사타구니·무릎은 제자리, 정강이 끝(발 쪽)만 무릎을 축으로 파닥이고, 허벅지 가운데는 아주 작게 떨기만 */
+vec2 legs(vec2 q,float T){vec2 o=vec2(0.);for(int i=0;i<2;i++){vec2 h=lg[i*3],k=lg[i*3+1],an=lg[i*3+2];if(h.x<-1.)continue;float ph=float(i)*2.4;
   float u1,u2;float d1=seg(q,h,k,asp,u1),d2=seg(q,k,an,asp,u2);
-  float w1=(1.-ss(lr*.55,lr,d1))*ss(.05,.45,u1),w2=(1.-ss(lr*.5,lr*.9,d2));
-  float a1=kick*a*.045*sin(T*2.+ph),a2=kick*a*(.08*sin(T*2.+ph+.9)+.02*sp*sin(T*5.+ph));
-  vec2 dk=rot(k,h,a1,asp);/* 허벅지가 돌면 무릎도 따라감 */
-  vec2 m1=rot(q,h,a1,asp)*w1,m2=(dk+rot(q,k,a2,asp))*w2;o+=length(m2)>length(m1)?m2:m1;}return o;}
+  float w1=(1.-ss(lr*.45,lr*.85,d1))*ss(.3,.5,u1)*(1.-ss(.6,.85,u1));/* 허벅지 가운데만 */
+  float w2=(1.-ss(lr*.45,lr*.85,d2))*ss(.25,.7,u2);/* 정강이 아래쪽(발)으로 갈수록 */
+  float bur=pow(max(0.,sin(T+ph)),2.);
+  vec2 sh=vec2(.0025*sin(T*4.+ph),.0012*sin(T*3.+ph))*kick*a*w1;
+  float a2=kick*a*(.07*sin(T*2.+ph)+.03*sp*bur*sin(T*5.+ph));
+  vec2 m2=rot(q,k,a2,asp)*w2;o+=length(m2)>length(sh)?m2:sh;}return o;}
 void main(){vec2 d=vec2(0.);float v=p.y,dx=abs(p.x-c.x),sd=sign(p.x-c.x),T=t*W;
  float br=sin(T*2.);
  if(scn>.5){

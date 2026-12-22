@@ -2190,3 +2190,20 @@ body.ttl0 #gd3f{display:none}
  .mbox .btn{white-space:normal}.mbox [style*="display:flex"]{flex-wrap:wrap}.mbox [style*="flex:1"]{flex:1 1 100%!important;min-width:0}
  .mbox .seat{max-width:100%;min-width:0}.mbox .seat>*{min-width:0;overflow-wrap:anywhere}
 }
+
+/* 12/23 메뉴의 소리 줄(BGM · 효과음 0~10) · 크레딧 · 움직임(창·화면·알림은 실제로 바뀔 때만 움직인다) */
+.zvs{display:grid;gap:8px;margin:0 0 12px}
+.zvr{display:grid;grid-template-columns:132px minmax(0,1fr) 26px;align-items:center;gap:12px}
+.zvr .mo3{justify-content:space-between;padding:0 14px}
+.zvr i{font-style:normal;text-align:right;color:var(--tx3);font-size:14px}.zvr.on i{color:var(--gl2)}
+.zvr input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:28px;margin:0;background:transparent;cursor:pointer;touch-action:pan-y}
+.zvr input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,#7b5b27,#d8b56c);border:1px solid #3a2c18;opacity:.35}
+.zvr.on input[type=range]::-webkit-slider-runnable-track{opacity:1}
+.zvr input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;margin-top:-8px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3cf,#d8b56c 55%,#7b5b27);border:1px solid #2a1e10;box-shadow:0 1px 4px #000a}
+.zvr input[type=range]::-moz-range-track{height:6px;border-radius:3px;background:linear-gradient(90deg,#7b5b27,#d8b56c);border:1px solid #3a2c18}
+.zvr input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:#d8b56c;border:1px solid #2a1e10}
+.zcr .zcs{margin:0 0 14px}.zcr .zcs p{margin:6px 0 0;display:grid;gap:2px;font-size:12px;line-height:1.5;color:var(--tx2);word-break:break-word}.zcr .zcs p b{color:var(--gl2);font-weight:600;font-size:13px}
+.m3 .bx3.zcrb{max-height:86vh;overflow:auto}
+.toast{animation:toastz .22s ease-out}
+@keyframes toastz{from{opacity:0;transform:translate(-50%,10px)}}
+@media(max-width:860px){.zvr{grid-template-columns:112px minmax(0,1fr) 22px;gap:8px}}

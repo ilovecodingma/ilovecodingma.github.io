@@ -279,9 +279,9 @@ const PLBG={hub:'BG40',jail:'BG40',dorm:'BG41',room:'BG41',army:'BG31',deck:'BG3
 let bgNow='';function setBg(){const k=(dp&&POPBG[dp.t])?'p_'+dp.t:cur,f=(dp&&POPBG[dp.t])||PLBG[cur]||'BG40';if(k===bgNow)return;bgNow=k;let a=document.getElementById('bgA'),b=document.getElementById('bgB');if(!a){for(const id of['bgA','bgB']){const e=document.createElement('div');e.id=id;e.className='plbg';document.body.prepend(e)}a=document.getElementById('bgA');b=document.getElementById('bgB')}
  const on=a.classList.contains('on')?b:a,off=on===a?b:a,pl=`cg/x_bg/PL_${cur}.webp`,src=`cg/x_bg/${f}.webp`;const im=new Image();im.onload=()=>{on.style.backgroundImage=`url(${pl})`};im.src=pl;on.style.backgroundImage=`url(${src})`;on.classList.add('on');off.classList.remove('on')}
 let lastUse=0;
-function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')ttlTick();if(typeof fateTick==='function')fateTick();if(typeof g1Tick==='function')g1Tick();if(S)document.body.classList.toggle('night',C.isNight(S));if(S&&typeof regSeen==="function")regSeen();/* 12/18 難易度を序章の前に */if(S&&S.pro===1&&!S.diff&&cur!=='title'&&!dp){dp={t:'diff'}}if(typeof chSnap==='function')chSnap();if(S&&S.pro===1&&S.diff&&cur!=='title'){S.pro=2;cut={img:'cg/x_bg/BG42.webp',lb:'서장',t:'간수장',l:C.LORD.pro}}/* 12/18 骨組み §10 ②選ぶ：序章のあと、最初の在庫も 신체검사 を通す（入荷の瞬間に 1 回） *//* 12/18【確】序章のすぐあとに必ず勝つ戦い（v3-t） */if(S&&S.pro===2&&!S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut'}}if(S&&S.pro===2&&S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))&&S.jail.length){S.pro=3;dp={t:'in',L:[...S.jail]}}/* 12/18 2 戦目＝必ず負ける → 初めての환생（환생 保留中は止める） */if(C.RB_ON&&S&&S.pro===3&&S.tut===1&&!S.rb&&!cut&&!dp&&!modal&&!S.over&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut2'}}if(S.event&&!dp&&!cut&&!S.over){dp={t:'ev',s:'',a:''};envIntro()}if(!cut&&!dp&&!S.over&&cur!=='title'){const st=C.relNews(S);if(st){cut={img:'cg/x_npc/'+st.img+'.webp',lb:'헌터 협회 · 관계 '+st.at,t:st.who,l:[st.open+' 개방']};save()}}if(typeof hallIntro==='function')hallIntro();setBg();if(cut&&cut.img&&cut.img.startsWith('cg/')&&!cut.img.includes('/_')){const m=cut.img.split('/');S.seen=S.seen||{};(S.seen[m[1]]=S.seen[m[1]]||{})[m[2]]=1}document.getElementById('top').innerHTML=top();
- document.getElementById('tabs').innerHTML=tabs3();
- const m=document.getElementById('main');m.innerHTML=(typeof lnk3==='function'?lnk3():'')+SCR[cur]()+bus3()+(S.over?overv():modal==='settle'?settle():'')+(dp?dpv():'')+(typeof drep!=='undefined'&&drep&&!cut?drepv():'')+(typeof raid!=='undefined'&&raid?raidv():'')+(cut?cutv():'')+(toast?`<div class="toast">${toast}</div>`:'');toast='';
+function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')ttlTick();if(typeof fateTick==='function')fateTick();if(typeof g1Tick==='function')g1Tick();if(S)document.body.classList.toggle('night',C.isNight(S));if(S&&typeof regSeen==="function")regSeen();/* 12/18 難易度を序章の前に */if(S&&S.pro===1&&!S.diff&&cur!=='title'&&!dp){dp={t:'diff'}}if(typeof chSnap==='function')chSnap();if(S&&S.pro===1&&S.diff&&cur!=='title'){S.pro=2;cut={img:'cg/x_bg/BG42.webp',lb:'서장',t:'간수장',l:C.LORD.pro}}/* 12/18 骨組み §10 ②選ぶ：序章のあと、最初の在庫も 신체검사 を通す（入荷の瞬間に 1 回） *//* 12/18【確】序章のすぐあとに必ず勝つ戦い（v3-t） */if(S&&S.pro===2&&!S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut'}}if(S&&S.pro===2&&S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))&&S.jail.length){S.pro=3;dp={t:'in',L:[...S.jail]}}/* 12/18 2 戦目＝必ず負ける → 初めての환생（환생 保留中は止める） */if(C.RB_ON&&S&&S.pro===3&&S.tut===1&&!S.rb&&!cut&&!dp&&!modal&&!S.over&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut2'}}if(S.event&&!dp&&!cut&&!S.over){dp={t:'ev',s:'',a:''};envIntro()}if(!cut&&!dp&&!S.over&&cur!=='title'){const st=C.relNews(S);if(st){cut={img:'cg/x_npc/'+st.img+'.webp',lb:'헌터 협회 · 관계 '+st.at,t:st.who,l:[st.open+' 개방']};save()}}if(typeof hallIntro==='function')hallIntro();setBg();if(cut&&cut.img&&cut.img.startsWith('cg/')&&!cut.img.includes('/_')){const m=cut.img.split('/');S.seen=S.seen||{};(S.seen[m[1]]=S.seen[m[1]]||{})[m[2]]=1}setH(document.getElementById('top'),top());
+ setH(document.getElementById('tabs'),tabs3());
+ const m=document.getElementById('main');setH(m,(typeof lnk3==='function'?lnk3():'')+'<!--k:s-'+cur+'-->'+SCR[cur]()+bus3()+(S.over?overv():modal==='settle'?settle():'')+(dp?'<!--k:p-'+dp.t+'-->'+dpv():'')+(typeof drep!=='undefined'&&drep&&!cut?drepv():'')+(typeof raid!=='undefined'&&raid?raidv():'')+(cut?'<!--k:c-'+cutKey()+'-->'+cutv():'')+(toast?`<div class="toast">${toast}</div>`:''));toast='';
  const on=(sel,fn)=>document.querySelectorAll(sel).forEach(b=>b.onclick=e=>fn(b,e));
  document.querySelectorAll('.arow,.cr,.vl.act').forEach(e=>{const t=e.querySelector('small,.dd');if(t&&!e.title)e.title=t.textContent.trim()});document.querySelectorAll('.hd').forEach(e=>{const t=e.querySelector('.d:not(.n)');if(t)e.title=t.textContent.trim()});
  on('[data-tomap]',()=>{carry=jsel;cur='hub';draw()});on('[data-carryx]',()=>{carry=null;cur='jail';draw()});
@@ -330,7 +330,7 @@ function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')tt
  on('[data-jgift]',()=>{dp={t:'gh',s:'',a:String(jsel)};jsel=null;jstep='file';draw()});on('[data-jmoon]',()=>{const r=C.moonGive(S,jsel);if(r.ok){const M=C.moonOf(S);cut={img:anyCG(r.id,['fullmoon']),lb:'보름밤',t:r.nm,l:[r.dead?'버티지 못했다':`받아냈다 (${r.use})`,`오늘 밤 ${M.got} / ${M.need}`]};jsel=null;jstep='file'}res(r)});
  on('[data-tv]',()=>res(C.setTv(S,!(S.tv==null?1:S.tv))));
  on('#mclose',()=>{modal=null;if(S.over){S=C.newGame(GD,(Date.now()>>>0)%100000);save()}draw()});
- on('#reset',()=>{S=C.newGame(GD,(Date.now()>>>0)%100000);save();cur='hub';draw()});bind3(on,res);if(typeof bind3l==='function')bind3l(on,res);bind3b(on,res);bind3c(on,res);bind3e(on,res);bind3f(on,res);bind3g(on,res);bind3h(on,res);bind3k(on,res);if(typeof bind3z2==='function')bind3z2(on,res);if(typeof bind3z3==='function')bind3z3(on,res);if(typeof bind3zm==='function')bind3zm(on,res)}
+ on('#reset',()=>{S=C.newGame(GD,(Date.now()>>>0)%100000);save();cur='hub';draw()});bind3(on,res);if(typeof bind3l==='function')bind3l(on,res);bind3b(on,res);bind3c(on,res);bind3e(on,res);bind3f(on,res);bind3g(on,res);bind3h(on,res);bind3k(on,res);if(typeof bind3z2==='function')bind3z2(on,res);if(typeof bind3z3==='function')bind3z3(on,res);if(typeof bind3zm==='function')bind3zm(on,res);if(typeof bind3zn==='function')bind3zn(on,res)}
 
 /* ===== v3 ===== */
 
@@ -2234,6 +2234,131 @@ const BGMSCR={hub:'dungeon',jail:'dungeon',items:'dungeon',log:'dungeon',room:'d
 function bgmPick(){if(cur==='title')return 'title';if(S&&S.B&&!S.B.over)return 'battle';
  if(cut&&cut.seq&&cut.seq.length>=4)return cur==='dorm'||/\/DM_/.test(cut.img||cut.seq[0]||'')?'dorm':'scene';
  if(dp&&(dp.t==='moon'||dp.t==='fate3'))return 'scene';return BGMSCR[cur]||'dungeon'}
+
+/* ═══ 12/23 「목업이 아니라 실제 게임같이」 — 土台 2 つ
+   ① setH：画面を「全部書き直し」から「違う所だけ直す」へ。押すたびに窓が出直す・スクロールが戻る・움짤が頭から、を止める。
+      動き（出る・消える・数字が変わる）を付けられる土台にもなる。戦闘の画面（rtb・sqb・war・field）は今まで通り全部書き直す（戦闘は担当外）。
+   ② 音の演出：画面の状態の「変わり目」を見て効果音・환경음・징글を鳴らす（押した・開いた・閉じた・金が動いた・日が変わった・送った…）。
+      鳴らす道具は data/sfx.js（window.SFX・window.BGM）。 */
+const TPLA=new WeakMap(),MKEY=['data-k','data-hsel','data-u','data-j','data-id'],MRAW={rtb:1,sqb:1,war:1,field:1},MREPLAY=/(^|\s)(toast|fxin)(\s|$)/;
+function tAttr(n){const o={};for(const a of n.attributes)o[a.name]=a.value;return o}
+function tRec(n){if(n.nodeType!==1)return;TPLA.set(n,tAttr(n));for(let c=n.firstElementChild;c;c=c.nextElementSibling)tRec(c)}
+const tOld=a=>TPLA.get(a)||tAttr(a),tC1=s=>(s||'').trim().split(/\s+/)[0]||'';
+function msame(a,b){
+ if(a.nodeType!==b.nodeType)return false;if(a.nodeType!==1)return true;if(a.tagName!==b.tagName)return false;
+ const o=tOld(a);if((o.id||'')!==(b.id||''))return false;
+ for(const k of MKEY)if((o[k]||'')!==(b.getAttribute(k)||''))return false;
+ const bc=b.getAttribute('class')||'';if(tC1(o.class)!==tC1(bc))return false;
+ if(a.tagName==='IMG'&&(o.src||'')!==(b.getAttribute('src')||''))return false;
+ if(a.hasAttribute('data-lv')&&(o.style||'')!==(b.getAttribute('style')||''))return false;
+ if(MREPLAY.test(bc))return false;return true}
+function mnode(a,b){
+ if(a.nodeType!==1){if(a.data!==b.data)a.data=b.data;return}
+ const o=tOld(a),n=tAttr(b);
+ for(const k in n){if(k==='class'){if(a.getAttribute('class')!==n[k])a.setAttribute('class',n[k])}else if(o[k]!==n[k]){a.setAttribute(k,n[k]);if(k==='value'&&'value' in a)a.value=n[k]}}
+ for(const k in o)if(!(k in n))a.removeAttribute(k);
+ TPLA.set(a,n);a.onclick=null;
+ if(n['data-keep']!=null&&o['data-keep']===n['data-keep'])return;
+ if(a.tagName==='CANVAS')return;mkids(a,b)}
+function mkids(par,tp){
+ let a=par.firstChild,b=tp.firstChild;
+ while(b){const bn=b.nextSibling;
+  if(!a){tRec(b);par.appendChild(b);b=bn;continue}
+  if(msame(a,b)){mnode(a,b);a=a.nextSibling;b=bn;continue}
+  let x=a.nextSibling,i=0,hit=null;while(x&&i<12){if(msame(x,b)){hit=x;break}x=x.nextSibling;i++}
+  if(hit){while(a!==hit){const n=a.nextSibling;par.removeChild(a);a=n}mnode(a,b);a=a.nextSibling;b=bn;continue}
+  let y=bn,j=0,ins=false;while(y&&j<12){if(msame(a,y)){ins=true;break}y=y.nextSibling;j++}
+  if(ins){tRec(b);par.insertBefore(b,a);b=bn;continue}
+  const n=a.nextSibling;tRec(b);par.replaceChild(b,a);a=n;b=bn}
+ while(a){const n=a.nextSibling;par.removeChild(a);a=n}}
+let mTpl=null,mOff=/[?&]raw=1/.test(location.search);
+function setH(el,html){
+ if(mOff||MRAW[cur]){el.innerHTML=html;return}
+ try{mTpl=mTpl||document.createElement('template');mTpl.innerHTML=html;const f=mTpl.content;
+  for(const c of [...f.childNodes])if(c.nodeType===8&&c.data.slice(0,2)==='k:'){const e=c.nextElementSibling;if(e)e.setAttribute('data-k',c.data.slice(2));f.removeChild(c)}
+  mkids(el,f);if(mChk)mcheck(el,html)}catch(e){console.error('setH',e);el.innerHTML=html}}
+/* 検査（?mck=1）：直した結果が「全部書き直した時」と同じ形かを毎回くらべる */
+const mChk=/[?&]mck=1/.test(location.search);let mBad=0;window.__mbad=()=>mBad;
+function mcheck(el,html){const t=document.createElement('template');t.innerHTML=html;const f=t.content;
+ for(const c of [...f.childNodes])if(c.nodeType===8&&c.data.slice(0,2)==='k:'){const e=c.nextElementSibling;if(e)e.setAttribute('data-k',c.data.slice(2));f.removeChild(c)}
+ const path=n=>{const a=[];for(let e=n;e&&e!==el;e=e.parentNode)a.unshift(e.nodeType===1?e.tagName.toLowerCase()+(e.className&&e.className.split?'.'+e.className.split(' ')[0]:''):'#t');return a.join('>')};
+ const cmp=(a,b)=>{let x=a.firstChild,y=b.firstChild;while(x||y){if(!x||!y||x.nodeType!==y.nodeType||(x.nodeType===1&&x.tagName!==y.tagName)){mBad++;console.error('MORPH 구조 다름',el.id,x?path(x):'(없음)',y&&y.nodeType===1?y.outerHTML.slice(0,90):(y?'#t '+y.data.slice(0,40):'(없음)'));return}
+   if(x.nodeType!==1){if(x.data!==y.data){mBad++;console.error('MORPH 글 다름',el.id,path(x),JSON.stringify(x.data.slice(0,40)),JSON.stringify(y.data.slice(0,40)))}}
+   else{const o=TPLA.get(x)||{},n=tAttr(y);for(const k in n)if(o[k]!==n[k]){mBad++;console.error('MORPH 속성 다름',el.id,path(x),k,String(o[k]).slice(0,60),'≠',n[k].slice(0,60))}for(const k in o)if(!(k in n)){mBad++;console.error('MORPH 남은 속성',el.id,path(x),k)}
+    if(x.getAttribute('class')!==y.getAttribute('class')){mBad++;console.error('MORPH class 다름',el.id,path(x))}
+    if(!(n['data-keep']!=null)&&x.tagName!=='CANVAS')cmp(x,y)}
+   x=x.nextSibling;y=y.nextSibling}};cmp(el,f)}
+let cutObj=null,cutN=0;function cutKey(){if(cut!==cutObj){cutObj=cut;cutN++}return cutN}
+
+/* ═══ 音の演出 */
+const SND=()=>window.SFX&&window.SFX.ok?window.SFX:null;
+const SCRSND={hub:['step'],jail:['step'],dorm:['door'],train:['door'],cond:['door'],army:['armor'],deck:['sword'],corps:['armor'],assoc:['paper'],trade:['paper'],bm:['pay',['cloth',.12]],room:['creak'],items:['bag'],log:['paper']};
+const SCRAMB={hub:'dungeon',jail:'dungeon',items:'dungeon',log:'dungeon',room:'dungeon',dorm:'dorm',train:'dorm',cond:'dorm',army:'war',deck:'war',corps:'war',assoc:'city',trade:'city',bm:'market'};
+const RMSND={11:['pot'],12:['chop'],13:['anvil'],14:['bubble'],16:['slime'],31:['growl']};
+const POPSND={in:['winch',['chain',.5],['gate',.9]],sor:['sword'],gate:['stone'],trib:['gong'],castle:['gong'],moon:['moon'],fate3:['sting'],dsp:['mine'],org:['knife'],lab:['bottle'],clinic:['bottle'],bms:['pay'],ogpr:['coin'],
+ teach:['paper'],tut:['paper'],tut2:['paper'],dex:['paper'],hall:['paper'],rec3:['paper'],hrec:['paper'],aim3:['paper'],d:['pick'],pick:['pick'],body:['cloth'],trp:['armor'],ldr:['armor'],rb3:['rare'],ev:['notice'],dlv:['bag'],bulk:['bag'],room:['creak'],menu:['open'],diff:['open']};
+const CUTSND=[[/보름밤/,['moon']],[/상납|마왕/,['gong']],[/경매/,['gavel',['coins',.55]]],[/요리|주방/,['knife',['pot',.4]]],[/고기|도축|토막/,['chop',['flesh',.3]]],[/엑기스|정제/,['bubble',['bottle',.45]]],
+ [/장기|이식|의무실/,['knife',['flesh',.35]]],[/협회 대여|교재/,['stamp',['paper',.3]]],[/연구소/,['bottle',['bubble',.35]]],[/농장|대여/,['slime',['creak',.3]]],[/약탈/,['sword',['hit',.3]]],[/제련|제철/,['anvil',['anvil',.4]]],
+ [/노역/,['mine',['chain',.35]]],[/연회|쇼장/,['clap']],[/포획|포로/,['chain',['gate',.3]]],[/불합격|퇴짜/,['shock']],[/합격|받아들였다/,['spark']],[/영웅|특수 개체/,['rare']],[/출하/,['winch',['doorc',.6]]],
+ [/방혈/,['knife',['drip',.4]]],[/교살|목 매달기/,['creak',['thud',.5]]],[/산 채로/,['growl']],[/명령/,['thud']],[/방패/,['hit']],[/감옥 바닥/,['chain']],[/숙소/,['door']],[/회상|장면 보기/,['paper']]];
+const DENY=/부족|모자라|없다|없습니다|없음|불가|못 |못한|가득|이미|안 된다|아직|잠겨|먼저/;
+let sP=null,sAt=0,sHov=null,sDrawAt=0,sGold=null;
+function sSnap(){return{cur,dpt:dp?dp.t:'',dpa:dp?String(dp.a==null?'':dp.a):'',cutN:cut?cutKey():0,ci:cut?(cut.i||0):-1,gold:S?S.gold:0,day:S?S.day:0,title:S?S.title:0,over:S&&S.over?1:0,B:S&&S.B?1:0,jsel:(typeof jsel!=='undefined'&&jsel)||0,modal:modal||'',raid:(typeof raid!=='undefined'&&raid)?1:0,drep:(typeof drep!=='undefined'&&drep)?1:0,mdl:document.querySelectorAll('#main>.mdl').length}}
+function sGo(list){const X=SND();if(!X||!list)return false;if(X.seq(list)){sAt=performance.now();return true}return false}
+/* 変わり目 → 主の音 1 つ（上から先に当たったもの） */
+function sCue(n,p,tz){
+ if(n.over&&!p.over)return['over'];
+ if(n.title>p.title&&p.day>0)return['fanfare'];
+ if(n.B&&!p.B)return['horn',['drum',.5]];
+ if(n.cutN&&n.cutN!==p.cutN){for(const[re,l]of CUTSND)if(re.test(cut&&cut.lb||''))return l;return['next']}
+ if(n.cutN&&n.ci!==p.ci)return['next'];
+ if(n.raid&&!p.raid)return['shock',['bell',.2]];
+ if(n.dpt!==p.dpt||(n.dpt==='rm'&&n.dpa!==p.dpa)){
+  if(!n.dpt)return n.cutN||n.cur!==p.cur?null:['close'];
+  if(n.dpt==='wres')return[typeof wrep!=='undefined'&&wrep&&wrep.win?'win':'lose'];
+  if(n.dpt==='rm')return RMSND[n.dpa]||['open'];
+  return POPSND[n.dpt]||['open']}
+ if(n.cur!==p.cur)return n.cur==='hub'&&p.cur==='title'?['start']:(SCRSND[n.cur]||['tab']);
+ if(n.modal!==p.modal&&n.modal)return[n.day%30?'day':'month'];
+ if(n.day!==p.day&&p.day>0)return n.drep?[n.day%30?'day':'month',['bell',.1,{vol:.6}]]:['bell'];
+ if(tz)return[DENY.test(tz)?'deny':'notice'];
+ if(n.mdl>p.mdl)return['open'];if(n.mdl<p.mdl&&!n.cutN)return['close'];
+ if(n.jsel&&n.jsel!==p.jsel)return['chain'];
+ return null}
+function director(tz){
+ const X=SND();sDrawAt=performance.now();if(!X)return;const n=sSnap(),p=sP;sP=n;
+ X.amb(cur==='title'||n.B?null:(SCRAMB[cur]||'dungeon'));
+ if(!p||sGold==null||n.day<p.day||cur==='title'){sGold=n.gold;if(!p)return}
+ const cue=sCue(n,p,tz),big=cue&&/^(over|fanfare|horn|win|lose|start|moon|sting|shock|rare|month)$/.test(cue[0]);
+ if(cue)sGo(cue);
+ /* 金の動きは場面が終わってから鳴らす（場面の途中では溜めておく） */
+ if(!n.cutN&&n.gold!==sGold){const d=n.gold-sGold;sGold=n.gold;if(!big)sGo([[d>0?(d>=Math.max(800,(n.gold-d)*.25)?'coins':'coin'):'pay',cue?.22:0]])}}
+if(typeof document!=='undefined'&&document.addEventListener){
+ const hot=t=>{for(let e=t;e&&e!==document.body;e=e.parentNode){if(e.onclick||e.tagName==='BUTTON'||(e.dataset&&(e.dataset.go||e.dataset.pp!=null||e.dataset.cut!=null)))return e}return null};
+ document.addEventListener('click',e=>{const X=SND();if(!X)return;const h=hot(e.target);if(!h)return;const t0=performance.now();
+  setTimeout(()=>{if(sAt>=t0-4)return;X.play(h.classList&&h.classList.contains('m')&&h.classList.contains('btn')?'confirm':'tap')},0)},true);
+ if(window.matchMedia&&matchMedia('(hover:hover)').matches)document.addEventListener('pointerover',e=>{const X=SND();if(!X||e.pointerType==='touch')return;const h=hot(e.target);if(h===sHov)return;sHov=h;if(h&&performance.now()-sDrawAt>140)X.play('hover',{vol:.7})},true)}
+const draw0zn=draw;draw=function(){const tz=toast;draw0zn();try{director(tz)}catch(e){console.error('director',e)}};
+
+/* ═══ 메뉴：소리（BGM · 효과음 を 0〜10 で）＋ 크레딧 */
+const CREDIT=[['곡',[['Age of Dark Kings · 暗黒の古代洞窟 · 記憶のオルゴール · The Conquest of Honor · 闇に蠢く異形 · 死獄','音楽：ユーフルカ　https://youfulca.com/'],['密売商','音楽：魔王魂'],
+  ['Night on the Docks - Sax','Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 · https://creativecommons.org/licenses/by/4.0/ · 반복용 편집']]],
+ ['효과음',[['','効果音：OtoLogic(https://otologic.jp) CC BY 4.0 · 일부 편집'],['','Kenney (kenney.nl) · CC0'],['','OpenGameArt.org · CC0']]],
+ ['악기',[['징글','GeneralUser GS — S. Christian Collins']]]];
+V3P.credit=()=>box3(`<div class="mn3 zcr"><button class="x3" data-pp="menu">${ic('x',16)}</button><div class="wkh"><h1>크레딧</h1></div>
+ ${CREDIT.map(([h,L])=>`<div class="zcs"><h4 class="h4">${h}</h4>${L.map(([a,b])=>`<p>${a?`<b>${a}</b>`:''}<span>${b}</span></p>`).join('')}</div>`).join('')}</div>`,'mnb3 zcrb','');
+V3P.menu=()=>{const D=C.DIFF[S.diff||'normal']||{nm:''},B=window.BGM,X=window.SFX;
+ const b=(attr,icn,nm,v,cls)=>`<button class="mb3 ${cls||''}" ${attr}>${ic(icn,24)}<b>${nm}</b>${v!==''&&v!=null?`<span class="n">${v}</span>`:''}</button>`;
+ const row=(nm,on,lv,tg,sl)=>`<div class="zvr ${on?'on':''}"><button class="mo3 ${on?'on':''}" ${tg}="1"><span>${nm}</span><b>${on?'켬':'끔'}</b></button><input type="range" min="0" max="10" step="1" value="${on?lv:0}" ${sl}="1" aria-label="${nm}"><i class="n">${on?lv:0}</i></div>`;
+ return box3(`<div class="mn3"><button class="x3" data-pp="">${ic('x',16)}</button><div class="wkh"><h1>메뉴</h1><span class="n">${CFG.titles[S.title]} · ${md(S.day)} · ${D.nm}</span></div>
+  <div class="mng3">${b('data-go="items"','bag','아이템',S.items.length||'')}${b('data-go="log"','log','기록','')}${b('data-go="room"','crown','간수실','Lv '+S.me.lv)}${b('data-mfull="1"','full','전체 화면',document.fullscreenElement?'켬':'')}${b('data-go="title"','door','타이틀','')}${b('data-mnew="1"','x','새 게임',mnew?'확인':'',mnew?'r':'')}</div>
+  ${B&&B.ok?`<div class="zvs">${row('BGM',B.on(),B.level(),'data-mbgm','data-vbgm')}${X&&X.ok?row('효과음',X.on(),X.level(),'data-msfx','data-vsfx'):''}</div>`:''}
+  <div class="mno3">${window.LIVE&&Object.keys(window.LIVE).length&&typeof window.liveOn==='function'?`<button class="mo3 ${window.liveOn()?'on':''}" data-mlive="1"><span>움짤</span><b>${window.liveOn()?'켬':'끔'}</b></button>`:''}<button class="mo3" data-pp="credit"><span>크레딧</span></button></div></div>`,'mnb3','')};
+function bind3zn(on,res){
+ on('[data-msfx]',()=>{if(window.SFX){const v=window.SFX.toggle();if(v)window.SFX.play('confirm')}draw()});
+ const sl=(sel,fn)=>document.querySelectorAll(sel).forEach(e=>{e.oninput=()=>{fn(+e.value);const i=e.parentNode.querySelector('i');if(i)i.textContent=e.value;e.parentNode.classList.toggle('on',+e.value>0);const b=e.parentNode.querySelector('b');if(b)b.textContent=+e.value>0?'켬':'끔'};e.onchange=()=>draw()});
+ sl('[data-vbgm]',v=>{const B=window.BGM;if(!B)return;if(v<=0){if(B.on())B.toggle()}else B.setLevel(v)});
+ sl('[data-vsfx]',v=>{const X=window.SFX;if(!X)return;if(v<=0){if(X.on())X.toggle()}else{X.setLevel(v);X.play('coin',{gap:120})}})}
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
