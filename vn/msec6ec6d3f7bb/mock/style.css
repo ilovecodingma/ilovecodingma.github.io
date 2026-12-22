@@ -2231,6 +2231,10 @@ body.ttl0 #gd3f{display:none}
 @keyframes iwbob{0%{transform:translateY(0)}100%{transform:translateY(-5%)}}
 .ie{position:absolute;width:.32cqw;min-width:2px;aspect-ratio:1;border-radius:50%;background:var(--c);box-shadow:0 0 4px var(--c);opacity:0;animation:iemb 2.4s ease-out infinite}
 @keyframes iemb{0%{opacity:0;transform:translate(0,0)}12%{opacity:.95}100%{opacity:0;transform:translate(1.1cqw,-4.2cqw)}}
+.ie.sm{width:1.7cqw;min-width:10px;background:radial-gradient(circle,var(--c) 0,#0000 68%);box-shadow:none;animation:iesm 5.2s ease-out infinite;margin:-.85cqw 0 0 -.85cqw}
+@keyframes iesm{0%{opacity:0;transform:translate(0,0) scale(.45)}14%{opacity:.5}60%{opacity:.26}100%{opacity:0;transform:translate(2.1cqw,-7cqw) scale(2.5)}}
+.ie.bb{width:.34cqw;background:#ffffffb0;box-shadow:0 0 3px var(--c);animation:iebb 1.9s ease-in infinite}
+@keyframes iebb{0%{opacity:0;transform:translate(0,0) scale(.6)}25%{opacity:.9}100%{opacity:0;transform:translate(.15cqw,-1.5cqw) scale(1.2)}}
 .izg{mix-blend-mode:color-dodge;pointer-events:none}
 .ig{position:absolute;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,var(--c) 0,transparent 100%);opacity:.34;will-change:opacity}
 .ig.fl{animation:igfl 2.7s ease-in-out infinite}.ig.pu{animation:igpu 3.6s ease-in-out infinite;opacity:.4}.ig.bl{animation:igbl 1.6s steps(2,jump-none) infinite}
