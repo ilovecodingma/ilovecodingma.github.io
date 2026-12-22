@@ -1968,6 +1968,6 @@ if(!q.get('t')&&!q.get('w'))setInterval(()=>{if(!spd||modal||cut||pop||dp||drep|
 /* 検査用：?wt=1 ＝ ?w=1 と同じ準備＋保存あり（出撃→戦い→本編へ戻るまでを通す）。비상식량 2 */
 if(q.get('wt')){const J=S.jail.slice(-2);if(J[0])C.setCarry(S,'ration',J[0].u);if(J[1])C.setCarry(S,'shield',J[1].u);save()}
 /* 12/22 場面へ直行：?w=1&cgv=<id>:<ジャンル>:<始めのコード>（保存しない。動く絵の確認用） */
-if(q.get('w')&&q.get('cgv')){const [id,g,st]=q.get('cgv').split(':'),h=id[0]==='_'?{name:st||''}:GD.heroines.find(x=>x.id===id),L=id[0]==='_'?(g||'').split(','):h&&h.cg&&h.cg[g||'strangle']||[];if(L.length){const sq=L.map(c=>`cg/${id}/${c}.webp`),i=st&&id[0]!=='_'?Math.max(0,L.findIndex(c=>c.startsWith(st))):0;S.pro=3;S.diff=S.diff||'normal';S.tut=1;dp=null;cut={seq:sq,i,img:sq[i],lb:'장면 보기',t:h.name,l:['']};draw()}}
+if(q.get('w')&&q.get('cgv')){const [id,g,st]=q.get('cgv').split(':'),SH=id==='bg',h=SH?{name:st||''}:GD.heroines.find(x=>x.id===id),L=SH?(g||'').split(','):h&&h.cg&&h.cg[g||'strangle']||[];if(L.length){const sq=L.map(c=>SH?`cg/x_bg/${c}.webp`:`cg/${id}/${c}.webp`),i=st&&!SH?Math.max(0,L.findIndex(c=>c.startsWith(st))):0;S.pro=3;S.diff=S.diff||'normal';S.tut=1;dp=null;cut={seq:sq,i,img:sq[i],lb:'장면 보기',t:h.name,l:['']};draw()}}
 })();
 
