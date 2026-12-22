@@ -330,7 +330,7 @@ function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')tt
  on('[data-jgift]',()=>{dp={t:'gh',s:'',a:String(jsel)};jsel=null;jstep='file';draw()});on('[data-jmoon]',()=>{const r=C.moonGive(S,jsel);if(r.ok){const M=C.moonOf(S);cut={img:anyCG(r.id,['fullmoon']),lb:'보름밤',t:r.nm,l:[r.dead?'버티지 못했다':`받아냈다 (${r.use})`,`오늘 밤 ${M.got} / ${M.need}`]};jsel=null;jstep='file'}res(r)});
  on('[data-tv]',()=>res(C.setTv(S,!(S.tv==null?1:S.tv))));
  on('#mclose',()=>{modal=null;if(S.over){S=C.newGame(GD,(Date.now()>>>0)%100000);save()}draw()});
- on('#reset',()=>{S=C.newGame(GD,(Date.now()>>>0)%100000);save();cur='hub';draw()});bind3(on,res);if(typeof bind3l==='function')bind3l(on,res);bind3b(on,res);bind3c(on,res);bind3e(on,res);bind3f(on,res);bind3g(on,res);bind3h(on,res);bind3k(on,res);if(typeof bind3z2==='function')bind3z2(on,res);if(typeof bind3z3==='function')bind3z3(on,res)}
+ on('#reset',()=>{S=C.newGame(GD,(Date.now()>>>0)%100000);save();cur='hub';draw()});bind3(on,res);if(typeof bind3l==='function')bind3l(on,res);bind3b(on,res);bind3c(on,res);bind3e(on,res);bind3f(on,res);bind3g(on,res);bind3h(on,res);bind3k(on,res);if(typeof bind3z2==='function')bind3z2(on,res);if(typeof bind3z3==='function')bind3z3(on,res);if(typeof bind3zm==='function')bind3zm(on,res)}
 
 /* ===== v3 ===== */
 
@@ -2163,6 +2163,44 @@ function bind3z3(on,res){
  on('[data-teachu]',b=>{const id=+b.dataset.teachu;tcu=tcu===id?null:id;draw()});
  on('[data-teachgo]',()=>{const u=teachCand().find(x=>x.u===tcu);if(!u)return;const k=tck,q=C.teachQuote(S,u,k),r=C.send(S,u.u,'teach',k);if(r.ok){teachCut(u,k,q);tcu=null;dp=null}res(r)});
 }
+
+/* ===== 12/22 殻を PC と携帯で揃える【案】（企画_画面の整理_1222.md）
+   主メニュー 6 つ（암시장 を足す）・메뉴 の窓・表紙から始める。規則と数は触らない（画面だけ）。 ===== */
+Object.assign(IC,{
+ shop:'<path d="M4 10l1.5-5h13L20 10M4 10a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0M5.5 12.5V20h13v-7.5M10 20v-4.5h4V20"/>',
+ gear:'<circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M5.5 18.5l2.1-2.1M16.4 7.6l2.1-2.1"/>',
+ full:'<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>',
+ door:'<path d="M4 11l8-7 8 7M6 10v10h12V10M10 20v-6h4v6"/>',
+ back:'<path d="M15 5l-7 7 7 7"/>'});
+TABS.length=0;TABS.push(['hub','던전',1],['dorm','숙소',1],['army','부대',1],['deck','전쟁',1],['assoc','협회',1],['bm','암시장',1]);delete SUB.bm;TABIC.bm='shop';
+let bmSeen=null,mnew=0,tnew=0;
+/* 암시장 の印＝新しい品が入った日（5 日ごと）に、開くまで点 */
+function tabs3(){const T=todo3(),bk=Math.floor((S.day-1)/5);if(cur==='bm')bmSeen=bk;
+ const bd={hub:T.hub||'',dorm:T.dorm||'',army:T.army||'',deck:T.deck,assoc:T.env?'!':T.assoc||'',bm:(S.day-1)%5===0&&bmSeen!==bk?'·':''};
+ return TABS.map(([k,n])=>`<button class="${k===cur||SUB[cur]===k?'on':''}" data-s="${k}">${ic(TABIC[k],22)}<span>${n}</span>${bd[k]?`<em class="${bd[k]==='·'?'dot':bd[k]==='!'||k==='hub'||k==='army'?'r':''}">${bd[k]==='·'?'':bd[k]}</em>`:''}</button>`).join('')}
+/* 上の帯：道具の列に 메뉴。表紙では帯と主メニューを隠す */
+const top0zm=top;top=function(){document.body.classList.toggle('ttl0',cur==='title');if(!dp||dp.t!=='menu')mnew=0;if(cur!=='title')tnew=0;
+ return top0zm().replace(/<\/div>\s*$/,`<button data-pp="menu" title="메뉴">${ic('gear')}</button></div>`)};
+/* 表紙：続き（작위・日・金）／새 게임（保存がある時は 2 度押し）／전체 화면 */
+const VERZ=(()=>{try{const s=document.querySelector('script[src*="ui.js"]');return s?'v'+(s.getAttribute('src').split('v=')[1]||''):''}catch(e){return''}})();
+SCR.title=()=>{const has=!!localStorage.getItem(KEY);
+ return `<div class="tt0"><img class="ttb" src="cg/x_bg/BG40.webp" alt=""><div class="ttin"><small>던전 감옥 구역 · 간수장 업무 일지</small><h1>魔装戦姫</h1>
+  <div class="ttbs">${has?`<button class="btn m" data-go="hub"><b>이어하기</b><span class="n">${CFG.titles[S.title]} · ${md(S.day)} · ${N(S.gold)} G</span></button>`:''}
+   <button class="btn ${has?(tnew?'eno':''):'m'}" data-tnew="1"><b>새 게임</b>${has&&tnew?'<span>확인</span>':''}</button>
+   <button class="btn" data-mfull="1"><b>전체 화면</b>${document.fullscreenElement?'<span>켬</span>':''}</button></div></div><i class="ttv n">${VERZ}</i></div>`};
+/* 메뉴：아이템・기록・전체 화면・타이틀・새 게임 */
+V3P.menu=()=>{const D=C.DIFF[S.diff||'normal']||{nm:''};
+ const b=(attr,icn,nm,v,cls)=>`<button class="mb3 ${cls||''}" ${attr}>${ic(icn,24)}<b>${nm}</b>${v!==''&&v!=null?`<span class="n">${v}</span>`:''}</button>`;
+ return box3(`<div class="mn3"><button class="x3" data-pp="">${ic('x',16)}</button><div class="wkh"><h1>메뉴</h1><span class="n">${CFG.titles[S.title]} · ${md(S.day)} · ${D.nm}</span></div>
+  <div class="mng3">${b('data-go="items"','bag','아이템',S.items.length||'')}${b('data-go="log"','log','기록','')}${b('data-go="room"','crown','간수실','Lv '+S.me.lv)}${b('data-mfull="1"','full','전체 화면',document.fullscreenElement?'켬':'')}${b('data-go="title"','door','타이틀','')}${b('data-mnew="1"','x','새 게임',mnew?'확인':'',mnew?'r':'')}</div></div>`,'mnb3','')};
+function newGameZm(){S=C.newGame(GD,(Date.now()>>>0)%100000);save();dp=null;cut=null;modal=null;jsel=null;mnew=0;tnew=0;cur='hub';draw()}
+function bind3zm(on,res){
+ on('[data-mfull]',()=>{const d=document;try{if(d.fullscreenElement)d.exitFullscreen();else d.documentElement.requestFullscreen()}catch(e){}if(dp&&dp.t==='menu')dp=null;setTimeout(draw,180)});
+ on('[data-mnew]',()=>{if(!mnew){mnew=1;draw();return}newGameZm()});
+ on('[data-tnew]',()=>{if(localStorage.getItem(KEY)&&!tnew){tnew=1;draw();return}newGameZm()});
+}
+/* ふつうに開いた時（試験の引数なし）は表紙から */
+if(!location.search)cur='title';
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
