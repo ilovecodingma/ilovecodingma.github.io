@@ -536,7 +536,9 @@ function bind3b(on,res){
 SENDCG.teach=['textbook','assoc_toilet'];SENDCG.lab=['assoc_toilet','textbook'];
 const EVI=f=>`cg/x_envoy/EV_${f}.webp`;
 /* 協会の使者の絵：大きい所は その人の登場の絵（EV_look_*）、小さい印は 顔の切り抜き（tools/build_envoy_face.py）。黒い背広の男（N03_envoy）は使わない（12/22 ユーザー） */
-const ENVI=()=>EVI(['look_1','look_2','look_3a'][C.envV(S)-1]),ENVF=()=>NPCI(['N03a_envoy1','N03b_envoy2','N03c_envoy3'][C.envV(S)-1]);
+/* 12/24 束 M：来た時の絵は 던전 の入口（② ＝ look_2d）。① は 縁なし眼鏡・高慢な顔が抜けた絵だったので 今の絵のまま（頼み直し中）。③ は そのまま */
+const ENVLK=['look_1','look_2d','look_3a'];
+const ENVI=()=>EVI(ENVLK[C.envV(S)-1]),ENVF=()=>NPCI(['N03a_envoy1','N03b_envoy2','N03c_envoy3'][C.envV(S)-1]);
 /* はしご：関係で開く順（確 12/17）。顔は協会側の人物 */
 /* 12/22 ユーザー「교재 대여에는 왜 사자가 나옴?」→ 교재 대여 の相手は 協会教育院（企画_行き先の整理.md）。使者ではない。札と はしごの小さい絵は 教育院の講義の絵（textbook・TM1_lecture）にした。
    元は黒い背広の男（N03）の絵が入っていた所を、使者の顔に機械的に差し替えたのが間違い。大きい左の絵（今の窓口）だけ 密約の使者のまま */
@@ -590,7 +592,7 @@ const envV=()=>{const e=S.event;return e&&e.t==='envoy'?C.envOf(e.i):null};
 function envScene(){const e=S.event,E=envV(),v=E.v;if(e.sta==null){e.sta=100;e.terms=0;e.n=0}const dots=n=>[1,2,3,4].map(i=>`<i class="${i<=n?'on':''}"></i>`).join(''),
   canLez=v===3&&S.jail.some(u=>u.t!=='b'&&u.t!=='g');
  const act=(k,nm,img,a,b,cls)=>`<button class="ea ${cls||''}" data-env="${k}"><img src="${EVI(img)}" alt=""><b>${nm}</b><span class="n">${a||''}</span>${b?`<span class="n eb">${b}</span>`:''}</button>`;
- return `<div class="mdl m3"><div class="bx3 env3"><div class="f3L"><img src="${EVI(e.last||(v===3?'look_3c':'look_'+v))}" alt=""></div>
+ return `<div class="mdl m3"><div class="bx3 env3"><div class="f3L"><img src="${EVI(e.last||(v===3?'look_3c':ENVLK[v-1]))}" alt=""></div>
   <div class="f3R"><div class="f3h"><h1>${E.nm}</h1><small>${md(S.day)}</small></div>
    <div class="eg"><div class="g3"><span>체력</span>${bar(e.sta,100,e.sta<=25?'r':'k')}<b class="n">${e.sta}</b></div>
     <div class="et"><small>조건</small><b class="n ${e.terms?'k':''}">+${e.terms}%</b><span class="ed">${dots(e.n)}</span>${e.sec?`<em>${ic('file',13)} 협회의 비밀</em>`:''}</div></div>
@@ -600,7 +602,7 @@ V3P.ev=()=>envV()?envScene():'';
 function envIntro(){const e=S.event,E=envV();if(!E||e.intro)return 0;e.intro=1;
  if(E.fix){C.envoy(S);cut={seq:['look_1','t0strip_1','t1gang_1','t2beg_1','t6grind_1_calf','t6grind_2_faint','t6grind_3_dead'].map(EVI),img:'',lb:'헌터 협회',t:E.nm,l:[],res:[['고블린','+4','k'],['다음 사자','D-'+envNext(),'']]};dp=null;save();return 1}
  if(E.v===3){cut={seq:['look_3a','look_3b1','look_3b2','look_3b3','look_3b4','look_3c'].map(EVI),img:'',lb:'헌터 협회',t:E.nm,l:[]};return 1}
- cut={img:EVI('look_'+E.v),lb:'헌터 협회',t:E.nm,l:[]};return 1}
+ cut={img:EVI(ENVLK[E.v-1]),lb:'헌터 협회',t:E.nm,l:[]};return 1}
 function bind3c(on,res){
  on('[data-atab]',b=>{atab=b.dataset.atab;draw()});
  on('[data-env]',b=>{const e=S.event,E=envV(),k=b.dataset.env;if(!E)return;const v=E.v,n0=e.n,r=C.envoy(S,k);if(!r.ok){res(r);return}
@@ -1997,7 +1999,7 @@ function hallTile(){const H=C.hallOf(S);if(!H)return[];return[{k:'hall',nm:'쇼�
 /* 使者の申し出（関係 40・1 回だけ）／출장 の 의뢰 が来た時 */
 /* 使者を断って粉砕機へ（12/22 ユーザー「거절하고 사자 갈아버리는 것도 추가하고」）。申し出・의뢰 の場面に 수락／거절、쇼장 の窓（개장 前）と 출장 の窓にも 거절。規則は core.js envGrind。
    분쇄기 の絵は ① の分だけ有る（t6grind）。密約の後の窓口は ②・③ なので 今は顔の 1 枚（絵は 素材リクエスト.md に依頼。届いたら ENVGRCG に名前を入れるだけ） */
-const ENVGRCG={1:['t6grind_1_calf','t6grind_2_faint','t6grind_3_dead'],2:[],3:[]},ENVLOOK=['look_1','look_2','look_3a'];
+const ENVGRCG={1:['t6grind_1_calf','t6grind_2_faint','t6grind_3_dead'],2:[],3:[]},ENVLOOK=['look_1','look_2d','look_3a'];
 const envNoAct=what=>[['수락',what==='hall'?'쇼장':'출장','data-cutok="1"'],['거절',`분쇄기 · 관계 −${C.ENVGR.rel}`,`data-envno="${what}"`]];
 const envNoBtn=what=>`<button class="btn eno" data-envno="${what}"><b>거절</b><small class="n">분쇄기 · 관계 −${C.ENVGR.rel}</small></button>`;
 function envNo(what){const r=C.envGrind(S,what);if(!r.ok)return r;const seq=[ENVLOOK[r.v-1],...(ENVGRCG[r.v]||[])].map(EVI);dp=null;
@@ -3258,12 +3260,21 @@ function bind3zv(on,res){
 
 /* ── 12/23 夜 통합맵＝本物の地図（企画_封建の世界と本編.md §3・§4）【確：方向（本物の地図・길목・여러 성・남작성의 간수 から・위로 갈수록 훨씬 크게）／案：置き方・数】
    地図の地＝cg/x_world/mapL0〜L5.webp（位ごとに 1 段。작위 が上がると 1 段引く）。上に重ねる物（領の色・霧・道・城・길목・押し物）は全部 data/world_map.js から描く
-   ＝絵を差し替えても ずれない。地は tools/gen_world_map.py がコードで描いた下絵（清書は開発へ依頼：素材リクエスト 束 L）。
+   ＝絵を差し替えても ずれない。地は 12/24 から 開発の清書（素材リクエスト 束 L。tools/build_world_art.py が _iso_paint/world から入れる）。下絵（tools/gen_world_map.py）は 形を決める元。
+   공략 に勝った時の場面も 束 L-2（cg/x_world/camp_gate・camp_keep）。
    舞台＝今の 작위 の主君の領：主君の本城（작위전）・同輩の城と 길목（공략＝core の camp*）・こちらの城（진입）・지상／암시장／던전／마왕성。
    段の札（성・자작령…마왕령）で上も下も見られる。押せない物は作らない（上の段は見るだけ＝鍵の札に 작위 の名／遠い的は 手前の邪魔から 진격）。
    昔の札の画面（ui_v3_zu.js の SCR.world）は ここで置き換える。場所ごとの中身（wmInfo）と押し物（data-wgate・data-wbm・data-land・data-vault）は そのまま使う。 */
 const WMX=(typeof WMAP!=='undefined'&&WMAP)||null;if(WMX)C.campSet(WMX);
-let wmLv=null,wmLead='me',wmPullT=null,wmScr='';
+let wmLv=null,wmLead='me',wmPullT=null,wmScr='',wm4Zoom=0,wmPx=[0,0];
+/* 12/24 品評の直し：地図の今の大きさ（px）＝印が重なるかどうかを px で決める元。描いた後に測る（wm4After）。測る前は見積もり（휴대폰＝頭・行き先の列・帯・下の札を引いた残り） */
+const wmMob=()=>typeof MOB==='function'&&MOB();
+const wmSize=()=>{if(wmPx[0]>50)return wmPx;if(wmMob()){const h=Math.max(240,innerHeight-490)*(wm4Zoom?1.7:1);return[h*16/9,h]}const w=Math.max(600,Math.min(innerWidth-450,(innerHeight-210)*16/9));return[w,w*9/16]};
+/* 端の札（地図の外の行き先）を 互いにも 手前の印にも 重ならない所へ送る。P＝[{v}]（縁に沿った位置 %）、ob＝避ける区間 [[a,b]] */
+function wmSpread(P,ob,gap,lo,hi){P.sort((a,b)=>a.v-b.v);const bad=(v,p)=>ob.some(o=>v>o[0]&&v<o[1])||P.some(q=>q!==p&&q.ok&&Math.abs(q.v-v)<gap);
+ for(const p of P){const v0=Math.min(hi,Math.max(lo,p.v));let v=v0,g=0;while(bad(v,p)&&v<hi&&g++<140)v+=1;if(bad(v,p)){v=v0;g=0;while(bad(v,p)&&v>lo&&g++<140)v-=1}p.v=v;p.ok=1}}
+/* ほかの城の点：家の色を 羊皮紙の色へ半分寄せる（色とりどりの点で地図が騒がしくならないように）。こちらの物は金 */
+const wMixC={},wMix=(c,k)=>{if(!/^#[0-9a-f]{6}$/i.test(c))return c;if(wMixC[c])return wMixC[c];const h=x=>[1,3,5].map(i=>parseInt(x.slice(i,i+2),16)),a=h(c),b=h('#c4b694');return wMixC[c]='#'+a.map((v,i)=>Math.round(v*(1-k)+b[i]*k).toString(16).padStart(2,'0')).join('')};
 const wm4Test=typeof IZQ!=='undefined'&&!!IZQ.get('w')&&IZQ.get('camp')==null;   /* 昔の試験（w=1）は 관문 を問わない。?camp=1 で本番と同じ */
 const WKIDS=(()=>{const K={};if(WMX)WMX.lords.forEach((l,i)=>{if(l.up>=0)(K[l.up]=K[l.up]||[]).push(i)});return K})();
 const WLVN=i=>i===0?'성':i>=5?'마왕령':CFG.titles[i+1]+'령',WLVC=i=>i>=5?WMX.n:WMX.lords[WMX.chain[i]].n,WLVT=i=>i>=5?'마왕의 던전':WMX.lords[WMX.chain[i]].cs;
@@ -3335,12 +3346,13 @@ function wm4Info(n,lv){const T=C.campT(S),W=WMX;
   else if(n.land==='baron'&&T>=1&&lv>0)I.acts.push(['감옥','data-land="jail"',0]);
   return I}
  return{nm:n.nm,tags:[],st:[],acts:[]}}
-function wm4Panel(n,I){const tg=(I.tags||[]).map(([t,c])=>`<em class="${c}">${t}</em>`).join(''),st=(I.st||[]).map(([l,v,c])=>`<span><small>${l}</small><b class="${c||''}">${v}</b></span>`).join(''),
+function wm4Panel(n,I){const tg=(I.tags||[]).map(([t,c])=>`<em class="${c}">${t}</em>`).join(''),st=(I.st||[]).map(([l,v,c])=>`<span class="${(''+v).replace(/<[^>]*>/g,'').length>8?'w2':''}"><small>${l}</small><b class="${c||''}">${v}</b></span>`).join(''),
   ac=(I.acts||[]).map(([l,a,p])=>`<button class="btn ${p?'m':''}" ${a}>${l}</button>`).join('');
  return `<div class="wm4P ${I.key?'far':''}"><div class="wpH"><i class="wpI" style="--c:${n.c||'#b9a06a'}">${wGly(n.g)}</i><div class="wpN"><b>${I.nm}</b>${n.sub?`<small>${n.sub}</small>`:''}</div>${I.key?`<span class="wpK">${dunKey}<b>${I.key}</b></span>`:''}</div>${tg?`<div class="wpT">${tg}</div>`:''}${st?`<div class="wpS">${st}</div>`:''}${I.x||''}${ac?`<div class="wpA">${ac}</div>`:''}</div>`}
 /* 重ねる絵（領の色・霧・道・ほかの城の点） */
 function wm4Svg(lv,V,L){const W=WMX,T=C.campT(S),th=W.th[lv],st=C.campSt(S),ch=W.chain,f=v=>(+v).toFixed(1),P=[],has=new Set(L.filter(n=>n.lord!=null).map(n=>n.lord)),k=V.w/100;
- W.lords.forEach((l,i)=>{if(has.has(i)||l.x<V.x-4||l.x>V.x+V.w+4||l.y<V.y-4||l.y>V.y+V.h+4||lv===0)return;P.push(`<circle class="cd" cx="${f(l.x)}" cy="${f(l.y)}" r="${(k*(.22+.11*l.r)).toFixed(2)}" fill="${l.c}"/>`)});
+ const held=new Set(Object.keys(st.c).map(Number));if(T>=1)held.add(ch[T-1]);const mineM={},isMine=i=>{if(i in mineM)return mineM[i];let j=i,g=0,r=0;while(j>=0&&W.lords[j]&&g++<8){if(held.has(j)){r=1;break}j=W.lords[j].up}return mineM[i]=r},ds=wmMob()&&!wm4Zoom?1.5:1;
+ W.lords.forEach((l,i)=>{if(has.has(i)||l.x<V.x-4||l.x>V.x+V.w+4||l.y<V.y-4||l.y>V.y+V.h+4||lv===0)return;const m=isMine(i);P.push(`<circle class="cd ${m?'me':''}" cx="${f(l.x)}" cy="${f(l.y)}" r="${(k*(.15+.075*l.r)*ds).toFixed(2)}" fill="${m?'#ecc668':wMix(l.c,.55)}"/>`)});
  const box=`M${f(V.x-40)} ${f(V.y-40)}H${f(V.x+V.w+40)}V${f(V.y+V.h+40)}H${f(V.x-40)}Z`,reg=i=>W.reg[i]||'',top=lv<5?ch[lv]:-1;
  if(top>=0&&reg(top))P.push(`<path class="fog ${lv>T?'pv':''}" fill-rule="evenodd" d="${box}${reg(top)}"/>`);
  if(lv<T){P.push(`<path class="rg me" d="${reg(ch[lv])}"/>`)}
@@ -3352,29 +3364,47 @@ function wm4Svg(lv,V,L){const W=WMX,T=C.campT(S),th=W.th[lv],st=C.campSt(S),ch=W
  if(lv===5)Object.keys(W.bridges).forEach(d=>P.push(`<path class="rd b" d="${W.bridges[d]}"/><path class="rd l ${T>=5&&+d===ch[4]?'op':''}" d="${W.bridges[d]}"/>`));
  return `<svg class="wmo" viewBox="${f(V.x)} ${f(V.y)} ${f(V.w)} ${f(V.h)}" preserveAspectRatio="none" aria-hidden="true">${P.join('')}</svg>`}
 SCR.world=()=>{if(!WMX)return '<div class="wm4"></div>';const T=C.campT(S),lv=wmLv==null?T:Math.max(0,Math.min(5,wmLv)),V=wm4View(lv),L=wm4Nodes(lv),f=v=>(+v).toFixed(2),CC=C.campCastles(S),inV=n=>{const x=V.X(n.x),y=V.Y(n.y);return x>=3&&x<=97&&y>=5&&y<=95};
+ const mob=wmMob(),[pw,ph]=wmSize(),tx=Math.max(5.2,5400/pw),ty=Math.max(9,5000/ph);   /* 印どうしが重なる幅（%）。PC は今まで通り 5.2×9、휴대폰 は地図が小さい分 広く取る */
  {const PR=n=>/\bme\b/.test(n.cls||'')?0:n.lg?1:n.camp&&n.r>0?2:n.camp?3:n.view?4:n.id==='gate0'?4:n.k==='throne'?(lv===5?1:5):/\bold\b/.test(n.cls||'')?6:n.k==='bm'?7:n.k==='sky'?8:9,put=[];
-  [...L].filter(n=>!n.deco&&inV(n)).sort((a,b)=>PR(a)-PR(b)).forEach(n=>{const x=V.X(n.x),y=V.Y(n.y),hit=put.some(p=>Math.abs(p[0]-x)<5.2&&Math.abs(p[1]-y)<9);if(hit&&PR(n)>=5&&lv>0){if(n.far)n.hide=1;else n.mini=1}else{if(hit&&(PR(n)===3||PR(n)===2))n.tight=1;put.push([x,y])}})}
+  [...L].filter(n=>!n.deco&&inV(n)).sort((a,b)=>PR(a)-PR(b)).forEach(n=>{const x=V.X(n.x),y=V.Y(n.y),hit=put.some(p=>Math.abs(p[0]-x)<tx&&Math.abs(p[1]-y)<ty);if(hit&&PR(n)>=5&&lv>0){if(n.far)n.hide=1;else n.mini=1}else{if(hit&&(PR(n)===3||PR(n)===2))n.tight=1;put.push([x,y])}})}
+ /* 上の札（+공물・습격）が すぐ上の印の名前に掛かる時は 横へ出す */
+ {const vis=L.filter(n=>!n.deco&&!n.hide&&inV(n));vis.forEach(n=>{if(!n.chip||n.mini)return;const x=V.X(n.x),y=V.Y(n.y),near=(a0,a1,b0,b1)=>vis.some(m=>{if(m===n)return false;const dx=V.X(m.x)-x,dy=V.Y(m.y)-y;return dx>a0&&dx<a1&&dy>b0&&dy<b1});
+   if(!near(-tx*1.3,tx*1.3,-ty*1.25,0))return;   /* 上が空いている → 今まで通り 上 */
+   n.cs=!near(0,tx*1.9,-ty*.9,ty*.5)?'r':!near(-tx*1.9,0,-ty*.9,ty*.5)?'l':''})}   /* 右 → 左 の順に 空いている側へ。どちらも塞がっていれば 上のまま */
+ /* 地図の外の行き先：PC は縁の札（重ならない所へ送る）、휴대폰 は地図の下の 1 列 */
+ const ED=L.filter(n=>!n.deco&&!n.hide&&!inV(n)&&n.svc&&!n.far).map(n=>{const dx=V.X(n.x)-50,dy=V.Y(n.y)-50,ax=46/Math.max(.01,Math.abs(dx)),ay=43/Math.max(.01,Math.abs(dy)),t=Math.min(ax,ay),sx=ax<=ay;
+  return{n,side:sx?(dx<0?'L':'R'):(dy<0?'T':'B'),v:sx?50+dy*t:50+dx*t,rot:Math.round(Math.atan2(dy*9,dx*16)*180/Math.PI)}});
+ if(!mob){const obs=L.filter(n=>!n.deco&&!n.hide&&inV(n)).map(n=>[V.X(n.x),V.Y(n.y),n.mini||n.tight?0:1]),rx=16600/pw;
+  for(const sd of 'LRTB'){const P=ED.filter(e=>e.side===sd);if(!P.length)continue;
+   if(sd==='L'||sd==='R')wmSpread(P,obs.filter(o=>sd==='L'?o[0]<rx:o[0]>100-rx).map(o=>[o[1]-3200/ph,o[1]+(o[2]?5800:3200)/ph]),Math.max(5,3300/ph),6,94);
+   else wmSpread(P,obs.filter(o=>sd==='T'?o[1]<5000/ph:o[1]>100-7600/ph).map(o=>[o[0]-9800/pw,o[0]+9800/pw]),Math.max(10.5,12800/pw),6400/pw+1,99-6400/pw)}}
+ const edge=e=>{const n=e.n,s=wmSel===n.id,pos=e.side==='L'?`left:6px;top:${f(e.v)}%`:e.side==='R'?`right:6px;top:${f(e.v)}%`:e.side==='T'?`left:${f(e.v)}%;top:6px`:`left:${f(e.v)}%;bottom:6px`;
+  return `<button class="ed4 e${e.side} ${s?'sel':''}" data-wsel="${n.id}" style="${pos};--c:${n.c}" aria-label="${n.nm}" aria-pressed="${s}"><i class="eda" style="transform:rotate(${e.rot}deg)"></i><i class="mki">${wGly(n.g)}</i><b>${n.nm}</b>${n.chip?`<em class="${n.cc||''}">${n.chip}</em>`:''}</button>`};
  const sel=L.find(n=>n.id===wmSel&&!n.deco&&!n.hide&&(inV(n)||n.svc))||L.find(n=>/\bme\b/.test(n.cls||''))||L.find(n=>!n.deco&&!n.hide);wmSel=sel.id;
  const mk=n=>{const x=V.X(n.x),y=V.Y(n.y),s=wmSel===n.id;
   if(n.hide)return '';if(n.deco)return `<span class="mkd" style="left:${f(x)}%;top:${f(y)}%">${n.nm}</span>`;
-  if(!inV(n)){if(!n.svc||n.far)return '';const dx=x-50,dy=y-50,t=Math.min(46/Math.max(.01,Math.abs(dx)),43/Math.max(.01,Math.abs(dy)));
-   return `<button class="ed4 ${s?'sel':''}" data-wsel="${n.id}" style="left:${f(50+dx*t)}%;top:${f(50+dy*t)}%;--c:${n.c}" aria-label="${n.nm}" aria-pressed="${s}"><i class="eda" style="transform:rotate(${Math.round(Math.atan2(dy*9,dx*16)*180/Math.PI)}deg)"></i><i class="mki">${wGly(n.g)}</i><b>${n.nm}</b>${n.chip?`<em class="${n.cc||''}">${n.chip}</em>`:''}</button>`}
-  return `<button class="mk r${n.r} ${n.cls||''} ${n.mini?'mini':''} ${n.tight?'tight':''} ${s?'sel':''}" data-wsel="${n.id}" style="left:${f(x)}%;top:${f(y)}%;--c:${n.c||'#b9a06a'}" aria-label="${n.nm}" aria-pressed="${s}"><i class="mki">${wGly(n.g)}</i>${n.key&&n.far?`<i class="mkk">${dunKey}</i>`:''}${n.chip?`<em class="mkc ${n.cc||''}">${n.chip}</em>`:''}<span class="mkp"><b>${n.nm}</b>${n.sub?`<small>${n.sub}</small>`:''}</span></button>`};
+  if(!inV(n))return '';
+  return `<button class="mk r${n.r} ${n.cls||''} ${n.mini?'mini':''} ${n.tight?'tight':''} ${n.chip&&!n.mini?'mkh':''} ${s?'sel':''}" data-wsel="${n.id}" style="left:${f(x)}%;top:${f(y)}%;--c:${n.c||'#b9a06a'}" aria-label="${n.nm}" aria-pressed="${s}"><i class="mki">${wGly(n.g)}</i>${n.key&&n.far?`<i class="mkk">${dunKey}</i>`:''}${n.chip?`<em class="mkc ${n.cc||''}${n.cs==='r'?' sd':n.cs==='l'?' sdl':''}">${n.chip}</em>`:''}<span class="mkp"><b>${n.nm}</b>${n.sub?`<small>${n.sub}</small>`:''}</span></button>`};
  const I=wm4Info(sel,lv),lad=[0,1,2,3,4,5].map(i=>`<button class="${i===lv?'on':''} ${i===T?'cur':''} ${i>T?'up':''}" data-wlv="${i}" aria-pressed="${i===lv}"><small>${WLVN(i)}</small><b>${WLVT(i)}</b><em class="n">${N(WLVC(i))}</em></button>`).join('<i></i>');
  let pull='';if(wmPullT!=null&&wmPullT===T&&lv===T&&T>0&&fxOn()){const p=WMX.views[T-1],s=V.w/p[2],ox=(p[0]-V.x)/V.w*s/(s-1)*100,oy=(p[1]-V.y)/V.h*s/(s-1)*100;pull=`--ps:${s.toFixed(3)};transform-origin:${ox.toFixed(1)}% ${oy.toFixed(1)}%;`}
- return `<div class="wm4 ${fxOn()?'':'nofx'}"><div class="wm4H"><h1>통합맵</h1><span class="n"><small>작위</small>${CFG.titles[Math.min(S.title,6)]}</span><span class="n"><small>본거지</small>${C.zari(S).nm}</span><span class="n"><small>성</small>${N(CC.n)} / ${N(CC.all)}</span>${CC.vas?`<span class="n"><small>휘하</small>${CC.vas}</span>`:''}${(v=>v.n?`<span class="n"><small>공출</small>월 +${N(v.n)}</span>`:'')(C.levyQuote(S))}<div class="wmL">${lad}</div></div>
-  <div class="wm4B"><div class="wm4V"><div class="wm4M ${pull?'pull':''} l${lv}" data-k="wm4m${lv}" style="background-image:url(cg/x_world/mapL${lv}.webp);${pull}">${wm4Svg(lv,V,L)}${L.map(mk).join('')}</div></div>${wm4Panel(sel,I)}</div></div>`};
+ const leg=mob?'':`<div class="wm4G"><span><i class="gk"></i>본거지</span><span><i class="gl"></i>주군</span><span><i class="gp"></i>이웃</span><span><i class="gv"></i>휘하</span><span><i class="gd"></i>성</span><span><i class="gg"></i>길목</span><span><i class="gr"></i>길</span></div>`;
+ const zsv=`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.2 15.2 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M7.8 10.5h5.4${wm4Zoom?'':'M10.5 7.8v5.4'}" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`;
+ const out=mob?`<div class="wm4O"><div class="wmx">${ED.map(e=>{const n=e.n,s=wmSel===n.id;return `<button class="${s?'on':''}" data-wsel="${n.id}" style="--c:${n.c}" aria-pressed="${s}"><i class="mki">${wGly(n.g)}</i><b>${n.nm}</b>${n.chip?`<em class="${n.cc||''}">${n.chip}</em>`:''}</button>`}).join('')}</div><button class="wm4Z ${wm4Zoom?'on':''}" data-wzoom="1" aria-label="${wm4Zoom?'축소':'확대'}" aria-pressed="${!!wm4Zoom}">${zsv}</button></div>`:'';
+ return `<div class="wm4 ${fxOn()?'':'nofx'}"><div class="wm4H"><h1>통합맵</h1><div class="wmC"><span class="n"><small>작위</small>${CFG.titles[Math.min(S.title,6)]}</span><span class="n"><small>본거지</small>${C.zari(S).nm}</span><span class="n"><small>성</small>${N(CC.n)} / ${N(CC.all)}</span>${CC.vas?`<span class="n"><small>휘하</small>${CC.vas}</span>`:''}${(v=>v.n?`<span class="n"><small>공출</small>월 +${N(v.n)}</span>`:'')(C.levyQuote(S))}</div><div class="wmL">${lad}</div></div>
+  <div class="wm4B"><div class="wm4V"><div class="wm4M ${pull?'pull':''} l${lv} ${mob&&wm4Zoom?'zm':''}" data-k="wm4m${lv}" style="background-image:url(cg/x_world/mapL${lv}.webp);${pull}">${wm4Svg(lv,V,L)}${L.map(mk).join('')}${mob?'':ED.map(edge).join('')}</div>${leg}</div>${out}${wm4Panel(sel,I)}</div></div>`};
 /* 描いた後：휴대폰 は選んだ印が見える所まで地図を送る／입성 の後に初めて開いた時は 1 段引く動きを 1 回 */
-function wm4After(){if(cur!=='world')return;const v=document.querySelector('.wm4V'),m=v&&v.querySelector('.mk.sel');const key=(wmLv==null?'c':wmLv)+'|'+wmSel;
+function wm4After(){if(cur!=='world')return;const v=document.querySelector('.wm4V'),m=v&&v.querySelector('.mk.sel');
+ {const mm=v&&v.querySelector('.wm4M');if(mm){const w=mm.clientWidth,h=mm.clientHeight,o=wmSize();if(w>50&&(Math.abs(w-o[0])>w*.06||Math.abs(h-o[1])>h*.06)){wmPx=[w,h];if(!wm4After._re){wm4After._re=1;setTimeout(()=>{wm4After._re=0;if(cur==='world'&&!cut)draw()},0)}}else if(w>50)wmPx=[w,h]}}const key=(wmLv==null?'c':wmLv)+'|'+wmSel;
  if(v&&m&&wmScr!==key){wmScr=key;if(v.scrollWidth>v.clientWidth+4)v.scrollLeft=Math.max(0,m.offsetLeft-v.clientWidth/2);if(v.scrollHeight>v.clientHeight+4)v.scrollTop=Math.max(0,m.offsetTop-v.clientHeight/2)}
  if(wmPullT!=null&&wmPullT===C.campT(S)&&!wm4After._on){wm4After._on=1;setTimeout(()=>{wmPullT=null;wm4After._on=0;const e=document.querySelector('.wm4M.pull');if(e){e.classList.remove('pull');e.style.transformOrigin=''}},1900)}}
 {const draw0zw=draw;let t0=null;draw=function(){try{if(S){const T=C.campT(S);if(t0!=null&&T>t0){wmPullT=T;wmLv=null;wmSel=null}t0=T;if(cur!=='world')wmScr=''}}catch(e){console.error('wm4',e)}draw0zw();try{wm4After()}catch(e){console.error('wm4',e)}}}
 function bind3zw(on,res){
  on('[data-wlv]',b=>{const v=+b.dataset.wlv;wmLv=v===C.campT(S)?null:v;wmSel=null;draw()});
  on('[data-clead]',b=>{wmLead=b.dataset.clead==='dep'?'dep':'me';draw()});
+ on('[data-wzoom]',()=>{wm4Zoom=wm4Zoom?0:1;wmScr='';draw()});
  on('[data-camp]',b=>{const tg=b.dataset.camp,r=C.campFight(S,tg,wmLead);if(r.war){cur='deck';dp=null;draw();return}
   if(r.ok){const t=r.t,X=typeof SND==='function'&&SND();wmSel=r.win&&r.more>0?tg:(t.gate?'g'+t.k:'c'+t.id);
-   cut={img:BGI(t.gate?'BG39':'BG40'),lb:'공략 · '+t.nm+(r.lead.k==='dep'?' · 대리 '+r.lead.nm:''),t:r.win?(t.gate?'돌파':'함락'):'밀려났다',l:r.win&&!t.gate?[`${wRank(t.L)} ${wIga(t.L.nm)} 무릎을 꿇었다.`]:[],
+   cut={img:r.win?'cg/x_world/camp_'+(t.gate?'gate':'keep')+'.webp':BGI(t.gate?'BG39':'BG40'),lb:'공략 · '+t.nm+(r.lead.k==='dep'?' · 대리 '+r.lead.nm:''),t:r.win?(t.gate?'돌파':'함락'):'밀려났다',l:r.win&&!t.gate?[`${wRank(t.L)} ${wIga(t.L.nm)} 무릎을 꿇었다.`]:[],
     stamp:r.win?r.grade:'',
     res:r.win?[['전리품','+'+N(r.loot)+' G','k'],...(t.gate?[]:[['포로',N(r.cap)],['공물','+'+N(r.trib)+' G','k'],['성','+'+N(t.L.n)]]),['손실','−'+N(r.lost),'r']]:[['손실','−'+N(r.lost),'r']]};
    if(X)try{X.play(r.win?'unlock':'thud')}catch(e){}}res(r)});
@@ -3387,7 +3417,9 @@ function bind3zw(on,res){
    ユーザー「100찍으면 게임오버가 아니라 한판 붙은걸로」「전투력도 부대 전투력 부하 전투력 본인전투력등을 합산」「마왕도 그냥 본인이 등판해서 '재밌겠군' 하면서 싸우는」
    「자동 전투도 가능하게 하고 너무 우세하면」「보상시스템도 만들고」「영지가 늘어날수록 더 많은 히로인을 확보 가능하게」。
    画面の言葉は 用語集 の物だけ（전투력・부대／부하／본인・총공격・등판・결전・도전・격퇴・자동・압도・전공・보상・연승・공출）。 */
-const DUELT={assoc:{nm:'협회 총공격',s:'총공격',foe:'협회',img:'cg/x_npc/N02_assoc_chairman.webp'},lord:{nm:'마왕 등판',s:'마왕',foe:'마왕',img:'cg/x_npc/N01a_demon_lord.webp'}};
+/* img＝顔（窓・저울 の札）。cut・win・lose＝場面の絵（12/24 束 N。tools/build_event_art.py が cg/x_duel に入れる） */
+const DUELT={assoc:{nm:'협회 총공격',s:'총공격',foe:'협회',img:'cg/x_npc/N02_assoc_chairman.webp',cut:'cg/x_duel/DU_assoc_march.webp',win:'cg/x_duel/DU_assoc_repel.webp',lose:'cg/x_duel/DU_assoc_fall.webp'},
+ lord:{nm:'마왕 등판',s:'마왕',foe:'마왕',img:'cg/x_npc/N01a_demon_lord.webp',cut:'cg/x_duel/DU_lord_descend.webp',win:'cg/x_duel/DU_lord_fall.webp',lose:'cg/x_duel/DU_lord_finger.webp'}};
 const BANDX=b=>BANDC[b]||'k';
 const duelK=()=>dp&&(dp.s==='lord'||dp.s==='assoc')?dp.s:S.duel?S.duel.k:'assoc';
 /* ── 결전 の窓：両方の 전투력 の内訳 ── */
@@ -3412,12 +3444,12 @@ V3P.duel=()=>{const k=duelK(),q=C.duelQuote(S,k),T=DUELT[k],P=q.P,F=q.F,sure=dp.
   <div class="row3">${acts}</div></div>`,'dub3')};
 /* ── 場面：予告と結果 ── */
 function duelCut(k){const q=C.duelQuote(S,k),T=DUELT[k],bd=[['승산',q.band,q.band==='열세'?'r':'k']];
- return k==='lord'?{img:T.img,lb:'마왕 · D-'+q.d,t:'마왕 등판',l:['마왕이 옥좌에서 일어섰다.','「재밌겠군.」','「얼마나 컸는지, 직접 보마.」'],res:[['마왕',N(q.pw)],['우리 · 자기 병력',N(q.mine)],...bd],acts:[['확인','결전 D-'+q.d,'data-cutok="1"']]}
-  :{img:T.img,lb:'헌터 협회 · D-'+q.d,t:'총공격 선언',l:['카르마가 가득 찼다.','「던전을 닫는다. 간수장의 목을 가져와라.」','협회장이 모든 길드를 불러 모았다.'],res:[['협회',N(q.pw)],['우리',N(q.mine)],...bd],acts:[['확인','결전 D-'+q.d,'data-cutok="1"']]}}
-function duelResCut(r,q){if(r.k==='lord')return r.win?{img:DUELT.lord.img,lb:'마왕 등판',t:'마왕 격파',l:['「…재밌었다.」','마왕이 무릎을 꿇었다.'],res:[['마왕',N(q.pw)],['우리',N(q.mine),'k']],acts:[['확인','진엔딩','data-cutok="1"']]}
-  :{img:DUELT.lord.img,lb:'마왕 등판',t:'패배',l:['「재밌겠군.」','손가락 하나였다.'],res:[['마왕',N(q.pw)],['우리',N(q.mine),'r']],acts:[['확인','끝','data-cutok="1"']]};
- return r.win?{img:BGI('BG40'),lb:'협회 총공격',t:'격퇴',l:['협회장의 깃발이 꺾였다.'],stamp:r.grade,res:[['전리품','+'+N(r.loot)+' G','k'],['포로',N(r.cap)],['손실','−'+N(r.lost),'r'],['카르마','→ '+C.ASSOCV.karma],['마석','+'+N(C.RESV.stone.rep),'k'],...(r.streak>1?[['연승',r.streak]]:[])],acts:[['확인','','data-cutok="1"']]}
-  :{img:DUELT.assoc.img,lb:'협회 총공격',t:'패배',l:['던전이 무너졌다.'],res:[['협회',N(q.pw)],['우리',N(q.mine),'r']],acts:[['확인','끝','data-cutok="1"']]}}
+ return k==='lord'?{img:T.cut,lb:'마왕 · D-'+q.d,t:'마왕 등판',l:['마왕이 옥좌에서 일어섰다.','「재밌겠군.」','「얼마나 컸는지, 직접 보마.」'],res:[['마왕',N(q.pw)],['우리 · 자기 병력',N(q.mine)],...bd],acts:[['확인','결전 D-'+q.d,'data-cutok="1"']]}
+  :{img:T.cut,lb:'헌터 협회 · D-'+q.d,t:'총공격 선언',l:['카르마가 가득 찼다.','「던전을 닫는다. 간수장의 목을 가져와라.」','협회장이 모든 길드를 불러 모았다.'],res:[['협회',N(q.pw)],['우리',N(q.mine)],...bd],acts:[['확인','결전 D-'+q.d,'data-cutok="1"']]}}
+function duelResCut(r,q){if(r.k==='lord')return r.win?{img:DUELT.lord.win,lb:'마왕 등판',t:'마왕 격파',l:['「…재밌었다.」','마왕이 무릎을 꿇었다.'],res:[['마왕',N(q.pw)],['우리',N(q.mine),'k']],acts:[['확인','진엔딩','data-cutok="1"']]}
+  :{img:DUELT.lord.lose,lb:'마왕 등판',t:'패배',l:['「재밌겠군.」','손가락 하나였다.'],res:[['마왕',N(q.pw)],['우리',N(q.mine),'r']],acts:[['확인','끝','data-cutok="1"']]};
+ return r.win?{img:DUELT.assoc.win,lb:'협회 총공격',t:'격퇴',l:['협회장의 깃발이 꺾였다.'],stamp:r.grade,res:[['전리품','+'+N(r.loot)+' G','k'],['포로',N(r.cap)],['손실','−'+N(r.lost),'r'],['카르마','→ '+C.ASSOCV.karma],['마석','+'+N(C.RESV.stone.rep),'k'],...(r.streak>1?[['연승',r.streak]]:[])],acts:[['확인','','data-cutok="1"']]}
+  :{img:DUELT.assoc.lose,lb:'협회 총공격',t:'패배',l:['던전이 무너졌다.'],res:[['협회',N(q.pw)],['우리',N(q.mine),'r']],acts:[['확인','끝','data-cutok="1"']]}}
 /* 描くたびに 1 回だけ見る：予告の場面 → 当日は 결전 の窓 → 공출 の知らせ */
 function duelIntro(){if(!S||S.over||cur==='title'||cut||dp||modal)return;const D=S.duel;
  if(D&&!D.c0){D.c0=1;cut=duelCut(D.k);save();return}
@@ -3541,7 +3573,7 @@ V3P.enh=()=>{const G=gearAll();if(dp.s&&dp.s[0]==='#'){const g=G[+dp.s.slice(1)]
    ${body}
    </div></div>`,'dub3 enb3')};
 /* 上の帯の 금화 ＝ 재화 の窓の入口 */
-{const top0zy=top;top=function(){return top0zy().replace(/<div class="t3 gold">([\s\S]*?)<\/div>/,(m,a)=>`<button class="t3 gold" data-pp="res3" title="재화">${a}</button><button class="t3 res2" data-pp="res3" title="재화"><span>${ic('stone',14)}<b class="n">${N(C.stoneN(S))}</b></span><span>${ic('ore',14)}<b class="n">${N(S.ore||0)}</b></span></button>`)}}
+{const top0zy=top;top=function(){return top0zy().replace(/<div class="t3 gold">([\s\S]*?)<\/div>/,(m,a)=>`<button class="t3 gold" data-pp="res3" title="재화">${a}</button><button class="t3 res2" data-pp="res3" title="재화"><span>${ic('stone',14)}<small>마석</small><b class="n">${N(C.stoneN(S))}</b></span><span>${ic('ore',14)}<small>광석</small><b class="n">${N(S.ore||0)}</b></span></button>`)}}
 /* 제철소 の部屋：作った装備の列を 강화 の入口に。마석・광석 の持ちと 제작 */
 if(typeof V3P.rm==='function'){const rm0zy=V3P.rm;V3P.rm=()=>{let h=rm0zy();const R=ROOM3[dp.a];if(!R||R.ex!=='smelt')return h;const G=gearAll(),X=C.resRows(S);
  return h.replace(/<h4 class="h4">만든 장비[\s\S]*?<\/div>/,`<h4 class="h4">장비 <span class="n">${G.length}</span><span class="n st3">상한 +${C.enhCap(S)}</span></h4><div class="gear3 gz3">${G.slice(0,8).map(g=>`<button data-pp="enh:${g.it.i}">${g.it.nm}<b class="n k">+${g.it.v}</b>${g.it.up?`<em class="n">+${g.it.up}</em>`:''}</button>`).join('')||'<i class="none3">—</i>'}</div><div class="fz3"><span>${ic('stone',15)}마석<b class="n">${N(X.stone)}</b></span><span>${ic('ore',15)}광석<b class="n">${N(X.ore)}</b></span><i class="sp"></i><button class="btn" data-pp="enh">강화</button><button class="btn" data-craft="1">제작<small class="n">광석 ${N(C.RESV.craft)}</small></button></div>`)}}
@@ -3863,6 +3895,54 @@ function bind3zzb(on,res){{const pr=document.querySelector('.bx3.pd3 .pdR');if(!
  /* 待っている間：손질 → 간 → 속 → … を順に見せる（段を押したら止まる）。연출 を切っていれば動かさない */
  if(!bind3zzb._iv)bind3zzb._iv=setInterval(()=>{if(ckPin||ckFx||ckJf||cut||!dp||dp.t!=='rm'||+dp.a!==11||(pdTab[11]||'cook')!=='cook'||document.hidden||(typeof fxOn==='function'&&!fxOn()))return;const n=document.querySelectorAll('.pd3 .ckSq button:not(.end)').length;if(n<2)return;ckSt=(ckSt+1)%n;draw()},2600);
 }
+
+/* v3 zzc — 재화 の窓の作り直し（12/24 未明）
+   ユーザー「뭐가 뭔지 하나도 모르겠다 그래서 내 재화가 얼마나 있는지 부터 그냥 짬뽕이됨 이쁜 짬뽕」
+   前の窓（ui_v3_zy.js の res3 ＋ ui_v3_zzb.js の resMat）＝ 1 行に 持ち・획득 の札 3 枚・사용 の札 3 枚・行き先の押し物 が並ぶ帳簿が 8 行、
+     その下に 재료 の札（구입・판매 つき）・물약・영물。単位もばらばら（145／42 kg／0접시／2병）で、「いくつ持っているか」が札の間に埋もれていた。휴대폰 は 1 行が 300px。
+   直し＝「持っている数だけ先に」。
+     ・持ち物は 1 つにつき升 1 枚（名前・数・単位だけ）。升は 5 組に分ける：기본（금화・히로인）／광물（마석・조각・정석・광석）／재료（体から・領地から）／가공품（作った物）／영물。
+       （最初は 4 組で 마석・광석 が 기본、조각・정석 が 재료 に居た → 外の評価「境が曖昧」→ 마석 の仲間を 광물 に集めた）
+     ・히로인 の数は つながりの帯（재고 소모품 N · 범용 N）と同じ数え方（C.penN＝길들인 物も入れる）。前は 帯と窓で数が違っていた。
+     ・접시 は「요리 N 접시」と書く（「접시 2개」は 皿の数に読める）。
+     ・細かい事（획득・사용・구입・판매・行き先）は 升を押した時だけ 出す：PC ＝右の欄、휴대폰 ＝下から出る欄。
+     ・持っていない物は薄く。鍵の掛かった 영물 は鍵と 작위 だけ。
+   参考にしたのは構造だけ：資源の多い経営ゲームの倉庫画面（升の格子＋選んだ物の説明欄）、上の帯は主な通貨だけを名前つきで。
+   規則（core.js）は触っていない。구입・판매 の押し物は 今までの data-mbuy／data-msell（bind3zzb）をそのまま使う。選んだ升は dp.s（data-pp="res3:<名前>"）。 */
+Object.assign(IC,{milk:'<path d="M9.5 3h5v3.2l2 3.3V20a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1V9.5l2-3.3z"/><path d="M7.5 13.5h9"/>'});
+const RSG=[['base','기본'],['ore','광물'],['mat','재료'],['made','가공품'],['relic','영물']];
+function rsItems(){const X=C.resRows(S),mv=k=>X.mat.find(m=>m.k===k)||{n:0,nm:k,u:''},lv=C.levyQuote(S),Z=C.zari(S),LM=C.landMonth(S),r1=n=>Math.floor(n*10)/10,
+  key=`<i class="rsky">${dunKey}${CFG.titles[1]}</i>`,ho=C.penN(S,'o'),hr=(typeof GENT!=='undefined'?GENT:['r1','r2','r3']).reduce((a,t)=>a+C.penN(S,t),0),sp=s=>(s||'').split(' · ').filter(Boolean).map(x=>[x]),L=[];
+ const mat=(k,go,ins,outs)=>{const m=mv(k);L.push({g:m.pot?'made':m.st?'ore':'mat',k,nm:m.nm,n:r1(m.n),u:m.u,m:m.m,ic:MIC[k]||'drop',cls:POC[k]||'',mat:1,buy:m.buy,sell:m.v,
+   ins:ins||(m.pot?[['조제']]:sp(m.src).map((c,i)=>i===sp(m.src).length-1&&m.m?[c[0],'월 +'+m.m,'k']:c)),outs:outs||sp(m.use),go})};
+ L.push({g:'base',k:'gold',nm:'금화',n:S.gold,u:'G',ic:'coin',ins:[['영지',LM.sum?'월 +'+N(LM.sum):key,'k'],['판매'],['의뢰'],['약탈']],outs:[['급식'],['구입'],['제작']]});
+ L.push({g:'base',k:'hero',nm:'히로인',n:ho+hr,u:'마리',ic:'hero',sub:`소모품 ${N(ho)} · 범용 ${N(hr)} · 감옥 ${S.jail.length} · 숙소 ${S.dorm.length}`,m:lv.n,ins:[['약탈',Z.rs],['공출',lv.n?'월 +'+N(lv.n):key,'k'],['포로']],outs:[['그릇'],['도축'],['소환']],go:['가축 우리','data-pp="bulk"']});
+ L.push({g:'ore',k:'stone',nm:'마석',n:X.stone,u:'개',ic:'stone',pic:'it_stone',m:X.month.stone,ins:[['광맥',X.month.stone?'월 +'+N(X.month.stone):key,'k'],['전리품'],['암시장',N(Math.round(CFG.stonePrice*.9))+' G']],outs:[['강화'],['요리'],['마력 훈련']],go:['조제','data-pp="mix"']});
+ mat('shard',['강화','data-pp="enh"']);mat('pure',['강화','data-pp="enh"']);
+ L.push({g:'ore',k:'ore',nm:'광석',n:X.ore,u:'개',ic:'ore',m:X.month.ore,ins:[['노동'],['광산',X.month.ore?'월 +'+N(X.month.ore):key,'k']],outs:[['제작',N(C.RESV.craft)],['강화']],go:['제철소','data-pp="rm::13"']});
+ /* 재료：体から（고기・피・기름・뼈・젖・애액）→ 領地から（향신료・약초） */
+ L.push({g:'mat',k:'meat',nm:'고기',n:X.meat,u:'kg',ic:'meat',ins:[['도축',`+${C.BULKKG.o} kg`]],outs:[['병영'],['요리']],go:['도축장','data-pp="rm::12"']});
+ mat('bld',['도축장','data-pp="rm::12"']);mat('fat',['도축장','data-pp="rm::12"']);mat('bone',['도축장','data-pp="rm::12"']);
+ L.push({g:'mat',k:'milk',nm:'젖',n:X.milk.L,u:'L',ic:'milk',pic:'it_milk',sub:`오늘 · 착유기 ${X.milk.n} / ${X.milk.cap}`,ins:[['착유']],outs:[['납품',X.milk.g?'+'+N(X.milk.g)+' G':'매일','k'],...poUse('milk')],go:['농장','data-pp="rm:milk:16"']});
+ L.push({g:'mat',k:'juice',nm:'애액',n:X.juice.n,u:'병',ic:'drop',sub:`채취기 ${X.juice.rig} / ${X.juice.cap}`,ins:[['채취',X.juice.last?'+'+X.juice.last+'병':'']],outs:[['조제',C.JUICEV.mix+'병'],['판매',X.juice.g?'+'+N(X.juice.g)+' G':'','k'],...poUse('juice')],go:['채취','data-pp="jc"']});
+ mat('spice',['조제','data-pp="mix"']);mat('herb',['조제','data-pp="mix"']);
+ /* 가공품：作った物 */
+ L.push({g:'made',k:'dish',nm:'요리',n:X.dish.n,u:'접시',ic:'dish',pic:'it_dish',sub:`조리대 ${X.cook.n} / ${X.cook.cap}`,ins:[['요리','방식 '+Object.keys(C.COOKV.way).length]],outs:[['판매',X.dish.g?N(X.dish.g)+' G':'','k'],...poUse('dish')],go:['주방','data-pp="rm:cook:11"']});
+ L.push({g:'made',k:'liq',nm:'술',n:X.liq.n,u:'병',ic:'jar',pic:'it_liquor',sub:`독 ${X.brew.n} / ${X.brew.cap}`,ins:[['담그기',`${C.BREWV.bot.o}~${C.BREWV.bot.g}병`],['암시장']],outs:[['부대','전력 ×1.1'],['판매',X.liq.g?N(X.liq.g)+' G':'','k'],...poUse('liq')],go:['술 창고','data-pp="rm:brew:11"']});
+ ['calm','wake','relax','love'].forEach(k=>mat(k,['조제','data-pp="mix"']));
+ X.relic.forEach(r=>{const lock=!r.on&&!(r.n>0);L.push({g:'relic',k:'r_'+r.k,nm:r.nm,n:r.n,u:'개',ic:'relic',cls:'rl',m:r.on?r.m:0,lock,lt:CFG.titles[r.t],sub:r.at,ins:[[r.at,r.on?'월 +'+r.m:'','k']],outs:relUse(r.k).split(' / ').filter(Boolean).map(x=>[x]),go:['강화','data-pp="enh"']})});
+ return L}
+const rsMob=()=>typeof MOB==='function'&&MOB();
+V3P.res3=()=>{const L=rsItems(),sel=L.find(x=>x.k===dp.s&&!x.lock)||(rsMob()?null:L[0]),
+  tile=x=>`<button class="rst ${x.cls==='rl'?'rl':''} ${x.lock?'lock':x.n>0?'':'zero'} ${sel&&sel.k===x.k?'on':''}" ${x.lock?'disabled':`data-pp="res3:${sel&&sel.k===x.k&&rsMob()?'':x.k}"`} data-rk="${x.k}" ${x.mat?'data-mat="1"':''} aria-pressed="${!!(sel&&sel.k===x.k)}"><span class="rsi ${x.cls||''}">${ic(x.ic,17)}</span><b class="rtn">${x.nm}</b>${x.lock?`<span class="rsk">${dunKey}<b>${x.lt}</b></span>`:`<b class="rsv n">${N(x.n)}<small>${x.u}</small></b>${x.m?`<em class="n">월 +${N(x.m)}</em>`:''}`}</button>`,
+  grp=([g,nm])=>{const A=L.filter(x=>x.g===g);return `<section class="rsG g-${g}"><h4 class="rsH">${nm}</h4><div class="rsT">${A.map(tile).join('')}</div></section>`},
+  det=x=>`<aside class="rsD"><div class="rdH"><span class="rsi ${x.cls||''} ${x.pic?'pic':''}">${x.pic?itp(x.pic,52):ic(x.ic,26)}</span><div class="rdN"><b>${x.nm}</b><small>${x.sub||''}</small></div>${rsMob()?`<button class="rdX" data-pp="res3" aria-label="접기"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>`:''}</div>
+   <div class="rdB"><small>보유</small><b class="n">${N(x.n)}</b><i>${x.u}</i>${x.m?`<em class="n">월 +${N(x.m)}</em>`:''}</div>
+   <div class="rdR"><small>획득</small><div class="rdL">${x.ins.map(rchip).join('')}</div></div>
+   <div class="rdR out"><small>사용</small><div class="rdL">${x.outs.map(rchip).join('')}</div></div>
+   <div class="rdA">${x.mat?`${x.buy?`<button class="b3i q" data-mbuy="${x.k}">구입<i class="n">${N(x.buy)} G</i></button>`:''}<button class="b3i q" data-msell="${x.k}" data-n="1">판매<i class="n">${N(x.sell)} G</i></button>`:''}${x.go?`<button class="b3i go" ${x.go[1]}>${x.go[0]}</button>`:''}</div></aside>`;
+ return box3(`<div class="rs3 rs4 ${sel?'sel':''}">${xbtn('data-pp=""')}<div class="wkh"><h1>재화</h1></div>
+  <div class="rsB"><div class="rsF">${RSG.map(grp).join('')}</div>${sel?det(sel):''}</div></div>`,'dub3 rsb3')};
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
