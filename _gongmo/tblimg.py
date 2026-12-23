@@ -33,17 +33,41 @@ def _wrap(d, text, font, width):
     return out[:4] or ['']
 
 
-def render(slug, idx, title, head, rows, max_rows=10, create=True):
+_KF = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tblimg_keys.json')
+_K = None
+
+
+def _keys():
+    global _K
+    if _K is None:
+        import json
+        try:
+            _K = json.load(open(_KF, encoding='utf-8'))
+        except Exception:
+            _K = {}
+    return _K
+
+
+def _save_keys():
+    import json
+    with open(_KF + '.tmp', 'w', encoding='utf-8') as f:
+        json.dump(_K, f, ensure_ascii=False, indent=0)
+    os.replace(_KF + '.tmp', _KF)
+
+
+def render(slug, idx, title, head, rows, max_rows=12, create=True):
     head = [_clean(c) for c in head]; rows = [[_clean(c) for c in r] for r in rows[:max_rows]]
     if len(head) < 2 or not rows or len(head) > 6:
         return None
     key = hashlib.md5(repr((title, head, rows)).encode()).hexdigest()[:8]
     name = f'{slug[:80]}-t{idx}.webp'   # 글마다 한 장(빌드가 같은 글을 여러 번 그려도 파일 하나)
     url = f'/img/gt/{name}'; path = os.path.join(OUT, name)
-    if os.path.exists(path):
-        return url
     os.makedirs(OUT, exist_ok=True)
-    if not create:   # 빌드 중엔 그리지 않고 할 일만 적는다(그리기는 tblimg.py --todo 가 따로)
+    K = _keys()
+    if os.path.exists(path):   # 2026-12-23: 표가 바뀌었는데 옛 이미지가 그대로 나가던 오류 → 내용 표시(key)가 같을 때만 재사용, 다르면 바로 다시 그림
+        if K.get(name) == key:
+            return url
+    elif not create:   # 빌드 중엔 그리지 않고 할 일만 적는다(그리기는 tblimg.py --todo 가 따로)
         import json
         open(os.path.join(OUT, '_todo.jsonl'), 'a', encoding='utf-8').write(json.dumps([slug, idx, title, head, rows], ensure_ascii=False) + '\n')
         return None
@@ -53,6 +77,9 @@ def render(slug, idx, title, head, rows, max_rows=10, create=True):
     lens = [max([len(head[i])] + [len(r[i]) if i < len(r) else 0 for r in rows]) for i in range(n)]
     tot = sum(min(l, 40) for l in lens) or 1
     cw = [max(int(tw * 0.12), int(tw * min(l, 40) / tot)) for l in lens]
+    over = sum(cw) - tw   # 2026-12-23: 최소 너비 때문에 넘친 만큼은 마지막 칸이 아니라 가장 넓은 칸들에서 뺀다(마지막 칸이 한 글자씩 꺾이던 오류)
+    while over > 0:
+        j = cw.index(max(cw)); cut = min(over, 8); cw[j] -= cut; over -= cut
     cw[-1] += tw - sum(cw)
     fh, fb, ft = F(24, True), F(23), F(34, True)
     tl = _wrap(probe, title, ft, tw)
@@ -87,6 +114,7 @@ def render(slug, idx, title, head, rows, max_rows=10, create=True):
     d.text((PAD, y + 22), '가난한 박과장 · sungprofile.cloud', font=F(20), fill='#64748b')
     im = im.resize((720, int(H * 720 / W)), Image.LANCZOS)
     im.save(path, 'WEBP', quality=60, method=4)
+    K[name] = key; _save_keys()
     return url
 
 
