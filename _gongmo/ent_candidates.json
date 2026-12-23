@@ -1,6 +1,6 @@
 {
- "at": "2026-12-23 21:30",
- "nitems": 510,
+ "at": "2026-12-23 22:30",
+ "nitems": 509,
  "cands": [
   {
    "kw": "연말",
@@ -178,7 +178,7 @@
    ]
   },
   {
-   "kw": "이스트우",
+   "kw": "클린트",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -212,7 +212,7 @@
    ]
   },
   {
-   "kw": "클린트",
+   "kw": "이스트우",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -319,9 +319,9 @@
    "srcs": [
     "뉴시스",
     "동아일보",
+    "조선일보",
     "한겨레",
-    "한국경제",
-    "헤럴드경제"
+    "한국경제"
    ],
    "n": 8,
    "headlines": [
@@ -341,9 +341,9 @@
      "link": "https://www.hankyung.com/article/2026121009267"
     },
     {
-     "src": "헤럴드경제",
-     "title": "“유재석이 매주 반찬 50만원 주문” 또 미담 터졌다…망할 뻔한 자영업자 살린 이야기 화제",
-     "link": "https://biz.heraldcorp.com/article/10976350"
+     "src": "뉴시스",
+     "title": "'편성 규약 미흡' 지역민방 8개사, 각 과징금 5000만원…제주방송 형사 고발",
+     "link": "https://www.newsis.com/view/NISX20261223_0003921894"
     }
    ]
   },
@@ -548,6 +548,39 @@
    ]
   },
   {
+   "kw": "공식",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "방미심위, 세종 이전 제외 공식 요청…노조도 강력 반발(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261223057752017"
+    },
+    {
+     "src": "동아일보",
+     "title": "윤산하, 새 타이틀곡 ‘안녕이란 말 대신’…비 노래 리메이크 [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135258979/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "혜리, 악플러 처단 “상시 모니터링 및 법적 대응” [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135258477/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 전도연·김윤석→이준호·임윤아…tvN 27년 라인업 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135255555/1"
+    }
+   ]
+  },
+  {
    "kw": "결혼",
    "nsrc": 4,
    "srcs": [
@@ -577,39 +610,6 @@
      "src": "SBS",
      "title": "\"총각 허경환 이자~뿌세요\"…허경환, 결혼·혼전임신 발표에 KBS 동기방 발칵",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903246&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "공식",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "방미심위, 세종 이전 제외 공식 요청…노조도 강력 반발(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261223057752017"
-    },
-    {
-     "src": "동아일보",
-     "title": "혜리, 악플러 처단 “상시 모니터링 및 법적 대응” [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135258477/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 전도연·김윤석→이준호·임윤아…tvN 27년 라인업 공개",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135255555/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] ‘타인은 지옥이다’ 박종환, 주원·차주영과 소속사와 전속계약",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135255131/1"
     }
    ]
   },
@@ -944,35 +944,35 @@
    ]
   },
   {
-   "kw": "관왕",
+   "kw": "법적",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
     "연합뉴스",
-    "한국경제"
+    "헤럴드경제"
    ],
    "n": 4,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "'가능한 사랑', 美뉴멕시코비평가협회 작품·여우주연 등 4관왕",
-     "link": "https://www.yna.co.kr/view/AKR20261223024700075"
+     "title": "'방송콘텐츠 제작역량평가 법적 근거 마련' 방송법 개정안 추진",
+     "link": "https://www.yna.co.kr/view/AKR20261223076500017"
     },
     {
      "src": "동아일보",
-     "title": "에반·엔믹스 설윤 ‘디 어워즈 인기상’ 2관왕 기염",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135256049/1"
+     "title": "혜리, 악플러 처단 “상시 모니터링 및 법적 대응” [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135258477/1"
     },
     {
-     "src": "한국경제",
-     "title": "전도연, 또 '여우주연상' 받았다…'가능한 사랑' NYFCO 3관왕",
-     "link": "https://www.hankyung.com/article/2026121506557"
+     "src": "헤럴드경제",
+     "title": "“남편 외도·딸 못만나” VS “일방 주장, 법적 대응”…한일 래퍼 부부 파탄",
+     "link": "https://biz.heraldcorp.com/article/10977540"
     },
     {
      "src": "뉴시스",
-     "title": "오스카 향해 순항하는 '가능한 사랑' 뉴멕시코비평가상 4관왕",
-     "link": "https://www.newsis.com/view/NISX20261223_0003920607"
+     "title": "혜리, 악성 게시글에 철퇴 \"법적 대응\"",
+     "link": "https://www.newsis.com/view/NISX20261223_0003922013"
     }
    ]
   },
@@ -1010,6 +1010,39 @@
    ]
   },
   {
+   "kw": "관왕",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑', 美뉴멕시코비평가협회 작품·여우주연 등 4관왕",
+     "link": "https://www.yna.co.kr/view/AKR20261223024700075"
+    },
+    {
+     "src": "동아일보",
+     "title": "에반·엔믹스 설윤 ‘디 어워즈 인기상’ 2관왕 기염",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135256049/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "전도연, 또 '여우주연상' 받았다…'가능한 사랑' NYFCO 3관왕",
+     "link": "https://www.hankyung.com/article/2026121506557"
+    },
+    {
+     "src": "뉴시스",
+     "title": "오스카 향해 순항하는 '가능한 사랑' 뉴멕시코비평가상 4관왕",
+     "link": "https://www.newsis.com/view/NISX20261223_0003920607"
+    }
+   ]
+  },
+  {
    "kw": "등장",
    "nsrc": 3,
    "srcs": [
@@ -1017,7 +1050,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 9,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -1038,38 +1071,6 @@
      "src": "뉴시스",
      "title": "42세 윤은혜, 결혼식에 땡땡이 청바지 입고 등장",
      "link": "https://www.newsis.com/view/NISX20261223_0003920695"
-    }
-   ]
-  },
-  {
-   "kw": "소지섭",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "[포토] 소지섭 '김부장의 따뜻한 미소'",
-     "link": "https://www.segye.com/newsView/20261223518392"
-    },
-    {
-     "src": "SBS",
-     "title": "소지섭 '김부장' 대신 '차부장' 떴다…차태현·전현무·주우재, 'SBS연예대상' 티저 폭소",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906452&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]소지섭, '젠틀한 손하트'",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/23/MZSGEYRVMI3GKMJUGQ2DAOJSMU/"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]소지섭, '볼하트도 멋지게'",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/23/MM3GCNRTHEYTKNJVGA2TONBZHE/"
     }
    ]
   },
@@ -1102,6 +1103,38 @@
      "src": "뉴시스",
      "title": "52세 송선미, 초동안 미모 깜짝…남다른 민낯",
      "link": "https://www.newsis.com/view/NISX20261223_0003921644"
+    }
+   ]
+  },
+  {
+   "kw": "소지섭",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "[포토] 소지섭 '김부장의 따뜻한 미소'",
+     "link": "https://www.segye.com/newsView/20261223518392"
+    },
+    {
+     "src": "SBS",
+     "title": "소지섭 '김부장' 대신 '차부장' 떴다…차태현·전현무·주우재, 'SBS연예대상' 티저 폭소",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906452&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "조선일보",
+     "title": "[사진]소지섭, '젠틀한 손하트'",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/23/MZSGEYRVMI3GKMJUGQ2DAOJSMU/"
+    },
+    {
+     "src": "조선일보",
+     "title": "[사진]소지섭, '김부장의 카리스마'",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/23/GJQTGMJVMQ4DGYRTGU3DKMJXMQ/"
     }
    ]
   },
@@ -1266,42 +1299,10 @@
    ]
   },
   {
-   "kw": "허경환",
+   "kw": "리메이크",
    "nsrc": 3,
    "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
-    },
-    {
-     "src": "SBS",
-     "title": "\"총각 허경환 이자~뿌세요\"…허경환, 결혼·혼전임신 발표에 KBS 동기방 발칵",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903246&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "허경환 예비신부 본 서장훈 \"존재하는 사람이야?\"",
-     "link": "https://www.newsis.com/view/NISX20261223_0003921882"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'혼전임신' 허경환, 결혼 발표 전 육아 암시 \"아기 용품 버리지 마\"",
-     "link": "https://www.newsis.com/view/NISX20261223_0003921508"
-    }
-   ]
-  },
-  {
-   "kw": "아이유",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
+    "동아일보",
     "연합뉴스",
     "한국경제"
    ],
@@ -1309,23 +1310,23 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "페이커·아이유, 내달 JTBC '냉장고를 부탁해' 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261221069300005"
+     "title": "[가요소식] 뮤지·조현아, 리메이크 싱글 '우리 다시'",
+     "link": "https://www.yna.co.kr/view/AKR20261222056800005"
     },
     {
-     "src": "한국경제",
-     "title": "아이유, 정규 6집 전곡 가사 홀로 썼다…타이틀곡은 '언노운 퍼슨'",
-     "link": "https://www.hankyung.com/article/202612212886H"
+     "src": "연합뉴스",
+     "title": "[가요소식] '싱어게인4' 준우승 도라도, '거위의 꿈' 리메이크",
+     "link": "https://www.yna.co.kr/view/AKR20261222054600005"
     },
     {
-     "src": "한국경제",
-     "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
-     "link": "https://www.hankyung.com/article/202612147881H"
+     "src": "연합뉴스",
+     "title": "이소라가 다시 부르는 1990년대 감성…리메이크 앨범 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261218128000005"
     },
     {
-     "src": "한국경제",
-     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
-     "link": "https://www.hankyung.com/article/202612113787H"
+     "src": "동아일보",
+     "title": "윤산하, 새 타이틀곡 ‘안녕이란 말 대신’…비 노래 리메이크 [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135258979/1"
     }
    ]
   }
