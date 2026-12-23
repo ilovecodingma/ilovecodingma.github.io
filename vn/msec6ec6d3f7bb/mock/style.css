@@ -3602,6 +3602,11 @@ body.ttl0 #gd3f{display:none}
 .mk.mkh{z-index:3}
 .mk .mkc.sd{bottom:auto;top:50%;left:100%;transform:translateY(-50%);margin:0 0 0 5px}
 .mk .mkc.sdl{bottom:auto;top:50%;right:100%;transform:translateY(-50%);margin:0 5px 0 0}
+/* ── 12/24 휴대폰：名前を印の上へ（lu）・札を名前の行の中へ（in） ── */
+.mk.lu .mkp{top:auto;bottom:100%;margin:0 0 3px}
+.mk .mkp .mkc.in{position:static;display:inline-block;margin:0 0 0 5px;transform:none;vertical-align:1px;text-shadow:none}
+.wm4M:not(.zm) .mk .mkp .mkc.in{display:none}
+.wm4M:not(.zm) .mk.lg .mkp .mkc.in,.wm4M:not(.zm) .mk.sel .mkp .mkc.in{display:inline-block}
 
 /* ===== v3-zx：결전・자동 전투・전공・공출（12/23 午後）===== */
 .m3 .bx3.dub3{display:block;width:min(880px,96vw);height:auto;max-height:calc(100vh - 40px);overflow:auto;padding:0;background:var(--plate,#14100c);border-color:var(--gl3)}
@@ -4443,22 +4448,133 @@ button.t3.res2:hover b{color:#fff}
 .rs3 .rdA .b3i{flex:1;min-height:36px;font-size:13px}
 .rdA .b3i i{margin-left:6px;font-style:normal;font-size:12px;color:#c9b98f}
 .rs3 .rdA .b3i.go{flex-basis:100%;border-color:#a88443;color:#fbe6a8;background:linear-gradient(180deg,#2a1f12,#17110b)}
+.rdQ{display:none}
 .rdX{flex:none;display:grid;place-items:center;width:32px;height:32px;margin-left:auto;padding:0;border:1px solid #4a3a22;border-radius:50%;background:#15100c;color:#d9cba6;cursor:pointer}
 /* 上の帯：마석・광석 に名前 */
 button.t3.res2 small{font:600 11.5px/1 var(--sans);letter-spacing:.04em;color:var(--tx3)}
 @media (max-width:1239px){.rsF{grid-template-columns:minmax(0,1fr)}.rsG.g-base,.rsG.g-ore{grid-column:1/-1}.rsT,.rsG.g-base .rsT,.rsG.g-ore .rsT{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media (max-width:860px){
+ /* 12/24「모바일 너무 난잡함」：升の箱・丸い印をやめて 罫線だけの表に。下の欄は 頭の行に数（「보유」の箱なし） */
  .rsB{grid-template-columns:minmax(0,1fr);gap:0}
- .rsF{gap:13px}
- .rsF{gap:11px}.rsH{margin-bottom:6px}
- .rsT,.rsG.g-base .rsT,.rsG.g-ore .rsT{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
- .rst{grid-template-columns:24px minmax(0,1fr) auto;grid-template-areas:"i n v";min-height:42px;padding:6px 9px;gap:0 7px}
- .rst .rsi{width:24px;height:24px}
- .rst .rsv{font-size:17px;text-align:right}
- .rst .rsv small{margin-left:3px;font-size:11px}
+ .rsF{grid-template-columns:minmax(0,1fr);gap:15px}
+ .rsH{margin-bottom:1px;font-size:12px;color:#b89a5a}
+ .rsT,.rsG.g-base .rsT,.rsG.g-ore .rsT{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+ .rst{grid-template-columns:17px minmax(0,1fr) auto;grid-template-areas:"i n v";align-items:center;min-height:38px;padding:0 3px;gap:0 8px;border:0;border-bottom:1px solid #2a2118;background:none;box-shadow:none}
+ .rst .rsi,.rst .rsi.rl,.rst .rsi.c1,.rst .rsi.c2,.rst .rsi.c3,.rst .rsi.c4{width:17px;height:17px;border:0;border-radius:0;background:none;box-shadow:none}
+ .rst .rsi:not(.c1):not(.c2):not(.c3):not(.c4):not(.rl){color:#a88a4c}
+ .rst .rsi .ic{width:16px;height:16px}
+ .rst .rsi.rl{color:#b996e6}
+ .rst .rtn{font:500 14px/1.1 var(--sans);color:#e6d9b8}
+ .rst .rsv{font-size:16px;font-weight:700;text-align:right}
+ .rst .rsv small{margin-left:3px;font-size:11px;font-weight:500;color:#8f8268}
  .rst>em{display:none}
  .rst .rsk{justify-self:end}
- .rsD{position:sticky;top:auto;bottom:-16px;z-index:3;gap:10px;margin:12px -12px -16px;padding:12px 12px 24px;border-width:1px 0 0;border-color:#a88443;box-shadow:0 -12px 26px #000d}
- .rdH .rsi{width:44px;height:44px}.rdN b{font-size:19px}
- .rdB{padding:9px 12px}.rdB b{font-size:24px}
+ .rst:hover{border-color:#2a2118}
+ .rst.on{border-color:#ecc668;background:linear-gradient(90deg,#ecc6681f,#ecc66805);box-shadow:none}
+ .rst.on .rtn{color:#fff3cf}
+ .rst.zero .rtn{color:#7d7159}.rst.zero .rsv{color:#5f5544}
+ .rst.lock{background:none}
+ .rsD{position:sticky;top:auto;bottom:-16px;z-index:3;gap:9px;margin:14px -12px -16px;padding:12px 14px 22px;border-width:1px 0 0;border-color:#a88443;box-shadow:0 -12px 26px #000d}
+ .rdH{gap:10px}
+ .rdH .rsi{width:38px;height:38px}
+ .rdN{gap:3px}.rdN b{font-size:18px}.rdN small:empty{display:none}
+ .rdB{display:none}
+ .rdQ{display:flex!important;align-items:baseline;gap:5px;margin-left:auto;white-space:nowrap}
+ .rdQ b{font-size:22px;font-weight:800;line-height:1;color:#fff3cf}
+ .rdQ i{font-style:normal;font-size:12px;color:#a99b7c}
+ .rdQ em{margin-left:5px;font-style:normal;font-size:12px;color:#9fe0b8}
+ .rdX{margin-left:6px}
+ .rdR{grid-template-columns:34px minmax(0,1fr)}
+ .rdR>small{padding-top:5px}
+ .rs3 .rdA .b3i{min-height:38px}
 }
+
+/* ── 12/24 휴대폰 の整理（v=1247a）。ui_v3_zzd.js ──
+   ユーザー「모바일 너무 난잡함」。数えた結果（390×844・最初の画面）＝ 見えている物 124・押せる物 53・字 76。
+   上の帯が 3 段（작위・日・時・계기 2・金 ／ 速さ 4・次の戦い・메뉴 ／ つながりの帯 4＋矢印 3＝横に切れる）、
+   盤の上に 顔の印 12〜15・名札 8・赤い札 2、下の札の列に 押し物 3＋札ごとに NEW・重さ、主メニューに 数字の印 5。
+   直し【案】＝「段を減らす・同じ物を 2 度出さない・印は 1 種類」。PC は そのまま。 */
+@media (max-width:860px){
+ /* ① 上の帯：2 段。1 段目＝작위・日・時 ｜ 金・메뉴　2 段目＝速さ ｜ 카르마・공격성（名前つきの数）｜ 次の戦い（短く） */
+ #top>div,#top>.t3{min-height:40px!important}
+ #top>.t3.rank{order:1!important;position:relative;flex-direction:row!important;align-items:center!important;gap:0!important;padding:0 4px 0 12px!important}
+ #top .t3.rank>b{font-size:15.5px!important}
+ #top .t3.rank .ttl3{position:absolute!important;left:0;top:0;right:0;bottom:0;max-width:none!important;margin:0!important;padding:0!important;opacity:0;overflow:hidden}
+ #top .t3.date>b{order:2!important;padding:0 2px 0 6px!important}
+ #top .t3.date>#clk{order:3!important;padding:0 4px!important;font-size:13px!important;font-weight:500!important;color:#a99b7c!important}
+ #top>.t3.gold{order:5!important;margin-left:auto!important;padding:0 2px 0 8px!important}
+ #top>.t3.tools{order:6!important;padding:0 8px 0 4px!important}
+ #top::after{order:10!important}
+ #top .t3.date>.spd{order:11!important;align-self:center;gap:0!important;height:26px;margin:0 0 0 10px!important;padding:0!important;border:1px solid #4a3a22!important;border-radius:5px!important;background:#0c0906!important;overflow:hidden}
+ #top .spd button{width:29px!important;height:24px!important;border:0!important;border-right:1px solid #2c2216!important;border-radius:0!important;font:700 11.5px/1 var(--sans)!important;color:#9a8d70;background:none}
+ #top .spd button:last-child{border-right:0!important}
+ #top .spd button.on{background:linear-gradient(180deg,#f5e2ab,#b08a41)!important;color:#1a120a!important}
+ #top>.t3.gs{order:12!important;flex:1 1 0!important;min-height:36px!important;justify-content:center!important;gap:12px!important;padding:0 6px!important}
+ #top .t3.gs .tg{gap:4px!important;align-items:baseline!important}
+ #top .t3.gs .tg .hpi,#top .t3.gs .tg>.ic{display:none!important}
+ #top .t3.gs .tg span{display:inline!important;font:600 11px/1 var(--sans);letter-spacing:0;color:#a99b7c}
+ #top .t3.gs .tg b{font-size:13.5px!important;color:#f3e6c4}
+ #top .t3.gs .tg.warm b{color:#ffb86b}#top .t3.gs .tg.hot b{color:#ff7a6b}
+ #top>.t3.raid{order:13!important;flex:none!important;align-self:center;min-height:26px!important;max-width:44%;margin:0 8px 0 0!important;padding:0 8px!important;justify-content:flex-end!important;border-radius:6px!important}
+ #top>.t3.raid:not(.alert){background:none!important;box-shadow:none!important}
+ #top>.t3.raid.alert{background:linear-gradient(180deg,#3a1512,#1d0b0a)!important;border:0!important;box-shadow:inset 0 0 0 1px #b3271f!important;animation:none!important;color:#ffd9cf!important;text-shadow:none!important}
+ /* ② つながりの帯：携帯では出さない（横に切れて読めない。同じ行き先は下の主メニュー、足りない所は その印） */
+ .lnk3{display:none!important}
+ #main:has(>.lnk3){padding-top:0!important}
+ .lnk3~*:not(.lnk3){--lnk:0px!important}
+ /* ③ 主メニューの印：数字をやめて点 1 種類（赤＝急ぎ・金＝用がある） */
+ #tabs button em,#tabs button em.dot,#tabs button em.r{top:5px!important;right:calc(50% - 19px)!important;min-width:8px!important;width:8px!important;height:8px!important;padding:0!important;border:0!important;border-radius:50%!important;font-size:0!important;line-height:0!important;background:#d8b56c!important;box-shadow:0 0 0 1.5px #0b0908!important}
+ #tabs button em.r{background:#e0483c!important}
+ #tabs button[data-s="hub"] em{display:none!important}  /* 던전 の印＝今日入った数。用事ではないので携帯では出さない */
+ /* ④ 던전（最初の画面）：顔の印は出さない（下の札の列と同じ子）。名札の赤い札は点に。座の名札は 1 行 */
+ .izo .itk{display:none!important}
+ .izo .il .it{display:none!important}
+ .izo .il>.dot3{min-width:7px!important;width:7px!important;height:7px!important;padding:0!important;margin:0 5px 0 -2px!important;font-size:0!important;line-height:0!important;box-shadow:0 0 0 1px #000!important}
+ .izo .il:has(>.it.r):not(:has(>.dot3))::before{content:"";flex:none;width:7px;height:7px;margin:0 5px 0 -2px;border-radius:50%;background:#e0443a;box-shadow:0 0 0 1px #000}
+ .izSeat{left:8px!important;top:8px!important;display:flex!important;align-items:center;gap:7px;padding:5px 11px 5px 6px!important}
+ .izSeat small,.izSeat em{display:none!important}
+ .izSeat::before{content:"지도";flex:none;font:800 10px/1 var(--sans);letter-spacing:.14em;text-indent:.14em;color:#1a1004;padding:5px 5px 4px;border-radius:3px;background:linear-gradient(180deg,#f5d98a,#c79a3c);box-shadow:0 0 0 1px #000}
+ .izSeat b{font-size:14px!important}
+ /* 下の札の列：급식 は 명단 の中（먹이）。札は 絵と名前だけ（NEW は点・重さは 기록 の中） */
+ .cor.izd .corh .hb3[data-pp="flv"]{display:none!important}
+ .cor.izd .cells .cell .cv,.cor.izd .cells .cell em.cnew{display:none!important}
+ /* ⑤ 부대：頭の行は 明るい絵の上で読めない → 暗い下敷き */
+ .ar3 .dmh{position:relative;z-index:0}
+ .ar3 .dmh::before{content:"";position:absolute;left:-40px;right:-40px;top:-14px;bottom:-10px;z-index:-1;background:linear-gradient(180deg,#0b0907f5 0,#0b0907e6 72%,#0b090700)}
+ .ar3 .dmh>.n{color:#e6d9b8}
+ /* ⑥ 통합맵：頭の札 4 枚（작위・본거지・성・공출）は出さない（上の帯・地図・下の欄と同じ）。段の札は 段の名前だけで 題と同じ行に */
+ .wm4H .wmC{display:none!important}
+ .wm4H{flex-wrap:nowrap!important;gap:8px!important;padding:8px 8px 7px 10px!important}
+ .wm4H h1{font-size:16.5px!important;margin:0!important;letter-spacing:.04em!important}
+ .wm4H .wmL{order:0!important;flex:1 1 0!important;width:auto!important;min-width:0}
+ .wm4H .wmL button{display:flex!important;justify-content:center;align-items:center;flex:1 1 0!important;min-width:0;padding:8px 0 9px!important}
+ .wm4H .wmL button small{display:block;font:600 11.5px/1 var(--sans)!important;letter-spacing:0!important;color:#a99b7c!important;white-space:nowrap}
+ .wm4H .wmL button b,.wm4H .wmL button em{display:none!important}
+ .wm4H .wmL button.up small{color:#6f6350!important}
+ .wm4H .wmL button.on small{color:#fbeecb!important}
+ .wm4H .wmL button.cur::after{left:5px!important;right:5px!important}
+ /* 地図（全体が見える時）：選んだ印の下の小さい字（본거지 など）は 下の欄にあるので出さない */
+ .wm4M:not(.zm) .mk.sel:not(.gt) .mkp small{display:none!important}
+ /* ⑦ 명단（감옥）：頭の押し物の大きさが ばらばら → 1 段目＝題と数、2 段目＝並べ方、3 段目＝채취・먹이（同じ高さ） */
+ .led .sheet .hd:has(>.sortb){display:flex!important;flex-wrap:wrap;align-items:center;gap:8px!important}
+ .led .sheet .hd:has(>.sortb)>h1{order:1;margin:0!important}
+ .led .sheet .hd:has(>.sortb)>.n.d{order:2;flex:1 1 0;min-width:0;font-size:12.5px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .led .sheet .hd:has(>.sortb)>.sortb{order:3;flex:0 0 100%;display:flex!important;margin:0!important}
+ .led .sheet .hd:has(>.sortb)>.sortb .btn{flex:1 1 0;height:34px!important;min-height:0!important;padding:0 4px!important;font-size:12px!important}
+ .led .sheet .hd:has(>.sortb)>.btn{order:4;flex:1 1 auto;height:36px!important;min-height:0!important;margin:0!important;padding:0 10px!important;font-size:12.5px!important;white-space:nowrap}
+}
+/* 幅の狭い휴대폰（〜380px）：2 段目が詰まる → 速さの升を少し狭く・間を詰める・戦いの札の印を抜く */
+@media (max-width:380px){
+ #top .t3.date>.spd{margin-left:8px!important}
+ #top .spd button{width:26px!important}
+ #top>.t3.gs{gap:8px!important;padding:0 4px!important}
+ #top .t3.gs .tg{gap:3px!important}
+ #top>.t3.raid{margin-right:6px!important;padding:0 6px!important}
+ #top>.t3.raid>.ic{display:none!important}
+}
+/* 부대 の札：用のある印（dot3）が 札いっぱいの赤い棒に伸びていた（.tc>* が relative）→ 右上の点に戻す。PC・휴대폰 両方 */
+.tc>.dot3{position:absolute!important;left:auto!important;right:10px!important;top:10px!important;width:auto!important}
+/* PC の上の帯（던전 以外の画面）：마석・광석 の名前と 형세 の札が 縦に折れていた（v=1246a で名前を足した時から）→ 折らない */
+button.t3.res2 small,button.t3.res2 span,.t3.raid .bd3{white-space:nowrap}
+/* 幅が足りない PC（〜1519px）：마석・광석 の升ごと畳む（測ると 1366px で 帯が 33px はみ出し、右端の 메뉴 が切れていた。1440px も 7px）。数は 금화 を押した 재화 の窓に */
+@media (max-width:1519px){#top button.t3.res2,button.t3.res2{display:none!important}}

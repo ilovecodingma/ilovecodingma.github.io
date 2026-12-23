@@ -3370,7 +3370,10 @@ SCR.world=()=>{if(!WMX)return '<div class="wm4"></div>';const T=C.campT(S),lv=wm
  /* 上の札（+공물・습격）が すぐ上の印の名前に掛かる時は 横へ出す */
  {const vis=L.filter(n=>!n.deco&&!n.hide&&inV(n));vis.forEach(n=>{if(!n.chip||n.mini)return;const x=V.X(n.x),y=V.Y(n.y),near=(a0,a1,b0,b1)=>vis.some(m=>{if(m===n)return false;const dx=V.X(m.x)-x,dy=V.Y(m.y)-y;return dx>a0&&dx<a1&&dy>b0&&dy<b1});
    if(!near(-tx*1.3,tx*1.3,-ty*1.25,0))return;   /* 上が空いている → 今まで通り 上 */
-   n.cs=!near(0,tx*1.9,-ty*.9,ty*.5)?'r':!near(-tx*1.9,0,-ty*.9,ty*.5)?'l':''})}   /* 右 → 左 の順に 空いている側へ。どちらも塞がっていれば 上のまま */
+   n.cs=!near(0,tx*1.9,-ty*.9,ty*.5)?'r':!near(-tx*1.9,0,-ty*.9,ty*.5)?'l':mob?'in':''})}   /* 右 → 左 の順に 空いている側へ。どちらも塞がっていれば PC は上のまま、휴대폰 は 名前の行の中へ（12/24） */
+ /* 휴대폰（12/24「모바일 너무 난잡함」）：名前のすぐ下に別の印がある時は 名前を印の上へ出す（上が空いていて、上に札が無い時だけ） */
+ if(mob){const vis=L.filter(n=>!n.deco&&!n.hide&&inV(n));vis.forEach(n=>{if(n.mini||n.tight)return;const x=V.X(n.x),y=V.Y(n.y),near=(a0,a1,b0,b1)=>vis.some(m=>{if(m===n)return false;const dx=V.X(m.x)-x,dy=V.Y(m.y)-y;return dx>a0&&dx<a1&&dy>b0&&dy<b1});
+   if(near(-tx*.9,tx*.9,0,ty*1.1)&&!near(-tx*.9,tx*.9,-ty*1.1,0)&&!(n.chip&&!n.cs))n.lu=1})}
  /* 地図の外の行き先：PC は縁の札（重ならない所へ送る）、휴대폰 は地図の下の 1 列 */
  const ED=L.filter(n=>!n.deco&&!n.hide&&!inV(n)&&n.svc&&!n.far).map(n=>{const dx=V.X(n.x)-50,dy=V.Y(n.y)-50,ax=46/Math.max(.01,Math.abs(dx)),ay=43/Math.max(.01,Math.abs(dy)),t=Math.min(ax,ay),sx=ax<=ay;
   return{n,side:sx?(dx<0?'L':'R'):(dy<0?'T':'B'),v:sx?50+dy*t:50+dx*t,rot:Math.round(Math.atan2(dy*9,dx*16)*180/Math.PI)}});
@@ -3384,7 +3387,7 @@ SCR.world=()=>{if(!WMX)return '<div class="wm4"></div>';const T=C.campT(S),lv=wm
  const mk=n=>{const x=V.X(n.x),y=V.Y(n.y),s=wmSel===n.id;
   if(n.hide)return '';if(n.deco)return `<span class="mkd" style="left:${f(x)}%;top:${f(y)}%">${n.nm}</span>`;
   if(!inV(n))return '';
-  return `<button class="mk r${n.r} ${n.cls||''} ${n.mini?'mini':''} ${n.tight?'tight':''} ${n.chip&&!n.mini?'mkh':''} ${s?'sel':''}" data-wsel="${n.id}" style="left:${f(x)}%;top:${f(y)}%;--c:${n.c||'#b9a06a'}" aria-label="${n.nm}" aria-pressed="${s}"><i class="mki">${wGly(n.g)}</i>${n.key&&n.far?`<i class="mkk">${dunKey}</i>`:''}${n.chip?`<em class="mkc ${n.cc||''}${n.cs==='r'?' sd':n.cs==='l'?' sdl':''}">${n.chip}</em>`:''}<span class="mkp"><b>${n.nm}</b>${n.sub?`<small>${n.sub}</small>`:''}</span></button>`};
+  return `<button class="mk r${n.r} ${n.cls||''} ${n.mini?'mini':''} ${n.tight?'tight':''} ${n.chip&&!n.mini?'mkh':''} ${n.lu?'lu':''} ${s?'sel':''}" data-wsel="${n.id}" style="left:${f(x)}%;top:${f(y)}%;--c:${n.c||'#b9a06a'}" aria-label="${n.nm}" aria-pressed="${s}"><i class="mki">${wGly(n.g)}</i>${n.key&&n.far?`<i class="mkk">${dunKey}</i>`:''}${n.chip&&n.cs!=='in'?`<em class="mkc ${n.cc||''}${n.cs==='r'?' sd':n.cs==='l'?' sdl':''}">${n.chip}</em>`:''}<span class="mkp"><b>${n.nm}${n.chip&&n.cs==='in'?`<em class="mkc in ${n.cc||''}">${n.chip}</em>`:''}</b>${n.sub?`<small>${n.sub}</small>`:''}</span></button>`};
  const I=wm4Info(sel,lv),lad=[0,1,2,3,4,5].map(i=>`<button class="${i===lv?'on':''} ${i===T?'cur':''} ${i>T?'up':''}" data-wlv="${i}" aria-pressed="${i===lv}"><small>${WLVN(i)}</small><b>${WLVT(i)}</b><em class="n">${N(WLVC(i))}</em></button>`).join('<i></i>');
  let pull='';if(wmPullT!=null&&wmPullT===T&&lv===T&&T>0&&fxOn()){const p=WMX.views[T-1],s=V.w/p[2],ox=(p[0]-V.x)/V.w*s/(s-1)*100,oy=(p[1]-V.y)/V.h*s/(s-1)*100;pull=`--ps:${s.toFixed(3)};transform-origin:${ox.toFixed(1)}% ${oy.toFixed(1)}%;`}
  const leg=mob?'':`<div class="wm4G"><span><i class="gk"></i>본거지</span><span><i class="gl"></i>주군</span><span><i class="gp"></i>이웃</span><span><i class="gv"></i>휘하</span><span><i class="gd"></i>성</span><span><i class="gg"></i>길목</span><span><i class="gr"></i>길</span></div>`;
@@ -3907,6 +3910,7 @@ function bind3zzb(on,res){{const pr=document.querySelector('.bx3.pd3 .pdR');if(!
      ・접시 は「요리 N 접시」と書く（「접시 2개」は 皿の数に読める）。
      ・細かい事（획득・사용・구입・판매・行き先）は 升を押した時だけ 出す：PC ＝右の欄、휴대폰 ＝下から出る欄。
      ・持っていない物は薄く。鍵の掛かった 영물 は鍵と 작위 だけ。
+     ・휴대폰（12/24「모바일 너무 난잡함」の後）：升の箱と丸い印をやめて 罫線だけの 2 列の表（名前 … 数 単位）。下の欄は 頭の行に 数を入れて「보유」の箱を無くす。
    参考にしたのは構造だけ：資源の多い経営ゲームの倉庫画面（升の格子＋選んだ物の説明欄）、上の帯は主な通貨だけを名前つきで。
    規則（core.js）は触っていない。구입・판매 の押し物は 今までの data-mbuy／data-msell（bind3zzb）をそのまま使う。選んだ升は dp.s（data-pp="res3:<名前>"）。 */
 Object.assign(IC,{milk:'<path d="M9.5 3h5v3.2l2 3.3V20a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1V9.5l2-3.3z"/><path d="M7.5 13.5h9"/>'});
@@ -3936,13 +3940,23 @@ const rsMob=()=>typeof MOB==='function'&&MOB();
 V3P.res3=()=>{const L=rsItems(),sel=L.find(x=>x.k===dp.s&&!x.lock)||(rsMob()?null:L[0]),
   tile=x=>`<button class="rst ${x.cls==='rl'?'rl':''} ${x.lock?'lock':x.n>0?'':'zero'} ${sel&&sel.k===x.k?'on':''}" ${x.lock?'disabled':`data-pp="res3:${sel&&sel.k===x.k&&rsMob()?'':x.k}"`} data-rk="${x.k}" ${x.mat?'data-mat="1"':''} aria-pressed="${!!(sel&&sel.k===x.k)}"><span class="rsi ${x.cls||''}">${ic(x.ic,17)}</span><b class="rtn">${x.nm}</b>${x.lock?`<span class="rsk">${dunKey}<b>${x.lt}</b></span>`:`<b class="rsv n">${N(x.n)}<small>${x.u}</small></b>${x.m?`<em class="n">월 +${N(x.m)}</em>`:''}`}</button>`,
   grp=([g,nm])=>{const A=L.filter(x=>x.g===g);return `<section class="rsG g-${g}"><h4 class="rsH">${nm}</h4><div class="rsT">${A.map(tile).join('')}</div></section>`},
-  det=x=>`<aside class="rsD"><div class="rdH"><span class="rsi ${x.cls||''} ${x.pic?'pic':''}">${x.pic?itp(x.pic,52):ic(x.ic,26)}</span><div class="rdN"><b>${x.nm}</b><small>${x.sub||''}</small></div>${rsMob()?`<button class="rdX" data-pp="res3" aria-label="접기"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>`:''}</div>
+  det=x=>`<aside class="rsD"><div class="rdH"><span class="rsi ${x.cls||''} ${x.pic?'pic':''}">${x.pic?itp(x.pic,52):ic(x.ic,26)}</span><div class="rdN"><b>${x.nm}</b><small>${x.sub||''}</small></div><div class="rdQ"><b class="n">${N(x.n)}</b><i>${x.u}</i>${x.m?`<em class="n">월 +${N(x.m)}</em>`:''}</div>${rsMob()?`<button class="rdX" data-pp="res3" aria-label="접기"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>`:''}</div>
    <div class="rdB"><small>보유</small><b class="n">${N(x.n)}</b><i>${x.u}</i>${x.m?`<em class="n">월 +${N(x.m)}</em>`:''}</div>
    <div class="rdR"><small>획득</small><div class="rdL">${x.ins.map(rchip).join('')}</div></div>
    <div class="rdR out"><small>사용</small><div class="rdL">${x.outs.map(rchip).join('')}</div></div>
    <div class="rdA">${x.mat?`${x.buy?`<button class="b3i q" data-mbuy="${x.k}">구입<i class="n">${N(x.buy)} G</i></button>`:''}<button class="b3i q" data-msell="${x.k}" data-n="1">판매<i class="n">${N(x.sell)} G</i></button>`:''}${x.go?`<button class="b3i go" ${x.go[1]}>${x.go[0]}</button>`:''}</div></aside>`;
  return box3(`<div class="rs3 rs4 ${sel?'sel':''}">${xbtn('data-pp=""')}<div class="wkh"><h1>재화</h1></div>
   <div class="rsB"><div class="rsF">${RSG.map(grp).join('')}</div>${sel?det(sel):''}</div></div>`,'dub3 rsb3')};
+
+/* v3 zzd — 휴대폰 の整理（12/24）
+   ユーザー「모바일 너무 난잡함」。390×844 の最初の画面で数えたら 見えている物 124・押せる物 53・字 76。
+   上の帯 3 段 → 2 段、つながりの帯 は携帯では出さない、主メニューの印は点 1 種類、盤の顔の印は出さない（下の札の列と同じ子）、
+   名札の赤い札は点、下の札は 絵と名前だけ。見た目は style_v3_zzd.css、ここは 字を短くする所だけ。規則（core.js）は触らない。PC は そのまま。 */
+/* 上の帯の「次の戦い」：携帯は 相手の名を抜いて 日数だけ（相手の名は 전쟁 の画面にある） */
+const top0zzd=top;top=function(){const h=top0zzd();if(!S||cur==='title'||typeof MOB!=='function'||!MOB())return h;
+ const DQ=S.duel?C.duelQuote(S):null,dB=!!DQ&&!S.B&&(DQ.on||!S.pending);
+ const t=S.B?'':dB?(DQ.on?'결전':(DQ.k==='lord'?'마왕':'총공격')+' D-'+DQ.d):S.pending?'방어전':S.stage===1?'침공 가능':'D-'+S.raidD;
+ return t?h.replace(/(<button class="t3 raid[^>]*>[\s\S]*?<span>)[^<]*(<\/span>)/,(m,a,b)=>a+t+b):h};
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
