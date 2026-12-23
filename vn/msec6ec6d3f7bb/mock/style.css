@@ -3572,3 +3572,124 @@ body.ttl0 #gd3f{display:none}
  .wpA .btn{height:44px;font-size:15px}
  .cq{padding:7px 8px;gap:6px}.cql button{display:flex;align-items:baseline;gap:6px;padding:7px 8px}.cqg{gap:3px 10px}
 }
+
+/* ===== v3-zx：결전・자동 전투・전공・공출（12/23 午後）===== */
+.m3 .bx3.dub3{display:block;width:min(880px,96vw);height:auto;max-height:calc(100vh - 40px);overflow:auto;padding:0;background:var(--plate,#14100c);border-color:var(--gl3)}
+.du3{position:relative;display:flex;flex-direction:column;gap:14px;padding:20px 22px 18px}
+.du3.on{box-shadow:inset 0 0 0 1px #b3271f,inset 0 0 60px #b3271f33}
+.duh{display:flex;align-items:center;gap:14px}
+.duh img{width:64px;height:64px;object-fit:cover;object-position:50% 18%;border:1px solid var(--ln2);border-radius:50%;background:#000}
+.duh span{display:grid;gap:2px;flex:1;min-width:0}
+.duh small{font-size:11px;letter-spacing:.25em;color:var(--tx2)}
+.du3.on .duh small{color:var(--red2)}
+.duh h1{margin:0;font:400 30px/1.15 var(--serif);letter-spacing:.08em;color:var(--gl2)}
+.duh .bd3{font-size:13px;padding:3px 12px;margin:0 34px 0 0}
+.duv{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px}
+.duv span{display:grid;line-height:1.15}.duv span.r{text-align:right}
+.duv small{font-size:10px;letter-spacing:.2em;color:var(--tx2)}
+.duv b{font-size:26px;font-weight:700;color:var(--tx)}
+.duv .vs3{height:14px}
+.dub{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.duc{display:flex;flex-direction:column;gap:5px;padding:12px 14px;border:1px solid var(--ln2);background:#100c0a;min-width:0}
+.duc.foe{border-color:#6b2a22;background:linear-gradient(180deg,#1a0d0b,#100c0a)}
+.dug{display:flex;justify-content:space-between;align-items:baseline;font-size:11px;letter-spacing:.2em;color:var(--gl);margin-top:4px;padding-bottom:3px;border-bottom:1px solid var(--ln)}
+.dug:first-child{margin-top:0}
+.dug b{font-size:15px;letter-spacing:0;color:var(--gl2)}
+.duc p{margin:0;display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:10px;min-height:28px;font-size:13.5px}
+.duc.foe p{grid-template-columns:minmax(0,1.1fr) minmax(40px,1fr) 62px}
+.duc p span{display:flex;align-items:baseline;gap:7px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.duc p span small{font-size:11px;color:var(--tx3)}
+.duc p>b{font-size:15px;text-align:right}
+.duc p>i{min-width:44px}
+.duc .b3i{min-width:44px}
+.dbr{height:6px;background:#2a1512;border:1px solid var(--ln)}
+.dbr u{display:block;height:100%;background:linear-gradient(90deg,#7a2a24,#e0685a)}
+.duc blockquote{margin:6px 0 10px;font:400 26px/1.3 var(--serif);color:#e9c7ff;letter-spacing:.06em;text-align:center}
+.dux{display:flex!important;gap:8px;margin-top:4px!important}
+.dux em{font-style:normal;font-size:11.5px;padding:1px 8px;border:1px solid currentColor;color:var(--ok)}
+.dux em.r{color:var(--red2)}
+.dur{display:flex;flex-wrap:wrap;gap:8px}
+.dur span{display:grid;gap:2px;padding:7px 12px;border:1px solid var(--ln2);background:#131519;min-width:78px}
+.dur small{font-size:10px;letter-spacing:.14em;color:var(--tx3)}
+.dur b{font-size:15px;font-weight:400}
+.dur b.k,.rw3 b.k,.wrw3 b.k{color:var(--gl2)}.dur b.r{color:var(--red2)}
+.du3 .row3{justify-content:flex-end;gap:8px}
+.du3 .row3 .btn.m{min-width:180px}
+/* 운명의 저울：100 ＝ 결전 の札 */
+.fd3{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px 10px;padding:10px 12px;border:1px solid #6b2a22;background:linear-gradient(180deg,#1f0f0c,#120b09);color:var(--tx);text-align:left;cursor:pointer;font:inherit}
+.fd3:hover{border-color:var(--red2)}
+.fd3>small{grid-column:1/3;font-size:11px;letter-spacing:.12em;color:#ff9a8a}
+.fd3>em.bd3{grid-column:3;justify-self:end;margin:0;font-style:normal}
+.fd3 span{display:grid;line-height:1.15}.fd3 span.r{text-align:right}
+.fd3 span i{font-style:normal;font-size:10px;color:var(--tx3);letter-spacing:.14em}
+.fd3 span b{font-size:16px}
+/* 압도・자동・보상 */
+.bd3.ov{color:#ffd978;background:#d8b56c22;box-shadow:0 0 10px #d8b56c55}
+.rw3{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:2px 0 4px}
+.rw3>small{font-size:11px;letter-spacing:.2em;color:var(--gl);margin-right:4px}
+.rw3 span{display:flex;align-items:baseline;gap:7px;padding:4px 10px;border:1px solid var(--ln2);background:#131519;font-size:12px;color:var(--tx2)}
+.rw3 span b{font-size:14px;color:var(--tx)}
+.btn.au3{display:grid;gap:2px;line-height:1.2}
+.btn.au3 small{font-size:10.5px;color:var(--tx2);letter-spacing:0}
+.btn.au3.ov{border-color:var(--gl);color:var(--gl2);box-shadow:0 0 14px #d8b56c44}
+.btn.au3.bad small{color:var(--red2)}
+.wrw3{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:10px 0 4px;padding:10px 14px;border:1px solid var(--gl3);background:radial-gradient(120% 140% at 0 0,#3a2a10,#17110a)}
+.wrw3 .gr{width:46px;height:46px;display:grid;place-items:center;font:700 28px/1 var(--serif);border:2px solid currentColor;border-radius:50%;color:var(--tx2);transform:rotate(-8deg)}
+.wrw3 .gr.gS{color:#ffd978;box-shadow:0 0 16px #d8b56c66}.wrw3 .gr.gA{color:#f5e2ab}.wrw3 .gr.gB{color:#b9ab93}.wrw3 .gr.gC{color:#847661}
+.wrw3 span{display:grid;gap:1px}
+.wrw3 span small{font-size:10px;letter-spacing:.14em;color:var(--tx3)}
+.wrw3 span b{font-size:15px;font-weight:400}
+.wrw3 em{margin-left:auto;font-style:normal;font-size:11px;padding:1px 8px;border:1px solid var(--ln2);color:var(--tx2)}
+@media (max-width:760px){
+ .m3 .bx3.dub3{width:100vw;max-height:100dvh;overflow:auto}
+ .du3{padding:16px 12px 14px;gap:10px}
+ .duh img{width:48px;height:48px}.duh h1{font-size:23px}.duh .bd3{margin-right:38px}
+ .duv b{font-size:20px}
+ .dub{grid-template-columns:minmax(0,1fr)}
+ .du3 .row3{position:sticky;bottom:0;background:linear-gradient(180deg,#0000,var(--p1) 30%);padding-top:10px}
+ .du3 .row3 .btn{flex:1}
+ .wrw3{gap:6px 10px}.wrw3 .gr{width:38px;height:38px;font-size:22px}
+}
+
+/* 12/23：우리 の列の下に 보상、준비 の押し物は 1 列 */
+.duc .dur{margin-top:auto;padding-top:10px}
+.duc.me{min-height:300px}
+.wrw3.lose{border:0;background:none;padding:0;margin:2px 0 0}.wrw3.lose em{margin-left:0}
+.pk3 .row3{flex-wrap:nowrap;gap:8px}
+.pk3 .row3 .btn{flex:1 1 0;min-width:0;white-space:nowrap;display:grid;justify-items:center;align-content:center;gap:2px;line-height:1.2}
+.pk3 .row3 .btn small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;min-width:0;font-size:10.5px;letter-spacing:0}
+@media (max-width:760px){.duc.me{min-height:0}.pk3 .row3{flex-wrap:wrap}.pk3 .row3 .btn{flex:1 1 40%}.pk3 .row3 .btn.m{flex-basis:100%}}
+.pk3 .row3 .btn small{display:block;margin:0}
+.du3.lord .duc.foe{background-size:cover;background-position:50% 12%;border-color:#5a3a7a;justify-content:space-between;min-height:300px}
+.du3.lord .duc.foe blockquote{margin:auto 0 8px;text-shadow:0 2px 12px #000,0 0 22px #b68cff88}
+/* 12/23 夕方：준비 の押し物の列は 판 の幅いっぱい、字は切らない。결전 の押し物は 字を真ん中に、휴대폰 の 보상 は 2 列 */
+.pk3>.row3{flex:1 1 100%}
+.pk3 .row3 .btn{padding:0 10px}
+.du3 .row3 .btn{justify-content:center}
+@media (max-width:760px){.dur{display:grid;grid-template-columns:1fr 1fr}.dur span{min-width:0}}
+@media (max-width:760px){.rw3{gap:5px;margin:0}.rw3>small{display:none}.rw3 span{padding:3px 7px;font-size:11px;gap:5px}.rw3 span b{font-size:13px}.pk3>.row3{margin-top:6px}}
+/* 12/23 夕方：品評の直し — 比を大きく・승리／패배 の箱・전공 の判・준비 の行は幅いっぱい・小さい字を 11px 以上 */
+.duh .bd3{display:inline-flex;align-items:baseline;gap:8px;font-size:14px;padding:4px 12px}
+.duh .bd3 b{font-size:15px;font-weight:400;letter-spacing:0}
+.dur2{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:8px;margin-top:auto;padding-top:12px}
+.dur2>div{display:grid;align-content:start;gap:5px;padding:10px 12px;border:1px solid var(--ln2);background:#131519}
+.dur2>div.w{border-color:#3f6b52;background:linear-gradient(180deg,#12201a,#0e1512)}
+.dur2>div.l{border-color:#6b2f28;background:linear-gradient(180deg,#221210,#150d0c)}
+.dur2 small{font-size:11.5px;letter-spacing:.24em;color:var(--tx2)}
+.dur2 .w small{color:#8fd8a6}.dur2 .l small{color:var(--red2)}
+.dur2 span{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:12.5px;color:var(--tx2)}
+.dur2 b{font-size:16px;font-weight:400;color:var(--tx)}
+.dur2 b.k{color:var(--gl2)}.dur2 b.r{color:var(--red2)}
+.dur2>div>b{font:700 22px/1.2 var(--serif)}
+.duv small,.dug{font-size:11.5px}
+.wrw3 span small{font-size:11px}
+.cst3{display:grid;place-items:center;width:62px;height:62px;margin:2px 0 10px;font:700 38px/1 var(--serif);border:3px solid currentColor;border-radius:50%;color:#b9ab93;transform:rotate(-8deg);box-shadow:0 0 0 2px #0008 inset}
+.cst3.gS{color:#ffd978;box-shadow:0 0 22px #d8b56c77,0 0 0 2px #0008 inset}.cst3.gA{color:#f5e2ab}.cst3.gB{color:#b9ab93}.cst3.gC{color:#847661}
+@keyframes stamp3{from{transform:scale(2.6) rotate(-8deg);opacity:0}60%{opacity:1}to{transform:scale(1) rotate(-8deg);opacity:1}}
+.cst3,.wrw3 .gr{animation:stamp3 .45s cubic-bezier(.2,1.5,.4,1) .15s both}
+@keyframes dugrow{from{width:0}}
+.du3 .vs3 i.o,.fd3 .vs3 i.o{animation:dugrow .9s cubic-bezier(.2,.7,.2,1) both}
+.du3 .dbr u{animation:dugrow .7s ease-out both}
+.pk3>.prs,.pk3>.pkf{flex:1 1 100%}
+.pk3 .bd3:has(+.bd3.ov){display:none}
+@media (max-width:760px){.dur2{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}.cst3{width:50px;height:50px;font-size:30px}}
