@@ -105,10 +105,11 @@ THEMES = [next(t for t in THEMES if t[0] == k) for k in ('exam', 'study', 'today
 # 2026-11-05 모바일 점검: 생활 가이드·계산기·고민 해결 글에 「애널리스트 종합·전문가 코멘트」 하위 메뉴가 떠서, 이 주소들은 가이드용 하위 메뉴를 쓴다
 GUIDE_SUB = [('/money/guide/', '생활 가이드'), ('/qa/', '고민 해결'), ('/money/tools/salary/', '계산기'), ('/wiki/', '위키')]
 GUIDE_SUB_PX = ('/money/guide/', '/money/tools/', '/qa/')
-GN_MAIN = ('park', 'exam', 'issue', 'contest', 'diet', 'wiki')   # 2026-11-25 수험 개편: 시험·이슈·스펙·식단·위키(생활 가이드·보험·세금 등은 위키로)
+GN_MAIN = ('money', 'exam', 'contest', 'issue', 'wiki')   # 2026-12-23 애드센스 고도화: 방문의 대부분인 생활 가이드를 맨 앞으로, 주제를 5개로 줄이고 이름을 뜻이 바로 보이게(자기개발·식단·게임은 「전체」에서)
+GN_MAIN_1125 = ('park', 'exam', 'issue', 'contest', 'diet', 'wiki')   # 2026-11-25 수험 개편: 시험·이슈·스펙·식단·위키(생활 가이드·보험·세금 등은 위키로)
 GN_MAIN_OLD = ('money', 'issue', 'contest', 'apply')   # 헤더에 항상 보이는 주요 주제(나머지는 「전체」). 2026-11-10 방문 기록 순: 생활 가이드(들어오는 글의 44%) → 이슈 → 공모전 → 지원금. 위키(11월 방문자 5명)는 「전체」로
 GN_HOME = {'park': '/park/', 'money': '/money/guide/', 'issue': '/issue/', 'exam': '/exam/'}
-GN_LABEL = {'park': '일단 뭐라도 해', 'exam': '시험 따', 'issue': '알고나 있어', 'contest': '스펙 내놔', 'diet': '먹고 해', 'wiki': '루리위키', 'apply': '지원금<span class="x">·청약</span>', 'money': '생활 가이드'}
+GN_LABEL = {'park': '자기개발', 'exam': '시험 일정', 'issue': '시험 뉴스', 'contest': '공모전', 'diet': '식단', 'wiki': '위키', 'apply': '지원금<span class="x">·청약</span>', 'money': '생활 가이드'}
 
 
 def GN_HTML(TH):
@@ -118,7 +119,7 @@ def GN_HTML(TH):
     items = ''.join(f'<a href="{GN_HOME.get(k, by[k][4])}"{" class=on aria-current=page" if k == cur else ""}>{GN_LABEL.get(k, by[k][1])}</a>' for k in GN_MAIN if k in by)
     if PLAT:
         items = f'<a href="/park/"{" class=on aria-current=page" if cur == "park" else ""}>수업</a><a href="/ruri/">루리 줍줍</a>' + items
-    return (f'<nav class="gn" aria-label="주요 주제">{items}<a href="/games/">게임</a><a href="/all/">다 보여줘</a>{(f'<span class="gn-cur" aria-current="page">{by[cur][2]} {by[cur][1]}</span>' if cur and cur not in GN_MAIN and cur in by and not (PLAT and cur == 'park') else '')}</nav>'
+    return (f'<nav class="gn" aria-label="주요 주제">{items}<a href="/all/">전체 보기</a>{(f'<span class="gn-cur" aria-current="page">{by[cur][2]} {by[cur][1]}</span>' if cur and cur not in GN_MAIN and cur in by and not (PLAT and cur == 'park') else '')}</nav>'
             '<a class="hd-s" href="/#hq" aria-label="찾아봐"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span>검색</span></a>')
 
 
@@ -395,7 +396,26 @@ _GB_F = os.path.join(HERE, 'googlebot_noindex_1221.txt')
 GB_NOINDEX = {l.strip() for l in open(_GB_F, encoding='utf-8') if l.strip()} if os.path.exists(_GB_F) else set()
 
 
+_DEL_F = os.path.join(HERE, 'deleted_pages_1223.txt')
+# 2026-12-23 사용자 승인(애드센스 고도화 「방문 있는 쪽만 남기고 삭제」): 30일 방문 0인 자동 생성 페이지(레시피 상세·게임 DB·수상 연구소·/v/) 1,720쪽을 만들지 않고 지운다. 링크는 글자만 남긴다. 되살리려면 파일에서 줄을 지움
+DEL_PAGES = {l.strip() for l in open(_DEL_F, encoding='utf-8') if l.strip()} if os.path.exists(_DEL_F) else set()
+_DEL_HREF = re.compile(r'<a\b[^>]*href="(/(?:fridge/r|game/db|lab|v)/[^"#?]*)"[^>]*>(.*?)</a>', re.S)
+
+
+def _strip_del_links(body):
+    if not DEL_PAGES:
+        return body
+    import urllib.parse as _up
+    return _DEL_HREF.sub(lambda m: m.group(2) if (m.group(1) in DEL_PAGES or _up.unquote(m.group(1)) in DEL_PAGES) else m.group(0), body)
+
+
 def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noindex=False, og=None, lang='ko', canon=None):
+    if path in DEL_PAGES:
+        NOINDEX.add(path)
+        _f = os.path.join(ROOT, path.strip('/'), 'index.html')
+        if os.path.exists(_f):
+            os.remove(_f)
+        return
     # 2026-12-15 애드센스 원인 분석: 한 페이지 안에 사이트 이름이 「가난한 박과장」(제목)과 「루리 줍줍」(빵부스러기·본문)으로 섞여 있어 이름을 하나로 맞춘다. 마스코트 「루리」는 그대로
     if lang == 'ko':
         title, desc, body = (x.replace('루리 줍줍', '가난한 박과장') for x in (title, desc, body))
@@ -491,6 +511,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
     except Exception:
         pass
     doc = _attach_src(_no_disc(_dark(doc), path))   # 2026-11-27 흑화·불친절 컨셉
+    doc = _strip_del_links(doc)
     d = os.path.join(ROOT, path.strip('/'))
     os.makedirs(d, exist_ok=True)
     with open(os.path.join(d, 'index.html'), 'w', encoding='utf-8', newline='\n') as f:
@@ -7679,8 +7700,8 @@ def statics(nl, ne):
               f'<h2 id="corrections">오류 제보</h2><p>틀린 내용은 {MAIL}로 알려 주세요. 확인하고 고친 다음 <a href="/corrections/">정정 기록</a>에 남깁니다.</p>'
               f'<h2 id="method">어떻게 만드나요</h2><p>이 사이트의 자료는 AI(Anthropic Claude)가 수집하고 정리합니다. 자동완성·검색 콘솔·커뮤니티·뉴스에서 사람들이 궁금해하는 질문을 모으고, 겹치는 질문을 묶어 단기(3~4일)·중기(약 2주)·장기(계속 유지)로 나눕니다. 글에는 공식 출처와 기준일을 적습니다. 「AI 대조」는 AI가 공식 원문과 맞춰 본 것이고, 「운영자 검토」는 운영자가 직접 확인해 날짜를 남긴 것입니다. 두 표시는 서로 다른 단계입니다.</p>'
               f'<p>분석 코너와 문서 모음(위키)도 같은 운영자가 관리합니다. <a href="/wiki/">박과장 위키</a> · <a href="/analyst/rsi/">RSI 현황표</a></p>'
-              f'<h2 id="status">운영 현황</h2><ul class="chk"><li>다루는 질문: 단기 {_kc["단기"]}건 · 중기 {_kc["중기"]}건 · 장기 {_kc["장기"]}건</li><li>진행 중 공모전 {nl}건 · 경품 이벤트 {ne}건</li><li>공식 원문과 대조한 공모전 {len(VER)}건(AI 대조), 운영자가 직접 확인한 공고 {len(OP_REV)}건(운영자 검토)</li><li>정정 내역은 <a href="/corrections/">정정 기록</a>에서 볼 수 있습니다.</li></ul>'
-              '<h2 id="updates">업데이트 내역</h2><ul class="chk"><li><b>2026-12-15</b> 중복되는 안내 글 39개를 하나로 합치고, 내용이 얇은 페이지는 보강하거나 검색에서 뺐습니다. 공무원·경찰·소방 호봉, 4대보험 사업주 부담분, 고향사랑기부 세액공제 등 계산기 7개를 추가했습니다.</li><li><b>2026-11-27</b> 사이트 이름을 「가난한 박과장」으로 바꾸고 자기개발·시험 정보 중심으로 개편했습니다.</li><li><b>2026-11-03</b> 홈 화면을 검색 중심으로 정리했습니다.</li><li><b>2026-10-23</b> 위키 · 재료 → 최저가 연결 · 공식 원문 대조 표시를 추가했습니다.</li></ul>')
+              f'<h2 id="status">운영 현황</h2><ul class="chk"><li>다루는 질문: 단기 {_kc["단기"]}건 · 중기 {_kc["중기"]}건 · 장기 {_kc["장기"]}건</li><li>진행 중 공모전 {nl}건 · 경품 이벤트 {ne}건</li><li>공식 원문과 대조한 공모전 {len(VER)}건(AI 대조)' + (f', 운영자가 직접 확인한 공고 {len(OP_REV)}건(운영자 검토)' if OP_REV else '') + f'</li><li>정정 내역은 <a href="/corrections/">정정 기록</a>에서 볼 수 있습니다.</li></ul>'
+              '<h2 id="updates">업데이트 내역</h2><ul class="chk"><li><b>2026-12-23</b> 30일 넘게 방문이 없던 안내 글 652편을 지우고, 메뉴를 생활 가이드·시험 일정·공모전·시험 뉴스·위키 다섯 갈래로 정리했습니다. 많이 읽히는 글(4대보험·봉급표·세율표·해돋이 등)은 공식 출처를 다시 대조해 표와 계산 예시를 보강했습니다.</li><li><b>2026-12-15</b> 중복되는 안내 글 39개를 하나로 합치고, 내용이 얇은 페이지는 보강하거나 검색에서 뺐습니다. 공무원·경찰·소방 호봉, 4대보험 사업주 부담분, 고향사랑기부 세액공제 등 계산기 7개를 추가했습니다.</li><li><b>2026-11-27</b> 사이트 이름을 「가난한 박과장」으로 바꾸고 자기개발·시험 정보 중심으로 개편했습니다.</li><li><b>2026-11-03</b> 홈 화면을 검색 중심으로 정리했습니다.</li><li><b>2026-10-23</b> 위키 · 재료 → 최저가 연결 · 공식 원문 대조 표시를 추가했습니다.</li></ul>')
     page('/about/', '소개', '가난한 박과장은 시험 일정·자격증·자기개발 정보를 공식 출처 기준으로 모아 놓는 정보 사이트입니다. 운영자, 자료 만드는 방식(AI 사용), 정정 절차를 적었습니다.',
          f'''<h1>소개</h1>
 <p class="cat-st">📌 <b>루리 줍줍</b>(sungprofile.cloud)은 공모전·지원금·청약 공고를 마감일·상금·응모 자격 순으로 비교해 보여 주고, 세금·노동·주거·금융 제도는 법령 조문과 공식 문서 링크로 확인한 가이드({_ng}편)로 정리하는 온라인 분석 미디어입니다. {TODAY.isoformat()} 기준 진행 중 공모전 {nl}건, 경품 이벤트 {ne}건을 정리하고 있습니다.</p>
