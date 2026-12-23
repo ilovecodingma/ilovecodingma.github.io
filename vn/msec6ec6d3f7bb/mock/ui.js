@@ -167,7 +167,7 @@ function train(){return dorm();const head=pick('훈련실','양식 T-03','전투
  return `<div class="led"><section class="sheet">${head}
  <table style="margin-top:18px"><thead><tr><th class="l">전투 훈련</th><th class="l"></th><th>지금 → 뒤</th><th>오름</th><th>값</th><th>비용</th><th class="l"></th><th class="l"></th></tr></thead><tbody>${['str','vit','agi','mag'].map(trow(u)).join('')}</tbody>
 </table>
- <p class="dd" style="margin-top:16px;font-size:12px">값이 높을수록 덜 오른다. 등급마다 한계가 있다 (주황 45 · 범용 60/75/90 · 네임드 120 · 초월 150) — 훈련은 네임드와 초월에 쓰는 것이다. 정신은 훈련으로 안 오른다 — 조련실(무기 손질)과 호감으로만. 마력 훈련은 마석 1개를 쓴다 (가진 마석 ${S.items.filter(x=>x.k==='stone').length}개).</p></section>${ufile(u)}</div>`}
+ <p class="dd" style="margin-top:16px;font-size:12px">값이 높을수록 덜 오른다. 등급마다 한계가 있다 (주황 45 · 범용 60/75/90 · 네임드 120 · 초월 150) — 훈련은 네임드와 초월에 쓰는 것이다. 정신은 훈련으로 안 오른다 — 조련실(무기 손질)과 호감으로만. 마력 훈련은 마석 1개를 쓴다 (가진 마석 ${C.stoneN(S)}개).</p></section>${ufile(u)}</div>`}
 const MN=[['복종','obe','c'],['수치심','shame',''],['공포','fear','r'],['협회 증오','hate',''],['호감','aff','g'],['지능','int','']];
 const stageOf=u=>u.obe>=80?'절대':u.obe>=50?'순종':u.obe>=20?'복종':'미조련';
 function cond(){if(sc){const u=S.dorm.find(x=>x.u===sc.u);if(!u){sc=null}else return scene(u)}cur='dorm';return dorm();
@@ -330,7 +330,7 @@ function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')tt
  on('[data-jgift]',()=>{dp={t:'gh',s:'',a:String(jsel)};jsel=null;jstep='file';draw()});on('[data-jmoon]',()=>{const r=C.moonGive(S,jsel);if(r.ok){const M=C.moonOf(S);cut={img:anyCG(r.id,['fullmoon']),lb:'보름밤',t:r.nm,l:[r.dead?'버티지 못했다':`받아냈다 (${r.use})`,`오늘 밤 ${M.got} / ${M.need}`]};jsel=null;jstep='file'}res(r)});
  on('[data-tv]',()=>res(C.setTv(S,!(S.tv==null?1:S.tv))));
  on('#mclose',()=>{modal=null;if(S.over){S=C.newGame(GD,(Date.now()>>>0)%100000);save()}draw()});
- on('#reset',()=>{S=C.newGame(GD,(Date.now()>>>0)%100000);save();cur='hub';draw()});bind3(on,res);if(typeof bind3l==='function')bind3l(on,res);bind3b(on,res);bind3c(on,res);bind3e(on,res);bind3f(on,res);bind3g(on,res);bind3h(on,res);bind3k(on,res);if(typeof bind3z2==='function')bind3z2(on,res);if(typeof bind3z3==='function')bind3z3(on,res);if(typeof bind3zm==='function')bind3zm(on,res);if(typeof bind3zn==='function')bind3zn(on,res);if(typeof bind3zt==='function')bind3zt(on,res);if(typeof bind3zu==='function')bind3zu(on,res);if(typeof bind3zv==='function')bind3zv(on,res);if(typeof bind3zw==='function')bind3zw(on,res);if(typeof bind3zx==='function')bind3zx(on,res)}
+ on('#reset',()=>{S=C.newGame(GD,(Date.now()>>>0)%100000);save();cur='hub';draw()});bind3(on,res);if(typeof bind3l==='function')bind3l(on,res);bind3b(on,res);bind3c(on,res);bind3e(on,res);bind3f(on,res);bind3g(on,res);bind3h(on,res);bind3k(on,res);if(typeof bind3z2==='function')bind3z2(on,res);if(typeof bind3z3==='function')bind3z3(on,res);if(typeof bind3zm==='function')bind3zm(on,res);if(typeof bind3zn==='function')bind3zn(on,res);if(typeof bind3zt==='function')bind3zt(on,res);if(typeof bind3zu==='function')bind3zu(on,res);if(typeof bind3zv==='function')bind3zv(on,res);if(typeof bind3zw==='function')bind3zw(on,res);if(typeof bind3zx==='function')bind3zx(on,res);if(typeof bind3zy==='function')bind3zy(on,res)}
 
 /* ===== v3 ===== */
 
@@ -1482,7 +1482,7 @@ function prep3(){const O=C.warOdds(S),f=O.f,o=O.o,real=C.warReal(S),w=C.warInfo(
    ${row('feed','비상식량',o.nf,3,'1개당 +3% · 전투 중 회복',`<button class="b3i" data-pp="carry">지정</button>`)}
    ${row('heart','별동대',o.nd+1,10,'부대전 승리 후 별동대전',`<button class="b3i" data-go="deck">편성</button>`)}</div>
   ${typeof rewRow3==='function'?rewRow3():''}
-  <div class="row3">${S.pending?`<button class="btn" data-wyield="1">물러나기<small>감옥 재고 ${C.carryOf(S).bait?'대신 미끼':Math.min(S.jail.length,3+S.title*2)+'마리'}</small></button>`:''}${typeof autoBtn3==='function'?autoBtn3():''}<button class="btn m" data-sortie3="1">${real?'출격':'모의전'}</button></div></div></div>`}
+  <div class="row3">${S.pending?`<button class="btn" data-wyield="1">물러나기<small class="n r">${C.carryOf(S).bait?'미끼 −1마리':'감옥 −'+Math.min(S.jail.length,3+S.title*2)+'마리'} · 습격 D-10</small></button>`:''}${typeof autoBtn3==='function'?autoBtn3():''}<button class="btn m" data-sortie3="1">${real?'출격':'모의전'}</button></div></div></div>`}
 /* 出撃 URL：본편の数（兵の質 tq・指揮・비상식량）と章の敵（貴族の軍・敵将の名・強さ）を渡す */
 function warUrl(){const f=C.warFoe(S),det=detOf(),fx=f.fx,pw=det.map(u=>C.heroPw(u));
  return sortieUrl().replace(/army=([^&]*)/,(m,a)=>'army='+a.split(',').map(s=>s+':'+(Math.round(C.tqOf(S,s.split(':')[0])*100)/100)).join(','))
@@ -2219,10 +2219,10 @@ SCR.items=()=>{const IT=S.items,M=new Map();
  IT.forEach(it=>{const key=it.k==='gear'?'g'+it.i:[it.k,it.nm,it.t||'',it.st||'',it.gain||'',it.g].join('|'),e=M.get(key);if(e)e.n++;else M.set(key,{it,n:1})});
  const A=[...M.values()],kinds=[...new Set(A.map(x=>ikz(x.it)[0]))];if(itab!=='all'&&!kinds.includes(itab))itab='all';
  const L=A.filter(x=>itab==='all'||ikz(x.it)[0]===itab),cnt=k=>A.filter(x=>ikz(x.it)[0]===k).reduce((a,x)=>a+x.n,0);
- const ef=it=>it.k==='gear'?C.GSLOT[it.sl]+' +'+it.v+(it.up?' · 벼림 '+it.up:''):it.st?SN[it.st]+' +'+it.gain:it.k==='stone'?'마력 훈련 1회':'';
- return `<div class="zs3"><div class="zsp"><div class="wkh"><h1>아이템</h1><span class="n">${N(IT.length)}</span><span class="sp"></span><button class="b3i" data-pp="shop">구매</button></div>
+ const ef=it=>it.k==='gear'?C.GSLOT[it.sl]+' +'+it.v+(it.up?' · 강화 +'+it.up:''):it.st?SN[it.st]+' +'+it.gain:it.k==='stone'?'마력 훈련 1회':'';
+ return `<div class="zs3"><div class="zsp"><div class="wkh"><h1>아이템</h1><span class="n">${N(IT.length)}</span><span class="sp"></span><button class="b3i" data-pp="res3">재화</button><button class="b3i" data-craft="1">제작 · 광석 ${N(C.RESV.craft)}</button><button class="b3i" data-pp="shop">구매</button></div>
   ${kinds.length>1?`<div class="ztb"><button class="${itab==='all'?'on':''}" data-itab="all">전체<i class="n">${N(IT.length)}</i></button>${kinds.map(k=>`<button class="${itab===k?'on':''}" data-itab="${k}">${k}<i class="n">${N(cnt(k))}</i></button>`).join('')}</div>`:''}
-  ${L.length?`<div class="zig">${L.map(({it,n})=>`<div class="zi"><span class="zic">${ic(ikz(it)[1],22)}</span><div class="zin"><b>${it.t?`<i class="gr ${CFG.tier[it.t].cl}"></i>`:''}${it.nm}${n>1?`<em class="n">×${N(n)}</em>`:''}</b><small>${ikz(it)[0]}${ef(it)?` · <u class="n">${ef(it)}</u>`:''}</small></div><b class="zig0 n">${N(it.g)} G</b><div class="zia">${it.k==='gear'?`<button class="b3i" data-rf="${it.i}">강화 ${N(1000*(it.up+1))} G</button>`:''}<button class="b3i" data-sell="${it.i}">판매</button></div></div>`).join('')}</div>`:'<p class="zemp">비어 있음</p>'}</div></div>`};
+  ${L.length?`<div class="zig">${L.map(({it,n})=>`<div class="zi"><span class="zic">${ic(ikz(it)[1],22)}</span><div class="zin"><b>${it.t?`<i class="gr ${CFG.tier[it.t].cl}"></i>`:''}${it.nm}${n>1?`<em class="n">×${N(n)}</em>`:''}</b><small>${ikz(it)[0]}${ef(it)?` · <u class="n">${ef(it)}</u>`:''}</small></div><b class="zig0 n">${N(it.g)} G</b><div class="zia">${it.k==='gear'?`<button class="b3i" data-pp="enh:${it.i}">${(it.up||0)>=C.ENHV.max?'강화 +'+C.ENHV.max:((it.up||0)%5===4?'담금':'강화')+' +'+((it.up||0)+1)}</button>`:''}<button class="b3i" data-sell="${it.i}">판매</button></div></div>`).join('')}</div>`:'<p class="zemp">비어 있음</p>'}</div></div>`};
 SCR.log=()=>{const G=[];S.log.slice(0,400).forEach(l=>{const g=G[G.length-1];if(g&&g.d===l.d)g.L.push(l);else G.push({d:l.d,L:[l]})});
  return `<div class="zs3"><div class="zsp"><div class="wkh"><h1>기록</h1><span class="n">${N(S.log.length)}</span><span class="sp"></span><button class="b3i" data-pp="led">결산</button><button class="b3i" data-pp="tags">헌터증 서랍 ${(S.tags||[]).length}</button><button class="b3i" data-pp="dex">도감</button></div>
   <div class="lg3">${G.map(g=>`<div class="lgd"><b class="n">${md(g.d)}</b><ul>${g.L.map(l=>`<li class="${l.c||''}">${l.t}</li>`).join('')}</ul></div>`).join('')||'<p class="zemp">비어 있음</p>'}</div></div></div>`};
@@ -3416,13 +3416,13 @@ function duelCut(k){const q=C.duelQuote(S,k),T=DUELT[k],bd=[['승산',q.band,q.b
   :{img:T.img,lb:'헌터 협회 · D-'+q.d,t:'총공격 선언',l:['카르마가 가득 찼다.','「던전을 닫는다. 간수장의 목을 가져와라.」','협회장이 모든 길드를 불러 모았다.'],res:[['협회',N(q.pw)],['우리',N(q.mine)],...bd],acts:[['확인','결전 D-'+q.d,'data-cutok="1"']]}}
 function duelResCut(r,q){if(r.k==='lord')return r.win?{img:DUELT.lord.img,lb:'마왕 등판',t:'마왕 격파',l:['「…재밌었다.」','마왕이 무릎을 꿇었다.'],res:[['마왕',N(q.pw)],['우리',N(q.mine),'k']],acts:[['확인','진엔딩','data-cutok="1"']]}
   :{img:DUELT.lord.img,lb:'마왕 등판',t:'패배',l:['「재밌겠군.」','손가락 하나였다.'],res:[['마왕',N(q.pw)],['우리',N(q.mine),'r']],acts:[['확인','끝','data-cutok="1"']]};
- return r.win?{img:BGI('BG40'),lb:'협회 총공격',t:'격퇴',l:['협회장의 깃발이 꺾였다.'],stamp:r.grade,res:[['전리품','+'+N(r.loot)+' G','k'],['포로',N(r.cap)],['손실','−'+N(r.lost),'r'],['카르마','→ '+C.ASSOCV.karma],...(r.streak>1?[['연승',r.streak]]:[])],acts:[['확인','','data-cutok="1"']]}
+ return r.win?{img:BGI('BG40'),lb:'협회 총공격',t:'격퇴',l:['협회장의 깃발이 꺾였다.'],stamp:r.grade,res:[['전리품','+'+N(r.loot)+' G','k'],['포로',N(r.cap)],['손실','−'+N(r.lost),'r'],['카르마','→ '+C.ASSOCV.karma],['마석','+'+N(C.RESV.stone.rep),'k'],...(r.streak>1?[['연승',r.streak]]:[])],acts:[['확인','','data-cutok="1"']]}
   :{img:DUELT.assoc.img,lb:'협회 총공격',t:'패배',l:['던전이 무너졌다.'],res:[['협회',N(q.pw)],['우리',N(q.mine),'r']],acts:[['확인','끝','data-cutok="1"']]}}
 /* 描くたびに 1 回だけ見る：予告の場面 → 当日は 결전 の窓 → 공출 の知らせ */
 function duelIntro(){if(!S||S.over||cur==='title'||cut||dp||modal)return;const D=S.duel;
  if(D&&!D.c0){D.c0=1;cut=duelCut(D.k);save();return}
  if(D&&D.on&&!D.c1){D.c1=1;dp={t:'duel',s:D.k,a:''};save();return}
- if(S.levyLast&&S.levyLast.d===S.day&&S.levySeen!==S.day){S.levySeen=S.day;if(typeof tnPush==='function')tnPush(`<small>공출</small><b>성 ${N(S.levyLast.cas)}곳 · +${N(S.levyLast.n)}마리</b><em>가축 우리</em>`,'',5200);save()}}
+ if(S.levyLast&&S.levyLast.d===S.day&&S.levySeen!==S.day){S.levySeen=S.day;if(typeof tnPush==='function')tnPush(`<small>공출</small><b>성 ${N(S.levyLast.cas)}곳 · +${N(S.levyLast.n)}마리</b><em>가축 우리${S.levyLast.st?' · 마석 +'+N(S.levyLast.st):''}${S.levyLast.ore?' · 광석 +'+N(S.levyLast.ore):''}${S.levyLast.rel&&S.levyLast.rel.length?' · 영물 +'+S.levyLast.rel.reduce((a,x)=>a+x[1],0):''}</em>`,'',5200);save()}}
 /* ── 운명의 저울：100 ＝ 결전。両方の 전투력 を見せる ── */
 V3P.fate3=()=>{const T=CFG.titles,gl=(S.gl||[]).slice(-12).reverse(),col=(k,dk)=>{const F=FATE3[k],v=S[k]||0,q=C.duelQuote(S,dk),DT=DUELT[dk];
   return `<div class="fc3 ${v>=80?'hot':''}"><small>${F.sub}</small><h2>${ic(F.ic,18)} ${F.nm} <b class="n">${Math.round(v)}</b><i>/ 100</i></h2>${fBar(v)}
@@ -3444,7 +3444,7 @@ function rewRow3(){if(!C.warReal(S))return '';const r=C.rewardQuote(S,C.warInfo(
 function autoBtn3(){const A=C.autoQuote(S);if(!A)return '';const lb=A.over?'압도':A.p>=1?'우세':A.p<=0?'열세':'승산 '+Math.round(A.p*100)+'%';
  return `<button class="btn au3 ${A.over?'ov':A.p<=0?'bad':''}" data-wauto3="1">자동<small>${lb} · 손실 −${N(A.p>0?A.lostW:A.lostL)}</small></button>`}
 function rewBlock3(R){const w=R.rew;if(!w)return R.auto?`<div class="wrw3 lose"><em>자동</em></div>`:'';
- return `<div class="wrw3"><b class="gr g${w.grade}">${w.grade}</b><span><small>전공</small><b class="n">×${w.m}</b></span><span><small>전리품</small><b class="n k">+${N(w.g)} G</b></span><span><small>포로</small><b class="n">${N(w.cap)}</b></span>${w.gear?`<span><small>장비</small><b>${w.gear}</b></span>`:''}${w.streak>1?`<span><small>연승</small><b class="n">${w.streak}</b></span>`:''}${R.auto?'<em>자동</em>':''}</div>`}
+ return `<div class="wrw3"><b class="gr g${w.grade}">${w.grade}</b><span><small>전공</small><b class="n">×${w.m}</b></span><span><small>전리품</small><b class="n k">+${N(w.g)} G</b></span><span><small>포로</small><b class="n">${N(w.cap)}</b></span>${w.gear?`<span><small>장비</small><b>${w.gear}</b></span>`:''}${w.stone?`<span><small>마석</small><b class="n k">+${N(w.stone)}</b></span>`:''}${w.rel?`<span><small>영물</small><b>${w.rel} +1</b></span>`:''}${w.streak>1?`<span><small>연승</small><b class="n">${w.streak}</b></span>`:''}${R.auto?'<em>자동</em>':''}</div>`}
 function bind3zx(on,res){
  on('[data-duel]',b=>{const a=b.dataset.duel;
   if(a==='ask'){dp={t:'duel',s:'lord',a:'sure'};draw();return}
@@ -3455,12 +3455,116 @@ function bind3zx(on,res){
   const R=C.autoWar(S);if(R.ok){wrep=R;cur='war';dp={t:'wres'};save();draw()}else res(R)});
 }
 
+/* ── 12/23 v=1242a：재화・용광로（강화）。企画_資源と強化と建築.md ──
+   ユーザー「이 게임에서 히로인은 재화인거, 다른 자원들 … 장비 강화 등등 건축 등」
+   「재화들이 전부 히로인을 추출해서 하는거네,,,」「그 용광로가 장비 강화할떄 히로인의 몸에 마석과 재료를 넣어서 같이 녹여서 강화하는 설정임」「CG도 있고」「재화도 다양하게 하고」
+   「그 준비시키는거랑 항문에 넣는거 있건데 그것도 보이게」。
+   강화＝용광로：그릇（히로인 1 마리）の体に 마석 と 재료 を詰めて一緒に溶かす。絵は その子の 제련 CG 5 枚（약 → 채움 → 준비 → 투입 → 용광로）。
+   5 枚は 窓の左に いつも並べる（段の列）。待っている間は 약〜투입 を順に見せ、투입 を押すと 5 枚を順に流して 結果を出す。
+   窓：재화（V3P.res3・上の帯の 금화 を押す）／강화（V3P.enh・아이템 と 제철소 から）。건축 は次の版。
+   できない事は作らない：押せない物を置かない。足りなければ押した時に「○○ 부족 (持ち / 要る)」。小さい 그릇 にも詰められる（失敗の率が先に見える）。
+   絵：재화 の印は線の記号（仮）。素材リクエスト 束 O が届いたら hudPic 式に替える。 */
+Object.assign(IC,{
+ ore:'<path d="M4 15l3-7 5-3 6 4 2 7-4 4H8z"/><path d="M7 8l4 5 7-4M11 13l-3 7M11 13l5 7"/>',
+ stone:'<path d="M12 3l5 8-5 10-5-10z"/><path d="M7 11h10M12 3v18"/>',
+ meat:'<circle cx="14.6" cy="9.4" r="5.4"/><path d="M12 8.6c.5-1.4 1.7-2.3 3.1-2.5M10.8 13.2l-3.4 3.4"/><circle cx="5.7" cy="16.5" r="1.5"/><circle cx="7.5" cy="18.3" r="1.5"/>',
+ relic:'<path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/>',
+ hero:'<circle cx="12" cy="7.5" r="3.5"/><path d="M5 21c0-5 3-8 7-8s7 3 7 8"/>'});
+if(typeof POPSND==='object'){POPSND.enh=['anvil'];POPSND.res3=['coin']}
+let enFx=null,enV=null,enRot=0,enSt=1,enPin=0;
+const gearAll=()=>[...S.items.filter(x=>x.k==='gear').map(it=>({it,who:''})),...S.dorm.flatMap(u=>Object.values(u.gear||{}).map(it=>({it,who:u.nm})))];
+const relUse=k=>{const L=[];Object.entries(C.ENHV.slot).forEach(([sl,[a,b]])=>{const t=[a===k?'+5':'',b===k?'+10':''].filter(Boolean).join(' · ');if(t)L.push(C.GSLOT[sl]+' '+t)});return L.join(' / ')};
+const rchip=([l,v,c])=>`<span>${l}${v!=null&&v!==''?`<b class="n ${c||''}">${v}</b>`:''}</span>`;
+/* 제련 CG：その子の 5 枚。群れの 그릇 は その等級に居る子から 1 人。段の札＝약 → 채움（항문 に詰める）→ 준비 → 투입 → 용광로 */
+const SMT=[['FX0p_potion','약'],['FX0h2_beads','채움'],['FX0b_sealed','준비'],['FX2_before','투입'],['FX2_in','용광로']];
+const smSeq=id=>id?seqCG(id,['smelting'],0):[];
+const smStages=id=>{const Q=smSeq(id);return SMT.map(([c,nm],i)=>({i,nm,p:Q.find(p=>p.indexOf(c)>=0)||''})).filter(x=>x.p)};
+function smFace(V){if(!V)return'';if(!V.bulk)return V.id;const MX=C.penMix(S,GD,V.t),ids=Object.keys(MX).filter(k=>MX[k]>0&&smSeq(k).length).sort((a,b)=>MX[b]-MX[a]);return ids.length?ids[enRot%ids.length]:(smSeq('generic').length?'generic':'')}
+const failC=p=>p<=0?'k':p<=.3?'y':'r',pct=p=>Math.round(p*100)+'%';
+/* 재화 の窓：持ち・どこで増える・何に使う */
+V3P.res3=()=>{const X=C.resRows(S),lv=C.levyQuote(S),cap=C.enhCap(S),q=C.resQuote(S),Z=C.zari(S),key=`<i class="rsky">${dunKey}${CFG.titles[1]}</i>`;
+ const row=(k,nm,sub,stock,ins,outs,go)=>`<div class="rsw"><span class="rsi">${ic(k,22)}</span><span class="rsn"><b>${nm}</b><small>${sub}</small></span><b class="rsv n">${stock}</b><div class="rsc"><small>획득</small>${ins.map(rchip).join('')}</div><div class="rsc out"><small>사용</small>${outs.map(rchip).join('')}</div>${go?`<button class="b3i" ${go[1]}>${go[0]}</button>`:'<i></i>'}</div>`;
+ const rows=[
+  row('hero','히로인',`소모품 ${N(X.hero.o)} · 범용 ${N(X.hero.r)}`,N(X.hero.o+X.hero.r),[['약탈',Z.rs],['공출',lv.n?`월 +${N(lv.n)}`:key,'k'],['포로']],[['그릇'],['도축'],['소환']],['가축 우리','data-pp="bulk"']),
+  row('stone','마석','광맥 · 전리품',N(X.stone),[['광맥',X.month.stone?`월 +${N(X.month.stone)}`:key,'k'],['전리품'],['암시장',N(Math.round(CFG.stonePrice*.9))+' G']],[['강화'],['마력 훈련']],['암시장','data-go="bm"']),
+  row('ore','광석','노동 · 광산',N(X.ore),[['노동'],['광산',X.month.ore?`월 +${N(X.month.ore)}`:key,'k']],[['제작',N(C.RESV.craft)],['강화']],['제철소','data-pp="rm::13"']),
+  row('meat','고기','병영 · 주방',N(X.meat)+' kg',[['도축',`+${C.BULKKG.o} kg`]],[['병영'],['요리']],null)].join('');
+ const rel=X.relic.map(r=>`<div class="rsl ${r.on?'':'off'}"><span class="rsi">${ic('relic',20)}</span><b>${r.nm}</b>${r.on?`<b class="rsv n">${N(r.n)}</b><em class="n k">월 +${r.m}</em>`:`<span class="rsk">${dunKey}<b>${CFG.titles[r.t]}</b></span>`}<small>${r.at}</small><u>${relUse(r.k)}</u></div>`).join('');
+ return box3(`<div class="rs3">${xbtn('data-pp=""')}<div class="wkh"><h1>재화</h1><span class="n">${ic('coin',14)} ${N(S.gold)} G</span><span class="sp"></span><button class="b3i" data-pp="enh">강화 · 상한 +${cap}</button></div>
+  <div class="rsL">${rows}</div>
+  <h4 class="h4">영물<span class="n">${q.sum?`월 +${N(q.sum)}`:''}</span></h4><div class="rsR">${rel}</div></div>`,'dub3 rsb3')};
+/* 강화 の窓（용광로）：左＝그릇 の 제련 CG（大きい 1 枚＋段の列 5 枚）と装備の段、右＝値（필요／보유）・그릇 の列・押し物。下に 持っている装備の列 */
+function enPick(L,stone){/* 既定の 그릇：실패 0% で一番小さい物（同じなら 群れ）。無ければ 率の一番低い物。네임드・초월 は 自分では選ばない */
+ const c=L.filter(x=>x.bulk||x.x===1),bf=(p,q)=>(q.bulk?1:0)-(p.bulk?1:0);if(!c.length)return L[0]?String(L[0].v):null;
+ const a=c.filter(x=>x.hold>=stone).sort((p,q)=>p.hold-q.hold||bf(p,q))[0]||c.slice().sort((p,q)=>q.hold-p.hold||bf(p,q))[0];return String(a.v)}
+V3P.enh=()=>{const G=gearAll();if(dp.s&&dp.s[0]==='#'){const g=G[+dp.s.slice(1)];dp.s=g?String(g.it.i):''}/* 検査用：enh:#2 ＝ 3 番目の装備 */
+ let Q=dp.s?C.enhQuote(S,+dp.s,null):null;if(!Q&&G.length){dp.s=String(G[0].it.i);Q=C.enhQuote(S,+dp.s,null)}
+ const lv=C.facLv(S,'smith'),X=C.resRows(S),cap0=C.enhCap(S),nc=C.ENHV.cap[Math.min(C.ENHV.cap.length-1,lv+1)],
+  stock=`<div class="enS"><span>${ic('stone',15)}마석<b class="n">${N(X.stone)}</b></span><span>${ic('ore',15)}광석<b class="n">${N(X.ore)}</b></span></div>`,
+  up3=cap0<C.ENHV.max?`<button class="btn" data-facup="smith">증축<small class="n">상한 +${nc} · ${N(C.facCost(S,'smith'))} G</small></button>`:'',
+  mk=`<button class="btn" data-craft="1">제작<small class="n">광석 ${N(C.RESV.craft)}</small></button>`;
+ if(!Q)return box3(`<div class="en3 none">${xbtn('data-pp=""')}<div class="enR"><div class="wkh"><h1>강화</h1><span class="n">제철소 Lv ${lv}</span><span class="n">상한 +${cap0}</span></div>${stock}
+   <p class="zemp">장비 없음</p><div class="row3">${up3}<i class="sp"></i>${mk}</div></div></div>`,'dub3 enb3');
+ const it=Q.it,up=it.up||0,cap=Q.cap,who=(G.find(g=>g.it.i===it.i)||{}).who,fx=enFx&&enFx.i===it.i&&Date.now()-enFx.at<9000?enFx:null,L=C.vesselList(S);
+ if(!Q.max){if(enV==null||!C.vesselOf(S,enV))enV=enPick(L,Q.stone);Q=C.enhQuote(S,it.i,enV)}
+ const V=Q.V,face=fx?fx.face:smFace(V),ST=face?smStages(face):[],end=!!fx&&fx.k>=fx.seq.length-1,
+  cur=fx?(ST.find(x=>x.i===fx.seq[fx.k])||ST[ST.length-1]):(ST.find(x=>x.i===enSt)||ST.find(x=>x.i===3)||ST[0]),pic=cur?cur.p:'';
+ const pips=Array.from({length:C.ENHV.max},(_,i)=>`<i class="${i<up?'on':''}${i===4||i===9?' brk':''}${i===up&&!Q.max?' nx':''}${i>=cap?' ov':''}"></i>`).join('');
+ const need=(k,nm,n,have,cls)=>`<p class="${have<n?'lack':''} ${cls||''}"><span>${ic(k,16)}${nm}</span><b class="n">${N(n)}</b><em class="n">${N(Math.floor(have))}</em></p>`;
+ let body;
+ if(Q.max)body=`<h4 class="h4">강화 <b class="n">+${C.ENHV.max}</b><em class="bd3 k">끝</em></h4><div class="enV"><small>${C.GSLOT[it.sl]}</small><b class="n k">+${it.v}</b></div><div class="row3">${up3}<i class="sp"></i>${mk}</div>`;
+ else{const nm=Q.brk?'담금':'강화',h=Q.have;
+  const vt=x=>{const p=C.enhFail(Q.stone,x.hold),on=String(x.v)===String(enV);return x.bulk
+    ?`<button class="evt ${on?'on':''}" data-env="${x.v}"><i class="gr ${CFG.tier[x.t].cl}"></i><b>${YN[x.t]}</b><small class="n">×${N(x.n)}</small><span class="n">용량 ${x.hold}</span><em class="n ${failC(p)}">${pct(p)}</em></button>`
+    :`<button class="evt u ${on?'on':''}" data-env="${x.v}"><img src="${P(x.id)}" alt="" loading="lazy"><i class="gr ${CFG.tier[x.t].cl}"></i><b>${x.nm}</b><span class="n">용량 ${x.hold}${x.x>1?`<i class="k">×${x.x}</i>`:''}</span><em class="n ${failC(p)}">${pct(p)}</em></button>`};
+  body=`<h4 class="h4">${nm} <b class="n">+${Q.n}</b>${Q.over?`<em class="bd3 r">무리 ×${Q.x}</em>`:''}${Q.free?'<em class="bd3 k">무료</em>':''}</h4>
+   <div class="enC"><p class="hd"><span></span><b>필요</b><em>보유</em></p>${V?need('hero','그릇 · '+(V.bulk?YN[V.t]:V.nm),1,V.n,'vic'):`<p class="lack vic"><span>${ic('hero',16)}그릇</span><b class="n">1</b><em class="n">0</em></p>`}${need('stone','마석',Q.stone,h.stone)}${need('ore','광석',Q.ore,h.ore)}${Q.rel?`<p class="${Q.rel.miss?'lack':''} rel"><span>${ic('relic',16)}${Q.rel.nm}${Q.rel.miss?`<u class="n">마석 +${Q.rel.alt}</u>`:''}</span><b class="n">${Q.rel.n}</b><em class="n">${N(Q.rel.have)}</em></p>`:''}</div>
+   <h4 class="h4 sm">그릇<span class="n">채움 ${Q.stone}</span></h4><div class="enVs">${L.map(vt).join('')||'<i class="none3">—</i>'}</div>
+   <div class="enV"><small>${C.GSLOT[it.sl]}</small><b class="n">+${it.v}</b><i>→</i><b class="n k">+${Q.v1}</b><em class="n">+${Q.d}</em>${V?`<span class="enf ${failC(Q.fail)}"><small>실패</small><b class="n">${pct(Q.fail)}</b></span>`:''}</div>
+   <div class="row3">${Q.over?up3:''}<i class="sp"></i><button class="btn m" data-enh="${it.i}">투입<small class="n">${nm} +${Q.n}${V?`<i class="enbf ${failC(Q.fail)}">실패 ${pct(Q.fail)}</i>`:''}</small></button></div>`}
+ return box3(`<div class="en3 ${fx?'fx'+(end?' hit':'')+(fx.brk?' brk':'')+(fx.fail?' bad':''):''}" data-k="en${fx?fx.at:0}">${xbtn('data-pp=""')}
+  <div class="enLw"><div class="enL ${pic?'cg':''}"><img class="s${cur?cur.i%2:0} p${cur?cur.i:9}" src="${pic||NPCI(HEADIMG.smith)}" alt="">${cur?`<span class="enT">${cur.nm}</span>`:''}${end?`<span class="enF n">${fx.fail?'실패':'+'+fx.d}</span>`:''}</div>
+   <div class="enNb"><span class="enNm"><small>${C.GSLOT[it.sl]}${who?' · '+who:''}${it.by?' · '+it.by:''}</small><b>${it.nm}</b></span><span class="enU n">+${up}</span><div class="enPw"><div class="enP">${pips}</div><em class="n">상한 +${cap}</em></div></div>
+   ${ST.length>1?`<div class="enSq">${ST.map(x=>`<button class="${cur&&x.i===cur.i?'on':''}" data-enst="${x.i}"><img src="${x.p}" alt=""><small>${x.nm}</small></button>`).join('')}</div>`:''}</div>
+  <div class="enR"><div class="wkh"><h1>강화</h1><span class="n">제철소 Lv ${lv}</span><span class="sp"></span><button class="b3i" data-pp="res3">재화</button></div>${stock}
+   ${body}
+   <div class="enG">${G.map(g=>`<button class="${g.it.i===it.i?'on':''}" data-pp="enh:${g.it.i}"><small>${C.GSLOT[g.it.sl]}${g.who?' · '+g.who:''}</small><b class="n">+${g.it.v}</b><em class="n">+${g.it.up||0}</em></button>`).join('')}<button class="egm" data-craft="1"><small>제작</small><b class="n">${ic('ore',13)} ${N(C.RESV.craft)}</b></button></div></div></div>`,'dub3 enb3')};
+/* 上の帯の 금화 ＝ 재화 の窓の入口 */
+{const top0zy=top;top=function(){return top0zy().replace(/<div class="t3 gold">([\s\S]*?)<\/div>/,(m,a)=>`<button class="t3 gold" data-pp="res3" title="재화">${a}</button><button class="t3 res2" data-pp="res3" title="재화"><span>${ic('stone',14)}<b class="n">${N(C.stoneN(S))}</b></span><span>${ic('ore',14)}<b class="n">${N(S.ore||0)}</b></span></button>`)}}
+/* 제철소 の部屋：作った装備の列を 강화 の入口に。마석・광석 の持ちと 제작 */
+if(typeof V3P.rm==='function'){const rm0zy=V3P.rm;V3P.rm=()=>{let h=rm0zy();const R=ROOM3[dp.a];if(!R||R.ex!=='smelt')return h;const G=gearAll(),X=C.resRows(S);
+ return h.replace(/<h4 class="h4">만든 장비[\s\S]*?<\/div>/,`<h4 class="h4">장비 <span class="n">${G.length}</span><span class="n st3">상한 +${C.enhCap(S)}</span></h4><div class="gear3 gz3">${G.slice(0,8).map(g=>`<button data-pp="enh:${g.it.i}">${g.it.nm}<b class="n k">+${g.it.v}</b>${g.it.up?`<em class="n">+${g.it.up}</em>`:''}</button>`).join('')||'<i class="none3">—</i>'}</div><div class="fz3"><span>${ic('stone',15)}마석<b class="n">${N(X.stone)}</b></span><span>${ic('ore',15)}광석<b class="n">${N(X.ore)}</b></span><i class="sp"></i><button class="btn" data-pp="enh">강화</button><button class="btn" data-craft="1">제작<small class="n">광석 ${N(C.RESV.craft)}</small></button></div>`)}}
+/* 투입 の流れ（群れの 그릇）：左の絵を 段の順に流し、最後の 1 枚で 音・閃き・数字。연출 を切っていれば 最後の 1 枚だけ */
+function enPlay(fx){clearTimeout(bind3zy._t);const X=typeof SND==='function'&&SND(),snd=a=>{if(X)try{typeof a==='string'?X.play(a):X.seq&&X.seq(a)}catch(e){}},
+  hit=()=>{snd(fx.fail?'thud':fx.brk?['thud',['thud',.2],['rare',.46]]:['thud',['thud',.2]]);if(typeof fxFlash==='function'){fxFlash(fx.fail?'':fx.brk?'v':'');setTimeout(()=>fxShake('.en3 .enL'),30)}},
+  done=()=>{if(enFx===fx){enFx=null;draw()}};
+ if(typeof fxOn==='function'&&!fxOn()||fx.seq.length<2){fx.k=fx.seq.length-1;hit();bind3zy._t=setTimeout(done,1500);return}
+ const step=()=>{if(enFx!==fx)return;if(fx.k>=fx.seq.length-1)return done();fx.k++;const last=fx.k>=fx.seq.length-1;if(last)hit();draw();bind3zy._t=setTimeout(step,last?1500:fx.ms)};
+ bind3zy._t=setTimeout(step,fx.ms)}
+function bind3zy(on,res){
+ on('[data-env]',b=>{enV=b.dataset.env;draw()});
+ on('[data-enst]',b=>{enSt=+b.dataset.enst;enPin=1;draw()});
+ on('[data-enh]',b=>{const i=+b.dataset.enh,q0=C.enhQuote(S,i,enV),face=q0&&q0.V?smFace(q0.V):'',r=C.enhance(S,i,enV);
+  if(r.ok){enRot++;const ST=face?smStages(face):[],sq=r.fail?ST.filter(x=>x.i<2):ST,use=sq.length?sq:ST.slice(0,1);
+   toast=r.fail?`실패 — ${r.who} · 마석 −${r.lost}`:`${r.brk?'담금':'강화'} — ${r.nm} +${r.n}`;
+   if(!r.bulk&&use.length){/* 감옥 の子（名のある 그릇）は その子の場面で見せる：押して進む */
+    clearTimeout(bind3zy._t);enFx=null;enV=null;const X=typeof SND==='function'&&SND();if(X)try{X.play('thud')}catch(e){}
+    cut={seq:use.map(x=>x.p),img:use[use.length-1].p,tt:use.map(x=>x.nm),lb:'용광로',t:r.fail?'실패':`${r.nm} +${r.n}`,l:[],stamp:'',
+     res:r.fail?[['그릇',r.who,'r'],['마석','−'+N(r.lost),'r']]:[[r.brk?'담금':'강화','+'+r.n,'k'],[C.GSLOT[q0.it.sl],`+${r.v0} → +${r.v1}`,'k'],['그릇',r.who,'r'],['마석','−'+N(r.stone)],['광석','−'+N(r.ore)],...(r.rel?[[r.rel[0],'−'+r.rel[1]]]:[])]}}
+   else{if(!r.bulk)enV=null;enFx={i,at:Date.now(),d:r.d,brk:r.brk,fail:r.fail,face,seq:use.length?use.map(x=>x.i):[-1],k:0,ms:430};enPlay(enFx)}}
+  res(r)});
+ on('[data-craft]',()=>{const r=C.craft(S);if(r.ok){toast=`제작 — ${r.it.nm} +${r.it.v}`;const X=typeof SND==='function'&&SND();if(X)try{X.play('thud')}catch(e){}if(dp&&dp.t==='enh')dp.s=String(r.it.i)}res(r)});
+ /* 待っている間：약 → 채움 → 준비 → 투입 を順に見せる（段を押したら止まる）。연출 を切っていれば動かさない */
+ if(!bind3zy._iv)bind3zy._iv=setInterval(()=>{if(enPin||enFx||cut||!dp||dp.t!=='enh'||document.hidden||(typeof fxOn==='function'&&!fxOn())||!document.querySelector('.en3 .enSq'))return;enSt=(enSt+1)%4;draw()},2600);
+}
+
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
 if(q.get('w')||q.get('wt')){S.gold=50000;[...S.jail].forEach(u=>{if(S.dorm.length<8)C.toDorm(S,u.u)});S.dorm.forEach(u=>{u.obe=55});S.dorm.slice(0,2).forEach(u=>C.setSlot(S,u.u,'f'));S.dorm.slice(2,5).forEach(u=>C.setSlot(S,u.u,'b'));S.dorm.slice(5,8).forEach(u=>C.setSlot(S,u.u,'r'));S.raidD=0;S.pending=1;C.buyTroop(S,'orc',200);C.place(S,'gob',6,1);C.place(S,'orc',6,4);C.place(S,'sq',5,4);for(let i=0;i<4;i++)C.endDay0&&0;for(let i=0;i<3;i++)C.feedTroop(S,'orc',0);C.eatNow(S,'orc');for(let i=0;i<12;i++){const h=GD.heroines.filter(x=>x.name)[i*3];S.jail.push({...JSON.parse(JSON.stringify(S.dorm[0])),u:S.uid++,id:h.id,nm:h.name,t:C.tierOf?C.tierOf(h):'b',entry:0})}C.spawnSpec(S,'gob','오래 살아남음');C.spawnSpec(S,'orc','싸움에서 살아남음');{const j=S.jail.find(u=>u.t!=='o');if(j)C.feedSpec(S,S.specials[1].i,j.u)}C.feedTroop(S,'gob',0);C.feedTroop(S,'gob',0);if(q.get('a'))asel=S.jail.find(u=>u.t==='r1').u;C.buyLiquor(S);C.buyLiquor(S);C.setLiq(S,'gob');C.setLiq(S,'sq');if(q.get('w')>1){C.startBattle(S);C.order(S,'shield',S.B.f[0].u);C.turn(S);C.turn(S)}}
 /* 検査用：?camp=2 ＝ 습격 を片付けた状態（공략 を試す） */if(q.get('camp')==='2'){S.pending=0;S.raidD=20}
 /* 検査用：?duel=assoc|lord ＝ 予告を出した状態、&dd=0 ＝ 当日。?sqx=1 ＝ 별동대 を強く（압도 を試す）。?lv=1 ＝ 공출 が届いた日 */if(q.get('sqx')){while(S.dorm.length<9&&S.dorm.length)S.dorm.push({...JSON.parse(JSON.stringify(S.dorm[0])),u:S.uid++});S.dorm.forEach(u=>{Object.keys(u.st).forEach(k=>u.st[k]=200);u.obe=100;u.aff=100;u.fear=0;u.hate=0});S.deck={f:S.dorm.slice(0,3).map(u=>u.u),b:S.dorm.slice(3,6).map(u=>u.u),r:S.dorm.slice(6,9).map(u=>u.u),lead:'f'};S.me.lv=40}
 if(q.get('duel')){const k=q.get('duel')==='lord'?'lord':'assoc';S.pending=0;S.raidD=20;if(k==='lord')S.aggr=100;else S.karma=100;C.check(S);if(q.get('dd')==='0'){S.duel.d=S.day;C.check(S)}if(q.get('dc')){S.duel.c0=1;S.duel.c1=1}}
+/* 検査用：?res=1 ＝ 마석・광석・영물 と 装備を持った状態（용광로 を試す）。2 ＝ 영물 なし。3 ＝ 마석・광석 も少ない。&sm=N ＝ 제철소 Lv */if(q.get('res')){const rv=q.get('res');S.ore=rv==='3'?120:2400;C.stoneAdd(S,rv==='3'?2:60);if(rv==='1'){C.relicAdd(S,'venom',2);C.relicAdd(S,'silk',1);C.relicAdd(S,'scale',2)}if(q.get('sm')){S.flv=S.flv||{};S.flv.smith=+q.get('sm')}[['w',24,3],['a',31,4],['c',18,0],['w',52,9]].forEach(([sl,v,up])=>S.items.push({i:S.uid++,k:'gear',sl,v,nm:(up>=9?'전리품 ':'광석 ')+C.GSLOT[sl],g:v*12,up}))}
 if(q.get('lv'))setTimeout(()=>{const v=C.levyQuote(S);S.levyLast={d:S.day,n:v.n,cas:v.cas};S.levySeen=0;draw()},400);
 if(modal==='settle'&&!S.last){C.send(S,S.jail[0].u,'rent');C.endDay(S,GD)}
 if(q.get('c')){const k='orc',L=S.stock[k];L.length=0;const hh=GD.heroines.find(x=>x.name&&x.cg&&x.cg.butcher&&x.cg.butcher.length);L.push({...JSON.parse(JSON.stringify(S.dorm[0])),u:9999,id:hh.id,nm:hh.name,t:'r1'});const r=C.eatNow(S,k,0,'cut');cut={img:cutCG(r.id,r.m),lb:C.KILL[r.m].nm,t:`${r.nm} → ${C.TROOP[k].nm}`,l:[`개목줄에 끌려 나온 ${r.nm} — ${C.KILL[r.m].note}.`,`고기 ${r.kg}kg · 단련 +${r.g}%`,...(r.give.length?['남은 부위: '+r.give.join(' · ')]:[])]}}
