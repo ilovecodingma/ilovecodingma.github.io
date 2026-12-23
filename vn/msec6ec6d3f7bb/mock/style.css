@@ -4530,7 +4530,7 @@ button.t3.res2 small{font:600 11.5px/1 var(--sans);letter-spacing:.04em;color:va
  .izo .itk{display:none!important}
  .izo .il .it{display:none!important}
  .izo .il>.dot3{min-width:7px!important;width:7px!important;height:7px!important;padding:0!important;margin:0 5px 0 -2px!important;font-size:0!important;line-height:0!important;box-shadow:0 0 0 1px #000!important}
- .izo .il:has(>.it.r):not(:has(>.dot3))::before{content:"";flex:none;width:7px;height:7px;margin:0 5px 0 -2px;border-radius:50%;background:#e0443a;box-shadow:0 0 0 1px #000}
+ .izo .il:has(>.it.r):not(:has(>.dot3))::before{content:""!important;display:block!important;flex:none;width:7px!important;height:7px!important;margin:0 5px 0 -2px;border-radius:50%;background:#e0443a!important;box-shadow:0 0 0 1px #000}
  .izSeat{left:8px!important;top:8px!important;display:flex!important;align-items:center;gap:7px;padding:5px 11px 5px 6px!important}
  .izSeat small,.izSeat em{display:none!important}
  .izSeat::before{content:"지도";flex:none;font:800 10px/1 var(--sans);letter-spacing:.14em;text-indent:.14em;color:#1a1004;padding:5px 5px 4px;border-radius:3px;background:linear-gradient(180deg,#f5d98a,#c79a3c);box-shadow:0 0 0 1px #000}
@@ -4595,6 +4595,7 @@ button.t3.res2 small,button.t3.res2 span,.t3.raid .bd3{white-space:nowrap}
  #tabs button:not(.on){color:#b3a585!important}
  /* 던전：名札の点の色を 主メニューと同じ決まりに（金＝用がある・赤＝急ぎ）。下の札の列の上の縁を ぼかす（盤が続いている） */
  .izo .il>.dot3{background:#d8b56c!important}
+ .izo .il:has(>.it.r)>.dot3{background:#e0443a!important}  /* 急ぎの札（사자・먹이 없음・특수 개체 など）がある名札は 赤い点。前は ::before が display:none のままで 点が出ていなかった（v=1247a・v=1248a） */
  .cor.izd{box-shadow:0 -1px 0 #000,0 -20px 22px -8px #0b0907!important}
  /* 頭の行（별동대・본대・부대）：明るい絵の上で読めない → 暗い下敷き */
  .dm3{overflow-x:hidden!important}  /* 下敷きが 画面の幅を 14px 押し広げて 横に揺れていた（測って見つけた。v=1247a の 부대 にも入っていた） */
