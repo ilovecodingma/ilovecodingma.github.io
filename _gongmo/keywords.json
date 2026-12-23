@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-23 16:00",
+ "updated": "2026-12-23 17:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -13863,19 +13863,6 @@
    "expires": ""
   },
   {
-   "query": "근로장려금 단독가구",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/eitc-single-household-conditions/",
-   "registered": "2026-11-10",
-   "expires": ""
-  },
-  {
    "query": "자동차보험 자녀 경력인정",
    "tier": "장기",
    "signal": [
@@ -14288,19 +14275,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/public-holidays-2027-calendar-table/",
-   "registered": "2026-11-19",
-   "expires": ""
-  },
-  {
-   "query": "2027 주휴수당 표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/weekly-holiday-pay-2027-table/",
    "registered": "2026-11-19",
    "expires": ""
   },
@@ -14718,19 +14692,6 @@
    "status": "작성",
    "page": "/money/guide/jeongsi-2027-how-to-read-admission-guide/",
    "registered": "2026-11-20",
-   "expires": ""
-  },
-  {
-   "query": "2027 중위소득표 가구원수별",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/median-income-2027-by-household-table/",
-   "registered": "2026-12-03",
    "expires": ""
   },
   {
@@ -16784,19 +16745,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/e-commerce-act-domestic-agent-2027-01-21-guide/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
-   "query": "K-유스개런티 청년 첫 취업지원",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/k-youth-guarantee-first-job-support-2027-guide/",
    "registered": "2026-12-09",
    "expires": ""
   },
@@ -19921,19 +19869,6 @@
    "expires": ""
   },
   {
-   "query": "2028학년도 대입 일정 달력",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/college-admission-2028-schedule-calendar-susi-jeongsi/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "2027 추석 연휴 날짜와 연차 달력",
    "tier": "장기",
    "signal": [
@@ -20216,19 +20151,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/salary-withholding-tax-rate-adjust-80-120-percent-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 월급별 4대보험 공제액 표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/four-insurance-deduction-by-salary-table-2027/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -21767,19 +21689,6 @@
    "expires": ""
   },
   {
-   "query": "2027 1분기 전기요금 발표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/electricity-2027-q1-fuel-cost-adjustment-rate-announcement/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "기후동행패스 정액형 기준금액",
    "tier": "장기",
    "signal": [
@@ -22270,19 +22179,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/car-tax-prepay-2027-deadline-sunday-feb-1/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "자동차세 연납 할인액 예시",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/car-tax-prepay-discount-examples-jan-mar-jun-2027/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -24068,19 +23964,6 @@
    "expires": ""
   },
   {
-   "query": "연말정산 미리보기 환급금 조회",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/year-end-preview-refund-estimate-dec18-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
    "query": "간소화 자료 조회 기간",
    "tier": "장기",
    "signal": [
@@ -25298,7 +25181,7 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "/money/guide/ces-2027-dates-korean-companies-highlights/",
+   "page": "/money/guide/ces-2027-schedule-korea-companies/",
    "registered": "2026-12-16",
    "expires": ""
   },
@@ -27236,6 +27119,19 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/income-tax-rate-2027-table/",
+   "registered": "2026-12-23",
+   "expires": ""
+  },
+  {
+   "query": "등기권리증 분실 재발급",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/property-deed-registration-certificate-lost-reissue-guide/",
    "registered": "2026-12-23",
    "expires": ""
   },

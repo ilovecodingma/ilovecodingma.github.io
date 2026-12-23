@@ -406,6 +406,7 @@ for _dp in DEL_PAGES:   # 이번 빌드에서 page() 가 안 불리는 쪽(게�
             os.remove(_df)
         except OSError:
             pass
+DEAD_GUIDES_1223 = {'/money/guide/car-tax-prepay/', '/money/guide/private-pension-1500-separate-tax-15-guide/', '/money/guide/car-insurance-career-recognition-how-to-guide/', '/money/guide/pneumococcal-vaccine-65-free-2026/', '/money/guide/car-tax-refund-sale-scrap-prepaid/', '/money/guide/youth-leap-account/', '/money/guide/pre-employment-health-exam-cost-how-to-guide/', '/money/guide/nps-pension-payday-dec-24-guide/', '/money/guide/capital-gains-tax-filing/', '/money/guide/phone-device-change-conditions-how-to-guide/', '/guide/health-living-practice-support-fund-pilot/', '/money/guide/household-head-change-separation-report-guide/'}   # 2026-12-23 없는 글로 가는 링크: 글자만 남긴다
 _DEL_HREF = re.compile(r'<a\b[^>]*href="(/[^"#?]*)"[^>]*>(.*?)</a>', re.S)
 
 
@@ -413,7 +414,7 @@ def _strip_del_links(body):
     if not DEL_PAGES:
         return body
     import urllib.parse as _up
-    return _DEL_HREF.sub(lambda m: m.group(2) if (m.group(1) in DEL_PAGES or _up.unquote(m.group(1)) in DEL_PAGES) else m.group(0), body)
+    return _DEL_HREF.sub(lambda m: m.group(2) if (m.group(1) in DEL_PAGES or m.group(1) in DEAD_GUIDES_1223 or _up.unquote(m.group(1)) in DEL_PAGES) else m.group(0), body)
 
 
 def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noindex=False, og=None, lang='ko', canon=None):
@@ -1231,7 +1232,7 @@ def _guide_corr_html():
         return ''
     n = sum(len(x['fixes']) for x in it)
     li = ''.join(f'<li><a href="/money/guide/{E(x["slug"])}/"><b>{E(gk[x["slug"]]["name"])}</b></a> <small>{E(x.get("date", ""))}</small><ul>' + ''.join(f'<li>{E(c_)}</li>' for c_ in x['fixes']) + '</ul></li>' for x in it)
-    return (f'<h2>생활 가이드 검수 기록 <small>{len(it)}편 · {n}곳</small></h2><p class="note">글을 쓰고 난 뒤 별도 검수 단계에서 공식 원문과 다시 맞춰 보며 고친 곳이야. 날짜는 고친 날.</p>'
+    return (f'<h2>생활 가이드 검수 기록 <small>{len(it)}편 · {n}곳</small></h2><p class="note">글을 올린 뒤 공식 원문과 다시 맞춰 보며 고친 곳입니다. 날짜는 고친 날입니다.</p>'
             f'<ul class="chk corr">{li}</ul>')
 
 
