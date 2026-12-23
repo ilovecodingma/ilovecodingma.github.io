@@ -1,6 +1,6 @@
 {
- "at": "2026-12-23 10:30",
- "nitems": 513,
+ "at": "2026-12-23 11:30",
+ "nitems": 511,
  "cands": [
   {
    "kw": "결혼",
@@ -14,7 +14,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 26,
+   "n": 22,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -40,21 +40,27 @@
   },
   {
    "kw": "이혼",
-   "nsrc": 6,
+   "nsrc": 7,
    "srcs": [
     "SBS",
     "뉴시스",
+    "동아일보",
     "연합뉴스",
     "조선일보",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 13,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
      "title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
      "link": "https://www.yna.co.kr/view/AKR20261222036100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘목사’ 표인봉 “1년 368일 술 마셨다”…아내와 이혼 합의→6개월 별거",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135253646/1"
     },
     {
      "src": "한국경제",
@@ -65,46 +71,6 @@
      "src": "헤럴드경제",
      "title": "‘이혼 6년차’ 안재현 “성탄절엔 프러포즈하고 싶어”",
      "link": "https://biz.heraldcorp.com/article/10977271"
-    },
-    {
-     "src": "SBS",
-     "title": "에일리·최시훈, 혼인신고 2년여 만에 이혼…\"서로의 앞날 응원\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903992&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "어벤져스",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 13,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[박스오피스] '어벤져스' 첫 주말 172만명…'듄'과 극장가 양분",
-     "link": "https://www.yna.co.kr/view/AKR20261221031200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 개봉 4일 차 200만 돌파…올해 최단 기록",
-     "link": "https://www.yna.co.kr/view/AKR20261219038000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[주말극장가] '어벤져스: 둠스데이' 흥행 독주…예매 관객 134만명",
-     "link": "https://www.yna.co.kr/view/AKR20261218041200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 개봉 이틀째 100만 돌파…평가는 엇갈려",
-     "link": "https://www.yna.co.kr/view/AKR20261217180200005"
     }
    ]
   },
@@ -154,7 +120,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 11,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -259,7 +225,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -328,7 +294,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 22,
+   "n": 20,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -353,6 +319,40 @@
    ]
   },
   {
+   "kw": "어벤져스",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 13,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[박스오피스] '어벤져스' 첫 주말 172만명…'듄'과 극장가 양분",
+     "link": "https://www.yna.co.kr/view/AKR20261221031200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 개봉 4일 차 200만 돌파…올해 최단 기록",
+     "link": "https://www.yna.co.kr/view/AKR20261219038000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[주말극장가] '어벤져스: 둠스데이' 흥행 독주…예매 관객 134만명",
+     "link": "https://www.yna.co.kr/view/AKR20261218041200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 개봉 이틀째 100만 돌파…평가는 엇갈려",
+     "link": "https://www.yna.co.kr/view/AKR20261217180200005"
+    }
+   ]
+  },
+  {
    "kw": "에일리",
    "nsrc": 5,
    "srcs": [
@@ -362,7 +362,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 14,
+   "n": 12,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -421,41 +421,7 @@
    ]
   },
   {
-   "kw": "최시훈",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222036100005"
-    },
-    {
-     "src": "한국경제",
-     "title": "에일리·최시훈 이혼…\"오랜 논의 끝 합의\" [공식]",
-     "link": "https://www.hankyung.com/article/202612224421H"
-    },
-    {
-     "src": "SBS",
-     "title": "에일리·최시훈, 혼인신고 2년여 만에 이혼…\"서로의 앞날 응원\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903992&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"더 이상 사랑하지 않아\"…에일리·최시훈, 협의이혼 전말 공개",
-     "link": "https://www.newsis.com/view/NISX20261222_0003920142"
-    }
-   ]
-  },
-  {
-   "kw": "연말",
+   "kw": "크리스마",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -464,27 +430,27 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "코르티스 성현, 무릎 부상…안무 없이 연말 무대 소화",
-     "link": "https://www.yna.co.kr/view/AKR20261222173400005"
+     "title": "성시경, 크리스마스이브에 발라드 신곡 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261223045800005"
     },
     {
      "src": "연합뉴스",
-     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
-     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
+     "title": "[가요소식] 빅스 켄, 24∼25일 크리스마스 콘서트",
+     "link": "https://www.yna.co.kr/view/AKR20261221128100005"
     },
     {
      "src": "동아일보",
-     "title": "‘한솥밥’ 씨엘·미야오·올데이 프로젝트, 연말 가요제서 합동 무대",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135251990/1"
+     "title": "크리스마스에 다시 열리는 호그와트…HBO ‘해리포터’ 시리즈 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135253639/1"
     },
     {
      "src": "한겨레",
-     "title": "올 연말, 내 곁의 누군가에게 ‘구멍청’을 대접하고 싶다",
-     "link": "https://www.hani.co.kr/arti/culture/book/1292757.html"
+     "title": "크리스마스에 ‘토토로’와 탱고를…‘인생의 회전목마’에 맞춰 춤을",
+     "link": "https://www.hani.co.kr/arti/culture/music/1292940.html"
     }
    ]
   },
@@ -557,36 +523,70 @@
    ]
   },
   {
-   "kw": "사람",
+   "kw": "연말",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
-    "세계일보",
+    "동아일보",
+    "연합뉴스",
     "조선일보",
-    "한겨레",
-    "한국경제"
+    "한겨레"
    ],
-   "n": 7,
+   "n": 6,
    "headlines": [
     {
+     "src": "연합뉴스",
+     "title": "코르티스 성현, 무릎 부상…안무 없이 연말 무대 소화",
+     "link": "https://www.yna.co.kr/view/AKR20261222173400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
+     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "가나디가 배달하는 연말 설렘…더현대 서울 팝업 인기",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135253190/1"
+    },
+    {
      "src": "한겨레",
-     "title": "“당신은 식물성 있는 사람”, 이런 말을 듣고 싶다 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1292730.html"
+     "title": "올 연말, 내 곁의 누군가에게 ‘구멍청’을 대접하고 싶다",
+     "link": "https://www.hani.co.kr/arti/culture/book/1292757.html"
+    }
+   ]
+  },
+  {
+   "kw": "최시훈",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
+     "link": "https://www.yna.co.kr/view/AKR20261222036100005"
     },
     {
      "src": "한국경제",
-     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
-     "link": "https://www.hankyung.com/article/2026120510567"
+     "title": "에일리·최시훈 이혼…\"오랜 논의 끝 합의\" [공식]",
+     "link": "https://www.hankyung.com/article/202612224421H"
     },
     {
-     "src": "세계일보",
-     "title": "고소영, 사우나서 겪은 황당한 일화 “엉덩이 때리는 사람 있어”",
-     "link": "https://www.segye.com/newsView/20261223502331"
+     "src": "SBS",
+     "title": "에일리·최시훈, 혼인신고 2년여 만에 이혼…\"서로의 앞날 응원\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903992&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "고소영, 사우나서 겪은 황당 일화…\"엉덩이 때리는 사람 있어\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003920120"
+     "title": "\"더 이상 사랑하지 않아\"…에일리·최시훈, 협의이혼 전말 공개",
+     "link": "https://www.newsis.com/view/NISX20261222_0003920142"
     }
    ]
   },
@@ -625,70 +625,36 @@
    ]
   },
   {
-   "kw": "염정아",
+   "kw": "사람",
    "nsrc": 5,
    "srcs": [
-    "동아일보",
+    "뉴시스",
     "세계일보",
-    "연합뉴스",
     "조선일보",
+    "한겨레",
     "한국경제"
    ],
-   "n": 5,
+   "n": 6,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "황정민·염정아 '크로스 2'로 재회…이번엔 국보급 문화재 찾아",
-     "link": "https://www.yna.co.kr/view/AKR20261222099700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "공포·멜로·뮤지컬 찍고 다시 액션…염정아, 데뷔 35년에도 멈추지 않는 장르 도전",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135252301/1"
+     "src": "한겨레",
+     "title": "“당신은 식물성 있는 사람”, 이런 말을 듣고 싶다 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1292730.html"
     },
     {
      "src": "한국경제",
-     "title": "다시 뭉친 황정민·염정아…\"'크로스2'라는 트리에 불 밝혀주세요\" [종합]",
-     "link": "https://www.hankyung.com/article/202612224943H"
+     "title": "\"평생 함께하고 싶은 사람 만났다\"…러블리즈 진 결혼 발표",
+     "link": "https://www.hankyung.com/article/2026120510567"
     },
     {
      "src": "세계일보",
-     "title": "[포토] 황정민-염정아 '크로스2'",
-     "link": "https://www.segye.com/newsView/20261222508142"
-    }
-   ]
-  },
-  {
-   "kw": "피라밋",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "윤계상·최대훈의 강렬한 장르물…SBS '피라밋' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261222036300005"
-    },
-    {
-     "src": "동아일보",
-     "title": "강한나, 금융 사기범 금고지기 됐다…‘피라밋’ 출연확정",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135252754/1"
-    },
-    {
-     "src": "SBS",
-     "title": "윤계상, 건국 이래 최대 사기범 된다…최대훈·강한나·추자현과 '피라밋' 출격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008904420&plink=RSSLINK&cooper=RSSREADER"
+     "title": "고소영, 사우나서 겪은 황당한 일화 “엉덩이 때리는 사람 있어”",
+     "link": "https://www.segye.com/newsView/20261223502331"
     },
     {
      "src": "뉴시스",
-     "title": "윤계상·최대훈·강한나·추자현, SBS '피라밋' 출연 확정…내년 방송",
-     "link": "https://www.newsis.com/view/NISX20261222_0003918687"
+     "title": "고소영, 사우나서 겪은 황당 일화…\"엉덩이 때리는 사람 있어\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003920120"
     }
    ]
   },
@@ -727,35 +693,135 @@
    ]
   },
   {
-   "kw": "있어",
-   "nsrc": 4,
+   "kw": "직접",
+   "nsrc": 5,
    "srcs": [
     "뉴시스",
+    "동아일보",
     "세계일보",
     "조선일보",
     "한국경제"
    ],
-   "n": 8,
+   "n": 5,
    "headlines": [
     {
+     "src": "동아일보",
+     "title": "존박, 카리나와 2년 전부터 카톡하는 사이…“이제 직접 연락한다”",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135252969/1"
+    },
+    {
      "src": "한국경제",
-     "title": "'1박 2일' 딘딘·이기택, 밤샘 꽃게잡이 벌칙에도…\"낭만 있어\"",
-     "link": "https://www.hankyung.com/article/202612074552H"
+     "title": "비밀 모임 폭로했다가 유튜브 중단?…타일러, 직접 입 열었다",
+     "link": "https://www.hankyung.com/article/202612100928H"
     },
     {
      "src": "세계일보",
-     "title": "고소영, 사우나서 겪은 황당한 일화 “엉덩이 때리는 사람 있어”",
-     "link": "https://www.segye.com/newsView/20261223502331"
+     "title": "“그리 결혼 가짜 기사 나올 때마다 놀라”…김구라, 아들 결혼설 직접 해명",
+     "link": "https://www.segye.com/newsView/20261223504161"
     },
     {
      "src": "뉴시스",
-     "title": "김지민 \"여자의 '여'자도 못 들어봐…김종국 정체성 의심한 적 있어\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003920175"
+     "title": "핑클, 27년 만에 직접 춘 '화이트'…15시간 만에 250만뷰",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919585"
+    }
+   ]
+  },
+  {
+   "kw": "별세",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "할리우드 명배우 클린트 이스트우드 별세…향년 96세",
+     "link": "https://www.yna.co.kr/view/AKR20261223072000009"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "인기 일드 '고독한 미식가' 성우 노다 게이이치 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261222114200009"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'에이리언2' 안드로이드役 배우 랜스 헨릭슨 별세…향년 86세",
+     "link": "https://www.yna.co.kr/view/AKR20261222005300075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'캔트 테이크 마이 아이즈 오프 유' 프랭키 밸리 별세…향년92세",
+     "link": "https://www.yna.co.kr/view/AKR20261221107800009"
+    }
+   ]
+  },
+  {
+   "kw": "수지",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "수지, 하루 3시간도 못 잤던 아이돌 시절…지하주차장서 물구나무 연습 (유퀴즈)",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135253375/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "수지X김선호 ‘현혹’ 독보적 미장센 담은 프로덕션 스틸",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135253231/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "수지, 송혜교와 절친된 사연…제니와 인연도 대박 (유퀴즈)",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135253209/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"잘 끝내는 게 뭘까\"…실연당한 수지·이진욱이 던진 질문 '실조찬' [종합]",
+     "link": "https://www.hankyung.com/article/202612225972H"
+    }
+   ]
+  },
+  {
+   "kw": "로맨스",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "한효주 \"야구에 로맨스·성장·힐링 한 스푼씩 더했죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261222151100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "정경호, 조기 갱년기 앵커 변신…전여빈과 로맨스 (혹하는 로맨스)",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135252025/1"
     },
     {
      "src": "뉴시스",
-     "title": "고소영, 사우나서 겪은 황당 일화…\"엉덩이 때리는 사람 있어\"",
-     "link": "https://www.newsis.com/view/NISX20261222_0003920120"
+     "title": "정경호·전여빈의 '혹하는 로맨스'…내달 25일 첫 방송",
+     "link": "https://www.newsis.com/view/NISX20261223_0003920666"
+    },
+    {
+     "src": "뉴시스",
+     "title": "한효주·공명의 로맨스 '너의 그라운드'…야구 드라마 대전 속 출사표",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919554"
     }
    ]
   },
@@ -793,6 +859,72 @@
    ]
   },
   {
+   "kw": "데뷔",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 신인 발라드 가수 김아연, 20일 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261218083100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "주우재, 오늘 가수 데뷔…첫 미니앨범 '마이 시트' 발매",
+     "link": "https://www.yna.co.kr/view/AKR20261218053900005"
+    },
+    {
+     "src": "동아일보",
+     "title": "공포·멜로·뮤지컬 찍고 다시 액션…염정아, 데뷔 35년에도 멈추지 않는 장르 도전",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135252301/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "'음악성 입증' ATRP 1호 걸그룹 나온다…\"내년 1월 데뷔\"",
+     "link": "https://www.hankyung.com/article/202612150197H"
+    }
+   ]
+  },
+  {
+   "kw": "있어",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "'1박 2일' 딘딘·이기택, 밤샘 꽃게잡이 벌칙에도…\"낭만 있어\"",
+     "link": "https://www.hankyung.com/article/202612074552H"
+    },
+    {
+     "src": "세계일보",
+     "title": "고소영, 사우나서 겪은 황당한 일화 “엉덩이 때리는 사람 있어”",
+     "link": "https://www.segye.com/newsView/20261223502331"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김지민 \"여자의 '여'자도 못 들어봐…김종국 정체성 의심한 적 있어\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003920175"
+    },
+    {
+     "src": "뉴시스",
+     "title": "고소영, 사우나서 겪은 황당 일화…\"엉덩이 때리는 사람 있어\"",
+     "link": "https://www.newsis.com/view/NISX20261222_0003920120"
+    }
+   ]
+  },
+  {
    "kw": "컴백",
    "nsrc": 4,
    "srcs": [
@@ -822,72 +954,6 @@
      "src": "뉴시스",
      "title": "브라이언, 컴백 앞두고 200만원 눈썹하거상술 결심",
      "link": "https://www.newsis.com/view/NISX20261222_0003920054"
-    }
-   ]
-  },
-  {
-   "kw": "로맨스",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "한효주 \"야구에 로맨스·성장·힐링 한 스푼씩 더했죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222151100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "정경호, 조기 갱년기 앵커 변신…전여빈과 로맨스 (혹하는 로맨스)",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135252025/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "정경호·전여빈의 '혹하는 로맨스'…내달 25일 첫 방송",
-     "link": "https://www.newsis.com/view/NISX20261223_0003920666"
-    },
-    {
-     "src": "뉴시스",
-     "title": "한효주·공명의 로맨스 '너의 그라운드'…야구 드라마 대전 속 출사표",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919554"
-    }
-   ]
-  },
-  {
-   "kw": "합류",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "tvN '구기동 프렌즈' 시즌2 온다…엄지원·윤시윤 합류",
-     "link": "https://www.yna.co.kr/view/AKR20261222042600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "군대 괴담으로 스크린 신고 '신병'…류경수·트와이스 정연 합류",
-     "link": "https://www.yna.co.kr/view/AKR20261221154100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "김요한♥오연희, 연애 넘어 결혼 고민까지 공개…이현이 새 MC 합류 (신랑수업2)",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135252933/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "박지환, 왜군 탈영병 된다…송강호·이민호·김종수 주연 ‘허깨비’ 합류",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135251964/1"
     }
    ]
   },
@@ -925,101 +991,101 @@
    ]
   },
   {
-   "kw": "데뷔",
+   "kw": "아들",
    "nsrc": 4,
    "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 신인 발라드 가수 김아연, 20일 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261218083100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "주우재, 오늘 가수 데뷔…첫 미니앨범 '마이 시트' 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261218053900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] KBS 공채 코미디언 15명 선발…20일 '개그콘서트' 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261217035500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "공포·멜로·뮤지컬 찍고 다시 액션…염정아, 데뷔 35년에도 멈추지 않는 장르 도전",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135252301/1"
-    }
-   ]
-  },
-  {
-   "kw": "과거",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
     "뉴시스",
     "세계일보",
-    "조선일보"
+    "조선일보",
+    "헤럴드경제"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "세계일보",
-     "title": "“‘미우새’는 연기였어?” 허경환 결혼·혼전임신에 과거 방송 재소환",
-     "link": "https://www.segye.com/newsView/20261223502419"
+     "title": "“그리 결혼 가짜 기사 나올 때마다 놀라”…김구라, 아들 결혼설 직접 해명",
+     "link": "https://www.segye.com/newsView/20261223504161"
     },
     {
-     "src": "SBS",
-     "title": "[스브스夜] '굿파트너2' 장나라, 권해효와 과거 악연 드러나···장나라, 친부는 누구?",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900422&plink=RSSLINK&cooper=RSSREADER"
+     "src": "헤럴드경제",
+     "title": "“다시 일어서길” 아들 용서받은 김동성 실형 피했다…‘양육비 미지급’ 집행유예로 감형",
+     "link": "https://biz.heraldcorp.com/article/10978014"
     },
     {
      "src": "뉴시스",
-     "title": "주제파악 잘하는 장나라 \"과거 인기는 행운…내 것 아냐\"",
-     "link": "https://www.newsis.com/view/NISX20261223_0003920233"
+     "title": "55세 오연수, 두 아들 다 키웠는데 \"다시 유모차 밀게 돼\"",
+     "link": "https://www.newsis.com/view/NISX20261223_0003920590"
     },
     {
-     "src": "조선일보",
-     "title": "‘에일리와 이혼’ 최시훈, 과거 교제 주장女 등판…“3개월도 안 채우고 쫑내”[SC이슈]",
-     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/23/GFTGKM3CGRSDCOJUMQ3GKZJXGU/"
+     "src": "뉴시스",
+     "title": "2살에 헤어진 아들, 75세 노인 돼 돌아왔다",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919656"
     }
    ]
   },
   {
-   "kw": "크로스",
+   "kw": "전설",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "세계일보",
     "연합뉴스",
-    "한국경제"
+    "조선일보"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "황정민·염정아 '크로스 2'로 재회…이번엔 국보급 문화재 찾아",
-     "link": "https://www.yna.co.kr/view/AKR20261222099700005"
+     "title": "'젤다의 전설' 실사 영화, 내년 4월28일 국내 개봉",
+     "link": "https://www.yna.co.kr/view/AKR20261223030000017"
     },
     {
-     "src": "한국경제",
-     "title": "다시 뭉친 황정민·염정아…\"'크로스2'라는 트리에 불 밝혀주세요\" [종합]",
-     "link": "https://www.hankyung.com/article/202612224943H"
+     "src": "연합뉴스",
+     "title": "BTS, 브라질 축구 전설 카카 만났다…'달려라 방탄 2.0' 공개",
+     "link": "https://www.yna.co.kr/view/AKR20261222046800005"
     },
     {
-     "src": "세계일보",
-     "title": "[포토] '크로스2' 주역들 한자리에",
-     "link": "https://www.segye.com/newsView/20261222508193"
+     "src": "SBS",
+     "title": "'브라질 축구 전설' 카카 만난 BTS…멤버들과 풋살·슈팅 대결",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905620&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "세계일보",
-     "title": "[포토] 황정민-염정아 '크로스2'",
-     "link": "https://www.segye.com/newsView/20261222508142"
+     "src": "뉴시스",
+     "title": "방탄소년단, 브라질 축구 전설 카카 만났다",
+     "link": "https://www.newsis.com/view/NISX20261222_0003918640"
+    }
+   ]
+  },
+  {
+   "kw": "합류",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "tvN '구기동 프렌즈' 시즌2 온다…엄지원·윤시윤 합류",
+     "link": "https://www.yna.co.kr/view/AKR20261222042600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "군대 괴담으로 스크린 신고 '신병'…류경수·트와이스 정연 합류",
+     "link": "https://www.yna.co.kr/view/AKR20261221154100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "김요한♥오연희, 연애 넘어 결혼 고민까지 공개…이현이 새 MC 합류 (신랑수업2)",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135252933/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'구기동 프렌즈2' 내년 첫 방송…엄지원·윤시윤·이세희 합류",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919130"
     }
    ]
   },
@@ -1053,6 +1119,39 @@
      "src": "뉴시스",
      "title": "'구기동 프렌즈2' 내년 첫 방송…엄지원·윤시윤·이세희 합류",
      "link": "https://www.newsis.com/view/NISX20261222_0003919130"
+    }
+   ]
+  },
+  {
+   "kw": "서울",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
+     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전무송이 들려주는 충무로 이야기…'서울 액터스 나이트'",
+     "link": "https://www.yna.co.kr/view/AKR20261218053300005"
+    },
+    {
+     "src": "동아일보",
+     "title": "가나디가 배달하는 연말 설렘…더현대 서울 팝업 인기",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135253190/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "오늘도 냠냠냠: 서울 당주동 뽐모도로 광화문점",
+     "link": "https://www.hani.co.kr/arti/culture/book/1292719.html"
     }
    ]
   },
@@ -1189,134 +1288,35 @@
    ]
   },
   {
-   "kw": "발매",
+   "kw": "공연",
    "nsrc": 4,
    "srcs": [
-    "SBS",
+    "뉴시스",
     "동아일보",
     "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "주우재, 오늘 가수 데뷔…첫 미니앨범 '마이 시트' 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261218053900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 슈퍼주니어-D&E, 내년 1월 4일 새 정규앨범 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261217169200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "성시경, 본캐 귀환…적재와 손잡고 24일 신곡 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135251965/1"
-    },
-    {
-     "src": "SBS",
-     "title": "DJ DOC 이하늘·정재용…신곡 '보일러' 발매",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898706&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "장나라",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "장나라·김혜윤 공통의 적은 권해효…반격 주목 (굿파트너2)",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135252678/1"
-    },
-    {
-     "src": "SBS",
-     "title": "[스브스夜] '굿파트너2' 장나라, 권해효와 과거 악연 드러나···장나라, 친부는 누구?",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900422&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "주제파악 잘하는 장나라 \"과거 인기는 행운…내 것 아냐\"",
-     "link": "https://www.newsis.com/view/NISX20261223_0003920233"
-    },
-    {
-     "src": "조선일보",
-     "title": "장나라 \"주제파악 잘했다...신드롬급 인기? 내 것이 아닌 운\" ('틈만나면')",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/23/MJRGGYJZMIZGEMBYHBSDGYTCMI/"
-    }
-   ]
-  },
-  {
-   "kw": "혼전임신",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "허경환, 결혼·혼전임신 겹경사에 뜻밖의 잡음…‘미우새’ 하차 요구까지 [SD이슈]",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135252195/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "“‘미우새’는 연기였어?” 허경환 결혼·혼전임신에 과거 방송 재소환",
-     "link": "https://www.segye.com/newsView/20261223502419"
-    },
-    {
-     "src": "SBS",
-     "title": "허경환, 품절남 된다…비연예인 연인과 결혼·혼전임신 깜짝 발표",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902868&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "조선일보",
-     "title": "\"여자 있잖아\" 장도연, 허경환 '결혼+혼전임신' 알고 있었나..'예상 적중'[Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/21/ME2GENRSGRRDAMDDGVRTQZJRGA/"
-    }
-   ]
-  },
-  {
-   "kw": "이유",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
     "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
+     "src": "연합뉴스",
+     "title": "소아암 투병했던 가수 에반, 서울대어린이병원에 공연 선물",
+     "link": "https://www.yna.co.kr/view/AKR20261218048000530"
+    },
+    {
      "src": "동아일보",
-     "title": "김도훈 “차승원은 우상”…작품 선택한 이유 (은퇴요원+관리팀)",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135251987/1"
+     "title": "컴플렉스·틴보그도 반한 가수 에반, 첫 투어 홍콩 공연 완판",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135252063/1"
     },
     {
      "src": "한국경제",
-     "title": "리센느 원이 \"혼란스럽다\"…유튜브서 눈물 고백한 이유",
-     "link": "https://www.hankyung.com/article/202612211904H"
+     "title": "\"똑같은 공연 없어, 늘 새롭게\"…'63세' 김장훈, 무대 위 다시 날다 [리뷰]",
+     "link": "https://www.hankyung.com/article/202612224373H"
     },
     {
-     "src": "뉴시스",
-     "title": "김지원 63억 강남 꼬마빌딩, '고평가' 시각에도 결단한 이유",
-     "link": "https://www.newsis.com/view/NISX20261221_0003917859"
-    },
-    {
-     "src": "조선일보",
-     "title": "연상호 “한국 인디영화 존재 이유”·윤가은 “진짜 소녀들의 이야기” 극찬 (‘지우러 가는 길’)",
-     "link": "https://www.chosun.com/entertainments/movie/2026/12/23/GBTDCZBZHAZWMMBTGI4WIOBSGE/"
+     "src": "한국경제",
+     "title": "방탄소년단, 내년 日 국립경기장서 7회 공연…'사상 최초'",
+     "link": "https://www.hankyung.com/article/202612147238H"
     }
    ]
   },
@@ -1333,8 +1333,8 @@
    "headlines": [
     {
      "src": "동아일보",
-     "title": "이종범 외손자 태현, 36개월 만에 야구 DNA 발동…이정후도 흐뭇 (슈돌)",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135251937/1"
+     "title": "‘목사’ 표인봉 “1년 368일 술 마셨다”…아내와 이혼 합의→6개월 별거",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135253646/1"
     },
     {
      "src": "한국경제",
