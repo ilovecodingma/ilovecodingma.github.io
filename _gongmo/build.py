@@ -3186,13 +3186,13 @@ def build():
         NEW_URLS.extend(chg[:100])   # 2026-10-19: 바뀐 공모전 상세도 IndexNow 로
         _chg2 = [SITE + u for u in urls if u.startswith(('/money/guide/', '/guide/', '/exam/')) and u not in NOINDEX and u not in SMSKIP and lm[u][1] == TODAY.isoformat() and SITE + u not in NEW_URLS and lm[u][0] != _lm_old.get(u)]
         NEW_URLS.extend(_chg2[:300])   # 2026-12-16 구글 유입 급감 대응: 내용이 바뀐 가이드·시험 글도 네이버·빙에 바로 알린다
-        f.writelines(f'<url><loc>{SITE}{u}</loc><lastmod>{lm[u][1]}</lastmod>' + sm_alts(u) + '</url>\n' for u in urls if u not in NOINDEX and u not in SMSKIP)
+        f.writelines(f'<url><loc>{SITE}{u}</loc><lastmod>{lm[u][1]}</lastmod>' + sm_alts(u) + '</url>\n' for u in urls if u not in NOINDEX and u not in SMSKIP and u not in GB_NOINDEX)   # 2026-12-23: 구글 전용 noindex 쪽은 사이트맵에서도 뺀다(사이트맵 56%가 noindex 라 구글이 사이트맵 전체를 낮게 보던 문제)
         f.write('</urlset>\n')
     SMT = [('contest', ('/c/', '/cat/', '/contest/', '/lab/', '/guide/', '/prep/', '/widget/', '/ssul/')), ('apply', ('/a/', '/apply/', '/event/', '/fridge/', '/qa/')),
            ('money', ('/analyst/', '/money/')), ('issue', ('/news/', '/talk/', '/mag/', '/kw/', '/hot/', '/satire/', '/review/', '/trend/'))]
     idx = []
     for nm, pre in SMT + [('etc', None)]:
-        L = [u for u in urls if u not in NOINDEX and u not in SMSKIP and ((pre and u.startswith(pre)) or (not pre and not any(u.startswith(x) for _, ps in SMT for x in ps)))]
+        L = [u for u in urls if u not in NOINDEX and u not in SMSKIP and u not in GB_NOINDEX and ((pre and u.startswith(pre)) or (not pre and not any(u.startswith(x) for _, ps in SMT for x in ps)))]
         with open(os.path.join(ROOT, f'sitemap-{nm}.xml'), 'w', encoding='utf-8', newline='\n') as f2:
             f2.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n')
             f2.writelines(f'<url><loc>{SITE}{u}</loc><lastmod>{lm[u][1]}</lastmod>' + sm_alts(u) + '</url>\n' for u in L)
