@@ -448,7 +448,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
         NOINDEX.add(path)
     body = rsp_tables(body)
     if lang == 'ko':
-        body += cp_auto(path, title, body)   # 2026-12-18 쿠팡 파트너스 자동 카드(상위 방문 페이지)
+        body = cp_place(body, cp_auto(path, title, body))   # 2026-12-18 쿠팡 파트너스 자동 카드(상위 방문 페이지)
     if PLAT and not noindex and path.count('/') == 4 and path.startswith(('/money/guide/', '/money/tools/')) or (PLAT and not noindex and path.count('/') == 3 and path.startswith('/guide/')):   # 2026-11-13 사용자: 사이트의 큰 방향은 책의 LMS 커뮤니티. 정보 글에서 수업으로 이어지는 안내 한 칸
         body += ('<aside class="pk-cta" style="margin:28px 0 8px;border:1px solid var(--bd,#e5e7eb);border-radius:14px;background:var(--card,#fff);padding:16px 18px"><b style="display:block;font-size:16px;margin-bottom:4px">이 사이트도 AI 에이전트로 만들었어.</b>'
                  '<span style="font-size:14.5px;line-height:1.7;color:var(--mu,#475569)">퇴근 후 2~3시간. 한 줄로 시작해서 첫 결과물까지. 「가난한 박과장」.</span>'
@@ -6809,7 +6809,7 @@ def cp_box(text, title='함께 보면 좋은 물건:', n=2, fill='', body='', wa
     if not items:
         return ''
     lk = ', '.join(f'<a class="cp-in" href="{E(x["url"])}" target="_blank" rel="sponsored nofollow noopener">{E(x["name"])}</a>' for x in items)
-    return (f'<p class="cp-line">{E(title)} {lk}<small class="cp-inn">쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받다.</small></p>'
+    return (f'<p class="cp-line">{E(title)} {lk}<small class="cp-inn">쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</small></p>'
             '<style>.cp-line{margin:12px 0;line-height:1.7}.cp-in{color:#c2410c;font-weight:700;text-decoration:underline;text-underline-offset:3px}.cp-inn{display:block;font-size:12px;color:var(--mu,#6b7280)}</style>')
 
 
@@ -6826,16 +6826,32 @@ def cp_auto(path, title, body):
     t = title or ''
     if path.startswith(('/contest/', '/guide/')):
         key, ttl = '공모전 대학생', '공모전 준비할 때 많이 찾는 물건:'
-    elif path.startswith('/exam/') or re.search(r'시험|수시|수능|임용|자격증|합격|면접|공무원', t):
+    elif path.startswith('/exam/') or re.search(r'시험|수시|수능|임용|자격증|합격|면접|공무원|정시|한능검|장학금|등록금', t):
         key, ttl = '수험 공부', '공부할 때 많이 찾는 물건:'
     elif re.search(r'이사|전입|월세|전세|임대|계약|자취|주거|청약', t):
         key, ttl = '이사 자취', '이사·자취할 때 많이 찾는 물건:'
+    elif re.search(r'팥죽|떡국|김장|차례상|제사상|오곡밥|송편|부럼', t):
+        key, ttl = '요리 냄비', '음식 만들 때 많이 찾는 물건:'
     else:
         d = (CP.get('default') or [None])[0]
         if not d:
             return ''
         return cp_box('', '쇼핑 참고:', 1, fill='').replace('제공받다.', '제공받습니다.')
     return cp_box(key, ttl, 2, strict=True).replace('제공받다.', '제공받습니다.')
+
+
+def cp_place(body, box):
+    """2026-12-23: 주제가 맞는 쿠팡 줄은 본문 가운데 소제목 앞에, 주제 없는 특가 줄은 지금처럼 맨 끝에. 자주 묻는 질문보다 뒤로는 안 감."""
+    if not box or '쇼핑 참고:' in box:
+        return body + box
+    hs = [m.start() for m in re.finditer(r'<h2[\s>]', body)]
+    q = body.find('자주 묻는 질문</h2>')
+    if q > 0:
+        hs = [h for h in hs if h <= q]
+    if len(hs) < 4:
+        return body + box
+    i = hs[len(hs) // 2]
+    return body[:i] + box + body[i:]
 
 
 def cp_items(key, sub):
