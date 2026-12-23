@@ -399,7 +399,14 @@ GB_NOINDEX = {l.strip() for l in open(_GB_F, encoding='utf-8') if l.strip()} if 
 _DEL_F = os.path.join(HERE, 'deleted_pages_1223.txt')
 # 2026-12-23 사용자 승인(애드센스 고도화 「방문 있는 쪽만 남기고 삭제」): 30일 방문 0인 자동 생성 페이지(레시피 상세·게임 DB·수상 연구소·/v/) 1,720쪽을 만들지 않고 지운다. 링크는 글자만 남긴다. 되살리려면 파일에서 줄을 지움
 DEL_PAGES = {l.strip() for l in open(_DEL_F, encoding='utf-8') if l.strip()} if os.path.exists(_DEL_F) else set()
-_DEL_HREF = re.compile(r'<a\b[^>]*href="(/(?:fridge/r|game/db|lab|v)/[^"#?]*)"[^>]*>(.*?)</a>', re.S)
+for _dp in DEL_PAGES:   # 이번 빌드에서 page() 가 안 불리는 쪽(게임 DB 등 캐시 있을 때만 만드는 쪽)도 파일을 지운다
+    _df = os.path.join(ROOT, _dp.strip('/'), 'index.html')
+    if os.path.exists(_df):
+        try:
+            os.remove(_df)
+        except OSError:
+            pass
+_DEL_HREF = re.compile(r'<a\b[^>]*href="(/[^"#?]*)"[^>]*>(.*?)</a>', re.S)
 
 
 def _strip_del_links(body):
@@ -1059,6 +1066,7 @@ THIN_FORCE_NOINDEX = {'/community/', '/me/', '/plaza/', '/ssul/', '/dev/tag/wind
 THIN_1215 = {'/app/', '/dev/tag/static-site/', '/devlog/', '/devlog/2026-11-18/', '/exam/cards/csat-math-1/', '/exam/cards/csat-math-2/', '/exam/cards/electric-basic/', '/exam/cards/fire-science-basic/', '/exam/cards/gsat-style-reasoning/', '/exam/cards/labor-standards-basic/', '/exam/fire-2026/', '/exam/military-civilian-2026-career-5/', '/exam/military-civilian-2026-open-7-9/', '/exam/mma-select-2027-1/', '/exam/mma-select-2027-2/', '/exam/mma-select-2027-3/', '/exam/qnet-gineungsa-2026-2-pilgi-exempt/', '/exam/qnet-gineungsa-2026-2/', '/exam/qnet-gisa-2026-1/', '/exam/qnet-gisa-2026-2/', '/exam/qnet-gisa-2026-3/', '/exam/qnet-realtor-37/', '/exam/susi-2027/', '/fridge/q/autumn-easy-side-dishes/', '/fridge/q/easy-vegetable-sides/', '/hot/', '/money/daily/', '/money/daily/capsule/', '/money/daily/dish/', '/money/daily/laundry/', '/money/daily/noodle/', '/money/daily/rice/', '/money/daily/shampoo/', '/money/daily/tissue/', '/money/daily/water/', '/money/daily/wipes/', '/money/guide/journey/finance/', '/money/guide/journey/housing/', '/money/guide/journey/parttime/', '/money/guide/journey/resign/', '/park/share/', '/pick/', '/play/ns3d/', '/ref/', '/review/', '/satire/', '/ssul/naming-weekend/', '/ssul/slogan-one-line/', '/study/cutoff-and-subject-allocation/', '/study/past-exam-three-rounds/', '/study/study-plan-d-day-backward/', '/study/workday-study-time-blocks/', '/study/wrong-answer-note-method/', '/watch/'}
 THIN_1215 |= {'/map/'}   # 키워드 지도: 운영용 화면(12/01 이후 방문 0)
 THIN_FORCE_NOINDEX |= THIN_1215
+THIN_FORCE_NOINDEX |= {'/study/past-exam-three-rounds/', '/study/cutoff-and-subject-allocation/', '/study/study-plan-d-day-backward/', '/pick/', '/lab/83b1983b/', '/study/workday-study-time-blocks/', '/study/wrong-answer-note-method/', '/forecast/', '/lab/85d577c7/', '/lab/90e06dd6/', '/ai-trend/'}   # 2026-12-23 애드센스: 본문 800자 미만·30일 방문 0
 _NG_F = os.path.join(HERE, 'noindex_guides_1215.txt')   # 2026-12-15 사용자 승인: 방문 0건 자동 가이드 색인 제외(애드센스 재검토 대비). 방문이 생기면 이 파일에서 빼면 된다
 if os.path.exists(_NG_F):
     THIN_FORCE_NOINDEX |= {l.strip() for l in open(_NG_F, encoding='utf-8') if l.strip()}
@@ -3075,8 +3083,8 @@ def build():
         page('/ruri/', '루리 줍줍 — 사람들이 궁금해하는 것을 분석한다', '가난한 박과장이 만든 정보성 사이트. 이슈, 지원금·세금·청약 같은 돈 정보, 공모전, 집밥 레시피를 근거와 함께 정리하고 매시간 갱신한다.', SC.home_html(sc_ctx), crumbs=[('가난한 박과장', '/'), ('루리 줍줍', '/ruri/')], full_title=True)
         page('/', '가난한 박과장 — 퇴근 후 AI 에이전트와 내 서비스를 만드는 곳', '퇴근 후 2~3시간, 하네스로 AI 에이전트와 내가 원하는 서비스를 만들어 보는 수업 사이트. 정해진 진도 없이 시작 안내, 저자의 실제 개발 사례, 이야기방을 제공한다.', _HP.home_html([(p['title'], dev_url(p), p['date']) for p in _dv]), full_title=True, ld={'@context': 'https://schema.org', '@graph': [{'@type': 'WebSite', '@id': SITE + '/#website', 'name': '가난한 박과장', 'alternateName': ['루리 줍줍'], 'url': SITE + '/', 'publisher': {'@id': SITE + '/#org'}}, {'@type': 'Organization', '@id': SITE + '/#org', 'name': '가난한 박과장', 'url': SITE + '/', 'logo': {'@type': 'ImageObject', 'url': SITE + '/assets/icons/icon-512.png', 'width': 512, 'height': 512}}]})
     if not PLAT:
-      page('/', '가난한 박과장과 헬조선 살아남기 — 자기개발과 시험 정보',
-         f'뭐라도 한 개 더 할 줄 알아야 살아남는 나라. 시사·상식·요리·IT 바이브 코딩 같은 자기개발 정보와 자격증·시험 일정을 비서 루리가 정리한다.',
+      page('/', '가난한 박과장 — 2027 기준표·생활 제도 가이드와 시험 일정',
+         f'세금·4대보험·봉급표 같은 2027년 기준표와 생활 신청 절차를 공식 출처와 확인일을 달아 정리하고, 자격증·시험 일정과 공모전 마감을 함께 안내합니다.',
          SC.home_html(sc_ctx), full_title=True, ld={'@context': 'https://schema.org', '@graph': [  # 2026-10-19 구글 검색 결과 사이트 이름·로고
              {'@type': 'WebSite', '@id': SITE + '/#website', 'name': NAME, 'alternateName': ['가난한 박과장과 헬조선 살아남기', '루리 줍줍'], 'url': SITE + '/', 'publisher': {'@id': SITE + '/#org'}},
              {'@type': 'Organization', '@id': SITE + '/#org', 'name': NAME, 'url': SITE + '/', 'logo': {'@type': 'ImageObject', 'url': SITE + '/assets/icons/icon-512.png', 'width': 512, 'height': 512}}]})
@@ -3784,7 +3792,7 @@ def _g_hue(slug):
     return int(hashlib.md5(slug.encode('utf-8')).hexdigest()[:4], 16) % 360
 
 
-def guide_cover(g, label='생활 돈 가이드', foot='공식 안내로 확인한 것만 정리'):
+def guide_cover(g, label='생활 돈 가이드', foot='출처와 확인일을 함께 적습니다'):
     """정보글 표지 이미지: 글 데이터에서 자동으로 그리는 SVG(저작권 걱정 없는 자체 제작). 글마다 색이 다르다."""
     h = _g_hue(g['slug']); h2 = (h + 38) % 360
     gid = 'gc' + re.sub(r'[^a-z0-9]', '', g['slug'].lower())[:24]
@@ -4268,7 +4276,7 @@ def kin_guides():
                 + join_cta('apply')
                 + _cite_box(g, f'/money/guide/{g["slug"]}/')
                 + f'<section class="g-src" id="src"><h2>📎 공식 출처</h2><ul class="gm-l">{src}</ul>'
-                + f'<p class="note">편집 방식: AI 에디터가 위 공식 출처 원문을 열어 숫자·날짜를 대조해 정리하고, 별도 검수 단계에서 원문과 다시 맞춰 봤어. 확인일 이후 바뀐 값은 다음 갱신 때 고쳐. 기준 금액과 신청 기간은 해마다 바뀔 수 있으니 신청 전에 공식 출처를 확인하고, 개별 사정은 {E(g["contact"])}에 문의해. 틀린 곳은 <a href="/contact/">문의</a>로 알려 주면 <a href="/corrections/">정정 기록</a>에 남겨. 법률·세무 상담이 아니에요.</p></section>'
+                + f'<p class="note">편집 방식: 위에 적은 출처를 바탕으로 AI 도구를 써서 정리했습니다. 확인일 이후 바뀐 값은 글을 갱신할 때 고칩니다. 기준 금액과 신청 기간은 해마다 바뀔 수 있으니 신청 전에 공식 출처를 확인하고, 개별 사정은 {E(g["contact"])}에 문의하세요. 틀린 곳을 <a href="/contact/">문의</a>로 알려 주시면 고치고 <a href="/corrections/">정정 기록</a>에 남깁니다.</p></section>'
                 + _g_appendix(g)
                 + selfdev_block(g['slug'], g.get('title',''))
                 + (f'<aside class="say"><img src="/assets/ruri/o_det_think_s.webp" width="56" height="77" alt="루리" loading="lazy"><div class="bub"><b>루리의 한마디</b><div>{E(g["lury_note"])}</div></div></aside>' if g.get('lury_note') else '')
