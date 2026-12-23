@@ -103,7 +103,7 @@ function bulkQuote(S,t,k,n){const B=bulkOf(S);n=Math.max(0,Math.min(n,B[t]));
  if(k==='trib')return t==='o'?{n:0}:{n,a:Math.round(n*CFG.tier[t].trib/zariK(S)*10)/10,mx:n*Math.round(CFG.tier[t].base*penCf(S,t)*TRIBX)};
  return{n}}
 function bulkMass(S,t,k,n){if(S.over)return{ok:0};if(n==null)n=bulkHeads(S,t,k);const q=bulkQuote(S,t,k,n),B=bulkOf(S);if(!q.n)return{ok:0,msg:n?'묶어 둔 게 없습니다':'지금은 더 원하지 않습니다'};
- if(k==='kill'){S.gold+=q.g;if(q.gob)S.troops.gob=(S.troops.gob||0)+q.gob;addLog(S,`${CFG.tier[t].nm} ${q.n}마리 집단 도축 +${q.g}G${q.gob?` · 고블린 +${q.gob}`:''}`)}
+ if(k==='kill'){S.gold+=q.g;if(q.gob)S.troops.gob=(S.troops.gob||0)+q.gob;q.by=byAdd(S,byOf(S,{bulk:1,t},'meat'),q.n);addLog(S,`${CFG.tier[t].nm} ${q.n}마리 집단 도축 +${q.g}G${q.gob?` · 고블린 +${q.gob}`:''}`)}
  else if(k==='grind'){S.troops.gob=(S.troops.gob||0)+q.gob;addLog(S,`${CFG.tier[t].nm} ${q.n}마리 분쇄기 — 고블린 +${q.gob}`)}
  else if(k==='army'){const W=bulkWants(S).army;if(!W.units.length)return{ok:0,msg:'먹일 부대가 없습니다'};S.larder=S.larder||{};let left=q.kg;W.units.forEach(x=>{const g=Math.min(left,x.lack);S.larder[x.k]=Math.round((larderOf(S,x.k)+g*dungX(S,x.k))*10)/10;left-=g});if(left>0)W.units.forEach(x=>S.larder[x.k]=Math.round((larderOf(S,x.k)+left/W.units.length)*10)/10);addLog(S,`${CFG.tier[t].nm} ${q.n}마리 병영에 납품 — 고기 +${q.kg}kg`)}
  else if(k==='fert'){const fr=fertPay(S,q.mana);q.crop=fr.crop;fertSatAdd(S,q.n*.25);addLog(S,`${CFG.tier[t].nm} ${q.n}마리 비료밭에 납품 — 마력 +${q.mana}${q.crop?` · 수확 +${q.crop}G`:''}`)}
@@ -256,7 +256,8 @@ function ngPlus(GD,o){const S=newGame(GD,(Date.now()>>>0)%100000),nd=S.dex||{};S
  S.ttls=o.ttls||{};S.ttl=o.ttl;S.cntA=o.cntA||{};S.me.lv=Math.max(1,Math.floor(((o.me||{}).lv||1)/2));S.tut=1;S.g1={end:1};S.ngWon=(o.ngWon||0)+(o.won?1:0);addLog(S,`${S.ng+1}회차 — 도감 · 회상 · 칭호를 가지고 다시 부임했다`);return S}
 function setDiff(S,k){if(!DIFF[k])return{ok:0};const o=DF(S),n=DIFF[k];S.diff=k;S.gold=Math.round(S.gold/o.gold*n.gold);S.raidD=Math.max(1,Math.round(S.raidD/o.raid*n.raid));return{ok:1}}
 const bump=(S,k,n)=>{S.cnt=S.cnt||{};S.cnt[k]=(S.cnt[k]||0)+(n||1);S.cntA=S.cntA||{};S.cntA[k]=(S.cntA[k]||0)+(n||1)};/* cnt は章ごとに消える（승급で S.cnt={}）。칭호の記録は cntA（ずっと） */
-function jobsDue(S,ev){S.jobs=S.jobs.filter(j=>{if((j.end!=null?j.end:(j.done-1)*1440)>now(S))return true;if(j.ex==='cook'||j.ex==='ext'){const it=makeItem(S,j);S.items.push(it);ev.push(`${it.nm} 완성 — 아이템 창으로`);addLog(S,`${it.nm} 완성`)}else if(j.ex==='lab'){S.troops.dog=(S.troops.dog||0)+3;ev.push('연구소: 헬하운드 +3');addLog(S,'연구소: 헬하운드 +3')}return false})}
+function jobsDue(S,ev){S.jobs=S.jobs.filter(j=>{if((j.end!=null?j.end:(j.done-1)*1440)>now(S))return true;if(j.ex==='cook'&&j.way){const it=dishMake(S,j);S.items.push(it);byAdd(S,j.by);ev.push(`${it.nm} 완성`);addLog(S,`${it.nm} 완성${j.combo?' · '+j.combo:''} · ${it.g} G`)}
+  else if(j.ex==='cook'||j.ex==='ext'){const it=makeItem(S,j);S.items.push(it);if(j.ex==='ext'){const pv=FORGEV.pure[j.u.t]||[0,0];matAdd(S,'pure',pv[0]);matAdd(S,'shard',pv[1])}ev.push(`${it.nm} 완성 — 아이템 창으로`);addLog(S,`${it.nm} 완성`)}else if(j.ex==='lab'){S.troops.dog=(S.troops.dog||0)+3;ev.push('연구소: 헬하운드 +3');addLog(S,'연구소: 헬하운드 +3')}return false})}
 /* 時計を mins 分進める。戻り値＝起きた事（画面を描き直す合図） */
 function tick(S,GD,mins){const ev=[];if(S.over||S.pending||S.B||duelOn(S))return{ev,stop:1};let rest=mins,last=null;while(rest>0&&!S.over&&!S.pending&&!duelOn(S)){const step=Math.min(rest,1440-S.hm);bodyTick(S,S.hm,S.hm+step);flyTick(S,S.hm,S.hm+step,ev);S.hm+=step;rest-=step;if(S.hm>=1440){S.hm=0;last=dayRoll(S,GD);[...last.done,...last.notes,...(last.fed||[])].forEach(t=>ev.push(t));if(last.in&&last.in.length)ev.push(`입하 ${last.in.length}마리`)}jobsDue(S,ev)}
  questCheck(S,ev);return{ev,last}}
@@ -354,6 +355,7 @@ function send(S,uid,ex,m,hk){if(S.over)return{ok:0,msg:'게임이 이미 끝났�
  bump(S,ex);if(E.keep){S.gold+=g;S.out.push({u,back:S.day+(tq?tq.days:(E.back||1)),wear:tq?TEACHUSE[tu].wear:E.wear,ex,...(tq?{use:tu,p:tq.p,buy:tq.buy,d:tq.d,comp:tq.comp}:m?{m}:{}),...(ex==='rent'?{hk:HEADS[hk]?hk:'queen'}:{})});if(m&&!tu)S.cnt['rent_'+m]=(S.cnt['rent_'+m]||0)+1;addLog(S,`${u.nm} ${E.nm}${tu?' · '+TEACHUSE[tu].nm:''} +${g}G`)}
  else if(E.days){S.jobs.push({u,ex,done:S.day+E.days,end:now(S)+E.days*1440,g});addLog(S,`${u.nm} → ${E.to}`)}
  else{S.gold+=g;addLog(S,`${u.nm} ${E.nm} +${g}G`)}
+ if(ex==='meat'){const by=byAdd(S,byOf(S,{u},'meat'));return{ok:1,g,by}}
  return{ok:1,g}}
 function tribute(S,uid){const u0=find(S,uid);if(u0&&u0.t==='o')return{ok:0,msg:'소모품은 상납할 수 없습니다'};const u=take(S,uid);if(!u)return{ok:0};dexAdd(S,u.id,'trib');const a=Math.round(CFG.tier[u.t].trib/zariK(S)*10)/10;S.quota.done++;gmv(S,'aggr',(a),'공물');const mx=Math.round(value(u)*TRIBX);S.me.exp+=mx;addLog(S,`${u.nm} 마왕에게 상납 · 공격성 +${a} · 남은 마나 +${mx}`);check(S);return{ok:1,a,mx}}
 /* 上納の見返り（案 12/16 企画_上納の見返り）：残りマナ／庇護／決闘の許可／下賜 */
@@ -382,7 +384,7 @@ function dayRoll(S,GD){const R={day:S.day,back:[],dead:[],done:[],gold0:S.gold,i
  Object.keys(S.market).forEach(k=>{S.market[k]=Math.min(CFG.marketMax,S.market[k]+CFG.marketRecover)});
  if(S.day%5===0)gmv(S,'karma',-(1),null);if(S.day%3===0)gmv(S,'aggr',-(1),null);
  if(S.bulkOn)R.pen=penDay(S);R.in=intake(S,GD);if(S.bulkOn){R.bulk={o:(S.fly&&S.fly.d===R.day?S.fly.n:0),r1:0,r2:0,r3:0};for(const t in(R.in.bulk||{}))R.bulk[t]+=R.in.bulk[t];const gn=R.bulk.r1+R.bulk.r2+R.bulk.r3;addLog(S,`어제 기어든 소모품 ${R.bulk.o}마리${gn?` · 잡힌 범용 ${gn}마리`:''} — 가축 우리`);preqTick(S)}
- moonNight(S,R);S.moonD--;if(S.moonD<-2)S.moonD=27;if(S.moonD===0&&S.me.lv>=5)R.notes.push('보름이 떴다 — 사흘 동안 밤마다 상대를 대 줘야 한다');tvDay(S,R);envoyDay(S);tripDay(S);alertDay(S);fdefDay(S);outDaily(S,R);labDay(S,R);labHerdDay(S,R);ogDay(S,R);sickDay(S,R);bodyDay(S,R);vitalDay(S,R);milkDay(S,R);jcDay(S,R);mindDay(S,R);ogRejDay(S,R);ogSatDay(S);fertSatDay(S);txDay(S,R);orgDay(S,R);dispDay(S,R);hostDay(S,R);feastDay(S,R);monthDay(S);ransomDay(S);arriveDay(S,GD);fiefDay(S);if(S.watch>0)S.watch--;
+ moonNight(S,R);S.moonD--;if(S.moonD<-2)S.moonD=27;if(S.moonD===0&&S.me.lv>=5)R.notes.push('보름이 떴다 — 사흘 동안 밤마다 상대를 대 줘야 한다');tvDay(S,R);envoyDay(S);tripDay(S);alertDay(S);fdefDay(S);outDaily(S,R);labDay(S,R);labHerdDay(S,R);ogDay(S,R);sickDay(S,R);bodyDay(S,R);vitalDay(S,R);milkDay(S,R);jcDay(S,R);brewRotTick(S,R);mindDay(S,R);ogRejDay(S,R);ogSatDay(S);fertSatDay(S);txDay(S,R);orgDay(S,R);dispDay(S,R);hostDay(S,R);feastDay(S,R);monthDay(S);ransomDay(S);arriveDay(S,GD);fiefDay(S);if(S.watch>0)S.watch--;
  if((S.day-1)%30===0){const nd=quotaNeed(S);if(S.quota.done<nd){S.raidD=Math.max(1,S.raidD-CFG.quotaLatePenalty);R.notes.push(`상납 ${S.quota.done}/${nd} — 모자랐다. 위 귀족이 거두러 온다 (습격 ${CFG.quotaLatePenalty}일 당겨짐)`)}else{R.notes.push(`상납 ${S.quota.done}/${nd} — 할당을 채웠다 · 마왕의 비호 (귀족 적의 −${TRIBHOST}) · 결투 허가`);hostAdd(S,-TRIBHOST);S.quota.streak=(S.quota.streak||0)+1;if(S.quota.streak%GRANTN===0){const n=20*(S.title+1);S.troops.orc=(S.troops.orc||0)+n;R.notes.push(`${GRANTN}달 연속 — 마왕의 하사: 오크 병사 ${n}`)}}S.quota.ok=S.quota.done>=nd?1:0;if(!S.quota.ok)S.quota.streak=0;S.quota.done=0}
  if(S.raidD>0&&S.stage===0)S.raidD--;(S.demons||[]).forEach(d=>{if(S.day%6===0&&d.nightD!==S.day)d.loy=Math.max(d.noble?40:0,d.loy-1)});
  if(S.raidD===0&&S.stage===0&&S.title<5&&!S.pending){S.pending=1;R.notes.push(`${CFG.foes[S.title][0]}이(가) 감옥으로 쳐들어왔다 — 편성하고 전장에 배치해 맞아 싸운다`)}
@@ -1213,8 +1215,8 @@ function warDone(S,X,auto){if(!warReal(S))return{ok:0,msg:'지금은 싸울 때�
  if(!R.win){S.streak=0;return R}
  const G=gradeOf(lr),B=REWV[def?'def':'atk'],m=G.m*(auto?AUTOV.rew:1)*(1+Math.min(REWV.streakMax,REWV.streak*st0)),g=Math.round(B.g*(t0+1)*m),cap=capAdd(S,Math.round(B.cap*(t0+1)*m));S.gold+=g;S.streak=st0+1;
  let gear=null;if(G.k===REWV.gear&&!auto){const K=Object.keys(GSLOT),sl=K[S.uid%K.length],v=12+t0*4;gear={i:S.uid++,k:'gear',sl,v,nm:`전리품 ${GSLOT[sl]}`,g:v*12,up:0};S.items.push(gear)}
- let rel='',stone=Math.round(RESV.stone.win[def?'def':'atk']*(t0+1)*m);if(G.k===REWV.gear&&!auto){if(def)stone+=RESV.stone.s;else{const rk=Object.keys(RESV.relic).find(k=>RESV.relic[k].t===Math.min(S.title||0,5));if(rk){relicAdd(S,rk,1);rel=RESV.relic[rk].nm}}}stoneAdd(S,stone);
- R.rew={grade:G.k,m:G.m,g,cap,gear:gear?gear.nm:'',streak:S.streak,rel,stone};addLog(S,`전공 ${G.k} — 전리품 +${g} G · 포로 ${cap}마리 · 마석 +${stone}${gear?' · '+gear.nm:''}${rel?' · '+rel+' +1':''}${S.streak>1?' · 연승 '+S.streak:''}`);return R}
+ let rel='',stone=Math.round(RESV.stone.win[def?'def':'atk']*(t0+1)*m);if(G.k===REWV.gear&&!auto){if(def)stone+=RESV.stone.s;else{const rk=Object.keys(RESV.relic).find(k=>RESV.relic[k].t===Math.min(S.title||0,5));if(rk){relicAdd(S,rk,1);rel=RESV.relic[rk].nm}}}stoneAdd(S,stone);const lm=Math.max(1,Math.round((t0+1)*m)),herb=MATWIN.herb*lm,spice=MATWIN.spice*lm;matAdd(S,'herb',herb);matAdd(S,'spice',spice);
+ R.rew={grade:G.k,m:G.m,g,cap,gear:gear?gear.nm:'',streak:S.streak,rel,stone,herb,spice};addLog(S,`전공 ${G.k} — 전리품 +${g} G · 포로 ${cap}마리 · 마석 +${stone} · 약초 +${herb} · 향신료 +${spice}${gear?' · '+gear.nm:''}${rel?' · '+rel+' +1':''}${S.streak>1?' · 연승 '+S.streak:''}`);return R}
 function autoQuote(S){if(!warReal(S)||S.B)return null;const O=warOdds(S),r0=Math.min(O.r,O.rd),r=r0*AUTOV.pen,p=r>=1.15?1:r<.95?0:Math.round((r-.95)/.2*100)/100,def=warInfo(S).def;
  const lw=Math.min(.4,AUTOV.lw*Math.min(1.6,1/Math.max(.4,r))*AUTOV.lossX),ll=Math.min(.5,AUTOV.ll*AUTOV.lossX),n=O.o.n;
  return{r0,r,p,over:r0>=AUTOV.over,band:oddsBand(r),def,lw,ll,lostW:Math.round(n*lw),lostL:Math.round(n*ll),grade:gradeOf(lw).k,rew:rewardQuote(S,def?'def':'atk',1),O}}
@@ -1256,26 +1258,32 @@ function enhNeed(S,it){const n=(it.up||0)+1;if(n>ENHV.max)return null;const cap=
  let rel=null,stone=free?0:n*x;if(brk){const k=rk[n===5?0:1],need=n===5?1:2,h=relicOf(S,k),miss=Math.max(0,need-h);rel={k,nm:RESV.relic[k].nm,at:RESV.relic[k].at,n:need,have:h,miss,use:need-miss,alt:miss*ENHV.relAlt};stone+=rel.alt}
  return{n,brk,cap,over,x,free,stone,ore:free?0:ENHV.ore*n*x,rel}}
 const enhFail=(stone,hold)=>stone>hold?Math.round(Math.min(ENHV.failMax,(stone-hold)/stone*ENHV.failK)*100)/100:0;
-function enhQuote(S,iid,v){const it=gearFind(S,+iid);if(!it||it.k!=='gear')return null;const b=enhNeed(S,it);if(!b)return{it,max:1,cap:enhCap(S)};
- const V=vesselOf(S,v),have={stone:stoneN(S),ore:S.ore||0},lack=['stone','ore'].filter(k=>have[k]<b[k]),d0=Math.max(1,Math.round(it.v/10))*(b.brk?2:1),d=V?Math.max(1,Math.round(d0*V.x)):d0;
- return{it,...b,V,have,lack,fail:V?enhFail(b.stone,V.hold):null,d,d0,v1:it.v+d}}
-function enhance(S,iid,v){if(S.over)return{ok:0};const q=enhQuote(S,iid,v);if(!q)return{ok:0};if(q.max)return{ok:0,msg:'강화 +10 — 끝'};
- if(!q.V)return{ok:0,need:'v',msg:'그릇 없음'};if(q.lack.length){const k=q.lack[0];return{ok:0,lack:k,msg:`${k==='stone'?'마석':'광석'} 부족 (${q.have[k]} / ${q[k]})`}}
- const V=q.V,it=q.it,who=V.nm;if(V.bulk)bulkOf(S)[V.t]-=1;else{take(S,V.u.u);dexAdd(S,V.id,'smelt')}bump(S,'smelt');
- if(q.fail>0&&rng(S)<q.fail){const ls=Math.ceil(q.stone*ENHV.failStone);stoneAdd(S,-ls);addLog(S,`용광로 — ${who}: 채우다 숨이 끊겼다 · 마석 −${ls}`,'r');return{ok:1,fail:1,who,id:V.id||null,bulk:V.bulk?V.t:'',lost:ls,nm:it.nm,n:q.n,p:q.fail}}
- stoneAdd(S,-q.stone);S.ore=(S.ore||0)-q.ore;if(q.rel&&q.rel.use)relicAdd(S,q.rel.k,-q.rel.use);if(q.free)S.freeForge--;
+function enhQuote(S,iid,v,rc){const it=gearFind(S,+iid);if(!it||it.k!=='gear')return null;const b=enhNeed(S,it);if(!b)return{it,max:1,cap:enhCap(S)};
+ const r=rcOf(rc),K=FORGEV.st[r.st],PO=FORGEV.po[r.po]||{},MX=FORGEV.mx[r.mx],ore=Math.round(b.ore*(MX.ox||1));
+ const V=vesselOf(S,v),have={stone:stHave(S,r.st),ore:S.ore||0},lack=[],d0=Math.max(1,Math.round(it.v/10))*(b.brk?2:1);
+ if(have.stone<b.stone)lack.push('stone');if(have.ore<ore)lack.push('ore');const po=r.po?{k:r.po,nm:PO.nm,have:Math.floor(matN(S,r.po))}:null;if(po&&po.have<1)lack.push('po');
+ const hold=V?Math.round(V.hold*(PO.hx||1)*10)/10:0,load=Math.round(b.stone*K.load*10)/10;let fail=null,hp=null;
+ if(V){let p=enhFail(load,hold)*(PO.fx||1)*(MX.fx||1)+(PO.fa||0);if(MX.hp&&!V.bulk){hp=Math.round(V.u.dur/(V.u.durMax||100)*100);if(hp<MX.hp)p+=(MX.hp-hp)/100}fail=Math.round(Math.min(ENHV.failMax,Math.max(0,p))*100)/100}
+ const gx=Math.round(K.gx*(PO.gx||1)*(MX.gx||1)*100)/100,d=V?Math.max(1,Math.round(d0*V.x*gx)):Math.max(1,Math.round(d0*gx));
+ return{it,...b,ore,rc:r,stNm:K.nm,V,have,lack,po,hold,load,hp,fail,gx,d,d0,v1:it.v+d}}
+function enhance(S,iid,v,rc){if(S.over)return{ok:0};const q=enhQuote(S,iid,v,rc);if(!q)return{ok:0};if(q.max)return{ok:0,msg:'강화 +10 — 끝'};
+ if(!q.V)return{ok:0,need:'v',msg:'그릇 없음'};if(q.lack.length){const k=q.lack[0];return{ok:0,lack:k,msg:k==='po'?`${q.po.nm} 부족 (0 / 1)`:`${k==='stone'?q.stNm:'광석'} 부족 (${q.have[k]} / ${q[k]})`}}
+ const V=q.V,it=q.it,who=V.nm,r=q.rc;if(V.bulk)bulkOf(S)[V.t]-=1;else{take(S,V.u.u);dexAdd(S,V.id,'smelt')}bump(S,'smelt');if(r.po)matAdd(S,r.po,-1);if(r.st!=='stone'||r.po||r.mx!=='fast')bump(S,'recipe');
+ if(q.fail>0&&rng(S)<q.fail){const ls=Math.ceil(q.stone*ENHV.failStone);stTake(S,r.st,ls);if(r.st!=='shard')matAdd(S,'shard',ls);addLog(S,`용광로 — ${who}: 채우다 숨이 끊겼다 · ${q.stNm} −${ls}`,'r');return{ok:1,fail:1,who,id:V.id||null,bulk:V.bulk?V.t:'',lost:ls,nm:it.nm,n:q.n,p:q.fail,rc:r,stNm:q.stNm,shard:r.st!=='shard'?ls:0}}
+ stTake(S,r.st,q.stone);S.ore=(S.ore||0)-q.ore;if(q.rel&&q.rel.use)relicAdd(S,q.rel.k,-q.rel.use);if(q.free)S.freeForge--;
  const v0=it.v;it.up=q.n;it.v+=q.d;it.g=it.v*12;if(q.brk)it.brk=(it.brk||0)+1;if(!V.bulk&&V.x>1)it.by=who;bump(S,q.brk?'brk':'enh');coopAdd(S,'smith',1);
  addLog(S,`용광로 — ${who} · ${it.nm} ${q.brk?'담금':'강화'} +${q.n} (+${q.d})${q.over?' · 무리 ×'+ENHV.over:''}`);
- return{ok:1,d:q.d,n:q.n,brk:q.brk,over:q.over,who,id:V.id||null,bulk:V.bulk?V.t:'',nm:it.nm,stone:q.stone,ore:q.ore,rel:q.rel&&q.rel.use?[q.rel.nm,q.rel.use]:null,v0,v1:it.v,x:V.x}}
-const reforge=(S,iid,v)=>enhance(S,iid,v);
+ return{ok:1,d:q.d,n:q.n,brk:q.brk,over:q.over,who,id:V.id||null,bulk:V.bulk?V.t:'',nm:it.nm,stone:q.stone,ore:q.ore,rel:q.rel&&q.rel.use?[q.rel.nm,q.rel.use]:null,v0,v1:it.v,x:V.x,rc:r,stNm:q.stNm,po:q.po?q.po.nm:'',gx:q.gx}}
+const reforge=(S,iid,v,rc)=>enhance(S,iid,v,rc);
 /* 月ごと：座と 城から 영물（特産）・마석（광맥）・광석（광산） */
 function resQuote(S){const T=Math.min(S.title||0,5),cs=campCastles(S),vas=cs.vas||0,n=cs.n||0,rows=[];Object.keys(RESV.relic).forEach(k=>{const r=RESV.relic[k];if(T<r.t)return;const m=r.m+(r.t===T?Math.floor(vas*RESV.vas):0);rows.push({k,nm:r.nm,at:r.at,n:m})});
- return{rows,sum:rows.reduce((a,r)=>a+r.n,0),cas:n,stone:T>=1?RESV.stone.seat[T]+n*RESV.stone.cas:0,ore:T>=1?RESV.ore.seat[T]+n*RESV.ore.cas:0}}
-function resMonth(S){const q=resQuote(S);if(!q.sum&&!q.stone&&!q.ore)return q;q.rows.forEach(r=>relicAdd(S,r.k,r.n));stoneAdd(S,q.stone);S.ore=(S.ore||0)+q.ore;
- addLog(S,`영지 — 마석 +${q.stone} · 광석 +${q.ore}${q.rows.length?' · '+q.rows.map(r=>r.nm+' +'+r.n).join(' · '):''}`);
+ return{rows,sum:rows.reduce((a,r)=>a+r.n,0),cas:n,stone:T>=1?RESV.stone.seat[T]+n*RESV.stone.cas:0,ore:T>=1?RESV.ore.seat[T]+n*RESV.ore.cas:0,herb:MATSEAT.herb[T]||0,spice:MATSEAT.spice[T]||0,pure:MATSEAT.pure[T]||0}}
+function resMonth(S){const q=resQuote(S);if(!q.sum&&!q.stone&&!q.ore)return q;q.rows.forEach(r=>relicAdd(S,r.k,r.n));stoneAdd(S,q.stone);S.ore=(S.ore||0)+q.ore;matAdd(S,'herb',q.herb);matAdd(S,'spice',q.spice);matAdd(S,'pure',q.pure);
+ addLog(S,`영지 — 마석 +${q.stone} · 광석 +${q.ore}${q.herb?` · 약초 +${q.herb} · 향신료 +${q.spice}`:''}${q.pure?` · 정석 +${q.pure}`:''}${q.rows.length?' · '+q.rows.map(r=>r.nm+' +'+r.n).join(' · '):''}`);
  const X={rel:q.rows.map(r=>[r.nm,r.n]),st:q.stone,ore:q.ore};if(S.levyLast&&S.levyLast.d===S.day)Object.assign(S.levyLast,X);else S.levyLast={d:S.day,n:0,cas:q.cas,...X};return q}
 /* 재화 の一覧（画面用） */
-function resRows(S){const B=bulkOf(S),q=resQuote(S);return{hero:{o:B.o||0,r:(B.r1||0)+(B.r2||0)+(B.r3||0),jail:S.jail.length,dorm:S.dorm.length},gold:S.gold,meat:meatAll(S),stone:stoneN(S),ore:S.ore||0,month:{stone:q.stone,ore:q.ore,relic:q.sum},
+function resRows(S){const B=bulkOf(S),q=resQuote(S);return{hero:{o:B.o||0,r:(B.r1||0)+(B.r2||0)+(B.r3||0),jail:S.jail.length,dorm:S.dorm.length},gold:S.gold,meat:meatAll(S),stone:stoneN(S),ore:S.ore||0,month:{stone:q.stone,ore:q.ore,relic:q.sum,herb:q.herb,spice:q.spice,pure:q.pure},
+ mat:Object.keys(MATV).map(k=>({k,...MATV[k],n:matN(S,k),m:q[k]||0})),dish:(L=>({n:L.length,g:L.reduce((a,x)=>a+(x.g||0),0)}))(S.items.filter(x=>x.k==='dish')),cook:{n:slotsUsed(S,'cook'),cap:slotsOf(S,'cook')},
  liq:(L=>({n:L.length,g:L.reduce((a,x)=>a+(x.g||0),0)}))(S.items.filter(x=>x.k==='liq')),brew:{n:brewOf(S).length,cap:brewCap(S)},
  milk:{n:milkList(S).length,cap:milkCap(S),L:S.milkLast&&S.milkLast.d===S.day?S.milkLast.L:0,g:S.milkLast&&S.milkLast.d===S.day?S.milkLast.g:0},
  juice:{n:Math.floor(resOf(S).juice||0),g:Math.round(resOf(S).juiceG||0),rig:jcList(S).length,cap:jcCap(S),last:S.jcLast&&S.jcLast.d===S.day?S.jcLast.b:0},
@@ -1395,7 +1403,7 @@ function goalCheck(S,u){const k=u.goal;if(!k||!GOAL[k])return null;const L=GOAL[
 /* 売るか残すか：今売ればいくら／残せば魔王城でいくつの戦力か */
 function sellOrKeep(S,u){let best=null;Object.keys(SHIP).forEach(k=>{const q=shipQuote(S,u,k);if(q.ok&&(!best||q.g>best.g))best={k,g:q.g,nm:shipNm(u,k)}});const c=conq(u),m=c>=80?2:c>=50?1:.5;return{sell:best,keep:Math.round(power(u)*m),m,chest:warChest(S.castle||0)}}
 /* ===== 月の決算（案）：API を通った金の出入りを道ごとに記す ===== */
-const LEDNM={ship:'출하',lend:'대여',hiLend:'대여',contestEnter:'대회',orderFill:'납품 주문',sellItem:'물건 판매',train:'훈련·조련',cond:'훈련·조련',boost:'특훈',extend:'훈련·조련',endDay:'유지비·상납·그날 정산',tick:'유지비·급식·그날 정산',castle:'군자금',ransomPay:'몸값',barter:'거래',fiefSet:'영지',hallShow:'쇼장',hallUp:'쇼장',tripGo:'연회 출장',galaGo:'연회 개최',brewStart:'술 창고',jcSell:'애액 납품',milkDrug:'착유약',pordFill:'생산 의뢰'};
+const LEDNM={ship:'출하',lend:'대여',hiLend:'대여',contestEnter:'대회',orderFill:'납품 주문',sellItem:'물건 판매',train:'훈련·조련',cond:'훈련·조련',boost:'특훈',extend:'훈련·조련',endDay:'유지비·상납·그날 정산',tick:'유지비·급식·그날 정산',castle:'군자금',ransomPay:'몸값',barter:'거래',fiefSet:'영지',hallShow:'쇼장',hallUp:'쇼장',tripGo:'연회 출장',galaGo:'연회 개최',brewStart:'술 창고',jcSell:'애액 납품',milkDrug:'착유약',pordFill:'생산 의뢰',cookStart:'요리 재료',matSell:'재료 판매',matBuy:'재료 구입'};
 function ledCat(k,a){if(k==='send'&&CFG.exits[a[1]])return CFG.exits[a[1]].nm;if(LEDNM[k])return LEDNM[k];if(/^buy|^bm/i.test(k))return '암시장';return '그 밖'}
 function ledNote(S,k,a,d){const m=Math.floor((S.day-1)/30);if(!S.led||S.led.m!==m){S.ledPrev=S.led||null;S.led={m,i:{},o:{}}}const c=ledCat(k,a),T=d>0?S.led.i:S.led.o;T[c]=(T[c]||0)+Math.abs(d)}
 function ledger(S){const f=L=>{if(!L)return null;const i=Object.entries(L.i).sort((a,b)=>b[1]-a[1]),o=Object.entries(L.o).sort((a,b)=>b[1]-a[1]),si=i.reduce((a,x)=>a+x[1],0),so=o.reduce((a,x)=>a+x[1],0);return{m:L.m,i,o,si,so,net:si-so}};let need=0;for(let f2=(S.castle||0);f2<5;f2++)need+=warChest(f2);return{now:f(S.led),prev:f(S.ledPrev),need,gold:S.gold}}
@@ -2024,20 +2032,49 @@ function galaGo(S,P,opt){opt=Object.assign({},opt||{});if((P||{}).deny)opt.deny=
    술 창고＝주방 の中（既定 ① 厨房・酒蔵）。히로인 1 ＋ 밑술 → 독 で 숙성（7・14・30 日＝長いほど高い）→ 개봉 で 술（아이템）。
    채취＝감옥 の子を 채취기 に。量と濃さは体（body/engine.js の 愛液）が決める。병 に溜まり、조제（조련약）か 납품。
    착유 の決まりは 12/21 のまま（milkSet・milkDay）。場を 농장 の窓に作っただけ。 */
-const BREWV={base:60,max:6,bot:{o:2,r1:3,r2:4,r3:6,b:10,g:16},age:[[30,'묵은 술',160],[14,'익은 술',100],[7,'햇술',60],[0,'풋술',30]]};
+const BREWV={base:60,max:6,bot:{o:2,r1:3,r2:4,r3:6,b:10,g:16},age:[[176,'묵은 술',400],[86,'익은 술',200],[16,'햇술',60],[0,'풋술',30]],   /* 日数は 基準の体（50 kg・脂 25%・속 비움）の値＝古い 독 の控え。実際は 독 ごとに brewSci で出す */
+ /* 12/23 夜「과학적으로 술을 맛있게 담그려면 얼마나 걸릴지」：熟成の日数＝体へ酒が染みて味が出る速さ（拡散）。日数は表ではなく その子の体（무게・지방・속）から出す。
+    part＝[키, 名, 質量の割合, 基準の体(50 kg・脂 25%・속 비움)での時定数(日), 脂の殻が占める割合, 속 を空けていない時の倍]。half＝햇술（침출 50%）／ripe＝익은 술（침출 90%）／old＝そこから 숙성 90 日で 묵은 술 */
+ sci:{kg:50,ff:.25,part:[['gut','내장',.13,4,0,4],['limb','팔·종아리',.28,16,.5,1],['wall','몸통',.295,23,0,2],['thigh','허벅지',.295,73,.77,1]],half:.5,ripe:.9,old:90},
+ /* 12/23 夜「실패홛률도 넣어」：술 が 상함＝酒が芯まで届く前に 中（내장）から腐る競争（企画_酒の熟成.md §11）。
+    A0＝밑술 の度数／jar＝독 の中の L／c＝その場の度数がこれ以上なら腐らない／w＝除脂肪の水の割合／b＝部位が菌に触れる度合い（part と同じ順）／lam＝1 日の率／lv＝주방 Lv 1〜5 の倍 */
+ rot:{A0:35,jar:150,c:20,w:.732,rho:1.03,b:[1,.05,.5,.05],lam:.0032,lv:[1.3,1.15,1,.85,.7]}};
 const BULKNM={o:'소모품',r1:'범용 일반',r2:'범용 중급',r3:'범용 고급'},vnm=V=>V.bulk?BULKNM[V.t]||V.nm:V.nm;
-const brewOf=S=>(S.brew=S.brew||[]),brewCap=S=>Math.min(BREWV.max,1+facLv(S,'cook')),brewTop=S=>{const lv=facLv(S,'cook');return lv>=5?30:lv>=3?14:7};
-const brewAge=(S,d)=>{const e=Math.min(d,brewTop(S));return BREWV.age.find(a=>e>=a[0])||BREWV.age[3]};
+const brewOf=S=>(S.brew=S.brew||[]),brewCap=S=>Math.min(BREWV.max,1+facLv(S,'cook')),brewTop=S=>{const lv=facLv(S,'cook');return lv>=5?3:lv>=3?2:1};
+const brewRow=k=>BREWV.age[3-k],brewTh0=()=>[BREWV.age[2][0],BREWV.age[1][0],BREWV.age[0][0]];
+/* 時定数：長さは 体重^(1/3)、時間は 厚み^2 ＝ 体重^(2/3)。脂の殻は 脂の割合に比例して厚い。속 を空けていなければ 内側の道（내장・몸통）が塞がる */
+function brewTau(kg,ff,empty){const Z=BREWV.sci,s=Math.pow(Math.max(20,kg)/Z.kg,2/3),fr=Math.max(.4,ff/Z.ff);return Z.part.map(p=>p[3]*s*((1-p[4])+p[4]*fr)*(empty?1:p[5]))}
+const brewEx=(tau,d)=>BREWV.sci.part.reduce((a,p,i)=>a+p[2]*(1-Math.exp(-Math.max(0,d)/tau[i])),0);
+function brewDay(tau,q){let lo=0,hi=3000;for(let i=0;i<44;i++){const m=(lo+hi)/2;if(brewEx(tau,m)<q)lo=m;else hi=m}return Math.max(1,Math.ceil(hi-1e-6))}
+function brewSci(S,V){let kg=BULKB.kg,ff=BULKB.ff,empty=0;if(V&&!V.bulk&&V.u){const u=V.u,w=weigh(u);kg=w.kg;ff=Math.round(fatKg(S,u)/w.kg*100)/100;empty=(u.bd&&u.bd.dung<=.2&&u.bd.stom<=.2)?1:0}
+ const rk=brewRotK(S),mk=e=>{const tau=brewTau(kg,ff,e),t50=brewDay(tau,BREWV.sci.half),t90=Math.max(t50+1,brewDay(tau,BREWV.sci.ripe)),ts=brewSafe(tau,kg,ff);return{tau,ts,th:[t50,t90,t90+BREWV.sci.old],risk:Math.round(brewRisk(ts,rk,0)*1000)/1000}},A=mk(empty),indiv=!!(V&&!V.bulk&&V.u),E=indiv&&!empty?mk(1):null;
+ return{kg,ff,empty,indiv,tau:A.tau.map(x=>Math.round(x*10)/10),th:A.th,thE:E?E.th:null,aeq:Math.round(brewAeq(kg,ff)*10)/10,ts:A.ts.map(x=>Math.round(x*10)/10),rk,risk:A.risk,riskE:E?E.risk:null,safe:Math.ceil(Math.max(...A.ts))}}
+const brewAeq=(kg,ff)=>{const Z=BREWV.rot,vl=Math.max(20,Z.jar-kg/Z.rho),w=Z.w*kg*(1-ff);return Z.A0*vl/(vl+w)};
+const brewSafe=(tau,kg,ff)=>{const f=Math.log(1/(1-Math.min(.98,BREWV.rot.c/brewAeq(kg,ff))));return tau.map(t=>t*f)};
+const brewRotK=S=>{const Z=BREWV.rot;return Z.lam*Z.lv[Math.max(0,Math.min(Z.lv.length-1,facLv(S,'cook')-1))]};
+const brewH=(ts,k,d)=>ts.reduce((a,t,i)=>a+k*BREWV.rot.b[i]*Math.min(Math.max(0,d),t),0);
+const brewRisk=(ts,k,d)=>1-Math.exp(-(brewH(ts,k,1e9)-brewH(ts,k,d||0)));
+/* 腐る日（0＝腐らない）。u は 0〜1。分布は brewH のとおり */
+function brewRotDay(ts,k,u){const need=-Math.log(Math.max(1e-9,1-u)),tot=brewH(ts,k,1e9);if(need>=tot)return 0;let lo=0,hi=Math.max(...ts);for(let i=0;i<44;i++){const m=(lo+hi)/2;if(brewH(ts,k,m)<need)lo=m;else hi=m}return Math.max(1,Math.ceil(hi-1e-6))}
+/* 本編の乱数（rng）は使わない＝他の結果を変えない */
+const brewU=(S,i)=>{let x=(Math.imul((S.seed||1)>>>0,2654435761)^Math.imul((i||0)+1,40503)^Math.imul((S.day||0)+7,2246822519))>>>0;x=Math.imul(x^(x>>>15),2246822507)>>>0;x=Math.imul(x^(x>>>13),3266489909)>>>0;return((x^(x>>>16))>>>0)/4294967296};
+const brewK=(S,d,th)=>{let k=0;for(let i=0;i<3;i++)if(d>=th[i])k=i+1;return Math.min(k,brewTop(S))};
 /* 名のある子：体の 마력 の染み（steep）で 병 の数が変わる（長く置いて 마력 が染みた子ほど多い）×0.85〜1.45 */
 function brewBody(S,u){try{const b=bodyTL(S,u).body;return Math.round((.7+.3*Math.max(0,Math.min(2.5,b.M.t)))*100)/100}catch(e){return 1}}
 function brewQuote(S,v){const V=vesselOf(S,v);if(!V)return null;const x=V.bulk?1:brewBody(S,V.u),b0=BREWV.bot[V.t]||BREWV.bot.r1,bot=Math.max(1,Math.round(b0*x));
- return{V,x,b0,bot,free:brewCap(S)-brewOf(S).length,cap:brewCap(S),cost:BREWV.base,top:brewTop(S),rows:BREWV.age.slice().reverse().map(a=>({d:a[0],nm:a[1],g:a[2],sum:a[2]*bot,on:a[0]<=brewTop(S)}))}}
+ const sci=brewSci(S,V),th=sci.th,top=brewTop(S),rows=[0,1,2,3].map(k=>{const a=brewRow(k);return{k,d:k?th[k-1]:0,nm:a[1],g:a[2],sum:a[2]*bot,on:k<=top}}),tp=rows[top];
+ return{V,x,b0,bot,free:brewCap(S)-brewOf(S).length,cap:brewCap(S),cost:BREWV.base,top,topD:tp.d,topNm:tp.nm,topG:tp.g,sci,th,rows,risk:sci.risk,riskE:sci.riskE}}
 function brewStart(S,v,face){if(S.over)return{ok:0};const q=brewQuote(S,v);if(!q)return{ok:0,msg:'없음'};if(q.free<=0)return{ok:0,msg:`독 없음 (${brewOf(S).length} / ${q.cap})`};if(S.gold<q.cost)return{ok:0,msg:`자금 부족 (${S.gold} / ${q.cost})`};
  const V=q.V;S.gold-=q.cost;if(V.bulk)bulkOf(S)[V.t]-=1;else{take(S,V.u.u);dexAdd(S,V.id,'liq')}
- const j={i:S.uid++,d0:S.day,t:V.t,nm:vnm(V),id:V.id||null,face:V.id||face||null,bot:q.bot,bulk:V.bulk?1:0};brewOf(S).push(j);bump(S,'brew');coopAdd(S,'cook',1);addLog(S,`술 창고 — ${vnm(V)}: 독에 담갔다 · 밑술 −${q.cost}G`);
- return{ok:1,j,nm:vnm(V),id:V.id||null,bulk:V.bulk?V.t:'',cost:q.cost,bot:q.bot,top:q.top}}
-function brewInfo(S,j){const d=Math.max(0,S.day-j.d0),a=brewAge(S,d),top=brewTop(S),nx=[7,14,30].find(x=>x>d&&x<=top)||0;return{d,nm:a[1],g:a[2],bot:j.bot,sum:a[2]*j.bot,next:nx,left:nx?nx-d:0,nextNm:nx?(BREWV.age.find(a2=>a2[0]===nx)||[])[1]:'',top,capped:d>=top}}
-function brewOpen(S,i){if(S.over)return{ok:0};const L=brewOf(S),k=L.findIndex(j=>j.i===+i);if(k<0)return{ok:0};const j=L[k],f=brewInfo(S,j);L.splice(k,1);for(let n=0;n<f.bot;n++)S.items.push({i:S.uid++,k:'liq',nm:f.nm,g:f.g});bump(S,'liq',f.bot);
+ const j={i:S.uid++,d0:S.day,t:V.t,nm:vnm(V),id:V.id||null,face:V.id||face||null,bot:q.bot,bulk:V.bulk?1:0,th:q.th,tau:q.sci.tau,kg:q.sci.kg,ff:q.sci.ff,em:q.sci.empty,ts:q.sci.ts,rk:q.sci.rk};j.rot=brewRotDay(j.ts,j.rk,brewU(S,j.i));brewOf(S).push(j);bump(S,'brew');coopAdd(S,'cook',1);
+ addLog(S,`술 창고 — ${vnm(V)}: 독에 담갔다 · 밑술 −${q.cost}G · 햇술 ${q.th[0]}일 · 익은 술 ${q.th[1]}일 · 묵은 술 ${q.th[2]}일 · 실패 ${Math.round(q.risk*100)}%`);
+ return{ok:1,j,nm:vnm(V),id:V.id||null,bulk:V.bulk?V.t:'',cost:q.cost,bot:q.bot,top:q.top,topD:q.topD,topNm:q.topNm,th:q.th,sci:q.sci,risk:q.risk}}
+function brewInfo(S,j){const d=Math.max(0,S.day-j.d0),th=j.th||brewTh0(),top=brewTop(S),k=brewK(S,d,th),a=brewRow(k),nk=k<top?k+1:0,nx=nk?th[nk-1]:0,d0=k?th[k-1]:0,tau=j.tau||brewTau(BREWV.sci.kg,BREWV.sci.ff,1);
+ return{d,k,nm:a[1],g:a[2],bot:j.bot,sum:a[2]*j.bot,next:nx,left:nx?nx-d:0,nextNm:nk?brewRow(nk)[1]:'',top,capped:k>=top,th,e:Math.round(brewEx(tau,d)*100)/100,p:nx?Math.max(0,Math.min(1,(d-d0)/Math.max(1,nx-d0))):1,kg:j.kg||0,ff:j.ff||0,em:j.em?1:0,risk:j.ts&&!j.bad?Math.round(brewRisk(j.ts,j.rk||0,d)*1000)/1000:0,safe:j.ts?Math.ceil(Math.max(...j.ts)):0,
+  ...(j.bad?{bad:1,badD:j.badD||0,k:0,nm:'상한 술',g:0,bot:0,sum:0,next:0,left:0,nextNm:'',capped:false}:{bad:0})}}
+/* 日の変わり目：腐る日が来た 독 を 상함 にする（乱数は使わない＝담그기 の時に決まっている）。古い 독（rot が無い）は腐らない */
+function brewRotTick(S,R){brewOf(S).forEach(j=>{if(j.bad||!j.rot||S.day-j.d0<j.rot)return;j.bad=1;j.badD=S.day;addLog(S,`술 창고 — ${j.nm}: 독이 상했다 (${S.day-j.d0}일)`,'r');if(R&&R.notes)R.notes.push(`술 창고 — ${j.nm} 독 상함`)})}
+function brewOpen(S,i){if(S.over)return{ok:0};const L=brewOf(S),k=L.findIndex(j=>j.i===+i);if(k<0)return{ok:0};const j=L[k],f=brewInfo(S,j);L.splice(k,1);if(f.bad){addLog(S,`술 창고 — ${j.nm}: 상한 독을 비웠다 (${f.d}일)`);return{ok:1,bad:1,nm:j.nm,id:j.id,t:j.t,bulk:j.bulk,gr:f.nm,g:0,bot:0,sum:0,d:f.d}}for(let n=0;n<f.bot;n++)S.items.push({i:S.uid++,k:'liq',nm:f.nm,g:f.g});bump(S,'liq',f.bot);
  addLog(S,`술 창고 — ${j.nm}: ${f.nm} ${f.bot}병 (${f.d}일)`);return{ok:1,nm:j.nm,id:j.id,t:j.t,bulk:j.bulk,gr:f.nm,g:f.g,bot:f.bot,sum:f.sum,d:f.d}}
 /* 채취 */
 const JUICEV={ml:10,p:{o:2,r1:4,r2:9,r3:18,b:70,g:320},mix:20,mixN:3,max:8};
@@ -2076,31 +2113,138 @@ const PORD={
  juice:{nm:'애액 납품',who:'암시장 약재상',kind:'juice',q:[10,20,30],x:2,bonus:100,unit:'병'},
  juiceV:{nm:'향수 원액',who:'협회 VVIP',kind:'juice',assoc:1,q:[15,30,45],x:3,bonus:260,unit:'병'},
  liq:{nm:'술 납품',who:'마족 귀족의 야회',kind:'liq',q:[3,5,8],minG:60,x:1.8,bonus:150,unit:'병',cond:'햇술 이상'},
- liqA:{nm:'익은 술',who:'협회 연회',kind:'liq',assoc:1,q:[2,4,6],minG:100,x:2,bonus:320,unit:'병',cond:'익은 술 이상'}};
+ liqA:{nm:'익은 술',who:'협회 연회',kind:'liq',assoc:1,q:[2,4,6],minG:200,x:2,bonus:320,unit:'병',cond:'익은 술 이상'},
+ dishG:{nm:'구이 납품',who:'마족 귀족의 야회',kind:'dish',ways:['grill','spit'],q:[1,2,3],min:[80,250,800],x:1.4,bonus:[100,300,900],unit:'접시',cond:'초벌구이 · 꼬치구이'},
+ dishO:{nm:'연회 주요리',who:'협회 연회',kind:'dish',assoc:1,ways:['oven'],q:[1,1,2],min:[120,400,1500],x:1.5,bonus:[200,600,2000],unit:'접시',cond:'통구이'},
+ dishF:{nm:'귀족의 식탁',who:'마족 귀족의 저택',kind:'dish',ways:['fine'],q:[1,1,2],min:[150,500,2000],x:1.4,bonus:[250,700,2400],unit:'접시',cond:'고급 요리'},
+ dishS:{nm:'보양탕',who:'늙은 마족 귀족',kind:'dish',ways:['stew'],q:[1,2,3],min:[60,200,600],x:1.5,bonus:[80,240,700],unit:'접시',cond:'탕'},
+ potC:{nm:'진정제 납품',who:'암시장 약재상',kind:'pot',mat:'calm',q:[1,2,3],x:1.5,bonus:80,unit:'병'},
+ potL:{nm:'미약 납품',who:'협회 VVIP',kind:'pot',mat:'love',assoc:1,q:[1,2,3],x:1.8,bonus:150,unit:'병'}};
+const PORDN=3,pordTi=S=>Math.min(2,Math.floor((S.title||0)/2)),pordBonus=(S,O)=>Array.isArray(O.bonus)?O.bonus[pordTi(S)]:O.bonus,pordMin=(S,O)=>O.min?O.min[pordTi(S)]:0,
+ pordCond=(S,O)=>O.kind==='dish'?`${O.cond} · ${pordMin(S,O)} G 이상`:O.kind==='pot'?MATV[O.mat].nm:O.cond||'',
+ pordDish=(S,O)=>{const m=pordMin(S,O);return S.items.filter(x=>x.k==='dish'&&x.way&&O.ways.includes(x.way)&&(x.g||0)>=m).sort((p,q)=>(p.g||0)-(q.g||0))};   /* 방식 が合い、값 が下限以上の 접시。安い順 */
 const PKEYS=Object.keys(PORD);
-function pordBoard(S){const w=Math.floor((S.day-1)/7);if(S.pord&&S.pord.w===w)return S.pord;const sd=((S.seed||7)%997)+.37,n=PKEYS.length,a=Math.floor(hh01(w+1.3,sd)*n)%n,b=(a+1+Math.floor(hh01(w+7.7,sd)*(n-1))%(n-1))%n,ti=Math.min(2,Math.floor((S.title||0)/2));
- S.pord={w,L:[a,b].map(i=>({k:PKEYS[i],q:PORD[PKEYS[i]].q[ti],got:0,on:0,done:0,g:0}))};return S.pord}
+function pordBoard(S){const w=Math.floor((S.day-1)/7);if(S.pord&&S.pord.w===w)return S.pord;const sd=((S.seed||7)%997)+.37,n=PKEYS.length,ti=Math.min(2,Math.floor((S.title||0)/2)),I=[];
+ for(let k=0;I.length<PORDN&&k<PORDN*4;k++){let i=Math.floor(hh01(w+1.3+k*6.4,sd)*n)%n;while(I.includes(i))i=(i+1)%n;I.push(i)}
+ S.pord={w,L:I.map(i=>({k:PKEYS[i],q:PORD[PKEYS[i]].q[ti],got:0,on:0,done:0,g:0}))};return S.pord}
 const pordLiq=(S,O)=>{const used=Object.values(liqOf(S));return S.items.filter(x=>x.k==='liq'&&(x.g||0)>=O.minG&&!used.includes(x.i)).sort((p,q)=>(p.g||0)-(q.g||0))};   /* 부대 に配った 술 は取らない */
 /* 見積り：have＝今 納められる量・est＝全部納めた時の金（사례금 込み）・rate＝今の 착유기 で 1 日に回る量（모유） */
 function pordQuote(S,i){const B=pordBoard(S),o=B.L[i];if(!o)return null;const O=PORD[o.k],left=7-(S.day-1)%7,lock=O.assoc&&!aOpen(S,'order')?aLock(S,'order'):'';let have=0,est=0,rate=0;
  if(O.kind==='juice'){const X=resOf(S),n=X.juice||0,unit=n>0?(X.juiceG||0)/n:JUICEV.p.r1;have=Math.floor(n);est=Math.round(o.q*unit*O.x)+O.bonus}
  else if(O.kind==='liq'){const L=pordLiq(S,O);have=L.length;est=Math.round((L.length>=o.q?L.slice(0,o.q).reduce((a,x)=>a+(x.g||0),0):o.q*O.minG)*O.x)+O.bonus}
+ else if(O.kind==='dish'){const L=pordDish(S,O);have=L.length;est=Math.round((L.length>=o.q?L.slice(0,o.q).reduce((a,x)=>a+(x.g||0),0):o.q*pordMin(S,O))*O.x)+pordBonus(S,O)}
+ else if(O.kind==='pot'){have=Math.floor(matN(S,O.mat));est=Math.round(o.q*MATV[O.mat].v*O.x)+O.bonus}
  else{have=o.got;let g=0;milkList(S).forEach(u=>{if(S.dorm.includes(u))return;const q=milkQ(S,u).q;if(O.minQ&&q<O.minQ)return;if(O.named&&!isNamed(u))return;const y=milkYield(S,u);rate+=y;g+=y*(MILKP[u.t]||8)*q*O.x});
   rate=Math.round(rate*100)/100;est=Math.round(o.g+(rate>0?g/rate:(MILKP.r1*O.x))*Math.max(0,o.q-o.got))+(o.done?0:O.bonus)}
- return{o,O,i,have,need:o.q,ok:O.kind==='milk'?!!o.done:have>=o.q,est,rate,left,lock}}
+ return{o,O,i,have,need:o.q,ok:O.kind==='milk'?!!o.done:have>=o.q,est,rate,left,lock,cond:pordCond(S,O),bonus:pordBonus(S,O),min:pordMin(S,O)}}
 /* 수락（모유）／납품（애액・술） */
 function pordFill(S,i){if(S.over)return{ok:0};const Q=pordQuote(S,i);if(!Q)return{ok:0};const o=Q.o,O=Q.O;if(o.done)return{ok:0,msg:'끝난 의뢰입니다'};if(Q.lock)return aMsg(S,'order');
  if(O.kind==='milk'){if(o.on){o.on=0;return{ok:1,k:o.k,off:1,nm:O.nm}}o.on=1;addLog(S,`의뢰 수락 — ${O.nm} ${o.q} L (${O.who}) · ${Q.left}일`);return{ok:1,k:o.k,on:1,nm:O.nm,q:o.q,left:Q.left}}
- if(Q.have<o.q)return{ok:0,msg:`${O.kind==='juice'?'애액':(O.cond||'술')} 부족 (${Q.have} / ${o.q})`};
+ if(Q.have<o.q)return{ok:0,msg:`${O.kind==='juice'?'애액':O.kind==='dish'?O.cond:(Q.cond||'술')} 부족 (${Q.have} / ${o.q})`};
  let g=0;if(O.kind==='juice'){const X=resOf(S),n=X.juice||0,k=o.q/n,v=(X.juiceG||0)*k;X.juiceG=Math.round(((X.juiceG||0)-v)*10)/10;X.juice=Math.round((n-o.q)*10)/10;g=Math.round(v*O.x)+O.bonus}
- else{const L=pordLiq(S,O).slice(0,o.q);L.forEach(x=>{const k=S.items.indexOf(x);if(k>=0)S.items.splice(k,1)});g=Math.round(L.reduce((a,x)=>a+(x.g||0),0)*O.x)+O.bonus}
+ else if(O.kind==='pot'){matAdd(S,O.mat,-o.q);g=Math.round(o.q*MATV[O.mat].v*O.x)+O.bonus}
+ else{const L=(O.kind==='dish'?pordDish(S,O):pordLiq(S,O)).slice(0,o.q);L.forEach(x=>{const k=S.items.indexOf(x);if(k>=0)S.items.splice(k,1)});g=Math.round(L.reduce((a,x)=>a+(x.g||0),0)*O.x)+pordBonus(S,O)}
  S.gold+=g;o.done=1;o.got=o.q;o.g=g;if(O.assoc){relUp(S,1);gmv(S,'karma',1,'협회 납품')}bump(S,'pord');addLog(S,`의뢰 — ${O.nm} ${o.q}${O.unit} (${O.who}) · +${g} G`);return{ok:1,k:o.k,nm:O.nm,g,q:o.q,unit:O.unit,who:O.who}}
 /* 착유 の 1 日から呼ぶ：수락 した 모유 의뢰 に その子の젖を回す。返り＝回した量と金 */
 function pordMilk(S,u,y){const B=S.pord;if(!B||B.w!==Math.floor((S.day-1)/7)||!(y>0))return{L:0,g:0};let L=0,g=0;const q=milkQ(S,u).q;
  B.L.forEach(o=>{const O=PORD[o.k];if(O.kind!=='milk'||!o.on||o.done)return;if(O.minQ&&q<O.minQ)return;if(O.named&&!isNamed(u))return;const t=Math.min(y-L,o.q-o.got);if(!(t>0))return;const pay=t*(MILKP[u.t]||8)*q*O.x;o.got=Math.round((o.got+t)*100)/100;o.g+=pay;L+=t;g+=pay;
   if(o.got>=o.q-1e-6){o.done=1;o.got=o.q;o.g=Math.round(o.g+O.bonus);g+=O.bonus;if(O.assoc){relUp(S,1);gmv(S,'karma',1,'협회 납품')}bump(S,'pord');addLog(S,`의뢰 — ${O.nm} ${o.q} L (${O.who}) · 사례금 +${O.bonus} G`)}});
  return{L,g:Math.round(g)}}
-const API={PORD,pordBoard,pordQuote,pordFill,pordMilk,milkEst,BREWV,JUICEV,brewOf,brewCap,brewTop,brewQuote,brewStart,brewInfo,brewOpen,jcCap,jcList,jcSet,jcGuess,jcYield,jcQ,jcBot,jcG,jcDay,jcSell,jcMix,RESV,ENHV,resOf,relicOf,relicAdd,meatAll,stoneN,stoneAdd,craft,vesselOf,vesselList,enhCap,enhNeed,enhFail,enhQuote,enhance,resQuote,resMonth,resRows,AUTOV,REWV,LEVYV,gradeOf,streakOf,rewardQuote,warDone,autoQuote,autoWar,levyQuote,levyMonth,PWV,ASSOCV,LORDV,powerOf,assocPower,lordPower,duelOn,duelStart,duelQuote,duelFight,check,oddsBand,OWN,campSet,CAMPV,campAgain,campT,campSt,campTh,campBase,campLead,campTarget,campPw,campRoute,campRoad,campQuote,campFight,campCastles,campRows,SEAT,zari,zariT,zariK,jailCap,penCap,sortieScale,sortieBase,fiefId,dunLoot,LABROOM,labRoom,labHerdOf,labHerdN,labHerdOn,labHerdQuote,labHerdPut,labHerdDay,summonCost,summonKinds,summonQuote,summon,LAND,landOf,landMonth,landSeat,vaultNow,vaultTake,fiefDay,DUN,DUNST,DUNV,dunSt,dunOpen,dunShut,dunBackOf,BMSRC,bmSrc,teachQuote,teachSeats,TEACHUSE,TEACHBUY,TEACHV,TEACHCOMP,TEACHCAP,TX,txOf,txX,txQuote,txMake,txDay,corpseStuff,envV,envGrind,ENVGR,EXEC,EXK,INVCAP,EXDROP,ACTP,HALLP,PLACE,GRADEM,GRADEK,SATL,SATN,SATW,EXD,GALAH,GAP,REP,COMF,TH,KILLT,FIN,SALEM,SALEAT,LEAVE,DENYP,MOOD0,UPK,DNK,ENDB,SW,exW,exScale,patOf,mktOf,girlM,guestWalk,galaMin,galaLv,actP,evPay,INVC,invG,GALAN,GALAR,TRIPRISK,TRIPNAME,exAtt,exCome,exLike,exHeat,exSat,exPay,exRow,exRisk,satP,satM,satLv,skillOf,hallPrac,showVal,galaItems,galaQuote,galaGo,hallCost,tripOf,tripDay,tripQuote,tripGo,tripGap,HALL,HSHOW,HALLAT,HALLCUT,hallOf,hallNews,hallUp,hallQuote,hallCand,hallShow,hallHeat,hallRisk,HEVK,stoveNeed,stoveDay,stoveWood,burnKcal,YEAR,WINTER,STOVE,isWinter,calOf,stoveOn,stoveLeft,stoveDays,stoveBurn,bodyGoods,bodyTL,bodyWant,bodyDay,bodyRead,bodyEv,bodyForecast,sheet,RULES,VIEW,ruleSum,viewX,vitalDay,milkQ,milkWear,milkLeft,MILKW,MILKGR,MSTG,MIND,mindStage,mindRate,mindDay,MILKP,MILKDRUG,milkCap,milkX,milkList,lacOn,milkYield,milkG,milkSet,milkDrug,milkDay,sickDay,SICK,dungX,coldDays,ogStripPlan,ogStripQuote,ogStrip,ogMeatX,corpseOf,corpseAdd,corpseQuote,corpseTake,corpseMeat,corpseFert,fertX,fertSatDay,OGDEAD,ogPrice,ogPriceTable,ogMktX,ogSatAdd,ogSatDay,ogSellQuote,ogSell,ogFit,ogWar,ogCureCost,ogCure,ogBankOf,ogTake,orgQuoteBank,orgGiveBank,ogGraftQuote,ogGraft,ogRejDay,ogSeen,OGSHIP,OGKEEP,OGVIS,ogCut,bulkArmyTo,ORGANS,HARV,OGX,OGQ,FEEDKIND,feedKind,setFeedKind,aboOf,aboOk,ogOf,ogVal,ogHit,ogRegen,ogFail,ogDay,ogSlot,ogGrade,ogSheet,DLV,dLv,dLvOf,rtOpen,rtNeed,dormLvUp,dLine,DMR,ROUT,NSTG,nStage,obeNm,dmList,dmScan,dmWatch,visit,routine,nightServe,trainWar,warTips,RB_ON,soulMax,soulThr,soulOk,soulList,rbReq,RBB,aimG,RB,rbL,rbCost,rbGain,rbOpen,rbBuy,rebirth,ngPlus,condPrev,DIFF,DF,setDiff,isNight,AIM,aimOk,aimFree,owM,TT,titleScan,ACTS,TRAITS,trFx,finV,finNm,finReq,finGrant,tgrp,BRN,trMul,vetGain,meatBy,CUTOFF,eraOf,TREAS,DOMG,wardenPw,warNeed,warYield,KPW,heroPw,NOBGEN,NOBARMY,warReal,warFoe,warOurs,warOdds,warApply,orgOf,orgNew,orgIn,orgQuote,orgGive,orgRefuse,orgDay,ORGCYC,ORGDUE,ORGX,ORGLOW,ORGREL,ORGWHO,ONAX,ONAXT,ONADEV,holeAvg,aMult,envOf,AGATE,ASTEP,aNeed,aOpen,aLock,relNews,relUp,ARELUP,BULKT,BULKKG,BULKMANA,FERT,PENROT,PENDIE,bulkOf,bulkStart,bulkIn,bulkPull,bulkPut,penOut,penRot,bulkWants,bulkHeads,bulkKg,bulkMana,bulkQuote,bulkMass,penN,penAll,penCond,penAdd,penDay,flyTick,penMix,facStress,lendRisk,LENDDIE,forceOf,moonPlan,moonBulk,moonPenCap,LABKIND,LABCYC,labLitter,labSlots,tqAdd,coopRoom,slotsOf,facRoom,KEEPG,keepOf,labOf,labQuote,labPut,labDay,tqOf,captEat,captFree,STORYONLY,bmStage,BMDAY,BMPOW,BMP,HERD,herdOf,tameOf,herdTrain,PREQ,preqOf,preqHave,preqTick,preqFill,slavePay,pool,wageOf,eatRisk,feedPut,fullAt,feedAt,dispOut,WORK,apt,duelOk,TRIBX,GOAL,goalNm,setGoal,goalCheck,sellOrKeep,ledger,looksOf,topNm,shipNm,boostCost,boost,paths,wornOf,grownOf,NOWEAR,prepOf,SHIP,shipQuote,ship:(S,u,k)=>{const r=ship(S,u,k);if(r.ok&&SHIP[k]&&SHIP[k].assoc)relUp(S,3);return r},warChest,ORDER,orderBoard,orderPick,orderFill:(S,i)=>{const o=orderBoard(S).L[i],r=orderFill(S,i);if(r.ok&&o&&ORDER[o.k]&&ORDER[o.k].assoc)relUp(S,3);return r},CPOOL,contestList,contestOn,contestDone,CONTEST,contestNow,contestScore,contestBar,contestEnter:(S,u,k)=>{const kk=k||contestNow(S),r=contestEnter(S,u,k);if(r.ok&&CONTEST[kk]&&CONTEST[kk].assoc)relUp(S,2);return r},conqCap,PAIR,mateAlive,pairMult,GUILD,comboOf,ARRIVE,REGYEAR,regOpen,tagAdd,BARTER,barter,showPaper,fiefSet,LORD,extend,appoint,ransomPay,trainCost,orderDie,conq,conqNm,useEat,inspect,alienUse,USE,usePrev,useHer,BMCAT,useDrug,bmOf,bmBuy,bmSellQuote,bmSell,useHeal,SKILL,sk,skPt,skUp,BLOOD,rankOf,HILEND,hiQuote,hiLend,facLv,facCost,facUp,dispCap,DISP,dispOf,dispYield,dispatch,recall,verdictQuote,verdict:(S,u)=>{const r=verdict(S,u);if(r.ok)relUp(S,2);return r},alienCap,gateQuote,gateRaid,alienTame,alienSend,castleQuote,castle,nobleGift,SEATS,seatOn,MONTH,monthEv,DEXK,FEAST,feastOn,SPECIAL,specialHave,special,mateOf,yanRate,twoOne,fdef,fdefDay,guildOf,GUILDS,REGG,alertOf,alertAdd,coalOf,coalMult,WORKX,workAt,workJob,fortOf,fortCut,fortTerr,rationOf,rationCap,rationUse,nurseCut,gangOf,gangSet,dormCap,MEST,meOf,meSpend,sortieCap,HEADS,coopOf,coopAdd,coopStage,coopMult,giftScore,gift,bribe,bribeCost,allyPower,moonOn,moonOf,moonNm,moonCap,moonGive,TRUTH,setTv,ENVOY,envoy,REGION,sortiePlan,sortieQuote,sortie,GSLOT,smelt,equip,unequip,reforge,gearOf,worth,MEATFORM,favOf,FEEDLV,feedLv,setFeedLv,feedCost,BODYACT,bodyAct,bodyOf,bodyTick,meatQuote,sendMeat,tierOf,now,clock,left,DUR,tick,quests,questCheck,QDEF,KILLCG,KILL,PREF,prefM,larderOf,daily,VETM,SPECP,HEROB,VETCAP,heroesOf,heroPct,specOf,spawnSpec,feedSpec,weigh,BODY,autoOf,setAuto,headNeed,vetOf,fullOf,troopCost,upkeep,dormUpOf,dormUpSum,makeUnit,eatNow,stockCap,stockN,eatPlan,PARTS,DIET,dietPct,dietNm,parts,body,MANA,meat,meatNeed,meatHave,EAT,liqOf,setLiq,buyLiquor,FOODPCT,foodOf,foodBonus,feedTroop,reserved,CARRY,setCarry,carryOf,setLead,TROOP,MAPS,BOSS,SYN,warInfo,enemies,canPlace,place,lanes,buyTroop,deckOf,setSlot,synergy,startBattle,order,turn,endBattle,night,bestow,seat,loyStage,fighter,traits,condCalc,condCost,condLine,temper,STAGE,LEND,sellItem,buyStone,item,SNM,condBlock,TRAIN,COND,train,trainPrev,cond,talk,feed,power,lend,lendPrice,CFG,newGame,endDay,send,tribute,eat,toDorm,toJail,setEntry,value,price,best,forecast,idleLoss,quotaNeed,slotsUsed,need,tierOf};
+/* ===== 12/23 夜 가공：재료・요리（방식 × 간 × 속）・조제（물약）・용광로（마석 × 물약 × 섞기）。企画_加工.md。数は全部 案 =====
+   ユーザー「뮤슨 마석 그리고 무슨 물약을 먹일가냐 그리고 어떻게 섞을거냐 이렇개 가」「재화도 좀 다원화 하고 재료」
+   「단순하게 히로인을 파는것 보다 이렇게 저합해서 하면 더 비싸게 팔릴수도 있는걸로」「도축도 해서 요리 방식에 따라 다르게 보상받는 … 원자재보다 가공품이 더 비싸게」。
+   決まりは 1 つ：가공＝그릇（히로인）に 먹이고（위）・채우고（속）・방식 で仕上げる。주방＝간・속・굽는 법／용광로＝물약・마석・섞는 법／술 창고＝인삼・술・독（今のまま）。
+   できない組み合わせは作らない。合わなければ値が削れ、足りなければ入った分だけ効く（見積りに先に出る）。
+   体から来る数：간 の量＝위 の容量、속 の量＝장 の容量、기름＝体の脂、뼈・피＝体の重さの内訳、공포 の濃さ＝体のエンジンの X・H（乳・愛液と同じ式）。 */
+const MATV={
+ spice:{nm:'향신료',u:'개',v:45,buy:90,src:'전리품 · 영지',use:'간 · 조제'},
+ herb:{nm:'약초',u:'단',v:30,buy:60,src:'전리품 · 영지',use:'속 · 조제'},
+ bld:{nm:'피',u:'L',v:16,src:'도축',use:'조제'},
+ fat:{nm:'기름',u:'kg',v:12,src:'도축 · 요리',use:'조제'},
+ bone:{nm:'뼈',u:'kg',v:4,src:'도축 · 요리',use:'정련'},
+ shard:{nm:'조각',u:'개',v:36,st:1,src:'쪼개기 · 정제',use:'강화'},
+ pure:{nm:'정석',u:'개',v:300,st:1,src:'정련 · 정제 · 영지',use:'강화'},
+ calm:{nm:'진정제',u:'병',v:150,pot:1,use:'강화'},
+ wake:{nm:'각성제',u:'병',v:110,pot:1,use:'강화'},
+ relax:{nm:'이완제',u:'병',v:80,pot:1,use:'강화'},
+ love:{nm:'미약',u:'병',v:130,pot:1,use:'의뢰'}};
+const MATSEAT={herb:[0,6,10,16,24,34],spice:[0,3,5,8,12,18],pure:[0,0,0,0,2,4]},MATWIN={herb:2,spice:1};
+const matOf=S=>{const R=resOf(S);return(R.mat=R.mat||{})},matN=(S,k)=>Math.round((matOf(S)[k]||0)*10)/10;
+function matAdd(S,k,n){if(!MATV[k]||!n)return 0;const M=matOf(S);M[k]=Math.max(0,Math.round(((M[k]||0)+n)*10)/10);return n}
+function matSell(S,k,n){if(S.over)return{ok:0};const V=MATV[k];if(!V)return{ok:0};const have=Math.floor(matN(S,k));n=n==null?have:Math.min(n,have);if(n<1)return{ok:0,msg:`${V.nm} 없음 (${matN(S,k)} / 1)`};const g=Math.round(n*V.v);matAdd(S,k,-n);S.gold+=g;bump(S,'matsell');addLog(S,`판매 — ${V.nm} ${n}${V.u} · +${g} G`);return{ok:1,k,nm:V.nm,n,g,u:V.u}}
+function matBuy(S,k,n){if(S.over)return{ok:0};const V=MATV[k];if(!V||!V.buy)return{ok:0};n=Math.max(1,n||1);const g=V.buy*n;if(S.gold<g)return{ok:0,msg:`자금 부족 (${S.gold} / ${g})`};S.gold-=g;matAdd(S,k,n);addLog(S,`구입 — ${V.nm} ${n}${V.u} · −${g} G`);return{ok:1,k,nm:V.nm,n,g,u:V.u}}
+const liqFree=S=>{const used=Object.values(liqOf(S));return S.items.filter(x=>x.k==='liq'&&!used.includes(x.i)).sort((p,q)=>(p.g||0)-(q.g||0))};   /* 부대 に配った 술 は取らない・安い順 */
+/* 부산물：体の内訳から。도축＝피（放血の分）・뼈・기름 3 割／요리＝방식 ごとに 뼈 と 落ちた 기름。群れの 1 頭は 平均の体 */
+const fatKg=(S,u)=>{let F=0;try{F=bodyTL(S,u).body.F}catch(e){}if(!(F>0))F=weigh(u).kg*.25;return Math.max(1,Math.round((F+((u.bd&&u.bd.f)||0)*.67)*10)/10)};
+function byOf(S,V,kind,way){const r1=x=>Math.round(x*10)/10,W=COOKV.way[way]||{fat:0,bone:0};let fat=11,bone=5.5,bld=1.5;if(!V.bulk){const w=weigh(V.u);fat=fatKg(S,V.u);bone=w.bone;bld=w.bleed}
+ return kind==='meat'?{bld:r1(bld),bone:r1(bone),fat:r1(fat*.3)}:{bone:r1(bone*W.bone),fat:r1(fat*W.fat)}}
+const byAdd=(S,o,n)=>{for(const k in(o||{}))if(o[k]>0)matAdd(S,k,o[k]*(n||1));return o};
+/* ── 조제：재료 を合わせて 물약。出来た物は 재료 の値の合計より高い（가공품 > 원자재） ── */
+const MIXV={calm:{herb:3},wake:{bld:2,spice:1},relax:{fat:2,herb:1},love:{juice:10,liq:1}};   /* 世界の 재료 だけ（진정제）／混ぜる（각성제・이완제）／体の物だけ（미약） */
+function mixQuote(S,k){const R=MIXV[k];if(!R)return null;const X=resOf(S),LQ=liqFree(S),jn=X.juice||0,
+  need=Object.keys(R).map(m=>({k:m,nm:m==='liq'?'술':m==='juice'?'애액':MATV[m].nm,n:R[m],have:m==='liq'?LQ.length:m==='juice'?Math.floor(jn):Math.floor(matN(S,m)),
+   v:m==='liq'?(LQ[0]?LQ[0].g:BREWV.age[2][2]):m==='juice'?(jn>0?(X.juiceG||0)/jn:JUICEV.p.o):MATV[m].v})),cost=Math.round(need.reduce((a,x)=>a+x.n*x.v,0));
+ return{k,nm:MATV[k].nm,v:MATV[k].v,use:MATV[k].use,need,ok:need.every(x=>x.have>=x.n),cost,gain:MATV[k].v-cost,have:Math.floor(matN(S,k))}}
+function mixMake(S,k){if(S.over)return{ok:0};const q=mixQuote(S,k);if(!q)return{ok:0};const l=q.need.find(x=>x.have<x.n);if(l)return{ok:0,msg:`${l.nm} 부족 (${l.have} / ${l.n})`};
+ q.need.forEach(x=>{if(x.k==='liq')liqFree(S).slice(0,x.n).forEach(it=>{const i=S.items.indexOf(it);if(i>=0)S.items.splice(i,1)});
+  else if(x.k==='juice'){const X=resOf(S),n=X.juice||0,r=x.n/n;X.juiceG=Math.round((X.juiceG||0)*(1-r)*10)/10;X.juice=Math.round((n-x.n)*10)/10}else matAdd(S,x.k,-x.n)});
+ matAdd(S,k,1);bump(S,'mix');bump(S,'mix_'+k);addLog(S,`조제 — ${q.nm}`);return{ok:1,k,nm:q.nm,v:q.v,have:Math.floor(matN(S,k))}}
+/* ── 요리：방식 × 간 × 속 ──
+   값＝体の分（SALE × 値打ち × 방식 × 体との相性 × 손질 × 공포 の濃さ × 시세 × 요리장）×（1＋궁합）＋ 入れた 재료 の値 × K。
+   K＝その 방식 に合う 재료 1.5／どちらでもない 1.2／合わない 0.8（＝入れた分だけ損）。조합 が揃うと 両方に ＋0.2（最大 1.7）。
+   買える 재료（향신료 90・약초 60・술 110・마석 90）は どれも「買値 ＞ 値 × 1.7」＝買って入れるだけでは儲からない。儲けは 自分で得た 재료（전리품・영지・부산물・술 창고）と、体の分に掛かる 궁합 から。
+   마석 は 속 では 1 個 50 G と数える（詰め物としては割に合わず、조합「마석 요리」の ＋30% のために入れる＝高い体ほど得）。
+   体から来る数：脂の割合（エンジンの F ＋ 살찌움 の 0.67〔未確認・過食の体重増の約 2/3 が脂〕）→ 통구이、重さ → 꼬치구이・탕、공포 の濃さ（X・H）→ 全部。
+   간・속 の量は 体の容量で決まる（足りなければ 入った分だけ）。조합（決まった 3 つの組）は 全部入った時だけ付く。 */
+const COOKV={K:[.8,1.2,1.5],Kc:.2,concN:.84,conc:[.9,1.3],stone:50,fatGain:.67,
+ way:{grill:{nm:'초벌구이',d:1,x:1.1,fat:.1,bone:1},spit:{nm:'꼬치구이',d:2,x:1.25,fat:.15,bone:1},oven:{nm:'통구이',d:2,x:1.35,fat:.25,bone:1},stew:{nm:'탕',d:1,x:.95,fat:0,bone:0},fine:{nm:'고급 요리',d:3,x:1.75,fat:.1,bone:1,coop:2}},
+ feed:{salt:{nm:'소금물'},liq:{nm:'술',per:.75},spice:{nm:'향신료',per:1,mat:'spice'}},
+ fill:{grain:{nm:'곡물',g:4},herb:{nm:'약초',per:1,mat:'herb'},stone:{nm:'마석',per:1}},
+ fit:{grill:{liq:.1},spit:{liq:.1,stone:-.1},oven:{spice:.1,herb:.1},stew:{herb:.1,spice:-.1,stone:-.1},fine:{spice:.1,stone:.1}},
+ combo:[['spit','liq','grain','취한 꼬치',.15],['oven','spice','herb','약초 통구이',.15],['fine','liq','stone','마석 요리',.2],['stew','salt','herb','보양탕',.15],['grill','spice','grain','양념 초벌',.1]]};
+const BULKB={kg:46,stom:2.1,gut:1.8,ff:.25};
+function cookBody(S,V){if(V.bulk){const t=V.t,cf=penCf(S,t),L=[];if(t==='r2'||t==='r3')L.push(['보기 좋다(중급 이상)',.2]);if(cf>=.9)L.push(['싱싱하다(우리 상태 80 이상)',.2]);
+  return{kg:BULKB.kg,stomCap:BULKB.stom,gutCap:BULKB.gut,ff:BULKB.ff,value:Math.round(CFG.tier[t].base*cf),prep:1+L.reduce((a,x)=>a+x[1],0),prepL:L,fresh:cf>=.9?1:0,conc:1,X:null,H:null}}
+ const u=V.u,w=weigh(u),P=prepOf(S,u,'cook');let conc=1,X=0,H=0;try{const b=bodyTL(S,u).body;X=b.X;H=b.H;conc=Math.max(COOKV.conc[0],Math.min(COOKV.conc[1],Math.round((.6+.8*X)*(1-.5*H)/COOKV.concN*100)/100))}catch(e){}
+ return{kg:w.kg,stomCap:w.stomCap,gutCap:w.gutCap,ff:Math.round(fatKg(S,u)/w.kg*100)/100,value:value(u),prep:P.m,prepL:P.L,fresh:u.dur>=u.durMax*.8?1:0,conc,X:Math.round(X*100)/100,H:Math.round(H*100)/100}}
+/* 体との相性（体の数だけで決まる・同じ式を全員に）：꼬치구이＝軽い体ほど（45 kg で ×1.1、60 kg で ×0.9）／통구이＝脂の割合（25% で ×1.0、19% で ×0.88、32% で ×1.15）／탕＝重い体ほど／고급 요리＝주방 の腕（Lv） */
+function cookFit(S,way,B){const r2=x=>Math.round(x*100)/100;if(way==='spit')return r2(1.1-.2*Math.max(0,Math.min(1,(B.kg-45)/15)));
+ if(way==='oven')return r2(Math.max(.88,Math.min(1.3,1+(B.ff-.25)*2.2)));if(way==='fine')return r2(1+.05*Math.min(4,facLv(S,'cook')-1));
+ if(way==='stew')return r2(Math.max(.9,Math.min(1.25,1+(B.kg-46)/100)));return 1}
+function cookQuote(S,v,way,feed,fill){const V=vesselOf(S,v);if(!V)return null;way=COOKV.way[way]?way:'grill';feed=COOKV.feed[feed]?feed:'salt';fill=COOKV.fill[fill]?fill:'grain';
+ const W=COOKV.way[way],F=COOKV.feed[feed],L=COOKV.fill[fill],B=cookBody(S,V),LQ=feed==='liq'?liqFree(S):[];
+ const fN=F.per?Math.max(1,Math.ceil(B.stomCap/F.per-1e-9)):0,fH=feed==='liq'?LQ.length:F.mat?Math.floor(matN(S,F.mat)):0,fU=Math.min(fN,fH),fV=feed==='liq'?LQ.slice(0,fU).reduce((a,x)=>a+(x.g||0),0):F.mat?fU*MATV[F.mat].v:0,fR=fN?fU/fN:1;
+ const lN=L.per?Math.max(1,Math.ceil(B.gutCap/L.per-1e-9)):0,lH=fill==='stone'?stoneN(S):L.mat?Math.floor(matN(S,L.mat)):0,lU=Math.min(lN,lH),lV=fill==='stone'?lU*COOKV.stone:L.mat?lU*MATV[L.mat].v:0,lR=lN?lU/lN:1,cost=L.g?Math.round(L.g*B.gutCap):0;
+ const fit=COOKV.fit[way]||{},cb=COOKV.combo.find(c=>c[0]===way&&c[1]===feed&&c[2]===fill),full=fR>=1&&lR>=1,pct=Math.round(((fit[feed]||0)*fR+(fit[fill]||0)*lR+(cb&&full?cb[4]:0))*100)/100,
+  fitB=cookFit(S,way,B),prep=Math.round((B.prep+(way==='stew'&&!B.fresh?.2:0))*100)/100,mk=1+(S.market.cook||0)/100,cp=coopMult(coopOf(S,'cook')),
+  kOf=f=>COOKV.K[f>0?2:f<0?0:1]+(cb&&full?COOKV.Kc:0),fK=kOf(fit[feed]||0),lK=kOf(fit[fill]||0),
+  base=SALE*B.value*W.x*fitB*prep*B.conc*mk*cp,g=Math.max(1,Math.round((base*(1+pct)+fV*fK+lV*lK)*(1+.06*rbL(S,'sale')))),
+  sell=V.bulk?bulkQuote(S,V.t,'kill',1).g:bmSellQuote(S,V.u),meat=V.bulk?sell:price(S,V.u,'meat'),mats=Math.round(fV+(fill==='stone'?lU*CFG.stonePrice:lV)+cost),cap=slotsOf(S,'cook');
+ return{V,way,feed,fill,W,d:W.d,body:B,fitB,prep,conc:B.conc,mk:Math.round(mk*100)/100,cp,
+  f:{k:feed,nm:F.nm,need:fN,have:fH,use:fU,val:Math.round(fV),pct:fit[feed]||0,K:fK,out:Math.round(fV*fK)},l:{k:fill,nm:L.nm,need:lN,have:lH,use:lU,val:Math.round(lV),pct:fit[fill]||0,K:lK,out:Math.round(lV*lK),cost},
+  combo:cb?{nm:cb[3],b:cb[4],on:full?1:0}:null,pct,base:Math.round(base),g,mats,sell,meat,gain:g-mats-sell,cap,free:cap-slotsUsed(S,'cook'),by:byOf(S,V,'cook',way)}}
+function cookStart(S,v,way,feed,fill,face){if(S.over)return{ok:0};const q=cookQuote(S,v,way,feed,fill);if(!q)return{ok:0,need:'v',msg:'그릇 없음'};if(q.free<=0)return{ok:0,msg:`조리대 없음 (${q.cap-q.free} / ${q.cap})`};if(S.gold<q.l.cost)return{ok:0,msg:`자금 부족 (${S.gold} / ${q.l.cost})`};
+ const V=q.V,W=q.W,F=COOKV.feed[q.feed],L=COOKV.fill[q.fill];S.gold-=q.l.cost;
+ if(q.feed==='liq')liqFree(S).slice(0,q.f.use).forEach(it=>{const i=S.items.indexOf(it);if(i>=0)S.items.splice(i,1)});else if(F.mat)matAdd(S,F.mat,-q.f.use);
+ if(q.fill==='stone')stoneAdd(S,-q.l.use);else if(L.mat)matAdd(S,L.mat,-q.l.use);
+ let u;if(V.bulk){bulkOf(S)[V.t]-=1;u={u:S.uid++,id:face||'generic',nm:BULKNM[V.t]||CFG.tier[V.t].nm,t:V.t,st:{str:1,vit:1,mag:1,agi:1,spi:1},dur:1,durMax:1,int:50,tr:[],part:{mouth:0,breast:0,vag:0,anal:0},bulk:1}}else{u=V.u;take(S,u.u);dexAdd(S,V.id,'cook')}
+ const j={u,ex:'cook',way:q.way,feed:q.feed,fill:q.fill,d0:S.day,done:S.day+W.d,end:now(S)+W.d*1440,g:q.g,combo:q.combo&&q.combo.on?q.combo.nm:'',by:q.by,face:V.id||face||null};
+ S.jobs.push(j);S.market.cook=Math.max(CFG.marketMin,(S.market.cook||0)-CFG.exits.cook.drop);bump(S,'cook');bump(S,'cook_'+q.way);if(j.combo)bump(S,'combo');coopAdd(S,'cook',W.coop||1);addLog(S,`주방 — ${u.nm}: ${W.nm}${j.combo?' · '+j.combo:''} · ${W.d}일`);
+ return{ok:1,j,nm:u.nm,id:V.id||null,bulk:V.bulk?V.t:'',way:q.way,wnm:W.nm,d:W.d,g:q.g,combo:j.combo,cost:q.l.cost,f:q.f,l:q.l}}
+function dishMake(S,j){const u=j.u,W=COOKV.way[j.way],top=u.bulk?['vit',10]:topStat(u),hi=CFG.tier[u.t].base>=900?1.5:1;
+ return{i:S.uid++,k:'dish',nm:`${u.nm} ${W.nm}`,from:u.nm,t:u.t,st:top[0],gain:Math.max(1,Math.round(top[1]*.08*hi)),g:j.g,way:j.way,combo:j.combo||'',id:u.id,face:j.face||null}}
+/* ── 용광로 の 배합：무슨 마석・무슨 물약・어떻게 섞나。既定（마석・없음・센불）は 今までと同じ数 ──
+   마석：load＝1 個の 부담（그릇 の 용량 と比べる）／gx＝上がり幅。물약：fx＝실패 に掛ける・fa＝실패 に足す・hx＝용량 に掛ける。섞기：ox＝광석 に掛ける・hp＝건강 がこれ未満なら 실패 に足す。 */
+const FORGEV={st:{shard:{nm:'조각',load:.5,gx:.7},stone:{nm:'마석',load:1,gx:1},pure:{nm:'정석',load:1.5,gx:1.5}},
+ po:{calm:{nm:'진정제',fx:.5,gx:.9},wake:{nm:'각성제',fa:.1,gx:1.25},relax:{nm:'이완제',hx:1.5}},
+ mx:{fast:{nm:'센불'},circ:{nm:'순환',gx:1.2,fx:1.5,hp:60},slow:{nm:'약불',gx:1.35,ox:2}},
+ split:2,refine:{stone:3,bone:5},pure:{o:[0,1],r1:[0,2],r2:[1,0],r3:[1,1],b:[3,0],g:[8,0]}};
+const rcOf=rc=>{rc=rc||{};return{st:FORGEV.st[rc.st]?rc.st:'stone',po:FORGEV.po[rc.po]?rc.po:'',mx:FORGEV.mx[rc.mx]?rc.mx:'fast'}};
+const stHave=(S,k)=>k==='stone'?stoneN(S):Math.floor(matN(S,k)),stTake=(S,k,n)=>k==='stone'?stoneAdd(S,-n):matAdd(S,k,-n);
+function stoneSplit(S,n){if(S.over)return{ok:0};n=Math.max(1,n||1);if(stoneN(S)<n)return{ok:0,msg:`마석 부족 (${stoneN(S)} / ${n})`};stoneAdd(S,-n);matAdd(S,'shard',n*FORGEV.split);bump(S,'split');return{ok:1,n,shard:n*FORGEV.split,have:Math.floor(matN(S,'shard'))}}
+function stoneRefine(S){if(S.over)return{ok:0};const R=FORGEV.refine;if(stoneN(S)<R.stone)return{ok:0,msg:`마석 부족 (${stoneN(S)} / ${R.stone})`};if(matN(S,'bone')<R.bone)return{ok:0,msg:`뼈 부족 (${Math.floor(matN(S,'bone'))} / ${R.bone})`};
+ stoneAdd(S,-R.stone);matAdd(S,'bone',-R.bone);matAdd(S,'pure',1);bump(S,'refine');addLog(S,`정련 — 마석 ${R.stone} · 뼈 ${R.bone} kg → 정석`);return{ok:1,have:Math.floor(matN(S,'pure'))}}
+const API={MATV,MIXV,COOKV,FORGEV,matN,matAdd,matSell,matBuy,liqFree,byOf,mixQuote,mixMake,cookBody,cookFit,cookQuote,cookStart,stoneSplit,stoneRefine,rcOf,PORD,pordBoard,pordQuote,pordFill,pordMilk,milkEst,BREWV,JUICEV,jobsDue,brewOf,brewCap,brewTop,brewSci,brewTau,brewEx,brewAeq,brewSafe,brewRisk,brewRotDay,brewRotTick,brewQuote,brewStart,brewInfo,brewOpen,jcCap,jcList,jcSet,jcGuess,jcYield,jcQ,jcBot,jcG,jcDay,jcSell,jcMix,RESV,ENHV,resOf,relicOf,relicAdd,meatAll,stoneN,stoneAdd,craft,vesselOf,vesselList,enhCap,enhNeed,enhFail,enhQuote,enhance,resQuote,resMonth,resRows,AUTOV,REWV,LEVYV,gradeOf,streakOf,rewardQuote,warDone,autoQuote,autoWar,levyQuote,levyMonth,PWV,ASSOCV,LORDV,powerOf,assocPower,lordPower,duelOn,duelStart,duelQuote,duelFight,check,oddsBand,OWN,campSet,CAMPV,campAgain,campT,campSt,campTh,campBase,campLead,campTarget,campPw,campRoute,campRoad,campQuote,campFight,campCastles,campRows,SEAT,zari,zariT,zariK,jailCap,penCap,sortieScale,sortieBase,fiefId,dunLoot,LABROOM,labRoom,labHerdOf,labHerdN,labHerdOn,labHerdQuote,labHerdPut,labHerdDay,summonCost,summonKinds,summonQuote,summon,LAND,landOf,landMonth,landSeat,vaultNow,vaultTake,fiefDay,DUN,DUNST,DUNV,dunSt,dunOpen,dunShut,dunBackOf,BMSRC,bmSrc,teachQuote,teachSeats,TEACHUSE,TEACHBUY,TEACHV,TEACHCOMP,TEACHCAP,TX,txOf,txX,txQuote,txMake,txDay,corpseStuff,envV,envGrind,ENVGR,EXEC,EXK,INVCAP,EXDROP,ACTP,HALLP,PLACE,GRADEM,GRADEK,SATL,SATN,SATW,EXD,GALAH,GAP,REP,COMF,TH,KILLT,FIN,SALEM,SALEAT,LEAVE,DENYP,MOOD0,UPK,DNK,ENDB,SW,exW,exScale,patOf,mktOf,girlM,guestWalk,galaMin,galaLv,actP,evPay,INVC,invG,GALAN,GALAR,TRIPRISK,TRIPNAME,exAtt,exCome,exLike,exHeat,exSat,exPay,exRow,exRisk,satP,satM,satLv,skillOf,hallPrac,showVal,galaItems,galaQuote,galaGo,hallCost,tripOf,tripDay,tripQuote,tripGo,tripGap,HALL,HSHOW,HALLAT,HALLCUT,hallOf,hallNews,hallUp,hallQuote,hallCand,hallShow,hallHeat,hallRisk,HEVK,stoveNeed,stoveDay,stoveWood,burnKcal,YEAR,WINTER,STOVE,isWinter,calOf,stoveOn,stoveLeft,stoveDays,stoveBurn,bodyGoods,bodyTL,bodyWant,bodyDay,bodyRead,bodyEv,bodyForecast,sheet,RULES,VIEW,ruleSum,viewX,vitalDay,milkQ,milkWear,milkLeft,MILKW,MILKGR,MSTG,MIND,mindStage,mindRate,mindDay,MILKP,MILKDRUG,milkCap,milkX,milkList,lacOn,milkYield,milkG,milkSet,milkDrug,milkDay,sickDay,SICK,dungX,coldDays,ogStripPlan,ogStripQuote,ogStrip,ogMeatX,corpseOf,corpseAdd,corpseQuote,corpseTake,corpseMeat,corpseFert,fertX,fertSatDay,OGDEAD,ogPrice,ogPriceTable,ogMktX,ogSatAdd,ogSatDay,ogSellQuote,ogSell,ogFit,ogWar,ogCureCost,ogCure,ogBankOf,ogTake,orgQuoteBank,orgGiveBank,ogGraftQuote,ogGraft,ogRejDay,ogSeen,OGSHIP,OGKEEP,OGVIS,ogCut,bulkArmyTo,ORGANS,HARV,OGX,OGQ,FEEDKIND,feedKind,setFeedKind,aboOf,aboOk,ogOf,ogVal,ogHit,ogRegen,ogFail,ogDay,ogSlot,ogGrade,ogSheet,DLV,dLv,dLvOf,rtOpen,rtNeed,dormLvUp,dLine,DMR,ROUT,NSTG,nStage,obeNm,dmList,dmScan,dmWatch,visit,routine,nightServe,trainWar,warTips,RB_ON,soulMax,soulThr,soulOk,soulList,rbReq,RBB,aimG,RB,rbL,rbCost,rbGain,rbOpen,rbBuy,rebirth,ngPlus,condPrev,DIFF,DF,setDiff,isNight,AIM,aimOk,aimFree,owM,TT,titleScan,ACTS,TRAITS,trFx,finV,finNm,finReq,finGrant,tgrp,BRN,trMul,vetGain,meatBy,CUTOFF,eraOf,TREAS,DOMG,wardenPw,warNeed,warYield,KPW,heroPw,NOBGEN,NOBARMY,warReal,warFoe,warOurs,warOdds,warApply,orgOf,orgNew,orgIn,orgQuote,orgGive,orgRefuse,orgDay,ORGCYC,ORGDUE,ORGX,ORGLOW,ORGREL,ORGWHO,ONAX,ONAXT,ONADEV,holeAvg,aMult,envOf,AGATE,ASTEP,aNeed,aOpen,aLock,relNews,relUp,ARELUP,BULKT,BULKKG,BULKMANA,FERT,PENROT,PENDIE,bulkOf,bulkStart,bulkIn,bulkPull,bulkPut,penOut,penRot,bulkWants,bulkHeads,bulkKg,bulkMana,bulkQuote,bulkMass,penN,penAll,penCond,penAdd,penDay,flyTick,penMix,facStress,lendRisk,LENDDIE,forceOf,moonPlan,moonBulk,moonPenCap,LABKIND,LABCYC,labLitter,labSlots,tqAdd,coopRoom,slotsOf,facRoom,KEEPG,keepOf,labOf,labQuote,labPut,labDay,tqOf,captEat,captFree,STORYONLY,bmStage,BMDAY,BMPOW,BMP,HERD,herdOf,tameOf,herdTrain,PREQ,preqOf,preqHave,preqTick,preqFill,slavePay,pool,wageOf,eatRisk,feedPut,fullAt,feedAt,dispOut,WORK,apt,duelOk,TRIBX,GOAL,goalNm,setGoal,goalCheck,sellOrKeep,ledger,looksOf,topNm,shipNm,boostCost,boost,paths,wornOf,grownOf,NOWEAR,prepOf,SHIP,shipQuote,ship:(S,u,k)=>{const r=ship(S,u,k);if(r.ok&&SHIP[k]&&SHIP[k].assoc)relUp(S,3);return r},warChest,ORDER,orderBoard,orderPick,orderFill:(S,i)=>{const o=orderBoard(S).L[i],r=orderFill(S,i);if(r.ok&&o&&ORDER[o.k]&&ORDER[o.k].assoc)relUp(S,3);return r},CPOOL,contestList,contestOn,contestDone,CONTEST,contestNow,contestScore,contestBar,contestEnter:(S,u,k)=>{const kk=k||contestNow(S),r=contestEnter(S,u,k);if(r.ok&&CONTEST[kk]&&CONTEST[kk].assoc)relUp(S,2);return r},conqCap,PAIR,mateAlive,pairMult,GUILD,comboOf,ARRIVE,REGYEAR,regOpen,tagAdd,BARTER,barter,showPaper,fiefSet,LORD,extend,appoint,ransomPay,trainCost,orderDie,conq,conqNm,useEat,inspect,alienUse,USE,usePrev,useHer,BMCAT,useDrug,bmOf,bmBuy,bmSellQuote,bmSell,useHeal,SKILL,sk,skPt,skUp,BLOOD,rankOf,HILEND,hiQuote,hiLend,facLv,facCost,facUp,dispCap,DISP,dispOf,dispYield,dispatch,recall,verdictQuote,verdict:(S,u)=>{const r=verdict(S,u);if(r.ok)relUp(S,2);return r},alienCap,gateQuote,gateRaid,alienTame,alienSend,castleQuote,castle,nobleGift,SEATS,seatOn,MONTH,monthEv,DEXK,FEAST,feastOn,SPECIAL,specialHave,special,mateOf,yanRate,twoOne,fdef,fdefDay,guildOf,GUILDS,REGG,alertOf,alertAdd,coalOf,coalMult,WORKX,workAt,workJob,fortOf,fortCut,fortTerr,rationOf,rationCap,rationUse,nurseCut,gangOf,gangSet,dormCap,MEST,meOf,meSpend,sortieCap,HEADS,coopOf,coopAdd,coopStage,coopMult,giftScore,gift,bribe,bribeCost,allyPower,moonOn,moonOf,moonNm,moonCap,moonGive,TRUTH,setTv,ENVOY,envoy,REGION,sortiePlan,sortieQuote,sortie,GSLOT,smelt,equip,unequip,reforge,gearOf,worth,MEATFORM,favOf,FEEDLV,feedLv,setFeedLv,feedCost,BODYACT,bodyAct,bodyOf,bodyTick,meatQuote,sendMeat,tierOf,now,clock,left,DUR,tick,quests,questCheck,QDEF,KILLCG,KILL,PREF,prefM,larderOf,daily,VETM,SPECP,HEROB,VETCAP,heroesOf,heroPct,specOf,spawnSpec,feedSpec,weigh,BODY,autoOf,setAuto,headNeed,vetOf,fullOf,troopCost,upkeep,dormUpOf,dormUpSum,makeUnit,eatNow,stockCap,stockN,eatPlan,PARTS,DIET,dietPct,dietNm,parts,body,MANA,meat,meatNeed,meatHave,EAT,liqOf,setLiq,buyLiquor,FOODPCT,foodOf,foodBonus,feedTroop,reserved,CARRY,setCarry,carryOf,setLead,TROOP,MAPS,BOSS,SYN,warInfo,enemies,canPlace,place,lanes,buyTroop,deckOf,setSlot,synergy,startBattle,order,turn,endBattle,night,bestow,seat,loyStage,fighter,traits,condCalc,condCost,condLine,temper,STAGE,LEND,sellItem,buyStone,item,SNM,condBlock,TRAIN,COND,train,trainPrev,cond,talk,feed,power,lend,lendPrice,CFG,newGame,endDay,send,tribute,eat,toDorm,toJail,setEntry,value,price,best,forecast,idleLoss,quotaNeed,slotsUsed,need,tierOf};
 Object.keys(API).forEach(k=>{const f=API[k];if(typeof f!=='function')return;API[k]=function(S){const g=S&&typeof S==='object'&&typeof S.gold==='number'&&S.jail?S.gold:null,r=f.apply(this,arguments);if(g!==null&&S.gold!==g)ledNote(S,k,arguments,S.gold-g);return r}});
 if(typeof module!=='undefined'&&module.exports)module.exports=API;else root.Core=API;
 })(typeof window!=='undefined'?window:globalThis);
