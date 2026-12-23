@@ -3957,6 +3957,11 @@ const top0zzd=top;top=function(){const h=top0zzd();if(!S||cur==='title'||typeof 
  const DQ=S.duel?C.duelQuote(S):null,dB=!!DQ&&!S.B&&(DQ.on||!S.pending);
  const t=S.B?'':dB?(DQ.on?'결전':(DQ.k==='lord'?'마왕':'총공격')+' D-'+DQ.d):S.pending?'방어전':S.stage===1?'침공 가능':'D-'+S.raidD;
  return t?h.replace(/(<button class="t3 raid[^>]*>[\s\S]*?<span>)[^<]*(<\/span>)/,(m,a,b)=>a+t+b):h};
+/* 숙소（휴대폰）：空いている席を 点線の札で見せる（押すと 배정）。札が下に寄って 中ほどが空いていたのを、上から 席の並びに。PC は 部屋に立つ絵のまま */
+const dorm0zzd=SCR.dorm;SCR.dorm=function(){const h=dorm0zzd();if(typeof MOB!=='function'||!MOB()||S.dview==='list'||!S.dorm.length)return h;
+ const n=S.dorm.length,emp=Math.max(0,C.dormCap(S)-n),k=Math.min(emp,Math.max(9-n,(3-n%3)%3+3)); /* 3 段（9 枚）までは 席を全部、それより多い時は 今の行の残り＋1 行 */
+ return k?h.replace(/<\/div><\/div><\/div>$/,Array.from({length:k},()=>`<button class="drp dre" data-pp="pick" title="배정">${ic('plus',18)}</button>`).join('')+'</div></div></div>'):h};
+
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}

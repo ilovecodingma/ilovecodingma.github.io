@@ -4578,3 +4578,119 @@ button.t3.res2 small{font:600 11.5px/1 var(--sans);letter-spacing:.04em;color:va
 button.t3.res2 small,button.t3.res2 span,.t3.raid .bd3{white-space:nowrap}
 /* 幅が足りない PC（〜1519px）：마석・광석 の升ごと畳む（測ると 1366px で 帯が 33px はみ出し、右端の 메뉴 が切れていた。1440px も 7px）。数は 금화 を押した 재화 の窓に */
 @media (max-width:1519px){#top button.t3.res2,button.t3.res2{display:none!important}}
+
+/* ── 12/24 휴대폰 の整理 その 2（v=1248a）。別に呼んだ評価役：「위 띠・던전・재화 は良くなったが 부대・숙소・편성・출격 준비 は そのまま」 ── */
+/* 출격 준비 の箱：別の物（조교 の結果の札 .pk3＝style_v3_z.css）の決まりが漏れて 본대／별동대 を比べる行が縮み、棒が潰れていた（PC も）→ 行を幅いっぱいに戻す */
+.wr3.pre>.pk3>.pkh,.wr3.pre>.pk3>.pkv{flex:1 1 100%}
+@media (min-width:861px){.drp.dre{display:none!important}}
+/* 숙소 の 목록：別の物（状態の札 .dst＝style_v3_zt.css）と同じ名前で その決まりが漏れ、能力の行が 灰色の箱になって 名前を隠していた（PC も）。전투력 の数と「대기」の札も 同じ隅で重なっていた → 札を 1 段下へ */
+.dc .dst{padding:0;border-radius:0;background:none;box-shadow:none;color:inherit;letter-spacing:0}
+.dc .ds{top:34px}
+@media (max-width:860px){
+ /* 窓の閉じる印：上の帯の 메뉴 の印と同じ場所・同じ大きさ（금화 の字に重なっていた）。下から出る窓は 上の縁に線 */
+ .x3{top:3px!important;right:7px!important;width:34px!important;height:34px!important}
+ .mdl.m3 .bx3{box-shadow:0 -1px 0 #7b5b27,0 -2px 0 #000,0 -16px 30px #000b!important}
+ /* 主メニューの字：10.5px の灰色 → 少し大きく明るく */
+ #tabs button{font-size:11.5px!important}
+ #tabs button:not(.on){color:#b3a585!important}
+ /* 던전：名札の点の色を 主メニューと同じ決まりに（金＝用がある・赤＝急ぎ）。下の札の列の上の縁を ぼかす（盤が続いている） */
+ .izo .il>.dot3{background:#d8b56c!important}
+ .cor.izd{box-shadow:0 -1px 0 #000,0 -20px 22px -8px #0b0907!important}
+ /* 頭の行（별동대・본대・부대）：明るい絵の上で読めない → 暗い下敷き */
+ .dm3{overflow-x:hidden!important}  /* 下敷きが 画面の幅を 14px 押し広げて 横に揺れていた（測って見つけた。v=1247a の 부대 にも入っていた） */
+ .dm3 .dmh{position:relative;z-index:0}
+ .dm3 .dmh::before{content:"";position:absolute;left:-40px;right:-40px;top:-60px;bottom:-10px;z-index:-1;background:linear-gradient(180deg,#0b0907f5 0,#0b0907e6 78%,#0b090700)}
+ .dm3 .dmh>.n{color:#e6d9b8}
+ .dm3>.steps{position:relative;z-index:1}
+ /* 段の札（1 별동대 → 2 본대 → 3 출격）の印：字に重なる 赤い丸「!」→ 角の小さい点 */
+ .steps .dot3{top:-3px!important;right:-3px!important;min-width:9px!important;width:9px!important;height:9px!important;padding:0!important;font-size:0!important;line-height:0!important;box-shadow:0 0 0 1.5px #0b0908!important}
+ /* 부대：持っている兵種＝幅いっぱいの低い札（3 行：名前と数／먹이／顔・단련・영웅）。まだ無い兵種＝2 列の小さい札。13 種で 縦 2,750px → 約 900px */
+ .ar3 .tcs{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
+ .ar3 .tcs>.tc:not(.lock3){grid-column:1/-1;grid-template-columns:minmax(0,1fr) auto!important;min-height:0!important;padding:12px 14px 11px!important;gap:7px 10px!important}
+ .ar3 .tc:not(.lock3)>.tnm,.ar3 .tc:not(.lock3)>.tm{grid-column:1/-1}
+ .ar3 .tc:not(.lock3)>.tl{grid-column:1;min-width:0}
+ .ar3 .tc:not(.lock3)>.tbn{grid-column:2;align-self:center;justify-self:end;gap:10px!important;font-size:12px!important}
+ .ar3 .tc:not(.lock3):not(:has(>.tbn))>.tl{grid-column:1/-1}
+ .ar3 .tc .tnm{font-size:17px!important}
+ .ar3 .tc .tq{font-size:25px!important;right:14px!important;top:8px!important}
+ .ar3 .tc>.dot3{display:none!important}  /* 赤い縁と「굶주림」の字が同じ事を言っている */
+ .ar3 .tc .tl i{display:none!important}
+ .ar3 .tc .tl img{width:24px!important;height:31px!important}
+ .ar3 .tc .tl b{margin-left:5px!important;font-size:12px!important;color:#cdbf9f!important}
+ .ar3 .tc .tm b{font-size:12px}
+ .ar3 .tcs>.tc.lock3{min-height:88px!important;padding:10px 11px 9px!important;gap:3px!important}
+ .ar3 .tc.lock3 .tnm{font-size:14.5px!important}
+ .ar3 .tc.lock3 .tw{font-size:11px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .ar3 .tc.lock3 .tac{margin-top:3px!important;font-size:11px!important;white-space:nowrap;overflow:hidden}
+ /* 편성：次の段へは 上の「2 본대」があるので 頭の「본대 ▷」は出さない。조합 が無い時の空の箱は出さない。誰もいない列は 低い席に（예비 の 4 つ目が次の行へ落ちていた） */
+ .dk3 .dmh .b3i[data-go="corps"]{display:none!important}
+ .dk3 .dkf3:not(:has(small,em,span)){display:none!important}
+ .dk3 .fr3:not(:has(.fk3:not(.empty))) .fsl{flex-wrap:nowrap!important}
+ .dk3 .fr3:not(:has(.fk3:not(.empty))) .fk3.empty{flex:1 1 0!important;width:auto!important;min-width:0;height:52px!important;aspect-ratio:auto!important}
+ .dk3 .none3{color:#cdbf9f;text-shadow:0 1px 3px #000}
+ .dk3 .h4:has(+.mcs>.none3),.dk3 .mcs:has(>.none3){display:none!important}  /* 全員 편성 済みの時の「숙소 0・전원 편성됨」は出さない */
+ /* 출격 준비：比べる行を 左＝こちら・右＝敵・右端＝형세、棒は下の段に。敵の顔ぶれは 絵なしの 1 行（「적 군세」の題は 上の行と同じなので出さない） */
+ .wr3.pre>.pk3{padding:14px 14px 14px!important;gap:9px 8px!important}
+ .wr3.pre .pkh h1{font-size:24px!important}
+ .wr3.pre .pkv{grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto!important;gap:5px 10px!important;align-items:end!important;padding-top:9px;border-top:1px solid #2c2218}
+ .wr3.pre .pkv>span:first-child{grid-column:1;grid-row:1}
+ .wr3.pre .pkv>span.r:not(.bd3){grid-column:2;grid-row:1}
+ .wr3.pre .pkv>span.bd3{grid-column:3;grid-row:1;align-self:end;margin-bottom:2px}
+ .wr3.pre .pkv>.vs3{grid-column:1/-1;grid-row:2;height:6px!important}
+ .wr3.pre .pkv small{font-size:11px!important;letter-spacing:.04em!important;white-space:nowrap}
+ .wr3.pre .pkv b{font-size:21px!important}
+ .wr3.pre .pkf{gap:5px!important;padding-top:9px;border-top:1px solid #2c2218}
+ .wr3.pre .pkf>small{display:none!important}
+ .wr3.pre .pkf .fo3{padding:5px 9px!important;gap:6px!important}
+ .wr3.pre .pkf .fo3 .tbg{display:none!important}
+ /* 형세 の札：上の帯に 同じ物があるので 題の横のは出さない（行ごとの 2 つは残す）。段の札の点は 今いる段では出さない */
+ .wr3.pre .pkh>.bd3:not(.ov){display:none!important}
+ .steps button.on .dot3{display:none!important}
+ #top>.t3.raid.alert .bd3{border:0!important;background:none!important;box-shadow:none!important;padding:0!important}
+ /* 準備の 4 行：決まった説明の行は出さない（1 行目の「우세까지 …」だけ残す）。보상 の札には 題を付ける */
+ .wr3.pre .prs .pr3:nth-child(n+2) .prl small{display:none!important}
+ .wr3.pre .rw3>small{display:inline!important;font-size:11px!important;letter-spacing:.08em!important;margin-right:1px!important}
+ /* 통합맵 の下の欄：上の段（4 升）と下の段（1・2・1）の線を揃える */
+ .wm4P .wpS span{flex:1 1 23%!important}
+ .wm4P .wpS span.w2{flex:2 1 46%!important}
+ /* 명단 の札：값・지능 を 2 行に（長い数で 1 枚だけ形が崩れていた）。頭の行は 明るい灯の上なので 暗い下敷き */
+ .led .hc .hs{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:3px!important}
+ .led .hc .hs>span{display:flex;align-items:baseline;white-space:nowrap}
+ .led .hc .hs>span>.n{order:2;margin-left:auto}
+ .led .hc .hs>span>.r{order:1;margin-left:auto}
+ .led .hc .hs>span:has(>.r)>.n{margin-left:3px}
+ /* 명단 の下の表（외부에 나가 있는 히로인）：古い決まり（表は 640px 以上）で 画面が 横に 270px 動いていた → 画面の幅に収める */
+ .led .sheet{overflow-x:hidden!important}
+ .led .sheet table{min-width:0!important}
+ .led .sheet td{white-space:normal}
+ .led .sheet .hd:has(>.sortb){position:relative;z-index:0}
+ .led .sheet .hd:has(>.sortb)::before{content:"";position:absolute;left:-24px;right:-24px;top:-30px;bottom:-10px;z-index:-1;background:linear-gradient(180deg,#0b0907f2 0,#0b0907e0 80%,#0b090700)}
+ .led .sheet .hd:has(>.sortb)>.n.d{color:#d9ccac!important}
+ /* 숙소：部屋の絵は 上の帯のように（縦長の画面いっぱいに伸ばすと ぼけた壁だけになる）。札は 上から並べ、空いている席を点線で（押すと 배정）。吹き出し「…」は出さない */
+ .dr3{background:#0d0a08}
+ .dr3 .drbg{inset:0 0 auto 0!important;height:236px;background-position:center 46%!important;filter:brightness(.78) saturate(.95)!important;-webkit-mask-image:linear-gradient(180deg,#000 58%,transparent);mask-image:linear-gradient(180deg,#000 58%,transparent)}
+ .dr3.night .drbg{filter:brightness(.45) saturate(.75) hue-rotate(-10deg)!important}
+ .dr3::after{background:linear-gradient(180deg,#000b 0,#0000 150px)!important}
+ .dr3 .drf{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px!important;align-content:start;padding:40px 10px 16px!important}
+ .dr3 .drw{display:contents!important}
+ .dr3 .drw.f>*{order:1}.dr3 .drw.b>*{order:2}.dr3 .drw>.dre{order:3}
+ .dr3 .drw .dd{grid-column:1/-1}
+ /* 頭の行：1 段目＝題・部屋の段｜목록・배정、2 段目＝数（席・일과・유지비） */
+ .dr3 .drh>h1{order:1}
+ .dr3 .drh>.dlv3{order:2;min-width:0;flex:0 1 auto!important;overflow:hidden}
+ .dr3 .drh>.dlv3 b{overflow:hidden;text-overflow:ellipsis}
+ .dr3 .drh>.sp{order:3}
+ .dr3 .drh>.b3i{order:4}
+ .dr3 .drh::after{content:"";order:5;flex:0 0 100%;height:0}
+ .dr3 .drh>.n{order:6;color:#cdbf9f}
+ .dr3 .drh>.n.r{color:#ff9a86}
+ .drp .bub{display:none!important}
+ /* 숙소 の 목록：部屋を 1 列に（2 列だと 寝台の札が 幅 75px で 能力の行が入らない）。誰もいない部屋は 低く */
+ .rooms3{grid-template-columns:minmax(0,1fr)!important}
+ .dc .ds{top:25px!important;right:4px!important}
+ .rm3.vac .dc{height:78px!important}
+ .rm3 .pair{top:41%!important;font-size:10.5px!important;padding:2px 6px!important}
+ .rm3.vac .dc.empty.go{gap:2px!important;font-size:13px!important}
+ .drp.dre{display:grid;place-items:center;aspect-ratio:200/290;border:1px dashed #6b5230!important;border-radius:10px;background:#0b090799!important;color:#8a7650;animation:none!important}
+}
+
