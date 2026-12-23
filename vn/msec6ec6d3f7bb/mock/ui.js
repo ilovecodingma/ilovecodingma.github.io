@@ -330,7 +330,7 @@ function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')tt
  on('[data-jgift]',()=>{dp={t:'gh',s:'',a:String(jsel)};jsel=null;jstep='file';draw()});on('[data-jmoon]',()=>{const r=C.moonGive(S,jsel);if(r.ok){const M=C.moonOf(S);cut={img:anyCG(r.id,['fullmoon']),lb:'보름밤',t:r.nm,l:[r.dead?'버티지 못했다':`받아냈다 (${r.use})`,`오늘 밤 ${M.got} / ${M.need}`]};jsel=null;jstep='file'}res(r)});
  on('[data-tv]',()=>res(C.setTv(S,!(S.tv==null?1:S.tv))));
  on('#mclose',()=>{modal=null;if(S.over){S=C.newGame(GD,(Date.now()>>>0)%100000);save()}draw()});
- on('#reset',()=>{S=C.newGame(GD,(Date.now()>>>0)%100000);save();cur='hub';draw()});bind3(on,res);if(typeof bind3l==='function')bind3l(on,res);bind3b(on,res);bind3c(on,res);bind3e(on,res);bind3f(on,res);bind3g(on,res);bind3h(on,res);bind3k(on,res);if(typeof bind3z2==='function')bind3z2(on,res);if(typeof bind3z3==='function')bind3z3(on,res);if(typeof bind3zm==='function')bind3zm(on,res);if(typeof bind3zn==='function')bind3zn(on,res);if(typeof bind3zt==='function')bind3zt(on,res)}
+ on('#reset',()=>{S=C.newGame(GD,(Date.now()>>>0)%100000);save();cur='hub';draw()});bind3(on,res);if(typeof bind3l==='function')bind3l(on,res);bind3b(on,res);bind3c(on,res);bind3e(on,res);bind3f(on,res);bind3g(on,res);bind3h(on,res);bind3k(on,res);if(typeof bind3z2==='function')bind3z2(on,res);if(typeof bind3z3==='function')bind3z3(on,res);if(typeof bind3zm==='function')bind3zm(on,res);if(typeof bind3zn==='function')bind3zn(on,res);if(typeof bind3zt==='function')bind3zt(on,res);if(typeof bind3zu==='function')bind3zu(on,res)}
 
 /* ===== v3 ===== */
 
@@ -2942,7 +2942,9 @@ V3P.gate=()=>{const used=S.gateD===S.day,AL=S.alien||[],cap=C.alienCap(S),ids=Ob
   <div class="wkh alh"><h2>포로방</h2><span class="n">${AL.length} / ${cap}</span></div><div class="alL">${al}</div></div>`,'sor3 dn3')};
 /* 암시장：棚＝던전。棚の絵は今ある店の絵（BM_*）を産地に割り振る */
 const BMSTALL={bk:{nm:'브로커',gd:'아이',bg:'BM_girl'},fang:{bg:'BM_troop'},wood:{bg:'BM_drug'},lamp:{bg:'BM_food'},ash:{bg:'BM_gear'},sea:{bg:'BM_girl'},crown:{bg:'BM_girl'},sell:{nm:'판다',bg:'BM_girl'}};
-/* 品の札の印（線の印）。本番の品の絵が来たら BMART に 1 行ずつ足す（開発へ頼む：束 J） */
+/* 品の絵（束 J・12/23 受け取り）。品 → 絵の名は BMIT の 1 行。絵が無い品だけ下の線の印（BMGL）に落ちる。絵の作り直しは tools/build_item_art.py */
+const BMIT=o=>({heal:'it_heal',condbuff:'it_tame',intkeep:'it_daze',reset:'it_reset',dish:'it_dish',ext:'it_extract',liq:'it_liquor',stone:'it_stone',gun:'it_gun'})[o.k]||(o.k==='tdrug'?(o.tr==='거유'?'it_milk':'it_fert'):o.k==='gear'?({w:'it_weapon',a:'it_armor',c:'it_acc'})[o.sl]||'':o.k==='troop'?(o.tk==='gun'?'it_gun':'it_merc'):''),
+ BMART=o=>{const n=BMIT(o);return n?'cg/x_item/'+n+'.webp':''};
 const BMGL={heal:'potion',condbuff:'potion',intkeep:'potion',reset:'potion',tdrug:'potion',ext:'potion',liq:'bottle',dish:'dish',gun:'blade',gear:'blade',stone:'gem',troop:'helm'};
 Object.assign(IC,{potion:'<path d="M10 3h4M10.5 3v5.2L6.4 16a3.2 3.2 0 0 0 2.9 4.9h5.4a3.2 3.2 0 0 0 2.9-4.9L13.5 8.2V3"/><path d="M8 14.5h8"/>',bottle:'<path d="M10 2.5h4v3.2c0 1 .5 1.6 1.2 2.4.8.9 1.3 1.8 1.3 3.2V20a1.5 1.5 0 0 1-1.5 1.5h-6A1.5 1.5 0 0 1 7.5 20v-8.7c0-1.4.5-2.3 1.3-3.2.7-.8 1.2-1.4 1.2-2.4z"/><path d="M7.5 13h9M7.5 17h9"/>',dish:'<path d="M2.5 18.5h19M4.5 18.5a7.5 7.5 0 0 1 15 0M12 8.5V7"/><circle cx="12" cy="5.8" r="1.2"/>',blade:'<path d="M19.5 4.5 9 15M19.5 4.5h-4.2L6.8 13M19.5 4.5v4.2L11 17.2M5.5 13.5l5 5M4 20l3.3-3.3"/>',gem:'<path d="M7 4h10l4 5.5-9 11-9-11z"/><path d="M3 9.5h18M9.5 4 8 9.5l4 11 4-11L14.5 4"/>',helm:'<path d="M5 13a7 7 0 0 1 14 0v5.5h-4.5V13h-5v5.5H5z"/><path d="M12 6V3.5"/>'});
 const BMPOS={BM_girl:'50% 66%',BM_food:'50% 46%',BM_troop:'50% 30%',BM_gear:'50% 34%',BM_drug:'50% 52%'};   /* 帯に切る時に主役が入る位置 */
@@ -2960,7 +2962,7 @@ function bm3t(){const B=C.bmOf(S,GD),J=[...S.jail,...S.pen].sort((a,b)=>C.value(
  const panel=`<aside class="bmp"><i class="bmpi" style="${pic}"></i><div class="bmpn ${s?'q'+s:''} ${land?'':'nl'}">${land?`<i class="bmpl" style="background-image:url(${land})"></i>`:''}<span class="bmpw">${D?`<em>${D.nm}</em>`:''}${who}</span>${rel}</div></aside>`;
  const girls=G.length?`<div class="mcs big">${G.map(o=>{const c=gc(o.k==='pack'?mimg('bundle'):codeCG(o.id,['BM2_cageM'])||P(o.id),CFG.tier[o.t].cl,o.nm,N(o.g)+' G',`data-bmbuy="${o.i}"`,S.gold<o.g);return o.k==='pack'?c.replace(' alt=""',' alt=""'+mfb('bundle')):c}).join('')}</div>`:'';
  const XG=[];X.forEach(o=>{const k=o.nm+'|'+o.g+'|'+(o.note||''),g=XG.find(x=>x.k===k);g?g.n++:XG.push({k,o,n:1})});   /* 同じ品・同じ値はまとめて ×n */
- const goods=XG.length?`<div class="shelf sh2">${XG.map(({o,n})=>`<button class="sh ${S.gold<o.g?'off':''}" data-bmbuy="${o.i}" title="${(o.note||'').replace(/"/g,'')}"><i class="shi g-${BMGL[o.k]||'bag'}">${ic(BMGL[o.k]||'bag',30)}</i>${n>1?`<em class="shn n">×${n}</em>`:''}<b>${o.nm}</b><small>${o.note||''}</small><span class="n">${GOLDI}${N(o.g)}${o.g0?` <s>${N(o.g0)}</s>`:''}</span></button>`).join('')}</div>`:'';
+ const goods=XG.length?`<div class="shelf sh2">${XG.map(({o,n})=>`<button class="sh ${S.gold<o.g?'off':''}" data-bmbuy="${o.i}" title="${(o.note||'').replace(/"/g,'')}">${BMART(o)?`<i class="shi pic" style="background-image:url(${BMART(o)})"></i>`:`<i class="shi g-${BMGL[o.k]||'bag'}">${ic(BMGL[o.k]||'bag',30)}</i>`}${n>1?`<em class="shn n">×${n}</em>`:''}<b>${o.nm}</b><small>${o.note||''}</small><span class="n">${GOLDI}${N(o.g)}${o.g0?` <s>${N(o.g0)}</s>`:''}</span></button>`).join('')}</div>`:'';
  return `<div class="bm3 bm3t"><div class="bmh" style="${pic}"><div class="bmt"><h1>암시장</h1><span class="bmst" title="">${'◆'.repeat((B.st||0)+1)}${'◇'.repeat(4-(B.st||0))}</span><span class="n">새 물건 D-${5-(S.day-1)%5}</span>${S.gateSold?`<span class="n r">다른 던전 +${Math.round((S.gateSold||0)/60*100)}%</span>`:''}</div>
    <div class="bmtabs">${[...ids,'sell'].map(tab).join('')}</div></div>
   <div class="bmw"><div class="bmb">${info}${bmc==='sell'?`<div class="mcs">${J.map(u=>gc(jimg(u),T(u).cl,u.nm,N(C.bmSellQuote(S,u))+' G',`data-bmsell2="${u.u}"`)).join('')||'<i class="none3">—</i>'}</div>`:(girls+goods)||'<i class="none3">—</i>'}</div>${panel}</div></div>`}
@@ -2968,6 +2970,158 @@ SCR.bm=bm3t;
 /* 場所の背景：암시장 の絵は「복면 쓴 여자가 우리에 묶여 있는」絵（BM_girl）。12/23 ユーザー：BM_market（3 人が座っている市）より前の絵が良い。환락가 の絵（BG33）は使わない */PLBG.bm='BM_girl';POPBG.bm='BM_girl';
 function bind3zt(on,res){
  on('[data-dsel]',b=>{const id=b.dataset.dsel;dnSel=dnSel===id?'':id;draw()});
+}
+
+/* ── 12/23 통합맵（企画_他ダンジョンと勢力_全体地図.md §6・【確】形／【案】置き方・数）
+   世界 1 枚：필드（入れる所＝감옥・勝った 귀족령）・出撃先（지상・변방 던전）・店（암시장）・上納先（마왕성）を札で置き、道でつなぐ。
+   形＝段々に深くなる（左上＝地上、右下＝마왕성）。변방 던전 は その門が有る 필드 の下にぶら下がる（門は 작위 ごとに 1 つ）。
+   札を押す＝選ぶ → 下の帯に その場所の様子と押し物（던전 약탈 と同じ文法）。휴대폰 は縦（下へ送る＝深く）。
+   台帳：core の LAND（귀족령 の 필드。足す時は 1 行）＋ DUN。絵は WART（cg/x_world/）。勝った領地は「진입」で その 필드（下の SCR.land）へ。 */
+Object.assign(WART,{count:'cg/x_world/land_count.webp',marq:'cg/x_world/land_marq.webp',duke:'cg/x_world/land_duke.webp',map:'cg/x_world/map_base.webp'});
+/* 置き方（単位＝舞台の幅の 1/100）。列 c＝深さ（0 감옥 … 5 공작령・6 마왕성）、段 r＝0 上（지상・암시장）／1 필드／2 변방 던전 */
+const WMG={W:11.8,TH:6.64,H:9.3,X:c=>1.2+14.2*c,Y:(r,c)=>r===0?1.2:r===1?15.4+2.2*c:27.6+2.2*c};
+let wmSel='home';
+const wmPay=()=>30-S.day%30;
+function wmNodes(){const L=[],T=S.title,vn=C.vaultNow(S),co=C.coalOf(S),away=(S.sortieT||0)>C.now(S),trL=30-(S.day-1)%30,
+  hot=!S.B&&T<5&&(S.pending||(S.stage===0&&S.raidD<=7));
+ L.push({id:'sky',c:0,r:0,nm:'지상',img:BGI('BG30'),pos:'50% 32%',sub:away?'출격 중':co.on?'연합':'약탈지',chip:co.on?'연합':'',cc:'r'});
+ L.push({id:'bm',c:1,r:0,nm:'암시장',img:BGI('BM_girl'),pos:'50% 62%',sub:'새 물건 D-'+(5-(S.day-1)%5)});
+ L.push({id:'home',c:0,r:1,nm:'감옥',img:BGI('PL_jail'),pos:'50% 45%',cls:'own',badge:'본거지',bc:'own',sub:CFG.titles[Math.min(T,6)]});
+ C.LAND.forEach((w,i)=>{const n=w.t,o=C.landOf(S,w.id),own=o.own,nx=!own&&T===i,foe=CFG.foes[i],nw=own&&(S.landNew||0)===n;
+  L.push({id:w.id,c:n,r:1,nm:w.nm,img:WART[w.id],pos:'50% 42%',cls:own?'own':nx?'foe'+(hot?' hot':''):'far',
+   badge:own?(o.seat?'직할':o.gov?'위임':'공석'):'',bc:own?(o.seat?'own':o.gov?'gov':'emp'):'',
+   sub:own?(o.gov?o.gov.nm:CFG.titles[n]+'령'):foe[1],
+   chip:nw?'NEW':own?(o.seat&&vn>0?'+'+N(vn):''):nx?(S.pending?'습격':S.stage===1?'침공':'D-'+S.raidD):CFG.titles[i],cc:nw?'nw':own?'g':nx?(S.pending||S.stage===1||S.raidD<=7?'r':''):'key'})});
+ L.push({id:'throne',c:6,r:1,nm:'마왕성',img:BGI('BG42'),pos:'50% 40%',cls:T>=6?'own':'thr',sub:'상납 '+S.quota.done+' / '+C.quotaNeed(S),chip:'D-'+trL,cc:trL<=5&&S.quota.done<C.quotaNeed(S)?'r':''});
+ Object.keys(C.DUN).forEach(id=>{const D=C.DUN[id],op=C.dunOpen(S,id),sh=op&&C.dunShut(S,id);
+  L.push({id,c:D.t,r:2,nm:D.nm,img:WART[id]||BGI('BG38'),pos:(typeof DUNPOS!=='undefined'&&DUNPOS[id])||'50% 30%',cls:op?'dun':'far dun',gr:D.gr,st:D.st,sub:D.sp,chip:sh?'닫힘':op?'':CFG.titles[D.t],cc:sh?'r':'key'})});
+ return L}
+function wmInfo(n){const T=S.title,tr=Object.values(S.troops||{}).reduce((a,b)=>a+(b||0),0);
+ if(n.id==='home')return{nm:'감옥',tags:[['본거지','wtg own']],st:[['작위',CFG.titles[Math.min(T,6)]],['감옥',S.jail.length+' / '+CFG.jailCap],['숙소',S.dorm.length+' / '+C.dormCap(S)],['소모품',N(C.penN(S,'o'))],['병력',N(tr)]],acts:[['진입','data-go="hub"',1]]};
+ if(n.id==='sky'){const co=C.coalOf(S),al=Math.max(0,...Object.keys(C.GUILDS).map(g=>C.alertOf(S,g))),away=(S.sortieT||0)>C.now(S);
+  return{nm:'지상',tags:away?[['출격 중','wtg go']]:[],st:[['길드',Object.keys(C.GUILDS).length],['경계',al,al>=30?'r':''],['연합',co.on?co.L.length+'길드':'—',co.on?'r':'']],acts:[['지상 약탈','data-pp="sor"',1]]}}
+ if(n.id==='bm'){const ids=Object.keys(C.DUN),op=ids.filter(id=>C.dunOpen(S,id)&&!C.dunShut(S,id)).length;
+  return{nm:'암시장',tags:[['중립 지대','wtg']],st:[['새 물건','D-'+(5-(S.day-1)%5)],['좌판',(op+1)+' / '+(ids.length+1)]],acts:[['암시장','data-go="bm"',1]]}}
+ if(n.id==='throne'){const nd=C.quotaNeed(S),left=30-(S.day-1)%30;
+  return{nm:'마왕성',tags:[],st:[['상납',S.quota.done+' / '+nd,S.quota.done>=nd?'k':''],['기한','D-'+left,left<=5&&S.quota.done<nd?'r':''],['공격성',Math.round(S.aggr),S.aggr>=60?'r':'']],acts:[['상납','data-pp="trib"',1]]}}
+ const wi=C.LAND.findIndex(w=>w.id===n.id);
+ if(wi>=0){const w=C.LAND[wi],k=w.t,foe=CFG.foes[wi],o=C.landOf(S,w.id),D=C.DUN[w.dun],vn=C.vaultNow(S);
+  if(o.own)return{nm:w.nm,tags:[[o.seat?'직할':o.gov?'위임':'공석','wtg '+(o.seat?'own':o.gov?'gov':'emp')]],
+    st:[['영주',o.seat?'간수장':o.gov?o.gov.nm:'—'],...(o.gov?[['충성',o.gov.loy,o.gov.loy<80?'r':'']]:[]),['수입',(o.inc?'+':'')+N(o.inc)+' G',o.inc?'k':''],['수입일','D-'+wmPay()],...(o.seat?[['공물',N(vn)+' G',vn?'y':'']]:[]),...(D?[['던전 게이트',D.nm]]:[])],
+    acts:[['진입',`data-land="${w.id}"`,1],...(vn>0&&o.seat?[['수금','data-vault="1"',0]]:[])]};
+  if(T===wi){const O=C.warOdds(S);
+   return{nm:w.nm,tags:[['적','wtg foe']],st:[['영주',foe[1]],['선봉',foe[0]],[S.stage===1?'침공':'습격',S.pending?'방어전':S.stage===1?'가능':'D-'+S.raidD,S.pending||S.raidD<=7?'r':''],['승산',O.band,BANDC[O.band]||'']],acts:[['전쟁','data-go="deck"',1]]}}
+  return{nm:w.nm,key:CFG.titles[wi],tags:[['적','wtg foe']],st:[['영주',foe[1]],['선봉',foe[0]]],acts:[]}}
+ const D=C.DUN[n.id];
+ if(D){const op=C.dunOpen(S,n.id),d=C.dunSt(S,n.id),tags=[[D.gr,'dgr n'],[C.DUNST[D.st],'dst '+DUNSTC[D.st]]];
+  if(!op)return{nm:D.nm,key:CFG.titles[D.t],tags,st:[['던전주',D.lord],['종족',D.sp],['전리품','+'+N(D.loot)+' G']],acts:[]};
+  const q=C.gateQuote(S,n.id),v=dunVd(q),sh=C.dunShut(S,n.id);
+  return{nm:D.nm,tags,st:[['던전주',D.lord],['종족',D.sp],['전력',N(q.pw)],['승산',v[0],v[1]==='v0'?'r':'k'],['전리품','+'+N(q.loot)+' G'],sh?['좌판','닫힘 D-'+((d.shut||0)-S.day),'r']:['거래',d.rel||0],['약탈',(d.n||0)+'회']],acts:[['던전 약탈',`data-wgate="${n.id}"`,1],['좌판',`data-wbm="${n.id}"`,0]]}}
+ return{nm:n.nm,tags:[],st:[],acts:[]}}
+SCR.world=()=>{const ids=Object.keys(C.DUN),open=ids.filter(id=>C.dunOpen(S,id)).length,T=S.title,L=wmNodes(),G=WMG,f=v=>(+v).toFixed(2);
+ const sel=L.find(n=>n.id===wmSel)||L.find(n=>n.id==='home');wmSel=sel.id;
+ const node=n=>`<button class="wn r${n.r} c${n.c} ${n.cls||''} ${wmSel===n.id?'sel':''}" data-wsel="${n.id}" style="--x:${f(G.X(n.c))};--y:${f(G.Y(n.r,n.c))};--c:${n.c}" aria-label="${n.nm}" aria-pressed="${wmSel===n.id}"><i class="wni" style="background-image:url(${n.img});background-position:${n.pos||'50% 40%'}"></i>${/\bfar\b/.test(n.cls||'')?`<i class="wnk">${dunKey}</i>`:''}${n.gr?`<span class="wng"><b class="dgr n">${n.gr}</b><em class="dst ${DUNSTC[n.st]}">${C.DUNST[n.st]}</em></span>`:''}${n.badge?`<em class="wnb ${n.bc||''}">${n.badge}</em>`:''}${n.chip?`<em class="wnc ${n.cc||''}">${n.chip}</em>`:''}<span class="wnp"><b>${n.nm}</b>${n.sub?`<small>${n.sub}</small>`:''}</span></button>`;
+ /* 道：鎖（감옥→귀족령→마왕성）・門（필드→その 변방 던전）・地上・암시장。こちらの物＝金、次の相手＝赤（期日が近いと動く）、まだ先＝暗い */
+ const P=[],seg=(x1,y1,x2,y2,c)=>P.push(`<path class="b" d="M${f(x1)} ${f(y1)}L${f(x2)} ${f(y2)}"/><path class="l ${c}" d="M${f(x1)} ${f(y1)}L${f(x2)} ${f(y2)}"/>`),
+  hot=!S.B&&T<5&&(S.pending||(S.stage===0&&S.raidD<=7));
+ for(let c=0;c<6;c++)seg(G.X(c)+G.W,G.Y(1,c)+G.TH/2,G.X(c+1),G.Y(1,c+1)+G.TH/2,c<T?'own':c===T?(hot?'foe hot':'foe'):'far');
+ ids.forEach(id=>{const c=C.DUN[id].t;seg(G.X(c)+G.W/2,G.Y(1,c)+G.H,G.X(c)+G.W/2,G.Y(2,c),C.dunOpen(S,id)?(C.dunShut(S,id)?'shut':'own'):'far')});
+ seg(G.X(0)+G.W/2,G.Y(0,0)+G.H,G.X(0)+G.W/2,G.Y(1,0),'own');seg(G.X(1)+1.6,G.Y(0,1)+G.H,G.X(0)+G.W-1.6,G.Y(1,0),'own');
+ const I=wmInfo(sel),far=/\bfar\b/.test(sel.cls||''),
+  tg=I.tags.map(([t,c])=>`<em class="${c}">${t}</em>`).join(''),
+  st=I.st.map(([l,v,c])=>`<span><small>${l}</small><b class="${c||''}">${v}</b></span>`).join(''),
+  ac=I.acts.map(([l,a,p])=>`<button class="btn ${p?'m':''}" ${a}>${l}</button>`).join('');
+ const det=`<div class="wmD ${far?'far':''}"><i class="wmDi" style="background-image:url(${sel.img});background-position:${sel.pos||'50% 40%'}"></i>${far?`<span class="wmDk">${dunKey}<b>${I.key||''}</b></span>`:''}<div class="wmDb"><div class="wmDn"><b>${I.nm}</b>${tg}</div><div class="wmDs">${st}</div><div class="wmDa">${ac}</div></div></div>`;
+ const bar=`<div class="wmA"><span class="wmAn"><b>${I.nm}</b>${tg}</span><span class="wmAs">${st}</span><span class="wmAb">${ac}</span></div>`;
+ return `<div class="wm3" style="background-image:url(${WART.map})"><div class="wmh"><h1>통합맵</h1><span class="n"><small>작위</small>${CFG.titles[Math.min(T,6)]}</span><span class="n"><small>영지</small>${Math.min(5,T)} / 5</span><span class="n"><small>문</small>${open} / ${ids.length}</span></div>
+  <div class="wmV"><div class="wmS"><i class="wmO" style="width:${f(Math.min(100,G.X(Math.min(T,6))+G.W+3.4))}cqw"></i><i class="wmF" style="left:${f(Math.min(96,G.X(Math.min(T+1,6))+G.W+1))}cqw"></i><svg class="wml" viewBox="0 0 100 50" preserveAspectRatio="none" aria-hidden="true">${P.join('')}</svg>${L.map(node).join('')}${det}</div></div>${bar}</div>`};
+SUB.world='hub';PLBG.world='BG40';if(typeof BGMSCR!=='undefined')BGMSCR.world=BGMSCR.hub;
+
+/* ═══ 12/23 영지 필드（ユーザー「남작령 이기면 이게 또 맵이 있어야해」「영지 가지게 하라는 거」）═══
+   勝った 귀족령 ＝自分の領地。통합맵 から入ると、감옥 と同じ 조감도 で その領地の部屋が並ぶ。
+   部屋の台帳 LFR：1 行＝1 部屋（k・名前・升 PC／휴대폰・絵）。絵は 감옥 の 조감도 と同じ絵の束（cg/x_iso）を使う。
+   その土地だけの部屋（고치 창고・덫의 회랑 …）は絵が来たら行を足す（素材リクエスト 束 K）。
+   どの部屋も今ある決まりへつながる：영주관＝任せる・通う／공물 창고＝수금／주둔지＝부대／던전 게이트＝던전 약탈／관문＝次の相手・次の領地 */
+const LFR=[
+ {k:'lord',nm:'영주관',rc:[0,0],m:[0,0],art:'room'},
+ {k:'trib',nm:'공물 창고',rc:[1,-1],m:[1,-1],art:'_vault'},
+ {k:'garr',nm:'주둔지',rc:[1,1],m:[1,1],art:'army'},
+ {k:'dgate',nm:'던전 게이트',rc:[2,-2],m:[3,-1],art:'gate'},
+ {k:'yard',nm:'',rc:[2,0],m:[2,0],art:'_cor'},
+ {k:'pass',nm:'관문',rc:[2,2],m:[3,1],art:'sor'}];
+let landCur=(typeof IZQ!=='undefined'&&IZQ.get('land'))||'baron';
+function landIso(mob){const rank=Math.max(0,Math.min(6,S.title|0)),T=ITH[rank],UA=(typeof izArtPick==='function'&&izArtPick(rank))||{},ZB=-4.6;let svg='',minX=1e9,maxX=-1e9,minY=1e9,maxY=-1e9;const hot=[],gl=[];
+ const ext=p=>{minX=Math.min(minX,p[0]);maxX=Math.max(maxX,p[0]);minY=Math.min(minY,p[1]);maxY=Math.max(maxY,p[1])};
+ LFR.map(R=>({R,rc:mob?R.m:R.rc})).sort((a,b)=>a.rc[0]-b.rc[0]||a.rc[1]-b.rc[1]).forEach(({R,rc})=>{const[r,c]=rc,[x0,y0]=icell(r,c),z=0,ua=UA[R.art],o=ip(x0,y0,z);
+  let g=ibox(x0,y0,ZB,IA,IA,z-ZB,T.cor,{l:imul(T.rock,.92),r:imul(T.rock,.6),t:T.cor})+iwx(x0,y0+IA,ZB,irc(0,0,IA,z-ZB,'url(#iw-strata)')+irc(0,0,IA,z-ZB,'url(#icl)'))+iwy(x0+IA,y0,ZB,irc(0,0,IA,z-ZB,'url(#iw-strata)')+irc(0,0,IA,z-ZB,'url(#icl)'))+ifl(x0,y0,z,irc(0,0,IA,IA,'url(#if-flag)'));
+  if(ua){g+=`<image href="${izArtSrc(ua.f)}" x="${f1(o[0]+ua.dx)}" y="${f1(o[1]+ua.dy)}" width="${f1(ua.w)}" height="${f1(ua.h)}" preserveAspectRatio="none"/>`;(ua.l||[]).forEach(L=>gl.push([o[0]+ua.dx+L[0]*ua.w,o[1]+ua.dy+L[1]*ua.h,L[2]*ua.w,L[3]]))}
+  svg+=`<g class="iu" data-u="${R.k}">${g}</g>`;
+  ext([o[0],o[1]+(ua?ua.dy:-60)]);ext(ip(x0+IA,y0,z));ext(ip(x0,y0+IA,z));ext(ip(x0+IA,y0+IA,z-3.4));
+  const pl=ip(x0,y0+IA,z),pr=ip(x0+IA,y0,z),pt=ip(x0,y0,z),pb=ip(x0+IA,y0+IA,z);hot.push({R,l:pl[0],r:pr[0],t:pt[1],b:pb[1]})});
+ const pad=22;minX-=pad;maxX+=pad;minY-=pad+(mob?70:34);maxY+=4;const W=maxX-minX,H=maxY-minY;
+ return{svg:`<svg class="lfs" viewBox="${f1(minX)} ${f1(minY)} ${f1(W)} ${f1(H)}" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${IDEFS(T)}${svg}</svg>`,hot,gl,minX,minY,W,H}}
+/* 部屋の札：名前＋今の数（押す前に分かる）。a＝押した時の属性 */
+function landRoom(o,k){const L=o.L,T=S.title,D=C.DUN[L.dun],nxL=C.LAND.find(x=>x.t===L.t+1);
+ if(k==='lord')return{a:`data-pp="fief:${L.id}"`,st:o.seat?'직할':o.gov?`${o.gov.nm} <b class="n ${o.gov.loy<80?'r':''}">${o.gov.loy}</b>`:'공석',c:o.seat?'own':o.gov?'gov':'emp'};
+ if(k==='trib'){const v=C.vaultNow(S);return{a:'data-pp="vault"',st:v>0?`${GOLDI}<b class="n">+${N(v)}</b>`:`D-${wmPay()}`,c:v>0?'gold':''}}
+ if(k==='garr'){const tr=Object.values(S.troops||{}).reduce((a,b)=>a+(b||0),0);return{a:'data-go="army"',st:`병력 <b class="n">${N(tr)}</b>`}}
+ if(k==='dgate'){if(!D||!C.dunOpen(S,L.dun))return null;const q=C.gateQuote(S,L.dun),v=dunVd(q),sh=C.dunShut(S,L.dun);return{a:`data-wgate="${L.dun}"`,st:`${D.nm} <em class="vd ${v[1]}">${v[0]}</em>`,c:sh?'':''}}
+ if(k==='pass'){if(o.seat&&T<5){const foe=CFG.foes[T],hot=S.pending||S.stage===1||S.raidD<=7;return{a:'data-go="deck"',st:`${foe[1]} <b class="n ${hot?'r':''}">${S.pending?'습격':S.stage===1?'침공':'D-'+S.raidD}</b>`,c:hot?'red':''}}
+  if(nxL&&T>=nxL.t)return{a:`data-land="${nxL.id}"`,st:nxL.nm};
+  return{a:'data-pp="trib"',st:'마왕성'}}
+ return null}
+SCR.land=()=>{let o=C.landOf(S,landCur);if(!o||!o.own){const f=C.LAND.filter(x=>S.title>=x.t).pop();if(!f){cur='world';return SCR.world()}landCur=f.id;o=C.landOf(S,landCur)}
+ const L=o.L,mob=MOB(),B=landIso(mob),px=v=>f1((v-B.minX)/B.W*100),py=v=>f1((v-B.minY)/B.H*100),D=C.DUN[L.dun];
+ if((S.landNew||0)===L.t)S.landNew=0;
+ const rooms=B.hot.map(h=>{const R=h.R,x=R.nm?landRoom(o,R.k):null;if(!x)return '';const w=h.r-h.l,hh=h.b-h.t;
+  return `<button class="lfh" ${x.a} aria-label="${R.nm}" style="left:${px(h.l)}%;top:${py(h.t-hh*.7)}%;width:${f1(w/B.W*100)}%;height:${f1(hh*1.7/B.H*100)}%"><svg viewBox="0 0 100 85" preserveAspectRatio="none" aria-hidden="true"><polygon points="50,36 99,60 50,84 1,60"/></svg></button><button class="lfp ${x.c||''}" ${x.a} style="left:${px((h.l+h.r)/2)}%;top:${py(mob?h.t-hh*.3:h.b+hh*.2)}%"><b>${R.nm}</b><small>${x.st}</small></button>${mob?'':x.c==='gold'?`<button class="lfc" ${x.a} aria-label="수금" style="left:${px((h.l+h.r)/2)}%;top:${py(h.t+hh*.1)}%"><img src="cg/x_iso/ic_gold.webp" alt=""></button>`:x.c==='emp'?`<button class="lfc ex" ${x.a} aria-label="공석" style="left:${px((h.l+h.r)/2)}%;top:${py(h.t-hh*.5)}%"><b>!</b></button>`:''}`}).join('');
+ const glow=B.gl.map(g=>`<i class="lfg" style="left:${px(g[0])}%;top:${py(g[1])}%;width:${f1(g[2]*2.6/B.W*100)}%;--c:${g[3]}"></i>`).join('');
+ const prev=C.LAND.find(x=>x.t===L.t-1),next=C.LAND.find(x=>x.t===L.t+1&&S.title>=x.t);
+ return `<div class="lf3 ${mob?'mob':''}"><i class="lfbg" style="background-image:url(${WART[L.id]})"></i>
+  <div class="lfT"><button class="wmB in" data-go="world" aria-label="통합맵"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/></svg><span>지도</span></button>
+   <span class="lfN"><small>${CFG.titles[L.t]}령</small><b>${L.nm}</b><em class="wtg ${o.seat?'own':o.gov?'gov':'emp'}">${o.seat?'직할':o.gov?'위임':'공석'}</em></span>
+   <span class="lfC"><span class="n"><small>영주</small>${o.seat?'간수장':o.gov?o.gov.nm:'—'}</span><span class="n ${o.inc?'k':''}"><small>수입</small>${o.inc?'+':''}${N(o.inc)} G</span><span class="n"><small>수입일</small>D-${wmPay()}</span></span>
+</div>
+  ${prev?`<button class="lfX l" data-land="${prev.id}">${ic('next',14)}<span><small>${CFG.titles[prev.t]}령</small><b>${prev.nm}</b></span></button>`:`<button class="lfX l" data-go="hub">${ic('next',14)}<span><small>본거지</small><b>감옥</b></span></button>`}${next?`<button class="lfX r" data-land="${next.id}"><span><small>${CFG.titles[next.t]}령</small><b>${next.nm}</b></span>${ic('next',14)}</button>`:''}
+  <div class="lfV2"><div class="lfw" style="--ar:${f1(B.W/B.H*1000)/1000}">${B.svg}${glow}${rooms}</div></div></div>`};
+SUB.land='hub';PLBG.land='BG40';if(typeof BGMSCR!=='undefined')BGMSCR.land=BGMSCR.hub;
+
+/* 영주관：その領地を誰が治めるか。직할＝간수장 本人／前の領地＝忠誠 80 以上の女魔族に 위임。名前を押す＝その女魔族の窓（밤・하사）＝通う */
+V3P.fief=()=>{const o=C.landOf(S,dp.s)||C.landOf(S,landCur),L=o.L,D=(S.demons||[]).slice().sort((a,b)=>(+b.fief===L.t)-(+a.fief===L.t)||b.loy-a.loy),pv=250*Math.max(1,S.title),lname=t=>{const x=C.LAND.find(l=>l.t===+t);return x?x.nm:''};
+ const row=d=>{const here=+d.fief===L.t,oth=d.fief&&!here;return `<div class="alr fr ${here?'on':''}"><button class="alN" data-pp="dm::${d.id}"><em class="wtg ${d.noble?'own':''}">${d.noble?'귀족':'선봉'}</em><b>${d.nm}</b>${ic('next',12)}</button><span class="alg ly ${d.loy>=80?'ok':''}" title="충성"><i style="width:${Math.max(0,Math.min(100,d.loy))}%"></i><u></u></span><span class="n alo ${d.loy<80?'r':''}">${d.loy}</span><span class="ala">${oth?`<em class="wtg gov">${lname(d.fief)}</em>`:''}${o.seat&&!d.fief?'':`<button class="btn ${d.fief||d.loy<80?'':'m'}" data-fiefset="${d.id}:${L.t}">${d.fief?'회수':d.loy<80?`위임<small class="n ky">충성 80</small>`:`위임<small class="n">+${N(pv)} G</small>`}</button>`}</span></div>`};
+ return box3(`<div class="sorR dnR">${xbtn('data-pp=""')}<div class="wkh"><h1>영주관</h1><span class="n"><small>${CFG.titles[L.t]}령</small>${L.nm}</span><em class="wtg ${o.seat?'own':o.gov?'gov':'emp'}">${o.seat?'직할':o.gov?'위임':'공석'}</em><span class="n ${o.inc?'k':''}"><small>수입</small>${o.inc?'+':''}${N(o.inc)} G</span></div>
+  <div class="lfL"><i class="lfLi" style="background-image:url(${WART[L.id]})"></i><span><small>영주</small><b>${o.seat?'간수장':o.gov?o.gov.nm:'—'}</b></span>${o.gov?`<span><small>충성</small><b class="n ${o.gov.loy<80?'r':''}">${o.gov.loy}</b></span>`:''}<span><small>수입일</small><b class="n">D-${wmPay()}</b></span></div>
+  <div class="alL">${D.length?D.map(row).join(''):'<div class="alE"><i></i><i></i></div>'}</div></div>`,'sor3 dn3 fief3')};
+POPBG.fief='BG42';
+/* 공물 창고：領地の上がりが日割りで積もる。수금＝今たまっている分を受け取る（取らなくても 수입일 に残りが入る） */
+V3P.vault=()=>{const M=C.landMonth(S),v=C.vaultNow(S),KN={seat:'직할',gov:'위임',trib:'조공'},KC={seat:'own',gov:'gov',trib:'t'};
+ return box3(`<div class="sorR dnR">${xbtn('data-pp=""')}<div class="wkh"><h1>공물 창고</h1><span class="n"><small>수입일</small>D-${wmPay()}</span><span class="n k"><small>한 달</small>+${N(M.sum)} G</span></div>
+  <div class="vtB"><i class="vtI" style="background-image:url(cg/x_iso/u1_vault.webp)"></i><span class="vtN"><small>공물</small><b class="n">${GOLDI}${N(v)}<small class="n">/ ${N(M.sum)}</small></b><i class="vtG"><i style="width:${Math.round((S.day%30)/30*100)}%"></i></i></span><button class="btn m vtGo" data-vault="1">수금</button></div>
+  <div class="alL">${M.rows.map(r=>`<div class="alr vr"><b>${r.nm}</b><span class="vrW">${r.k==='trib'?`<em class="dst t">조공</em>`:`<em class="wtg ${KC[r.k]}">${KN[r.k]}</em>`}${r.who?`<small>${r.who}</small>`:''}</span><span class="n vrG">+${N(r.g)} G</span></div>`).join('')||'<div class="alE"><i></i><i></i></div>'}</div></div>`,'sor3 dn3 vault3')};
+POPBG.vault='BG42';
+/* 領地を手に入れた時：1 度だけ専用の場面（작위 が上がった次の描き直し）。絵が奥からゆっくり寄り、題・得た物 3 つ・「진입」。
+   閉じても その領地に立っている。통합맵 の札と「지도」に NEW、初めて入ると消える。戦闘の結果の流れは触らない（작위 の変化を見るだけ） */
+V3P.landnew=()=>{const L=C.LAND.find(x=>x.id===dp.s)||C.LAND[0],D=C.DUN[L.dun],nx=C.LAND.find(x=>x.t===L.t+1),inc=C.DOMG*Math.max(1,S.title);
+ const gain=[[`<img class="gi" src="cg/x_iso/ic_gold.webp" alt="">`,'수입',`+${N(inc)} G`,'달마다'],...(D?[[ic('war',20),'던전 게이트',D.nm,`${D.gr} · ${C.DUNST[D.st]}`]]:[]),[ic('next',20),'관문',nx?nx.nm:'마왕성',nx?CFG.titles[nx.t]+'령':'']];
+ return `<div class="mdl m3 lnwM"><div class="lnw"><i class="lnwI" style="background-image:url(${WART[L.id]})"></i><i class="lnwV"></i>
+  <div class="lnwT"><small>영지 획득</small><em>${CFG.titles[L.t]}령</em><h1>${L.nm}</h1><i class="lnwL"></i></div>
+  <div class="lnwG">${gain.map(([icn,l,v,x],k)=>`<span style="--d:${.55+k*.14}s"><i>${icn}</i><small>${l}</small><b>${v}</b>${x?`<em>${x}</em>`:''}</span>`).join('')}</div>
+  <div class="lnwA"><button class="btn m" data-land="${L.id}">진입</button></div></div></div>`};
+let landT=null;
+/* 試し：?dm=90（その 작위 までに捕まえたはずの女魔族を 忠誠 90 で置く）／?tup=1（2.4 秒後に 작위 を 1 つ上げる＝領地を手に入れる所を見る） */
+function landTest(){const v=IZQ.get('dm');if(v&&!(S.demons||[]).length){S.demons=[];for(let t=1;t<=Math.min(S.title,5);t++){S.demons.push({id:'d'+(t-1)+'a',nm:CFG.foes[t-1][0],loy:Math.max(0,+v-30),seat:null},{id:'d'+(t-1)+'b',nm:CFG.foes[t-1][1],loy:+v,seat:null,noble:1})}}
+ if(IZQ.get('tup'))setTimeout(()=>{S.title=Math.min(6,S.title+1);draw()},2400)}
+const draw0zu=draw;draw=function(){try{if(landT==null){landT=S.title;landTest()}else if(S.title<landT){landT=S.title /* 새 게임・되돌리기：작위 が下がったら数え直す */}else if(S.title>landT&&!cut&&!dp&&!S.B&&cur!=='title'){const L=C.LAND.find(x=>x.t===Math.min(S.title,5));landT=S.title;if(L&&S.title<=5){S.landNew=L.t;landCur=L.id;wmSel=L.id;cur='land';dp={t:'landnew',s:L.id,a:''};const X=typeof SND==='function'&&SND();if(X&&X.has&&X.has('unlock'))try{X.play('unlock',{vol:.9})}catch(e){}}}}catch(e){console.error('land',e)}draw0zu()};
+/* 던전 画面（조감도）の隅に「지도」：引くと 통합맵（街の画面 ↔ 世界地図 の切り替えと同じ置き方） */
+const WMBTN=()=>`<button class="wmB ${S.landNew?'nw':''}" data-go="world" aria-label="통합맵"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6z"/><path d="M9 4v14M15 6v14"/></svg><span>지도</span>${S.landNew?'<em>NEW</em>':''}</button>`;
+if(typeof hubIso==='function'){const hubIso0=hubIso;hubIso=function(X){const h=hubIso0(X);return h&&h.indexOf('<button class="izrz"')>=0?h.replace('<button class="izrz"',WMBTN()+'<button class="izrz"'):h}}
+function bind3zu(on,res){
+ on('[data-wsel]',b=>{wmSel=b.dataset.wsel;draw()});
+ on('[data-wgate]',b=>{dnSel=b.dataset.wgate;dp={t:'gate',a:null,s:''};draw()});
+ on('[data-wbm]',b=>{bmc=b.dataset.wbm;cur='bm';dp=null;draw()});
+ on('[data-land]',b=>{landCur=b.dataset.land;wmSel=landCur;cur='land';dp=null;draw()});
+ on('[data-vault]',()=>{const r=C.vaultTake(S);if(r.ok){toast=`수금 +${N(r.g)} G`;const X=typeof SND==='function'&&SND();if(X)try{X.play('coin')}catch(e){}}res(r)});
+ on('[data-fiefset]',b=>{const[id,t]=b.dataset.fiefset.split(':'),r=C.fiefSet(S,id,+t||0);if(r.ok)toast=`${r.nm} — ${r.off?'회수':'위임'}`;res(r)});
 }
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
