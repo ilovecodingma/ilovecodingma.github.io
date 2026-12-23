@@ -67,6 +67,9 @@ const ROUTES={
   {id:'body',nm:'물 · 관장',genres:['water_feed','enema']},
   {id:'moon',nm:'보름밤 (25단계 전부)',genres:['fullmoon'],codes:['WM1_vag_pov','WM1b_vag_blood','WM1c_breast_crush','WM2_anal_pov','WM2b_anal_prolapse','WM2c_anal_prolapse','WM2d_prolapse_fuck','WM3_throat','WM3b_throat_choke','WM3x_dt_close','WM6_bite','WM7_goblin_drag','WM8_ds','WM8_m','WM8_m2','WM8_p','WM8b_hang_dry','WM9_back_choke','WM11_punch','WM11b_claw','WM12_slam','WM13_creampie'],src:'訂正 12/17 開発経由ユーザー「なぜ3カットなのか」＝genres.json fullmoon の25段階ぜんぶ'},
   {id:'gift',nm:'선물',genres:['gift']},
+  /* 12/23 夜 생산（企画_生産.md）：술 창고＝주방 の中・채취＝감옥。ext の行にある liquor／juice は 정제소 の仮の絵のまま（エキスの場面が出たら外す） */
+  {id:'brew',nm:'술 창고 · 담그기 6단계 (인삼 → 입 → 붓기 → 깔때기 → 봉인 → 독)',genres:['liquor'],src:'確 12/23 ユーザー「술담그는 곳이 없네」・段の順は 12/14 の正本'},
+  {id:'juice',nm:'채취 · 감옥의 채취기',genres:['juice'],codes:['JC3_front','JC3_machine'],src:'確 12/23 ユーザー「감옥에 있는 애들은 애액 채취하는것 등도 다 구현해」・絵は 試案（開発 12/23「使ってよい・差し替え予定なし」）'},
   {id:'revive',nm:'소생 (거대 뱀 — 제물을 삼키고 엑기스를 토한다)',genres:['revive'],src:'確 네임드 소생＝거대 뱀・4 段階。絵は開発がまだ出していない（12/22 時点 0 匹）'},
   /* 12/18：gk＝ゴブリンの調理（주방へ）・tx＝剥製・pet／pet_after＝愛玩の売却とその後＝出荷の絵。調教の絵ではない（企画_行為の台帳 §7）。調教の専用の絵は data/acts.js の want */
   {id:'train',nm:'조교',genres:['torture','bug_service','bugs','egg','breeding']},

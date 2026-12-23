@@ -1,6 +1,6 @@
 /* 몸 엔진に渡すデータ：特性の係数と「掛け方」の行。
    行を足す＝ジャンルを足す。エンジン（engine.js）には触らない。
-   行に書けるチャンネル：water・food{kcal,kg,abs,germ}・milk{rate,eff}・bleed・mech[{site,mode,I,depth,duty}]・
+   行に書けるチャンネル：water・food{kcal,kg,abs,germ}・milk{rate,eff}・juice{rate,eff,I}・bleed・mech[{site,mode,I,depth,duty}]・
    move・sleep・social・air・ctrl・bio{dirt,damp,ute}・psych[{k,I,ctrl}]・drug[{id,mg}]・mana{amb,seal,drain}・work・cond[{cue,lam,rate}] */
 (function (root) {
   /* 特性 → 体の土台の数字（掛ける。fat・mus・grit は足す）。札の名前は data/traits.js と同じ */
@@ -34,6 +34,8 @@
     급식_오물: { lay: '급식', nm: '오물 급식', row: () => ({ water: 1.5, food: { kcal: 1500, kg: 1.2, abs: 0.55, germ: 0.05, worm: 0.002 }, psych: [{ k: '수치', I: 0.2, ctrl: 0 }] }) },
     /* 設備 */
     착유기: { lay: '설비', nm: '착유기 고정', knob: { 세기: [0.2, 1, 0.5] }, row: k => ({ move: 0.15, social: 0.2, sleep: 0.75, milk: { rate: 99, eff: 1 }, mech: [{ site: 'nipple', mode: '마찰', I: 0.15 + 0.3 * k.세기, duty: 0.08 }], bio: { dirt: 0.5 }, psych: [{ k: '수치', I: 0.2, ctrl: 0 }] }) },
+    /* 채취기＝감옥 の子の 애액 を 병 に取る（企画_生産.md §5）。動けない・眠りが浅い・腟の摩擦・수치。量は体が決める */
+    채취기: { lay: '설비', nm: '채취기 고정', knob: { 세기: [0.2, 1, 0.5] }, row: k => ({ move: 0.15, social: 0.2, sleep: 0.8 - 0.2 * k.세기, juice: { rate: 99, eff: 1, I: k.세기 }, mech: [{ site: 'genital', mode: '마찰', I: 0.15 + 0.2 * k.세기, depth: 0.3, duty: 0.25 }], bio: { dirt: 0.5, ute: 0.004 }, psych: [{ k: '수치', I: 0.3, ctrl: 0 }] }) },
     손착유: { lay: '설비', nm: '손으로 짜기', row: () => ({ milk: { rate: 99, eff: 0.9 }, mech: [{ site: 'nipple', mode: '마찰', I: 0.2, duty: 0.04 }], psych: [{ k: '수치', I: 0.1, ctrl: 0 }] }) },
     목줄: { lay: '구속', nm: '마력 목줄', row: () => ({ mana: { seal: 1 } }) },
     /* 投薬 */

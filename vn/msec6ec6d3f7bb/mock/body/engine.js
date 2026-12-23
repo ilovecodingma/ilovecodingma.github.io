@@ -36,7 +36,8 @@
   const K = {
     rhoF: 9400, rhoL: 1800, forbes: 1.99,          /* Hall 2011：C=10.4×ρL/ρF */
     insens: 0.012, urineMin: 0.5, absorbMax: 2.5,  /* L/kg/日、L/日 */
-    healDays: 14, inflamDays: 4, milkKcal: 840,    /* 乳 1L の代価（675kcal/0.8L） */
+    healDays: 14, inflamDays: 4, milkKcal: 840, juiceBase: 0.006, juiceMax: 0.06,   /* 愛液 L/日：安静 約 6 g（Owen & Katz 1999・要確認）／刺激し続けた時の上限は創作 */
+        /* 乳 1L の代価（675kcal/0.8L） */
     tauW: 18.2, tauS: 4.2,                         /* 二過程モデル */
   };
 
@@ -57,8 +58,8 @@
       kg0: kg, W0: kg * 0.5, W: kg * 0.5, F, F0: F, Fmin: kg * 0.04, Mu, Mu0: Mu, Fix: kg - F - Mu, Fix0: kg - F - Mu,
       P0: BV0 * 0.6, R0: BV0 * 0.4, P: BV0 * 0.6, R: BV0 * 0.4, org,
       adapt: 1, S: 0.3, debt: 0, X: 0, AL: 0, H: 0, V: {}, sys: 0, conscious: true, phase: '평온',
-      lac: { on: false, day: 0, cap: 0, Vm: 0, stasis: 0, out: 0 },
-      M: { core, b: core * BV0, t: 0.5, c: core }, drug: {}, ev: [], flags: {}, tot: { milk: 0, milkM: 0 },
+      lac: { on: false, day: 0, cap: 0, Vm: 0, stasis: 0, out: 0 }, sec: { Vj: 0, ar: 0, out: 0 },
+      M: { core, b: core * BV0, t: 0.5, c: core }, drug: {}, ev: [], flags: {}, tot: { milk: 0, milkM: 0, juice: 0, juiceM: 0 },
     };
   }
 
@@ -104,6 +105,17 @@
       b.tot.milk += milkOut; b.tot.milkM += milkOut * conc; b.M.b = Math.max(0, b.M.b - milkOut * conc * 0.5);
     }
 
+    /* ── 愛液（滲む → 溜まる → 取る）：腟壁からの滲み出し。刺激（st.juice.I）で血が集まり滲みが増える。
+       恐怖は抑える（交感神経が勝つ）・寝不足で鈍る・脱水と腟の傷で減る。解離した子は恐怖を感じないぶん量は出るが、마력 は薄い（乳と同じ式）── */
+    let juiceOut = 0; const J = b.sec || (b.sec = { Vj: 0, ar: 0, out: 0 }); if (b.tot.juice == null) { b.tot.juice = 0; b.tot.juiceM = 0; }
+    { const sj = st.juice, stim = sj ? clamp(sj.I == null ? 0.5 : sj.I, 0, 1) : 0, want = stim * clamp(1 - 0.6 * b.X, 0.25, 1) * sleepF;
+      J.ar += (want - J.ar) * clamp(dt / 0.5, 0, 1);
+      const mk = (K.juiceBase + K.juiceMax * J.ar) * lerp(dehyd, 0.02, 0.1, 1, 0.25) * fn(b, 'ute') * (b.kg0 / 55);
+      J.Vj = Math.min(0.02, J.Vj + mk * dd);                                /* 溜まるのは 20 mL まで。それ以上は流れ出る */
+      if (sj) { juiceOut = Math.min(J.Vj, (sj.rate || 99) * dt) * (sj.eff == null ? 1 : sj.eff); J.Vj -= juiceOut; } else J.Vj *= Math.pow(0.5, dt / 2);
+      J.out = juiceOut / dt * 24;
+      if (juiceOut > 0) { const conc = clamp(press, 0, 3) * b.M.core * (0.6 + 0.8 * b.X) * (1 - 0.5 * b.H); b.tot.juice += juiceOut; b.tot.juiceM += juiceOut * conc; b.M.b = Math.max(0, b.M.b - juiceOut * conc * 0.5); } }
+
     /* ── 寒さ：28℃ より寒いと震えて熱を作る（BMR の何倍か）。作りきれない分だけ体の芯が冷える。水は空気の 6 倍速く奪う ── */
     let coldMul = 0, coldOn = false;
     if (st.cold && typeof st.cold === 'object') { coldOn = true; const c = st.cold, ins = 1 / (0.7 + 1.2 * b.F / kg), Dm = Math.max(0, (28 - c.temp) / (c.wet ? 1.2 : 7) * ins); b.shiv = Dm > 0.2 ? (b.shiv || 0) + dt : 0;
@@ -133,7 +145,7 @@
     /* ── 水 ── */
     const fever = 1 + b.sys, foodKg = st.food ? st.food.kg || 0 : 0;
     const wIn = (st.water || 0) + foodKg * 0.6 + EE * 0.00012, insens = K.insens * kg * fever, drool = b.H > 0.75 ? 0.15 : 0;
-    const fixed = insens + foodKg * 0.1 + milkOut / dt * 24 * 0.88 + drool + 0.2 * kg * (b.burnNew || 0),   /* 火傷：4mL×kg×% を 1 日で失う（Parkland）*/ oblig = K.urineMin / Math.max(0.3, kidF);
+    const fixed = insens + foodKg * 0.1 + milkOut / dt * 24 * 0.88 + juiceOut / dt * 24 + drool + 0.2 * kg * (b.burnNew || 0),   /* 火傷：4mL×kg×% を 1 日で失う（Parkland）*/ oblig = K.urineMin / Math.max(0.3, kidF);
     const spare = wIn - fixed - oblig, refill = spare > 0 ? Math.min(spare, b.W0 - b.W + 0.0001, K.absorbMax) : 0;
     const urine = spare > 0 ? oblig + spare - refill : oblig;
     b.W = Math.min(b.W0 * 1.03, b.W + (wIn - fixed - urine) * dd);
@@ -303,7 +315,7 @@
       worst: ORG[worst[0]][0], worstF: Math.round(worst[1] * 100), sepsis: Math.round(b.sys * 100),
       bond: Math.round((b.bond || 0) * 100), dread: Math.round((b.dread || 0) * 100), temp: Math.round((b.Tc || 37) * 10) / 10, worm: Math.round((b.par ? b.par.worm : 0) * 100), mworm: Math.round((b.par ? b.par.mworm : 0) * 100), core: Math.round(b.M.core * 100) / 100, stress: Math.round(b.X * 100), load: Math.round(b.AL * 100), helpless: Math.round(b.H * 100), phase: b.phase, conscious: b.conscious,
       cog: Math.round(fn(b, 'brn') * clamp(1 - b.debt / 100, 0.4, 1) * (1 - 0.6 * b.AL) * b.inn.cog * 100),
-      sleepDebt: Math.round(b.debt), milk: Math.round(b.lac.out * 100) / 100, lacOn: b.lac.on,
+      sleepDebt: Math.round(b.debt), milk: Math.round(b.lac.out * 100) / 100, lacOn: b.lac.on, juice: Math.round((b.sec ? b.sec.out : 0) * 1000),
       mana: Math.round(b.M.b / cap * 100), steep: Math.round(b.M.t * 100), organs: Object.fromEntries(Object.keys(O).map(k => [k, Math.round(fn(b, k) * 100)])),
       scars: Object.fromEntries(Object.keys(O).filter(k => O[k].c > 0.02).map(k => [k, Math.round(O[k].c * 100)])),
     };
@@ -317,7 +329,7 @@
       ['move', 'sleep', 'social', 'air', 'ctrl'].forEach(k => { if (l[k] != null) s[k] = s[k] == null ? l[k] : Math.min(s[k], l[k]); });
       ['mech', 'psych', 'drug', 'cond', 'heat'].forEach(k => { if (l[k]) s[k].push(...l[k]); });
       if (l.bio) { s.bio.dirt = Math.max(s.bio.dirt, l.bio.dirt || 0); s.bio.damp = Math.max(s.bio.damp, l.bio.damp || 0); if (l.bio.ute) s.bio.ute = l.bio.ute; }
-      ['cold', 'sub'].forEach(k => { if (l[k]) s[k] = l[k]; }); if (l.milk) s.milk = l.milk; if (l.mana) s.mana = { ...(s.mana || {}), ...l.mana };
+      ['cold', 'sub'].forEach(k => { if (l[k]) s[k] = l[k]; }); if (l.milk) s.milk = l.milk; if (l.juice) s.juice = l.juice; if (l.mana) s.mana = { ...(s.mana || {}), ...l.mana };
     });
     return s;
   }
