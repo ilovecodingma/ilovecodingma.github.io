@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-23 20:00",
+ "updated": "2026-12-23 21:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -28292,7 +28292,7 @@
    ],
    "score": 4,
    "status": "작성",
-   "page": "/money/guide/national-scholarship/",
+   "page": "/money/guide/national-scholarship-payment-date/",
    "registered": "2026-11-03",
    "expires": "2027-01-06"
   },
