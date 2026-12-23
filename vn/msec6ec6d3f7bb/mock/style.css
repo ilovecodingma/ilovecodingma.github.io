@@ -2724,3 +2724,105 @@ body.ttl0 #gd3f{display:none}
 @keyframes sphop{0%,100%{scale:1 1}50%{scale:1.025 .965}}
 .picking .isp{opacity:.45}
 @media(prefers-reduced-motion:reduce){.isp,.isp>i{animation:none}}
+
+/* ═══ 12/23 열리는 공간（閉じている升＝封印の点線＋霧＋錠の札／開く瞬間＝影が晴れる＋光の輪と火花＋上の帯／開いたあと＝NEW）═══
+   鍵の色と形：레벨＝月の青銀の盾（간수장＝인랑）、작위＝冠の付いた金の丸。
+   評価 5 回目（別の目）「鍵の字が小さく暗い・2 種の区別が字だけ・閉じた升が消えた建物に見える・開く瞬間が平たい」を受けて直した */
+.izs .iu.lk{transition:filter .28s}
+.izs .iu.lk.nx{filter:grayscale(.85) sepia(.45) hue-rotate(185deg) saturate(.85) brightness(.68) contrast(.94)}
+.izs .iu.lk.pk{filter:grayscale(.7) sepia(.35) hue-rotate(185deg) saturate(.95) brightness(.92) contrast(.96)}
+/* 床の封印（点線のひし形）と霧 */
+.isl{position:absolute;z-index:0;pointer-events:none;--kc:#ecc668}
+.isl.lv{--kc:#8fb8ff}
+.isl svg{display:block;width:100%;height:100%;overflow:visible}
+.isl polygon{fill:color-mix(in srgb,var(--kc) 5%,transparent);stroke:var(--kc);stroke-width:1.6px;stroke-dasharray:7 5;vector-effect:non-scaling-stroke;opacity:.5}
+.isl.nx svg{filter:drop-shadow(0 0 5px var(--kc))}
+.isl.nx polygon{stroke-width:2.2px;opacity:1;fill:color-mix(in srgb,var(--kc) 11%,transparent);animation:islm 1.6s linear infinite,islp 2.6s ease-in-out infinite}
+@keyframes islm{to{stroke-dashoffset:-24}}
+@keyframes islp{0%,100%{opacity:.62}50%{opacity:1}}
+.isl .ism{position:absolute;left:-6%;right:-6%;top:-78%;bottom:8%;overflow:hidden;opacity:.5;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 56%,#000 38%,transparent 72%);mask-image:radial-gradient(ellipse 50% 50% at 50% 56%,#000 38%,transparent 72%)}
+.isl .ism::before,.isl .ism::after{content:"";position:absolute;inset:-20% -60%;background:radial-gradient(ellipse 22% 26% at 24% 62%,color-mix(in srgb,var(--kc) 34%,#aab4c8 66%) 0,transparent 70%),radial-gradient(ellipse 26% 22% at 58% 44%,color-mix(in srgb,var(--kc) 26%,#9aa6bd 74%) 0,transparent 72%),radial-gradient(ellipse 20% 24% at 82% 70%,color-mix(in srgb,var(--kc) 30%,#aab4c8 70%) 0,transparent 70%);opacity:.34;animation:ismd 26s linear infinite alternate}
+.isl .ism::after{animation-duration:37s;animation-direction:alternate-reverse;opacity:.26;scale:-1 1}
+.isl.nx .ism{opacity:.8}
+@keyframes ismd{from{translate:-14% 0}to{translate:14% -4%}}
+/* 次に開く升：床から上がる火の粉 */
+.isl .isk{position:absolute;left:50%;top:52%;width:0;height:0}
+.isl .isk b{position:absolute;left:0;top:0;width:3px;height:3px;border-radius:50%;background:#fff;box-shadow:0 0 6px 2px var(--kc);opacity:0;animation:iskf 3.2s linear infinite}
+.isl .isk b:nth-child(1){--x:calc(var(--u)*-38);animation-delay:-.4s}
+.isl .isk b:nth-child(2){--x:calc(var(--u)*12);animation-delay:-1.5s;animation-duration:3.9s}
+.isl .isk b:nth-child(3){--x:calc(var(--u)*44);animation-delay:-2.6s;animation-duration:2.8s}
+@keyframes iskf{0%{opacity:0;translate:var(--x) 0}12%{opacity:.95}70%{opacity:.6}100%{opacity:0;translate:calc(var(--x)*1.25) calc(var(--u)*-150)}}
+.picking .isl{opacity:.3}
+/* 錠の札：形で鍵を分ける。鍵の字は名札より大きく明るく */
+.ilk{pointer-events:auto;background:none;border:0;padding:0;margin:0;cursor:default;gap:2px;opacity:1;font:inherit;color:inherit;-webkit-tap-highlight-color:transparent;--kc:#ecc668;--kt:#fbe7b0}
+.ilk.lv{--kc:#8fb8ff;--kt:#dfeaff}
+.ilk .ilr{position:relative;display:block;width:42px;height:47px;transition:scale .16s;filter:drop-shadow(0 3px 5px #000c)}
+.ilk .ilr svg.ilbg{display:block;width:100%;height:100%;padding:0;border-radius:0;background:none;box-shadow:none;overflow:visible}
+.ilk .ilr svg.ic{width:18px;height:18px;padding:0;border-radius:0;background:none;box-shadow:none;stroke-width:1.9;color:#fbe9b6}
+.ilk.lv .ilr svg.ic{color:#eef4ff}
+.ilk b{font:800 16px/1 var(--cap),var(--serif);letter-spacing:.07em;color:var(--kt);text-shadow:0 0 2px #000,0 0 2px #000,0 1px 0 #000,0 -1px 0 #000,1px 0 0 #000,-1px 0 0 #000,0 2px 6px #000}
+.ilk em{order:-1;margin-bottom:2px;font:700 14px/1.15 var(--serif);font-style:normal;letter-spacing:.05em;color:#f6ead0;padding:3px 11px 4px;border-radius:3px;background:linear-gradient(#211911f2,#0e0a07f5);box-shadow:0 0 0 1px #000,0 0 0 2px color-mix(in srgb,var(--kc) 55%,#0000),0 3px 8px #000b;text-shadow:0 1px 2px #000;white-space:nowrap;opacity:0;translate:0 6px;transition:opacity .16s,translate .16s;pointer-events:none}
+.ilk:hover em,.ilk:focus-visible em,.ilk.nx em{opacity:1;translate:0 0}
+.ilk:hover .ilr{scale:1.1}
+.ilk:focus{outline:0}
+.ilk.far{opacity:.86}
+.ilk.far .ilr{scale:.88}
+.ilk.far b{font-size:15px}
+.ilk.far:hover{opacity:1}
+/* 次に開く 2 つ：札を大きく、脈打つ光 */
+.ilk.nx{z-index:2}
+.ilk.nx .ilr{width:56px;height:63px;animation:ilkp 2.6s ease-in-out infinite}
+.ilk.nx b{font-size:19px}
+.ilk.nx em{font-size:16px;padding:4px 14px 5px}
+@keyframes ilkp{0%,100%{filter:drop-shadow(0 3px 5px #000c) drop-shadow(0 0 2px var(--kc))}50%{filter:drop-shadow(0 3px 5px #000c) drop-shadow(0 0 12px var(--kc)) brightness(1.18)}}
+/* 레벨 の次の升：経験値の棒（満ちたら光る＝먹으면 열린다） */
+.ilk .ilp{display:block;width:64px;height:6px;margin-top:3px;border-radius:3px;background:#06080dd9;box-shadow:0 0 0 1px #000,0 0 0 2px #5f7fb0aa,0 2px 5px #000b;overflow:hidden}
+.ilk .ilp>i{display:block;height:100%;min-width:2px;border-radius:3px;background:linear-gradient(90deg,#4f7fd0,#cfe6ff);box-shadow:0 0 6px #9fc4ff}
+/* 開いたあとの名札：NEW の印 */
+.il .it.nw{background:linear-gradient(#f7e2a0,#c9a24e);color:#1c1306;font:800 10.5px/1 var(--cap),var(--sans);letter-spacing:.1em;padding:3px 7px 2px;border-radius:3px;box-shadow:0 0 0 1px #000,0 0 10px #f5c96a88;animation:nwp 1.8s ease-in-out infinite}
+@keyframes nwp{0%,100%{filter:brightness(1)}50%{filter:brightness(1.3)}}
+/* 開く瞬間：升の影が晴れる → 光の輪 2 つ・柱・火花 */
+.izs .iu.new.spn{animation:iunew 1.7s cubic-bezier(.2,.9,.25,1) both,spnf 2.3s ease-out both}
+@keyframes spnf{0%{filter:grayscale(1) brightness(.4)}30%{filter:grayscale(.7) brightness(.7)}52%{filter:grayscale(0) brightness(1.9) saturate(1.25)}100%{filter:none}}
+.isb{position:absolute;width:0;height:0;z-index:6;pointer-events:none;--c:#f5d98a}
+.isb.lv{--c:#a9cbff}
+.isb::before,.isb .isr{content:"";position:absolute;left:0;top:0;width:calc(var(--u)*330);aspect-ratio:2/1;translate:-50% -50%;border-radius:50%;border:2px solid var(--c);box-shadow:0 0 26px var(--c),inset 0 0 30px var(--c);opacity:0;animation:isbr 1.5s cubic-bezier(.15,.7,.3,1) .35s both}
+.isb .isr{border-width:1px;animation-delay:.75s;animation-duration:1.9s}
+.isb::after{content:"";position:absolute;left:0;top:0;width:calc(var(--u)*170);height:calc(var(--u)*420);translate:-50% -100%;background:linear-gradient(to top,var(--c),#fffb 10%,color-mix(in srgb,var(--c) 45%,transparent) 45%,transparent 94%);-webkit-mask-image:radial-gradient(ellipse 50% 60% at 50% 100%,#000 30%,transparent 100%);mask-image:radial-gradient(ellipse 50% 60% at 50% 100%,#000 30%,transparent 100%);mix-blend-mode:screen;opacity:0;transform-origin:50% 100%;animation:isbc 2s ease-out .25s both}
+.isb b{position:absolute;left:0;top:0;width:calc(var(--u)*5);height:calc(var(--u)*5);min-width:3px;min-height:3px;border-radius:50%;background:#fff;box-shadow:0 0 8px 2px var(--c);opacity:0;rotate:var(--a);animation:isbs 1.25s cubic-bezier(.12,.75,.3,1) calc(.5s + var(--d)) both}
+@keyframes isbr{0%{opacity:0;scale:.12}16%{opacity:1}100%{opacity:0;scale:1.3}}
+@keyframes isbc{0%{opacity:0;scale:.5 .15}20%{opacity:.95;scale:1 1}100%{opacity:0;scale:.3 1.12}}
+@keyframes isbs{0%{opacity:0;translate:0 0}14%{opacity:1}100%{opacity:0;translate:0 calc(var(--u)*-230*var(--r))}}
+/* 上の帯「새 공간 · 창고」と、帯から升へ落ちる光の筋（どこが開いたか） */
+.spb3{position:fixed;left:50%;top:calc(var(--topH,58px) + 92px);z-index:60;translate:-50% 0;display:grid;justify-items:center;gap:5px;min-width:250px;padding:13px 44px 14px;pointer-events:none;border:14px solid transparent;border-image:var(--fr2) 28 / 14px stretch;background:var(--grain),linear-gradient(#2a2016f2,#120d08f5) padding-box;background-clip:padding-box;box-shadow:0 18px 50px #000b;animation:spbin 3.5s cubic-bezier(.2,.8,.2,1) both}
+.spb3 small{font:700 12px/1 var(--cap),var(--serif);letter-spacing:.42em;margin-right:-.42em;color:#c9a24e}
+.spb3 b{font:800 30px/1.1 var(--serif);letter-spacing:.14em;margin-right:-.14em;color:#fbeec9;text-shadow:0 2px 0 #000,0 0 22px #f5c96a66}
+.spb3 i{font:700 12.5px/1 var(--cap),var(--serif);font-style:normal;letter-spacing:.14em;color:#b9a77f}
+.spb3.lv small{color:#9fc4ff}.spb3.lv b{text-shadow:0 2px 0 #000,0 0 22px #9fc4ff66}.spb3.lv i{color:#a9bcd9}
+.spb3::before,.spb3::after{content:"";position:absolute;top:50%;width:54px;height:1px;background:linear-gradient(to right,transparent,#c9a24e)}
+.spb3::before{right:calc(100% - 22px)}.spb3::after{left:calc(100% - 22px);transform:scaleX(-1)}
+@keyframes spbin{0%{opacity:0;scale:.86;filter:brightness(2.4)}9%{opacity:1;scale:1.04}16%{scale:1;filter:none}84%{opacity:1;translate:-50% 0}100%{opacity:0;translate:-50% -14px}}
+.spl3{position:fixed;z-index:59;height:2px;pointer-events:none;transform-origin:0 50%;background:linear-gradient(to right,color-mix(in srgb,var(--c,#f5d98a) 85%,#fff),color-mix(in srgb,var(--c,#f5d98a) 40%,transparent));box-shadow:0 0 10px var(--c,#f5d98a);border-radius:2px;animation:spl 2.6s ease-out .3s both}
+.spl3.lv{--c:#a9cbff}
+.spl3::after{content:"";position:absolute;right:-5px;top:-4px;width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 14px 4px var(--c,#f5d98a)}
+@keyframes spl{0%{opacity:0;clip-path:inset(-20px 100% -20px 0)}10%{opacity:1}34%{clip-path:inset(-20px -20px -20px 0)}72%{opacity:.85}100%{opacity:0;clip-path:inset(-20px -20px -20px 0)}}
+@media(max-width:860px){
+ /* 携帯：閉じた升は一番下の段。上の部屋の名札（마왕성・남작령）に札が重ならないよう少し下げる */
+ .ilk{translate:0 22px}
+ .ilk em{opacity:1;translate:0 0;font-size:14px;order:1;margin:2px 0 0}
+ .ilk b{order:2;font-size:16px}
+ .ilk .ilp{order:3}
+ .ilk .ilr{width:48px;height:54px}
+ .ilk.nx .ilr{width:54px;height:61px}.ilk.nx b{font-size:17px}.ilk.nx em{font-size:15px;padding:3px 12px 4px}
+ .ilk.far{opacity:.9;scale:1}
+ .spb3{top:150px;min-width:210px;padding:11px 26px 12px}.spb3 b{font-size:25px}
+}
+@media(prefers-reduced-motion:reduce){.isl.nx polygon,.ilk.nx .ilr,.il .it.nw,.isl .ism::before,.isl .ism::after,.isl .isk b{animation:none}}
+
+/* 간수실の「다음 공간」 */
+.zsn3{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:2px 0 10px;font-size:12px;color:var(--tx3)}
+.zsn3 small{font:700 11.5px/1 var(--serif);letter-spacing:.16em;color:#b9a77f}
+.zsn3 span{display:inline-flex;align-items:center;gap:8px;padding:5px 11px 5px 12px;border-radius:3px;background:linear-gradient(#241b12,#15100a);box-shadow:inset 0 0 0 1px #000,inset 0 0 0 2px #7b5b2755}
+.zsn3 span b{font:700 13.5px/1 var(--serif);letter-spacing:.06em;color:#f3e6c4}
+.zsn3 span i{font:700 12.5px/1 var(--cap),var(--serif);font-style:normal;letter-spacing:.08em;color:#e2c27a}
+.zsn3 span.lv{box-shadow:inset 0 0 0 1px #000,inset 0 0 0 2px #5f7fb066}.zsn3 span.lv i{color:#b9d3ff}
