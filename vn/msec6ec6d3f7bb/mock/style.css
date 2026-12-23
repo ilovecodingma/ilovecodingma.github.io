@@ -2526,3 +2526,201 @@ body.ttl0 #gd3f{display:none}
  body.fb .t3.raid.alert{background:linear-gradient(180deg,#8f251d,#571410)!important;box-shadow:inset 0 1px 0 #ffb9aa40!important;animation:none!important;border-radius:8px}
  .itk>em{display:none}
 }
+
+/* ═══ 12/23 実在のゲームと並べた評価・2 回目（別の評価者：PC 初め 5／終わり 6.5、携帯 4.5）で残った所を大きい順に ═══
+   ①HUD の枠に材質が無い → 金の帯の枠（9 枚切り）・木目のざらつき・下は一枚の盆  ②暗い空き → まだ開かない区画に錠と작위の名
+   ③明かりが全体をまとめない → 床に落ちる光の池（screen）・霧  ④人の印が部屋を隠す → 小さく、乗った時だけ大きく
+   ⑤印が線だけ → 道具立ては塗った部屋の絵の丸い札  ⑥字が小さい  ⑦名札が浮く → 小さな名札（一行）に戻す  ⑨下がばらばら → 盆の枠
+   枠・印はコードの仮の絵。塗った枠・印は 開発 に依頼済み（素材リクエスト E・G）。来たら --fr2 と .nvp を差し替える。 */
+:root{--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .86 0 0 0 0 .66 0 0 0 .55 -.2'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");--fr2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='112' height='112'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f3d591'/%3E%3Cstop offset='.5' stop-color='%23a47a33'/%3E%3Cstop offset='1' stop-color='%234a3414'/%3E%3C/linearGradient%3E%3ClinearGradient id='h' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23fff4d2'/%3E%3Cstop offset='1' stop-color='%23c79b4c'/%3E%3C/linearGradient%3E%3Cg id='c'%3E%3Cpath d='M.5 .5h26l-7.5 8H8.5V19l-8 7.5z' fill='url(%23g)' stroke='%23000'/%3E%3Cpath d='M9.6 3.4l6.2 6.2-6.2 6.2-6.2-6.2z' fill='url(%23h)' stroke='%232a1c08'/%3E%3Cpath d='M9.6 6.6l3 3-3 3-3-3z' fill='%237a5a22'/%3E%3C/g%3E%3C/defs%3E%3Crect x='.5' y='.5' width='111' height='111' fill='none' stroke='%23000'/%3E%3Crect x='4' y='4' width='104' height='104' fill='none' stroke='url(%23g)' stroke-width='6'/%3E%3Crect x='4' y='4' width='104' height='104' fill='none' stroke='%23fff' stroke-opacity='.16' stroke-width='1' transform='translate(-.0,-.0)' stroke-dasharray='0'/%3E%3Crect x='7.5' y='7.5' width='97' height='97' fill='none' stroke='%23000' stroke-opacity='.95'/%3E%3Crect x='11.5' y='11.5' width='89' height='89' fill='none' stroke='%23d8b56c' stroke-opacity='.34'/%3E%3Cuse href='%23c'/%3E%3Cuse href='%23c' transform='matrix(-1 0 0 1 112 0)'/%3E%3Cuse href='%23c' transform='matrix(1 0 0 -1 0 112)'/%3E%3Cuse href='%23c' transform='matrix(-1 0 0 -1 112 112)'/%3E%3C/svg%3E");--fr2r:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='112' height='112'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffb9a4'/%3E%3Cstop offset='.5' stop-color='%23b3382c'/%3E%3Cstop offset='1' stop-color='%234a110c'/%3E%3C/linearGradient%3E%3ClinearGradient id='h' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23fff4d2'/%3E%3Cstop offset='1' stop-color='%23c79b4c'/%3E%3C/linearGradient%3E%3Cg id='c'%3E%3Cpath d='M.5 .5h26l-7.5 8H8.5V19l-8 7.5z' fill='url(%23g)' stroke='%23000'/%3E%3Cpath d='M9.6 3.4l6.2 6.2-6.2 6.2-6.2-6.2z' fill='url(%23h)' stroke='%232a1c08'/%3E%3Cpath d='M9.6 6.6l3 3-3 3-3-3z' fill='%237a1c14'/%3E%3C/g%3E%3C/defs%3E%3Crect x='.5' y='.5' width='111' height='111' fill='none' stroke='%23000'/%3E%3Crect x='4' y='4' width='104' height='104' fill='none' stroke='url(%23g)' stroke-width='6'/%3E%3Crect x='4' y='4' width='104' height='104' fill='none' stroke='%23fff' stroke-opacity='.16' stroke-width='1' transform='translate(-.0,-.0)' stroke-dasharray='0'/%3E%3Crect x='7.5' y='7.5' width='97' height='97' fill='none' stroke='%23000' stroke-opacity='.95'/%3E%3Crect x='11.5' y='11.5' width='89' height='89' fill='none' stroke='%23ff8a7a' stroke-opacity='.34'/%3E%3Cuse href='%23c'/%3E%3Cuse href='%23c' transform='matrix(-1 0 0 1 112 0)'/%3E%3Cuse href='%23c' transform='matrix(1 0 0 -1 0 112)'/%3E%3Cuse href='%23c' transform='matrix(-1 0 0 -1 112 112)'/%3E%3C/svg%3E");--orn:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='20' viewBox='0 0 220 20'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f3d591'/%3E%3Cstop offset='.5' stop-color='%23a47a33'/%3E%3Cstop offset='1' stop-color='%234a3414'/%3E%3C/linearGradient%3E%3ClinearGradient id='h' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23fff4d2'/%3E%3Cstop offset='1' stop-color='%23c79b4c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 10h84M136 10h84' stroke='url(%23g)' stroke-width='1.5'/%3E%3Cpath d='M0 10h84M136 10h84' stroke='%23000' stroke-opacity='.6' stroke-width='.5' transform='translate(0,1.2)'/%3E%3Cpath d='M110 1.5l8.5 8.5-8.5 8.5-8.5-8.5z' fill='url(%23g)' stroke='%23000'/%3E%3Cpath d='M110 5.5l4.5 4.5-4.5 4.5-4.5-4.5z' fill='url(%23h)'/%3E%3Cpath d='M92 6l4 4-4 4-4-4zM128 6l4 4-4 4-4-4z' fill='url(%23g)' stroke='%23000' stroke-width='.8'/%3E%3C/svg%3E")}
+
+/* ── ⑦名札：一行の小さな札。数字は部屋に乗った時だけ同じ札の中に並ぶ ── */
+.il{flex-direction:row;align-items:center;gap:0;padding:2px 10px 3px;border-radius:2px;background:linear-gradient(180deg,#2a1f15f2,#120d09f5);box-shadow:0 0 0 1px #000,inset 0 0 0 1px #8a6a2eb3,0 3px 8px #000c}
+.il::before,.il::after{display:block;content:"";position:absolute;top:50%;width:5px;height:5px;background:linear-gradient(135deg,#f5e2ab,#a57c35);transform:translateY(-50%) rotate(45deg);box-shadow:0 0 0 1px #000}
+.il::before{left:-3px}.il::after{right:-3px}
+.il>b,.il.big>b{font:700 13.5px/1.2 var(--serif);letter-spacing:.06em;color:#f1dfb4;-webkit-text-stroke:0;text-shadow:0 1px 0 #000}
+.il.big{padding:2px 10px 3px}
+.il .is{position:static;transform:none;display:none;opacity:1;visibility:visible;margin-left:8px;padding:0 0 0 8px;border-left:1px solid #8a6a2e99;border-radius:0;background:none;box-shadow:none;font-size:12px;line-height:1.2;max-width:none;color:#d9cdb2}
+.ih:hover+.il .is:not(:empty){display:flex}
+.ih:hover+.il{transform:translate(-50%,-50%) scale(calc(var(--ils,1)*1.06));box-shadow:0 0 0 1px #000,inset 0 0 0 1px #f5e2ab,0 0 14px #d8b56c80,0 3px 8px #000c;z-index:5}
+.ih:hover+.il>b{color:#fff6dc;text-shadow:0 1px 0 #000}
+.il.warn{box-shadow:0 0 0 1px #000,inset 0 0 0 1px #d0443a,0 0 12px #f0564a80,0 3px 8px #000c}.il.warn>b{color:#ffd9cf;text-shadow:0 1px 0 #000}
+.il>.dot3{position:static;transform:none;order:-1;margin:0 6px 0 -3px;box-shadow:0 0 0 1px #000,0 0 6px #e0443a99;flex:none}
+.il .it{bottom:calc(100% + 4px)}
+.il{z-index:3}
+.picking .il.drop>b,.picking .il.here>b{font-size:13px}
+.picking .il .iv{margin-left:8px;padding-left:8px;border-left:1px solid #8a6a2e99}
+.picking .il.dim::before,.picking .il.dim::after{display:none}
+.picking .il.drop,.picking .il.here{z-index:4}
+
+/* ── ②まだ開かない区画：錠と、開く 작위 の名 ── */
+.izs .iu.lk{filter:brightness(.44) saturate(.32) contrast(.95)}
+.ilk{position:absolute;z-index:1;transform:translate(-50%,-50%) scale(var(--ils,1));display:flex;flex-direction:column;align-items:center;gap:4px;pointer-events:none;opacity:.9}
+.ilk svg{width:28px;height:28px;padding:7px;border-radius:50%;background:radial-gradient(circle at 50% 30%,#33281c,#0e0b08);box-shadow:0 0 0 1px #000,0 0 0 2px #7b5b27,0 0 0 3px #000,0 3px 8px #000c;color:#e3c783}
+.ilk b{font:700 12.5px/1 var(--serif);letter-spacing:.1em;color:#dccb9f;text-shadow:0 1px 2px #000,0 0 8px #000,0 0 3px #000}
+.picking .ilk{opacity:.35}
+
+/* ── ③明かり：床に落ちる光の池（screen）・背景と盤の間の霧・四隅を落とす ── */
+.izp{position:absolute;inset:0;mix-blend-mode:screen;pointer-events:none}
+.ipl{position:absolute;aspect-ratio:2/1;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(closest-side,var(--c) 0,transparent 100%);opacity:.3;animation:iplf 3.3s ease-in-out infinite;will-change:opacity}
+.ipl.pu{animation-duration:4.6s}.ipl.dim{display:none}
+@keyframes iplf{0%,100%{opacity:.3}31%{opacity:.23}47%{opacity:.34}72%{opacity:.26}}
+.izfg{position:absolute;inset:-4% -12%;pointer-events:none;background:radial-gradient(38% 13% at 30% 27%,#7a3f3a38,transparent 72%),radial-gradient(42% 12% at 72% 24%,#5a3a6a33,transparent 72%),radial-gradient(60% 16% at 50% 30%,#3a202a40,transparent 75%);animation:izfgd 46s ease-in-out infinite alternate}
+@keyframes izfgd{to{transform:translateX(5%)}}
+.izv.hasbg::after{background:radial-gradient(122% 104% at 50% 42%,transparent 58%,#000b 100%)}
+@media(prefers-reduced-motion:reduce){.ipl,.izfg{animation:none}}
+
+/* ── ④人の印：ふだんは小さく。同じ色味（暖かい被せ）と同じ輪 ── */
+.itk{box-shadow:0 0 0 calc(var(--u)*1.4) #0b0806,0 0 0 calc(var(--u)*4.2) var(--rc,#d2aa52),0 0 0 calc(var(--u)*5.6) #0b0806,inset 0 0 0 999px #ff9a3c12,inset 0 calc(var(--u)*-6) calc(var(--u)*8) #0007}
+.itk.kp{width:calc(var(--u)*46)}
+.itk.pr{width:calc(var(--u)*36)}
+.itk.dm{width:calc(var(--u)*38)}
+.itk.pr:hover,.itk.pr:focus-visible{scale:1.3}.itk.pr.sel{scale:1.34}
+
+/* ── ⑤道具立て（PC）：線の印 → 塗った部屋の絵を丸く切った札 ── */
+#tabs .nvp{display:none}
+@media(min-width:861px){
+ #tabs button .nvp{display:block;position:relative;width:52px;height:52px;padding:3px;border-radius:50%;background:linear-gradient(160deg,#e9c77a,#8a6a2e 52%,#3f2d12);box-shadow:0 0 0 1px #000,0 4px 10px #000c;transition:box-shadow .15s}
+ #tabs button .nvp>i{display:block;width:100%;height:100%;border-radius:50%;box-shadow:inset 0 0 0 1px #000,inset 0 -8px 10px #0008,inset 0 2px 5px #0006;filter:saturate(.92) brightness(1.02);transition:filter .15s}
+ #tabs button .nvp+.ic{display:none}
+ #tabs button:hover .nvp>i,#tabs button.on .nvp>i{filter:saturate(1.1) brightness(1.22)}
+ #tabs button.on .nvp{background:linear-gradient(160deg,#fff6d8,#f1d08a 45%,#a57c35);box-shadow:0 0 0 1px #000,0 0 0 3px #0000005c,0 0 18px #ffd27ab0,0 4px 10px #000c}
+ #tabs button{color:#cdbfa8;font-size:12.5px;text-shadow:0 1px 2px #000;gap:4px;padding:6px 0 7px}
+ #tabs button.on{color:#ffe7b0}
+ #tabs button em{right:10px;top:2px}
+ body.fb #tabs{background:linear-gradient(90deg,#070504eb 0,#070504b8 58%,#07050400)}
+}
+@media(min-width:861px) and (max-height:790px){#tabs button .nvp{width:44px;height:44px}#tabs button{padding:4px 0 5px;font-size:12px}}
+
+@media(min-width:861px){
+ /* ── ①上の帯：暗い板にも金の細い内線と木目（작위・돈 はそのまま） ── */
+ body.fb #top>.t3{background:var(--grain),linear-gradient(180deg,#221a12f0,#0e0b08f2);box-shadow:0 0 0 1px #000,inset 0 0 0 1px #7b5b2780,inset 0 2px 0 0 #ffffff0d,0 6px 14px #000a;border-radius:5px}
+ body.fb #top>.t3.rank,body.fb #top>.t3.gold{background:var(--grain),linear-gradient(180deg,#34271b,#150f0a);border-radius:5px}
+ body.fb .t3.tools button{width:42px;height:42px;margin:0 2px;border:0;padding:0;background:radial-gradient(circle at 50% 28%,#3d2f20,#120e0b) padding-box,linear-gradient(160deg,#e9c77a,#8a6a2e 52%,#3f2d12) border-box;border:2px solid transparent;box-shadow:0 0 0 1px #000,0 4px 10px #000b;color:#f5e2ab}
+ body.fb .t3.tools button:hover{background:radial-gradient(circle at 50% 28%,#5b4526,#1a130b) padding-box,linear-gradient(160deg,#fff6d8,#f1d08a 45%,#a57c35) border-box;color:#fff}
+ /* ── ⑥流れ・일정 の札：字を上げる ── */
+ body.fb .lnk3{height:26px}
+ body.fb .lnk3 button{height:24px;font-size:12.5px;padding:0 9px;background:#0c0906d1;color:#d9cdb2;border-radius:3px;box-shadow:inset 0 0 0 1px #7b5b2740}
+ body.fb .hs3 .dd3{top:-33px}
+ body.fb .hs3 .dd3 .ddr{height:24px;font-size:12.5px;background:#0c0906d1;border-radius:3px;box-shadow:inset 0 0 0 1px #7b5b2740}
+ body.fb .hs3 .dd3 .ddr b{font-size:12.5px}body.fb .hs3 .dd3 .ddr span{color:#d9cdb2}
+ body.fb .hs3 .dd3 .ddr:nth-of-type(n+3){top:30px;box-shadow:0 0 0 1px #000,inset 0 0 0 1px #7b5b27b3,0 6px 14px #000c}
+ body.fb .hs3 .dd3 .ddr:nth-of-type(4){top:58px}body.fb .hs3 .dd3 .ddr:nth-of-type(5){top:86px}body.fb .hs3 .dd3 .ddr:nth-of-type(6){top:114px}
+ /* ── ①右：次の戦＝金の帯の枠（一番重い）、장면・의뢰＝同じ板（内線つき） ── */
+ body.fb .home.izo .hs3{width:248px;gap:9px;top:calc(var(--topH) + 38px)}
+ body.fb .hs3 .gl3{border:15px solid transparent;border-image:var(--fr2) 28 / 15px stretch;border-radius:0;padding:0 2px 2px;background:var(--grain),linear-gradient(180deg,#2c2117,#120d09);box-shadow:0 10px 22px #000d;gap:5px}
+ body.fb .hs3 .gl3.now{border-image-source:var(--fr2r);background:var(--grain),linear-gradient(180deg,#3d1512,#170908)}
+ body.fb .hs3 .gl3:hover{filter:brightness(1.12)}
+ body.fb .hs3 .gl3 .glh small{font-size:12px;opacity:.85;letter-spacing:.14em}
+ body.fb .hs3 .gl3 .glh b{font:700 18px/1.2 var(--serif);color:#f5e2ab;letter-spacing:.04em}
+ body.fb .hs3 .gl3 .glh em{font-size:13.5px;font-weight:700}
+ body.fb .hs3 .gl3 .glr{font-size:12.5px;gap:7px;grid-template-columns:46px 1fr 42px}
+ body.fb .hs3 .gl3 .glr small{font-size:12.5px;color:#d9cdb2}
+ body.fb .hs3 .gl3 .glr .vs3{height:8px;border-color:#000;box-shadow:0 0 0 1px #7b5b2766}
+ body.fb .hs3 .gl3 .glr .bd3{font-size:11.5px}
+ body.fb .hs3 .gtp3,body.fb .hs3 .q3 .qr>b{border-radius:2px;background:var(--grain),linear-gradient(180deg,#261c13f7,#0e0b08fa);box-shadow:0 0 0 1px #000,inset 0 0 0 1px #8a6a2eb3,inset 0 0 0 2px #0008,0 10px 22px #000d}
+ body.fb .hs3 .q3 .qr>b{font-size:13.5px}
+ body.fb .hs3 .q3,body.fb .hs3 .col3 .colh{border-radius:2px;background:var(--grain),linear-gradient(180deg,#221a12f2,#0e0b08f5);box-shadow:0 0 0 1px #000,inset 0 0 0 1px #7b5b2799,inset 0 0 0 2px #0008,inset 0 3px 0 0 #ffffff0a,0 8px 18px #000b}
+ body.fb .hs3 .q3{padding:9px 12px 7px}
+ body.fb .hs3 .q3 h3{font:700 13px/1.2 var(--serif);letter-spacing:.14em;color:#e8d3a0;margin:0 0 4px;padding:0 0 6px;background:linear-gradient(90deg,#a57c35,#a57c3500) left bottom/100% 1px no-repeat}
+ body.fb .hs3 .q3 .qr{padding:6px 0 7px}
+ body.fb .hs3 .q3 .qr small{font-size:13.5px}
+ body.fb .hs3 .q3 .qr span.n{font-size:14px;font-weight:700}
+ body.fb .hs3 .q3 .qr .qb{height:4px;margin-top:5px;box-shadow:0 0 0 1px #000}
+ body.fb .hs3 .col3 .colh{padding:8px 12px 9px}
+ body.fb .hs3 .col3 .colh small{font:700 12.5px/1.2 var(--serif);letter-spacing:.12em;color:#e8d3a0}
+ body.fb .hs3 .col3 .colh b{font-size:15px}
+ body.fb .hs3 .col3 .colh span.n{font-size:12.5px}
+ body.fb .hs3 .col3 .colh .cpb{height:4px;margin-top:5px}
+ /* ── ⑨下：一枚の盆（金の帯＋真ん中の飾り）。札・する事・数を中に入れる ── */
+ body.fb .cor.izd{left:0;padding:22px 18px 8px calc(var(--rail) + 12px)!important;background:var(--grain),linear-gradient(180deg,#221a12 0,#15100b 40%,#0b0806)!important;box-shadow:0 -12px 26px #000b;column-gap:22px}
+ body.fb .cor.izd::before{display:block;content:"";position:absolute;left:0;right:0;top:-1px;height:6px;border:0;background:linear-gradient(180deg,#000 0,#000 1px,#f3d591 1px,#a47a33 3px,#4a3414 4.6px,#000 4.6px,#000 5.4px,#d8b56c40 5.4px);inset-inline:0}
+ body.fb .cor.izd::after{display:block;content:"";position:absolute;inset:auto;left:50%;top:-10px;width:220px;height:20px;transform:translateX(-50%);border:0;border-image:none;background:var(--orn) center/contain no-repeat;z-index:6}
+ body.fb .cor.izd .corh>b{font-size:24px}
+ body.fb .cor.izd .corh>span.n{font-size:14px;color:#d9cdb2}
+ body.fb .cor.izd .corh>span.n.r{font-size:12.5px}
+ body.fb .cor.izd .corh>.hb3{height:30px;min-width:136px;padding:0 12px;border:0;border-radius:3px;background:var(--grain),linear-gradient(180deg,#3d2f1f,#1c140d);box-shadow:0 0 0 1px #000,inset 0 0 0 1px #8a6a2e,inset 0 2px 0 0 #ffffff1c,0 3px 6px #000a;color:#f5e2ab;font-size:13px;font-weight:600;justify-content:flex-start}
+ body.fb .cor.izd .corh>.hb3:hover{filter:brightness(1.25)}
+ body.fb .cor.izd .cells.one .cell.empty{border:1px dashed #8a6a2e66;background:#0006;border-radius:2px}
+ body.fb .home.izo.picking .cor.izd{right:268px}
+ /* 全体に戻すボタン：道具立てと同じ輪 */
+ .izrz{width:44px;height:44px;border:2px solid transparent;background:radial-gradient(circle at 50% 28%,#3d2f20,#120e0b) padding-box,linear-gradient(160deg,#e9c77a,#8a6a2e 52%,#3f2d12) border-box;box-shadow:0 0 0 1px #000,0 4px 10px #000c;bottom:calc(var(--tray) + 14px)}
+}
+@media(min-width:861px) and (max-width:1400px){body.fb .home.izo .hs3{width:222px}}
+/* 盤の上の余白を詰める（上の札の列の下まで絵を上げる）。低い画面は下の盆も低く */
+@media(min-width:861px){body.fb .izv{padding-top:calc(var(--topH) + 18px)}}
+@media(min-width:861px) and (max-height:760px){body.fb .izv{--tray:134px}body.fb .cor.izd{padding-top:15px!important;padding-bottom:5px!important}}
+
+/* ── 携帯 ── */
+@media(max-width:860px){
+ .itk.kp{width:calc(var(--u)*48)!important}.itk.pr{width:calc(var(--u)*40)!important}.itk.dm{width:calc(var(--u)*40)!important}
+ .il>b,.il.big>b{font-size:13.5px}
+ body.fb .t3.raid.alert{background:linear-gradient(180deg,#2c1310,#170a09)!important;box-shadow:inset 0 0 0 1px #b3271f,inset 0 2px 0 0 #ff8a7a1f!important;border-radius:6px;color:#ffd9cf}
+ body.fb .lnk3{-webkit-mask-image:linear-gradient(90deg,#000 84%,#0000);mask-image:linear-gradient(90deg,#000 84%,#0000)}
+ .cor.izd{background:var(--grain),linear-gradient(180deg,#221a12 0,#15100b 40%,#0b0806)!important;box-shadow:0 -10px 20px #000a;padding-top:15px!important}
+ .cor.izd::before{display:block!important;content:"";position:absolute;left:0!important;right:0!important;top:-1px!important;height:6px;background:linear-gradient(180deg,#000 0,#000 1px,#f3d591 1px,#a47a33 3px,#4a3414 4.6px,#000 4.6px,#000 5.4px,#d8b56c40 5.4px)}
+ .cor.izd .corh .hb3{border:0;border-radius:3px;background:linear-gradient(180deg,#3d2f1f,#1c140d);box-shadow:0 0 0 1px #000,inset 0 0 0 1px #8a6a2e,inset 0 2px 0 0 #ffffff1c;color:#f5e2ab}
+}
+
+/* ═══ 12/23 評価 3 回目（別の評価者：PC 5／携帯 5.5。一番は「部屋に立つ人がいない」＝絵が要る）— コードで直せる分 ═══ */
+/* 名札：評価者 3 人で意見が割れた（①札が部屋を隠す ②字だけだと浮く ③札が 20 個並ぶ）→ 字＋薄い下敷き。枠は乗った時・置く先を選ぶ時だけ */
+.il{background:#0c0906a8;box-shadow:none;border-radius:3px;padding:1px 8px 2px}
+.il::before,.il::after{display:none}
+.il>b,.il.big>b{color:#f6e8c6;text-shadow:0 1px 2px #000,0 0 6px #000c}
+.ih:hover+.il{background:linear-gradient(180deg,#2a1f15f5,#120d09f7)}
+.il.warn{background:#2a0f0cb8;box-shadow:inset 0 0 0 1px #d0443aa6}
+.picking .il.drop,.picking .il.here{background:linear-gradient(180deg,#2a1f15f5,#120d09f7);box-shadow:0 0 0 1px #000,inset 0 0 0 1px var(--gl),0 0 16px #d8b56c77,0 4px 10px #000}
+/* 人の印：小さく。寄っても部屋ほどは大きくならない（--tks）。足元（印の先）を軸に伸び縮み */
+.itk{transform-origin:0 0;scale:var(--tks,1);box-shadow:0 0 0 calc(var(--u)*1.2) #0b0806,0 0 0 calc(var(--u)*3.6) var(--rc,#d2aa52),0 0 0 calc(var(--u)*4.8) #0b0806,inset 0 0 0 999px #ff9a3c12,inset 0 calc(var(--u)*-6) calc(var(--u)*8) #0007}
+.itk::after{top:calc(100% + var(--u)*2.8);width:calc(var(--u)*11);height:calc(var(--u)*9)}
+.itk.kp{width:calc(var(--u)*42)}.itk.pr{width:calc(var(--u)*33)}.itk.dm{width:calc(var(--u)*34)}
+.itk.pr:hover,.itk.pr:focus-visible{scale:calc(var(--tks,1)*1.35)}.itk.pr.sel{scale:calc(var(--tks,1)*1.4)}
+.itk>em{font-size:calc(12px*var(--ils,1)/var(--tks,1)/1.35);padding:.25em .6em .32em;border-radius:.3em;bottom:calc(100% + var(--u)*7)}
+/* まだ開かない区画：霧の色（青い灰）に沈める。名は少し大きく */
+.izs .iu.lk{filter:grayscale(1) sepia(.5) hue-rotate(185deg) saturate(.8) brightness(.5) contrast(.9)}
+.ilk b{font-size:13.5px}
+@media(min-width:861px){
+ body.fb .izv.wide{padding-right:12px}
+ /* 同じ知らせを 3 か所に出さない：일정 の列から戦の行を外す（上の帯と右の札に有る）。流れの札は下敷きを薄く */
+ body.fb .hs3 .dd3 .ddr[data-go="war"]{display:none!important}
+ body.fb .hs3 .dd3 .ddr:nth-of-type(3){display:flex;position:static;box-shadow:inset 0 0 0 1px #7b5b2740;background:#0c0906d1}
+ body.fb .hs3 .dd3 .ddr:nth-of-type(4){top:30px}body.fb .hs3 .dd3 .ddr:nth-of-type(5){top:58px}body.fb .hs3 .dd3 .ddr:nth-of-type(6){top:86px}
+ body.fb .lnk3 button{background:#0c090699;box-shadow:none;color:#e6d6b0}
+ body.fb .lnk3 i{font-size:9px;opacity:.7}
+ /* 右：三つの札を同じ枠の家族に（次の戦＝赤か金の太い枠、장면・의뢰＝同じ金の枠を細く）。下の絵が透けない */
+ body.fb .hs3 .q3,body.fb .hs3 .col3 .colh{border:10px solid transparent;border-image:var(--fr2) 28 / 10px stretch;border-radius:0;background:var(--grain),linear-gradient(180deg,#221a12,#100c09);box-shadow:0 8px 18px #000c}
+ body.fb .hs3 .q3{padding:3px 6px 1px}
+ body.fb .hs3 .col3 .colh{padding:2px 6px 3px}
+ body.fb .hs3 .gl3{background:var(--grain),linear-gradient(180deg,#2c2117,#120d09)}
+ body.fb .hs3 .gl3.now{background:var(--grain),linear-gradient(180deg,#3d1512,#170908)}
+ body.fb .hs3 .gl3 .glh small{color:#c9b78c;opacity:1}
+ body.fb .hs3 .gl3 .glr small{font-size:13px;color:#e6d6b0}
+ /* 上の帯：카르마・공격성 を読める大きさに */
+ body.fb .t3.gs .tg{gap:7px}
+ body.fb .t3.gs .tg span{font-size:12.5px;color:#d3c4a0}
+ body.fb .t3.gs .tg .tb{width:60px;height:6px;box-shadow:0 0 0 1px #000}
+ body.fb .t3.gs .tg b{font-size:16.5px;color:#f6ecd2}
+ /* 下の盆：左の名と数を枠の付いた板に。札・する事をひとかたまりにして真ん中へ */
+ body.fb .cor.izd{grid-template-columns:150px minmax(0,auto) auto;justify-content:center;column-gap:20px;isolation:isolate}
+ body.fb .cor.izd .corh>b{justify-self:center;font-size:25px}
+ body.fb .cor.izd .corh>span.n{justify-self:center;font-size:16px;font-weight:700;color:#f1e3c0}
+ body.fb .cor.izd .corh>span.n.r{justify-self:center;font-size:12.5px;font-weight:600}
+ body.fb .cor.izd .corh>b::before{content:"";position:absolute;left:0;top:0;width:150px;height:calc(100% - 28px);margin:20px 0 0 var(--izdl,0px);border:10px solid transparent;border-image:var(--fr2) 28 / 10px stretch;background:linear-gradient(180deg,#0b0806b8,#0b080670);z-index:-1;box-sizing:border-box;pointer-events:none}
+ body.fb .cor.izd .corh>b{position:relative}
+ body.fb .cor.izd .corh>b::before{left:50%;top:50%;margin:0;transform:translate(-50%,calc(-50% + 22px));height:112px}
+}
+@media(min-width:861px) and (max-height:760px){body.fb .cor.izd .corh>b::before{height:104px;transform:translate(-50%,calc(-50% + 20px))}}
+
+/* ═══ 12/23 塗った印と、部屋に立つ小人（開発 E・F の 2 回目の束から使える物）═══ */
+.hpi{display:inline-block;flex:none;width:22px;height:22px;border-radius:50%;background:center/cover no-repeat;box-shadow:0 0 0 1px #000,0 0 0 2px #8a6a2e,0 0 0 3px #000,inset 0 -4px 6px #0007}
+.t3.gold .hpi{width:28px;height:28px;margin-right:2px;box-shadow:0 0 0 1px #000,0 0 0 2px #c9a24e,0 0 0 3px #000,0 0 10px #f5c96a55}
+.t3.tools button .hpi{width:100%;height:100%;box-shadow:inset 0 0 0 1px #000,inset 0 -7px 10px #0009,inset 0 2px 5px #0006;filter:saturate(.95) brightness(1.02)}
+.t3.tools button:hover .hpi{filter:saturate(1.1) brightness(1.2)}
+.isp{position:absolute;z-index:1;width:calc(var(--u)*var(--w));aspect-ratio:var(--ar);transform:translate(-50%,-95%);pointer-events:none;animation:spw var(--t,14s) ease-in-out var(--d,0s) infinite}
+.isp.st{animation:none}
+.isp>i{display:block;width:100%;height:100%;background:center/contain no-repeat;transform-origin:50% 100%;animation:sphop 1.5s ease-in-out var(--d,0s) infinite;filter:sepia(.2) saturate(1.02) brightness(.9) drop-shadow(0 0 calc(var(--u)*.6) #000a)}
+.isp::before{content:"";position:absolute;left:50%;top:86%;width:118%;height:22%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,#000d 35%,#0007 65%,transparent)}
+@keyframes spw{0%,34%{translate:0 0}50%,84%{translate:calc(var(--u)*var(--dx)) calc(var(--u)*var(--dy))}100%{translate:0 0}}
+@keyframes sphop{0%,100%{scale:1 1}50%{scale:1.025 .965}}
+.picking .isp{opacity:.45}
+@media(prefers-reduced-motion:reduce){.isp,.isp>i{animation:none}}

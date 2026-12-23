@@ -2626,13 +2626,13 @@ function isoBuild(F,mob){
  const sig=JSON.stringify([mob?1:0,St,Object.keys(rooms).sort(),BA?BA.f:0,Object.keys(UA).join(),izLockOn?1:0]);
  if(izB&&izB.sig===sig){izB.rooms=rooms;izB.hot.forEach(h=>h.o=rooms[h.k]);return izB}
  const units=[],artU={};/* {key 行, cells[[r,c]], z, draw()} */
- const has=k=>k==='jail'||k==='pen'||!!rooms[k];let L,X;if(mob){const M=izMob(rank,has);L=M.L;X=M.X}else{L=ILD;X=ILDX.filter(e=>e[0]<=rank||izLockOn).map(e=>[e[1],e[2],e[3],e[4],e[0]>rank])}
+ const has=k=>k==='jail'||k==='pen'||!!rooms[k];let L,X;if(mob){const M=izMob(rank,has);L=M.L;X=M.X}else{L=ILD;X=ILDX.filter(e=>e[0]<=rank||izLockOn).map(e=>[e[1],e[2],e[3],e[4],e[0]>rank,e[0]])}
  Object.keys(L).forEach(k=>{if(!has(k))return;const[r,c,z]=L[k];units.push(k==='jail'?{k,r:r+1.5,cells:[[r,c],[r+1,c-1],[r+1,c+1],[r+2,c]],z,n:2,rc:[r,c]}:{k,r,cells:[[r,c]],z,n:1,rc:[r,c]})});
  const used=new Set();units.forEach(U=>U.cells.forEach(([r,c])=>used.add(r+','+c)));
- X.forEach(([r,c,z,kind,lock],i)=>{if(used.has(r+','+c))return;if(lock&&!UA['_'+kind])return;used.add(r+','+c);units.push({k:'_'+kind+'_'+r+'_'+c+(lock?'~':''),deco:kind,lock:!!lock,r,cells:[[r,c]],z,n:1,rc:[r,c],i})});
+ X.forEach(([r,c,z,kind,lock,need],i)=>{if(used.has(r+','+c))return;if(lock&&!UA['_'+kind])return;used.add(r+','+c);units.push({k:'_'+kind+'_'+r+'_'+c+(lock?'~':''),deco:kind,lock:!!lock,need,r,cells:[[r,c]],z,n:1,rc:[r,c],i})});
  units.sort((a,b)=>a.r-b.r||a.rc[1]-b.rc[1]);
  let svg='',minX=1e9,maxX=-1e9,minY=1e9,maxY=-1e9,bx0=1e9,bx1=-1e9,by0=1e9,by1=-1e9;const hot=[],org={};
- let figs='';
+ let figs='';const lks=[],foot=[];
  let extLk=false;/* 建った所だけの枠（bx…）＝画面合わせの基準。まだ暗い区画（lock）は外へはみ出してよい */
  const ext=(p)=>{minX=Math.min(minX,p[0]);maxX=Math.max(maxX,p[0]);minY=Math.min(minY,p[1]);maxY=Math.max(maxY,p[1]);if(!extLk){bx0=Math.min(bx0,p[0]);bx1=Math.max(bx1,p[0]);by0=Math.min(by0,p[1]);by1=Math.max(by1,p[1])}};
  units.forEach(U=>{const sky=U.z>1,g0=G.glow.length,w0=G.walk.length,e0=G.ember.length,ZB=IZZB!=null?U.z-IZZB:-6.4;let s='';extLk=!!U.lock;
@@ -2644,7 +2644,8 @@ function isoBuild(F,mob){
    if(T.lava&&!sky&&U.z<0)s+=iwx(x0,y0+IA,U.z-.5,irc(0,0,IA,.09,T.cry?'#b77bff':'#ff6a1f','opacity=".8"'));
    ext(ip(x0,y0,U.z+(U.deco==='spire'?8.6:U.deco==='tower'?5.8:U.k==='assoc'?4.9+rank*.2:4.6)));ext(ip(x0+IA,y0,U.z));ext(ip(x0,y0+IA,U.z));ext(ip(x0+IA,y0+IA,U.z-2.6))});
   const[r,c]=U.rc,[x0,y0]=icell(r,c),x=x0+.5,y=y0+.5,sCol=s;org[U.k]=ip(x0,y0,U.z);
-  if(U.lock){izFig=null;const o=org[U.k];svg+=`<g class="iu lk" data-u="${U.k}">${sCol}<image href="${izArtSrc(ua.f)}" x="${f1(o[0]+ua.dx)}" y="${f1(o[1]+ua.dy)}" width="${f1(ua.w)}" height="${f1(ua.h)}" preserveAspectRatio="none"/></g>`;return}
+  if(U.lock){izFig=null;const o=org[U.k],pc=ip(x0+IA/2,y0+IA/2,U.z);lks.push({k:U.k,need:U.need,x:pc[0],y:pc[1]});svg+=`<g class="iu lk" data-u="${U.k}">${sCol}<image href="${izArtSrc(ua.f)}" x="${f1(o[0]+ua.dx)}" y="${f1(o[1]+ua.dy)}" width="${f1(ua.w)}" height="${f1(ua.h)}" preserveAspectRatio="none"/></g>`;return}
+  {const w=IA*U.n,pl=ip(x0,y0+w,U.z),pr=ip(x0+w,y0,U.z),pt=ip(x0,y0,U.z),pb=ip(x0+w,y0+w,U.z);foot.push({l:pl[0],r:pr[0],t:pt[1],b:pb[1]})}
   if(U.deco){s+=IDECO[U.deco](G,T,x0,y0,U.z,St,U.i)}
   else{const open=U.k==='assoc'||U.k==='bm'||U.k==='sor'||U.k==='pen'||U.k==='moon'||U.k==='gate'||U.k==='rm31'||U.k==='trib'||U.k==='castle'||U.k==='army';
    const o={open,wall:U.k==='dorm'?'#8a6a5a':U.k==='rm12'?imul(T.wall,.92):U.k==='rm16'?'#5a5a3a':T.wall,flr:U.k==='dorm'?'#6a4a34':U.k==='rm12'?'#4a3a38':U.k==='rm16'?'#3a3a26':U.k==='rm13'?'#3a3432':T.flr,fp:U.k==='dorm'?'plank':U.k==='jail'&&T.chk?'chk':U.k==='jail'?'flag':null,pat:U.k==='dorm'?'paper':null};
@@ -2665,7 +2666,7 @@ function isoBuild(F,mob){
  if(BA)svg=`<image class="izbd" href="${izArtSrc(BA.f)}" x="${BA.box[0]}" y="${BA.box[1]}" width="${BA.box[2]}" height="${BA.box[3]}" preserveAspectRatio="none"/>`+svg+figs;
  G.walk=G.walk.filter(w=>!artU[w.k]);
  const pad=26;minX-=pad;maxX+=pad;minY-=pad;maxY+=mob?10:pad;bx0-=pad;bx1+=pad;by0-=pad;by1+=mob?10:pad;const bW=bx1-bx0,bH=by1-by0;
- return izB={org,art:BA?AK:Object.keys(UA).length?'unit':'',svg,glow:G.glow,walk:G.walk,ember:G.ember,hot,minX,minY,W:maxX-minX,H:maxY-minY,T,rank,St,sig,rooms,fit:{x:(bx0-minX)/(maxX-minX),y:(by0-minY)/(maxY-minY),w:bW/(maxX-minX),h:bH/(maxY-minY),ar:bW/bH},rb:(Math.max(...hot.map(h=>h.b))+14-by0)/bH}}
+ return izB={org,lk:lks,foot,art:BA?AK:Object.keys(UA).length?'unit':'',svg,glow:G.glow,walk:G.walk,ember:G.ember,hot,minX,minY,W:maxX-minX,H:maxY-minY,T,rank,St,sig,rooms,fit:{x:(bx0-minX)/(maxX-minX),y:(by0-minY)/(maxY-minY),w:bW/(maxX-minX),h:bH/(maxY-minY),ar:bW/bH},rb:(Math.max(...hot.map(h=>h.b))+34-by0)/bH}}
 const IDEFS=T=>`<defs>
  <linearGradient id="icy" x1="0" x2="1"><stop offset="0" stop-color="currentColor"/><stop offset=".35" stop-color="currentColor"/><stop offset="1" stop-color="#000"/></linearGradient>
  <linearGradient id="ish" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#000" stop-opacity=".42"/></linearGradient>
@@ -2693,9 +2694,9 @@ const IZJG=(()=>{const P=[];for(let j=0;j<5;j++)for(let i=0;i<5;i++){const a=.2+
  const O=[[.5,.5]],d=(p,q)=>Math.hypot(p[0]-q[0],(p[1]-q[1]));let R=P.filter(p=>d(p,O[0])>.01);
  while(R.length){let bi=0,bd=-1;R.forEach((p,i)=>{const m=Math.min(...O.map(q=>d(p,q)));if(m>bd+1e-9){bd=m;bi=i}});O.push(R[bi]);R.splice(bi,1)}return O})();
 const izTkBg=(src,fx,fy,fr,ar)=>{const s=100/fr,sy=s*(ar||1.46);return `url(${src}) ${((.5-fx/100*s)/(1-s)*100).toFixed(1)}% ${((.5-fy/100*sy)/(1-sy)*100).toFixed(1)}%/${(s*100).toFixed(0)}% auto`};
-function izToks(B,u,list,px,py){if(!B.art)return '';const H={};B.hot.forEach(h=>H[h.k]=h);const out=[],at=(h,a,b)=>[h.cx+(a-b)*(h.r-h.l)/2,h.t+(a+b)*(h.b-h.t)/2];
+function izToks(B,u,list,px,py){if(!B.art)return '';const H={},mob=MOB();/* 携帯：部屋の主の印は部屋の中ほどへ（奥の角は後ろの部屋の名札と重なる） */B.hot.forEach(h=>H[h.k]=h);const out=[],at=(h,a,b)=>[h.cx+(a-b)*(h.r-h.l)/2,h.t+(a+b)*(h.b-h.t)/2];
  const put=(k,cls,bg,xy,attr,i,nm)=>out.push([xy[1],`<${attr?'button':'i'} class="itk ${cls}" data-k="tk-${k}" ${attr||''} style="left:${px(xy[0])}%;top:${py(xy[1])}%;background:${bg};--d:-${(i*.83%3.2).toFixed(2)}s">${nm?`<em>${nm}</em>`:''}</${attr?'button':'i'}>`]);
- Object.keys(IZKP).forEach((k,i)=>{const h=H[k],K=IZKP[k];if(!h)return;put('kp-'+k,'kp',izTkBg('cg/x_npc/'+K[0]+'.webp',K[1],K[2],K[3]),at(h,k==='pen'?.2:.3,k==='pen'?.62:.34),'',i)});
+ Object.keys(IZKP).forEach((k,i)=>{const h=H[k],K=IZKP[k];if(!h||(typeof izSprHas==='function'&&izSprHas(B,k)))return;/* 体が立つ部屋は顔の印を出さない（体が主） */put('kp-'+k,'kp',izTkBg('cg/x_npc/'+K[0]+'.webp',K[1],K[2],K[3]),at(h,k==='pen'?.2:mob?.36:.3,k==='pen'?.62:mob?.62:.34),'',i)});
  const jh=H.jail;if(jh){const G=IZJG;
   list.filter(r=>!r.pen).slice(0,G.length).forEach((r,i)=>{const g=G[i];put('pr-'+r.u,'pr '+(u&&u.u===r.u?'sel':''),izTkBg(P(r.id),50,17,50),at(jh,g[0],g[1]),`data-hsel="${r.u}" aria-label="${r.nm}"`,i,r.nm)})}
  const dh=H.dorm;if(dh){const G=[[.26,.3],[.5,.24],[.24,.56],[.52,.5],[.74,.3],[.3,.8],[.72,.56],[.56,.76]];S.dorm.slice(0,G.length).forEach((r,i)=>put('dm-'+r.u,'dm',izTkBg(P(r.id),50,17,50),at(dh,G[i][0],G[i][1]),'',i+3,r.nm))}
@@ -2710,7 +2711,7 @@ function hubIso(X){if(izOff)return '';const{F,u,cells,side,corH,list}=X,mob=MOB(
   if(u){if(h.k==='jail'){attr='';cls+=' here'}else{const d=o.drop&&o.drop(u);if(d&&!d.lock){cls+=' drop';attr=d.attr;val=d.val}else{cls+=' dim';attr='disabled';val=d&&d.lock?`${ic('lock',12)} ${d.lock}`:''}}}
   return `<button class="ih ${cls}" data-k="ih-${h.k}" ${attr} aria-label="${o.nm}" style="left:${px(h.l)}%;top:${py(h.t)}%;width:${f1((h.r-h.l)/B.W*100)}%;height:${f1((h.b-h.t)/B.H*100)}%"><svg viewBox="0 0 100 50" preserveAspectRatio="none"><polygon points="50,1.4 98.6,25 50,48.6 1.4,25"/></svg></button><span class="il ${cls} ${h.n>1?'big':''}" data-k="il-${h.k}" style="left:${px(h.cx)}%;top:${py(h.b-(h.n>1?(mob?52:20):10))}%"><b>${o.nm}</b>${u?(val?`<i class="iv n">${val}</i>`:''):`<i class="is">${o.st||''}</i>`}${!u&&o.tag?`<em class="it ${o.tc||''}">${o.tag}</em>`:''}${!u&&o.pg!=null?`<i class="ipg"><i style="width:${Math.min(100,o.pg)}%"></i></i>`:''}${!u&&o.go&&typeof TILEDOT!=='undefined'&&TILEDOT[o.go]?dot3(TILEDOT[o.go](todo3()),'할 일'):''}</span>`}).join('');
  const fl='',bg0=izBgOf(mob),bgOn=!!(bg0&&izArtNeed(bg0.f));
- return `<div class="home izo ${u?'picking':''} r${B.rank}"><section class="dmap"><div class="izv ${bgOn?'hasbg':''} ${B.art?'art':''} ${typeof izCamCls==='function'?izCamCls():''}" style="${typeof izCamCss==='function'?izCamCss():''}">${bgOn?`<i class="izbg" style="background-image:url(${izArtSrc(bg0.f)})"></i>`:''}<div class="izw ${izArtPend>0?'wait':''}" style="--ar:${Math.round(B.fit.ar*1000)/1000};--arf:${Math.round(B.W/B.H*1000)/1000};--rb:${Math.round(B.rb*1000)/1000};--fx:${B.fit.x.toFixed(4)};--fy:${B.fit.y.toFixed(4)};--fw:${B.fit.w.toFixed(4)};--fh:${B.fit.h.toFixed(4)};--u:${(100/B.W).toFixed(4)}cqw"><div class="izs" data-keep="iso"></div><div class="izh">${fl}${hs}${izToks(B,u,list,px,py)}</div></div><button class="izrz" data-izr aria-label="전체"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+ return `<div class="home izo ${u?'picking':''} r${B.rank}"><section class="dmap"><div class="izv ${bgOn?'hasbg':''} ${B.art?'art':''} ${typeof izCamCls==='function'?izCamCls():''} ${typeof izWideCls==='function'?izWideCls(B,u):''}" style="${typeof izCamCss==='function'?izCamCss():''}">${bgOn?`<i class="izbg" style="background-image:url(${izArtSrc(bg0.f)})"></i><i class="izfg"></i>`:''}<div class="izw ${izArtPend>0?'wait':''}" style="--ar:${Math.round(B.fit.ar*1000)/1000};--arf:${Math.round(B.W/B.H*1000)/1000};--rb:${Math.round(B.rb*1000)/1000};--fx:${B.fit.x.toFixed(4)};--fy:${B.fit.y.toFixed(4)};--fw:${B.fit.w.toFixed(4)};--fh:${B.fit.h.toFixed(4)};--u:${(100/B.W).toFixed(4)}cqw"><div class="izs" data-keep="iso"></div><div class="izh">${fl}${(B.lk||[]).map(L=>`<span class="ilk" data-k="lk-${L.k}" style="left:${px(L.x)}%;top:${py(L.y)}%">${ic('lock',14)}<b>${CFG.titles[L.need]||''}</b></span>`).join('')}${hs}${izToks(B,u,list,px,py)}</div></div><button class="izrz" data-izr aria-label="전체"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
   <div class="cor izd">${corH}<div class="cells one ${list.length>14?'many':''}">${cells}</div></div>
  </section><aside class="hs3">${side}<button class="reset3" id="reset">새 게임</button></aside></div>`}
 /* 絵は自分で入れ替える（毎回の描き直しに乗せない）。状態が変わった時だけ SVG を作り直す */
@@ -2720,13 +2721,14 @@ function isoSync(){const el=document.querySelector('.izs'),B=izB;if(!el||!B)retu
   const X=v=>f1((v-B.minX)/B.W*100),Y=v=>f1((v-B.minY)/B.H*100),P=v=>Math.round(v/B.W*10000)/100,sm=MOB();/* 携帯：小さい明かりは揺らさない（層を減らす） */
   el.innerHTML=`<svg viewBox="${f1(B.minX)} ${f1(B.minY)} ${f1(B.W)} ${f1(B.H)}" preserveAspectRatio="xMidYMin meet" aria-hidden="true">${IDEFS(B.T)}${B.svg}</svg>
    <div class="iza">${B.walk.map((w,i)=>`<i class="iw" data-u="${w.k}" style="left:${X(w.x)}%;top:${Y(w.y)}%;width:${P(24*w.s)}%;--dx:${P(w.dx)};--dy:${P(w.dy)};--t:${w.dur}s;--d:-${(i*2.3%w.dur).toFixed(1)}s"><i><svg viewBox="-12 -32 24 36">${ifig0(w.c,w.s,w.head)}</svg></i></i>`).join('')}${B.ember.map(([x,y,c,k,kd],i)=>[0,1,2].map(j=>`<i class="ie ${kd||''}" data-u="${k}" style="left:${X(x+(j-1)*(kd==='sm'?2:5))}%;top:${Y(y)}%;--c:${c};animation-delay:-${(kd==='sm'?(i*.9+j*1.75)%5.2:kd==='bb'?(i*.5+j*.63)%1.9:(i+j)*.83%2.4).toFixed(2)}s"></i>`).join('')).join('')}</div>
-   <div class="izg">${B.glow.map(([x,y,r,c,k,u],i)=>`<i class="ig ${sm&&r<60?'':k||''}" data-u="${u||''}" style="left:${X(x)}%;top:${Y(y)}%;width:${f1(r*2/B.W*100)}%;--c:${c};animation-delay:-${(i*.37%3).toFixed(2)}s"></i>`).join('')}</div>`;
+   <div class="izg">${B.glow.map(([x,y,r,c,k,u],i)=>`<i class="ig ${sm&&r<60?'':k||''}" data-u="${u||''}" style="left:${X(x)}%;top:${Y(y)}%;width:${f1(r*2/B.W*100)}%;--c:${c};animation-delay:-${(i*.37%3).toFixed(2)}s"></i>`).join('')}</div>
+   <div class="izp">${(()=>{const sn={};return B.glow.filter(g=>g[5]&&!sn[g[5]]&&(sn[g[5]]=1)).map(([x,y,r,c,k,u],i)=>{const pr=Math.max(74,Math.min(150,r*5));return `<i class="ipl ${k==='pu'?'pu':''}" data-u="${u}" style="left:${X(x)}%;top:${Y(y+5)}%;width:${f1(pr*2/B.W*100)}%;--c:${c};animation-delay:-${(i*.53%3.3).toFixed(2)}s"></i>`}).join('')})()}</div>`;
   /* 前に見せた盤（izSeen）は画面を出入りしても覚えておく：작위 は戦の画面で上がるので、던전 に戻った時に新しい区画がせり上がる */
   const pv=izSeen&&izSeen.mob===sm?izSeen.units:null,nw={};let nNew=0;el.querySelectorAll('.iu').forEach(g=>{nw[g.dataset.u]=1;if(pv&&!pv[g.dataset.u]){g.classList.add('new');nNew++}});
   izSeen={units:nw,rank:B.rank,mob:sm};el._sig=B.sig;
   if(up){const w=el.parentNode;w.classList.remove('up');void w.offsetWidth;w.classList.add('up');if(nNew){const X=window.SFX;if(X&&X.ok){try{X.play(X.has('quake')?'quake':X.has('stone')?'stone':'gate',{vol:.7})}catch(e){}}}}}
  const dim={};document.querySelectorAll('.izh .ih.dim').forEach(b=>dim[b.dataset.k.slice(3)]=1);
- el.querySelectorAll('.iu,.ig,.iw,.ie').forEach(g=>g.classList.toggle('dim',!!dim[g.dataset.u]))}
+ el.querySelectorAll('.iu,.ig,.iw,.ie,.ipl').forEach(g=>g.classList.toggle('dim',!!dim[g.dataset.u]))}
 if(IZBARE)window.__iz=()=>izB&&{org:izB.org,box:[izB.minX,izB.minY,izB.W,izB.H],keys:Object.keys(izB.org)};
 const draw0zo=draw;draw=function(){draw0zo();try{isoSync()}catch(e){console.error('iso',e)}};
 
@@ -2756,13 +2758,13 @@ const draw0zp=draw;draw=function(){draw0zp();try{if(window.boot0off){window.boot
 /* ═══ 12/23 던전：世界を画面いっぱいに、HUD はその上に浮かせる ═══
    ユーザー「실재 게임들 수준으로 평가하며 만들어」→ 実在のゲーム（Against the Storm・Dungeons 4）と並べて見た一番の差は
    「世界が画面の半分の箱に入っていて、周りが字の欄」だったこと。던전 の時だけ body.fb を付け、絵を画面全体に敷く。 */
-const draw0zq=draw;draw=function(){draw0zq();try{document.body.classList.toggle('fb',cur==='hub'&&!!document.querySelector('.home.izo'));izCamFix();
+const draw0zq=draw;draw=function(){draw0zq();try{document.body.classList.toggle('fb',cur==='hub'&&!!document.querySelector('.home.izo'));if(typeof izWideFix==='function')izWideFix();izCamFix();
  /* 감옥の印（말）を押す＝下の札を押すのと同じ（携帯はそのまま記録の窓） */
  document.querySelectorAll('.izh .itk[data-hsel]').forEach(b=>b.onclick=()=>{const id=+b.dataset.hsel;if(MOB()){jsel=id;hfile=1;jstep='file';ftab='go'}else{jsel=jsel===id?null:id;hfile=0;jstep='file'}draw()})}catch(e){}};
 
 /* ── 見る位置（PC）：輪で寄る・つかんで動かす。s=1 が「建った所が全部入る」大きさ ── */
 const izCam={s:1,x:0,y:0},IZS_MAX=2.2;let izDragAt=-1e9;
-function izCamCss(){return `--zs:${izCam.s.toFixed(4)};--zx:${izCam.x.toFixed(1)}px;--zy:${izCam.y.toFixed(1)}px;--ils:${(1/Math.pow(izCam.s,.72)).toFixed(4)}`}
+function izCamCss(){return `--zs:${izCam.s.toFixed(4)};--zx:${izCam.x.toFixed(1)}px;--zy:${izCam.y.toFixed(1)}px;--ils:${(1/Math.pow(izCam.s,.72)).toFixed(4)};--tks:${(1/Math.pow(izCam.s,.42)).toFixed(4)}`}
 function izCamCls(){return izCam.s>1.01?'zoomed':''}
 function izCamPut(){const v=document.querySelector('.izv');if(!v)return;v.style.cssText=izCamCss();v.classList.toggle('zoomed',izCam.s>1.01)}
 /* 盤の「置かれた位置」（変形の前）を画面の座標で */
@@ -2789,7 +2791,53 @@ document.addEventListener('pointerup',izDragEnd);document.addEventListener('poin
 /* 動かした直後の「押した」は部屋に渡さない。全体に戻すボタン */
 document.addEventListener('click',e=>{if(performance.now()-izDragAt<260&&e.target.closest&&e.target.closest('.izv')){e.stopPropagation();e.preventDefault();return}
  if(e.target.closest&&e.target.closest('[data-izr]')){e.stopPropagation();izCam.s=1;izCam.x=izCam.y=0;izCamPut()}},true);
-window.addEventListener('resize',()=>{try{izCamFix()}catch(e){}});
+window.addEventListener('resize',()=>{try{if(typeof izWideFix==='function')izWideFix();izCamFix()}catch(e){}});
+
+/* ═══ 12/23 実在のゲームと並べた評価・2 回目：道具立ての印を「塗った部屋の絵を丸く切った札」に（PC） ═══
+   線の印は 3 点（評価者）。塗った印の一式は 開発 に依頼済み（素材リクエスト E）— 来るまでは今ある部屋の絵から切る。
+   [絵, 横の中心%, 縦の中心%, 切る幅%, 縦横比]。携帯の下の道具立ては線の印のまま（評価者：今のままでよい）。 */
+const NAVPIC={hub:['u0_sor',71,30,34,.898],dorm:['u0_dorm',50,37,40,.758],army:['u0_army',52,32,40,.672],deck:['u0_rm31',56,29,38,.711],assoc:['u0_assoc',53,38,44,.852],bm:['u0_bm',50,40.6,46,.82]};
+const navPic=k=>{const p=NAVPIC[k];return p?`<i class="nvp"><i style="background:${izTkBg('cg/x_iso/'+p[0]+'.webp',p[1],p[2],p[3],p[4])}"></i></i>`:''};
+function tabs3(){const T=todo3(),bk=Math.floor((S.day-1)/5);if(cur==='bm')bmSeen=bk;
+ const bd={hub:T.hub||'',dorm:T.dorm||'',army:T.army||'',deck:T.deck,assoc:T.env?'!':T.assoc||'',bm:(S.day-1)%5===0&&bmSeen!==bk?'·':''};
+ return TABS.map(([k,n])=>`<button class="${k===cur||SUB[cur]===k?'on':''}" data-s="${k}">${navPic(k)}${ic(TABIC[k],22)}<span>${n}</span>${bd[k]?`<em class="${bd[k]==='·'?'dot':bd[k]==='!'||k==='hub'||k==='army'?'r':''}">${bd[k]==='·'?'':bd[k]}</em>`:''}</button>`).join('')}
+
+/* ── 盤を大きく（PC）：右の札の列は右上の角だけを使う。建った区画がその下に入らない時は、盤を札の列の幅まで広げて合わせる（wide）。
+   작위 0〜1 は右上が空いているので 1 割ほど大きくなる。入る時（작위 2〜：右上に街・塔が建つ）は今までどおり札の列の手前で止める。 ── */
+let izWideKey='',izWide=false;
+function izWideCls(B,u){return izWide&&!u&&!MOB()?'wide':''}
+function izWideFix(){const v=document.querySelector('.izv'),w=v&&v.querySelector('.izw'),h=document.querySelector('.home.izo'),st=h&&h.querySelector('.hs3'),B=izB;if(!v||!w||!st||!B||!B.foot||MOB())return;
+ const pick=h.classList.contains('picking'),key=[innerWidth,innerHeight,B.sig,pick?1:0,st.offsetHeight].join('|');
+ if(key===izWideKey){v.classList.toggle('wide',izWide&&!pick);return}
+ izWideKey=key;izWide=false;v.classList.remove('wide');if(pick)return;
+ v.classList.add('wide');
+ const[bx,by]=izBase(v,w),W=w.offsetWidth,H=w.offsetHeight,f=B.fit,tx=(.5-f.x-f.w/2)*W,ty=-f.y*H,k=W/B.W,X=x=>bx+tx+(x-B.minX)*k,Y=y=>by+ty+(y-B.minY)*k;
+ const R=st.getBoundingClientRect(),rl=R.left-12,rb=R.bottom+14;
+ /* ひし形の中で「x が札の左端より右」の一番上の点が、札の下端より上なら重なる。壁・塔の高さぶん上に見込む */
+ const hit=B.foot.some(d=>{const l=X(d.l),r=X(d.r),t=Y(d.t)-56*k,b=Y(d.b),cx=(l+r)/2,cy=(Y(d.t)+b)/2,hw=(r-l)/2,hh=(b-Y(d.t))/2;if(r<rl)return false;const top=cx>=rl?t:cy-hh*(1-(rl-cx)/hw)-56*k;return top<rb});
+ izWide=!hit;v.classList.toggle('wide',izWide)}
+
+/* ── 塗った印（開発 E・2 回目の束から使える物だけ）：上の帯の 아이템・기록・카르마・공격성・돈。線の印を差し替える。
+   메뉴（歯車）は使える絵が無いので線のまま（開発 に頼み直す）。絵は tools/build_hud_art.py icons が切る ── */
+const hudPic=k=>`<i class="hpi" style="background-image:url(${'cg/x_iso/ic_'+k+'.webp'})"></i>`;
+const top0zr=top;top=function(){const SV='<svg[\\s\\S]*?<\\/svg>',R=(h,pre,k)=>h.replace(new RegExp('('+pre+')'+SV),(m,a)=>a+hudPic(k));let h=top0zr();
+ h=R(h,'<div class="tg[^>]*title="카르마[^>]*>','karma');h=R(h,'<div class="tg[^>]*title="공격성[^>]*>','aggr');h=R(h,'<div class="t3 gold">','gold');
+ h=R(h,'data-go="items" title="아이템">','item');h=R(h,'data-go="log" title="기록">','log');return h};
+
+/* ── 部屋に立つ小人（開発 F・2 回目の束）：評価で一番大きかった「部屋に立つ人がいない」。顔の印＝名のある主、小人＝働き手。
+   [絵, 高さ（盤の単位）, 床の位置 a, b, 歩く幅 da, db, 周期 秒]。絵の縦横比は build_hud_art.py sprites が出す ── */
+const IZSPR={cook:.762,butcher:.902,butcher2:.734,soldier:.613,jailer:.793,porter:1.075,lich:.379};
+const IZSP={rm11:[['cook',74,.6,.72,-.12,.08,13]],rm12:[['butcher2',86,.62,.56,-.1,.12,15]],rm13:[['butcher',92,.46,.7,.12,.06,17]],rm14:[['lich',86,.66,.74,-.12,.04,16]],
+ army:[['soldier',76,.36,.72,0,0,0],['soldier',76,.62,.86,0,0,0],['soldier',76,.84,.6,0,0,0]],jail:[['jailer',70,.9,.62,0,.2,18]],pen:[['porter',60,.68,.44,-.18,.14,12]]};
+/* 4 回目の評価「立つ者が指ほどの大きさ・影が無い」→ 1.45 倍に。体が立つ部屋は顔の印を出さない（izToks が聞く） */
+function izSprHas(B,k){return !!IZSP[k]&&k!=='jail'&&(k!=='army'||B.St.army>0)}
+function izSprs(B,u,px,py){if(!B.art)return '';const H={};B.hot.forEach(h=>H[h.k]=h);const out=[];
+ Object.keys(IZSP).forEach((k,ri)=>{const h=H[k];if(!h)return;let L=IZSP[k];if(k==='army'){const n=B.St.army>=6?3:B.St.army>=3?2:B.St.army>0?1:0;L=L.slice(0,n)}
+  const w=(h.r-h.l)/2,g=(h.b-h.t)/2;
+  L.forEach(([nm,hu,a,b,da,db,t],i)=>{const x=h.cx+(a-b)*w,y=h.t+(a+b)*g,ar=IZSPR[nm]||.7;
+   out.push([y,`<i class="isp ${t?'':'st'}" data-k="sp-${k}-${i}" style="left:${px(x)}%;top:${py(y)}%;--w:${f1(hu*ar)};--ar:${ar};--dx:${f1((da-db)*w)};--dy:${f1((da+db)*g)};--t:${t||9}s;--d:-${((ri*3.7+i*2.3)%9).toFixed(1)}s"><i style="background-image:url(${'cg/x_iso/sp_'+nm+'.webp'})"></i></i>`])})});
+ return out.sort((p,q)=>p[0]-q[0]).map(o=>o[1]).join('')}
+const izToks0zr=izToks;izToks=function(B,u,list,px,py){return izToks0zr(B,u,list,px,py)+izSprs(B,u,px,py)};
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
