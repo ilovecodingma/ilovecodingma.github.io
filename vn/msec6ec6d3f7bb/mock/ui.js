@@ -320,7 +320,7 @@ function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')tt
  on('[data-jdisp]',()=>{dp={t:'dsp',s:'',a:String(jsel)};jsel=null;jstep='file';draw()});on('[data-feedh]',(b,e)=>{e.stopPropagation();const[hk,uid]=b.dataset.feedh.split(':'),r=C.feedPut(S,+uid,hk);toast=r.ok?`${r.nm} — 먹이로 넣어 두었다`:(r.msg||'');if(r.ok)dp=null;save();draw()});on('[data-disp]',(b,e)=>{if(e.target.closest('[data-feedh]'))return;const[hk,uid]=b.dataset.disp.split(':'),r=C.dispatch(S,+uid,hk);if(r.ok){dp=null;cut={img:anyCG(r.id,{cook:['goblin_cook','cook_misc'],troll:['monster_feed','feeding'],smith:['smelting'],lich:['water_tank','liquor'],queen:['egg','breeding','bug_service'],butcher:['butcher','prep'],herd:['latrine','fertilizer','farm_pest']}[hk]),lb:'노동',t:`${r.nm} → ${C.HEADS[hk].at}`,l:[C.DISP[hk][0],'복귀시킬 때까지 매일 일당이 들어옵니다']}}res(r)});on('[data-recall]',b=>res(C.recall(S,+b.dataset.recall)));
  on('[data-verdict]',()=>{const r=C.verdict(S,jsel);if(r.ok){cut={img:(codeCG(r.id,r.die?['ST_d3_dead','DP_hang','DS1_dead']:['SL2_dispMast','SL2_market'])||anyCG(r.id,r.die?['execution','strangle','disposal']:['auction'])),lb:'판결 전시회',t:`${r.nm} — 「${r.die?'죽음':'삶'}」`,l:[`+${N(r.g)} G`,r.die?'그 자리에서 처형됐다':'남았다 — 다음 전시회에 또 선다']};jsel=null;jstep='file'}res(r)});
  on('[data-facup]',b=>res(C.facUp(S,b.dataset.facup)));on('[data-special]',b=>{const r=C.special(S,b.dataset.special);if(r.ok)toast=`특별 공물 ${r.n}마리 · 협력 +${r.d}`;res(r)});
- on('[data-gate]',()=>{const r=C.gateRaid(S);if(r.ok)cut={img:'cg/x_bg/BG41.webp',lb:'던전 약탈',t:r.win?'이겼다':'밀려났다',l:r.win?[`+${N(r.loot)} G · 병력 −${r.lost}`,r.cap?`${r.cap.nm}을(를) 사로잡았다 — 포로방으로`:'포로방에 빈자리가 없어 데려오지 못했습니다']:[`병력 −${r.lost}`]};res(r)});on('[data-atame]',b=>{const r=C.alienTame(S,+b.dataset.atame);if(r.ok)toast=`${r.nm} 복종 ${r.obe}`;res(r)});on('[data-asend]',b=>{const r=C.alienSend(S,+b.dataset.asend);if(r.ok)toast=`${r.nm} → 마왕 전속 · 공격성 −${r.d}`;res(r)});
+ on('[data-gate]',b=>{const r=C.gateRaid(S,b.dataset.gate);if(r.ok){dnSel='';cut={img:(typeof WART!=='undefined'&&WART[r.id])||'cg/x_bg/BG41.webp',lb:'던전 약탈 · '+C.DUN[r.id].nm,t:r.win?'이겼다':'밀려났다',l:r.win?[`+${N(r.loot)} G · 병력 −${r.lost}`,r.cap?`${josa(r.cap.nm,'을','를')} 사로잡았다 — 포로방으로`:'포로방에 빈자리가 없어 데려오지 못했습니다',...(r.back||[])]:[`병력 −${r.lost}`]}}res(r)});on('[data-atame]',b=>{const r=C.alienTame(S,+b.dataset.atame);if(r.ok)toast=`${r.nm} 복종 ${r.obe}`;res(r)});on('[data-asend]',b=>{const r=C.alienSend(S,+b.dataset.asend);if(r.ok)toast=`${r.nm} → 마왕 전속 · 공격성 −${r.d}`;res(r)});
  on('[data-castle]',()=>{const r=C.castle(S);if(r.ok){dp=null;if(r.win&&!S.over)toast=`마왕성 ${r.f}층을 넘었다`}res(r)});
  on('[data-seat2]',b=>{const[id,k]=b.dataset.seat2.split(':');res(C.seat(S,id,k))});
  on('[data-mev]',b=>{const r=C.monthEv(S,GD,b.dataset.mev);dp=null;if(r.ok)toast=r.line;res(r)});
@@ -330,7 +330,7 @@ function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')tt
  on('[data-jgift]',()=>{dp={t:'gh',s:'',a:String(jsel)};jsel=null;jstep='file';draw()});on('[data-jmoon]',()=>{const r=C.moonGive(S,jsel);if(r.ok){const M=C.moonOf(S);cut={img:anyCG(r.id,['fullmoon']),lb:'보름밤',t:r.nm,l:[r.dead?'버티지 못했다':`받아냈다 (${r.use})`,`오늘 밤 ${M.got} / ${M.need}`]};jsel=null;jstep='file'}res(r)});
  on('[data-tv]',()=>res(C.setTv(S,!(S.tv==null?1:S.tv))));
  on('#mclose',()=>{modal=null;if(S.over){S=C.newGame(GD,(Date.now()>>>0)%100000);save()}draw()});
- on('#reset',()=>{S=C.newGame(GD,(Date.now()>>>0)%100000);save();cur='hub';draw()});bind3(on,res);if(typeof bind3l==='function')bind3l(on,res);bind3b(on,res);bind3c(on,res);bind3e(on,res);bind3f(on,res);bind3g(on,res);bind3h(on,res);bind3k(on,res);if(typeof bind3z2==='function')bind3z2(on,res);if(typeof bind3z3==='function')bind3z3(on,res);if(typeof bind3zm==='function')bind3zm(on,res);if(typeof bind3zn==='function')bind3zn(on,res)}
+ on('#reset',()=>{S=C.newGame(GD,(Date.now()>>>0)%100000);save();cur='hub';draw()});bind3(on,res);if(typeof bind3l==='function')bind3l(on,res);bind3b(on,res);bind3c(on,res);bind3e(on,res);bind3f(on,res);bind3g(on,res);bind3h(on,res);bind3k(on,res);if(typeof bind3z2==='function')bind3z2(on,res);if(typeof bind3z3==='function')bind3z3(on,res);if(typeof bind3zm==='function')bind3zm(on,res);if(typeof bind3zn==='function')bind3zn(on,res);if(typeof bind3zt==='function')bind3zt(on,res)}
 
 /* ===== v3 ===== */
 
@@ -2897,6 +2897,78 @@ let izPk='';document.addEventListener('mouseover',e=>{const b=e.target&&e.target
 /* 간수실：경험치 の帯の横に「다음 공간」（레벨で開く次の 1 つと、작위で開く次の 1 つ）。레벨と공간 がつながっている事をここでも見せる */
 const room0zs=SCR.room;SCR.room=()=>{const h=room0zs(),nx=izSpotNext(S.title|0);if(!nx.length)return h;
  return h.replace('<div class="zxp">',`<div class="zsn3"><small>다음 공간</small>${nx.map(id=>{const sp=IZSPOT[id];return `<span class="${sp.key[0]}"><b>${sp.nm}</b><i class="n">${izKeyNm(sp.key)}</i></span>`}).join('')}</div><div class="zxp">`)};
+
+/* ── 12/23 確定：변방 던전 6（企画_他ダンジョンと勢力_全体地図.md §3〜§5）
+   ① 던전 약탈＝던전 の表（지상 약탈 の 약탈지 の表と同じ形）：던전주・立場・전력・전리품・포로・뒤탈。押す＝その 던전 へ出る（1 日 1 回は共通）
+   ② 암시장＝他の 던전 の品を売る所：棚（좌판）＝던전。門がまだ無い 던전 の品は「행상」。門が開くと棚が立つ（品 1 枠増・거래 で値引き）
+   絵：cg/x_world/dun_<id>.webp が来たら WART に 1 行足す（開発 束 I-1）。それまでは ゲートの絵（BG38）に色を掛けた仮の絵。
+   台帳は core の DUN・DUNST・DUNV・BMSRC。던전 を足す時は core に 1 行＋ここ（DUNHUE・BMSTALL）に 1 行。 */
+const WART={fang:'cg/x_world/dun_fang.webp',wood:'cg/x_world/dun_wood.webp',lamp:'cg/x_world/dun_lamp.webp',ash:'cg/x_world/dun_ash.webp',sea:'cg/x_world/dun_sea.webp',crown:'cg/x_world/dun_crown.webp',
+ baron:'cg/x_world/land_baron.webp',visc:'cg/x_world/land_visc.webp'};   /* 12/23 開発 束 I-1・I-2（tools/build_world_art.py で入れる） */
+const DUNHUE={fang:'-135deg',wood:'-65deg',lamp:'165deg',ash:'-172deg',sea:'8deg',crown:'92deg'};   /* 仮の絵の色：협곡＝琥珀・숲＝緑・붉은 등＝紅・대장간＝橙・물밑＝青緑・왕관＝紫 */
+const DUNSTC={free:'f',trib:'t',coll:'c',amb:'a'};
+const DUNPOS={fang:'50% 80%',ash:'50% 34%',crown:'50% 30%'};   /* 札の上半分に主役が入る位置（無ければ 50% 26%） */
+const dunSty=id=>`background-image:url(${dunImg(id)});--hue:${DUNHUE[id]||'0deg'}${WART[id]?`;background-position:${DUNPOS[id]||'50% 26%'}`:''}`;
+/* 을／를：名前の最後の字に받침 があるかで付ける */
+const josa=(w,a,b)=>{const c=w.charCodeAt(w.length-1);return w+(c>=0xAC00&&c<=0xD7A3?((c-0xAC00)%28?a:b):a+'('+b+')')};
+const dunImg=id=>WART[id]||BGI('BG38');
+const dunKey=`<svg class="dnkb" viewBox="0 0 48 54" aria-hidden="true"><circle cx="24" cy="30" r="19" fill="#2a1c0c" stroke="#ecc668" stroke-width="2.5"/><path d="M12 13 16 5 20 11 24 3 28 11 32 5 36 13z" fill="#ecc668" stroke="#3a2608" stroke-width="1"/><rect x="17.5" y="28" width="13" height="10" rx="1.5" fill="#fbe9b6"/><path d="M20 28v-3.5a4 4 0 0 1 8 0V28" fill="none" stroke="#fbe9b6" stroke-width="2.4"/></svg>`;
+/* 던전 약탈：札を押す＝選ぶ（もう一度押すと外す）→ 下の帯の「출격」で出る。1 日 1 回の取り返しのつかない行動なので 2 手にする（12/23 外の評価：押した瞬間に出るのは危ない） */
+let dnSel='';
+const GOLDI='<img class="gi" src="cg/x_iso/ic_gold.webp" alt="">';
+const dunVd=q=>q.win?(q.mine>=q.pw*2?['압도','v3']:['우세','v2']):['열세','v0'];   /* 勝ち負けは決まっている（こちら ≧ 相手）。2 倍以上＝압도 */
+V3P.gate=()=>{const used=S.gateD===S.day,AL=S.alien||[],cap=C.alienCap(S),ids=Object.keys(C.DUN),open=ids.filter(id=>C.dunOpen(S,id)),nx=ids.find(id=>!C.dunOpen(S,id)),q0=C.gateQuote(S,open[0]);
+ if(!open.includes(dnSel))dnSel='';
+ const back=B=>B.length?B.map(x=>`<b>${x.t}</b>`).join(''):'<b>없음</b>';
+ const card=id=>{const D=C.DUN[id],q=C.gateQuote(S,id),d=C.dunSt(S,id),B=C.dunBackOf(S,id),f=q.mine/Math.max(1,q.mine+q.pw)*100,v=dunVd(q);
+  return `<button class="rg dn ${used?'off':''} ${q.win?'':'hard'} ${dnSel===id?'sel':''}" data-dsel="${id}" aria-label="${D.nm}" aria-pressed="${dnSel===id}"><i class="rgi ${WART[id]?'':'tint'}" style="${dunSty(id)}"></i>
+   <span class="dng"><b class="dgr n">${D.gr}</b><em class="dst ${DUNSTC[D.st]}">${C.DUNST[D.st]}</em></span>${d.n?`<em class="rgt n">${d.n}회</em>`:''}
+   <b class="rgn">${D.nm}</b><small class="dnl">${D.lord} · ${D.sp}</small>
+   <span class="rgv"><em class="vd ${v[1]}">${v[0]}</em><i class="rgb"><i style="width:${f}%"></i></i><span class="dnp"><small>전력</small><b class="n">${N(q.pw)}</b></span></span>
+   <span class="rgs"><span><small>전리품</small>${GOLDI}<b class="n k">+${N(q.loot)}</b></span><span><small>포로</small><b class="sp">${D.sp}</b></span></span>
+   <span class="dnb ${B.length?'bad':'no'}"><small>뒤탈</small>${back(B)}</span></button>`};
+ const next=id=>{const D=C.DUN[id];return `<div class="rg dn nx" aria-label="${D.nm} ${CFG.titles[D.t]}"><i class="rgi ${WART[id]?'':'tint'}" style="${dunSty(id)}"></i>
+   <span class="dng"><b class="dgr n">${D.gr}</b><em class="dst ${DUNSTC[D.st]}">${C.DUNST[D.st]}</em></span>
+   <span class="dnk">${dunKey}<b>${CFG.titles[D.t]}</b></span><b class="rgn">${D.nm}</b><small class="dnl">${D.lord} · ${D.sp}</small>
+   <span class="rgs"><span><small>전리품</small>${GOLDI}<b class="n">+${N(D.loot)}</b></span><span><small>암시장</small><b class="sp">${D.goods}</b></span></span></div>`};
+ const act=(()=>{if(!dnSel)return '';const D=C.DUN[dnSel],q=C.gateQuote(S,dnSel),B=C.dunBackOf(S,dnSel),v=dunVd(q);
+  return `<div class="dnA ${used?'used':''}"><span class="dnAn"><b>${D.nm}</b><em class="vd ${v[1]}">${v[0]}</em></span>
+   <span class="dnAs"><span><small>병력</small><b class="n r">−${N(q.lost)}</b></span>${q.win?`<span><small>전리품</small>${GOLDI}<b class="n k">+${N(q.loot)}</b></span><span><small>포로</small><b class="${AL.length<cap?'':'r'}">${AL.length<cap?D.sp:'자리 없음'}</b></span><span class="bk ${B.length?'bad':'no'}"><small>뒤탈</small>${back(B)}</span>`:''}</span>
+   <button class="btn m dnGo" data-gate="${dnSel}">${ic('war',17)}출격</button></div>`})();
+ const al=AL.map(a=>`<div class="alr"><b>${a.nm}</b><span class="alg" title="복종"><i style="width:${a.obe}%"></i></span><span class="n alo">${a.obe}</span><span class="ala"><button class="btn m" data-ause="${a.i}">시식${a.n?' '+a.n:''}</button><button class="btn" data-atame="${a.i}">조련</button><button class="btn" data-asend="${a.i}">전속<small>공격성</small><b class="n">−${5+Math.round(a.obe*.15)}</b></button></span></div>`).join('')
+  +(AL.length<cap?`<div class="alE">${'<i></i>'.repeat(cap-AL.length)}</div>`:'');
+ return box3(`<div class="sorR dnR">${xbtn('data-pp=""')}<div class="wkh"><h1>던전 약탈</h1><span class="n" title="병력의 절반을 보냅니다"><small>전력</small>${N(q0.mine)}</span><span class="n"><small>문</small>${open.length} / ${ids.length}</span>${used?'<span class="n r">오늘 출격함</span>':''}</div>
+  <div class="rgG dnG ${(n=>n<=2||n===4?'c2':'')(open.length+(nx?1:0))}">${open.map(card).join('')}${nx?next(nx):''}</div>${act}
+  <div class="wkh alh"><h2>포로방</h2><span class="n">${AL.length} / ${cap}</span></div><div class="alL">${al}</div></div>`,'sor3 dn3')};
+/* 암시장：棚＝던전。棚の絵は今ある店の絵（BM_*）を産地に割り振る */
+const BMSTALL={bk:{nm:'브로커',gd:'아이',bg:'BM_girl'},fang:{bg:'BM_troop'},wood:{bg:'BM_drug'},lamp:{bg:'BM_food'},ash:{bg:'BM_gear'},sea:{bg:'BM_girl'},crown:{bg:'BM_girl'},sell:{nm:'판다',bg:'BM_girl'}};
+/* 品の札の印（線の印）。本番の品の絵が来たら BMART に 1 行ずつ足す（開発へ頼む：束 J） */
+const BMGL={heal:'potion',condbuff:'potion',intkeep:'potion',reset:'potion',tdrug:'potion',ext:'potion',liq:'bottle',dish:'dish',gun:'blade',gear:'blade',stone:'gem',troop:'helm'};
+Object.assign(IC,{potion:'<path d="M10 3h4M10.5 3v5.2L6.4 16a3.2 3.2 0 0 0 2.9 4.9h5.4a3.2 3.2 0 0 0 2.9-4.9L13.5 8.2V3"/><path d="M8 14.5h8"/>',bottle:'<path d="M10 2.5h4v3.2c0 1 .5 1.6 1.2 2.4.8.9 1.3 1.8 1.3 3.2V20a1.5 1.5 0 0 1-1.5 1.5h-6A1.5 1.5 0 0 1 7.5 20v-8.7c0-1.4.5-2.3 1.3-3.2.7-.8 1.2-1.4 1.2-2.4z"/><path d="M7.5 13h9M7.5 17h9"/>',dish:'<path d="M2.5 18.5h19M4.5 18.5a7.5 7.5 0 0 1 15 0M12 8.5V7"/><circle cx="12" cy="5.8" r="1.2"/>',blade:'<path d="M19.5 4.5 9 15M19.5 4.5h-4.2L6.8 13M19.5 4.5v4.2L11 17.2M5.5 13.5l5 5M4 20l3.3-3.3"/>',gem:'<path d="M7 4h10l4 5.5-9 11-9-11z"/><path d="M3 9.5h18M9.5 4 8 9.5l4 11 4-11L14.5 4"/>',helm:'<path d="M5 13a7 7 0 0 1 14 0v5.5h-4.5V13h-5v5.5H5z"/><path d="M12 6V3.5"/>'});
+const BMPOS={BM_girl:'50% 66%',BM_food:'50% 46%',BM_troop:'50% 30%',BM_gear:'50% 34%',BM_drug:'50% 52%'};   /* 帯に切る時に主役が入る位置 */
+function bm3t(){const B=C.bmOf(S,GD),J=[...S.jail,...S.pen].sort((a,b)=>C.value(b)-C.value(a)),src=o=>o.d||C.bmSrc(o),cnt=id=>B.L.filter(o=>src(o)===id).length;
+ const ids=['bk',...Object.keys(C.DUN)].filter(id=>id==='bk'||C.dunOpen(S,id)||cnt(id));if(bmc!=='sell'&&!ids.includes(bmc))bmc='bk';
+ const st=id=>id==='bk'||id==='sell'?'':C.dunShut(S,id)?'x':C.dunOpen(S,id)?'o':'h',nm=id=>(BMSTALL[id]||{}).nm||C.DUN[id].nm,gd=id=>(BMSTALL[id]||{}).gd||(C.DUN[id]||{}).goods||'';
+ const tab=id=>{const s=st(id);return `<button class="${bmc===id?'on':''} ${s?'q'+s:''}" data-bmc="${id}"><span class="btn2"><b>${nm(id)}</b><small>${gd(id)}${s==='h'?'<em>행상</em>':s==='x'?'<em class="x">닫힘</em>':''}</small></span><b class="n">${id==='sell'?J.length:cnt(id)}</b></button>`};
+ const gc=(img,cl,nm,val,attr,off)=>`<button class="mc bmc ${off?'off':''}" ${attr}><img src="${img}" alt="" loading="lazy"><i class="ct ${cl}"></i><span class="cn">${nm}</span><span class="cv n">${val}</span></button>`;
+ const L=B.L.filter(o=>src(o)===bmc),G=L.filter(o=>o.k==='girl'||o.k==='pack'),X=L.filter(o=>o.k!=='girl'&&o.k!=='pack'),D=C.DUN[bmc],d=D&&C.dunSt(S,bmc),s=st(bmc);
+ const rel=!D?'':s==='o'?`<span class="bmrel" title="거래"><small>거래</small><i><i style="width:${d.rel||0}%"></i></i><b class="n">${d.rel||0}</b>${d.rel?`<em class="n">−${Math.round((d.rel||0)*C.DUNV.off/100)}%</em>`:''}</span>`:s==='x'?`<span class="bmrel x"><b class="n">닫힘 D-${(d.shut||0)-S.day}</b></span>`:`<span class="bmrel h"><b>행상</b><small>${CFG.titles[D.t]}</small></span>`;
+ const who=D?`<b>${D.lord}</b><small>${D.sp} · <em class="dst ${DUNSTC[D.st]}">${C.DUNST[D.st]}</em></small>`:`<b>인간 브로커</b>${bmc==='bk'?'<small>지상에서 흘러온 아이</small>':''}`;
+ const info=D?`<div class="bmsi ${s?'q'+s:''}">${who}${rel}</div>`:'';   /* 휴대폰：札の下・品の上に 1 行（던전 の 좌판 だけ） */
+ const pn=(BMSTALL[bmc]||{}).bg||'BM_girl',pic=`background-image:url(${BGI(pn)});background-position:${BMPOS[pn]||'50% 40%'}`,land=D&&WART[bmc];
+ /* 右の絵：その 좌판 の絵をまるごと 1 枚（PC）。휴대폰 は上の帯に同じ絵 */
+ const panel=`<aside class="bmp"><i class="bmpi" style="${pic}"></i><div class="bmpn ${s?'q'+s:''} ${land?'':'nl'}">${land?`<i class="bmpl" style="background-image:url(${land})"></i>`:''}<span class="bmpw">${D?`<em>${D.nm}</em>`:''}${who}</span>${rel}</div></aside>`;
+ const girls=G.length?`<div class="mcs big">${G.map(o=>{const c=gc(o.k==='pack'?mimg('bundle'):codeCG(o.id,['BM2_cageM'])||P(o.id),CFG.tier[o.t].cl,o.nm,N(o.g)+' G',`data-bmbuy="${o.i}"`,S.gold<o.g);return o.k==='pack'?c.replace(' alt=""',' alt=""'+mfb('bundle')):c}).join('')}</div>`:'';
+ const XG=[];X.forEach(o=>{const k=o.nm+'|'+o.g+'|'+(o.note||''),g=XG.find(x=>x.k===k);g?g.n++:XG.push({k,o,n:1})});   /* 同じ品・同じ値はまとめて ×n */
+ const goods=XG.length?`<div class="shelf sh2">${XG.map(({o,n})=>`<button class="sh ${S.gold<o.g?'off':''}" data-bmbuy="${o.i}" title="${(o.note||'').replace(/"/g,'')}"><i class="shi g-${BMGL[o.k]||'bag'}">${ic(BMGL[o.k]||'bag',30)}</i>${n>1?`<em class="shn n">×${n}</em>`:''}<b>${o.nm}</b><small>${o.note||''}</small><span class="n">${GOLDI}${N(o.g)}${o.g0?` <s>${N(o.g0)}</s>`:''}</span></button>`).join('')}</div>`:'';
+ return `<div class="bm3 bm3t"><div class="bmh" style="${pic}"><div class="bmt"><h1>암시장</h1><span class="bmst" title="">${'◆'.repeat((B.st||0)+1)}${'◇'.repeat(4-(B.st||0))}</span><span class="n">새 물건 D-${5-(S.day-1)%5}</span>${S.gateSold?`<span class="n r">다른 던전 +${Math.round((S.gateSold||0)/60*100)}%</span>`:''}</div>
+   <div class="bmtabs">${[...ids,'sell'].map(tab).join('')}</div></div>
+  <div class="bmw"><div class="bmb">${info}${bmc==='sell'?`<div class="mcs">${J.map(u=>gc(jimg(u),T(u).cl,u.nm,N(C.bmSellQuote(S,u))+' G',`data-bmsell2="${u.u}"`)).join('')||'<i class="none3">—</i>'}</div>`:(girls+goods)||'<i class="none3">—</i>'}</div>${panel}</div></div>`}
+SCR.bm=bm3t;
+/* 場所の背景：암시장 の絵は「복면 쓴 여자가 우리에 묶여 있는」絵（BM_girl）。12/23 ユーザー：BM_market（3 人が座っている市）より前の絵が良い。환락가 の絵（BG33）は使わない */PLBG.bm='BM_girl';POPBG.bm='BM_girl';
+function bind3zt(on,res){
+ on('[data-dsel]',b=>{const id=b.dataset.dsel;dnSel=dnSel===id?'':id;draw()});
+}
 
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
