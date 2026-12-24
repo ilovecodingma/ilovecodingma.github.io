@@ -4131,7 +4131,7 @@ ISSUE_REDIR = {   # 2026-12-15 서치콘솔 28일 노출이 남은 지난 이슈
     'culture-nuri-card-expiry-1104': '/money/guide/culture-nuri-card-2026-deadline/',
     'flu-hospitalization-surge-vaccine-1107': '/money/guide/flu-symptoms-2026-2027-season-kdca/',
     'suneung-2027-answers-official-by-subject-1119': '/money/guide/suneung-2027-objection-answer/',
-    'suneung-2027-grade-cut-difficulty-answers-1119': '/money/guide/suneung-2027-korean-math-all-grade-cut-1-9-guide/',
+    'suneung-2027-grade-cut-difficulty-answers-1119': '/money/guide/suneung-2027-grade-cut-check-guide/',
     'holidays-2027-calendar-1104': '/money/guide/public-holidays-2027-calendar-table/',
     'suneung-score-report-1105': '/money/guide/suneung-2027-score-release-date-check/',
     'suneung-day-checklist-1104': '/money/guide/suneung-2027-timetable/',
