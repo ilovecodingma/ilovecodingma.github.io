@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-25 04:00",
+ "updated": "2026-12-25 05:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -10158,7 +10158,7 @@
    "expires": ""
   },
   {
-   "query": "소상공인 정부 지원",
+   "query": "2027 소상공인 지원금·정책자금",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -10167,7 +10167,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/small-business-support/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -12459,7 +12459,7 @@
    "expires": ""
   },
   {
-   "query": "2027년 확정 제도",
+   "query": "2027년 달라지는 것 총정리",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -12468,7 +12468,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/2027-system-changes-confirmed-so-far/",
-   "registered": "2026-11-05",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -12507,19 +12507,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/public-hire-medical-exam-hospital-cost-validity/",
-   "registered": "2026-11-05",
-   "expires": ""
-  },
-  {
-   "query": "2027년 부모급여·아동수당",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/parent-benefit-child-allowance-2027/",
    "registered": "2026-11-05",
    "expires": ""
   },
@@ -15267,7 +15254,7 @@
    "expires": ""
   },
   {
-   "query": "복지급여 신청주의 개선 6법",
+   "query": "신청 없이 받는 복지급여 2027",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -15276,7 +15263,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/welfare-application-reform-six-laws-2027/",
-   "registered": "2026-12-09",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -15302,19 +15289,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/marriage-support-money-2027-100man/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
-   "query": "아이맞이지원금 금액표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/aimaji-birth-support-2027-amounts/",
    "registered": "2026-12-09",
    "expires": ""
   },
@@ -16892,7 +16866,7 @@
    "expires": ""
   },
   {
-   "query": "2027 달라지는 세금 소상공인",
+   "query": "2027년 자영업자 세금 변경",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -16901,7 +16875,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/tax-reform-2027-small-business-changes/",
-   "registered": "2026-12-10",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -17824,71 +17798,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/emergency-passport-airport-fee-50000-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "아동기본수당 현금·상품권 지급",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/child-basic-allowance-cash-local-currency-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "가정보육 가산금 월 30만 원",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/home-care-bonus-age0-1-300k-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "아이맞이지원금 지급일·이사",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/aimaji-support-payment-schedule-moving-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "2026년생·2027년생 지원 차이",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/born-2026-vs-2027-child-benefits-difference/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "아이맞이지원금 출생순위 판정",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/aimaji-birth-order-remarriage-divorce-adoption/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -21013,7 +20922,7 @@
    "expires": ""
   },
   {
-   "query": "아이맞이지원금 2027 금액·지급 방식",
+   "query": "아이맞이지원금 2027",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -21022,11 +20931,11 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/baby-welcome-payment-2027-amount-schedule/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
-   "query": "아이맞이지원금 우대지역 1,500만 원",
+   "query": "아이맞이지원금 우대지역 목록",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -21035,11 +20944,11 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/baby-welcome-payment-2027-priority-region-1500/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
-   "query": "아동기본수당 2027 월 20만 원",
+   "query": "2027년 아동수당 20만원(아동기본수당)",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -21048,24 +20957,11 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/child-basic-allowance-2027-monthly-20-30/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
-   "query": "가정 보육 가산 월 30만 원",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/home-care-supplement-30-2027-age-0-1/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 출생월별 양육 지원 적용표",
+   "query": "2027년 부모급여·출산지원금 비교",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -21074,46 +20970,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/2027-born-jan-june-childcare-benefit-retroactive-table/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "부모급여 2027 계속 받나",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/parent-benefit-2027-continue-born-2026-100-50/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 양육 지원 개편 총액",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/childcare-support-reform-2027-total-1280-3028/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "아이맞이지원금 vs 첫만남이용권",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/baby-welcome-payment-vs-first-meeting-voucher-2027/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -23119,7 +22976,7 @@
    "expires": ""
   },
   {
-   "query": "2027 달라지는 복지 날짜표",
+   "query": "2027년 달라지는 복지",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -23128,24 +22985,11 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/2027-welfare-changes-by-date-jan-apr-jul/",
-   "registered": "2026-12-14",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
-   "query": "2027 달라지는 제도 1월 1일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/2027-system-changes-jan-1-date-table/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "2027 달라지는 법 세법",
+   "query": "2027년 달라지는 세금",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -23154,20 +22998,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/2027-tax-law-changes-passed-dec-2-dates/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "2027 달라지는 정책 날짜표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/2027-policy-calendar-dec-jan-deadlines/",
-   "registered": "2026-12-14",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -24510,19 +24341,6 @@
    "expires": ""
   },
   {
-   "query": "소상공인 연말 점검·2027 달라지는 제도",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/small-business-year-end-checklist-2027-changes/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
    "query": "강백호 FA 한화 계약·보상",
    "tier": "장기",
    "signal": [
@@ -24935,19 +24753,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/inje-bingeo-festival-2027-schedule/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
-   "query": "2027년 1월 1일부터 달라지는 것",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/what-changes-january-1-2027-checklist/",
    "registered": "2026-12-17",
    "expires": ""
   },
@@ -25974,7 +25779,7 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "",
+   "page": "/money/guide/minsaeng-jikim-loan-2027/",
    "registered": "2026-12-25",
    "expires": ""
   },
