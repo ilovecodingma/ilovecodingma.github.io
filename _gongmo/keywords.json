@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-24 12:00",
+ "updated": "2026-12-24 13:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -25901,7 +25901,7 @@
    "expires": ""
   },
   {
-   "query": "2차 공공기관 지방이전 발표",
+   "query": "2차 공공기관 지방이전 명단",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -25910,7 +25910,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/public-institution-relocation-2nd-round-dec-23/",
-   "registered": "2026-12-17",
+   "registered": "2026-12-24",
    "expires": ""
   },
   {

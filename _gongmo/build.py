@@ -4126,6 +4126,10 @@ def _topic_more(g, GN, top, n=3, hubs=None):
 
 
 ISSUE_REDIR = {   # 2026-12-15 서치콘솔 28일 노출이 남은 지난 이슈 주소 → 상시 가이드
+    'insurance-rates-2027-1104': '/money/guide/insurance-rates-2027-table/',
+    'jongbuse-deduction-14-billion-one-house-1108': '/money/guide/jongbuse-2027-one-house-deduction-14eok-nonresident-12eok/',
+    'culture-nuri-card-expiry-1104': '/money/guide/culture-nuri-card-2026-deadline/',
+    'flu-hospitalization-surge-vaccine-1107': '/money/guide/flu-symptoms-2026-2027-season-kdca/',
     'suneung-2027-answers-official-by-subject-1119': '/money/guide/suneung-2027-objection-answer/',
     'suneung-2027-grade-cut-difficulty-answers-1119': '/money/guide/suneung-2027-korean-math-all-grade-cut-1-9-guide/',
     'holidays-2027-calendar-1104': '/money/guide/public-holidays-2027-calendar-table/',
@@ -4143,7 +4147,7 @@ def guide_merged_pages():
         return 0
     n = 0
     for d, v in json.load(open(f, encoding='utf-8')).items():
-        to, p = f'/money/guide/{v["keep"]}/', f'/money/guide/{d}/'
+        to, p = f'/money/guide/{v["keep"]}/', f'/{d}/' if '/' in d else f'/money/guide/{d}/'
         page(p, (v.get('title') or '대표 글로 이동')[:60], '이 글은 같은 내용을 다룬 대표 글로 합쳐졌습니다.',
              f'<meta http-equiv="refresh" content="0; url={to}"><p>이 글은 같은 내용을 다룬 <a href="{to}">대표 글</a>로 합쳐졌습니다.</p>',
              [('루리 줍줍', '/'), ('생활 돈 가이드', '/money/guide/')], noindex=True, canon=to)
