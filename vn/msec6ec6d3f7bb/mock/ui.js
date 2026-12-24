@@ -3984,7 +3984,10 @@ if(EMB){
   if(S!==PW.__S){flags();PW.__S=S;try{PW.GB.adopt();PW.MK.swap=1}catch(e){}}   /* 여기서 판이 바뀌었다(새 게임·이 장 처음부터 등) → 엔진판도 그 판으로 */
   draw0();
   HT.classList.toggle('embp',cur==='hub'&&!sel()&&!S.over);
-  try{PW.MK.full=(cur!=='hub'||sel()||S.over)?1:0}catch(e){}        /* 화면을 다 덮었다 → 엔진판은 그동안 거의 안 그린다 */
+  /* 틀의 자리: 0 본거지 위의 창(뒤가 비침) · 1 방 화면(엔진판의 위 띠·아래 메뉴는 그대로 보인다) · 2 화면 전부(컷·장면·종막·사건) */
+  const mo=(cut||sc||S.over||(dp&&dp.t==='ev'))?2:(cur!=='hub'||sel())?1:0;
+  HT.classList.toggle('embf',mo===1);
+  try{PW.MK.mode(mo)}catch(e){}
   if(embOn&&plain()){embOn=false;try{PW.MK.closed()}catch(e){}}
   else if(embOn){clearTimeout(gT);gT=setTimeout(guard,450)}};
  /* 본거지 위에 아무것도 안 떠 있으면(그릴 것이 없는 사건 등) 닫는다 — 안 보이는 틀이 누르는 것을 다 먹으면 멈춘 것처럼 보인다.
@@ -4007,6 +4010,7 @@ if(EMB){
   /* 창 이름으로 연다(dp) */
   pp(v,o){o=o||{};sync();if(o.spd!=null)spd=+o.spd||0;mute(!!o.mute);reset();const[t,st,a]=String(v).split(':');dp={t,s:st||'',a:a||''};embOn=true;draw();return embOn?1:0},
   close(){reset();embOn=false},
+  setSpd(v){spd=+v||0;if(embOn)draw()},
   /* 전투 쪽(sd/)에 다녀온 뒤 다시 실렸다 — 창이 떠 있는 채이므로 이어서 돈다 */
   resume(){sync();embOn=true;draw()},
   on:()=>embOn,spd:()=>spd,
@@ -4021,6 +4025,11 @@ if(EMB){
   const side=`<div class="embs">${typeof dday3==='function'?dday3():''}<div class="q3"><h3>의뢰 <span class="n">${Q.filter(x=>x.done).length} / ${Q.length}</span></h3>${[...Q].sort((a,b)=>a.done-b.done||(b.main?1:0)-(a.main?1:0)).map(x=>`<button class="qr ${x.done?'done':''} ${x.main?'main':''}" data-pp="q::${x.id}" title="${x.from}"><small>${x.from.split(' · ').pop()}</small><b>${x.nm}</b><i class="qb"><i style="width:${x.have/x.need*100}%"></i></i><span class="n">${x.done?'완료':x.have+' / '+x.need}</span></button>`).join('')}</div>
    <div class="q3 news"><h3>소식</h3>${S.log.slice(0,5).map(l=>`<p class="${l.c||''}"><small class="n">${md(l.d)}</small>${l.t}</p>`).join('')}</div></div>`;
   h=h.replace('<div class="mng3">','<div class="mng3">'+more).replace('<div class="mno3">',side+'<div class="mno3">');return h};
+ /* 방 화면의 돌아가기 줄(◀ 던전). 위 띠·아래 탭은 엔진판의 것을 쓰므로 여기 것은 감춘다.
+    화면마다 오른쪽 위에 제 단추가 있어(숙소의 「배정」 등) 닫기를 구석에 띄우면 겹친다 → 맨 위에 한 줄을 따로 둔다 */
+ {const h=document.createElement('div');h.id='embh';
+  h.innerHTML='<button id="embx" aria-label="던전"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M9 2 4 7l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>던전</b></button>';
+  document.body.appendChild(h);h.firstChild.onclick=()=>{reset();draw()}}
  addEventListener('keydown',e=>{if(e.key==='Escape'&&embOn&&cur==='hub'&&!dp&&!cut&&!modal&&!pop&&sel()){jsel=null;carry=null;draw()}});
  flags();
  setTimeout(()=>{try{PW.MK.ready()}catch(e){}},0);

@@ -30,27 +30,27 @@ body{color:#ece2cc;background:#0b0907;overflow:hidden;touch-action:none;-webkit-
 <body>
 <canvas id="canvas">canvas</canvas>
 <div id="boot"><div class="bt">魔装戦姫</div><div class="bs">마장전희</div><div class="bar"><i id="bp"></i></div><div id="bn"></div></div>
-<script>window.GAME_CFG={cg:'../',us:'x_'};window.GAME_PCK='game.404302e1.pck';</script>
+<script>window.GAME_CFG={cg:'../',us:'x_'};window.GAME_PCK='game.0113f70c.pck';</script>
 <!-- 규칙은 목업과 같은 파일을 그대로 읽는다(여기에 다시 적지 않는다) -->
-<script src="../data/game_data.js?g=404302e16787"></script>
-<script src="../data/world_map.js?g=404302e16787"></script>
-<script src="../data/routes.js?g=404302e16787"></script>
-<script src="../data/acts.js?g=404302e16787"></script>
-<script src="../data/traits.js?g=404302e16787"></script>
-<script src="../data/titles.js?g=404302e16787"></script>
-<script src="../data/dorm_route.js?g=404302e16787"></script>
-<script src="../data/organs.js?g=404302e16787"></script>
-<script src="../body/engine.js?g=404302e16787"></script>
-<script src="../body/data.js?g=404302e16787"></script>
-<script src="../body/timeline.js?g=404302e16787"></script>
-<script src="../body/goods.js?g=404302e16787"></script>
-<script src="../body/out.js?g=404302e16787"></script>
-<script src="../sd/skills.js?g=404302e16787"></script>
-<script src="../core.js?g=404302e16787"></script>
-<script src="bridge.js?g=404302e16787"></script>
+<script src="../data/game_data.js?g=0113f70c6787"></script>
+<script src="../data/world_map.js?g=0113f70c6787"></script>
+<script src="../data/routes.js?g=0113f70c6787"></script>
+<script src="../data/acts.js?g=0113f70c6787"></script>
+<script src="../data/traits.js?g=0113f70c6787"></script>
+<script src="../data/titles.js?g=0113f70c6787"></script>
+<script src="../data/dorm_route.js?g=0113f70c6787"></script>
+<script src="../data/organs.js?g=0113f70c6787"></script>
+<script src="../body/engine.js?g=0113f70c6787"></script>
+<script src="../body/data.js?g=0113f70c6787"></script>
+<script src="../body/timeline.js?g=0113f70c6787"></script>
+<script src="../body/goods.js?g=0113f70c6787"></script>
+<script src="../body/out.js?g=0113f70c6787"></script>
+<script src="../sd/skills.js?g=0113f70c6787"></script>
+<script src="../core.js?g=0113f70c6787"></script>
+<script src="bridge.js?g=0113f70c6787"></script>
 <script src="index.js"></script>
 <script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":528792,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":530248,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 (function(){
 	const boot=document.getElementById('boot'),bp=document.getElementById('bp'),bn=document.getElementById('bn');
 	window.gameReady=function(){boot.classList.add('out');setTimeout(function(){boot.remove()},700);window.GD_READY=1};
@@ -69,8 +69,18 @@ const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"e
 (function(){
 	var f=document.getElementById('mk'),w=document.getElementById('mkw'),st=0,want=null,wt=0;
 	function show(on){f.style.display=on?'block':'none';w.style.display='none';if(on){try{f.focus()}catch(e){}}else{var c=document.getElementById('canvas');if(c){try{c.focus()}catch(e){}}}}
-	var MK=window.MK={on:0,n:0,res:'',swap:0,full:0,off:/[?&]nomk=1/.test(location.search)?1:0,st:function(){return st},
-		boot:function(){if(st||MK.off||!window.__S||!window.GB)return;st=1;f.src='../index.html?emb=1&g=404302e16787'},
+	var it=0,ib=0;
+	/* 틀이 화면 일부만 덮을 때는 아주 살짝 비치게 둔다: 그래픽 카드 없이 그리는 브라우저에서
+	   불투명한 틀이 캔버스를 가르면 위 띠 아랫줄이 검게 빠진다(뒤집힌 캔버스를 조각내 그리는 탓). 다 덮을 때는 불투명 그대로 */
+	function place(){var all=MK.full===2||!it&&!ib;f.style.top=all?'0':(it*100).toFixed(3)+'%';f.style.height=all?'100%':((1-it-ib)*100).toFixed(3)+'%';f.style.opacity=all?'':'.996'}
+	f.addEventListener('load',function(){var I=null;try{I=f.contentWindow.MKI}catch(e){}if(!I&&MK.on)MK.mode(2)});   /* 틀이 전투 쪽(sd/)으로 갔다 → 화면 전부 */
+	var MK=window.MK={on:0,n:0,res:'',swap:0,full:0,
+		/* 엔진판의 위 띠·아래 메뉴가 차지하는 몫(0~1). 틀은 그 사이에만 놓인다 */
+		inset:function(t,b){it=Math.max(0,Math.min(0.4,+t||0));ib=Math.max(0,Math.min(0.4,+b||0));place()},
+		mode:function(m){MK.full=m|0;place()},
+		setSpd:function(v){try{f.contentWindow.MKI.setSpd(v)}catch(e){}},
+off:/[?&]nomk=1/.test(location.search)?1:0,st:function(){return st},
+		boot:function(){if(st||MK.off||!window.__S||!window.GB)return;st=1;f.src='../index.html?emb=1&g=0113f70c6787'},
 		/* 목업 쪽이 다 실렸다. 처음이면 기다리던 것을 열고, 창이 뜬 채 다시 실린 것(전투 쪽에 다녀옴)이면 이어서 돌린다 */
 		ready:function(){var re=st===2;st=2;if(want){var q=want;want=null;clearTimeout(wt);MK.open(q.k,q.o,q.how)}else if(re&&MK.on){try{f.contentWindow.MKI.resume()}catch(e){console.error('MK.resume',e)}}},
 		/* how: '' 방(본거지의 문) · 'go' 화면 이름 · 'pp' 창 이름.  1 열림 · 2 받는 중(곧 열림) · 0 그 방은 목업에 문이 없다 */
@@ -78,11 +88,11 @@ const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"e
 			if(MK.off||!window.__S||!window.GB)return 0;
 			if(st<2){MK.boot();want={k:k,o:o,how:how};MK.on=1;MK.res='';w.style.display='flex';clearTimeout(wt);wt=setTimeout(function(){if(st<2&&want){want=null;MK.on=0;MK.res='none';w.style.display='none'}},15000);return 2}
 			var r=0,I=null;try{I=f.contentWindow.MKI}catch(e){}
-			if(!I){st=1;f.src='../index.html?emb=1&g=404302e16787';want={k:k,o:o,how:how};MK.on=1;MK.res='';w.style.display='flex';clearTimeout(wt);wt=setTimeout(function(){if(st<2&&want){want=null;MK.on=0;MK.res='none';w.style.display='none'}},15000);return 2}   /* 틀이 다른 쪽(전투)에 가 있다 → 다시 싣는다 */
+			if(!I){st=1;f.src='../index.html?emb=1&g=0113f70c6787';want={k:k,o:o,how:how};MK.on=1;MK.res='';w.style.display='flex';clearTimeout(wt);wt=setTimeout(function(){if(st<2&&want){want=null;MK.on=0;MK.res='none';w.style.display='none'}},15000);return 2}   /* 틀이 다른 쪽(전투)에 가 있다 → 다시 싣는다 */
 			try{r=how==='go'?I.go(k,o):how==='pp'?I.pp(k,o):I.open(k,o)}catch(e){console.error('MK.open',e);r=0}
 			if(r){MK.on=1;MK.res='';show(1)}else{MK.on=0;MK.res='none';show(0)}
 			return r},
-		closed:function(){MK.on=0;MK.full=0;MK.res='ok';MK.n++;show(0)},
+		closed:function(){MK.on=0;MK.full=0;MK.res='ok';MK.n++;show(0);place()},
 		close:function(){try{f.contentWindow.MKI.close()}catch(e){}MK.closed()},
 		vis:function(){return f.style.display==='block'?1:0},
 		saved:function(){try{if(window.GB_AUTOSAVE&&window.GB)window.GB.save()}catch(e){}},

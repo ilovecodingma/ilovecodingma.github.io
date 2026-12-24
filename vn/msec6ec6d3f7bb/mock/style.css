@@ -4710,3 +4710,19 @@ html.emb.embp .gd3{display:none!important}
 /* 메뉴 창에 모은 일정·의뢰·소식 */
 html.emb .mn3 .embs{display:grid;gap:10px;margin:12px 0 4px}
 html.emb .mn3{max-height:min(86vh,760px);overflow:auto}
+/* ── 12/25 위 띠·아래 탭은 엔진판의 것을 쓴다(목업 것은 감춘다) — 평가자 「다른 앱으로 넘어간 느낌」 ── */
+html.emb{--rail:0px!important;--topH:0px!important}
+html.emb #top,html.emb #tabs{display:none!important}
+html.emb #app{grid-template:"main" minmax(0,1fr) / minmax(0,1fr)!important}
+html.emb .plbg{left:0!important}
+html.emb .tn3{top:10px}
+html.emb .toast{bottom:14px}
+/* 방 화면의 돌아가기 줄: 틀의 맨 위 38px(엔진판 위 띠 바로 아래) */
+#embh{display:none}
+html.emb.embf #embh{display:flex;align-items:center;position:fixed;top:0;left:0;right:0;height:38px;z-index:30;padding:0 6px;box-sizing:border-box;background:#0b0907;border-bottom:1px solid #7b5b2766}
+html.emb.embf #app{grid-template:"." 38px "main" minmax(0,1fr) / minmax(0,1fr)!important}
+#embx{display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 14px 0 6px;border:0;border-radius:8px;background:none;color:#d8b56c;font-size:13px;letter-spacing:.06em;cursor:pointer}
+#embx b{font-weight:700}
+#embx:active{background:#ffffff14}
+/* 부임 과제 띠: 아래 탭이 없으니 틀의 바닥(엔진판 아래 메뉴 바로 위)에 붙인다 */
+html.emb #gd3f{bottom:6px!important;left:16px}
