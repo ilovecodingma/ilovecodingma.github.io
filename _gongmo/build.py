@@ -3312,8 +3312,9 @@ QA = []
 if os.path.exists(_GX):
     for g in json.load(open(_GX, encoding='utf-8')):
         g = g if isinstance(g, dict) else dict(zip(('slug', 'title', 'desc', 'body'), g))
-        QA.append({'slug': g['slug'], 'title': g['title'], 'desc': g.get('desc', ''), 'body': g.get('body', ''), 'icon': g.get('icon') or '💬', 'tag': g.get('tag', '')})
+        QA.append({'slug': g['slug'], 'title': g['title'], 'desc': g.get('desc', ''), 'body': g.get('body', ''), 'icon': g.get('icon') or '💬', 'tag': g.get('tag', ''), **{k: g[k] for k in ('mod', 'faq', 'related') if g.get(k)}})
     QA.reverse()  # 새 글이 위로
+CONTEST_T = re.compile(r'공모|대회|원고지|투고|백일장|포트폴리오')   # /guide/ 글 가운데 공모전 글만 공모전 카드·물건을 붙임(2026-12-25)
 
 
 # ---- 썰 코너 (본문은 공모전 세션이 바탕화면 공모전_2026\daily\ssul\<slug>.md 로 씀) ----
@@ -6828,7 +6829,7 @@ def cp_auto(path, title, body):
     if not (re.match(r'^/(money/guide|guide|exam)/[^/]+/$', path) or re.match(r'^/contest/[^/]+/$', path)):
         return ''
     t = title or ''
-    if path.startswith(('/contest/', '/guide/')):
+    if path.startswith('/contest/') or (path.startswith('/guide/') and CONTEST_T.search(t)):
         key, ttl = '공모전 대학생', '공모전 준비할 때 많이 찾는 물건:'
     elif path.startswith('/exam/') or re.search(r'시험|수시|수능|임용|자격증|합격|면접|공무원|정시|한능검|장학금|등록금', t):
         key, ttl = '수험 공부', '공부할 때 많이 찾는 물건:'
@@ -7647,10 +7648,18 @@ def qa_pages(live):
          [('루리 줍줍', '/'), ('고민 해결', '/qa/')])
     rel = ''.join(card(c) for c in live[:4])
     for i, q in enumerate(QA):
-        page(f'/guide/{q["slug"]}/', q['title'], q['desc'], f'<p class="bc"><a href="/">홈</a> › <a href="/qa/">고민 해결</a></p><article><h1>{E(q["title"])}</h1>{say(["o_suit", "o_cardigan", "o_desk", "o_present"][i % 4], E(q["desc"]))}{q["body"]}{share_bar(q["title"])}</article><p class="qa-more"><a href="/qa/">💬 다른 고민 보기</a> · <a href="/">🎯 루리에게 추천 상담 받기</a></p><h2>마감 임박 공모전</h2><ul class="list">{rel}</ul>',
-             [('루리 줍줍', '/'), ('고민 해결', '/qa/'), (q['title'], f'/guide/{q["slug"]}/')],
-             {'@context': 'https://schema.org', '@type': 'Article', 'headline': q['title'], 'description': q['desc'], 'datePublished': '2026-10-17',
-              'author': {'@type': 'Person', 'name': 'Seongsang Park'}})
+        # 생활 글에는 공모전 카드 대신 관련 글을 보여 줌 (2026-12-25)
+        if q.get('related'):
+            foot = '<h2>함께 보면 좋은 글</h2><ul class="list">' + ''.join(f'<li><a class="card" data-c="guide" href="{E(u)}"><span class="ic">📖</span><div class="cb"><h3 class="t">{E(n)}</h3></div></a></li>' for u, n in q['related']) + '</ul>'
+        elif CONTEST_T.search(q['title']):
+            foot = f'<h2>마감 임박 공모전</h2><ul class="list">{rel}</ul>'
+        else:
+            foot = ''
+        art = {'@type': 'Article', 'headline': q['title'], 'description': q['desc'], 'datePublished': '2026-10-17', **({'dateModified': q['mod']} if q.get('mod') else {}),
+               'author': {'@type': 'Person', 'name': 'Seongsang Park'}}
+        ld_ = {'@context': 'https://schema.org', '@graph': [art, {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': a, 'acceptedAnswer': {'@type': 'Answer', 'text': b}} for a, b in q['faq']]}]} if q.get('faq') else {'@context': 'https://schema.org', **art}
+        page(f'/guide/{q["slug"]}/', q['title'], q['desc'], f'<p class="bc"><a href="/">홈</a> › <a href="/qa/">고민 해결</a></p><article><h1>{E(q["title"])}</h1>{say(["o_suit", "o_cardigan", "o_desk", "o_present"][i % 4], E(q["desc"]))}{q["body"]}{share_bar(q["title"])}</article><p class="qa-more"><a href="/qa/">💬 다른 고민 보기</a> · <a href="/">🎯 루리에게 추천 상담 받기</a></p>{foot}',
+             [('루리 줍줍', '/'), ('고민 해결', '/qa/'), (q['title'], f'/guide/{q["slug"]}/')], ld_)
 
 
 GUIDE_FAQ = {'unemployment-2026': [
