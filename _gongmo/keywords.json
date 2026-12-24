@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-24 16:00",
+ "updated": "2026-12-24 17:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -15033,7 +15033,7 @@
    "expires": ""
   },
   {
-   "query": "12월 25일·1월 1일 택배 배송",
+   "query": "12월 25일·1월 1일 택배",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -15042,7 +15042,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/parcel-delivery-christmas-newyear-2026-guide/",
-   "registered": "2026-12-04",
+   "registered": "2026-12-24",
    "expires": ""
   },
   {
@@ -24224,19 +24224,6 @@
    "expires": ""
   },
   {
-   "query": "크리스마스 택배 마감",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/christmas-parcel-deadline-2026/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
    "query": "크리스마스 우체국",
    "tier": "장기",
    "signal": [
@@ -24285,19 +24272,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/dec31-post-office-2026/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "연말 택배 마감",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/year-end-parcel-deadline-2026/",
    "registered": "2026-12-14",
    "expires": ""
   },
