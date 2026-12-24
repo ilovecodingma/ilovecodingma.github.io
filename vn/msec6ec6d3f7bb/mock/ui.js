@@ -7,7 +7,7 @@ if(!S||S.v!==2)S=C.newGame(GD,FL1?777:(Date.now()>>>0)%100000);/* 体験フロ�
 const save=()=>{if(q.get('t')||q.get('w')||q.get('tut')||NEW1||FL1)return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const q=new URLSearchParams(location.search);if(q.get('t')||q.get('w')){S=C.newGame(GD,7);S.pact=1}
 let spd=1,jstep='file',dp=null,wres=false,pop=null,usel=null,hpick=0,asel=null,cut=null,fsel='sq',bsel=null,sc=null,cur=q.get('s')||'hub',jsel=null,dsel=null,modal=q.get('m')||null,toast='';
-const P=id=>`cg/${id}/_portrait.webp`;
+const P=id=>`cg/${id}/x_portrait.webp`;
 const bar=(v,m,c,mk)=>`<div class="bar ${c||''}"><i style="width:${Math.max(0,Math.min(100,v/m*100))}%"></i>${mk||''}</div>`;
 const N=x=>Math.round(x).toLocaleString(),sg=x=>(x>0?'+':'')+N(x);
 const T=u=>CFG.tier[u.t];let dtab='grow',ctab=0,jsort='v',dsort='room';const JFEED={'굶기기':['ML1','ML2','ML3'],'보통':['ML2','ML3','ML1'],'많이 먹이기':['ML3','ML2','ML1']};
@@ -1092,7 +1092,7 @@ const RTIM={},rtImg=k=>{if(RTB.KIND[k].hum)return null;if(!RTIM[k]){const i=new 
 const rtNm=k=>RTB.KIND[k].nm||(C.TROOP[k]||{}).nm||k;
 /* 将＝部隊に付けたヒロイン（確 12/17）。試作では 自分＝牢と宿舎のネームド3人、相手＝戦う姿の絵があるネームド。4人目は奥の指揮官 */
 const RTBT={doctor:1,generic_s3:1,hina:1,knight:1,koharu:1,lieutenant:1,miko2:1,nana:1,ninja:1,onmyo:1,priest:1,saint:1,sakura:1,sena:1,slayer:1,sling:1};
-let rtEvI=0,rtFl=[];const RTFC={},rtFace=id=>{if(!RTFC[id]){const i=new Image();i.src=`cg/${id}/_portrait.webp`;RTFC[id]=i}return RTFC[id]};
+let rtEvI=0,rtFl=[];const RTFC={},rtFace=id=>{if(!RTFC[id]){const i=new Image();i.src=`cg/${id}/x_portrait.webp`;RTFC[id]=i}return RTFC[id]};
 function rtLdrs(){const mine=[...S.dorm,...S.jail].filter(u=>u.t==='b'||u.t==='g').slice(0,3).map(u=>({id:u.id,nm:u.nm})),has={};mine.forEach(x=>has[x.id]=1);
  const foe=GD.heroines.filter(h=>h.tier==='ネームド'&&h.portrait&&!has[h.id]&&RTBT[h.id]).slice(0,4).map(h=>({id:h.id,nm:h.name}));return{mine,foe}}
 function rtNew(sc,form){rtSc=sc||rtSc;rtForm=form||rtForm;const D=RTB.DEMO,L=rtLdrs(),own=D.own.map(o=>({...o})),foe=D.foe[rtSc].L.map(o=>({...o}));
