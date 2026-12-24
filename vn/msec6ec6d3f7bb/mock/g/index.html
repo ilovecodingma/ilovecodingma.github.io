@@ -30,27 +30,27 @@ body{color:#ece2cc;background:#0b0907;overflow:hidden;touch-action:none;-webkit-
 <body>
 <canvas id="canvas">canvas</canvas>
 <div id="boot"><div class="bt">魔装戦姫</div><div class="bs">마장전희</div><div class="bar"><i id="bp"></i></div><div id="bn"></div></div>
-<script>window.GAME_CFG={cg:'../',us:'x_'};window.GAME_PCK='game.0113f70c.pck';</script>
+<script>window.GAME_CFG={cg:'../',us:'x_'};window.GAME_PCK='game.5646e34f.pck';</script>
 <!-- 규칙은 목업과 같은 파일을 그대로 읽는다(여기에 다시 적지 않는다) -->
-<script src="../data/game_data.js?g=0113f70c6787"></script>
-<script src="../data/world_map.js?g=0113f70c6787"></script>
-<script src="../data/routes.js?g=0113f70c6787"></script>
-<script src="../data/acts.js?g=0113f70c6787"></script>
-<script src="../data/traits.js?g=0113f70c6787"></script>
-<script src="../data/titles.js?g=0113f70c6787"></script>
-<script src="../data/dorm_route.js?g=0113f70c6787"></script>
-<script src="../data/organs.js?g=0113f70c6787"></script>
-<script src="../body/engine.js?g=0113f70c6787"></script>
-<script src="../body/data.js?g=0113f70c6787"></script>
-<script src="../body/timeline.js?g=0113f70c6787"></script>
-<script src="../body/goods.js?g=0113f70c6787"></script>
-<script src="../body/out.js?g=0113f70c6787"></script>
-<script src="../sd/skills.js?g=0113f70c6787"></script>
-<script src="../core.js?g=0113f70c6787"></script>
-<script src="bridge.js?g=0113f70c6787"></script>
+<script src="../data/game_data.js?g=5646e34f6787"></script>
+<script src="../data/world_map.js?g=5646e34f6787"></script>
+<script src="../data/routes.js?g=5646e34f6787"></script>
+<script src="../data/acts.js?g=5646e34f6787"></script>
+<script src="../data/traits.js?g=5646e34f6787"></script>
+<script src="../data/titles.js?g=5646e34f6787"></script>
+<script src="../data/dorm_route.js?g=5646e34f6787"></script>
+<script src="../data/organs.js?g=5646e34f6787"></script>
+<script src="../body/engine.js?g=5646e34f6787"></script>
+<script src="../body/data.js?g=5646e34f6787"></script>
+<script src="../body/timeline.js?g=5646e34f6787"></script>
+<script src="../body/goods.js?g=5646e34f6787"></script>
+<script src="../body/out.js?g=5646e34f6787"></script>
+<script src="../sd/skills.js?g=5646e34f6787"></script>
+<script src="../core.js?g=5646e34f6787"></script>
+<script src="bridge.js?g=5646e34f6787"></script>
 <script src="index.js"></script>
 <script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":530248,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":530728,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 (function(){
 	const boot=document.getElementById('boot'),bp=document.getElementById('bp'),bn=document.getElementById('bn');
 	window.gameReady=function(){boot.classList.add('out');setTimeout(function(){boot.remove()},700);window.GD_READY=1};
@@ -80,7 +80,7 @@ const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"e
 		mode:function(m){MK.full=m|0;place()},
 		setSpd:function(v){try{f.contentWindow.MKI.setSpd(v)}catch(e){}},
 off:/[?&]nomk=1/.test(location.search)?1:0,st:function(){return st},
-		boot:function(){if(st||MK.off||!window.__S||!window.GB)return;st=1;f.src='../index.html?emb=1&g=0113f70c6787'},
+		boot:function(){if(st||MK.off||!window.__S||!window.GB)return;st=1;f.src='../index.html?emb=1&g=5646e34f6787'},
 		/* 목업 쪽이 다 실렸다. 처음이면 기다리던 것을 열고, 창이 뜬 채 다시 실린 것(전투 쪽에 다녀옴)이면 이어서 돌린다 */
 		ready:function(){var re=st===2;st=2;if(want){var q=want;want=null;clearTimeout(wt);MK.open(q.k,q.o,q.how)}else if(re&&MK.on){try{f.contentWindow.MKI.resume()}catch(e){console.error('MK.resume',e)}}},
 		/* how: '' 방(본거지의 문) · 'go' 화면 이름 · 'pp' 창 이름.  1 열림 · 2 받는 중(곧 열림) · 0 그 방은 목업에 문이 없다 */
@@ -88,7 +88,7 @@ off:/[?&]nomk=1/.test(location.search)?1:0,st:function(){return st},
 			if(MK.off||!window.__S||!window.GB)return 0;
 			if(st<2){MK.boot();want={k:k,o:o,how:how};MK.on=1;MK.res='';w.style.display='flex';clearTimeout(wt);wt=setTimeout(function(){if(st<2&&want){want=null;MK.on=0;MK.res='none';w.style.display='none'}},15000);return 2}
 			var r=0,I=null;try{I=f.contentWindow.MKI}catch(e){}
-			if(!I){st=1;f.src='../index.html?emb=1&g=0113f70c6787';want={k:k,o:o,how:how};MK.on=1;MK.res='';w.style.display='flex';clearTimeout(wt);wt=setTimeout(function(){if(st<2&&want){want=null;MK.on=0;MK.res='none';w.style.display='none'}},15000);return 2}   /* 틀이 다른 쪽(전투)에 가 있다 → 다시 싣는다 */
+			if(!I){st=1;f.src='../index.html?emb=1&g=5646e34f6787';want={k:k,o:o,how:how};MK.on=1;MK.res='';w.style.display='flex';clearTimeout(wt);wt=setTimeout(function(){if(st<2&&want){want=null;MK.on=0;MK.res='none';w.style.display='none'}},15000);return 2}   /* 틀이 다른 쪽(전투)에 가 있다 → 다시 싣는다 */
 			try{r=how==='go'?I.go(k,o):how==='pp'?I.pp(k,o):I.open(k,o)}catch(e){console.error('MK.open',e);r=0}
 			if(r){MK.on=1;MK.res='';show(1)}else{MK.on=0;MK.res='none';show(0)}
 			return r},

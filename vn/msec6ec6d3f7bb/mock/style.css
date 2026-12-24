@@ -4724,5 +4724,17 @@ html.emb.embf #app{grid-template:"." 38px "main" minmax(0,1fr) / minmax(0,1fr)!i
 #embx{display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 14px 0 6px;border:0;border-radius:8px;background:none;color:#d8b56c;font-size:13px;letter-spacing:.06em;cursor:pointer}
 #embx b{font-weight:700}
 #embx:active{background:#ffffff14}
-/* 부임 과제 띠: 아래 탭이 없으니 틀의 바닥(엔진판 아래 메뉴 바로 위)에 붙인다 */
-html.emb #gd3f{bottom:6px!important;left:16px}
+/* 부임 과제: 방 화면에서는 돌아가기 줄의 오른쪽에 한 줄로 넣는다(내용 위에 떠서 가리지 않게 — 평가자 「모든 방 화면 아래를 차지」) */
+html.emb.embf #gd3f{top:0!important;bottom:auto!important;left:auto!important;right:8px!important;width:auto!important;height:38px;z-index:31;display:flex;align-items:center}
+html.emb.embf #gd3f .gd3{display:flex;align-items:center;gap:8px;margin:0;padding:0;border:0;background:none;box-shadow:none}
+html.emb.embf #gd3f .gdh{display:flex;align-items:center;gap:5px;margin:0;padding:0;border:0}
+html.emb.embf #gd3f .gdh small{font-size:10px;letter-spacing:.08em;color:#a89a7c}
+html.emb.embf #gd3f .gdh b{font-size:11px;color:#a89a7c}
+html.emb.embf #gd3f .gdl{display:none}
+html.emb.embf #gd3f .gdc{display:flex;align-items:center;gap:8px;margin:0;padding:0}
+html.emb.embf #gd3f .gdc b{font-size:13px;color:#f1dfb0;white-space:nowrap}
+html.emb.embf #gd3f .gdc em{display:none}
+html.emb.embf #gd3f .gdc .btn{height:26px;min-height:0;padding:0 12px;font-size:12px;opacity:1;grid-column:auto;grid-row:auto}
+@media(min-width:861px){html.emb.embf #gd3f .gdc em{display:inline;font-size:11px;font-style:normal;color:#a89a7c;white-space:nowrap}}
+/* 본거지 위의 창: 목업 본거지의 흐름 띠가 어두운 막 뒤로 비치지 않게 */
+html.emb.embp .lnk3{visibility:hidden}
