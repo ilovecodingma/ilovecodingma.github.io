@@ -59,7 +59,7 @@
   function penMin() { var m = 100; C.BULKT.forEach(function (t) { if (C.penN(S, t) > 0) m = Math.min(m, C.penCond(S, t)); }); return Math.round(m); }
   function lard() { var W = C.bulkWants(S).army; return [Math.round(W.need - W.lack), Math.round(W.need)]; }
   function face(id, t) { var h = HH[id] || {}; return { u: 0, id: id, nm: h.name || id, t: t, pt: HP[id] || '' }; }
-  function why() { return S.over ? 'over' : S.B ? 'battle' : (C.duelOn && C.duelOn(S)) ? 'duel' : S.pending ? 'raid' : ''; }
+  function why() { return S.over ? 'over' : S.B ? 'battle' : (C.duelOn && C.duelOn(S)) ? 'duel' : S.pending ? 'raid' : (S.event && window.MK && !window.MK.off && !window.MK.noev) ? 'event' : ''; }
   function odds() {
     try {
       var O = C.warOdds(S), r0 = Math.min(O.r, O.rd), ra = r0 * C.AUTOV.pen;
@@ -300,7 +300,9 @@
     },
     wipe: function () { SEEN = {}; try { localStorage.removeItem(KEY); localStorage.removeItem(KEY + '_seen'); } catch (e) { } return 1; },
     /* 처음 보는 것이면 0 을 주고 적어 둔다. 이미 본 것이면 1 */
-    seen: function (k) { var M = seenAll(); if (M[k]) return 1; M[k] = 1; try { localStorage.setItem(KEY + '_seen', JSON.stringify(M)); } catch (e) { } return 0; }
+    seen: function (k) { var M = seenAll(); if (M[k]) return 1; M[k] = 1; try { localStorage.setItem(KEY + '_seen', JSON.stringify(M)); } catch (e) { } return 0; },
+    /* 12/25 목업 화면(틀 안)이 판을 통째로 바꿨을 때(새 게임·이 장 처음부터 등) 그 판을 이쪽의 판으로 삼는다 */
+    adopt: function () { if (window.__S && window.__S !== S) { S = window.__S; EQ = { k: '', v: null }; C.bulkStart(S); } return 1; }
   };
   /* 창을 닫거나 다른 앱으로 넘어갈 때 한 번 더 적어 둔다 */
   document.addEventListener('visibilitychange', function () { if (document.hidden && S && window.GB_AUTOSAVE) save(); });

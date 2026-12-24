@@ -4695,3 +4695,18 @@ button.t3.res2 small,button.t3.res2 span,.t3.raid .bd3{white-space:nowrap}
  .drp.dre{display:grid;place-items:center;aspect-ratio:200/290;border:1px dashed #6b5230!important;border-radius:10px;background:#0b090799!important;color:#8a7650;animation:none!important}
 }
 
+
+/* 12/25 엔진판 안에서 열릴 때(?emb=1). 본거지는 엔진판이 그린다 → 본거지 위의 창만 뜬 동안은 뒤가 비친다 */
+html.emb #boot0{display:none!important}
+html.emb.embp,html.emb.embp body{background:none transparent!important}
+html.emb.embp #top,html.emb.embp #tabs{visibility:hidden!important}
+html.emb.embp .home{visibility:hidden!important}
+html.emb [data-go="title"],html.emb [data-mnew],html.emb [data-mfull]{display:none!important}
+html.emb.embp .plbg{display:none!important}
+/* 본거지 위에 뜬 창의 바깥: 뒤의 엔진판 본거지가 어둡게 비친다 */
+html.emb.embp .mdl{background:radial-gradient(900px 600px at 50% 45%,#0008,#000c)!important;backdrop-filter:none!important}
+/* 본거지 위에 창만 떠 있을 때는 목업의 부임 과제 띠를 감춘다(엔진판 본거지 위에 떠 보인다) */
+html.emb.embp .gd3{display:none!important}
+/* 메뉴 창에 모은 일정·의뢰·소식 */
+html.emb .mn3 .embs{display:grid;gap:10px;margin:12px 0 4px}
+html.emb .mn3{max-height:min(86vh,760px);overflow:auto}

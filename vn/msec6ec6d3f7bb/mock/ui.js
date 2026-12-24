@@ -1,10 +1,11 @@
 /* 魔装戦姫 モック v2 — 画面。規則は core.js */
 (function(){
 const C=Core,CFG=C.CFG,GD=window.GD,KEY='majo_mock_v2';
-let S;try{S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
+/* 12/25 엔진판 안에서 열릴 때(?emb=1 · index.html 이 MAJO_EMB 를 세운다)：판(S)은 엔진판의 것을 그대로 쓰고 따로 저장하지 않는다 */const EMB=!!window.MAJO_EMB;
+let S;try{S=EMB?window.parent.__S:JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){S=null}
 /* 12/18 フレーム検査用：?new=1＝保存を無視して新しく始める（保存もしない） */const NEW1=/[?&]new=1/.test(location.search),FL1=/[?&]fl=1/.test(location.search);if(NEW1||FL1)S=null;
 if(!S||S.v!==2)S=C.newGame(GD,FL1?777:(Date.now()>>>0)%100000);/* 体験フロー（flow.html）から開く時：序章を飛ばし、保存しない */if(FL1)S.pro=3;
-const save=()=>{if(q.get('t')||q.get('w')||q.get('tut')||NEW1||FL1)return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const save=()=>{if(EMB){try{window.parent.MK.saved()}catch(e){}return}if(q.get('t')||q.get('w')||q.get('tut')||NEW1||FL1)return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const q=new URLSearchParams(location.search);if(q.get('t')||q.get('w')){S=C.newGame(GD,7);S.pact=1}
 let spd=1,jstep='file',dp=null,wres=false,pop=null,usel=null,hpick=0,asel=null,cut=null,fsel='sq',bsel=null,sc=null,cur=q.get('s')||'hub',jsel=null,dsel=null,modal=q.get('m')||null,toast='';
 const P=id=>`cg/${id}/x_portrait.webp`;
@@ -276,8 +277,8 @@ function settle(){const R=S.last;if(!R)return'';return `<div class="mdl"><div cl
 
 /* 장소별 배경 — 은은하게 깔고, 장소가 바뀌면 천천히 바뀐다. PL_<장소>.webp 가 있으면 그것을 먼저 쓴다 */
 const PLBG={hub:'BG40',jail:'BG40',dorm:'BG41',room:'BG41',army:'BG31',deck:'BG39',field:'BG39',war:'BG39',trade:'BG35',bm:'BG33',items:'OVEN',log:'BG42',title:'BG42',train:'BG41',cond:'BG41'},POPBG={sor:'BG30',gate:'BG38',castle:'BG42',trib:'BG42',heads:'BG31',hd:'BG31',moon:'BG41',bm:'BG33'};
-let bgNow='';function setBg(){const k=(dp&&POPBG[dp.t])?'p_'+dp.t:cur,f=(dp&&POPBG[dp.t])||PLBG[cur]||'BG40';if(k===bgNow)return;bgNow=k;let a=document.getElementById('bgA'),b=document.getElementById('bgB');if(!a){for(const id of['bgA','bgB']){const e=document.createElement('div');e.id=id;e.className='plbg';document.body.prepend(e)}a=document.getElementById('bgA');b=document.getElementById('bgB')}
- const on=a.classList.contains('on')?b:a,off=on===a?b:a,pl=`cg/x_bg/PL_${cur}.webp`,src=`cg/x_bg/${f}.webp`;const im=new Image();im.onload=()=>{on.style.backgroundImage=`url(${pl})`};im.src=pl;on.style.backgroundImage=`url(${src})`;on.classList.add('on');off.classList.remove('on')}
+let bgNow='';const PLHAS=['dorm','jail','room'];function setBg(){const k=(dp&&POPBG[dp.t])?'p_'+dp.t:cur,f=(dp&&POPBG[dp.t])||PLBG[cur]||'BG40';if(k===bgNow)return;bgNow=k;let a=document.getElementById('bgA'),b=document.getElementById('bgB');if(!a){for(const id of['bgA','bgB']){const e=document.createElement('div');e.id=id;e.className='plbg';document.body.prepend(e)}a=document.getElementById('bgA');b=document.getElementById('bgB')}
+ const on=a.classList.contains('on')?b:a,off=on===a?b:a,pl=`cg/x_bg/PL_${cur}.webp`,src=`cg/x_bg/${f}.webp`;on.style.backgroundImage=`url(${src})`;/* 12/25 그 자리의 그림(PL_)은 있는 것만 찾는다(없는 것을 찾으면 404 가 쌓인다). 그림을 더 받으면 PLHAS 에 적는다 */if(PLHAS.includes(cur)){const im=new Image();im.onload=()=>{on.style.backgroundImage=`url(${pl})`};im.src=pl}on.classList.add('on');off.classList.remove('on')}
 let lastUse=0;
 function draw(){if(S&&!S.bulkOn)C.bulkStart(S);if(typeof ttlTick==='function')ttlTick();if(typeof fateTick==='function')fateTick();if(typeof g1Tick==='function')g1Tick();if(S)document.body.classList.toggle('night',C.isNight(S));if(S&&typeof regSeen==="function")regSeen();/* 12/18 難易度を序章の前に */if(S&&S.pro===1&&!S.diff&&cur!=='title'&&!dp){dp={t:'diff'}}if(typeof chSnap==='function')chSnap();if(S&&S.pro===1&&S.diff&&cur!=='title'){S.pro=2;cut={img:'cg/x_bg/BG42.webp',lb:'서장',t:'실의 성의 간수',l:C.LORD.pro}}/* 12/18 骨組み §10 ②選ぶ：序章のあと、最初の在庫も 신체검사 を通す（入荷の瞬間に 1 回） *//* 12/18【確】序章のすぐあとに必ず勝つ戦い（v3-t） */if(S&&S.pro===2&&!S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut'}}if(S&&S.pro===2&&S.tut&&!cut&&!dp&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))&&S.jail.length){S.pro=3;dp={t:'in',L:[...S.jail]}}/* 12/18 2 戦目＝必ず負ける → 初めての환생（환생 保留中は止める） */if(C.RB_ON&&S&&S.pro===3&&S.tut===1&&!S.rb&&!cut&&!dp&&!modal&&!S.over&&S.day===1&&cur!=='title'&&(!location.search||NEW1||q.get('tut'))){dp={t:'tut2'}}if(S.event&&!dp&&!cut&&!S.over){dp={t:'ev',s:'',a:''};envIntro()}if(!cut&&!dp&&!S.over&&cur!=='title'){const st=C.relNews(S);if(st){cut={img:'cg/x_npc/'+st.img+'.webp',lb:'헌터 협회 · 관계 '+st.at,t:st.who,l:[st.open+' 개방']};save()}}if(typeof hallIntro==='function')hallIntro();if(typeof duelIntro==='function')duelIntro();setBg();if(cut&&cut.img&&cut.img.startsWith('cg/')&&!cut.img.includes('/_')){const m=cut.img.split('/');S.seen=S.seen||{};(S.seen[m[1]]=S.seen[m[1]]||{})[m[2]]=1}setH(document.getElementById('top'),top());
  setH(document.getElementById('tabs'),tabs3());
@@ -1895,7 +1896,7 @@ V3P.diff=()=>{const D=C.DIFF,base=C.DIFF[S.diff||'normal'];
   ${row('시작 자금',N(Math.round(S.gold/base.gold*d.gold))+' G')}${row('첫 작위전까지',Math.round(30*d.raid)+'일')}${row('적 군세','×'+d.foe)}${row('마왕 상납','×'+d.quota)}${row('카르마 · 공격성 오름','×'+d.gauge)}</button>`).join('')}</div></div>`,'dfb3',' ')};
 /* 章の始まりを自動で残す（승급ごと）。ゲームオーバーで「이 장 처음부터」 */
 const CHK=()=>KEY+'_ch';
-function chSnap(){if(!S||S.over||!S.diff||(S.pro||0)<3||S.chT===S.title)return;if(q.get('t')||q.get('w')||q.get('tut')||NEW1||FL1)return;S.chT=S.title;S.chD=S.day;try{localStorage.setItem(CHK(),JSON.stringify(S))}catch(e){}}
+function chSnap(){if(!S||S.over||!S.diff||(S.pro||0)<3||S.chT===S.title)return;if(EMB||q.get('t')||q.get('w')||q.get('tut')||NEW1||FL1)return;S.chT=S.title;S.chD=S.day;try{localStorage.setItem(CHK(),JSON.stringify(S))}catch(e){}}
 function chGet(){try{return JSON.parse(localStorage.getItem(CHK())||'null')}catch(e){return null}}
 function chBtn(){const c=chGet();return c&&S&&S.over&&(!C.RB_ON||S.diff==='easy')?`<button class="btn" id="mretry" style="margin-top:8px;min-width:200px">장 재시작 — ${CFG.titles[c.title]} · ${md(c.day)}</button>`:''}
 /* 12/18 ユーザー「존나 어렵게 해서 환생도」：끝の窓（죽음・엔딩）に「환생」。장 처음부터は 쉬움 だけ */
@@ -3963,6 +3964,68 @@ const dorm0zzd=SCR.dorm;SCR.dorm=function(){const h=dorm0zzd();if(typeof MOB!=='
  return k?h.replace(/<\/div><\/div><\/div>$/,Array.from({length:k},()=>`<button class="drp dre" data-pp="pick" title="배정">${ic('plus',18)}</button>`).join('')+'</div></div></div>'):h};
 
 
+/* ── 12/25 엔진판 안에서 열리는 방식(?emb=1) ── ユーザー「기존 목업 기능을 다 없애면 어카나」「목업 기능들을 너무 생략했는디 엔진화 하면서」
+   엔진판(g/index.html)이 이 쪽을 틀(iframe)에 넣어 두고, 방을 누르면 MKI.open(<방>) 을 부른다.
+   · 판(S)과 규칙(Core)은 엔진판의 것을 그대로 쓴다(같은 물건). 저장도 엔진판이 한다.
+   · 시간은 이 화면이 떠 있는 동안만 여기서 흐른다(ui_tail 의 시계). 닫히면 엔진판의 시계가 다시 돈다.
+   · 본거지는 엔진판이 그린다 → 아무 창도 없는 본거지로 돌아오면 스스로 닫힌다. 본거지 위의 창은 뒤가 비친다.
+   · 포로를 고른 채 본거지로 가는 길(방에 놓기)은 여기의 본거지를 그대로 보여 준다. */
+let embOn=false;
+if(EMB){
+ const PW=window.parent,HT=document.documentElement;HT.classList.add('emb');
+ const sel=()=>!!(jsel||(typeof carry!=='undefined'&&carry));
+ const plain=()=>cur==='hub'&&!dp&&!cut&&!modal&&!pop&&!drep&&!raid&&!sc&&!sel()&&!S.over&&!S.event;
+ const flags=()=>{if((S.pro||0)<3)S.pro=3;if(!S.diff)S.diff='normal';if(!S.tut)S.tut=1};
+ const sync=()=>{const S1=PW.__S;if(S1&&S1!==S){S=S1;jsel=null;dsel=null;usel=null;asel=null;bsel=null;sc=null;dp=null;cut=null;pop=null;modal=null;drep=null;raid=null;carry=null}flags()};
+ const draw0=draw;
+ draw=function(){
+  if(!embOn)return;                                             /* 숨어 있는 동안에는 그리지 않는다 — 그리면 소식 컷·사건 창이 안 보이는 채 지나가 버린다 */
+  if(cur==='title')cur='hub';                                   /* 제목은 엔진판의 것을 쓴다 */
+  if(S!==PW.__S){flags();PW.__S=S;try{PW.GB.adopt();PW.MK.swap=1}catch(e){}}   /* 여기서 판이 바뀌었다(새 게임·이 장 처음부터 등) → 엔진판도 그 판으로 */
+  draw0();
+  HT.classList.toggle('embp',cur==='hub'&&!sel()&&!S.over);
+  try{PW.MK.full=(cur!=='hub'||sel()||S.over)?1:0}catch(e){}        /* 화면을 다 덮었다 → 엔진판은 그동안 거의 안 그린다 */
+  if(embOn&&plain()){embOn=false;try{PW.MK.closed()}catch(e){}}
+  else if(embOn){clearTimeout(gT);gT=setTimeout(guard,450)}};
+ /* 본거지 위에 아무것도 안 떠 있으면(그릴 것이 없는 사건 등) 닫는다 — 안 보이는 틀이 누르는 것을 다 먹으면 멈춘 것처럼 보인다.
+    틀이 화면에 나온 뒤에 잰다(숨은 틀 안에서는 크기가 전부 0 으로 나온다). */
+ let gT=0;const guard=()=>{if(!embOn||cur!=='hub'||sel()||S.over)return;let vis=0;try{vis=PW.MK.vis()}catch(e){}if(!vis||shown())return;
+  if(S.event){try{PW.MK.noev=1}catch(e){}}reset();embOn=false;try{PW.MK.closed()}catch(e){}};
+ const shown=()=>{const m=document.getElementById('main');if(!m)return false;for(const e of m.children){if(e.classList.contains('home')||e.classList.contains('lnk3'))continue;const r=e.getBoundingClientRect(),st=getComputedStyle(e);if(r.width>2&&r.height>2&&st.visibility!=='hidden'&&st.display!=='none'&&+st.opacity>0.05)return true}return false};
+ const reset=()=>{cur='hub';dp=null;cut=null;pop=null;modal=null;jsel=null;sc=null;drep=null;raid=null;carry=null;toast=''};
+ const mute=m=>{const X=window.SFX;if(!X||!X.play)return;if(m){if(!X._p){X._p=X.play;X.play=function(){}}}else if(X._p){X.play=X._p;X._p=null}};
+ window.MKI={
+  /* 방을 연다. 1 = 열렸다 · 0 = 이 방은 여기에 문이 없다(엔진판의 창을 쓴다) */
+  open(key,o){o=o||{};sync();if(o.spd!=null)spd=+o.spd||0;mute(!!o.mute);reset();embOn=false;draw0();
+   const b=document.querySelector('.ih[data-k="ih-'+key+'"]')||document.querySelector('.ih[data-sp="'+key+'"]');
+   if(!b||b.disabled||!(b.dataset.pp||b.dataset.go||b.onclick)){if(cut||dp){embOn=true;HT.classList.toggle('embp',true);return 1}return 0}   /* 문이 없는 방인데 그리다가 소식이 떴으면 그 소식은 보여 준다 */
+   embOn=true;b.click();
+   if(plain()){embOn=false;return 0}
+   HT.classList.toggle('embp',cur==='hub'&&!sel()&&!S.over);return 1},
+  /* 화면 이름으로 연다(아이템·기록·간수실·통합맵 등) */
+  go(scr,o){o=o||{};sync();if(o.spd!=null)spd=+o.spd||0;mute(!!o.mute);reset();if(!SCR[scr])return 0;cur=(scr==='hub'&&S.B)?'war':scr;embOn=true;draw();return embOn?1:0},
+  /* 창 이름으로 연다(dp) */
+  pp(v,o){o=o||{};sync();if(o.spd!=null)spd=+o.spd||0;mute(!!o.mute);reset();const[t,st,a]=String(v).split(':');dp={t,s:st||'',a:a||''};embOn=true;draw();return embOn?1:0},
+  close(){reset();embOn=false},
+  /* 전투 쪽(sd/)에 다녀온 뒤 다시 실렸다 — 창이 떠 있는 채이므로 이어서 돈다 */
+  resume(){sync();embOn=true;draw()},
+  on:()=>embOn,spd:()=>spd,
+  keys:()=>{sync();const c0=cur,d0=dp;reset();draw0();const L=[...document.querySelectorAll('.ih')].map(b=>(b.dataset.k||'').replace(/^ih-/,'')+(b.dataset.sp?'/'+b.dataset.sp:'')+(b.disabled?'!':'')+'>'+(b.dataset.pp||b.dataset.go||''));cur=c0;dp=d0;return L},
+  st:()=>({cur,dp:dp&&dp.t,cut:!!cut,modal,pop:!!pop,jsel,plain:plain(),on:embOn})
+ };
+ /* 엔진판에는 본거지 옆 칸(일정·의뢰·소식)과 지도·전쟁 준비·별동대·급식·도감·칭호 의 문이 없다 → 메뉴 창에 모은다(엔진판 아래 메뉴의 「메뉴」) */
+ const menu0=V3P.menu;
+ V3P.menu=()=>{let h=menu0();const b=(attr,icn,nm)=>`<button class="mb3" ${attr}>${ic(icn,24)}<b>${nm}</b></button>`;
+  const more=b('data-go="world"','map','지도')+b('data-go="war"','war','전쟁')+b('data-go="deck"','heart','별동대')+b('data-pp="flv"','feed','급식')+b('data-pp="dex"','file','도감')+b('data-pp="rec3"','crown','칭호');
+  const Q=C.quests(S);
+  const side=`<div class="embs">${typeof dday3==='function'?dday3():''}<div class="q3"><h3>의뢰 <span class="n">${Q.filter(x=>x.done).length} / ${Q.length}</span></h3>${[...Q].sort((a,b)=>a.done-b.done||(b.main?1:0)-(a.main?1:0)).map(x=>`<button class="qr ${x.done?'done':''} ${x.main?'main':''}" data-pp="q::${x.id}" title="${x.from}"><small>${x.from.split(' · ').pop()}</small><b>${x.nm}</b><i class="qb"><i style="width:${x.have/x.need*100}%"></i></i><span class="n">${x.done?'완료':x.have+' / '+x.need}</span></button>`).join('')}</div>
+   <div class="q3 news"><h3>소식</h3>${S.log.slice(0,5).map(l=>`<p class="${l.c||''}"><small class="n">${md(l.d)}</small>${l.t}</p>`).join('')}</div></div>`;
+  h=h.replace('<div class="mng3">','<div class="mng3">'+more).replace('<div class="mno3">',side+'<div class="mno3">');return h};
+ addEventListener('keydown',e=>{if(e.key==='Escape'&&embOn&&cur==='hub'&&!dp&&!cut&&!modal&&!pop&&sel()){jsel=null;carry=null;draw()}});
+ flags();
+ setTimeout(()=>{try{PW.MK.ready()}catch(e){}},0);
+}
+
 if(q.get('t')&&!S.dorm.length){const A=()=>[...S.pen,...S.jail];C.send(S,A()[0].u,'cook');C.send(S,A()[0].u,'ext');for(let i=0;i<3;i++)C.endDay(S,GD);C.buyStone(S);const B=()=>[...S.jail].sort((a,b)=>C.value(b)-C.value(a));C.toDorm(S,B()[0].u);C.toDorm(S,B()[0].u)}
 if(q.get('sc')&&S.dorm[0]){dsel=S.dorm[0].u;sc={u:dsel,k:q.get('sc'),step:+(q.get('st')||0)};if(q.get('ci'))sc.R=C.cond(S,dsel,sc.k,+q.get('ci'))}
 if(q.get('w')||q.get('wt')){S.gold=50000;[...S.jail].forEach(u=>{if(S.dorm.length<8)C.toDorm(S,u.u)});S.dorm.forEach(u=>{u.obe=55});S.dorm.slice(0,2).forEach(u=>C.setSlot(S,u.u,'f'));S.dorm.slice(2,5).forEach(u=>C.setSlot(S,u.u,'b'));S.dorm.slice(5,8).forEach(u=>C.setSlot(S,u.u,'r'));S.raidD=0;S.pending=1;C.buyTroop(S,'orc',200);C.place(S,'gob',6,1);C.place(S,'orc',6,4);C.place(S,'sq',5,4);for(let i=0;i<4;i++)C.endDay0&&0;for(let i=0;i<3;i++)C.feedTroop(S,'orc',0);C.eatNow(S,'orc');for(let i=0;i<12;i++){const h=GD.heroines.filter(x=>x.name)[i*3];S.jail.push({...JSON.parse(JSON.stringify(S.dorm[0])),u:S.uid++,id:h.id,nm:h.name,t:C.tierOf?C.tierOf(h):'b',entry:0})}C.spawnSpec(S,'gob','오래 살아남음');C.spawnSpec(S,'orc','싸움에서 살아남음');{const j=S.jail.find(u=>u.t!=='o');if(j)C.feedSpec(S,S.specials[1].i,j.u)}C.feedTroop(S,'gob',0);C.feedTroop(S,'gob',0);if(q.get('a'))asel=S.jail.find(u=>u.t==='r1').u;C.buyLiquor(S);C.buyLiquor(S);C.setLiq(S,'gob');C.setLiq(S,'sq');if(q.get('w')>1){C.startBattle(S);C.order(S,'shield',S.B.f[0].u);C.turn(S);C.turn(S)}}
@@ -4011,7 +4074,7 @@ draw();
 /* 12/18 試験：段階が上がり仕上がる調教の一回（?ovl=1） */if(q.get('ovl')&&S.dorm[0]){const u=S.dorm[0];u.obe=46;u.lesson={choke:2};u.goal='choke';u.busyT=0;u.fins={};dsel=u.u;const R=C.cond(S,u.u,'choke',1);if(R.ok){sc={u:u.u,k:'choke',step:9,R};cur='cond';draw()}}
 if(q.get('arr')){arrive3(+q.get('arr')>50?0:+q.get('arr'),3,q.get('arr')==='77'?{r1:3,r2:0,r3:0}:null);dp={t:'in',L:(q.get('arr')>50?S.jail.filter(u=>u.t==='b'):S.jail.filter(u=>u.t!=='o')).slice(-3)};draw()}
 if(q.get('k'))for(const sel of q.get('k').split('|')){const e=sel[0]==='~'?[...document.querySelectorAll('button,[data-pp],[data-go]')].find(x=>x.textContent.includes(sel.slice(1))):document.querySelector(sel);if(!e){document.title='NOSEL '+sel;console.log('NOSEL',sel);break}e.click()}
-if(!q.get('t')&&!q.get('w'))setInterval(()=>{if(cur==='title'||!spd||modal||cut||pop||dp||drep||raid||jsel||sc||S.B||S.pending||S.over||C.duelOn(S))return;const d0=S.day,f0=S.fly&&S.fly.d===S.day?S.fly.n:0,r=C.tick(S,GD,10*spd);document.body.classList.toggle('night',C.isNight(S));if(S.day!==d0&&S.last){S.last.flow=dayFlow();drepBan(S.last);const bk=S.last.bulk,g=bk?bk.r1+bk.r2+bk.r3:0;if(g)arrive3(0,g,bk);if(S.last.in&&S.last.in.length)dp={t:'in',L:S.last.in};{const ln=!cut&&((typeof txNews==='function'&&txNews())||(typeof teachNews==='function'&&teachNews())||labNews());if(ln)cut=ln}if(cut||dp){save();draw();return}}else if(S.fly&&S.fly.d===S.day&&S.fly.n>f0&&S.flyCut!==S.day){S.flyCut=S.day;arrive3(S.fly.n-f0,0);save();draw();return}const c=document.getElementById('clk');if(r.ev.length){toast=r.ev[r.ev.length-1];save();draw()}else if(c)c.textContent=C.clock(S);if(S.hm%60===0)save()},1000);
+if(!q.get('t')&&!q.get('w'))setInterval(()=>{if(EMB&&!embOn)return;/* 엔진판 안에서는 이 화면이 떠 있을 때만 여기서 시간이 흐른다 */if(cur==='title'||!spd||modal||cut||pop||dp||drep||raid||jsel||sc||S.B||S.pending||S.over||C.duelOn(S))return;const d0=S.day,f0=S.fly&&S.fly.d===S.day?S.fly.n:0,r=C.tick(S,GD,10*spd);document.body.classList.toggle('night',C.isNight(S));if(S.day!==d0&&S.last){S.last.flow=dayFlow();drepBan(S.last);const bk=S.last.bulk,g=bk?bk.r1+bk.r2+bk.r3:0;if(g)arrive3(0,g,bk);if(S.last.in&&S.last.in.length)dp={t:'in',L:S.last.in};{const ln=!cut&&((typeof txNews==='function'&&txNews())||(typeof teachNews==='function'&&teachNews())||labNews());if(ln)cut=ln}if(cut||dp){save();draw();return}}else if(S.fly&&S.fly.d===S.day&&S.fly.n>f0&&S.flyCut!==S.day){S.flyCut=S.day;arrive3(S.fly.n-f0,0);save();draw();return}const c=document.getElementById('clk');if(r.ev.length){toast=r.ev[r.ev.length-1];save();draw()}else if(c)c.textContent=C.clock(S);if(S.hm%60===0)save()},1000);
 /* 検査用：?wt=1 ＝ ?w=1 と同じ準備＋保存あり（出撃→戦い→本編へ戻るまでを通す）。비상식량 2 */
 if(q.get('wt')){const J=S.jail.slice(-2);if(J[0])C.setCarry(S,'ration',J[0].u);if(J[1])C.setCarry(S,'shield',J[1].u);save()}
 /* 12/22 場面へ直行：?w=1&cgv=<id>:<ジャンル>:<始めのコード>（保存しない。動く絵の確認用） */
