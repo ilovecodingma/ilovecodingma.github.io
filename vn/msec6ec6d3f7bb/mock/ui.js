@@ -3997,6 +3997,7 @@ if(EMB){
  const shown=()=>{const m=document.getElementById('main');if(!m)return false;for(const e of m.children){if(e.classList.contains('home')||e.classList.contains('lnk3'))continue;const r=e.getBoundingClientRect(),st=getComputedStyle(e);if(r.width>2&&r.height>2&&st.visibility!=='hidden'&&st.display!=='none'&&+st.opacity>0.05)return true}return false};
  const reset=()=>{cur='hub';dp=null;cut=null;pop=null;modal=null;jsel=null;sc=null;drep=null;raid=null;carry=null;toast=''};
  const mute=m=>{const X=window.SFX;if(!X||!X.play)return;if(m){if(!X._p){X._p=X.play;X.play=function(){}}}else if(X._p){X.play=X._p;X._p=null}};
+ window.addEventListener('pagehide',()=>{try{if(embOn)PW.MK.mode(2)}catch(e){}});   /* 12/25 전투 쪽(sd/)으로 넘어갈 때는 틀이 화면 전부를 쓴다 */
  window.MKI={
   /* 방을 연다. 1 = 열렸다 · 0 = 이 방은 여기에 문이 없다(엔진판의 창을 쓴다) */
   open(key,o){o=o||{};sync();if(o.spd!=null)spd=+o.spd||0;mute(!!o.mute);reset();embOn=false;draw0();
@@ -4009,6 +4010,16 @@ if(EMB){
   go(scr,o){o=o||{};sync();if(o.spd!=null)spd=+o.spd||0;mute(!!o.mute);reset();if(!SCR[scr])return 0;cur=(scr==='hub'&&S.B)?'war':scr;embOn=true;draw();return embOn?1:0},
   /* 창 이름으로 연다(dp) */
   pp(v,o){o=o||{};sync();if(o.spd!=null)spd=+o.spd||0;mute(!!o.mute);reset();const[t,st,a]=String(v).split(':');dp={t,s:st||'',a:a||''};embOn=true;draw();return embOn?1:0},
+  /* 12/25 엔진판의 개인 기록에서 깊은 창만 이쪽 것을 쓴다. v = '<포로 번호>:<cook 주방의 그릇 · lab 연구소 · organ 장기 의뢰 · clinic 의무실 · work 일터 보기 · rec 회상>' */
+  file(v,o){o=o||{};sync();if(o.spd!=null)spd=+o.spd||0;mute(!!o.mute);reset();const[us,what]=String(v).split(':'),u=+us;
+   if(![...S.jail,...S.pen,...S.dorm].some(x=>x.u===u))return 0;
+   if(what==='cook'){ckV=String(u);ckJf=null;ckSt=0;ckPin=0;pdTab[11]='cook';jstep='file';dp={t:'rm',s:'',a:'11'}}
+   else if(what==='lab')labOpen(u);else if(what==='organ')orgOpen(u);
+   else if(what==='clinic')dp={t:'clinic',s:String(u),a:''};else if(what==='work')dp={t:'dsp',s:'',a:String(u)};
+   else if(what==='rec'){jsel=u;jstep='file';ftab='rec'}else return 0;
+   embOn=true;draw();return embOn?1:0},
+  /* 12/25 엔진판의 전투 준비에서 「출격 · 모의전」: 전쟁 화면을 띄우고 그 화면의 출격 단추를 그대로 누른다(침공이면 목표 고르기, 방어전 · 모의전이면 전투 화면으로) */
+  sortie(v,o){if(!this.go('war',o))return 0;const b=document.querySelector('[data-sortie3]');if(b)b.click();return embOn?1:0},
   close(){reset();embOn=false},
   setSpd(v){spd=+v||0;if(embOn)draw()},
   /* 전투 쪽(sd/)에 다녀온 뒤 다시 실렸다 — 창이 떠 있는 채이므로 이어서 돈다 */
