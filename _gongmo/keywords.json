@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-25 02:00",
+ "updated": "2026-12-25 03:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -8949,7 +8949,7 @@
    "expires": ""
   },
   {
-   "query": "건강보험 환급금",
+   "query": "건강보험 환급금·본인부담상한제",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -8958,7 +8958,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/nhis-refund/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -9556,19 +9556,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/disability-support/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "노인일자리·장기요양",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/senior-support/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -10392,7 +10379,7 @@
    "expires": ""
   },
   {
-   "query": "장기요양 등급 신청",
+   "query": "장기요양등급 신청방법·서류",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -10401,7 +10388,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/long-term-care-grade-apply/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -10795,7 +10782,7 @@
    "expires": ""
   },
   {
-   "query": "건보료 체납·분할납부",
+   "query": "건강보험료 체납·분할납부",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -10804,7 +10791,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/health-premium-arrears-installment-benefit-limit/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -13395,19 +13382,6 @@
    "expires": ""
   },
   {
-   "query": "건강보험료 환급금 신청",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/health-insurance-refund-payment-apply/",
-   "registered": "2026-11-06",
-   "expires": ""
-  },
-  {
    "query": "퇴직금 세후 실수령",
    "tier": "장기",
    "signal": [
@@ -13915,7 +13889,7 @@
    "expires": ""
   },
   {
-   "query": "2027 노인일자리 신청",
+   "query": "2027 노인일자리",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -13924,20 +13898,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/senior-jobs-2027-apply-period/",
-   "registered": "2026-11-10",
-   "expires": ""
-  },
-  {
-   "query": "2027 장기요양보험료율",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/long-term-care-insurance-rate-2027/",
-   "registered": "2026-11-10",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -14565,7 +14526,7 @@
    "expires": ""
   },
   {
-   "query": "2027 국민연금·건강보험료율표",
+   "query": "2027 장기요양보험료율·월급별 금액",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -14574,7 +14535,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/nps-health-insurance-rate-2027-table-guide/",
-   "registered": "2026-12-03",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -18543,19 +18504,6 @@
    "expires": ""
   },
   {
-   "query": "지역가입자 세대 연대납부·미성년자 면제",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/nhis-regional-household-joint-payment-minor-exempt/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "퇴사한 달 4대보험·퇴직정산",
    "tier": "장기",
    "signal": [
@@ -19453,19 +19401,6 @@
    "expires": ""
   },
   {
-   "query": "노인일자리 2027 모집",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/senior-jobs-2027-recruit-deadline-dec-24-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "공군 일반병 2027 입영월별 인원",
    "tier": "장기",
    "signal": [
@@ -19921,7 +19856,7 @@
    "expires": ""
   },
   {
-   "query": "2027 장기요양 재가급여 한도",
+   "query": "2027 장기요양 수가표",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -19930,7 +19865,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/long-term-care-home-benefit-limit-2027-48-visits/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -21234,32 +21169,6 @@
    "expires": ""
   },
   {
-   "query": "노인일자리 유형별 활동비",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/senior-jobs-pay-by-type-2026-reference-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "노인일자리 참여 자격·제외 대상",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/senior-jobs-eligibility-exclusions-guide-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "65세 임플란트 건강보험 기준",
    "tier": "장기",
    "signal": [
@@ -22257,19 +22166,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/nps-income-cap-6590000-floor-410000-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "장기요양보험료 월급별 표 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/long-term-care-premium-by-salary-table-2027/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -23310,19 +23206,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/2027-minimum-wage-effective-date-jan-1/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "2027 건강보험료 인상률",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/2027-health-insurance-premium-rate-hike-zero/",
    "registered": "2026-12-14",
    "expires": ""
   },
@@ -26067,6 +25950,19 @@
    "status": "작성",
    "page": "/money/guide/property-deed-registration-certificate-lost-reissue-guide/",
    "registered": "2026-12-23",
+   "expires": ""
+  },
+  {
+   "query": "2027년 달라지는 교통법규",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
