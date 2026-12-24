@@ -9,8 +9,28 @@
   GD.heroines.forEach(function (h) { HP[h.id] = h.portrait || ''; HH[h.id] = h; });
   /* 보낸 곳 → 그 장면의 그림 갈래(목업 화면의 SENDCG 와 같은 짝. 규칙이 아니라 보여 주기) */
   var SENDCG = { rent: ['bug_service', 'bugs', 'egg', 'farm_pest', 'fertilizer', 'water_tank', 'latrine', 'fishing'], cook: ['goblin_cook', 'cook_misc', 'roast', 'skewer'],
-    ext: ['water_tank', 'liquor'], meat: ['butcher', 'prep'], trib: ['gift', 'trunk_sale', 'auction'], feed: ['monster_feed', 'bugs', 'feeding'], bm: ['trunk_sale', 'auction', 'onahole'] };
+    ext: ['water_tank', 'liquor'], meat: ['butcher', 'prep'], trib: ['gift', 'trunk_sale', 'auction'], feed: ['monster_feed', 'bugs', 'feeding'], bm: ['trunk_sale', 'auction', 'onahole'], eat: ['roast', 'skewer', 'cook_misc'] };
   var EXROOM = { cook: 'rm11', meat: 'rm12', ext: 'rm14', rent: 'rm16' };
+  var ITROOM = { dish: 'rm11', ext: 'rm14' };
+  /* 방 위에 떠 있을 완성품: 방 → [수, 값의 합] */
+  function made() { var o = {}; S.items.forEach(function (it) { var rm = ITROOM[it.k]; if (!rm) return; o[rm] = o[rm] || [0, 0]; o[rm][0]++; o[rm][1] += Math.round(it.g || 0); }); return o; }
+  /* 간수장: 레벨·경험치·남은 점수(능력·스킬) */
+  var NEEDS = null;
+  function meS() {
+    var m = C.meOf(S);
+    if (!NEEDS) { NEEDS = []; for (var l = 1; l <= 8; l++) NEEDS.push(C.need(l)); }
+    return { lv: m.lv || 1, exp: Math.round(m.exp || 0), need: C.need(m.lv || 1), pt: m.pt || 0, sp: C.skPt(S), nd: NEEDS };
+  }
+  /* 먹으면 얻는 경험치와 그 뒤의 레벨. 식을 여기에 다시 적지 않고, 같은 규칙을 사본에 돌려 본다 */
+  var EQ = { k: '', v: null };
+  function eatQuote(u) {
+    var m = C.meOf(S), key = [u, m.lv, Math.round(m.exp), S.day, C.moonOn(S) ? 1 : 0, JSON.stringify(m.sk || {})].join('|');
+    if (EQ.k === key) return EQ.v;
+    var v = { x: 0, lv: m.lv };
+    try { var S2 = JSON.parse(JSON.stringify(S)), r = C.eat(S2, u); if (r && r.ok) v = { x: r.x, lv: S2.me.lv }; } catch (e) { v = { x: 0, lv: m.lv }; }
+    EQ = { k: key, v: v };
+    return v;
+  }
   function cgSeq(id, key, salt, max) {
     var h = HH[id], L = SENDCG[key] || [], A = L.filter(function (g) { return h && h.cg && h.cg[g] && h.cg[g].length; });
     if (!A.length) return [];
@@ -61,7 +81,7 @@
       jc: C.jailCap(S), dc: C.dormCap(S), st: Math.max(0, (S.sortieT || 0) - C.now(S)),
       night: C.isNight && C.isNight(S) ? 1 : 0, stop: why(), up: typeof up === 'number' ? Math.round(up) : 0,
       q: [S.quota.done || 0, C.quotaNeed(S), 30 - (S.day - 1) % 30], od: odds(), jobs: jobs(), outs: outs(),
-      items: S.items.length, caps: { cook: C.slotsOf(S, 'cook'), ext: C.slotsOf(S, 'ext') }, pact: S.pact ? 1 : 0, lv: (S.me && S.me.lv) || 1, over: S.over ? String(S.over) : ''
+      items: S.items.length, caps: { cook: C.slotsOf(S, 'cook'), ext: C.slotsOf(S, 'ext') }, pact: S.pact ? 1 : 0, lv: (S.me && S.me.lv) || 1, me: meS(), made: made(), over: S.over ? String(S.over) : ''
     };
   }
   function J(o) { return JSON.stringify(o); }
@@ -89,12 +109,18 @@
       return J(o);
     },
     /* 잡아 온 소모품·범용은 우리에 수로 쌓인다(bulk, 그중 범용 gen). got 은 따로 끌고 온 네임드. faces = 이번에 늘어난 범용의 얼굴 */
-    sortie: function (k) {
-      var m0 = {}, faces = [];
+    /* 표적 약탈: 금화를 더 내면 이번 약탈에서 한 마리를 약속받는다(고급·네임드·지목) */
+    aims: function () {
+      var NM = { r3: '범용 고급 이상', b: '네임드', pin: '지목' }, o = [];
+      ['r3', 'b', 'pin'].forEach(function (k) { o.push({ k: k, nm: NM[k], g: C.aimG(S, k) }); });
+      return J({ kinds: o, free: C.aimFree(S, GD).map(function (h) { return face(h.id, 'b'); }) });
+    },
+    sortie: function (k, ak, hid) {
+      var m0 = {}, faces = [], A = ak ? { k: ak, hid: hid || undefined } : null;
       GENT.forEach(function (t) { var M = C.penMix(S, GD, t); m0[t] = {}; for (var id in M) m0[t][id] = M[id]; });
-      var r = C.sortie(S, GD, k);
+      var r = C.sortie(S, GD, k, A);
       if (r.ok && r.gen) ['r3', 'r2', 'r1'].forEach(function (t) { var M = C.penMix(S, GD, t); for (var id in M) { var d = M[id] - (m0[t][id] || 0); while (d-- > 0 && faces.length < 6) faces.push(face(id, t)); } });
-      return J({ ok: r.ok ? 1 : 0, msg: r.msg || '', nm: r.nm || '', lost: r.lost || 0, bulk: r.bulk || 0, gen: r.gen || 0, used: r.used || 0, faces: faces,
+      return J({ ok: r.ok ? 1 : 0, msg: r.msg || '', nm: r.nm || '', lost: r.lost || 0, bulk: r.bulk || 0, gen: r.gen || 0, used: r.used || 0, faces: faces, aim: r.aim ? r.aim.u : 0,
         got: (r.got || []).map(function (u) { var x = U(u); x.to = u.pen ? 'pen' : 'jail'; return x; }), s: snap() });
     },
     sell: function (u) { var x = unit(u), cg = x ? cgSeq(x.id, 'bm', u, 3) : [], r = C.bmSell(S, u); return R(r, { g: r.g || 0, cg: cg }); },
@@ -109,6 +135,8 @@
         o.push({ k: k, rm: EXROOM[k], nm: E.nm, g: C.price(S, x, k), d: E.days || E.back || 0, lock: lock, full: full ? 1 : 0, keep: E.keep ? 1 : 0 });
       });
       o.push({ k: 'trib', rm: 'trib', nm: '상납', g: 0, d: 0, lock: x.t === 'o' ? '소모품' : '', full: 0, keep: 0 });
+      var q = eatQuote(u);
+      o.push({ k: 'eat', rm: 'room', nm: '먹기', g: q.x, d: 0, lock: '', full: 0, keep: 0, lv: q.lv });
       return J(o);
     },
     send: function (u, ex) {
@@ -118,6 +146,30 @@
     trib: function (u) {
       var x = unit(u), cg = x ? cgSeq(x.id, 'trib', u) : [], r = C.tribute(S, u);
       return R(r, { a: r.a || 0, cg: r && r.ok ? cg : [] });
+    },
+    /* 간수장이 먹는다(돌아오지 않는다): 경험치 → 레벨. 레벨이 오르면 늑대인간·점수가 붙는다 */
+    eat: function (u) {
+      var x = unit(u), cg = x ? cgSeq(x.id, 'eat', u, 4) : [], lv0 = C.meOf(S).lv, w0 = S.troops.wlf || 0, b0 = (S.me.blood || []).length, r = C.eat(S, u);
+      return R(r, { x: r.x || 0, up: r.up || 0, lv0: lv0, lv: S.me.lv, st: r.tk ? C.MEST[r.tk] : '', sg: r.tg || 0, wlf: Math.round((S.troops.wlf || 0) - w0),
+        blood: (S.me.blood || []).length > b0 ? S.me.blood[S.me.blood.length - 1] : '', cg: r && r.ok ? cg : [] });
+    },
+    me: function () {
+      var m = C.meOf(S), st = [], sk = [];
+      Object.keys(C.MEST).forEach(function (k) { st.push({ k: k, nm: C.MEST[k], v: m.st[k] || 0 }); });
+      Object.keys(C.SKILL).forEach(function (k) { var X = C.SKILL[k]; sk.push({ k: k, g: X[0], nm: X[1], fx: X[2], v: C.sk(S, k) }); });
+      return J({ lv: m.lv || 1, exp: Math.round(m.exp || 0), need: C.need(m.lv || 1), pt: m.pt || 0, sp: C.skPt(S), st: st, sk: sk, blood: (m.blood || []).slice(), wlf: Math.round(S.troops.wlf || 0) });
+    },
+    stUp: function (k) { return R(C.meSpend(S, k)); },
+    skUp: function (k) { return R(C.skUp(S, k)); },
+    /* 운명의 저울: 카르마·공격성과 그 까닭(최근 것부터) */
+    fate: function () {
+      return J({ karma: Math.round(S.karma), aggr: Math.round(S.aggr), log: (S.gl || []).slice(-8).reverse().map(function (x) { return { d: x[0], k: x[1], n: x[2], w: String(x[3] || '') }; }) });
+    },
+    /* 결산: 이번 달·지난달에 들어온 것과 나간 것(큰 것부터) */
+    ledger: function () {
+      var L = C.ledger(S);
+      function f(x) { return x ? { m: x.m, i: x.i.slice(0, 6).map(function (a) { return [a[0], Math.round(a[1])]; }), o: x.o.slice(0, 6).map(function (a) { return [a[0], Math.round(a[1])]; }), si: Math.round(x.si), so: Math.round(x.so), net: Math.round(x.net) } : null; }
+      return J({ now: f(L.now), prev: f(L.prev), gold: Math.round(L.gold), up: (function () { try { return Math.round(C.upkeep(S)); } catch (e) { return 0; } })() });
     },
     /* 우리: 묶어 둔 것을 등급별로 세고(mix = 고른 범용 등급에 누가 있는지), 한꺼번에 내보내거나 한 마리를 꺼낸다 */
     penInfo: function (t) {
@@ -203,8 +255,33 @@
     train: function (u, k) { var r = C.train(S, u, k); return R(r, { gain: r.gain || 0 }); },
     rout: function (u, k) { var r = C.routine(S, u, k); return R(r, { fx: r.fx || '' }); },
     /* 아이템(요리·엑기스 …): 암시장에서 판다 */
-    items: function () { return J(S.items.map(function (it) { return { i: it.i, k: it.k, nm: it.nm, g: Math.round(it.g || 0) }; })); },
+    items: function () { return J(S.items.map(function (it) { return { i: it.i, k: it.k, nm: it.nm, g: Math.round(it.g || 0), rm: ITROOM[it.k] || '' }; })); },
     sellItem: function (i) { var r = C.sellItem(S, i); return R(r, { g: r.g || 0 }); },
+    /* 창고: 가진 재료(0 인 것은 뺀다) */
+    store: function () {
+      var mats = [];
+      try {
+        var X = C.resRows(S);
+        [['stone', '마석', X.stone, ''], ['ore', '광석', X.ore, ''], ['meat', '고기', X.meat, 'kg']].forEach(function (t) { if (t[2] > 0) mats.push({ k: t[0], nm: t[1], n: Math.floor(t[2] * 10) / 10, u: t[3] }); });
+        (X.mat || []).forEach(function (m) { if (m.n > 0) mats.push({ k: m.k, nm: m.nm, n: Math.floor(m.n * 10) / 10, u: m.u || '' }); });
+      } catch (e) { mats = []; }
+      return J({ mats: mats });
+    },
+    /* 작위전을 보여 줄 때 쓰는 두 군의 모습(규칙의 값 그대로) */
+    warView: function () {
+      var f = C.warFoe(S), D = C.deckOf(S), ours = [], theirs = [], deck = [], NM = { gob: '고블린', orc: '오크', wlf: '늑대인간', liz: '리자드맨', dog: '마견', hrs: '마물 말', trl: '트롤', hpy: '하피', gun: '총병', nga: '나가', bug: '벌레 떼', can: '대포', min: '미노타우로스' };
+      Object.keys(S.troops).forEach(function (k) { var n = Math.round(S.troops[k] || 0); if (n > 0) ours.push({ k: k, nm: NM[k] || (C.TROOP[k] && C.TROOP[k].nm) || k, n: n }); });
+      ours.sort(function (a, b) { return b.n - a.n; });
+      (f.L || []).forEach(function (x) { theirs.push({ k: x.k, nm: NM[x.k] || x.k, n: x.n }); });
+      ['f', 'b'].forEach(function (sl) { (D[sl] || []).forEach(function (u) { for (var i = 0; i < S.dorm.length; i++) if (S.dorm[i].u === u) deck.push(DU(S.dorm[i])); }); });
+      return J({ def: f.def ? 1 : 0, foe: f.nm, ours: ours.slice(0, 4), theirs: theirs.slice(0, 4), deck: deck.slice(0, 5), gen: f.gen || 0, n0: ours.reduce(function (a, x) { return a + x.n; }, 0), fn0: theirs.reduce(function (a, x) { return a + x.n; }, 0), od: odds() });
+    },
+    /* 그 방에서 만든 완성품을 전부 판다(방 위의 물건을 눌렀을 때) */
+    sellMade: function (rm) {
+      var ids = S.items.filter(function (it) { return ITROOM[it.k] === rm; }).map(function (it) { return it.i; }), g = 0, n = 0;
+      ids.forEach(function (i) { var r = C.sellItem(S, i); if (r && r.ok) { g += r.g || 0; n++; } });
+      return R({ ok: n > 0 ? 1 : 0 }, { g: Math.round(g), n: n });
+    },
     quests: function () { return J(C.quests(S).map(function (q) { return { id: q.id, from: q.from, main: q.main ? 1 : 0, nm: q.nm, need: q.need, have: q.have, rw: q.rw, done: q.done ? 1 : 0 }; })); },
     /* 어제의 결산(날이 바뀐 직후에 읽는다) */
     last: function () {
