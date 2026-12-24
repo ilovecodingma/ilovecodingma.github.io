@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-24 20:00",
+ "updated": "2026-12-24 21:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -14097,19 +14097,6 @@
    "expires": ""
   },
   {
-   "query": "2027 설날 연휴",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/lunar-new-year-2027-holiday-dates/",
-   "registered": "2026-11-10",
-   "expires": ""
-  },
-  {
    "query": "11월 12월 세금 달력",
    "tier": "장기",
    "signal": [
@@ -14851,19 +14838,6 @@
    "expires": ""
   },
   {
-   "query": "2027 정시 원서접수 준비 순서",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jeongsi-2027-application-schedule-guide/",
-   "registered": "2026-12-03",
-   "expires": ""
-  },
-  {
    "query": "2027 정시 가나다군 구조",
    "tier": "장기",
    "signal": [
@@ -15267,19 +15241,6 @@
    "expires": ""
   },
   {
-   "query": "정시 추가합격 통보 마감·등록 마감",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jeongsi-2027-waitlist-fill-deadline-guide/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
    "query": "정시 합격자 등록기간·1개 대학 등록",
    "tier": "장기",
    "signal": [
@@ -15293,32 +15254,6 @@
    "expires": ""
   },
   {
-   "query": "정시 등록 포기·등록금 환불",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jeongsi-2027-registration-give-up-refund-guide/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
-   "query": "이중등록 금지·입학 취소",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jeongsi-2027-double-registration-cancel-guide/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
    "query": "정시 이후 추가모집",
    "tier": "장기",
    "signal": [
@@ -15328,19 +15263,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/jeongsi-2027-additional-recruitment-feb-19-26-guide/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
-   "query": "정시 전형료 환불 사유",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jeongsi-2027-application-fee-refund-reasons-guide/",
    "registered": "2026-12-09",
    "expires": ""
   },
@@ -17070,19 +16992,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/suneung-score-report-how-to-read-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "정시 공통원서 작성",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jeongsi-2027-common-application-signup-guide/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -19726,19 +19635,6 @@
    "expires": ""
   },
   {
-   "query": "연말정산 일괄제공 동의",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/year-end-tax-bulk-provision-consent-jan-19-2027-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "노인일자리 2027 모집",
    "tier": "장기",
    "signal": [
@@ -20424,32 +20320,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/indoor-heating-20c-energy-saving-campaign-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 설 연휴 날짜",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/seollal-2027-holiday-dates-feb-6-9/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 설 연휴 연차 계획",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/seollal-2027-annual-leave-nine-days-plan/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -21832,19 +21702,6 @@
    "expires": ""
   },
   {
-   "query": "정시 원서 취소 불가",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jeongsi-2027-application-cancel-impossible-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "장병내일준비적금 한도·매칭",
    "tier": "장기",
    "signal": [
@@ -22170,32 +22027,6 @@
    "expires": ""
   },
   {
-   "query": "자동차세 연납 2027 마감일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/car-tax-prepay-2027-deadline-sunday-feb-1/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "위택스 자동차세 연납 신청 순서",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/car-tax-prepay-wetax-application-steps-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "자동차세 분할납부 3월·9월",
    "tier": "장기",
    "signal": [
@@ -22430,32 +22261,6 @@
    "expires": ""
   },
   {
-   "query": "2027 설 기차표 환불 위약금",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/seollal-2027-train-ticket-refund-penalty-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 설 귀성길 교통대책",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/seollal-2027-highway-bus-lane-congestion-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "2027 설 성수품 물가·할인",
    "tier": "장기",
    "signal": [
@@ -22491,19 +22296,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/seollal-2027-small-business-holiday-funds-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 설 역귀성·국내여행 지원",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/seollal-2027-reverse-homecoming-ktx-travel-support-guide/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -23093,84 +22885,6 @@
    "expires": ""
   },
   {
-   "query": "2027 임용 최종 합격자 발표일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/teacher-exam-2027-final-result-date-jan-27-feb-5/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 초등 임용 2차 배점",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/teacher-exam-2027-elementary-second-round-score-allocation/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 유치원 임용 2차 배점",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/teacher-exam-2027-kindergarten-second-round-score-allocation/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 중등 임용 2차 배점",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/teacher-exam-2027-secondary-second-round-score-allocation/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 임용 1차 합격 후 서류 제출",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/teacher-exam-2027-first-round-pass-documents-dec-15/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 임용 최종 합격 점수 계산",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/teacher-exam-2027-final-score-1st-2nd-sum-rule/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "2027 중등 임용 1차 합격자 발표",
    "tier": "장기",
    "signal": [
@@ -23180,19 +22894,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/teacher-exam-2027-secondary-first-round-result-dec-29-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 임용 경쟁률 서울·경북 분야별",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/teacher-exam-2027-competition-rate-seoul-gyeongbuk-by-field/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -23847,19 +23548,6 @@
    "expires": ""
   },
   {
-   "query": "수시 충원 마감부터 정시 원서까지",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/susi-chunwon-end-to-jeongsi-application-days-2027-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "수시 입학 포기와 등록금 전액 반환",
    "tier": "장기",
    "signal": [
@@ -23947,123 +23635,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/disability-pension-payday-december-2026-18th-amount/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "간소화 자료 조회 기간",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/year-end-simplified-data-lookup-period-jan-2027-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "연말정산 환급금 지급일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/year-end-refund-payment-date-2027-march-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "연말정산 카드공제 한도",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/year-end-card-deduction-limit-300-350-400-dec31-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "카드공제 몰아주기",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/year-end-card-deduction-combine-spouse-family-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "체크카드 신용카드 공제율",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/year-end-check-card-vs-credit-card-deduction-15-30-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "간소화 자료 회사 제출",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/year-end-simplified-data-submit-company-feb-2027-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "간소화 자료 pdf 받는 곳",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/year-end-simplified-data-pdf-hometax-sontax-path-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "환급금 미지급 대처",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/year-end-refund-not-paid-company-direct-claim-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "카드공제 25% 문턱",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/year-end-card-deduction-25-percent-threshold-table-guide/",
    "registered": "2026-12-14",
    "expires": ""
   },
@@ -24406,45 +23977,6 @@
    "expires": ""
   },
   {
-   "query": "2027 정시 원서 마감시간",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jeongsi-2027-deadline-time-by-university-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "2027 정시 서류제출 마감",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jeongsi-2027-document-submission-deadline-by-university-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "2027 정시 경쟁률 공개일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jeongsi-2027-competition-rate-release-time-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
    "query": "2027 정시 경쟁률 보는 법",
    "tier": "장기",
    "signal": [
@@ -24454,19 +23986,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/jeongsi-2027-competition-rate-how-to-check-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "2027 정시 지원 횟수",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jeongsi-2027-application-count-limit-rules-guide/",
    "registered": "2026-12-14",
    "expires": ""
   },
@@ -24493,32 +24012,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/jeongsi-2027-practical-exam-schedule-by-university-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "2027 정시 지원 전략 날짜표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jeongsi-2027-application-strategy-date-checklist-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "2027 정시 원서 수정",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jeongsi-2027-application-edit-after-submit-guide/",
    "registered": "2026-12-14",
    "expires": ""
   },
@@ -24636,97 +24129,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/chunwon-registration-period-1230-2200-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "자동차세 연납 할인율 월별",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/car-tax-prepay-discount-rate-by-month-2027/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "자동차세 연납 취소",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/car-tax-prepay-cancel-paid-sold-scrapped-2027/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "자동차세 연납 카드 납부",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/car-tax-prepay-card-etax-stax-payment-2027/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "자동차세 연납 자동이체",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/car-tax-prepay-no-autopay-direct-payment-2027/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "자동차세 1월 납부",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/car-tax-january-payment-prepay-or-quarterly-2027/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "자동차세 연납 고지서",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/car-tax-prepay-bill-notice-delivery-2027/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "자동차세 연납 조회",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/car-tax-prepay-lookup-did-i-prepay-2027/",
    "registered": "2026-12-14",
    "expires": ""
   },
@@ -26135,7 +25537,7 @@
    "expires": ""
   },
   {
-   "query": "2027년 1월 자동차세 연납",
+   "query": "2027 자동차세 연납",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -26144,7 +25546,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/car-tax-annual-prepay-january-2027-discount/",
-   "registered": "2026-12-17",
+   "registered": "2026-12-24",
    "expires": ""
   },
   {
