@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0907">
+<link rel="icon" href="data:,">
+<title>魔装戦姫</title>
+<style>
+html,body,#canvas{margin:0;padding:0;border:0}
+html,body{height:100%}
+body{color:#ece2cc;background:#0b0907;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none;font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
+#canvas{display:block}
+#canvas:focus{outline:none}
+#boot{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:radial-gradient(ellipse at 50% 38%,#241a11 0%,#0b0907 68%);transition:opacity .5s;z-index:5}
+#boot.out{opacity:0;pointer-events:none}
+#boot .bt{font-family:"Noto Serif CJK JP","Noto Serif JP","Yu Mincho","Hiragino Mincho ProN",serif;font-size:46px;letter-spacing:.12em;color:#f5d98a;text-shadow:0 3px 0 #000,0 0 28px #d8b56c55}
+#boot .bs{font-size:15px;letter-spacing:.5em;color:#d8b56c;margin-left:.5em}
+#boot .bar{margin-top:44px;width:min(240px,56vw);height:3px;background:#2a2016;border-radius:2px;overflow:hidden}
+#boot .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#7b5b27,#f5d98a);transition:width .25s}
+#bn{font-size:12px;color:#a89a7c;min-height:1.4em;text-align:center;padding:0 20px}
+</style>
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<canvas id="canvas">canvas</canvas>
+<div id="boot"><div class="bt">魔装戦姫</div><div class="bs">마장전희</div><div class="bar"><i id="bp"></i></div><div id="bn"></div></div>
+<script>window.GAME_CFG={cg:'../',us:'x_'};window.GAME_PCK='game.3a286876.pck';</script>
+<!-- 규칙은 목업과 같은 파일을 그대로 읽는다(여기에 다시 적지 않는다) -->
+<script src="../data/game_data.js?g=3a2868763af8"></script>
+<script src="../data/world_map.js?g=3a2868763af8"></script>
+<script src="../data/routes.js?g=3a2868763af8"></script>
+<script src="../data/acts.js?g=3a2868763af8"></script>
+<script src="../data/traits.js?g=3a2868763af8"></script>
+<script src="../data/titles.js?g=3a2868763af8"></script>
+<script src="../data/dorm_route.js?g=3a2868763af8"></script>
+<script src="../data/organs.js?g=3a2868763af8"></script>
+<script src="../body/engine.js?g=3a2868763af8"></script>
+<script src="../body/data.js?g=3a2868763af8"></script>
+<script src="../body/timeline.js?g=3a2868763af8"></script>
+<script src="../body/goods.js?g=3a2868763af8"></script>
+<script src="../body/out.js?g=3a2868763af8"></script>
+<script src="../sd/skills.js?g=3a2868763af8"></script>
+<script src="../core.js?g=3a2868763af8"></script>
+<script src="bridge.js?g=3a2868763af8"></script>
+<script src="index.js"></script>
+<script>
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":190876,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+(function(){
+	const boot=document.getElementById('boot'),bp=document.getElementById('bp'),bn=document.getElementById('bn');
+	window.gameReady=function(){boot.classList.add('out');setTimeout(function(){boot.remove()},700);window.GD_READY=1};
+	window.gameBoot=function(p){bp.style.width=Math.round(70+p*30)+'%'};
+	if(window.GAME_PCK)GODOT_CONFIG.mainPack=window.GAME_PCK;
+	const missing=Engine.getMissingFeatures({threads:false});
+	if(missing.length){bn.textContent='이 브라우저에서는 실행할 수 없습니다 ('+missing.join(', ')+')';return}
+	const engine=new Engine(GODOT_CONFIG);
+	engine.startGame({onProgress:function(cur,total){if(total>0)bp.style.width=Math.round(cur/total*70)+'%'}}).catch(function(err){bn.textContent='오류: '+(err&&err.message||err);console.error(err)});
+})();
+</script>
+</body>
+</html>
+
