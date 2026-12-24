@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-24 08:00",
+ "updated": "2026-12-24 09:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -24601,7 +24601,7 @@
    "expires": ""
   },
   {
-   "query": "수시 추가합격 예비번호",
+   "query": "수시 예비번호 충원율",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -24610,7 +24610,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/susi-chunwon-reserve-number-check-1220-guide/",
-   "registered": "2026-12-14",
+   "registered": "2026-12-24",
    "expires": ""
   },
   {
