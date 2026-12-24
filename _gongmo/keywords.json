@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-25 01:00",
+ "updated": "2026-12-25 02:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -9586,19 +9586,6 @@
    "expires": ""
   },
   {
-   "query": "건보 피부양자 자격",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/nhis-dependent/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "연금저축 세액공제",
    "tier": "장기",
    "signal": [
@@ -10262,7 +10249,7 @@
    "expires": ""
   },
   {
-   "query": "건강보험료 계산",
+   "query": "지역가입자 건강보험료 계산",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -10271,7 +10258,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/health-insurance-premium-calc/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -11263,19 +11250,6 @@
    "expires": ""
   },
   {
-   "query": "지역가입자 재산·자동차 보험료",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/nhis-regional-premium-property-vehicle-points/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "개인통관고유번호",
    "tier": "장기",
    "signal": [
@@ -12004,7 +11978,7 @@
    "expires": ""
   },
   {
-   "query": "퇴사 후 건강보험",
+   "query": "퇴사 후 건강보험·임의계속가입",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -12013,7 +11987,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/health-insurance-after-quit/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -12745,7 +12719,7 @@
    "expires": ""
   },
   {
-   "query": "지역가입자 11월 보험료",
+   "query": "지역보험료 조정신청·정산",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -12754,7 +12728,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/regional-premium-november-change/",
-   "registered": "2026-11-06",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -13317,7 +13291,7 @@
    "expires": ""
   },
   {
-   "query": "피부양자 등록·상실",
+   "query": "건강보험 피부양자 조건·등록",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -13326,7 +13300,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/nhis-dependent-registration-loss-report/",
-   "registered": "2026-11-06",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -13655,19 +13629,6 @@
    "expires": ""
   },
   {
-   "query": "퇴사 후 피부양자·지역",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/resign-health-insurance-dependent-vs-regional/",
-   "registered": "2026-11-10",
-   "expires": ""
-  },
-  {
    "query": "장애인연금 3급 확대",
    "tier": "장기",
    "signal": [
@@ -13768,19 +13729,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/unemployment-apply-online-steps/",
-   "registered": "2026-11-10",
-   "expires": ""
-  },
-  {
-   "query": "임의계속가입 신청",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/health-insurance-continuing-enrollment-apply/",
    "registered": "2026-11-10",
    "expires": ""
   },
@@ -18192,7 +18140,7 @@
    "expires": ""
   },
   {
-   "query": "긴급복지 우선드림 30만원 2027",
+   "query": "긴급복지 생계지원금",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -18201,7 +18149,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/emergency-welfare-udeurim-300k-2027/",
-   "registered": "2026-12-10",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -18608,7 +18556,7 @@
    "expires": ""
   },
   {
-   "query": "퇴사한 달 국민연금·건강보험료",
+   "query": "퇴사한 달 4대보험·퇴직정산",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -18617,7 +18565,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/resign-month-nps-health-insurance-last-deduction/",
-   "registered": "2026-12-10",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -22361,19 +22309,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/daily-worker-four-insurance-criteria-nps-8days-2200000/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "중도 입사·퇴사 국민연금 납부 월",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/mid-month-join-resign-national-pension-premium-month/",
    "registered": "2026-12-11",
    "expires": ""
   },

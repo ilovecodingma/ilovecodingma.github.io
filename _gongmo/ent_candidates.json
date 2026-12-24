@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25 00:30",
+ "at": "2026-12-25 01:30",
  "nitems": 511,
  "cands": [
   {
@@ -39,41 +39,6 @@
    ]
   },
   {
-   "kw": "아이브",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 20,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
-     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "아이브, 도쿄돔 넘어 日 국립경기장까지…해외 아티스트 최단기간 입성",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135260076/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 아이브, '청바지를 입어도 빛이나~' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612241565H"
-    },
-    {
-     "src": "SBS",
-     "title": "아이브, 도쿄돔 넘어 일본 국립경기장 입성…해외 아티스트 최단 기록",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908267&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "크리스마",
    "nsrc": 6,
    "srcs": [
@@ -84,7 +49,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 18,
+   "n": 19,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -105,6 +70,41 @@
      "src": "동아일보",
      "title": "더비, 체조로 와♥…더보이즈 9인 완전체로 4일 연속 크리스마스 콘서트",
      "link": "https://sports.donga.com/ent/article/all/20261224/135263154/1"
+    }
+   ]
+  },
+  {
+   "kw": "아이브",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 16,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
+     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "아이브, 도쿄돔 넘어 日 국립경기장까지…해외 아티스트 최단기간 입성",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135260076/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 아이브, '청바지를 입어도 빛이나~' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612241565H"
+    },
+    {
+     "src": "SBS",
+     "title": "아이브, 도쿄돔 넘어 일본 국립경기장 입성…해외 아티스트 최단 기록",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908267&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -315,6 +315,74 @@
    ]
   },
   {
+   "kw": "연말",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "신민아, 연말 맞아 총 2억6천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261224135600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 성현, 무릎 부상…안무 없이 연말 무대 소화",
+     "link": "https://www.yna.co.kr/view/AKR20261222173400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
+     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "빅뱅 대성, 2억 원 기부로 연말 장식…“따뜻한 희망 되길”",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135260871/1"
+    }
+   ]
+  },
+  {
+   "kw": "이혼",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
+     "link": "https://www.yna.co.kr/view/AKR20261222036100005"
+    },
+    {
+     "src": "한국경제",
+     "title": "에일리·최시훈 이혼…\"오랜 논의 끝 합의\" [공식]",
+     "link": "https://www.hankyung.com/article/202612224421H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘이혼’ 에일리, 최시훈에 여전히 애틋한 마음…“최시훈 나쁜 소리 많아 마음 아파. 종일 걱정”",
+     "link": "https://biz.heraldcorp.com/article/10978728"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이혼 10년차 하리수 \"재혼 생각 없지만…미쳐서 또 할지도\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923090"
+    }
+   ]
+  },
+  {
    "kw": "어벤져스",
    "nsrc": 5,
    "srcs": [
@@ -485,40 +553,6 @@
    ]
   },
   {
-   "kw": "이혼",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222036100005"
-    },
-    {
-     "src": "한국경제",
-     "title": "에일리·최시훈 이혼…\"오랜 논의 끝 합의\" [공식]",
-     "link": "https://www.hankyung.com/article/202612224421H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘이혼’ 에일리, 최시훈에 여전히 애틋한 마음…“최시훈 나쁜 소리 많아 마음 아파. 종일 걱정”",
-     "link": "https://biz.heraldcorp.com/article/10978728"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이혼 10년차 하리수 \"재혼 생각 없지만…미쳐서 또 할지도\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923090"
-    }
-   ]
-  },
-  {
    "kw": "됐다",
    "nsrc": 5,
    "srcs": [
@@ -553,35 +587,35 @@
    ]
   },
   {
-   "kw": "연말",
+   "kw": "공식",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
     "동아일보",
     "연합뉴스",
+    "조선일보",
     "한국경제"
    ],
    "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "신민아, 연말 맞아 총 2억6천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261224135600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "코르티스 성현, 무릎 부상…안무 없이 연말 무대 소화",
-     "link": "https://www.yna.co.kr/view/AKR20261222173400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
-     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
+     "title": "방미심위, 세종 이전 제외 공식 요청…노조도 강력 반발(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261223057752017"
     },
     {
      "src": "동아일보",
-     "title": "빅뱅 대성, 2억 원 기부로 연말 장식…“따뜻한 희망 되길”",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135260871/1"
+     "title": "은하·신비·엄지 그룹명 지켰다…‘VIVIZ’ 활동 재개 [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135265230/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 임영웅·GD·제니 모창능력자 찾는다…‘히든싱어9’ 제작 확정",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135261816/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 이상준, 지드래곤과 한 식구 됐다…갤럭시코퍼레이션 전속계약",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135260211/1"
     }
    ]
   },
@@ -1048,7 +1082,7 @@
    ]
   },
   {
-   "kw": "판사",
+   "kw": "지옥에서",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1081,7 +1115,7 @@
    ]
   },
   {
-   "kw": "지옥에서",
+   "kw": "판사",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1306,38 +1340,6 @@
      "src": "연합뉴스",
      "title": "'에이리언2' 안드로이드役 배우 랜스 헨릭슨 별세…향년 86세",
      "link": "https://www.yna.co.kr/view/AKR20261222005300075"
-    }
-   ]
-  },
-  {
-   "kw": "깜짝",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "가비, 3세 연하♥와 결혼·혼전임신 깜짝 발표…“내년 5월 출산”",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135264060/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "정승제 갑자기 딸 자랑? 전현무 “결혼도 안 했는데 무슨?” 깜짝 (티처스3)",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135261155/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "차승원 \"설현 연기 보고 깜짝 놀라\" 극찬",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923330"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이승기, 서울대어린이병원 깜짝 방문…300만원 쐈다",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923629"
     }
    ]
   }
