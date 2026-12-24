@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-24 14:00",
+ "updated": "2026-12-24 15:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -22872,19 +22872,6 @@
    "expires": ""
   },
   {
-   "query": "2027 환갑 출생연도",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/hwangap-2027-born-1967-age-table/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "만 나이 계산법 2027",
    "tier": "장기",
    "signal": [
@@ -25160,7 +25147,7 @@
    "expires": ""
   },
   {
-   "query": "2027년 환갑·칠순·팔순 나이표",
+   "query": "2027 환갑·칠순·팔순 나이표",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -25169,7 +25156,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/age-table-2027-palsun-chilsun-hwangap/",
-   "registered": "2026-12-16",
+   "registered": "2026-12-24",
    "expires": ""
   },
   {
