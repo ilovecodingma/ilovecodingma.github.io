@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-24 21:00",
+ "updated": "2026-12-24 22:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -9807,19 +9807,6 @@
    "expires": ""
   },
   {
-   "query": "청약 서류제출·부적격",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/subscription-document-submission/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "청소년 알바 나이·조건",
    "tier": "장기",
    "signal": [
@@ -10691,7 +10678,7 @@
    "expires": ""
   },
   {
-   "query": "청약통장 해지·전환·순위확인서",
+   "query": "청약통장 전환·순위확인서",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -10700,7 +10687,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/subscription-account-cancel-convert-rank-certificate/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-24",
    "expires": ""
   },
   {
