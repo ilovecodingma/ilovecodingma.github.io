@@ -46,8 +46,8 @@ function cut(im){const w=im.naturalWidth,h=im.naturalHeight,c=document.createEle
   const wc=document.createElement('canvas');wc.width=w;wc.height=h;const y=wc.getContext('2d');y.drawImage(c,0,0);y.globalCompositeOperation='source-in';y.fillStyle='#fff';y.fillRect(0,0,w,h);c.white=wc;/* 맞을 때 하얀 번쩍임용 */
   return c}
 ['BT0_gear','BT1_broken','BT2_torn'].forEach(k=>load(k,'../cg/'+FOE+'/'+k+'.webp',1));load('UL1','../cg/'+FOE+'/UL1_skill.webp');load('UL2','../cg/'+FOE+'/UL2_torn.webp');['UA1_skill','UA1_torn','UA2_skill','UA2_torn'].forEach(k=>load(k,'../cg/'+FOE+'/'+k+'.webp'));/* 12/22 개발 CG: 스킬 1=내려찍기, 2=연타, 장비가 깨지면 _torn */load('DOWN','../cg/'+FOE+'/BT3_down.webp');
-load('BG','../cg/_bg/BG42.webp');
-const PIM={};DOWN.forEach(id=>{const im=new Image();im.src='../cg/'+id+'/_portrait.webp';PIM[id]=im});
+load('BG','../cg/x_bg/BG42.webp');
+const PIM={};DOWN.forEach(id=>{const im=new Image();im.src='../cg/'+id+'/x_portrait.webp';PIM[id]=im});
 
 /* ── 상태 ── */
 const stageOf=h=>h>.66?0:h>.33?1:2;

@@ -1,4 +1,4 @@
-/* 12/21 SD 전투 — 캐릭터별 무기·필살기 표 (정본: D:\majo_data\named_roster_1215.md, genre/heroines.json 복장·소지품, 물語_全ヒロイン.md, cg/_battle 전투 그림)
+/* 12/21 SD 전투 — 캐릭터별 무기·필살기 표 (정본: D:\majo_data\named_roster_1215.md, genre/heroines.json 복장·소지품, 물語_全ヒロイン.md, cg/x_battle 전투 그림)
    한 줄 = id:[이름, 형(str 힘·agi 속·mag 마=원거리), 오른손 무기, 왼손 무기, 필살기 이름, 색, (연출 갈래 따로 정할 때), (테이머 짐승: cow·wolf), (사거리 따로)]
    무기 종류는 sd.js wMesh() 에, 필살기 연출 갈래(베기·회전·내려치기·화살비·사격·마법)는 무기에서 정해진다(ULTC). */
 export const KIT={

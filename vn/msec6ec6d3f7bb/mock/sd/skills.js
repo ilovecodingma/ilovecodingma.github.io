@@ -132,7 +132,7 @@ const SYN=[
 const TR=['rin','mecha_y','hero','ayame'];
 const MELEE=['sword','fist','guard','crush','rogue','tamer'],RANGED=['gun','mage','heal','support','mecha'];
 /* 12/21 합동 스킬(사용자「합동 스킬」): 두 히로인이 같이 출전해 둘 다 필살기 게이지가 차면 따로 쓰지 않고 합동으로. 게이지 둘 다 소모, 필살기보다 강함.
-   CG: food_cg/_joint/JT_<k>_<시드>.png → cg/_joint/<k>.webp (두 사람이 한 장에) */
+   CG: food_cg/x_joint/JT_<k>_<시드>.png → cg/x_joint/<k>.webp (두 사람이 한 장에) */
 /* 12/21 사용자「합동 스킬은 하지 말자, CG 품질이 계속 떨어진다」→ 끔. 표는 남겨 둠 */
 const JOINT_ON=false;
 const JOINT=[
