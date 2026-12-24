@@ -4301,7 +4301,7 @@ def kin_guides():
         rows = ''.join(f'<tr><td>{i + 1}</td><td><a href="/money/guide/{st["slug"]}/">{E(GN[st["slug"]]["name"])}</a></td><td>{E(st.get("note", ""))}</td><td>{E(GN[st["slug"]]["contact"])}</td></tr>' for i, st in enumerate(j['steps']) if st['slug'] in GN)
         hb = (f'<p class="bc"><a href="/">홈</a> › <a href="/money/guide/">생활 돈 가이드</a> › {E(j["name"])}</p><h1>{j["icon"]} {E(j["h1"])}</h1><p class="cat-st">📌 {E(j["lead"])}</p>'
               f'<h2>단계별로 보기</h2><div class="tblw"><table class="xb"><thead><tr><th>단계</th><th>가이드</th><th>이 단계에서 할 일</th><th>공식 문의처</th></tr></thead><tbody>{rows}</tbody></table></div>'
-              f'<p class="note">{E(j.get("note", "각 가이드는 공식 안내로 확인한 내용만 적고, 자료마다 다르거나 확인 못 한 칸은 비워 뒀어."))}</p>'
+              f'<p class="note">{E(j.get("note", "글마다 확인한 날짜와 근거 법령, 공식 안내 주소를 적었어."))}</p>'
               f'<p class="hm-links"><a href="/money/guide/">다른 생활 돈 가이드</a></p>' + GAME_CSS)
         page(jp, j['title'], j['desc'], hb, [('루리 줍줍', '/'), ('머니', '/analyst/'), ('생활 돈 가이드', '/money/guide/'), (j['name'], jp)])
         urls.append(jp)
@@ -4312,7 +4312,7 @@ def kin_guides():
              '<li><a class="card" data-c="guide" href="/money/tools/salary/"><span class="ic">🧮</span><div class="cb"><h3 class="t">연봉 실수령액 계산기</h3><p class="o">4대보험·소득세 뺀 월급</p></div></a></li>')
     # 2026-10-23 화면 개선 12번: 검색 + 상황별 시작(그리드) / 제도 사전(검색 가능 목록) 분리, 인쇄 버튼은 개별 글 보조 메뉴로
     _JT = {'resign': ('퇴사할 때', '퇴직금·보험·실업급여를 순서대로 확인해.'), 'housing': ('이사·집 구할 때', '집 구하고 이사하는 순서대로 확인해.'),
-           'parttime': ('알바할 때', '알바 시작부터 임금 받기까지 순서대로 확인해.'), 'finance': ('결제·빚 문제가 생겼을 때', '결제 문제부터 큰 빚 문제까지 순서대로 확인해.')}
+           'parttime': ('알바할 때', '알바 시작부터 임금 받기까지 순서대로 확인해.'), 'finance': ('결제·빚 문제가 생겼을 때', '모르는 결제부터 대출 취소까지 순서대로 확인해.')}
     _jg = ''.join(f'<a class="mg-jc" href="/money/guide/journey/{j["slug"]}/"><i>{j["icon"]}</i><b>{E(_JT.get(j["slug"], (j["name"], ""))[0])}</b><span>{E(_JT.get(j["slug"], ("", re.sub(chr(32) + "+", " ", j["lead"])[:46]))[1])}</span></a>' for j in JR)
     GUIDE_HUBS = [('2027', '2027 표·일정', '📅', r'2027', '2027년 보험료율·공휴일·시험 일정·봉급표·세율 등 연말~연초에 많이 찾는 표와 일정을 한곳에 모았어.'),
                   ('year-end', '연말정산', '🧾', r'^year-end|medical-expense-tax|tax-refund', '연말정산 준비 순서, 공제 항목, 간소화 자료 제공 일정과 환급 시기를 한곳에 모았어.'),
