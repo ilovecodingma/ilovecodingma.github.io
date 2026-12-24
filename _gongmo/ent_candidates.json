@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25 05:30",
+ "at": "2026-12-25 06:30",
  "nitems": 511,
  "cands": [
   {
@@ -49,7 +49,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 20,
+   "n": 19,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -74,17 +74,50 @@
    ]
   },
   {
-   "kw": "아이브",
-   "nsrc": 6,
+   "kw": "내년",
+   "nsrc": 5,
    "srcs": [
     "SBS",
     "뉴시스",
     "동아일보",
     "연합뉴스",
+    "조선일보"
+   ],
+   "n": 16,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
+     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "부산영상위 내년 사업계획 확정…기장 촬영소 연계 본격화",
+     "link": "https://www.yna.co.kr/view/AKR20261223150800051"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 제로베이스원, 내년 2월 새 월드투어",
+     "link": "https://www.yna.co.kr/view/AKR20261223146300005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "전도연 신작부터 '취사병' 예능까지…tvN 내년 라인업",
+     "link": "https://www.yna.co.kr/view/AKR20261223142500005"
+    }
+   ]
+  },
+  {
+   "kw": "아이브",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
     "조선일보",
     "한국경제"
    ],
-   "n": 15,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -109,36 +142,36 @@
    ]
   },
   {
-   "kw": "내년",
+   "kw": "가비",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
     "연합뉴스",
-    "조선일보"
+    "조선일보",
+    "한국경제"
    ],
-   "n": 17,
+   "n": 12,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
-     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
+     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
     },
     {
-     "src": "연합뉴스",
-     "title": "부산영상위 내년 사업계획 확정…기장 촬영소 연계 본격화",
-     "link": "https://www.yna.co.kr/view/AKR20261223150800051"
+     "src": "동아일보",
+     "title": "가비, 혼전임신+결혼 발표하자마자 럽스타그램 “뜨거운 응원+관심 감사” [종합]",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135265263/1"
     },
     {
-     "src": "연합뉴스",
-     "title": "[가요소식] 제로베이스원, 내년 2월 새 월드투어",
-     "link": "https://www.yna.co.kr/view/AKR20261223146300005"
+     "src": "동아일보",
+     "title": "가비, 3세 연하♥와 결혼·혼전임신 깜짝 발표…“내년 5월 출산”",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135264060/1"
     },
     {
-     "src": "연합뉴스",
-     "title": "전도연 신작부터 '취사병' 예능까지…tvN 내년 라인업",
-     "link": "https://www.yna.co.kr/view/AKR20261223142500005"
+     "src": "한국경제",
+     "title": "댄서 가비, 3세 연하 가수와 결혼…임신까지 겹경사",
+     "link": "https://www.hankyung.com/article/2026122414967"
     }
    ]
   },
@@ -207,40 +240,6 @@
      "src": "뉴시스",
      "title": "이정재·정우성 '550억' 청담 빌딩…월 2800만원 적자 왜?",
      "link": "https://www.newsis.com/view/NISX20261222_0003919347"
-    }
-   ]
-  },
-  {
-   "kw": "가비",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
-     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "가비, 혼전임신+결혼 발표하자마자 럽스타그램 “뜨거운 응원+관심 감사” [종합]",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135265263/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "가비, 3세 연하♥와 결혼·혼전임신 깜짝 발표…“내년 5월 출산”",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135264060/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "댄서 가비, 3세 연하 가수와 결혼…임신까지 겹경사",
-     "link": "https://www.hankyung.com/article/2026122414967"
     }
    ]
   },
@@ -415,7 +414,7 @@
    ]
   },
   {
-   "kw": "천천히",
+   "kw": "강렬하게",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -449,7 +448,7 @@
    ]
   },
   {
-   "kw": "강렬하게",
+   "kw": "천천히",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -618,6 +617,39 @@
    ]
   },
   {
+   "kw": "데뷔",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
+     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 신인 걸그룹 핍, 내달 '핑크 오로라'로 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261223125700005"
+    },
+    {
+     "src": "세계일보",
+     "title": "수지, 데뷔 초기 살인적인 스케줄 회상…“상가에서 세수하고 양치”",
+     "link": "https://www.segye.com/newsView/20261224505363"
+    },
+    {
+     "src": "뉴시스",
+     "title": "수지 \"데뷔 초 3시간 못 자…일주일 밤새고 상가에서 양치\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922468"
+    }
+   ]
+  },
+  {
    "kw": "이스트우",
    "nsrc": 4,
    "srcs": [
@@ -684,6 +716,39 @@
    ]
   },
   {
+   "kw": "수지",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "수지, 김선호 품에 안겨 눈물…‘현혹’될 수밖에 없는 케미",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135260014/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"잘 끝내는 게 뭘까\"…실연당한 수지·이진욱이 던진 질문 '실조찬' [종합]",
+     "link": "https://www.hankyung.com/article/202612225972H"
+    },
+    {
+     "src": "한국경제",
+     "title": "'실조찬' 수지 \"기획자 도전, 원작 좋아해 잘 표현하고 싶었다\"",
+     "link": "https://www.hankyung.com/article/202612225759H"
+    },
+    {
+     "src": "세계일보",
+     "title": "수지, 데뷔 초기 살인적인 스케줄 회상…“상가에서 세수하고 양치”",
+     "link": "https://www.segye.com/newsView/20261224505363"
+    }
+   ]
+  },
+  {
    "kw": "눈물",
    "nsrc": 4,
    "srcs": [
@@ -746,39 +811,6 @@
      "src": "뉴시스",
      "title": "둘째 낳은 지 3개월…박신혜, 만두만 400개 빚었다",
      "link": "https://www.newsis.com/view/NISX20261224_0003923307"
-    }
-   ]
-  },
-  {
-   "kw": "입성",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
-     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "아이브, 도쿄돔 넘어 日 국립경기장까지…해외 아티스트 최단기간 입성",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135260076/1"
-    },
-    {
-     "src": "SBS",
-     "title": "아이브, 도쿄돔 넘어 일본 국립경기장 입성…해외 아티스트 최단 기록",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908267&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "고척돔 입성 앞둔 개그맨 이상준, 지드래곤과 한솥밥",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922562"
     }
    ]
   },
@@ -981,7 +1013,7 @@
    ]
   },
   {
-   "kw": "국립경기",
+   "kw": "입성",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1008,8 +1040,41 @@
     },
     {
      "src": "뉴시스",
-     "title": "아이브, 내년 7월 日 국립경기장 입성…해외 아티스트 최단기간",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922320"
+     "title": "고척돔 입성 앞둔 개그맨 이상준, 지드래곤과 한솥밥",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922562"
+    }
+   ]
+  },
+  {
+   "kw": "판사",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'지옥에서 온 판사' 시즌2 나온다…박신혜·김건우 주연",
+     "link": "https://www.yna.co.kr/view/AKR20261224024900005"
+    },
+    {
+     "src": "동아일보",
+     "title": "박신혜, 더 독해진 악마 판사…김건우와 ‘지옥에서 온 판사2’ 출연",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135259954/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'악마 판사' 박신혜, 이번엔 김건우와 정의 구현…'지옥에서 온 판사2' 출격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907954&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'지옥에서 온 판사2' 내년 방송…박신혜, 김건우와 호흡",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922362"
     }
    ]
   },
@@ -1047,35 +1112,35 @@
    ]
   },
   {
-   "kw": "판사",
+   "kw": "저작권료",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "동아일보",
-    "연합뉴스"
+    "세계일보",
+    "연합뉴스",
+    "한겨레"
    ],
    "n": 4,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "'지옥에서 온 판사' 시즌2 나온다…박신혜·김건우 주연",
-     "link": "https://www.yna.co.kr/view/AKR20261224024900005"
+     "title": "AI 활용곡도 저작권료 받는다…인간 창작 기여 인정시 지급",
+     "link": "https://www.yna.co.kr/view/AKR20261222174600005"
     },
     {
-     "src": "동아일보",
-     "title": "박신혜, 더 독해진 악마 판사…김건우와 ‘지옥에서 온 판사2’ 출연",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135259954/1"
+     "src": "한겨레",
+     "title": "AI 활용 음악도 저작권료 받는다…‘딸깍 음악’은 제외",
+     "link": "https://www.hani.co.kr/arti/culture/music/1293314.html"
     },
     {
-     "src": "SBS",
-     "title": "'악마 판사' 박신혜, 이번엔 김건우와 정의 구현…'지옥에서 온 판사2' 출격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907954&plink=RSSLINK&cooper=RSSREADER"
+     "src": "세계일보",
+     "title": "“틀린 말은 아닌데…” 김진수, 작사가 아내 저작권료 月 5000만원설 해명",
+     "link": "https://www.segye.com/newsView/20261224508176"
     },
     {
      "src": "뉴시스",
-     "title": "'지옥에서 온 판사2' 내년 방송…박신혜, 김건우와 호흡",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922362"
+     "title": "김진수 \"아내 양재선 저작권료 月 5000만원? 그런 달도 있어\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922662"
     }
    ]
   },
@@ -1212,38 +1277,6 @@
    ]
   },
   {
-   "kw": "엔하이픈",
-   "nsrc": 3,
-   "srcs": [
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "지효·연준·엔하이픈·엔믹스 ‘디 어워즈’ 인기상 영예 ‘에반은 2관왕’",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135261280/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 엔하이픈, '상남자 카리스마' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612241568H"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]엔하이픈 니키, 손하트도 시크하게",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/24/GEZTIYRYGA4WIOBYMQZGKYRRMQ/"
-    },
-    {
-     "src": "조선일보",
-     "title": "[포토] 엔하이픈(ENHYPEN) 성훈, 하트",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/24/GVRGCNJYMQ4TGNTCGQ4DMZTCMY/"
-    }
-   ]
-  },
-  {
    "kw": "별세",
    "nsrc": 3,
    "srcs": [
@@ -1283,7 +1316,7 @@
     "동아일보",
     "조선일보"
    ],
-   "n": 9,
+   "n": 10,
    "headlines": [
     {
      "src": "동아일보",
@@ -1304,38 +1337,6 @@
      "src": "뉴시스",
      "title": "이승기, 서울대어린이병원 깜짝 방문…300만원 쐈다",
      "link": "https://www.newsis.com/view/NISX20261224_0003923629"
-    }
-   ]
-  },
-  {
-   "kw": "엔믹스",
-   "nsrc": 3,
-   "srcs": [
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "지효·연준·엔하이픈·엔믹스 ‘디 어워즈’ 인기상 영예 ‘에반은 2관왕’",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135261280/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 엔믹스, '러블리 그 자체~' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612241624H"
-    },
-    {
-     "src": "조선일보",
-     "title": "[포토] 엔믹스(NMIXX) 해원, 브이",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/24/MRQTIY3DMU2GCNRSGI4DOOLDMQ/"
-    },
-    {
-     "src": "조선일보",
-     "title": "[포토] 엔믹스(NMIXX) 릴리, 메리 크리스마스",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/24/MI4WIYRSMNTDCZRTMQ3TCMBRGQ/"
     }
    ]
   }
