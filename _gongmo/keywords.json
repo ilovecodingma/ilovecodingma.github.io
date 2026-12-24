@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-25 05:00",
+ "updated": "2026-12-25 06:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -9144,7 +9144,7 @@
    "expires": ""
   },
   {
-   "query": "전세자금대출 기초",
+   "query": "전세대출 한도와 보증비율",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -9153,7 +9153,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/jeonse-loan-basics/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -10132,7 +10132,7 @@
    "expires": ""
   },
   {
-   "query": "대출 한도 DSR·LTV",
+   "query": "주택담보대출 한도",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -10141,7 +10141,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/loan-limit-dsr-ltv/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -10613,7 +10613,7 @@
    "expires": ""
   },
   {
-   "query": "종합부동산세",
+   "query": "2027 종합부동산세",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -10622,7 +10622,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/comprehensive-real-estate-tax-rates-exemption/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -12134,7 +12134,7 @@
    "expires": ""
   },
   {
-   "query": "종부세 납부기한",
+   "query": "종부세 분납·납부유예",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -12143,7 +12143,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/jongbuse-payment-installment/",
-   "registered": "2026-11-05",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -13395,19 +13395,6 @@
    "expires": ""
   },
   {
-   "query": "종부세 납부유예 신청",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jongbuse-deferral-apply-collateral-interest/",
-   "registered": "2026-11-06",
-   "expires": ""
-  },
-  {
    "query": "동거인 전입신고",
    "tier": "장기",
    "signal": [
@@ -13928,7 +13915,7 @@
    "expires": ""
   },
   {
-   "query": "종부세 공동명의 특례",
+   "query": "종부세 부부 공동명의",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -13937,7 +13924,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/jongbuse-couple-joint-ownership-special/",
-   "registered": "2026-11-10",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -16827,32 +16814,6 @@
    "expires": ""
   },
   {
-   "query": "종부세 카드납부 수수료",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jongbuse-card-payment-fee-2026/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "종부세 신고납부 방식",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jongbuse-self-assessment-filing-2026/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "정치후원금 10만원 세액공제",
    "tier": "장기",
    "signal": [
@@ -18309,7 +18270,7 @@
    "expires": ""
   },
   {
-   "query": "장기보유특별공제 표와 거주 기준 개편안",
+   "query": "장기보유특별공제",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -18318,7 +18279,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/long-term-holding-deduction-rate-table-2028-residence/",
-   "registered": "2026-12-10",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {
@@ -19960,32 +19921,6 @@
    "expires": ""
   },
   {
-   "query": "2027 전세대출 1주택자 변경",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jeonse-loan-2027-guarantee-ratio-rental-home-ban/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 DSR 소득 산정 변경",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/dsr-income-calc-2027-two-three-year-average/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "청년미래보금자리론",
    "tier": "장기",
    "signal": [
@@ -20009,32 +19944,6 @@
    "status": "작성",
    "page": "/money/guide/youth-jeonse-wolse-combined-guarantee-2027/",
    "registered": "2026-12-25",
-   "expires": ""
-  },
-  {
-   "query": "2027 종부세 1주택 공제 14억",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jongbuse-2027-one-house-deduction-14eok-nonresident-12eok/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 다주택 양도세 중과 완화",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/multi-home-cgt-surcharge-relief-2027-5p-10p/",
-   "registered": "2026-12-11",
    "expires": ""
   },
   {
@@ -25706,7 +25615,7 @@
    "expires": ""
   },
   {
-   "query": "양도소득세율표 2027",
+   "query": "2027 양도소득세율표",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -25715,7 +25624,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/capital-gains-tax-rate-2027-table/",
-   "registered": "2026-12-23",
+   "registered": "2026-12-25",
    "expires": ""
   },
   {

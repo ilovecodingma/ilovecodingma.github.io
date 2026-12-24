@@ -4128,7 +4128,7 @@ def _topic_more(g, GN, top, n=3, hubs=None):
 
 ISSUE_REDIR = {   # 2026-12-15 서치콘솔 28일 노출이 남은 지난 이슈 주소 → 상시 가이드
     'insurance-rates-2027-1104': '/money/guide/insurance-rates-2027-table/',
-    'jongbuse-deduction-14-billion-one-house-1108': '/money/guide/jongbuse-2027-one-house-deduction-14eok-nonresident-12eok/',
+    'jongbuse-deduction-14-billion-one-house-1108': '/money/guide/comprehensive-real-estate-tax-rates-exemption/',
     'culture-nuri-card-expiry-1104': '/money/guide/culture-nuri-card-2026-deadline/',
     'flu-hospitalization-surge-vaccine-1107': '/money/guide/flu-symptoms-2026-2027-season-kdca/',
     'suneung-2027-answers-official-by-subject-1119': '/money/guide/suneung-2027-objection-answer/',
