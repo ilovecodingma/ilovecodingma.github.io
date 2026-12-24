@@ -1,7 +1,43 @@
 {
- "at": "2026-12-24 10:30",
- "nitems": 510,
+ "at": "2026-12-24 11:30",
+ "nitems": 511,
  "cands": [
+  {
+   "kw": "연말",
+   "nsrc": 7,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 성현, 무릎 부상…안무 없이 연말 무대 소화",
+     "link": "https://www.yna.co.kr/view/AKR20261222173400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
+     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "빅뱅 대성, 2억 원 기부로 연말 장식…“따뜻한 희망 되길”",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135260871/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "“올해도 해동완료” 한미중일을 대표하는 연말 시즌송은?",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135253979/1"
+    }
+   ]
+  },
   {
    "kw": "에일리",
    "nsrc": 7,
@@ -14,7 +50,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 8,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -39,72 +75,72 @@
    ]
   },
   {
-   "kw": "아이유",
+   "kw": "이혼",
    "nsrc": 6,
    "srcs": [
-    "SBS",
     "뉴시스",
+    "동아일보",
     "연합뉴스",
     "조선일보",
-    "한겨레",
-    "한국경제"
+    "한국경제",
+    "헤럴드경제"
    ],
-   "n": 11,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "페이커·아이유, 내달 JTBC '냉장고를 부탁해' 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261221069300005"
+     "title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
+     "link": "https://www.yna.co.kr/view/AKR20261222036100005"
     },
     {
-     "src": "한겨레",
-     "title": "선의가 공격의 빌미로…아이유 댓글 테러로 댓글창 닫아",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293485.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "아이유, 정규 6집 전곡 가사 홀로 썼다…타이틀곡은 '언노운 퍼슨'",
-     "link": "https://www.hankyung.com/article/202612212886H"
+     "src": "동아일보",
+     "title": "에일리, 이혼 발표 후 최시훈부터 챙겼다…“걱정돼서 통화하고 와”",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135256296/1"
     },
     {
      "src": "한국경제",
-     "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
-     "link": "https://www.hankyung.com/article/202612147881H"
+     "title": "에일리·최시훈 이혼…\"오랜 논의 끝 합의\" [공식]",
+     "link": "https://www.hankyung.com/article/202612224421H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘이혼’ 에일리, 최시훈에 여전히 애틋한 마음…“최시훈 나쁜 소리 많아 마음 아파. 종일 걱정”",
+     "link": "https://biz.heraldcorp.com/article/10978728"
     }
    ]
   },
   {
-   "kw": "연말",
+   "kw": "어벤져스",
    "nsrc": 6,
    "srcs": [
     "SBS",
     "뉴시스",
     "동아일보",
     "연합뉴스",
-    "한겨레",
+    "조선일보",
     "한국경제"
    ],
    "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "코르티스 성현, 무릎 부상…안무 없이 연말 무대 소화",
-     "link": "https://www.yna.co.kr/view/AKR20261222173400005"
+     "title": "[박스오피스] '어벤져스' 첫 주말 172만명…'듄'과 극장가 양분",
+     "link": "https://www.yna.co.kr/view/AKR20261221031200005"
     },
     {
      "src": "연합뉴스",
-     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
-     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
+     "title": "'어벤져스: 둠스데이' 개봉 4일 차 200만 돌파…올해 최단 기록",
+     "link": "https://www.yna.co.kr/view/AKR20261219038000005"
     },
     {
      "src": "동아일보",
-     "title": "“올해도 해동완료” 한미중일을 대표하는 연말 시즌송은?",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135253979/1"
+     "title": "‘지우러 가는 길’, ‘어벤져스’ 두 배 좌석판매율…스크린은 54개뿐",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135261060/1"
     },
     {
      "src": "동아일보",
-     "title": "스트레이 키즈 필릭스, 연말 활동 앞두고 A형 독감 확진…JYP “휴식 중”",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135256331/1"
+     "title": "‘어벤져스: 시크릿 워즈’ 벌써 아이맥스 독점…촬영 전부터 ‘스크린 전쟁’ 벌이는 할리우드",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135254501/1"
     }
    ]
   },
@@ -127,11 +163,6 @@
      "link": "https://www.yna.co.kr/view/AKR20261223031900017"
     },
     {
-     "src": "연합뉴스",
-     "title": "소아암 투병했던 가수 에반, 서울대어린이병원에 공연 선물",
-     "link": "https://www.yna.co.kr/view/AKR20261218048000530"
-    },
-    {
      "src": "동아일보",
      "title": "스트레이 키즈 리노, 입대 전 선물…첫 솔로 앨범 발매",
      "link": "https://sports.donga.com/ent/article/all/20261223/135258349/1"
@@ -140,41 +171,46 @@
      "src": "한겨레",
      "title": "말로만 듣던 ‘파인다이닝’…이 가격이면 ‘나를 위한 선물’로 충분합니다",
      "link": "https://www.hani.co.kr/arti/culture/travel/1292764.html"
+    },
+    {
+     "src": "SBS",
+     "title": "임영웅, '킬링보이스'로 연말 귀 호강 선물…발라드부터 댄스곡까지 올 라이브",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906360&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
   {
-   "kw": "어벤져스",
+   "kw": "결별",
    "nsrc": 6,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
     "연합뉴스",
     "조선일보",
-    "한국경제"
+    "한국경제",
+    "헤럴드경제"
    ],
-   "n": 8,
+   "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[박스오피스] '어벤져스' 첫 주말 172만명…'듄'과 극장가 양분",
-     "link": "https://www.yna.co.kr/view/AKR20261221031200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 개봉 4일 차 200만 돌파…올해 최단 기록",
-     "link": "https://www.yna.co.kr/view/AKR20261219038000005"
+     "title": "정은채·김충재, 공개 연애 약 3년 만에 결별…\"앞날 응원\"",
+     "link": "https://www.yna.co.kr/view/AKR20261218072300005"
     },
     {
      "src": "동아일보",
-     "title": "‘어벤져스: 시크릿 워즈’ 벌써 아이맥스 독점…촬영 전부터 ‘스크린 전쟁’ 벌이는 할리우드",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135254501/1"
+     "title": "‘서프라이즈’ 김하영, 전남친과 결별 후 10년 넘게 부부 연기…“밥줄이 그것뿐”",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135259451/1"
     },
     {
      "src": "한국경제",
-     "title": "푸짐한 한 상 차림 '어벤져스: 둠스데이', 배는 부른데 기운이 안 난다 [리뷰]",
-     "link": "https://www.hankyung.com/article/202612163599H"
+     "title": "정은채·김충재, 공개 연애 3년 만에 '결별'",
+     "link": "https://www.hankyung.com/article/202612188653H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "홍석천, 6년 인연과 결별…새 매니저 공개구인 “성실하고 멋있고 열정적이면 지원”",
+     "link": "https://biz.heraldcorp.com/article/10979552"
     }
    ]
   },
@@ -188,8 +224,13 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 24,
+   "n": 25,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
+     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
+    },
     {
      "src": "연합뉴스",
      "title": "부산영상위 내년 사업계획 확정…기장 촬영소 연계 본격화",
@@ -204,11 +245,6 @@
      "src": "연합뉴스",
      "title": "전도연 신작부터 '취사병' 예능까지…tvN 내년 라인업",
      "link": "https://www.yna.co.kr/view/AKR20261223142500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'아프리카'·'로잔나' 美 밴드 토토, 내년 19년 만 내한 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261223123700005"
     }
    ]
   },
@@ -222,7 +258,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 16,
+   "n": 19,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -247,70 +283,70 @@
    ]
   },
   {
-   "kw": "공식",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 13,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "방미심위, 세종 이전 제외 공식 요청…노조도 강력 반발(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261223057752017"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 이상준, 지드래곤과 한 식구 됐다…갤럭시코퍼레이션 전속계약",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135260211/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 이상준, 고척돔 입성에 지드래곤과 한솥밥…갤럭시코퍼레이션行",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135260112/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "윤산하, 새 타이틀곡 ‘안녕이란 말 대신’…비 노래 리메이크 [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135258979/1"
-    }
-   ]
-  },
-  {
-   "kw": "클린트",
+   "kw": "아이유",
    "nsrc": 5,
    "srcs": [
     "SBS",
     "뉴시스",
     "연합뉴스",
     "조선일보",
-    "한겨레"
+    "한국경제"
    ],
-   "n": 8,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "\"클린트 이스트우드, 이름 자체가 영화\" 할리우드 애도 물결",
-     "link": "https://www.yna.co.kr/view/AKR20261223151700009"
+     "title": "페이커·아이유, 내달 JTBC '냉장고를 부탁해' 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261221069300005"
+    },
+    {
+     "src": "한국경제",
+     "title": "아이유, 정규 6집 전곡 가사 홀로 썼다…타이틀곡은 '언노운 퍼슨'",
+     "link": "https://www.hankyung.com/article/202612212886H"
+    },
+    {
+     "src": "한국경제",
+     "title": "아이유 노래, 올해 멜론서만 2억회 이상 들었다",
+     "link": "https://www.hankyung.com/article/202612147881H"
+    },
+    {
+     "src": "한국경제",
+     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
+     "link": "https://www.hankyung.com/article/202612113787H"
+    }
+   ]
+  },
+  {
+   "kw": "기부",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "동방신기 최강창민, 크리스마스 맞아 5천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261224056800005"
     },
     {
      "src": "연합뉴스",
-     "title": "할리우드의 영원한 카우보이…클린트 이스트우드 별세(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261223072051009"
+     "title": "[게시판] 빅뱅 대성, 고려대의료원에 2억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261224045400530"
     },
     {
      "src": "연합뉴스",
-     "title": "할리우드 명배우 클린트 이스트우드 별세…향년 96세",
-     "link": "https://www.yna.co.kr/view/AKR20261223072000009"
+     "title": "[방송소식] '여성시대' 양희은·김일중, 자립준비청년에 1천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261223093900005"
     },
     {
-     "src": "한겨레",
-     "title": "좌우 넘어 존경받은 ‘영화계 큰 별’ 클린트 이스트우드, 하늘로 떠나다",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293364.html"
+     "src": "연합뉴스",
+     "title": "정지선 셰프, 사랑의열매에 3천만원 기부…'나눔리더' 골드 가입",
+     "link": "https://www.yna.co.kr/view/AKR20261223040100371"
     }
    ]
   },
@@ -349,70 +385,36 @@
    ]
   },
   {
-   "kw": "연속",
+   "kw": "클린트",
    "nsrc": 5,
    "srcs": [
     "SBS",
     "뉴시스",
     "연합뉴스",
     "조선일보",
-    "한국경제"
+    "한겨레"
    ],
    "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "엑소 '첫 눈', 아리아나 그란데 제쳤다…3년 연속 캐럴 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261223068000005"
+     "title": "\"클린트 이스트우드, 이름 자체가 영화\" 할리우드 애도 물결",
+     "link": "https://www.yna.co.kr/view/AKR20261223151700009"
     },
     {
      "src": "연합뉴스",
-     "title": "작년 韓 음악 저작권료 징수액 약 4천억원…2년 연속 세계 11위",
-     "link": "https://www.yna.co.kr/view/AKR20261218053600005"
+     "title": "할리우드의 영원한 카우보이…클린트 이스트우드 별세(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261223072051009"
     },
-    {
-     "src": "한국경제",
-     "title": "최재명, 팬들과 선한 영향력…2년 연속 장수군에 장학금 전달",
-     "link": "https://www.hankyung.com/article/202612189516H"
-    },
-    {
-     "src": "SBS",
-     "title": "엑소 '첫눈' 3년 연속 1위…국내서 사랑받은 캐럴 순위",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907605&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "이혼",
-   "nsrc": 5,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
     {
      "src": "연합뉴스",
-     "title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222036100005"
+     "title": "할리우드 명배우 클린트 이스트우드 별세…향년 96세",
+     "link": "https://www.yna.co.kr/view/AKR20261223072000009"
     },
     {
-     "src": "동아일보",
-     "title": "에일리, 이혼 발표 후 최시훈부터 챙겼다…“걱정돼서 통화하고 와”",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135256296/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "에일리·최시훈 이혼…\"오랜 논의 끝 합의\" [공식]",
-     "link": "https://www.hankyung.com/article/202612224421H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘이혼’ 에일리, 최시훈에 여전히 애틋한 마음…“최시훈 나쁜 소리 많아 마음 아파. 종일 걱정”",
-     "link": "https://biz.heraldcorp.com/article/10978728"
+     "src": "한겨레",
+     "title": "좌우 넘어 존경받은 ‘영화계 큰 별’ 클린트 이스트우드, 하늘로 떠나다",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293364.html"
     }
    ]
   },
@@ -451,6 +453,74 @@
    ]
   },
   {
+   "kw": "발매",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "주우재, 오늘 가수 데뷔…첫 미니앨범 '마이 시트' 발매",
+     "link": "https://www.yna.co.kr/view/AKR20261218053900005"
+    },
+    {
+     "src": "동아일보",
+     "title": "스트레이 키즈 리노, 입대 전 선물…첫 솔로 앨범 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135258349/1"
+    },
+    {
+     "src": "SBS",
+     "title": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "스트레이 키즈 리노, 첫 솔로 '노(KNOW)'…내년 1월19일 발매",
+     "link": "https://www.newsis.com/view/NISX20261223_0003920621"
+    }
+   ]
+  },
+  {
+   "kw": "국립경기",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
+     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "아이브, 도쿄돔 넘어 日 국립경기장까지…해외 아티스트 최단기간 입성",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135260076/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "아이브, 日 국립경기장 입성…해외 아티스트 최단 기록",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135258218/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "방탄소년단, 내년 日 국립경기장서 7회 공연…'사상 최초'",
+     "link": "https://www.hankyung.com/article/202612147238H"
+    }
+   ]
+  },
+  {
    "kw": "최시훈",
    "nsrc": 5,
    "srcs": [
@@ -485,41 +555,7 @@
    ]
   },
   {
-   "kw": "결별",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "정은채·김충재, 공개 연애 약 3년 만에 결별…\"앞날 응원\"",
-     "link": "https://www.yna.co.kr/view/AKR20261218072300005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘서프라이즈’ 김하영, 전남친과 결별 후 10년 넘게 부부 연기…“밥줄이 그것뿐”",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135259451/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "정은채·김충재, 공개 연애 3년 만에 '결별'",
-     "link": "https://www.hankyung.com/article/202612188653H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김하영 \"전 남친과 결별 후 10년 넘게 '서프라이즈' 동반 출연\"",
-     "link": "https://www.newsis.com/view/NISX20261223_0003922066"
-    }
-   ]
-  },
-  {
-   "kw": "발매",
+   "kw": "지옥에서",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -528,27 +564,27 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "주우재, 오늘 가수 데뷔…첫 미니앨범 '마이 시트' 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261218053900005"
+     "title": "'지옥에서 온 판사' 시즌2 나온다…박신혜·김건우 주연",
+     "link": "https://www.yna.co.kr/view/AKR20261224024900005"
     },
     {
      "src": "동아일보",
-     "title": "스트레이 키즈 리노, 입대 전 선물…첫 솔로 앨범 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135258349/1"
+     "title": "박신혜, 더 독해진 악마 판사…김건우와 ‘지옥에서 온 판사2’ 출연",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135259954/1"
     },
     {
      "src": "SBS",
-     "title": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607&plink=RSSLINK&cooper=RSSREADER"
+     "title": "'악마 판사' 박신혜, 이번엔 김건우와 정의 구현…'지옥에서 온 판사2' 출격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907954&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "스트레이 키즈 리노, 첫 솔로 '노(KNOW)'…내년 1월19일 발매",
-     "link": "https://www.newsis.com/view/NISX20261223_0003920621"
+     "title": "'지옥에서 온 판사2' 내년 방송…박신혜, 김건우와 호흡",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922362"
     }
    ]
   },
@@ -621,70 +657,68 @@
    ]
   },
   {
-   "kw": "지옥에서",
-   "nsrc": 5,
+   "kw": "데뷔",
+   "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "동아일보",
     "연합뉴스",
-    "조선일보"
+    "조선일보",
+    "한국경제"
    ],
-   "n": 5,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "'지옥에서 온 판사' 시즌2 나온다…박신혜·김건우 주연",
-     "link": "https://www.yna.co.kr/view/AKR20261224024900005"
+     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
+     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
     },
     {
-     "src": "동아일보",
-     "title": "박신혜, 더 독해진 악마 판사…김건우와 ‘지옥에서 온 판사2’ 출연",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135259954/1"
+     "src": "연합뉴스",
+     "title": "[가요소식] 신인 걸그룹 핍, 내달 '핑크 오로라'로 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261223125700005"
     },
     {
-     "src": "SBS",
-     "title": "'악마 판사' 박신혜, 이번엔 김건우와 정의 구현…'지옥에서 온 판사2' 출격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907954&plink=RSSLINK&cooper=RSSREADER"
+     "src": "연합뉴스",
+     "title": "[가요소식] 신인 발라드 가수 김아연, 20일 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261218083100005"
     },
     {
-     "src": "뉴시스",
-     "title": "'지옥에서 온 판사2' 내년 방송…박신혜, 김건우와 호흡",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922362"
+     "src": "연합뉴스",
+     "title": "주우재, 오늘 가수 데뷔…첫 미니앨범 '마이 시트' 발매",
+     "link": "https://www.yna.co.kr/view/AKR20261218053900005"
     }
    ]
   },
   {
-   "kw": "최고의",
-   "nsrc": 5,
+   "kw": "공식",
+   "nsrc": 4,
    "srcs": [
-    "뉴시스",
     "동아일보",
     "연합뉴스",
-    "한겨레",
+    "조선일보",
     "한국경제"
    ],
-   "n": 5,
+   "n": 12,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "방탄소년단 '아리랑', 英 NME '2026년 최고의 앨범' 34위",
-     "link": "https://www.yna.co.kr/view/AKR20261219033800005"
+     "title": "방미심위, 세종 이전 제외 공식 요청…노조도 강력 반발(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261223057752017"
     },
     {
      "src": "동아일보",
-     "title": "이즈나, 글로벌 음악성 입증…英 NME ‘올해 최고의 K팝’ 4위",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135255897/1"
+     "title": "[공식] 이상준, 지드래곤과 한 식구 됐다…갤럭시코퍼레이션 전속계약",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135260211/1"
     },
     {
-     "src": "한겨레",
-     "title": "올해 최고의 엔딩신 ‘파더랜드’…좌우로 갈린 조국과 비극",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293129.html"
+     "src": "동아일보",
+     "title": "[공식] 이상준, 고척돔 입성에 지드래곤과 한솥밥…갤럭시코퍼레이션行",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135260112/1"
     },
     {
-     "src": "한국경제",
-     "title": "이즈나, 대세 발돋움…英 NME '올해 최고의 K팝 25곡' 4위",
-     "link": "https://www.hankyung.com/article/202612238676H"
+     "src": "동아일보",
+     "title": "윤산하, 새 타이틀곡 ‘안녕이란 말 대신’…비 노래 리메이크 [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135258979/1"
     }
    ]
   },
@@ -755,39 +789,6 @@
    ]
   },
   {
-   "kw": "데뷔",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 신인 걸그룹 핍, 내달 '핑크 오로라'로 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261223125700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 신인 발라드 가수 김아연, 20일 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261218083100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "주우재, 오늘 가수 데뷔…첫 미니앨범 '마이 시트' 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261218053900005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'음악성 입증' ATRP 1호 걸그룹 나온다…\"내년 1월 데뷔\"",
-     "link": "https://www.hankyung.com/article/202612150197H"
-    }
-   ]
-  },
-  {
    "kw": "결혼",
    "nsrc": 4,
    "srcs": [
@@ -821,35 +822,101 @@
    ]
   },
   {
-   "kw": "기부",
+   "kw": "재혼",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
     "연합뉴스",
-    "한겨레"
+    "조선일보"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "동방신기 최강창민, 크리스마스 맞아 5천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261224056800005"
+     "title": "디즈니+ \"'재혼 황후', 전 세계서 가장 많이 본 로컬 콘텐츠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261224043200005"
     },
     {
-     "src": "연합뉴스",
-     "title": "[게시판] 빅뱅 대성, 고려대의료원에 2억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261224045400530"
+     "src": "동아일보",
+     "title": "서인영, 재혼 2주 앞두고 벌써 방귀 텄다…“오빠가 먼저”",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135259454/1"
     },
     {
-     "src": "연합뉴스",
-     "title": "[방송소식] '여성시대' 양희은·김일중, 자립준비청년에 1천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261223093900005"
+     "src": "뉴시스",
+     "title": "'재혼' 조혜련 \"전남편 잘 살고 있는지 궁금…아직 혼자라고\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922234"
     },
     {
+     "src": "뉴시스",
+     "title": "\"투자 리딩방에 아이들 사진까지 도용\"…'재혼' 이다은, 사칭 계정에 '분노'",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922207"
+    }
+   ]
+  },
+  {
+   "kw": "만원",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "‘어도어와 분쟁’ 다니엘, 독립유공자 후손 주거개선에 815만원 기부",
+     "link": "https://www.hani.co.kr/arti/culture/music/1293079.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김진수 \"아내 양재선 저작권료 月 5000만원? 그런 달도 있어\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922662"
+    },
+    {
+     "src": "뉴시스",
+     "title": "연봉 4억 대신 월 320만원…사학연금 끊겨 노후 통장까지 헐었던 의사의 근황",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922186"
+    }
+   ]
+  },
+  {
+   "kw": "입성",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
      "src": "연합뉴스",
-     "title": "정지선 셰프, 사랑의열매에 3천만원 기부…'나눔리더' 골드 가입",
-     "link": "https://www.yna.co.kr/view/AKR20261223040100371"
+     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
+     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "아이브, 도쿄돔 넘어 日 국립경기장까지…해외 아티스트 최단기간 입성",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135260076/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "아이브, 日 국립경기장 입성…해외 아티스트 최단 기록",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135258218/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "고척돔 입성 앞둔 개그맨 이상준, 지드래곤과 한솥밥",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922562"
     }
    ]
   },
@@ -887,40 +954,7 @@
    ]
   },
   {
-   "kw": "매출",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "방미통위, 전업 크리에이터 육성해 16억원 매출 성과",
-     "link": "https://www.yna.co.kr/view/AKR20261223130500017"
-    },
-    {
-     "src": "한국경제",
-     "title": "갤럭시코퍼, '매출 80%' 지드래곤 이적설에 \"계약 유지 중\"",
-     "link": "https://www.hankyung.com/article/202612113563H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "장항선 \"코로나19로 하루 8000만원 매출 식당 폐업…거지 됐다\"",
-     "link": "https://www.newsis.com/view/NISX20261223_0003922099"
-    },
-    {
-     "src": "조선일보",
-     "title": "'매출 4,000억' 여에스더, 우울증 극심했으나 버텼다 \"♥홍혜걸 새장가라니\"('라스')",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/24/GI3GGN3CG42TENJUME3TEMJXGE/"
-    }
-   ]
-  },
-  {
-   "kw": "공연",
+   "kw": "연속",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -932,23 +966,89 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "'아프리카'·'로잔나' 美 밴드 토토, 내년 19년 만 내한 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261223123700005"
+     "title": "엑소 '첫 눈', 아리아나 그란데 제쳤다…3년 연속 캐럴 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261223068000005"
+    },
+    {
+     "src": "한국경제",
+     "title": "최재명, 팬들과 선한 영향력…2년 연속 장수군에 장학금 전달",
+     "link": "https://www.hankyung.com/article/202612189516H"
+    },
+    {
+     "src": "SBS",
+     "title": "엑소 '첫눈' 3년 연속 1위…국내서 사랑받은 캐럴 순위",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907605&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "\"예전엔 미취학 아동, 지금은 성인\"…'틈만나면', 19주 연속 동시간대 1위",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907050&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "리메이크",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 뮤지·조현아, 리메이크 싱글 '우리 다시'",
+     "link": "https://www.yna.co.kr/view/AKR20261222056800005"
     },
     {
      "src": "연합뉴스",
-     "title": "소아암 투병했던 가수 에반, 서울대어린이병원에 공연 선물",
-     "link": "https://www.yna.co.kr/view/AKR20261218048000530"
+     "title": "[가요소식] '싱어게인4' 준우승 도라도, '거위의 꿈' 리메이크",
+     "link": "https://www.yna.co.kr/view/AKR20261222054600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "이소라가 다시 부르는 1990년대 감성…리메이크 앨범 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261218128000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "윤산하, 새 타이틀곡 ‘안녕이란 말 대신’…비 노래 리메이크 [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20261223/135258979/1"
+    }
+   ]
+  },
+  {
+   "kw": "깜짝",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "정승제 갑자기 딸 자랑? 전현무 “결혼도 안 했는데 무슨?” 깜짝 (티처스3)",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135261155/1"
     },
     {
      "src": "한국경제",
-     "title": "\"똑같은 공연 없어, 늘 새롭게\"…'63세' 김장훈, 무대 위 다시 날다 [리뷰]",
-     "link": "https://www.hankyung.com/article/202612224373H"
+     "title": "'유퀴즈' 상금에 사비 5000만원 보탰다…박진영 '깜짝 선행'",
+     "link": "https://www.hankyung.com/article/2026121009267"
     },
     {
-     "src": "한국경제",
-     "title": "방탄소년단, 내년 日 국립경기장서 7회 공연…'사상 최초'",
-     "link": "https://www.hankyung.com/article/202612147238H"
+     "src": "뉴시스",
+     "title": "'빵꾸똥꾸' 진지희, 벌써 27세…화려한 미모 '깜짝'",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922244"
+    },
+    {
+     "src": "뉴시스",
+     "title": "52세 송선미, 초동안 미모 깜짝…남다른 민낯",
+     "link": "https://www.newsis.com/view/NISX20261223_0003921644"
     }
    ]
   },
@@ -1019,73 +1119,7 @@
    ]
   },
   {
-   "kw": "개월",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "심형탁♥사야, 쌍둥이 임신 5개월…세 아이 부모 된다 (슈돌)",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135259883/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "르세라핌, 교세라돔서 5개월 여정 마침표…\"성장 이룬 소중한 챕터\"",
-     "link": "https://www.hankyung.com/article/202612213740H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "수지, 연습생 10개월 만에 데뷔 \"너무 무서웠다\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922316"
-    },
-    {
-     "src": "조선일보",
-     "title": "“데뷔 공식 비틀었다” 젤리피쉬 신인걸그룹 앤무아, 3년 4개월 만의 야심작",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/24/GM2TKZLFGE3TSZBRMI2GGOJXMM/"
-    }
-   ]
-  },
-  {
    "kw": "사야",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "심형탁♥사야, 쌍둥이 임신 5개월…세 아이 부모 된다 (슈돌)",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135259883/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "심형탁, 세 아이 아빠 된다…♥사야 쌍둥이 임신 “행복해서 눈물 나” (슈돌)",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135259885/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "심형탁 아내 사야, 쌍둥이 임신… “기적 같은 나날”",
-     "link": "https://biz.heraldcorp.com/article/10979459"
-    },
-    {
-     "src": "뉴시스",
-     "title": "심형탁, ♥사야 쌍둥이 임신 발표 \"5명 가족 완성\"",
-     "link": "https://www.newsis.com/view/NISX20261223_0003922081"
-    }
-   ]
-  },
-  {
-   "kw": "쌍둥이",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1147,6 +1181,105 @@
      "src": "뉴시스",
      "title": "심형탁, ♥사야 쌍둥이 임신 발표 \"5명 가족 완성\"",
      "link": "https://www.newsis.com/view/NISX20261223_0003922081"
+    }
+   ]
+  },
+  {
+   "kw": "개월",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "심형탁♥사야, 쌍둥이 임신 5개월…세 아이 부모 된다 (슈돌)",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135259883/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "르세라핌, 교세라돔서 5개월 여정 마침표…\"성장 이룬 소중한 챕터\"",
+     "link": "https://www.hankyung.com/article/202612213740H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "수지, 연습생 10개월 만에 데뷔 \"너무 무서웠다\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922316"
+    },
+    {
+     "src": "조선일보",
+     "title": "“데뷔 공식 비틀었다” 젤리피쉬 신인걸그룹 앤무아, 3년 4개월 만의 야심작",
+     "link": "https://www.chosun.com/entertainments/music/2026/12/24/GM2TKZLFGE3TSZBRMI2GGOJXMM/"
+    }
+   ]
+  },
+  {
+   "kw": "쌍둥이",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "심형탁♥사야, 쌍둥이 임신 5개월…세 아이 부모 된다 (슈돌)",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135259883/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "심형탁, 세 아이 아빠 된다…♥사야 쌍둥이 임신 “행복해서 눈물 나” (슈돌)",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135259885/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "심형탁 아내 사야, 쌍둥이 임신… “기적 같은 나날”",
+     "link": "https://biz.heraldcorp.com/article/10979459"
+    },
+    {
+     "src": "뉴시스",
+     "title": "심형탁, ♥사야 쌍둥이 임신 발표 \"5명 가족 완성\"",
+     "link": "https://www.newsis.com/view/NISX20261223_0003922081"
+    }
+   ]
+  },
+  {
+   "kw": "결국",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘서프라이즈 23년’ 김하영, 결국 AI에 밀렸다…“어쩌다가 불러줘”",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135259480/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "아이유에 또 ‘선결제 강요’ 악플…컴백 앞 결국 SNS 댓글창 닫아",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293485.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "나영희 모친상 빈소 영상 올렸다가…한지일 결국 사과",
+     "link": "https://www.hankyung.com/article/202612175605H"
+    },
+    {
+     "src": "조선일보",
+     "title": "아이유, 2년 전 국밥 사줬다 날벼락…“지금 앨범 홍보할 때냐” 결국 댓글창 폐쇄[SC이슈]",
+     "link": "https://www.chosun.com/entertainments/celebrity/2026/12/24/GRSDCM3FGQ2TAOBTG44GMMTBMQ/"
     }
    ]
   },
@@ -1213,138 +1346,6 @@
      "src": "조선일보",
      "title": "오나라 달라진 비주얼, 고혹적인 드레스 자태[O! STAR 숏폼]",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/24/MJQTQZRVMI4WMMJXHFQTMMTBGI/"
-    }
-   ]
-  },
-  {
-   "kw": "솔로",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "갤럭시코퍼레이션 \"GD와 계약 많이 남아…솔로 월드투어 계획\"",
-     "link": "https://www.yna.co.kr/view/AKR20261223093600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "스트레이 키즈 리노, 입대 앞두고 내달 첫 솔로 앨범",
-     "link": "https://www.yna.co.kr/view/AKR20261223057500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "스트레이 키즈 리노, 입대 전 선물…첫 솔로 앨범 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135258349/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "스트레이 키즈 리노, 첫 솔로 '노(KNOW)'…내년 1월19일 발매",
-     "link": "https://www.newsis.com/view/NISX20261223_0003920621"
-    }
-   ]
-  },
-  {
-   "kw": "컴백",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "핑클, 22년 만 완전체 컴백 준비…KBS '핑클컴퍼니' 내달 첫선",
-     "link": "https://www.yna.co.kr/view/AKR20261223054100005"
-    },
-    {
-     "src": "한국경제",
-     "title": "아이유, 컴백 예고 하루 만에…'3336만 팔로워' SNS 싹 지웠다",
-     "link": "https://www.hankyung.com/article/202612113787H"
-    },
-    {
-     "src": "한국경제",
-     "title": "뉴진스, 내년 해린·혜인 2인 컴백…민지 배우·하니 솔로로",
-     "link": "https://www.hankyung.com/article/202612086618H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "핑클, 22년 만에 완전체 컴백 시동…KBS '핑클컴퍼니' 내년 1월 첫방",
-     "link": "https://www.newsis.com/view/NISX20261223_0003921942"
-    }
-   ]
-  },
-  {
-   "kw": "관왕",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 美뉴멕시코비평가협회 작품·여우주연 등 4관왕",
-     "link": "https://www.yna.co.kr/view/AKR20261223024700075"
-    },
-    {
-     "src": "동아일보",
-     "title": "에반·엔믹스 설윤 ‘디 어워즈 인기상’ 2관왕 기염",
-     "link": "https://sports.donga.com/ent/article/all/20261223/135256049/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "전도연, 또 '여우주연상' 받았다…'가능한 사랑' NYFCO 3관왕",
-     "link": "https://www.hankyung.com/article/2026121506557"
-    },
-    {
-     "src": "조선일보",
-     "title": "[단독]\"칭찬 보단 스스로에 채찍질\"…'2관왕' 박지훈, 청룡과 사는 남자(청룡 수상인터뷰)",
-     "link": "https://www.chosun.com/entertainments/movie/2026/12/24/GNRDSMJRGNRDCYZVMJSGEYRYHE/"
-    }
-   ]
-  },
-  {
-   "kw": "임영웅",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "30대 이하는 BTS·40대 이상은 임영웅…올해를 빛낸 가수 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261221143300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] 임영웅, KBS '더 시즌즈' 신년특집 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261221036500005"
-    },
-    {
-     "src": "한겨레",
-     "title": "갤럽 ‘올해를 빛낸 가수’ BTS·임영웅…리센느는 첫 10위권 진입",
-     "link": "https://www.hani.co.kr/arti/culture/music/1292943.html"
-    },
-    {
-     "src": "SBS",
-     "title": "임영웅, '킬링보이스'로 연말 귀 호강 선물…발라드부터 댄스곡까지 올 라이브",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906360&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   }
