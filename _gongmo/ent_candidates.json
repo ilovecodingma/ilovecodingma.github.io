@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25 12:30",
+ "at": "2026-12-25 13:30",
  "nitems": 510,
  "cands": [
   {
@@ -14,7 +14,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 23,
+   "n": 26,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -84,12 +84,17 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 14,
+   "n": 15,
    "headlines": [
     {
      "src": "연합뉴스",
      "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
      "link": "https://www.yna.co.kr/view/AKR20261224102700371"
+    },
+    {
+     "src": "동아일보",
+     "title": "유재석의 ‘놀면 뭐하니?’, 올해도 3억8000만원 기부…8년째 선행",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135266135/1"
     },
     {
      "src": "동아일보",
@@ -100,11 +105,6 @@
      "src": "한국경제",
      "title": "신민아는 2억6000만원 기부, 김우빈은 환아에 선물…나란히 선행",
      "link": "https://www.hankyung.com/article/2026122416447"
-    },
-    {
-     "src": "세계일보",
-     "title": "“거지가 됐다”…장항선, 하루 8000만원 팔았다던 식당 문 닫은 사연",
-     "link": "https://www.segye.com/newsView/20261224508397"
     }
    ]
   },
@@ -119,7 +119,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 12,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -154,7 +154,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 7,
+   "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -222,7 +222,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 15,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -256,7 +256,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 11,
+   "n": 12,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -290,7 +290,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 9,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -349,40 +349,6 @@
    ]
   },
   {
-   "kw": "천천히",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "드라마 이끄는 '아역의 힘'…'천천히 강렬하게' 빠져든다",
-     "link": "https://www.yna.co.kr/view/AKR20261219055800005"
-    },
-    {
-     "src": "한겨레",
-     "title": "제인 킴은 패티김, 석길여는?…‘천천히 강렬하게’ 모델도 화제",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293528.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "오하조, '천천히 강렬하게' 송혜교·공유 절친 '고데기' 활약",
-     "link": "https://www.hankyung.com/article/202612213503H"
-    },
-    {
-     "src": "SBS",
-     "title": "\"완전 승부사네\"…'천천히 강렬하게' 차승원, 송혜교 기질 알아본 작곡가",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908113&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "강렬하게",
    "nsrc": 5,
    "srcs": [
@@ -417,36 +383,70 @@
    ]
   },
   {
-   "kw": "부모님",
+   "kw": "천천히",
    "nsrc": 5,
    "srcs": [
-    "뉴시스",
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "드라마 이끄는 '아역의 힘'…'천천히 강렬하게' 빠져든다",
+     "link": "https://www.yna.co.kr/view/AKR20261219055800005"
+    },
+    {
+     "src": "한겨레",
+     "title": "제인 킴은 패티김, 석길여는?…‘천천히 강렬하게’ 모델도 화제",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293528.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "오하조, '천천히 강렬하게' 송혜교·공유 절친 '고데기' 활약",
+     "link": "https://www.hankyung.com/article/202612213503H"
+    },
+    {
+     "src": "SBS",
+     "title": "\"완전 승부사네\"…'천천히 강렬하게' 차승원, 송혜교 기질 알아본 작곡가",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908113&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "발매",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
     "동아일보",
     "연합뉴스",
     "조선일보",
-    "한겨레"
+    "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "서태지 \"부모님 돌보는 중…하고픈 음악 많지만 현재 잠정 휴기\"",
-     "link": "https://www.yna.co.kr/view/AKR20261224163300005"
+     "title": "가수 김다현, 진안 마이산 소재 자작곡 음원 발매",
+     "link": "https://www.yna.co.kr/view/AKR20261224089200055"
     },
     {
      "src": "동아일보",
-     "title": "‘12년 공백’ 서태지, 은퇴설 일축…“기억 잃어가는 부모님 돌봐”",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265945/1"
+     "title": "세븐틴 호시, 크리스마스에도 팬 사랑…25일 신곡 깜짝 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265790/1"
     },
     {
-     "src": "한겨레",
-     "title": "12년째 앨범 공백 서태지 “기억력 감퇴 부모님 돌보는 중…기다리게 해 미안”",
-     "link": "https://www.hani.co.kr/arti/culture/music/1293669.html"
+     "src": "한국경제",
+     "title": "모디세이, 팬사랑 담아 2026년 마무리…'겨울이라는 이름으로' 30일 발매",
+     "link": "https://www.hankyung.com/article/202612241273H"
     },
     {
-     "src": "뉴시스",
-     "title": "서태지 \"부모님 조금씩 기억 잃어…곁에서 돌봄 중\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923721"
+     "src": "SBS",
+     "title": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -553,6 +553,40 @@
    ]
   },
   {
+   "kw": "부모님",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "서태지 \"부모님 돌보는 중…하고픈 음악 많지만 현재 잠정 휴기\"",
+     "link": "https://www.yna.co.kr/view/AKR20261224163300005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘12년 공백’ 서태지, 은퇴설 일축…“기억 잃어가는 부모님 돌봐”",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265945/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "12년째 앨범 공백 서태지 “기억력 감퇴 부모님 돌보는 중…기다리게 해 미안”",
+     "link": "https://www.hani.co.kr/arti/culture/music/1293669.html"
+    },
+    {
+     "src": "뉴시스",
+     "title": "서태지 \"부모님 조금씩 기억 잃어…곁에서 돌봄 중\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923721"
+    }
+   ]
+  },
+  {
    "kw": "신민아",
    "nsrc": 5,
    "srcs": [
@@ -583,73 +617,6 @@
      "src": "뉴시스",
      "title": "'선행 부부' 신민아 2억6000만원 기부…김우빈도 성탄 선물",
      "link": "https://www.newsis.com/view/NISX20261224_0003923521"
-    }
-   ]
-  },
-  {
-   "kw": "발매",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "가수 김다현, 진안 마이산 소재 자작곡 음원 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261224089200055"
-    },
-    {
-     "src": "동아일보",
-     "title": "세븐틴 호시, 크리스마스에도 팬 사랑…25일 신곡 깜짝 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265790/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "모디세이, 팬사랑 담아 2026년 마무리…'겨울이라는 이름으로' 30일 발매",
-     "link": "https://www.hankyung.com/article/202612241273H"
-    },
-    {
-     "src": "SBS",
-     "title": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "개월",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "신세경, 11개월 만에 유튜브 복귀…“너무너무 죄송하다”",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265738/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "르세라핌, 교세라돔서 5개월 여정 마침표…\"성장 이룬 소중한 챕터\"",
-     "link": "https://www.hankyung.com/article/202612213740H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "15년 만에 결혼 KCM 넷째 생겨…9세 연하 아내 임신 4개월",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923911"
     }
    ]
   },
@@ -749,39 +716,6 @@
      "src": "조선일보",
      "title": "[공식] KCM, 네 아이 아빠됐다…\"크리스마스에 값진 선물 받은 것 같아\"",
      "link": "https://www.chosun.com/entertainments/enter_general/2026/12/25/HEZDONTFGIZDEYTEHE4WKNZTMQ/"
-    }
-   ]
-  },
-  {
-   "kw": "결혼식",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "14년 만에 결혼식 올린 KCM, 네 아이 아빠 된다",
-     "link": "https://biz.heraldcorp.com/article/10980310"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'하객 900명' 조세호 \"결혼식, 자리 배치만 4박5일 걸려\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923702"
-    },
-    {
-     "src": "뉴시스",
-     "title": "조세호, 구독자 결혼식 직접 찾았다",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923791"
     }
    ]
   },
@@ -918,6 +852,39 @@
    ]
   },
   {
+   "kw": "년째",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
+     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
+    },
+    {
+     "src": "동아일보",
+     "title": "유재석의 ‘놀면 뭐하니?’, 올해도 3억8000만원 기부…8년째 선행",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135266135/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "신민아, 17년째 한결같은 선행…올해도 2억 6천만 원 기부",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135262735/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "12년째 앨범 공백 서태지 “기억력 감퇴 부모님 돌보는 중…기다리게 해 미안”",
+     "link": "https://www.hani.co.kr/arti/culture/music/1293669.html"
+    }
+   ]
+  },
+  {
    "kw": "됐다",
    "nsrc": 4,
    "srcs": [
@@ -947,6 +914,39 @@
      "src": "뉴시스",
      "title": "'나쁜 남자' 나왔던 男배우, 무속인 됐다",
      "link": "https://www.newsis.com/view/NISX20261224_0003923703"
+    }
+   ]
+  },
+  {
+   "kw": "결혼식",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "14년 만에 결혼식 올린 KCM, 네 아이 아빠 된다",
+     "link": "https://biz.heraldcorp.com/article/10980310"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'하객 900명' 조세호 \"결혼식, 자리 배치만 4박5일 걸려\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923702"
+    },
+    {
+     "src": "뉴시스",
+     "title": "조세호, 구독자 결혼식 직접 찾았다",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923791"
     }
    ]
   },
@@ -1083,6 +1083,39 @@
    ]
   },
   {
+   "kw": "선행",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "유재석의 ‘놀면 뭐하니?’, 올해도 3억8000만원 기부…8년째 선행",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135266135/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "신민아, 17년째 한결같은 선행…올해도 2억 6천만 원 기부",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135262735/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "신민아는 2억6000만원 기부, 김우빈은 환아에 선물…나란히 선행",
+     "link": "https://www.hankyung.com/article/2026122416447"
+    },
+    {
+     "src": "SBS",
+     "title": "\"크리스마스 설렘과 기쁨 전해지길\"…선행 이어간 스타들",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909335&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "송혜교",
    "nsrc": 4,
    "srcs": [
@@ -1173,39 +1206,6 @@
      "src": "뉴시스",
      "title": "조세호, 구독자 결혼식 직접 찾았다",
      "link": "https://www.newsis.com/view/NISX20261224_0003923791"
-    },
-    {
-     "src": "조선일보",
-     "title": "'12년째 새 앨범 無' 서태지, 결국 은퇴설 입 열었다…기억 잃어가는 부모님 직접 돌봐 [핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GZRGIZJVMIYWIYRXMMZTGYJUGE/"
-    }
-   ]
-  },
-  {
-   "kw": "년째",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
-     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
-    },
-    {
-     "src": "동아일보",
-     "title": "신민아, 17년째 한결같은 선행…올해도 2억 6천만 원 기부",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135262735/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "12년째 앨범 공백 서태지 “기억력 감퇴 부모님 돌보는 중…기다리게 해 미안”",
-     "link": "https://www.hani.co.kr/arti/culture/music/1293669.html"
     },
     {
      "src": "조선일보",
