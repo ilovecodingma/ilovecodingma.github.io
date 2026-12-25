@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25 14:30",
+ "at": "2026-12-25 15:30",
  "nitems": 511,
  "cands": [
   {
@@ -14,7 +14,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 27,
+   "n": 30,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -49,7 +49,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 26,
+   "n": 25,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -119,8 +119,13 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 12,
+   "n": 13,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'놀면 뭐하니?', 8년 연속 기부…올해 수익금 3억8천만원 전달",
+     "link": "https://www.yna.co.kr/view/AKR20261225038300005"
+    },
     {
      "src": "연합뉴스",
      "title": "신민아, 연말 맞아 총 2억6천만원 기부",
@@ -135,11 +140,6 @@
      "src": "연합뉴스",
      "title": "동방신기 최강창민, 크리스마스 맞아 5천만원 기부",
      "link": "https://www.yna.co.kr/view/AKR20261224056800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[게시판] 빅뱅 대성, 고려대의료원에 2억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261224045400530"
     }
    ]
   },
@@ -257,7 +257,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 13,
+   "n": 15,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -291,7 +291,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 13,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -384,6 +384,40 @@
    ]
   },
   {
+   "kw": "연속",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'놀면 뭐하니?', 8년 연속 기부…올해 수익금 3억8천만원 전달",
+     "link": "https://www.yna.co.kr/view/AKR20261225038300005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "엑소 '첫 눈', 아리아나 그란데 제쳤다…3년 연속 캐럴 1위",
+     "link": "https://www.yna.co.kr/view/AKR20261223068000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "더비, 체조로 와♥…더보이즈 9인 완전체로 4일 연속 크리스마스 콘서트",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135263154/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "최재명, 팬들과 선한 영향력…2년 연속 장수군에 장학금 전달",
+     "link": "https://www.hankyung.com/article/202612189516H"
+    }
+   ]
+  },
+  {
    "kw": "발매",
    "nsrc": 5,
    "srcs": [
@@ -452,36 +486,36 @@
    ]
   },
   {
-   "kw": "연속",
+   "kw": "허경환",
    "nsrc": 5,
    "srcs": [
     "SBS",
     "뉴시스",
     "동아일보",
     "연합뉴스",
-    "한국경제"
+    "조선일보"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "엑소 '첫 눈', 아리아나 그란데 제쳤다…3년 연속 캐럴 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261223068000005"
+     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
     },
     {
      "src": "동아일보",
-     "title": "더비, 체조로 와♥…더보이즈 9인 완전체로 4일 연속 크리스마스 콘서트",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135263154/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "최재명, 팬들과 선한 영향력…2년 연속 장수군에 장학금 전달",
-     "link": "https://www.hankyung.com/article/202612189516H"
+     "title": "‘결혼·2세 겹경사’ 허경환, 예비 신부 정체 최초 공개 (미우새)",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265667/1"
     },
     {
      "src": "SBS",
-     "title": "엑소 '첫눈' 3년 연속 1위…국내서 사랑받은 캐럴 순위",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907605&plink=RSSLINK&cooper=RSSREADER"
+     "title": "‘결혼 발표’ 허경환, 결혼 비하인드 최초 공개! 베일에 싸인 예비 신부의 정체는?",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909708&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "45세 결혼·혼전임신 허경환, 홀로 일본에서 \"다시 혼자 오지 않아\"",
+     "link": "https://www.newsis.com/view/NISX20261225_0003924017"
     }
    ]
   },
@@ -520,41 +554,7 @@
    ]
   },
   {
-   "kw": "허경환",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘결혼·2세 겹경사’ 허경환, 예비 신부 정체 최초 공개 (미우새)",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265667/1"
-    },
-    {
-     "src": "SBS",
-     "title": "‘결혼 발표’ 허경환, 결혼 비하인드 최초 공개! 베일에 싸인 예비 신부의 정체는?",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909708&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "결혼·임신 허경환, 예비신부 정체 공개…결혼 발표 전날 '불안하네'",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923870"
-    }
-   ]
-  },
-  {
-   "kw": "천천히",
+   "kw": "강렬하게",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -588,7 +588,7 @@
    ]
   },
   {
-   "kw": "강렬하게",
+   "kw": "천천히",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -656,6 +656,40 @@
    ]
   },
   {
+   "kw": "같은",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한겨레",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "‘트랜스 작가’의 기적 같은 쉰 이후 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1293692.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 리센느, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612241623H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "심형탁 아내 사야, 쌍둥이 임신…“기적 같은 나날”",
+     "link": "https://biz.heraldcorp.com/article/10979459"
+    },
+    {
+     "src": "뉴시스",
+     "title": "결혼·혼전임신 가비 \"같은 크루 피넛 소개…인생 최고 남자\"",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923858"
+    }
+   ]
+  },
+  {
    "kw": "개월",
    "nsrc": 4,
    "srcs": [
@@ -697,7 +731,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 8,
+   "n": 9,
    "headlines": [
     {
      "src": "동아일보",
@@ -711,13 +745,13 @@
     },
     {
      "src": "뉴시스",
-     "title": "클라라 아버지 코리아나 이승규였다 \"딸에게 미안해\" 눈물",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923860"
+     "title": "결혼·혼전임신 가비, 어머니 편지에 눈물 \"먹고 싶은 거 없니\"",
+     "link": "https://www.newsis.com/view/NISX20261225_0003924015"
     },
     {
      "src": "뉴시스",
-     "title": "류이서, 아시아나 후배 재회에 눈물…\"싱숭생숭\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923747"
+     "title": "클라라 아버지 코리아나 이승규였다 \"딸에게 미안해\" 눈물",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923860"
     }
    ]
   },
@@ -1019,39 +1053,6 @@
    ]
   },
   {
-   "kw": "결혼식",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "14년 만에 결혼식 올린 KCM, 네 아이 아빠 된다",
-     "link": "https://biz.heraldcorp.com/article/10980310"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'하객 900명' 조세호 \"결혼식, 자리 배치만 4박5일 걸려\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923702"
-    },
-    {
-     "src": "뉴시스",
-     "title": "조세호, 구독자 결혼식 직접 찾았다",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923791"
-    }
-   ]
-  },
-  {
    "kw": "아내",
    "nsrc": 4,
    "srcs": [
@@ -1081,6 +1082,39 @@
      "src": "뉴시스",
      "title": "15년 만에 결혼 KCM 넷째 생겨…9세 연하 아내 임신 4개월",
      "link": "https://www.newsis.com/view/NISX20261225_0003923911"
+    }
+   ]
+  },
+  {
+   "kw": "결혼식",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "14년 만에 결혼식 올린 KCM, 네 아이 아빠 된다",
+     "link": "https://biz.heraldcorp.com/article/10980310"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'하객 900명' 조세호 \"결혼식, 자리 배치만 4박5일 걸려\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923702"
+    },
+    {
+     "src": "뉴시스",
+     "title": "조세호, 구독자 결혼식 직접 찾았다",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923791"
     }
    ]
   },
@@ -1147,6 +1181,39 @@
      "src": "한국경제",
      "title": "이즈나, 대세 발돋움…英 NME '올해 최고의 K팝 25곡' 4위",
      "link": "https://www.hankyung.com/article/202612238676H"
+    }
+   ]
+  },
+  {
+   "kw": "작가",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "울주세계산악영화제, 노벨문학상 작가·영화 거장 작품 특별전",
+     "link": "https://www.yna.co.kr/view/AKR20261223125800057"
+    },
+    {
+     "src": "한겨레",
+     "title": "‘트랜스 작가’의 기적 같은 쉰 이후 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1293692.html"
+    },
+    {
+     "src": "뉴시스",
+     "title": "66세 임성한 작가 최초 공개…짧은치마에 모자 \"20대 같다\"",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923922"
+    },
+    {
+     "src": "조선일보",
+     "title": "66세 임성한 작가, 긴 생머리+프릴스커트 \"뼈말라 20대 같다\"..뒷모습 발칵  [핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/G4YTGM3BMVRDAMRQHE2TQMTDMY/"
     }
    ]
   },
@@ -1279,72 +1346,6 @@
      "src": "조선일보",
      "title": "'25만 동원' 트와이스 미사모, 2년 만에 日 라이브 투어 개최",
      "link": "https://www.chosun.com/entertainments/music/2026/12/25/GQZDIZJVMRSTGMDCHEZTKNZXHA/"
-    }
-   ]
-  },
-  {
-   "kw": "직접",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "\"아마존 CEO, 직접 오픈AI 비판 영화 '아티피셜' 배급포기 지시\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225018100075"
-    },
-    {
-     "src": "한국경제",
-     "title": "채권자 직접 만나 확인…이상민, 이혜영 '40억 대납' 주장 재차 반박",
-     "link": "https://www.hankyung.com/article/2026122415107"
-    },
-    {
-     "src": "뉴시스",
-     "title": "조세호, 구독자 결혼식 직접 찾았다",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923791"
-    },
-    {
-     "src": "조선일보",
-     "title": "'12년째 새 앨범 無' 서태지, 결국 은퇴설 입 열었다…기억 잃어가는 부모님 직접 돌봐 [핫피플]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GZRGIZJVMIYWIYRXMMZTGYJUGE/"
-    }
-   ]
-  },
-  {
-   "kw": "신민아",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "신민아, 연말 맞아 총 2억6천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261224135600005"
-    },
-    {
-     "src": "SBS",
-     "title": "신민아, 연말에도 나눔 실천… 소외계층 위해 2억 6천만 원 기부",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908845&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'선행 부부' 신민아 2억6000만원 기부…김우빈도 성탄 선물",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923521"
-    },
-    {
-     "src": "조선일보",
-     "title": "신민아♥김우빈, 부부가 나란히 산타 됐다…대성→최강창민까지 억대 기부 행렬 [Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/HE4TCZJXMVSDINRSMIYTCZJRGY/"
     }
    ]
   }
