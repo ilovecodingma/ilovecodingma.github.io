@@ -1,6 +1,6 @@
 {
- "at": "2026-12-26 05:30",
- "nitems": 466,
+ "at": "2026-12-26 06:30",
+ "nitems": 468,
  "cands": [
   {
    "kw": "결혼",
@@ -477,6 +477,39 @@
    ]
   },
   {
+   "kw": "결혼식",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "14년 만에 결혼식 올린 KCM, 네 아이 아빠 된다",
+     "link": "https://biz.heraldcorp.com/article/10980310"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'하객 900명' 조세호 \"결혼식, 자리 배치만 4박5일 걸려\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923702"
+    },
+    {
+     "src": "조선일보",
+     "title": "오늘(26일) 재혼 D-DAY..서인영, '1억 꽃장식' 없앤 결혼식 어떨까 [핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/26/HBSGCYLDHE2DKZTDGYZDCNZUME/"
+    }
+   ]
+  },
+  {
    "kw": "최초",
    "nsrc": 4,
    "srcs": [
@@ -704,39 +737,6 @@
      "src": "뉴시스",
      "title": "먼데이 키즈 이진성, '풀대출' 6층 사옥 매입…\"생계형 건물주\"",
      "link": "https://www.newsis.com/view/NISX20261222_0003919745"
-    }
-   ]
-  },
-  {
-   "kw": "결혼식",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "14년 만에 결혼식 올린 KCM, 네 아이 아빠 된다",
-     "link": "https://biz.heraldcorp.com/article/10980310"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'하객 900명' 조세호 \"결혼식, 자리 배치만 4박5일 걸려\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923702"
-    },
-    {
-     "src": "조선일보",
-     "title": "성시경, 시상식 뺨쳤던 '하정우 결혼식' 축가 비화..\"유명인 너무 많아 긴장\" (고막남친)",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/25/GZRTMZJSME3WMMTGMM4GMY3GHE/"
     }
    ]
   },
@@ -1261,6 +1261,38 @@
    ]
   },
   {
+   "kw": "서인영",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "서인영, 어쩌다 100만 유튜브 채널 날릴 위기…“내가 미쳤었나 봐” (산독기)",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135266148/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "서인영 오늘 교회에서 결혼 한다…6살 연상 사업가",
+     "link": "https://www.newsis.com/view/NISX20261225_0003924134"
+    },
+    {
+     "src": "뉴시스",
+     "title": "서인영, 100만 유튜브 채널 삭제 위기 \"내가 미쳤나봐\"",
+     "link": "https://www.newsis.com/view/NISX20261225_0003924086"
+    },
+    {
+     "src": "조선일보",
+     "title": "오늘(26일) 재혼 D-DAY..서인영, '1억 꽃장식' 없앤 결혼식 어떨까 [핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/26/HBSGCYLDHE2DKZTDGYZDCNZUME/"
+    }
+   ]
+  },
+  {
    "kw": "블랙핑크",
    "nsrc": 3,
    "srcs": [
@@ -1289,38 +1321,6 @@
      "src": "조선일보",
      "title": "[포토] 블랙핑크 지수(JISOO), 여신의 레드카펫",
      "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/25/HE2DSN3GHA2DMOBRGQ4DINRWMY/"
-    }
-   ]
-  },
-  {
-   "kw": "리사",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "SBS",
-     "title": "블랙핑크 리사 모녀 사로잡은 김광규…이서진 질투 폭발한 '비서진'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908108&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "태국 차은우와 열애설 리사 \"결혼 빨리 하고 싶다\" 눈물까지",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923921"
-    },
-    {
-     "src": "조선일보",
-     "title": "리사, 美 공연 스태프에 루이비통 선물 플렉스..이서진 “능력 되니까” (‘비서진’)",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/26/GFSTQZRVMNQTSMRZGFTDOYLGME/"
-    },
-    {
-     "src": "조선일보",
-     "title": "‘재산 1조설’ 리사, 한국·미국·태국 집 3채..“75억 성북동 집, 이모님이 관리” (‘비서진’)",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GY3WIMJWHE2DCZBTMQ3DMYLCGQ/"
     }
    ]
   }
