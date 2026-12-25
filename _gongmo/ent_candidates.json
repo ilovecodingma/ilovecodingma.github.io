@@ -1,47 +1,12 @@
 {
- "at": "2026-12-25 13:30",
- "nitems": 510,
+ "at": "2026-12-25 14:30",
+ "nitems": 511,
  "cands": [
   {
-   "kw": "크리스마",
+   "kw": "결혼",
    "nsrc": 7,
    "srcs": [
     "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 26,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "동방신기 최강창민, 크리스마스 맞아 5천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261224056800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "성시경, 크리스마스이브에 발라드 신곡 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261223045800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 빅스 켄, 24∼25일 크리스마스 콘서트",
-     "link": "https://www.yna.co.kr/view/AKR20261221128100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘고딩형사’ 윤경호X김혜윤, 일일 산타로 변신…크리스마스이브 접수",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265845/1"
-    }
-   ]
-  },
-  {
-   "kw": "결혼",
-   "nsrc": 6,
-   "srcs": [
     "뉴시스",
     "동아일보",
     "연합뉴스",
@@ -74,6 +39,41 @@
    ]
   },
   {
+   "kw": "크리스마",
+   "nsrc": 6,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 26,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "동방신기 최강창민, 크리스마스 맞아 5천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261224056800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "성시경, 크리스마스이브에 발라드 신곡 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261223045800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 빅스 켄, 24∼25일 크리스마스 콘서트",
+     "link": "https://www.yna.co.kr/view/AKR20261221128100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘고딩형사’ 윤경호X김혜윤, 일일 산타로 변신…크리스마스이브 접수",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265845/1"
+    }
+   ]
+  },
+  {
    "kw": "만원",
    "nsrc": 6,
    "srcs": [
@@ -84,7 +84,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 15,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -119,7 +119,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 13,
+   "n": 12,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -140,6 +140,41 @@
      "src": "연합뉴스",
      "title": "[게시판] 빅뱅 대성, 고려대의료원에 2억원 기부",
      "link": "https://www.yna.co.kr/view/AKR20261224045400530"
+    }
+   ]
+  },
+  {
+   "kw": "스트리밍",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261225026251005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
+     "link": "https://www.yna.co.kr/view/AKR20261225026200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS 지민 1집 타이틀곡 '라이크 크레이지' 15억 스트리밍",
+     "link": "https://www.yna.co.kr/view/AKR20261223073900005"
+    },
+    {
+     "src": "동아일보",
+     "title": "방탄소년단 정국, 2억 스트리밍 15곡 돌파…K팝 솔로 최초",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265498/1"
     }
    ]
   },
@@ -188,7 +223,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 19,
+   "n": 20,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -256,7 +291,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 12,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -315,6 +350,74 @@
    ]
   },
   {
+   "kw": "데뷔",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261225026251005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
+     "link": "https://www.yna.co.kr/view/AKR20261225026200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
+     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 신인 걸그룹 핍, 내달 '핑크 오로라'로 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261223125700005"
+    }
+   ]
+  },
+  {
+   "kw": "발매",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "가수 김다현, 진안 마이산 소재 자작곡 음원 발매",
+     "link": "https://www.yna.co.kr/view/AKR20261224089200055"
+    },
+    {
+     "src": "동아일보",
+     "title": "라잇썸, 내년 3월 日 컴백…두 번째 미니앨범 ‘NEW DAYS’ 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265983/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "세븐틴 호시, 크리스마스에도 팬 사랑…25일 신곡 깜짝 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265790/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "모디세이, 팬사랑 담아 2026년 마무리…'겨울이라는 이름으로' 30일 발매",
+     "link": "https://www.hankyung.com/article/202612241273H"
+    }
+   ]
+  },
+  {
    "kw": "아이들",
    "nsrc": 5,
    "srcs": [
@@ -345,108 +448,6 @@
      "src": "SBS",
      "title": "\"슈화가 발길 옮기는 곳마다 인파\"…아이들 슈화, 타오위안 중리 관광 야시장서 고구마볼·취두부 맛탐방",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907108&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "강렬하게",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "드라마 이끄는 '아역의 힘'…'천천히 강렬하게' 빠져든다",
-     "link": "https://www.yna.co.kr/view/AKR20261219055800005"
-    },
-    {
-     "src": "한겨레",
-     "title": "제인 킴은 패티김, 석길여는?…‘천천히 강렬하게’ 모델도 화제",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293528.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "오하조, '천천히 강렬하게' 송혜교·공유 절친 '고데기' 활약",
-     "link": "https://www.hankyung.com/article/202612213503H"
-    },
-    {
-     "src": "SBS",
-     "title": "\"완전 승부사네\"…'천천히 강렬하게' 차승원, 송혜교 기질 알아본 작곡가",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908113&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "천천히",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "드라마 이끄는 '아역의 힘'…'천천히 강렬하게' 빠져든다",
-     "link": "https://www.yna.co.kr/view/AKR20261219055800005"
-    },
-    {
-     "src": "한겨레",
-     "title": "제인 킴은 패티김, 석길여는?…‘천천히 강렬하게’ 모델도 화제",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293528.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "오하조, '천천히 강렬하게' 송혜교·공유 절친 '고데기' 활약",
-     "link": "https://www.hankyung.com/article/202612213503H"
-    },
-    {
-     "src": "SBS",
-     "title": "\"완전 승부사네\"…'천천히 강렬하게' 차승원, 송혜교 기질 알아본 작곡가",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908113&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "발매",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "가수 김다현, 진안 마이산 소재 자작곡 음원 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261224089200055"
-    },
-    {
-     "src": "동아일보",
-     "title": "세븐틴 호시, 크리스마스에도 팬 사랑…25일 신곡 깜짝 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265790/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "모디세이, 팬사랑 담아 2026년 마무리…'겨울이라는 이름으로' 30일 발매",
-     "link": "https://www.hankyung.com/article/202612241273H"
-    },
-    {
-     "src": "SBS",
-     "title": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -519,11 +520,45 @@
    ]
   },
   {
-   "kw": "이유",
+   "kw": "허경환",
    "nsrc": 5,
    "srcs": [
+    "SBS",
     "뉴시스",
     "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘결혼·2세 겹경사’ 허경환, 예비 신부 정체 최초 공개 (미우새)",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265667/1"
+    },
+    {
+     "src": "SBS",
+     "title": "‘결혼 발표’ 허경환, 결혼 비하인드 최초 공개! 베일에 싸인 예비 신부의 정체는?",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909708&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "결혼·임신 허경환, 예비신부 정체 공개…결혼 발표 전날 '불안하네'",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923870"
+    }
+   ]
+  },
+  {
+   "kw": "천천히",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
     "조선일보",
     "한겨레",
     "한국경제"
@@ -531,24 +566,58 @@
    "n": 6,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "클라라, 우월 유전자 이유 있었네…‘코리아나’ 父에 여배우급 母 (솔로라서2)",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265585/1"
+     "src": "연합뉴스",
+     "title": "드라마 이끄는 '아역의 힘'…'천천히 강렬하게' 빠져든다",
+     "link": "https://www.yna.co.kr/view/AKR20261219055800005"
     },
     {
      "src": "한겨레",
-     "title": "산업화 유물에 LED 전광판 품은 고대 비극…“이유 있는 무대”로",
-     "link": "https://www.hani.co.kr/arti/culture/music/1293372.html"
+     "title": "제인 킴은 패티김, 석길여는?…‘천천히 강렬하게’ 모델도 화제",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293528.html"
     },
     {
      "src": "한국경제",
-     "title": "리센느 원이 \"혼란스럽다\"…유튜브서 눈물 고백한 이유",
-     "link": "https://www.hankyung.com/article/202612211904H"
+     "title": "오하조, '천천히 강렬하게' 송혜교·공유 절친 '고데기' 활약",
+     "link": "https://www.hankyung.com/article/202612213503H"
     },
     {
-     "src": "뉴시스",
-     "title": "\"얼굴색이 시체 색이었다\"…43세 침착맨, 채소 챙겨 먹기 시작한 이유",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923890"
+     "src": "SBS",
+     "title": "\"완전 승부사네\"…'천천히 강렬하게' 차승원, 송혜교 기질 알아본 작곡가",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908113&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "강렬하게",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "드라마 이끄는 '아역의 힘'…'천천히 강렬하게' 빠져든다",
+     "link": "https://www.yna.co.kr/view/AKR20261219055800005"
+    },
+    {
+     "src": "한겨레",
+     "title": "제인 킴은 패티김, 석길여는?…‘천천히 강렬하게’ 모델도 화제",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293528.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "오하조, '천천히 강렬하게' 송혜교·공유 절친 '고데기' 활약",
+     "link": "https://www.hankyung.com/article/202612213503H"
+    },
+    {
+     "src": "SBS",
+     "title": "\"완전 승부사네\"…'천천히 강렬하게' 차승원, 송혜교 기질 알아본 작곡가",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908113&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -587,36 +656,35 @@
    ]
   },
   {
-   "kw": "신민아",
-   "nsrc": 5,
+   "kw": "개월",
+   "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
-    "연합뉴스",
-    "조선일보"
+    "조선일보",
+    "한국경제"
    ],
-   "n": 5,
+   "n": 9,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "신민아, 연말 맞아 총 2억6천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261224135600005"
+     "src": "동아일보",
+     "title": "신세경, 11개월 만에 유튜브 복귀…“너무너무 죄송하다”",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265738/1"
     },
     {
      "src": "동아일보",
-     "title": "신민아, 17년째 한결같은 선행…올해도 2억 6천만 원 기부",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135262735/1"
+     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
     },
     {
-     "src": "SBS",
-     "title": "신민아, 연말에도 나눔 실천… 소외계층 위해 2억 6천만 원 기부",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908845&plink=RSSLINK&cooper=RSSREADER"
+     "src": "한국경제",
+     "title": "르세라핌, 교세라돔서 5개월 여정 마침표…\"성장 이룬 소중한 챕터\"",
+     "link": "https://www.hankyung.com/article/202612213740H"
     },
     {
      "src": "뉴시스",
-     "title": "'선행 부부' 신민아 2억6000만원 기부…김우빈도 성탄 선물",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923521"
+     "title": "15년 만에 결혼 KCM 넷째 생겨…9세 연하 아내 임신 4개월",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923911"
     }
    ]
   },
@@ -650,6 +718,39 @@
      "src": "뉴시스",
      "title": "류이서, 아시아나 후배 재회에 눈물…\"싱숭생숭\"",
      "link": "https://www.newsis.com/view/NISX20261224_0003923747"
+    }
+   ]
+  },
+  {
+   "kw": "코르티스",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261225026251005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
+     "link": "https://www.yna.co.kr/view/AKR20261225026200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 성현, 무릎 부상…안무 없이 연말 무대 소화",
+     "link": "https://www.yna.co.kr/view/AKR20261222173400005"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "코르티스 데뷔 앨범 9억 스트리밍…‘레드레드’ MV는 1억뷰",
+     "link": "https://biz.heraldcorp.com/article/10980333"
     }
    ]
   },
@@ -720,35 +821,35 @@
    ]
   },
   {
-   "kw": "스트리밍",
+   "kw": "최초",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
     "동아일보",
-    "연합뉴스",
     "조선일보"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261225026251005"
+     "src": "동아일보",
+     "title": "‘결혼·2세 겹경사’ 허경환, 예비 신부 정체 최초 공개 (미우새)",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265667/1"
     },
     {
-     "src": "연합뉴스",
-     "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
-     "link": "https://www.yna.co.kr/view/AKR20261225026200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS 지민 1집 타이틀곡 '라이크 크레이지' 15억 스트리밍",
-     "link": "https://www.yna.co.kr/view/AKR20261223073900005"
+     "src": "동아일보",
+     "title": "클라라, 父 코리아나 이승규와 가족 일상 최초 공개…“아빠로서 미안해” (솔로라서2)",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265551/1"
     },
     {
      "src": "동아일보",
      "title": "방탄소년단 정국, 2억 스트리밍 15곡 돌파…K팝 솔로 최초",
      "link": "https://sports.donga.com/ent/article/all/20261225/135265498/1"
+    },
+    {
+     "src": "SBS",
+     "title": "‘결혼 발표’ 허경환, 결혼 비하인드 최초 공개! 베일에 싸인 예비 신부의 정체는?",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909708&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -852,35 +953,35 @@
    ]
   },
   {
-   "kw": "년째",
+   "kw": "아이브",
    "nsrc": 4,
    "srcs": [
-    "동아일보",
+    "SBS",
     "연합뉴스",
     "조선일보",
-    "한겨레"
+    "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
-     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
+     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
+     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
     },
     {
-     "src": "동아일보",
-     "title": "유재석의 ‘놀면 뭐하니?’, 올해도 3억8000만원 기부…8년째 선행",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135266135/1"
+     "src": "한국경제",
+     "title": "[포토+] 아이브, '청바지를 입어도 빛이나~' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612241565H"
     },
     {
-     "src": "동아일보",
-     "title": "신민아, 17년째 한결같은 선행…올해도 2억 6천만 원 기부",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135262735/1"
+     "src": "SBS",
+     "title": "\"에너지 가득 채우겠다\"…아이브, 내년 도쿄 국립경기장 입성",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909338&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "한겨레",
-     "title": "12년째 앨범 공백 서태지 “기억력 감퇴 부모님 돌보는 중…기다리게 해 미안”",
-     "link": "https://www.hani.co.kr/arti/culture/music/1293669.html"
+     "src": "SBS",
+     "title": "아이브, 도쿄돔 넘어 일본 국립경기장 입성…해외 아티스트 최단 기록",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908267&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -984,6 +1085,39 @@
    ]
   },
   {
+   "kw": "년째",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
+     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
+    },
+    {
+     "src": "동아일보",
+     "title": "유재석의 ‘놀면 뭐하니?’, 올해도 3억8000만원 기부…8년째 선행",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135266135/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "12년째 앨범 공백 서태지 “기억력 감퇴 부모님 돌보는 중…기다리게 해 미안”",
+     "link": "https://www.hani.co.kr/arti/culture/music/1293669.html"
+    },
+    {
+     "src": "조선일보",
+     "title": "'놀면 뭐하니', 돈 벌어서 뭐하니 기부하지..3억 8천 쾌척 '8년째 훈훈'",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/HEYDAYTEME4DGYTFGIYTCOJYHA/"
+    }
+   ]
+  },
+  {
    "kw": "최고의",
    "nsrc": 4,
    "srcs": [
@@ -1017,101 +1151,35 @@
    ]
   },
   {
-   "kw": "아이브",
+   "kw": "예비",
    "nsrc": 4,
    "srcs": [
     "SBS",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
-     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 아이브, '청바지를 입어도 빛이나~' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612241565H"
-    },
-    {
-     "src": "SBS",
-     "title": "\"에너지 가득 채우겠다\"…아이브, 내년 도쿄 국립경기장 입성",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909338&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "아이브, 도쿄돔 넘어 일본 국립경기장 입성…해외 아티스트 최단 기록",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908267&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "허경환",
-   "nsrc": 4,
-   "srcs": [
     "뉴시스",
     "동아일보",
-    "연합뉴스",
     "조선일보"
    ],
    "n": 5,
    "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
-    },
     {
      "src": "동아일보",
      "title": "‘결혼·2세 겹경사’ 허경환, 예비 신부 정체 최초 공개 (미우새)",
      "link": "https://sports.donga.com/ent/article/all/20261225/135265667/1"
     },
     {
-     "src": "뉴시스",
-     "title": "결혼·임신 허경환, 예비신부 정체 공개…결혼 발표 전날 '불안하네'",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923870"
-    },
-    {
-     "src": "조선일보",
-     "title": "'유부남' 된 허경환, '결혼+2세 임신' 비하인드 공개 ('미우새')",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GBSTMYZYGFTGGZBVMEZWCNZSMI/"
-    }
-   ]
-  },
-  {
-   "kw": "선행",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "유재석의 ‘놀면 뭐하니?’, 올해도 3억8000만원 기부…8년째 선행",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135266135/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "신민아, 17년째 한결같은 선행…올해도 2억 6천만 원 기부",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135262735/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "신민아는 2억6000만원 기부, 김우빈은 환아에 선물…나란히 선행",
-     "link": "https://www.hankyung.com/article/2026122416447"
-    },
-    {
      "src": "SBS",
-     "title": "\"크리스마스 설렘과 기쁨 전해지길\"…선행 이어간 스타들",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909335&plink=RSSLINK&cooper=RSSREADER"
+     "title": "‘결혼 발표’ 허경환, 결혼 비하인드 최초 공개! 베일에 싸인 예비 신부의 정체는?",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909708&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "\"2년뒤결혼\" 가비, 예비 남편 얼굴 공개",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923740"
+    },
+    {
+     "src": "뉴시스",
+     "title": "재혼 서인영, 초혼 예비 남편에 \"오히려 내가 아까워\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923459"
     }
    ]
   },
@@ -1145,6 +1213,39 @@
      "src": "조선일보",
      "title": "설현 연기가 어때서? 송혜교→차승원까지 극찬, '발연기' 아닌 '수혜자' [핫피플]",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/G42TGMZRGQZGGMRXGZRTMNZXGE/"
+    }
+   ]
+  },
+  {
+   "kw": "이유",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "클라라, 우월 유전자 이유 있었네…‘코리아나’ 父에 여배우급 母 (솔로라서2)",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265585/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "산업화 유물에 LED 전광판 품은 고대 비극…“이유 있는 무대”로",
+     "link": "https://www.hani.co.kr/arti/culture/music/1293372.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "리센느 원이 \"혼란스럽다\"…유튜브서 눈물 고백한 이유",
+     "link": "https://www.hankyung.com/article/202612211904H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "\"얼굴색이 시체 색이었다\"…43세 침착맨, 채소 챙겨 먹기 시작한 이유",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923890"
     }
    ]
   },
@@ -1215,11 +1316,11 @@
    ]
   },
   {
-   "kw": "에이티즈",
+   "kw": "신민아",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "동아일보",
     "연합뉴스",
     "조선일보"
    ],
@@ -1227,122 +1328,23 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "에이티즈, 올해 멜론서 7천582만회 재생…작년보다 2.6배 ↑",
-     "link": "https://www.yna.co.kr/view/AKR20261224053400005"
-    },
-    {
-     "src": "동아일보",
-     "title": "에이티즈, 내년 5월 日 도쿄돔 첫 입성…거침없는 글로벌 상승세",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265561/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'배드' 에이티즈, 올해 멜론 스트리밍 7582만 회…전년比 2.6배↑",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922475"
-    },
-    {
-     "src": "조선일보",
-     "title": "독감 조심! 스키즈 필릭스·에이티즈 종호, 나란히 '가요대전' 불참 [Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/G5RWCZDFGVSDCOJZGU2GGZBYMQ/"
-    }
-   ]
-  },
-  {
-   "kw": "사랑",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑', 美뉴멕시코비평가협회 작품·여우주연 등 4관왕",
-     "link": "https://www.yna.co.kr/view/AKR20261223024700075"
-    },
-    {
-     "src": "동아일보",
-     "title": "세븐틴 호시, 크리스마스에도 팬 사랑…25일 신곡 깜짝 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265790/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "혁명 속 피어난 숭고한 사랑…뮤지컬 ‘두 도시 이야기’",
-     "link": "https://www.hani.co.kr/arti/culture/music/1293356.html"
-    },
-    {
-     "src": "조선일보",
-     "title": "\"사랑 받는 이유 알겠다\" 산다라박, 데이식스 명성 입증",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/24/MZRTONTBMYZDQMRXGY3TMNTFG4/"
-    }
-   ]
-  },
-  {
-   "kw": "최시훈",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
-     "link": "https://www.yna.co.kr/view/AKR20261222036100005"
-    },
-    {
-     "src": "한국경제",
-     "title": "에일리·최시훈 이혼…\"오랜 논의 끝 합의\" [공식]",
-     "link": "https://www.hankyung.com/article/202612224421H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘이혼’ 에일리, 최시훈에 여전히 애틋한 마음…“최시훈 나쁜 소리 많아 마음 아파. 종일 걱정”",
-     "link": "https://biz.heraldcorp.com/article/10978728"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 돌아온 말·쏟아진 말…최시훈·아이유 무슨 일?",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922729"
-    }
-   ]
-  },
-  {
-   "kw": "아이유",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "페이커·아이유, 내달 JTBC '냉장고를 부탁해' 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261221069300005"
-    },
-    {
-     "src": "한국경제",
-     "title": "아이유, 정규 6집 전곡 가사 홀로 썼다…타이틀곡은 '언노운 퍼슨'",
-     "link": "https://www.hankyung.com/article/202612212886H"
+     "title": "신민아, 연말 맞아 총 2억6천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261224135600005"
     },
     {
      "src": "SBS",
-     "title": "아이유 SNS에 '댓글 테러'…\"선결제 해달라\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907604&plink=RSSLINK&cooper=RSSREADER"
+     "title": "신민아, 연말에도 나눔 실천… 소외계층 위해 2억 6천만 원 기부",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908845&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 돌아온 말·쏟아진 말…최시훈·아이유 무슨 일?",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922729"
+     "title": "'선행 부부' 신민아 2억6000만원 기부…김우빈도 성탄 선물",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923521"
+    },
+    {
+     "src": "조선일보",
+     "title": "신민아♥김우빈, 부부가 나란히 산타 됐다…대성→최강창민까지 억대 기부 행렬 [Oh!쎈 이슈]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/HE4TCZJXMVSDINRSMIYTCZJRGY/"
     }
    ]
   }
