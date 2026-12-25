@@ -1,6 +1,6 @@
 {
- "at": "2026-12-25 09:30",
- "nitems": 510,
+ "at": "2026-12-25 10:30",
+ "nitems": 509,
  "cands": [
   {
    "kw": "크리스마",
@@ -14,7 +14,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 18,
+   "n": 19,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -49,7 +49,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 21,
+   "n": 26,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -68,8 +68,8 @@
     },
     {
      "src": "동아일보",
-     "title": "‘결혼·2세 겹경사’ 허경환, 예비 신부 정체 최초 공개 (미우새)",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265667/1"
+     "title": "솔비, ♥이규한과 결혼 일등공신은 송은이…“언니 덕분에 제가 결혼도 하고”",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265735/1"
     }
    ]
   },
@@ -84,7 +84,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 15,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -118,7 +118,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 17,
+   "n": 18,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -177,6 +177,40 @@
    ]
   },
   {
+   "kw": "임신",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "심형탁 아내 사야, 쌍둥이 임신…“기적 같은 나날”",
+     "link": "https://biz.heraldcorp.com/article/10979459"
+    }
+   ]
+  },
+  {
    "kw": "기부",
    "nsrc": 5,
    "srcs": [
@@ -207,108 +241,6 @@
      "src": "연합뉴스",
      "title": "[게시판] 빅뱅 대성, 고려대의료원에 2억원 기부",
      "link": "https://www.yna.co.kr/view/AKR20261224045400530"
-    }
-   ]
-  },
-  {
-   "kw": "아이들",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "스트레이 키즈·아이들, 美 CNN 새해 전야 특집 방송 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261224051800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "\"'대리수능' 선택한 아이들, 어른들 생각 묻고 싶었죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261223092600005"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 아이들 미연-민니, '사랑스러워~' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612241564H"
-    },
-    {
-     "src": "SBS",
-     "title": "\"슈화가 발길 옮기는 곳마다 인파\"…아이들 슈화, 타오위안 중리 관광 야시장서 고구마볼·취두부 맛탐방",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907108&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "임신",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
-     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "심형탁 아내 사야, 쌍둥이 임신…“기적 같은 나날”",
-     "link": "https://biz.heraldcorp.com/article/10979459"
-    }
-   ]
-  },
-  {
-   "kw": "연말",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "신민아, 연말 맞아 총 2억6천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261224135600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "코르티스 성현, 무릎 부상…안무 없이 연말 무대 소화",
-     "link": "https://www.yna.co.kr/view/AKR20261222173400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
-     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
-    },
-    {
-     "src": "동아일보",
-     "title": "빅뱅 대성, 2억 원 기부로 연말 장식…“따뜻한 희망 되길”",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135260871/1"
     }
    ]
   },
@@ -517,6 +449,39 @@
    ]
   },
   {
+   "kw": "개월",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "신세경, 11개월 만에 유튜브 복귀…“너무너무 죄송하다”",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265738/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "르세라핌, 교세라돔서 5개월 여정 마침표…\"성장 이룬 소중한 챕터\"",
+     "link": "https://www.hankyung.com/article/202612213740H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "15년 만에 결혼 KCM 넷째 생겨…9세 연하 아내 임신 4개월",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923911"
+    }
+   ]
+  },
+  {
    "kw": "연하",
    "nsrc": 4,
    "srcs": [
@@ -525,7 +490,7 @@
     "연합뉴스",
     "한국경제"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -550,39 +515,6 @@
    ]
   },
   {
-   "kw": "개월",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "르세라핌, 교세라돔서 5개월 여정 마침표…\"성장 이룬 소중한 챕터\"",
-     "link": "https://www.hankyung.com/article/202612213740H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "의사와 재혼한 강성연, 7개월 만에 야윈 얼굴 \"아프지 마세요\"",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923900"
-    },
-    {
-     "src": "뉴시스",
-     "title": "11개월 만에 나타난 신세경 \"너무 죄송해…진심으로 감사\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923120"
-    }
-   ]
-  },
-  {
    "kw": "눈물",
    "nsrc": 4,
    "srcs": [
@@ -591,7 +523,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "동아일보",
@@ -612,6 +544,105 @@
      "src": "뉴시스",
      "title": "류이서, 아시아나 후배 재회에 눈물…\"싱숭생숭\"",
      "link": "https://www.newsis.com/view/NISX20261224_0003923747"
+    }
+   ]
+  },
+  {
+   "kw": "연말",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "신민아, 연말 맞아 총 2억6천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261224135600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 성현, 무릎 부상…안무 없이 연말 무대 소화",
+     "link": "https://www.yna.co.kr/view/AKR20261222173400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
+     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
+    },
+    {
+     "src": "한국경제",
+     "title": "어반자카파, 연말 콘서트 '매진'…조현아 \"마음 다해 노래할 것\"",
+     "link": "https://www.hankyung.com/article/202612238771H"
+    }
+   ]
+  },
+  {
+   "kw": "아이들",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "스트레이 키즈·아이들, 美 CNN 새해 전야 특집 방송 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261224051800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "\"'대리수능' 선택한 아이들, 어른들 생각 묻고 싶었죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223092600005"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 아이들 미연-민니, '사랑스러워~' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612241564H"
+    },
+    {
+     "src": "SBS",
+     "title": "\"슈화가 발길 옮기는 곳마다 인파\"…아이들 슈화, 타오위안 중리 관광 야시장서 고구마볼·취두부 맛탐방",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907108&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "아내",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "“틀린 말은 아닌데…” 김진수, 작사가 아내 저작권료 月 5000만원설 해명",
+     "link": "https://www.segye.com/newsView/20261224508176"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "심형탁 아내 사야, 쌍둥이 임신…“기적 같은 나날”",
+     "link": "https://biz.heraldcorp.com/article/10979459"
+    },
+    {
+     "src": "뉴시스",
+     "title": "15년 만에 결혼 KCM 넷째 생겨…9세 연하 아내 임신 4개월",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923911"
     }
    ]
   },
@@ -715,72 +746,6 @@
    ]
   },
   {
-   "kw": "데뷔",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
-     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 신인 걸그룹 핍, 내달 '핑크 오로라'로 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261223125700005"
-    },
-    {
-     "src": "세계일보",
-     "title": "수지, 데뷔 초기 살인적인 스케줄 회상…“상가에서 세수하고 양치”",
-     "link": "https://www.segye.com/newsView/20261224505363"
-    },
-    {
-     "src": "뉴시스",
-     "title": "수지 \"데뷔 초 3시간 못 자…일주일 밤새고 상가에서 양치\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922468"
-    }
-   ]
-  },
-  {
-   "kw": "입성",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
-     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "에이티즈, 내년 5월 日 도쿄돔 첫 입성…거침없는 글로벌 상승세",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265561/1"
-    },
-    {
-     "src": "SBS",
-     "title": "\"에너지 가득 채우겠다\"…아이브, 내년 도쿄 국립경기장 입성",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909338&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "아이브, 도쿄돔 넘어 일본 국립경기장 입성…해외 아티스트 최단 기록",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908267&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "공식",
    "nsrc": 4,
    "srcs": [
@@ -810,6 +775,39 @@
      "src": "한국경제",
      "title": "에일리·최시훈 이혼…\"오랜 논의 끝 합의\" [공식]",
      "link": "https://www.hankyung.com/article/202612224421H"
+    }
+   ]
+  },
+  {
+   "kw": "허경환",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘결혼·2세 겹경사’ 허경환, 예비 신부 정체 최초 공개 (미우새)",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265667/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "결혼·임신 허경환, 예비신부 정체 공개…결혼 발표 전날 '불안하네'",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923870"
+    },
+    {
+     "src": "조선일보",
+     "title": "'유부남' 된 허경환, '결혼+2세 임신' 비하인드 공개 ('미우새')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GBSTMYZYGFTGGZBVMEZWCNZSMI/"
     }
    ]
   },
@@ -876,39 +874,6 @@
      "src": "한국경제",
      "title": "푸짐한 한 상 차림 '어벤져스: 둠스데이', 배는 부른데 기운이 안 난다 [리뷰]",
      "link": "https://www.hankyung.com/article/202612163599H"
-    }
-   ]
-  },
-  {
-   "kw": "아내",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "“틀린 말은 아닌데…” 김진수, 작사가 아내 저작권료 月 5000만원설 해명",
-     "link": "https://www.segye.com/newsView/20261224508176"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "심형탁 아내 사야, 쌍둥이 임신…“기적 같은 나날”",
-     "link": "https://biz.heraldcorp.com/article/10979459"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'산타복 카리나'에 부부 싸움까지…확대해 본 남편 vs 폰 뺏은 아내",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922448"
     }
    ]
   },
@@ -1177,39 +1142,6 @@
    ]
   },
   {
-   "kw": "허경환",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘결혼·2세 겹경사’ 허경환, 예비 신부 정체 최초 공개 (미우새)",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265667/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "결혼·임신 허경환, 예비신부 정체 공개…결혼 발표 전날 '불안하네'",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923870"
-    },
-    {
-     "src": "조선일보",
-     "title": "'결혼·2세 발표' 허경환, 하루 전 집부터 바꿨다…예비 신부와 첫 만남 최초 공개 ('미우새')",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/HBRDKOJVGE4TIMJSMI4TONJUGE/"
-    }
-   ]
-  },
-  {
    "kw": "아이유",
    "nsrc": 4,
    "srcs": [
@@ -1276,6 +1208,39 @@
    ]
   },
   {
+   "kw": "소속사",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "엔싸인 전원, 전속계약 효력정지 가처분 신청…소속사 “유감, 계약 유효” [종합]",
+     "link": "https://sports.donga.com/ent/article/all/20261224/135265235/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "뉴진스 민지, 배우 소속사 물색?…어도어 \"업무 위탁 예정\"",
+     "link": "https://www.hankyung.com/article/202612226376H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "엔싸인 7인, 전속계약 효력정지 가처분…소속사 \"계약 유효\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923620"
+    },
+    {
+     "src": "조선일보",
+     "title": "타블로, 예능 출연 얼마나 힘들었길래…“그냥 죽고 싶었어” 소속사 대표 앞에서 눈물 ('에픽하이')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/MJRTGY3BMNTGIZRVGUZTKZJYGM/"
+    }
+   ]
+  },
+  {
    "kw": "선행",
    "nsrc": 4,
    "srcs": [
@@ -1338,6 +1303,38 @@
      "src": "조선일보",
      "title": "‘황재균과 이혼’ 지연, 밀착 드레스 입고 역대급 비주얼…인형 같은 작은 얼굴에 '깜짝'",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GE2TQN3GMZSTMODBMJRTMNJVMQ/"
+    }
+   ]
+  },
+  {
+   "kw": "가요대전",
+   "nsrc": 3,
+   "srcs": [
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 28,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "보아, 18년 만에 ‘가요대전’ 귀환…후배들과 ‘No.1’까지",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265686/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 이즈나, '나날이 예뻐지네~' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612241653H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 킥플립, '따뜻한 미소에 팬들 심쿵' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612241652H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 승한 앤 소울 승한, '부드러운 눈빛에 팬들 심쿵' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612241650H"
     }
    ]
   }
