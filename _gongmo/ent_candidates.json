@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26 00:30",
+ "at": "2026-12-26 01:30",
  "nitems": 466,
  "cands": [
   {
@@ -117,7 +117,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 14,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -345,6 +345,39 @@
    ]
   },
   {
+   "kw": "선물",
+   "nsrc": 4,
+   "srcs": [
+    "연합뉴스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "LGU+, 장기고객 4천명에 '듄: 파트 3' IMAX 관람 선물",
+     "link": "https://www.yna.co.kr/view/AKR20261223031900017"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 키키, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612252622H"
+    },
+    {
+     "src": "한국경제",
+     "title": "신민아는 2억6000만원 기부, 김우빈은 환아에 선물…나란히 선행",
+     "link": "https://www.hankyung.com/article/2026122416447"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 리센느, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612241623H"
+    }
+   ]
+  },
+  {
    "kw": "임신",
    "nsrc": 4,
    "srcs": [
@@ -374,39 +407,6 @@
      "src": "헤럴드경제",
      "title": "심형탁 아내 사야, 쌍둥이 임신…“기적 같은 나날”",
      "link": "https://biz.heraldcorp.com/article/10979459"
-    }
-   ]
-  },
-  {
-   "kw": "선물",
-   "nsrc": 4,
-   "srcs": [
-    "연합뉴스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "LGU+, 장기고객 4천명에 '듄: 파트 3' IMAX 관람 선물",
-     "link": "https://www.yna.co.kr/view/AKR20261223031900017"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 키키, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612252622H"
-    },
-    {
-     "src": "한국경제",
-     "title": "신민아는 2억6000만원 기부, 김우빈은 환아에 선물…나란히 선행",
-     "link": "https://www.hankyung.com/article/2026122416447"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 리센느, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612241623H"
     }
    ]
   },
@@ -642,39 +642,6 @@
    ]
   },
   {
-   "kw": "아이들",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "스트레이 키즈·아이들, 美 CNN 새해 전야 특집 방송 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261224051800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "\"'대리수능' 선택한 아이들, 어른들 생각 묻고 싶었죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261223092600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "아이들 미연, 생일에 팬들과 만난다…첫 단독 팬콘 투어 개최",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135266308/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 아이들 미연-민니, '사랑스러워~' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612241564H"
-    }
-   ]
-  },
-  {
    "kw": "키즈",
    "nsrc": 4,
    "srcs": [
@@ -704,6 +671,39 @@
      "src": "뉴시스",
      "title": "먼데이 키즈 이진성, '풀대출' 6층 사옥 매입…\"생계형 건물주\"",
      "link": "https://www.newsis.com/view/NISX20261222_0003919745"
+    }
+   ]
+  },
+  {
+   "kw": "아이들",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "스트레이 키즈·아이들, 美 CNN 새해 전야 특집 방송 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261224051800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "\"'대리수능' 선택한 아이들, 어른들 생각 묻고 싶었죠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223092600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "아이들 미연, 생일에 팬들과 만난다…첫 단독 팬콘 투어 개최",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135266308/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 아이들 미연-민니, '사랑스러워~' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612241564H"
     }
    ]
   },
@@ -1197,38 +1197,6 @@
    ]
   },
   {
-   "kw": "연말",
-   "nsrc": 3,
-   "srcs": [
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "신민아, 연말 맞아 총 2억6천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261224135600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "코르티스 성현, 무릎 부상…안무 없이 연말 무대 소화",
-     "link": "https://www.yna.co.kr/view/AKR20261222173400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
-     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
-    },
-    {
-     "src": "한국경제",
-     "title": "어반자카파, 연말 콘서트 '매진'…조현아 \"마음 다해 노래할 것\"",
-     "link": "https://www.hankyung.com/article/202612238771H"
-    }
-   ]
-  },
-  {
    "kw": "맞아",
    "nsrc": 3,
    "srcs": [
@@ -1261,7 +1229,39 @@
    ]
   },
   {
-   "kw": "클린트",
+   "kw": "연말",
+   "nsrc": 3,
+   "srcs": [
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "신민아, 연말 맞아 총 2억6천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261224135600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 성현, 무릎 부상…안무 없이 연말 무대 소화",
+     "link": "https://www.yna.co.kr/view/AKR20261222173400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "자우림, 서울 연말 콘서트 마쳐…29년 음악 여정 집약",
+     "link": "https://www.yna.co.kr/view/AKR20261221049000005"
+    },
+    {
+     "src": "한국경제",
+     "title": "어반자카파, 연말 콘서트 '매진'…조현아 \"마음 다해 노래할 것\"",
+     "link": "https://www.hankyung.com/article/202612238771H"
+    }
+   ]
+  },
+  {
+   "kw": "이스트우",
    "nsrc": 3,
    "srcs": [
     "세계일보",
@@ -1293,7 +1293,7 @@
    ]
   },
   {
-   "kw": "이스트우",
+   "kw": "클린트",
    "nsrc": 3,
    "srcs": [
     "세계일보",
