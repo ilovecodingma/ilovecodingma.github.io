@@ -1,6 +1,6 @@
 {
- "at": "2026-12-27 01:30",
- "nitems": 467,
+ "at": "2026-12-27 02:30",
+ "nitems": 468,
  "cands": [
   {
    "kw": "데뷔",
@@ -47,7 +47,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 14,
+   "n": 15,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -216,8 +216,13 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 35,
+   "n": 36,
    "headlines": [
+    {
+     "src": "한국경제",
+     "title": "김영희, 'KBS 연예대상' 대상…\"경험만큼 두꺼운 책 없다\" [종합]",
+     "link": "https://www.hankyung.com/article/202612273372H"
+    },
     {
      "src": "한국경제",
      "title": "[포토] 귀여운 아이들과 함께 등장한 '슈퍼맨이 돌아왔다' (KBS 연예대상)",
@@ -232,11 +237,6 @@
      "src": "한국경제",
      "title": "[포토] 가애란 아나운서, '고운 한복 입고' (KBS 연예대상)",
      "link": "https://www.hankyung.com/article/202612273360H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토] 폴킴, '부드러운 미소~' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612273359H"
     }
    ]
   },
@@ -274,35 +274,35 @@
    ]
   },
   {
-   "kw": "성시경",
+   "kw": "대상",
    "nsrc": 4,
    "srcs": [
     "SBS",
-    "연합뉴스",
+    "뉴시스",
     "조선일보",
     "한국경제"
    ],
-   "n": 9,
+   "n": 14,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "성시경, 크리스마스이브에 발라드 신곡 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261223045800005"
-    },
-    {
      "src": "한국경제",
-     "title": "[포토] 성시경-나연-신동엽, '저희가 오늘의 MC입니다' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612263310H"
+     "title": "김영희, 'KBS 연예대상' 대상…\"경험만큼 두꺼운 책 없다\" [종합]",
+     "link": "https://www.hankyung.com/article/202612273372H"
     },
     {
      "src": "SBS",
-     "title": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607&plink=RSSLINK&cooper=RSSREADER"
+     "title": "딸 되찾으려 모든 것 던진 아버지 열연…소지섭, '김부장'으로 대상 트로피",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908409&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "조선일보",
-     "title": "[포토] MC 성시경, 나연, 신동엽 '셀피'",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GRSTKM3GMU2GMZBWMI4DAM3FMU/"
+     "src": "뉴시스",
+     "title": "'말자할매' 김영희, 눈물의 KBS 첫 대상…\"경험만큼 두꺼운 책 없다\"(종합)",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924519"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김영희, 40주년 '2026 KBS 연예대상' 대상",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924512"
     }
    ]
   },
@@ -369,6 +369,39 @@
      "src": "동아일보",
      "title": "세븐틴 호시, 크리스마스에도 팬 사랑…25일 신곡 깜짝 발매",
      "link": "https://sports.donga.com/ent/article/all/20261225/135265790/1"
+    }
+   ]
+  },
+  {
+   "kw": "성시경",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "성시경, 크리스마스이브에 발라드 신곡 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261223045800005"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] 성시경-나연-신동엽, '저희가 오늘의 MC입니다' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263310H"
+    },
+    {
+     "src": "SBS",
+     "title": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "조선일보",
+     "title": "[포토] MC 성시경, 나연, 신동엽 '셀피'",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GRSTKM3GMU2GMZBWMI4DAM3FMU/"
     }
    ]
   },
@@ -867,38 +900,6 @@
    ]
   },
   {
-   "kw": "대상",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "조선일보"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "SBS",
-     "title": "딸 되찾으려 모든 것 던진 아버지 열연…소지섭, '김부장'으로 대상 트로피",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908409&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김영희, 40주년 '2026 KBS 연예대상' 대상",
-     "link": "https://www.newsis.com/view/NISX20261227_0003924512"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'2026 KBS 연예대상' 오늘 40주년 축제…대상 주인공은",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924291"
-    },
-    {
-     "src": "조선일보",
-     "title": "‘말자쇼’ 김영희, 대상 호명에 오열 “누구보다 나를 미워했는데..”[2026 KBS 연예대상]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MIZTIMJSGE2WCZJXMJQTGNJUHE/"
-    }
-   ]
-  },
-  {
    "kw": "미소",
    "nsrc": 3,
    "srcs": [
@@ -1091,6 +1092,70 @@
    ]
   },
   {
+   "kw": "김영희",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "김영희, 'KBS 연예대상' 대상…\"경험만큼 두꺼운 책 없다\" [종합]",
+     "link": "https://www.hankyung.com/article/202612273372H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] 정범균-김영희, '말자쇼' 사랑해 주셔서 감사합니다 (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263311H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'말자할매' 김영희, 눈물의 KBS 첫 대상…\"경험만큼 두꺼운 책 없다\"(종합)",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924519"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김영희, 40주년 '2026 KBS 연예대상' 대상",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924512"
+    }
+   ]
+  },
+  {
+   "kw": "드레스",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토] 박소현 아나운서, '우아한 드레스 자태 뽐내며' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612273361H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "안유진, 크리스마스 선물 같은 드레스 자태… 식단 관리법 재조명",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924337"
+    },
+    {
+     "src": "조선일보",
+     "title": "혜리, 언밸런스 드레스+시스루 블랙 스타킹까지···끝내주는 크리스마스",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MYYTKNJQGBRDCMZSMMZTOM3GGU/"
+    },
+    {
+     "src": "조선일보",
+     "title": "[사진]한갱, 과감한 오프숄더 드레스",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/G5RDEMRTGI3GCNLDMQZWKYTCHE/"
+    }
+   ]
+  },
+  {
    "kw": "앞두고",
    "nsrc": 3,
    "srcs": [
@@ -1119,38 +1184,6 @@
      "src": "뉴시스",
      "title": "김지민, 출산 40일 앞두고 만삭 고충…\"손가락 잘 안 접혀\"",
      "link": "https://www.newsis.com/view/NISX20261226_0003924339"
-    }
-   ]
-  },
-  {
-   "kw": "어벤져스",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 400만명 돌파…'듄: 파트 3'은 100만 넘어",
-     "link": "https://www.yna.co.kr/view/AKR20261226017800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[박스오피스] '어벤져스' 첫 주말 172만명…'듄'과 극장가 양분",
-     "link": "https://www.yna.co.kr/view/AKR20261221031200005"
-    },
-    {
-     "src": "SBS",
-     "title": "'어벤져스: 둠스데이'에는 왜 '톰스파'가 아닌 '샘스파'가 나왔을까",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908174&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'어벤져스: 둠스데이' 400만·'듄: 파트 3' 100만 돌파",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924233"
     }
    ]
   },
@@ -1219,6 +1252,38 @@
    ]
   },
   {
+   "kw": "어벤져스",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 400만명 돌파…'듄: 파트 3'은 100만 넘어",
+     "link": "https://www.yna.co.kr/view/AKR20261226017800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[박스오피스] '어벤져스' 첫 주말 172만명…'듄'과 극장가 양분",
+     "link": "https://www.yna.co.kr/view/AKR20261221031200005"
+    },
+    {
+     "src": "SBS",
+     "title": "'어벤져스: 둠스데이'에는 왜 '톰스파'가 아닌 '샘스파'가 나왔을까",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908174&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'어벤져스: 둠스데이' 400만·'듄: 파트 3' 100만 돌파",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924233"
+    }
+   ]
+  },
+  {
    "kw": "인기",
    "nsrc": 3,
    "srcs": [
@@ -1247,70 +1312,6 @@
      "src": "SBS",
      "title": "새해에도 글로벌 인기…'K팝 아이돌' 해외서 새해맞이 나선다",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909336&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "연하",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
-     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "한예슬, 7년째 드라마서 안 보이더니…♥10세 연하 남편과 “너무 행복해”",
-     "link": "https://sports.donga.com/ent/article/all/20261226/135269067/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이문재, 오늘 10세 연하 일본인과 결혼…파혼 아픔 딛고",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924212"
-    }
-   ]
-  },
-  {
-   "kw": "년째",
-   "nsrc": 3,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
-     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
-    },
-    {
-     "src": "동아일보",
-     "title": "한예슬, 7년째 드라마서 안 보이더니…♥10세 연하 남편과 “너무 행복해”",
-     "link": "https://sports.donga.com/ent/article/all/20261226/135269067/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "유재석의 ‘놀면 뭐하니?’, 올해도 3억8000만원 기부…8년째 선행",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135266135/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "12년째 앨범 공백 서태지 “기억력 감퇴 부모님 돌보는 중…기다리게 해 미안”",
-     "link": "https://www.hani.co.kr/arti/culture/music/1293669.html"
     }
    ]
   }
