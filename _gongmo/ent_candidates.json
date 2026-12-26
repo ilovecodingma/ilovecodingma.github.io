@@ -1,6 +1,6 @@
 {
- "at": "2026-12-26 08:30",
- "nitems": 472,
+ "at": "2026-12-26 09:30",
+ "nitems": 477,
  "cands": [
   {
    "kw": "결혼",
@@ -14,7 +14,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 19,
+   "n": 21,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -109,16 +109,52 @@
    ]
   },
   {
-   "kw": "코르티스",
-   "nsrc": 5,
+   "kw": "데뷔",
+   "nsrc": 6,
    "srcs": [
     "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "헤럴드경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261225026251005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
+     "link": "https://www.yna.co.kr/view/AKR20261225026200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
+     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 신인 걸그룹 핍, 내달 '핑크 오로라'로 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261223125700005"
+    }
+   ]
+  },
+  {
+   "kw": "코르티스",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
     "연합뉴스",
     "조선일보",
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 9,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -177,6 +213,40 @@
    ]
   },
   {
+   "kw": "연하",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘혼전임신’ 가비, ♥3세 연하 로브 소개해 준 사람은 피넛…“인생 최고의 남자”",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265590/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "댄서 가비, 3세 연하 가수와 결혼…임신까지 겹경사",
+     "link": "https://www.hankyung.com/article/2026122414967"
+    }
+   ]
+  },
+  {
    "kw": "최고의",
    "nsrc": 5,
    "srcs": [
@@ -211,36 +281,36 @@
    ]
   },
   {
-   "kw": "연하",
+   "kw": "입성",
    "nsrc": 5,
    "srcs": [
+    "SBS",
     "뉴시스",
     "동아일보",
     "연합뉴스",
-    "조선일보",
-    "한국경제"
+    "조선일보"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
-     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
+     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
+     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
     },
     {
      "src": "동아일보",
-     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
+     "title": "에이티즈, 내년 5월 日 도쿄돔 첫 입성…거침없는 글로벌 상승세",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265561/1"
     },
     {
-     "src": "동아일보",
-     "title": "‘혼전임신’ 가비, ♥3세 연하 로브 소개해 준 사람은 피넛…“인생 최고의 남자”",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265590/1"
+     "src": "SBS",
+     "title": "\"에너지 가득 채우겠다\"…아이브, 내년 도쿄 국립경기장 입성",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909338&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "한국경제",
-     "title": "댄서 가비, 3세 연하 가수와 결혼…임신까지 겹경사",
-     "link": "https://www.hankyung.com/article/2026122414967"
+     "src": "SBS",
+     "title": "아이브, 도쿄돔 넘어 일본 국립경기장 입성…해외 아티스트 최단 기록",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908267&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -313,6 +383,72 @@
    ]
   },
   {
+   "kw": "내년",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 19,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "트와이스 미사모, 내년 일본서 도쿄 돔 등 8회 투어",
+     "link": "https://www.yna.co.kr/view/AKR20261225026100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
+     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "부산영상위 내년 사업계획 확정…기장 촬영소 연계 본격화",
+     "link": "https://www.yna.co.kr/view/AKR20261223150800051"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 제로베이스원, 내년 2월 새 월드투어",
+     "link": "https://www.yna.co.kr/view/AKR20261223146300005"
+    }
+   ]
+  },
+  {
+   "kw": "임신",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "헤럴드경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "심형탁 아내 사야, 쌍둥이 임신…“기적 같은 나날”",
+     "link": "https://biz.heraldcorp.com/article/10979459"
+    }
+   ]
+  },
+  {
    "kw": "선물",
    "nsrc": 4,
    "srcs": [
@@ -354,7 +490,7 @@
     "연합뉴스",
     "한국경제"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -367,146 +503,14 @@
      "link": "https://sports.donga.com/ent/article/all/20261225/135265590/1"
     },
     {
-     "src": "동아일보",
-     "title": "가비, 혼전임신+결혼 발표하자마자 럽스타그램 “뜨거운 응원+관심 감사” [종합]",
-     "link": "https://sports.donga.com/ent/article/all/20261224/135265263/1"
-    },
-    {
      "src": "한국경제",
      "title": "댄서 가비, 3세 연하 가수와 결혼…임신까지 겹경사",
      "link": "https://www.hankyung.com/article/2026122414967"
-    }
-   ]
-  },
-  {
-   "kw": "임신",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
-     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
     },
     {
-     "src": "연합뉴스",
-     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "심형탁 아내 사야, 쌍둥이 임신…“기적 같은 나날”",
-     "link": "https://biz.heraldcorp.com/article/10979459"
-    }
-   ]
-  },
-  {
-   "kw": "데뷔",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261225026251005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
-     "link": "https://www.yna.co.kr/view/AKR20261225026200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
-     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 신인 걸그룹 핍, 내달 '핑크 오로라'로 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261223125700005"
-    }
-   ]
-  },
-  {
-   "kw": "최초",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘결혼·2세 겹경사’ 허경환, 예비 신부 정체 최초 공개 (미우새)",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265667/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "클라라, 父 코리아나 이승규와 가족 일상 최초 공개…“아빠로서 미안해” (솔로라서2)",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265551/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "방탄소년단 정국, 2억 스트리밍 15곡 돌파…K팝 솔로 최초",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265498/1"
-    },
-    {
-     "src": "SBS",
-     "title": "‘결혼 발표’ 허경환, 결혼 비하인드 최초 공개! 베일에 싸인 예비 신부의 정체는?",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909708&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "스트리밍",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261225026251005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
-     "link": "https://www.yna.co.kr/view/AKR20261225026200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS 지민 1집 타이틀곡 '라이크 크레이지' 15억 스트리밍",
-     "link": "https://www.yna.co.kr/view/AKR20261223073900005"
-    },
-    {
-     "src": "동아일보",
-     "title": "방탄소년단 정국, 2억 스트리밍 15곡 돌파…K팝 솔로 최초",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265498/1"
+     "src": "뉴시스",
+     "title": "결혼·혼전임신 가비, 어머니 편지에 눈물 \"먹고 싶은 거 없니\"",
+     "link": "https://www.newsis.com/view/NISX20261225_0003924015"
     }
    ]
   },
@@ -577,6 +581,39 @@
    ]
   },
   {
+   "kw": "최초",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘결혼·2세 겹경사’ 허경환, 예비 신부 정체 최초 공개 (미우새)",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265667/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "클라라, 父 코리아나 이승규와 가족 일상 최초 공개…“아빠로서 미안해” (솔로라서2)",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265551/1"
+    },
+    {
+     "src": "SBS",
+     "title": "‘결혼 발표’ 허경환, 결혼 비하인드 최초 공개! 베일에 싸인 예비 신부의 정체는?",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909708&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "왬! '라스트 크리스마스', 英 오피셜 크리스마스 1위 3회…역대 최초",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924186"
+    }
+   ]
+  },
+  {
    "kw": "남자",
    "nsrc": 4,
    "srcs": [
@@ -643,35 +680,68 @@
    ]
   },
   {
-   "kw": "돌파",
+   "kw": "투어",
    "nsrc": 4,
    "srcs": [
     "SBS",
+    "뉴시스",
     "동아일보",
-    "연합뉴스",
-    "조선일보"
+    "연합뉴스"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
-     "link": "https://www.yna.co.kr/view/AKR20261225026200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 개봉 4일 차 200만 돌파…올해 최단 기록",
-     "link": "https://www.yna.co.kr/view/AKR20261219038000005"
+     "title": "트와이스 미사모, 내년 일본서 도쿄 돔 등 8회 투어",
+     "link": "https://www.yna.co.kr/view/AKR20261225026100005"
     },
     {
      "src": "동아일보",
-     "title": "방탄소년단 정국, 2억 스트리밍 15곡 돌파…K팝 솔로 최초",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265498/1"
+     "title": "아이들 미연, 생일에 팬들과 만난다…첫 단독 팬콘 투어 개최",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135266308/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "트와이스 미사모, 2년 만에 日 투어…교세라돔·도쿄돔 재입성",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265759/1"
     },
     {
      "src": "SBS",
-     "title": "'둠스데이'만 있나…'듄: 파트3', 글로벌 1억 8,100만 달러 돌파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903251&plink=RSSLINK&cooper=RSSREADER"
+     "title": "팬클럽 선예매부터 일반 예매·추가 좌석까지 동났다…킥플립, 첫 투어 서울 3회 공연 전석 매진",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907080&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "트와이스",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "트와이스 미사모, 내년 일본서 도쿄 돔 등 8회 투어",
+     "link": "https://www.yna.co.kr/view/AKR20261225026100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "군대 괴담으로 스크린 신고 '신병'…류경수·트와이스 정연 합류",
+     "link": "https://www.yna.co.kr/view/AKR20261221154100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "트와이스 미사모, 2년 만에 日 투어…교세라돔·도쿄돔 재입성",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265759/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 트와이스 나연, '러블리한 매력에 심쿵' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612241460H"
     }
    ]
   },
@@ -709,20 +779,25 @@
    ]
   },
   {
-   "kw": "입성",
+   "kw": "에이티즈",
    "nsrc": 4,
    "srcs": [
-    "SBS",
+    "뉴시스",
     "동아일보",
     "연합뉴스",
-    "조선일보"
+    "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
-     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
+     "title": "에이티즈, 올해 멜론서 7천582만회 재생…작년보다 2.6배 ↑",
+     "link": "https://www.yna.co.kr/view/AKR20261224053400005"
+    },
+    {
+     "src": "동아일보",
+     "title": "에이티즈 홍중, 음악감독 데뷔…‘할루시네이션’ OST ‘ ‘낫띵 레프트’ 가창",
+     "link": "https://sports.donga.com/ent/article/all/20261226/135268780/1"
     },
     {
      "src": "동아일보",
@@ -730,14 +805,9 @@
      "link": "https://sports.donga.com/ent/article/all/20261225/135265561/1"
     },
     {
-     "src": "SBS",
-     "title": "\"에너지 가득 채우겠다\"…아이브, 내년 도쿄 국립경기장 입성",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909338&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "아이브, 도쿄돔 넘어 일본 국립경기장 입성…해외 아티스트 최단 기록",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908267&plink=RSSLINK&cooper=RSSREADER"
+     "src": "한국경제",
+     "title": "[포토+] 에이티즈, '멋을 아는 남자들' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612252536H"
     }
    ]
   },
@@ -874,6 +944,39 @@
    ]
   },
   {
+   "kw": "레드레드",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261225026251005"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "코르티스 데뷔 앨범 9억 스트리밍…‘레드레드’ MV는 1억뷰",
+     "link": "https://biz.heraldcorp.com/article/10980333"
+    },
+    {
+     "src": "SBS",
+     "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억 뷰",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909704&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "코르티스, 데뷔 앨범 스포티파이 9억 스밍…'레드레드' 뮤직비디오 1억뷰",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924199"
+    }
+   ]
+  },
+  {
    "kw": "서태지",
    "nsrc": 4,
    "srcs": [
@@ -1005,34 +1108,34 @@
    ]
   },
   {
-   "kw": "내년",
+   "kw": "리사",
    "nsrc": 3,
    "srcs": [
     "SBS",
-    "동아일보",
-    "연합뉴스"
+    "뉴시스",
+    "조선일보"
    ],
-   "n": 17,
+   "n": 7,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "트와이스 미사모, 내년 일본서 도쿄 돔 등 8회 투어",
-     "link": "https://www.yna.co.kr/view/AKR20261225026100005"
+     "src": "SBS",
+     "title": "블랙핑크 리사 모녀 사로잡은 김광규…이서진 질투 폭발한 '비서진'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908108&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "연합뉴스",
-     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
-     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
+     "src": "뉴시스",
+     "title": "태국 차은우와 열애설 리사 \"결혼 빨리 하고 싶다\" 눈물까지",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923921"
     },
     {
-     "src": "연합뉴스",
-     "title": "부산영상위 내년 사업계획 확정…기장 촬영소 연계 본격화",
-     "link": "https://www.yna.co.kr/view/AKR20261223150800051"
+     "src": "조선일보",
+     "title": "리사, ‘태국 차은우와 ♥열애설’ 속 결혼·출산 간절..“남편감 못 찾아” (‘비서진’)",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/26/GQYTGMBUGQYGKZBQGFRWKZTEGA/"
     },
     {
-     "src": "연합뉴스",
-     "title": "[가요소식] 제로베이스원, 내년 2월 새 월드투어",
-     "link": "https://www.yna.co.kr/view/AKR20261223146300005"
+     "src": "조선일보",
+     "title": "리사, 블랙핑크 멤버들에 애정 가득..“가족보다 더 많이 봐” (‘비서진’)",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/26/MFTDGZLFG44TAOBSG42TCYZVGE/"
     }
    ]
   },
@@ -1133,70 +1236,6 @@
    ]
   },
   {
-   "kw": "블랙핑크",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "[포토+] 블랙핑크 지수, '러블리한 미소에 빠져들겠네~' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612252481H"
-    },
-    {
-     "src": "SBS",
-     "title": "블랙핑크 리사 모녀 사로잡은 김광규…이서진 질투 폭발한 '비서진'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908108&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "조선일보",
-     "title": "블랙핑크 지수, 사람 맞나?…파격 절개 드레스 '모래시계 실루엣' [핫피플]",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/26/GIZWENBUGJSTMN3CHA4DIMZQGY/"
-    },
-    {
-     "src": "조선일보",
-     "title": "리사, 블랙핑크 멤버들에 애정 가득..“가족보다 더 많이 봐” (‘비서진’)",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/26/MFTDGZLFG44TAOBSG42TCYZVGE/"
-    }
-   ]
-  },
-  {
-   "kw": "리사",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "SBS",
-     "title": "블랙핑크 리사 모녀 사로잡은 김광규…이서진 질투 폭발한 '비서진'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908108&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "태국 차은우와 열애설 리사 \"결혼 빨리 하고 싶다\" 눈물까지",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923921"
-    },
-    {
-     "src": "조선일보",
-     "title": "리사, 블랙핑크 멤버들에 애정 가득..“가족보다 더 많이 봐” (‘비서진’)",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/26/MFTDGZLFG44TAOBSG42TCYZVGE/"
-    },
-    {
-     "src": "조선일보",
-     "title": "리사, 美 공연 스태프에 루이비통 선물 플렉스..이서진 “능력 되니까” (‘비서진’)",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/26/GFSTQZRVMNQTSMRZGFTDOYLGME/"
-    }
-   ]
-  },
-  {
    "kw": "연속",
    "nsrc": 3,
    "srcs": [
@@ -1229,34 +1268,34 @@
    ]
   },
   {
-   "kw": "캐럴",
+   "kw": "스트리밍",
    "nsrc": 3,
    "srcs": [
     "SBS",
-    "동아일보",
-    "연합뉴스"
+    "연합뉴스",
+    "헤럴드경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "캐럴·시즌송 인기 예전 같지 않네…음원 차트 진입곡 40% 뚝",
-     "link": "https://www.yna.co.kr/view/AKR20261224145700005"
+     "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261225026251005"
     },
     {
      "src": "연합뉴스",
-     "title": "엑소 '첫 눈', 아리아나 그란데 제쳤다…3년 연속 캐럴 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261223068000005"
+     "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
+     "link": "https://www.yna.co.kr/view/AKR20261225026200005"
     },
     {
      "src": "연합뉴스",
-     "title": "英 오피셜 차트도 휩쓴 캐럴…엘튼 존 '스텝 인투…' 싱글 1위",
-     "link": "https://www.yna.co.kr/view/AKR20261219032300005"
+     "title": "BTS 지민 1집 타이틀곡 '라이크 크레이지' 15억 스트리밍",
+     "link": "https://www.yna.co.kr/view/AKR20261223073900005"
     },
     {
-     "src": "동아일보",
-     "title": "탁재훈, 이상민이 30분 만에 만든 캐럴 외면…“이상민만 돈 벌 텐데”",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265505/1"
+     "src": "헤럴드경제",
+     "title": "코르티스 데뷔 앨범 9억 스트리밍…‘레드레드’ MV는 1억뷰",
+     "link": "https://biz.heraldcorp.com/article/10980333"
     }
    ]
   },
@@ -1289,38 +1328,6 @@
      "src": "조선일보",
      "title": "'눈 밑 지방재배치' 이영지 맞아? 살까지 쏙..배꼽티 소화한 아이돌 미모('고막남친')",
      "link": "https://www.chosun.com/entertainments/music/2026/12/25/HFRGIMRTMJSTGZDGHBSTAODGGI/"
-    }
-   ]
-  },
-  {
-   "kw": "성시경",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "성시경, 크리스마스이브에 발라드 신곡 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261223045800005"
-    },
-    {
-     "src": "SBS",
-     "title": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "조선일보",
-     "title": "\"구구절절한데 진심 느껴져\" 성시경, DM 받고 자영업자 응원 나섰다",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/25/MY4TEZBWGY2DKYRTMQYTOY3CMY/"
-    },
-    {
-     "src": "조선일보",
-     "title": "성시경, 시상식 뺨쳤던 '하정우 결혼식' 축가 비화..\"유명인 너무 많아 긴장\" (고막남친)",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/25/GZRTMZJSME3WMMTGMM4GMY3GHE/"
     }
    ]
   }
