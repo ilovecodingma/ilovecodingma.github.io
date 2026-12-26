@@ -1,42 +1,7 @@
 {
- "at": "2026-12-26 22:30",
- "nitems": 504,
+ "at": "2026-12-27 00:30",
+ "nitems": 465,
  "cands": [
-  {
-   "kw": "결혼",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 21,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
-     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "트로트 가수 김소유 결혼…\"평생 함께하기로 약속\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221039900005"
-    },
-    {
-     "src": "동아일보",
-     "title": "가비, 결혼·임신 발표 이어 ‘카우몰’ 우승…“나 진짜 너무 행복해”",
-     "link": "https://sports.donga.com/ent/article/all/20261226/135268829/1"
-    }
-   ]
-  },
   {
    "kw": "데뷔",
    "nsrc": 6,
@@ -73,6 +38,40 @@
    ]
   },
   {
+   "kw": "크리스마",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 15,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "동방신기 최강창민, 크리스마스 맞아 5천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261224056800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "성시경, 크리스마스이브에 발라드 신곡 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261223045800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 빅스 켄, 24∼25일 크리스마스 콘서트",
+     "link": "https://www.yna.co.kr/view/AKR20261221128100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "서은광, 크리스마스 맞아 버스킹 수익금 기부…소아암 환아 지원",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135266186/1"
+    }
+   ]
+  },
+  {
    "kw": "기부",
    "nsrc": 5,
    "srcs": [
@@ -82,7 +81,7 @@
     "연합뉴스",
     "한국경제"
    ],
-   "n": 14,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -107,104 +106,36 @@
    ]
   },
   {
-   "kw": "트와이스",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "트와이스 미사모, 내년 일본서 도쿄 돔 등 8회 투어",
-     "link": "https://www.yna.co.kr/view/AKR20261225026100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "군대 괴담으로 스크린 신고 '신병'…류경수·트와이스 정연 합류",
-     "link": "https://www.yna.co.kr/view/AKR20261221154100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "트와이스 미사모, 2년 만에 日 투어…교세라돔·도쿄돔 재입성",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265759/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 트와이스 나연, '러블리한 매력에 심쿵' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612241460H"
-    }
-   ]
-  },
-  {
-   "kw": "만원",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
-     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
-    },
-    {
-     "src": "동아일보",
-     "title": "곽튜브, 전현무 때문에 600만원 지출…“그걸 왜 제 돈으로 하세요?”",
-     "link": "https://sports.donga.com/ent/article/all/20261226/135268677/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "유재석의 ‘놀면 뭐하니?’, 올해도 3억8000만원 기부…8년째 선행",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135266135/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "신민아는 2억6000만원 기부, 김우빈은 환아에 선물…나란히 선행",
-     "link": "https://www.hankyung.com/article/2026122416447"
-    }
-   ]
-  },
-  {
-   "kw": "발매",
+   "kw": "결혼",
    "nsrc": 5,
    "srcs": [
     "SBS",
     "뉴시스",
     "동아일보",
     "연합뉴스",
-    "한국경제"
+    "한겨레"
    ],
-   "n": 8,
+   "n": 13,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "가수 김다현, 진안 마이산 소재 자작곡 음원 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261224089200055"
+     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "트로트 가수 김소유 결혼…\"평생 함께하기로 약속\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221039900005"
     },
     {
      "src": "동아일보",
-     "title": "“어서 문밖에 나와”…래빈, 연말 싱글 ‘Holiday’ 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261226/135269013/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "라잇썸, 내년 3월 日 컴백…두 번째 미니앨범 ‘NEW DAYS’ 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265983/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "세븐틴 호시, 크리스마스에도 팬 사랑…25일 신곡 깜짝 발매",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265790/1"
+     "title": "가비, 결혼·임신 발표 이어 ‘카우몰’ 우승…“나 진짜 너무 행복해”",
+     "link": "https://sports.donga.com/ent/article/all/20261226/135268829/1"
     }
    ]
   },
@@ -243,6 +174,73 @@
    ]
   },
   {
+   "kw": "만원",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
+     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
+    },
+    {
+     "src": "동아일보",
+     "title": "곽튜브, 전현무 때문에 600만원 지출…“그걸 왜 제 돈으로 하세요?”",
+     "link": "https://sports.donga.com/ent/article/all/20261226/135268677/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "유재석의 ‘놀면 뭐하니?’, 올해도 3억8000만원 기부…8년째 선행",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135266135/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "신민아는 2억6000만원 기부, 김우빈은 환아에 선물…나란히 선행",
+     "link": "https://www.hankyung.com/article/2026122416447"
+    }
+   ]
+  },
+  {
+   "kw": "연예대상",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 25,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토] 나지완-김태균-박용택, '레드카펫 위에서 만루홈런' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612273340H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] 문세윤-이기택-김종민-이준-딘딘-이용진 \"우리가 누구? 1박 2일\" (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263338H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] 박현호-은가은-지상렬, '살림남' 내년에도 사랑해 주세요 (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263334H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] 장항준-윤종신-유재석, '기분 좋은 미소' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263332H"
+    }
+   ]
+  },
+  {
    "kw": "내년",
    "nsrc": 4,
    "srcs": [
@@ -276,48 +274,81 @@
    ]
   },
   {
-   "kw": "크리스마",
+   "kw": "성시경",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
-    "동아일보",
+    "SBS",
     "연합뉴스",
+    "조선일보",
     "한국경제"
    ],
-   "n": 15,
+   "n": 9,
    "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "동방신기 최강창민, 크리스마스 맞아 5천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261224056800005"
-    },
     {
      "src": "연합뉴스",
      "title": "성시경, 크리스마스이브에 발라드 신곡 발표",
      "link": "https://www.yna.co.kr/view/AKR20261223045800005"
     },
     {
-     "src": "연합뉴스",
-     "title": "[가요소식] 빅스 켄, 24∼25일 크리스마스 콘서트",
-     "link": "https://www.yna.co.kr/view/AKR20261221128100005"
+     "src": "한국경제",
+     "title": "[포토] 성시경-나연-신동엽, '저희가 오늘의 MC입니다' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263310H"
     },
     {
-     "src": "동아일보",
-     "title": "서은광, 크리스마스 맞아 버스킹 수익금 기부…소아암 환아 지원",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135266186/1"
+     "src": "SBS",
+     "title": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "조선일보",
+     "title": "[포토] MC 성시경, 나연, 신동엽 '셀피'",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GRSTKM3GMU2GMZBWMI4DAM3FMU/"
     }
    ]
   },
   {
-   "kw": "가비",
+   "kw": "트와이스",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
     "연합뉴스",
-    "한국경제"
+    "조선일보"
    ],
-   "n": 7,
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "트와이스 미사모, 내년 일본서 도쿄 돔 등 8회 투어",
+     "link": "https://www.yna.co.kr/view/AKR20261225026100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "군대 괴담으로 스크린 신고 '신병'…류경수·트와이스 정연 합류",
+     "link": "https://www.yna.co.kr/view/AKR20261221154100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "트와이스 미사모, 2년 만에 日 투어…교세라돔·도쿄돔 재입성",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265759/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "트와이스 미사모, 내년 日 라이브 투어…4개 도시 8회",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924222"
+    }
+   ]
+  },
+  {
+   "kw": "임신",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -325,19 +356,19 @@
      "link": "https://www.yna.co.kr/view/AKR20261224161700005"
     },
     {
+     "src": "연합뉴스",
+     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘심형탁♥’ 사야, 쌍둥이 임신 쉽지 않네…입덧에도 “두 명분 먹는다”",
+     "link": "https://sports.donga.com/ent/article/all/20261226/135269104/1"
+    },
+    {
      "src": "동아일보",
      "title": "가비, 결혼·임신 발표 이어 ‘카우몰’ 우승…“나 진짜 너무 행복해”",
      "link": "https://sports.donga.com/ent/article/all/20261226/135268829/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "댄서 가비, 3세 연하 가수와 결혼…임신까지 겹경사",
-     "link": "https://www.hankyung.com/article/2026122414967"
-    },
-    {
-     "src": "뉴시스",
-     "title": "결혼·혼전임신 가비, 어머니 편지에 눈물 \"먹고 싶은 거 없니\"",
-     "link": "https://www.newsis.com/view/NISX20261225_0003924015"
     }
    ]
   },
@@ -348,7 +379,7 @@
     "뉴시스",
     "동아일보",
     "연합뉴스",
-    "한국경제"
+    "조선일보"
    ],
    "n": 7,
    "headlines": [
@@ -375,6 +406,138 @@
    ]
   },
   {
+   "kw": "발매",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "가수 김다현, 진안 마이산 소재 자작곡 음원 발매",
+     "link": "https://www.yna.co.kr/view/AKR20261224089200055"
+    },
+    {
+     "src": "동아일보",
+     "title": "“어서 문밖에 나와”…래빈, 연말 싱글 ‘Holiday’ 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261226/135269013/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "라잇썸, 내년 3월 日 컴백…두 번째 미니앨범 ‘NEW DAYS’ 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265983/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "세븐틴 호시, 크리스마스에도 팬 사랑…25일 신곡 깜짝 발매",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265790/1"
+    }
+   ]
+  },
+  {
+   "kw": "선물",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "LGU+, 장기고객 4천명에 '듄: 파트 3' IMAX 관람 선물",
+     "link": "https://www.yna.co.kr/view/AKR20261223031900017"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 키키, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612252622H"
+    },
+    {
+     "src": "한국경제",
+     "title": "신민아는 2억6000만원 기부, 김우빈은 환아에 선물…나란히 선행",
+     "link": "https://www.hankyung.com/article/2026122416447"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 리센느, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612241623H"
+    }
+   ]
+  },
+  {
+   "kw": "주년",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "크래비티, 7주년 앞두고 소속사와 전원 재계약…\"활동으로 보답\"",
+     "link": "https://www.yna.co.kr/view/AKR20261226031900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "30주년 노브레인 \"무대 위 불타는 심장은 결코 꺼지지 않는다\"",
+     "link": "https://www.yna.co.kr/view/AKR20261225041500005"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 크래비티, 데뷔 7주년 앞두고 스타쉽 전원 재계약",
+     "link": "https://sports.donga.com/ent/article/all/20261226/135268988/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박창학, 35주년 송북 정규 앨범 발매…이효리·이상순·셀소 폰세카 참여",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924196"
+    }
+   ]
+  },
+  {
+   "kw": "둠스데이",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 400만명 돌파…'듄: 파트 3'은 100만 넘어",
+     "link": "https://www.yna.co.kr/view/AKR20261226017800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'둠스데이', 개봉주말 북미 5천억원 흥행 수입…할리우드 신기록",
+     "link": "https://www.yna.co.kr/view/AKR20261221002500075"
+    },
+    {
+     "src": "SBS",
+     "title": "'어벤져스: 둠스데이'에는 왜 '톰스파'가 아닌 '샘스파'가 나왔을까",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908174&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "루소 감독 \"'둠스데이', 감독판 無…몰입도 높은 스릴러 원했다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907993&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "같은",
    "nsrc": 4,
    "srcs": [
@@ -383,7 +546,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 7,
+   "n": 6,
    "headlines": [
     {
      "src": "한겨레",
@@ -404,39 +567,6 @@
      "src": "뉴시스",
      "title": "안유진, 크리스마스 선물 같은 드레스 자태… 식단 관리법 재조명",
      "link": "https://www.newsis.com/view/NISX20261226_0003924337"
-    }
-   ]
-  },
-  {
-   "kw": "연하",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
-     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "한예슬, 7년째 드라마서 안 보이더니…♥10세 연하 남편과 “너무 행복해”",
-     "link": "https://sports.donga.com/ent/article/all/20261226/135269067/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "댄서 가비, 3세 연하 가수와 결혼…임신까지 겹경사",
-     "link": "https://www.hankyung.com/article/2026122414967"
     }
    ]
   },
@@ -474,39 +604,6 @@
    ]
   },
   {
-   "kw": "년째",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
-     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
-    },
-    {
-     "src": "동아일보",
-     "title": "한예슬, 7년째 드라마서 안 보이더니…♥10세 연하 남편과 “너무 행복해”",
-     "link": "https://sports.donga.com/ent/article/all/20261226/135269067/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "유재석의 ‘놀면 뭐하니?’, 올해도 3억8000만원 기부…8년째 선행",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135266135/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "12년째 앨범 공백 서태지 “기억력 감퇴 부모님 돌보는 중…기다리게 해 미안”",
-     "link": "https://www.hani.co.kr/arti/culture/music/1293669.html"
-    }
-   ]
-  },
-  {
    "kw": "에이티즈",
    "nsrc": 4,
    "srcs": [
@@ -536,105 +633,6 @@
      "src": "뉴시스",
      "title": "[엔터, 지금 뉴시스] 에이티즈의 도쿄돔, 이문재의 새출발, 김민재의 그리움",
      "link": "https://www.newsis.com/view/NISX20261226_0003924461"
-    }
-   ]
-  },
-  {
-   "kw": "아이들",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "스트레이 키즈·아이들, 美 CNN 새해 전야 특집 방송 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261224051800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "\"'대리수능' 선택한 아이들, 어른들 생각 묻고 싶었죠\"",
-     "link": "https://www.yna.co.kr/view/AKR20261223092600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "아이들 미연, 생일에 팬들과 만난다…첫 단독 팬콘 투어 개최",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135266308/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 아이들 미연-민니, '사랑스러워~' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612241564H"
-    }
-   ]
-  },
-  {
-   "kw": "됐다",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김덕수 사물놀이 명인·걸그룹 일레븐, 충남도 홍보대사 됐다",
-     "link": "https://www.yna.co.kr/view/AKR20261221103800063"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS 촬영·나영석 가교…이상용 대표, 강원 고성 명예군민 됐다",
-     "link": "https://www.yna.co.kr/view/AKR20261221067100062"
-    },
-    {
-     "src": "동아일보",
-     "title": "복수하려 매니저가 됐다…이경원·박상하, 첫 대본 리딩 공개 (박한후의 매니저)",
-     "link": "https://sports.donga.com/ent/article/all/20261226/135269007/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "“거지가 됐다”…장항선, 하루 8000만원 팔았다던 식당 문 닫은 사연",
-     "link": "https://www.segye.com/newsView/20261224508397"
-    }
-   ]
-  },
-  {
-   "kw": "아내",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
-     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "“틀린 말은 아닌데…” 김진수, 작사가 아내 저작권료 月 5000만원설 해명",
-     "link": "https://www.segye.com/newsView/20261224508176"
-    },
-    {
-     "src": "뉴시스",
-     "title": "15년 만에 결혼 KCM 넷째 생겨…9세 연하 아내 임신 4개월",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923911"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'산타복 카리나'에 부부 싸움까지…확대해 본 남편 vs 폰 뺏은 아내",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922448"
     }
    ]
   },
@@ -738,39 +736,6 @@
    ]
   },
   {
-   "kw": "천천히",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "드라마 이끄는 '아역의 힘'…'천천히 강렬하게' 빠져든다",
-     "link": "https://www.yna.co.kr/view/AKR20261219055800005"
-    },
-    {
-     "src": "한겨레",
-     "title": "제인 킴은 패티김, 석길여는?…‘천천히 강렬하게’ 모델도 화제",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293528.html"
-    },
-    {
-     "src": "SBS",
-     "title": "\"완전 승부사네\"…'천천히 강렬하게' 차승원, 송혜교 기질 알아본 작곡가",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908113&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'천천히 강렬하게' 노희경 \"화려한 것 이면의 욕망…가난은 성장의 도구일 뿐\"",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924295"
-    }
-   ]
-  },
-  {
    "kw": "강렬하게",
    "nsrc": 4,
    "srcs": [
@@ -804,6 +769,72 @@
    ]
   },
   {
+   "kw": "천천히",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "드라마 이끄는 '아역의 힘'…'천천히 강렬하게' 빠져든다",
+     "link": "https://www.yna.co.kr/view/AKR20261219055800005"
+    },
+    {
+     "src": "한겨레",
+     "title": "제인 킴은 패티김, 석길여는?…‘천천히 강렬하게’ 모델도 화제",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293528.html"
+    },
+    {
+     "src": "SBS",
+     "title": "\"완전 승부사네\"…'천천히 강렬하게' 차승원, 송혜교 기질 알아본 작곡가",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908113&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'천천히 강렬하게' 노희경 \"화려한 것 이면의 욕망…가난은 성장의 도구일 뿐\"",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924295"
+    }
+   ]
+  },
+  {
+   "kw": "아빠",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "헤럴드경제",
+     "title": "14년 만에 결혼식 올린 KCM, 네 아이 아빠 된다",
+     "link": "https://biz.heraldcorp.com/article/10980310"
+    },
+    {
+     "src": "SBS",
+     "title": "[스브스夜] '비서진' 리사, \"아빠 손 잡고 버진로드 들어가는 것이 꿈\"···라스베이거스 레지던시 공연 피날레",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910198&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "문희준 딸 잼잼이, 아빠 닮은 춤 실력에 끼 폭발…아이돌 비주얼까지",
+     "link": "https://www.newsis.com/view/NISX20261225_0003924122"
+    },
+    {
+     "src": "조선일보",
+     "title": "‘우수상’ 심형탁, 쌍둥이 임신 발표 후 겹경사 “행운이, 행복이..강한 아빠 될 것”[2026 KBS 연예대상]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/HE3WKNDFGZTDINZRMEYDCY3FMY/"
+    }
+   ]
+  },
+  {
    "kw": "리센느",
    "nsrc": 3,
    "srcs": [
@@ -811,7 +842,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 23,
+   "n": 39,
    "headlines": [
     {
      "src": "동아일보",
@@ -820,114 +851,82 @@
     },
     {
      "src": "한국경제",
+     "title": "[포토] 리센느, '사랑스러움 가득한 모습에 눈길' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263309H"
+    },
+    {
+     "src": "한국경제",
      "title": "[포토+] 리센느, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
      "link": "https://www.hankyung.com/article/202612241623H"
     },
     {
      "src": "조선일보",
-     "title": "[포토] 리센느 원이, 갤럭시 들고 포토타임",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/MVQTMMBVGJTGCMRZG4YDSM3BMM/"
-    },
-    {
-     "src": "조선일보",
-     "title": "[포토] 리센느 원이-미나미, 러블리",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/MQZGIN3EG43WCMJTG4YWEOJSGQ/"
+     "title": "'최애 제나' 김성규, 리센느 빵까지 사서 모은다 \"우리 또래 다 좋아해\"('전참시')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GY4DAMRXGI4WMNLFGRSDIZLGGI/"
     }
    ]
   },
   {
-   "kw": "임신",
+   "kw": "멋진",
    "nsrc": 3,
    "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
+    "조선일보",
+    "한겨레",
+    "한국경제"
    ],
    "n": 10,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
-     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
+     "src": "한겨레",
+     "title": "스카프 두른 멋진 늑대가 말을 걸었다 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1293732.html"
     },
     {
-     "src": "연합뉴스",
-     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
+     "src": "한국경제",
+     "title": "[포토] 손태진-신승태-성리, '멋진 슈트핏 뽐내며~' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263324H"
     },
     {
-     "src": "동아일보",
-     "title": "‘심형탁♥’ 사야, 쌍둥이 임신 쉽지 않네…입덧에도 “두 명분 먹는다”",
-     "link": "https://sports.donga.com/ent/article/all/20261226/135269104/1"
+     "src": "한국경제",
+     "title": "[포토+] 트레저, '팬들 마음 흔드는 멋진 모습' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612252579H"
     },
     {
-     "src": "동아일보",
-     "title": "가비, 결혼·임신 발표 이어 ‘카우몰’ 우승…“나 진짜 너무 행복해”",
-     "link": "https://sports.donga.com/ent/article/all/20261226/135268829/1"
+     "src": "한국경제",
+     "title": "[포토+] 스트레이 키즈, '멋진 폭발' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612252535H"
     }
    ]
   },
   {
-   "kw": "연예대상",
+   "kw": "미소",
    "nsrc": 3,
    "srcs": [
-    "SBS",
-    "뉴시스",
-    "조선일보"
+    "세계일보",
+    "조선일보",
+    "한국경제"
    ],
-   "n": 8,
+   "n": 9,
    "headlines": [
     {
-     "src": "SBS",
-     "title": "소지섭 '김부장' 대신 '차부장' 떴다…차태현·전현무·주우재, 'SBS연예대상' 티저 폭소",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906452&plink=RSSLINK&cooper=RSSREADER"
+     "src": "한국경제",
+     "title": "[포토] 장항준-윤종신-유재석, '기분 좋은 미소' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263332H"
     },
     {
-     "src": "뉴시스",
-     "title": "'2026 KBS 연예대상' 오늘 40주년 축제…대상 주인공은",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924291"
+     "src": "세계일보",
+     "title": "[포토] 윤종훈 '매력적인 미소'",
+     "link": "https://www.segye.com/newsView/20261223518503"
     },
     {
-     "src": "조선일보",
-     "title": "‘대상 후보 제외’ 유재석, 시상자로 나섰다 “초심 잃지 않는 게 중요”[2026 KBS 연예대상]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/26/GNRTMNJSGJTGKNZUGI4WEMDDGA/"
-    },
-    {
-     "src": "조선일보",
-     "title": "[포토] 성시경, 연예대상 MC",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GU3DEYZWME4GINTDMQ4DAMZSHA/"
-    }
-   ]
-  },
-  {
-   "kw": "성시경",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "성시경, 크리스마스이브에 발라드 신곡 발표",
-     "link": "https://www.yna.co.kr/view/AKR20261223045800005"
-    },
-    {
-     "src": "SBS",
-     "title": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607&plink=RSSLINK&cooper=RSSREADER"
+     "src": "세계일보",
+     "title": "[포토] 소지섭 '김부장의 따뜻한 미소'",
+     "link": "https://www.segye.com/newsView/20261223518392"
     },
     {
      "src": "조선일보",
-     "title": "[포토] 성시경, 연예대상 MC",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GU3DEYZWME4GINTDMQ4DAMZSHA/"
-    },
-    {
-     "src": "조선일보",
-     "title": "[포토] MC 성시경, 나연, 신동엽 '2026 KBS 연예대상'",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/MZTDIYLDGFSDSMRVGBRDOYTFG4/"
+     "title": "[포토] 리센느 원이, 청정 미소",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/MRRDMYJUGRTDOYZRMEZWEMZRME/"
     }
    ]
   },
@@ -939,7 +938,7 @@
     "뉴시스",
     "조선일보"
    ],
-   "n": 7,
+   "n": 9,
    "headlines": [
     {
      "src": "SBS",
@@ -953,45 +952,13 @@
     },
     {
      "src": "조선일보",
-     "title": "[사진]봉준, ‘2026 숲 스트리머 대상’ 콘텐츠 대상",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/HEYTSZLDG44GMN3GGE3DCZJWMQ/"
+     "title": "전현무, 수상 결과에 불만족 “대상 주기 싫어서 그러냐” 대놓고 발끈[2026 KBS 연예대상]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/26/G5TGENTCMEYDQN3FHFRGCZJXMI/"
     },
     {
      "src": "조선일보",
-     "title": "[사진]봉준, ‘2026 숲 스트리머 대상’ 스트리머 대상",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GVQTOOLCMQ3TOZTDGE4TCYTCHE/"
-    }
-   ]
-  },
-  {
-   "kw": "선물",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "LGU+, 장기고객 4천명에 '듄: 파트 3' IMAX 관람 선물",
-     "link": "https://www.yna.co.kr/view/AKR20261223031900017"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 키키, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612252622H"
-    },
-    {
-     "src": "한국경제",
-     "title": "신민아는 2억6000만원 기부, 김우빈은 환아에 선물…나란히 선행",
-     "link": "https://www.hankyung.com/article/2026122416447"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 리센느, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612241623H"
+     "title": "[사진]‘2026 숲 스트리머 대상’ 영광의 얼굴",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GRRWKZDBMQ2WCZDEHBSGIZBVME/"
     }
    ]
   },
@@ -1003,7 +970,7 @@
     "세계일보",
     "조선일보"
    ],
-   "n": 6,
+   "n": 8,
    "headlines": [
     {
      "src": "세계일보",
@@ -1022,72 +989,8 @@
     },
     {
      "src": "조선일보",
-     "title": "[사진]한갱, 미모 자랑하며",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/G5RTCZJTGY2TGOJZME4GGZDEGE/"
-    }
-   ]
-  },
-  {
-   "kw": "주년",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "크래비티, 7주년 앞두고 소속사와 전원 재계약…\"활동으로 보답\"",
-     "link": "https://www.yna.co.kr/view/AKR20261226031900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "30주년 노브레인 \"무대 위 불타는 심장은 결코 꺼지지 않는다\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225041500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 크래비티, 데뷔 7주년 앞두고 스타쉽 전원 재계약",
-     "link": "https://sports.donga.com/ent/article/all/20261226/135268988/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "박창학, 35주년 송북 정규 앨범 발매…이효리·이상순·셀소 폰세카 참여",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924196"
-    }
-   ]
-  },
-  {
-   "kw": "둠스데이",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 400만명 돌파…'듄: 파트 3'은 100만 넘어",
-     "link": "https://www.yna.co.kr/view/AKR20261226017800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'둠스데이', 개봉주말 북미 5천억원 흥행 수입…할리우드 신기록",
-     "link": "https://www.yna.co.kr/view/AKR20261221002500075"
-    },
-    {
-     "src": "SBS",
-     "title": "'어벤져스: 둠스데이'에는 왜 '톰스파'가 아닌 '샘스파'가 나왔을까",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908174&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "루소 감독 \"'둠스데이', 감독판 無…몰입도 높은 스릴러 원했다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907993&plink=RSSLINK&cooper=RSSREADER"
+     "title": "[포토] 리센느 리브, 싱그러운 미모",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/MQZWEZDCHAYDQMTDGUZGCN3DHA/"
     }
    ]
   },
@@ -1188,38 +1091,6 @@
    ]
   },
   {
-   "kw": "허경환",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "허경환, 결혼·2세 임신 알려…\"늦은 만큼 성숙하게 잘 살 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261221104200005"
-    },
-    {
-     "src": "SBS",
-     "title": "‘결혼 발표’ 허경환, 결혼 비하인드 최초 공개! 베일에 싸인 예비 신부의 정체는?",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909708&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'결혼·2세' 허경환, 예비 신부·러브스토리 첫 공개",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924332"
-    },
-    {
-     "src": "뉴시스",
-     "title": "45세 결혼·혼전임신 허경환, 홀로 일본에서 \"다시 혼자 오지 않아\"",
-     "link": "https://www.newsis.com/view/NISX20261225_0003924017"
-    }
-   ]
-  },
-  {
    "kw": "앞두고",
    "nsrc": 3,
    "srcs": [
@@ -1248,6 +1119,70 @@
      "src": "뉴시스",
      "title": "김지민, 출산 40일 앞두고 만삭 고충…\"손가락 잘 안 접혀\"",
      "link": "https://www.newsis.com/view/NISX20261226_0003924339"
+    }
+   ]
+  },
+  {
+   "kw": "파트",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 400만명 돌파…'듄: 파트 3'은 100만 넘어",
+     "link": "https://www.yna.co.kr/view/AKR20261226017800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "LGU+, 장기고객 4천명에 '듄: 파트 3' IMAX 관람 선물",
+     "link": "https://www.yna.co.kr/view/AKR20261223031900017"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘듄: 파트 3’, 개봉 11일째 100만 돌파 [DA박스]",
+     "link": "https://sports.donga.com/ent/article/all/20261226/135269042/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'어벤져스: 둠스데이' 400만·'듄: 파트 3' 100만 돌파",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924233"
+    }
+   ]
+  },
+  {
+   "kw": "어벤져스",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 400만명 돌파…'듄: 파트 3'은 100만 넘어",
+     "link": "https://www.yna.co.kr/view/AKR20261226017800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[박스오피스] '어벤져스' 첫 주말 172만명…'듄'과 극장가 양분",
+     "link": "https://www.yna.co.kr/view/AKR20261221031200005"
+    },
+    {
+     "src": "SBS",
+     "title": "'어벤져스: 둠스데이'에는 왜 '톰스파'가 아닌 '샘스파'가 나왔을까",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908174&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'어벤져스: 둠스데이' 400만·'듄: 파트 3' 100만 돌파",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924233"
     }
    ]
   },
@@ -1284,7 +1219,39 @@
    ]
   },
   {
-   "kw": "파트",
+   "kw": "인기",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "캐럴·시즌송 인기 예전 같지 않네…음원 차트 진입곡 40% 뚝",
+     "link": "https://www.yna.co.kr/view/AKR20261224145700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "인기 일드 '고독한 미식가' 성우 노다 게이이치 별세",
+     "link": "https://www.yna.co.kr/view/AKR20261222114200009"
+    },
+    {
+     "src": "한겨레",
+     "title": "입헌군주제·타임슬립·로판…올해 ‘말도 안 되는 이야기’ 인기 비결 있었네",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293530.html"
+    },
+    {
+     "src": "SBS",
+     "title": "새해에도 글로벌 인기…'K팝 아이돌' 해외서 새해맞이 나선다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909336&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "연하",
    "nsrc": 3,
    "srcs": [
     "뉴시스",
@@ -1295,23 +1262,55 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 400만명 돌파…'듄: 파트 3'은 100만 넘어",
-     "link": "https://www.yna.co.kr/view/AKR20261226017800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "LGU+, 장기고객 4천명에 '듄: 파트 3' IMAX 관람 선물",
-     "link": "https://www.yna.co.kr/view/AKR20261223031900017"
+     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
     },
     {
      "src": "동아일보",
-     "title": "‘듄: 파트 3’, 개봉 11일째 100만 돌파 [DA박스]",
-     "link": "https://sports.donga.com/ent/article/all/20261226/135269042/1"
+     "title": "한예슬, 7년째 드라마서 안 보이더니…♥10세 연하 남편과 “너무 행복해”",
+     "link": "https://sports.donga.com/ent/article/all/20261226/135269067/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "KCM, 15년 만에 결혼식 올리더니 넷째까지…♥9세 연하 아내 임신 4개월",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135265683/1"
     },
     {
      "src": "뉴시스",
-     "title": "'어벤져스: 둠스데이' 400만·'듄: 파트 3' 100만 돌파",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924233"
+     "title": "이문재, 오늘 10세 연하 일본인과 결혼…파혼 아픔 딛고",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924212"
+    }
+   ]
+  },
+  {
+   "kw": "년째",
+   "nsrc": 3,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
+     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
+    },
+    {
+     "src": "동아일보",
+     "title": "한예슬, 7년째 드라마서 안 보이더니…♥10세 연하 남편과 “너무 행복해”",
+     "link": "https://sports.donga.com/ent/article/all/20261226/135269067/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "유재석의 ‘놀면 뭐하니?’, 올해도 3억8000만원 기부…8년째 선행",
+     "link": "https://sports.donga.com/ent/article/all/20261225/135266135/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "12년째 앨범 공백 서태지 “기억력 감퇴 부모님 돌보는 중…기다리게 해 미안”",
+     "link": "https://www.hani.co.kr/arti/culture/music/1293669.html"
     }
    ]
   }
