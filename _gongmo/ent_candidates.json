@@ -1,6 +1,6 @@
 {
- "at": "2026-12-28 03:30",
- "nitems": 458,
+ "at": "2026-12-28 04:30",
+ "nitems": 460,
  "cands": [
   {
    "kw": "데뷔",
@@ -219,7 +219,7 @@
     "동아일보",
     "연합뉴스"
    ],
-   "n": 17,
+   "n": 18,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -306,6 +306,39 @@
      "src": "한국경제",
      "title": "[포토+] 키키, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
      "link": "https://www.hankyung.com/article/202612252622H"
+    }
+   ]
+  },
+  {
+   "kw": "올해의",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'호프' '가능한 사랑', 佛 르몽드 선정 올해의 영화",
+     "link": "https://www.yna.co.kr/view/AKR20261228002400085"
+    },
+    {
+     "src": "동아일보",
+     "title": "박서진 일냈다…신인상→최우수상→올해의 예능인상 (KBS 연예대상)",
+     "link": "https://sports.donga.com/ent/article/all/20261227/135269935/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "[2026 올해의 책②] AI 빛과 그림자 속에서도 반짝인 번역서 10권 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1293774.html"
+    },
+    {
+     "src": "한겨레",
+     "title": "[2026 올해의 책①] 사람과 사회에 주목한 국내서 10권 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1293772.html"
     }
    ]
   },
@@ -405,6 +438,39 @@
      "src": "조선일보",
      "title": "'♥백종원' 소유진, 첫눈에 신난 삼남매 공개…눈 뭉치며 겨울 만끽한 아이들 '흐뭇'",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MJQTMZLGGU3TQMBUGY4GKZJVGM/"
+    }
+   ]
+  },
+  {
+   "kw": "공연",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "더보이즈, 24∼27일 KSPO돔 공연…새 소속사서 첫 콘서트",
+     "link": "https://www.yna.co.kr/view/AKR20261224108400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'아프리카'·'로잔나' 美 밴드 토토, 내년 19년 만 내한 공연",
+     "link": "https://www.yna.co.kr/view/AKR20261223123700005"
+    },
+    {
+     "src": "SBS",
+     "title": "[스브스夜] '비서진' 리사, \"아빠 손 잡고 버진로드 들어가는 것이 꿈\"···라스베이거스 레지던시 공연 피날레",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910198&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "혁오·악뮤·해파·키키·패닉…올해의 음반·노래·공연",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924178"
     }
    ]
   },
@@ -735,38 +801,6 @@
    ]
   },
   {
-   "kw": "연하",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
-     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
-    },
-    {
-     "src": "뉴시스",
-     "title": "허경환, 9세 연하 예비 신부 공개…태명 '콩이'·러브스토리도 털어놔",
-     "link": "https://www.newsis.com/view/NISX20261227_0003924560"
-    },
-    {
-     "src": "뉴시스",
-     "title": "한예슬, 10살 연하 남편과 유럽行",
-     "link": "https://www.newsis.com/view/NISX20261227_0003924627"
-    },
-    {
-     "src": "조선일보",
-     "title": "허경환, 예비 신부♥는 '9살 연하' 마케팅업 종사자...\"미인이다\" 인정",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MVSWCNTEGNSDONLDMI3TQYRZGE/"
-    }
-   ]
-  },
-  {
    "kw": "가비",
    "nsrc": 3,
    "srcs": [
@@ -799,34 +833,34 @@
    ]
   },
   {
-   "kw": "미소",
+   "kw": "연하",
    "nsrc": 3,
    "srcs": [
-    "세계일보",
-    "조선일보",
-    "한국경제"
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
    ],
    "n": 5,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "[포토] 폴킴, '부드러운 미소~' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612273359H"
+     "src": "연합뉴스",
+     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
     },
     {
-     "src": "한국경제",
-     "title": "[포토] 장항준-윤종신-유재석, '기분 좋은 미소' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612263332H"
+     "src": "뉴시스",
+     "title": "허경환, 9세 연하 예비 신부 공개…태명 '콩이'·러브스토리도 털어놔",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924560"
     },
     {
-     "src": "세계일보",
-     "title": "[포토] 윤종훈 '매력적인 미소'",
-     "link": "https://www.segye.com/newsView/20261223518503"
+     "src": "뉴시스",
+     "title": "한예슬, 10살 연하 남편과 유럽行",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924627"
     },
     {
-     "src": "세계일보",
-     "title": "[포토] 소지섭 '김부장의 따뜻한 미소'",
-     "link": "https://www.segye.com/newsView/20261223518392"
+     "src": "조선일보",
+     "title": "허경환, 예비 신부♥는 '9살 연하' 마케팅업 종사자...\"미인이다\" 인정",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MVSWCNTEGNSDONLDMI3TQYRZGE/"
     }
    ]
   },
@@ -923,38 +957,6 @@
      "src": "SBS",
      "title": "\"에너지 가득 채우겠다\"…아이브, 내년 도쿄 국립경기장 입성",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909338&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "공연",
-   "nsrc": 3,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "더보이즈, 24∼27일 KSPO돔 공연…새 소속사서 첫 콘서트",
-     "link": "https://www.yna.co.kr/view/AKR20261224108400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'아프리카'·'로잔나' 美 밴드 토토, 내년 19년 만 내한 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261223123700005"
-    },
-    {
-     "src": "SBS",
-     "title": "[스브스夜] '비서진' 리사, \"아빠 손 잡고 버진로드 들어가는 것이 꿈\"···라스베이거스 레지던시 공연 피날레",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910198&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "조선일보",
-     "title": "'이혼·공연 무산' 고지용, 다사다난 2026년 마무리..되찾은 여유",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/MI3DSNBQGY3TSNZYMI4TQOJRME/"
     }
    ]
   },
@@ -1119,6 +1121,38 @@
    ]
   },
   {
+   "kw": "같은",
+   "nsrc": 3,
+   "srcs": [
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "‘트랜스 작가’의 기적 같은 쉰 이후 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1293692.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 키키, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612252622H"
+    },
+    {
+     "src": "조선일보",
+     "title": "홍진경, ‘시크미’ 장착..화보 같은 일상 속 ‘모델’ 자태",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MQ4WKZBTMM4TCMBWMY3DAZBUGQ/"
+    },
+    {
+     "src": "조선일보",
+     "title": "송가인 맞아? 살빠지니 안은진이 보여..인형 같은 미모 '깜짝'",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/27/GYYDCM3GHFRDMOBRMQ3DINRZMI/"
+    }
+   ]
+  },
+  {
    "kw": "예비",
    "nsrc": 3,
    "srcs": [
@@ -1260,33 +1294,6 @@
      "src": "조선일보",
      "title": "김영희 대상 소감, 정샘물도 울컥…“내가 들은 수상 소감 중 최고”",
      "link": "https://www.chosun.com/entertainments/enter_general/2026/12/27/GBSTEYJVG4ZTGY3DMI2TIYZXGA/"
-    }
-   ]
-  },
-  {
-   "kw": "눈물의",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "n": 3,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
-     "link": "https://www.yna.co.kr/view/AKR20261227002000005"
-    },
-    {
-     "src": "동아일보",
-     "title": "김영희, 눈물의 대상 수상 “지독하게 외로웠고 힘들었다” (KBS 연예대상)",
-     "link": "https://sports.donga.com/ent/article/all/20261227/135269701/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'말자할매' 김영희, 눈물의 KBS 첫 대상…\"경험만큼 두꺼운 책 없다\"(종합)",
-     "link": "https://www.newsis.com/view/NISX20261227_0003924519"
     }
    ]
   }
