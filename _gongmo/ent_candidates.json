@@ -1,6 +1,6 @@
 {
- "at": "2026-12-28 06:30",
- "nitems": 461,
+ "at": "2026-12-28 07:30",
+ "nitems": 463,
  "cands": [
   {
    "kw": "데뷔",
@@ -48,52 +48,12 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 17,
+   "n": 15,
    "headlines": [
     {
      "src": "동아일보",
      "title": "박서진, 신인상→최우수상→대상 후보…3년 만에 달라진 위상",
      "link": "https://sports.donga.com/ent/article/all/20261227/135270011/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "[종합] 김영희의 눈물 “나 자신을 미워하기도”…‘KBS 연예대상’ 대상",
-     "link": "https://sports.donga.com/ent/article/all/20261227/135269711/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "김영희, 눈물의 대상 수상 “지독하게 외로웠고 힘들었다” (KBS 연예대상)",
-     "link": "https://sports.donga.com/ent/article/all/20261227/135269701/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "“와…” ‘말자씨’ 트로피 들고 울었다…김영희, 첫 연예 대상",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293802.html"
-    }
-   ]
-  },
-  {
-   "kw": "김영희",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 15,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
-     "link": "https://www.yna.co.kr/view/AKR20261227002000005"
-    },
-    {
-     "src": "동아일보",
-     "title": "김영희, 눈물의 대상 수상 “지독하게 외로웠고 힘들었다” (KBS 연예대상)",
-     "link": "https://sports.donga.com/ent/article/all/20261227/135269701/1"
     },
     {
      "src": "한겨레",
@@ -104,6 +64,11 @@
      "src": "한국경제",
      "title": "김영희, 'KBS 연예대상' 대상…\"경험만큼 두꺼운 책 없다\" [종합]",
      "link": "https://www.hankyung.com/article/202612273372H"
+    },
+    {
+     "src": "SBS",
+     "title": "딸 되찾으려 모든 것 던진 아버지 열연…소지섭, '김부장'으로 대상 트로피",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908409&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -118,7 +83,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 11,
+   "n": 12,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -152,7 +117,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 27,
+   "n": 25,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -165,14 +130,82 @@
      "link": "https://sports.donga.com/ent/article/all/20261227/135269935/1"
     },
     {
-     "src": "동아일보",
-     "title": "[종합] 김영희의 눈물 “나 자신을 미워하기도”…‘KBS 연예대상’ 대상",
-     "link": "https://sports.donga.com/ent/article/all/20261227/135269711/1"
+     "src": "한국경제",
+     "title": "김영희, 'KBS 연예대상' 대상…\"경험만큼 두꺼운 책 없다\" [종합]",
+     "link": "https://www.hankyung.com/article/202612273372H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] 귀여운 아이들과 함께 등장한 '슈퍼맨이 돌아왔다' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612273362H"
+    }
+   ]
+  },
+  {
+   "kw": "김영희",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 14,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
+     "link": "https://www.yna.co.kr/view/AKR20261227002000005"
+    },
+    {
+     "src": "한겨레",
+     "title": "“와…” ‘말자씨’ 트로피 들고 울었다…김영희, 첫 연예 대상",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293802.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "김영희, 'KBS 연예대상' 대상…\"경험만큼 두꺼운 책 없다\" [종합]",
+     "link": "https://www.hankyung.com/article/202612273372H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] 정범균-김영희, '말자쇼' 사랑해 주셔서 감사합니다 (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263311H"
+    }
+   ]
+  },
+  {
+   "kw": "공연",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "더보이즈, 24∼27일 KSPO돔 공연…새 소속사서 첫 콘서트",
+     "link": "https://www.yna.co.kr/view/AKR20261224108400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'아프리카'·'로잔나' 美 밴드 토토, 내년 19년 만 내한 공연",
+     "link": "https://www.yna.co.kr/view/AKR20261223123700005"
     },
     {
      "src": "동아일보",
-     "title": "김영희, 눈물의 대상 수상 “지독하게 외로웠고 힘들었다” (KBS 연예대상)",
-     "link": "https://sports.donga.com/ent/article/all/20261227/135269701/1"
+     "title": "정기고, 연말 재즈 공연 성료…관객들과 특별한 만남",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135273875/1"
+    },
+    {
+     "src": "SBS",
+     "title": "[스브스夜] '비서진' 리사, \"아빠 손 잡고 버진로드 들어가는 것이 꿈\"···라스베이거스 레지던시 공연 피날레",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910198&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -211,39 +244,6 @@
    ]
   },
   {
-   "kw": "내년",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "n": 18,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "트와이스 미사모, 내년 일본서 도쿄 돔 등 8회 투어",
-     "link": "https://www.yna.co.kr/view/AKR20261225026100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
-     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "부산영상위 내년 사업계획 확정…기장 촬영소 연계 본격화",
-     "link": "https://www.yna.co.kr/view/AKR20261223150800051"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 제로베이스원, 내년 2월 새 월드투어",
-     "link": "https://www.yna.co.kr/view/AKR20261223146300005"
-    }
-   ]
-  },
-  {
    "kw": "허경환",
    "nsrc": 4,
    "srcs": [
@@ -252,7 +252,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 18,
+   "n": 19,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -277,6 +277,39 @@
    ]
   },
   {
+   "kw": "내년",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 17,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "트와이스 미사모, 내년 일본서 도쿄 돔 등 8회 투어",
+     "link": "https://www.yna.co.kr/view/AKR20261225026100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
+     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "부산영상위 내년 사업계획 확정…기장 촬영소 연계 본격화",
+     "link": "https://www.yna.co.kr/view/AKR20261223150800051"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 제로베이스원, 내년 2월 새 월드투어",
+     "link": "https://www.yna.co.kr/view/AKR20261223146300005"
+    }
+   ]
+  },
+  {
    "kw": "크리스마",
    "nsrc": 4,
    "srcs": [
@@ -285,7 +318,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 10,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -438,39 +471,6 @@
      "src": "조선일보",
      "title": "'♥백종원' 소유진, 첫눈에 신난 삼남매 공개…눈 뭉치며 겨울 만끽한 아이들 '흐뭇'",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MJQTMZLGGU3TQMBUGY4GKZJVGM/"
-    }
-   ]
-  },
-  {
-   "kw": "공연",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "더보이즈, 24∼27일 KSPO돔 공연…새 소속사서 첫 콘서트",
-     "link": "https://www.yna.co.kr/view/AKR20261224108400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'아프리카'·'로잔나' 美 밴드 토토, 내년 19년 만 내한 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261223123700005"
-    },
-    {
-     "src": "SBS",
-     "title": "[스브스夜] '비서진' 리사, \"아빠 손 잡고 버진로드 들어가는 것이 꿈\"···라스베이거스 레지던시 공연 피날레",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910198&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "혁오·악뮤·해파·키키·패닉…올해의 음반·노래·공연",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924178"
     }
    ]
   },
@@ -777,7 +777,7 @@
     "동아일보",
     "연합뉴스"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -894,6 +894,38 @@
      "src": "조선일보",
      "title": "\"이세희 닮은, 9살 연하 마케팅女\" 허경환, AI 의심 속 '007작전' ♥story싹 공개 [종합]",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GM4TSMBXMY3WCZBUGM4TCZJRGQ/"
+    }
+   ]
+  },
+  {
+   "kw": "고백",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "허성태 “누나, 8만 원만”…무명 시절 생활고 고백 (니돈내산)",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135273893/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'신보 공백 12년' 서태지, 부모 돌봄 근황 고백…은퇴엔 선 긋고 작업 재개 여지",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909149&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이상순, 미주신경 기능 저하 후유증 고백 \"아직 괜찮지 않아\"",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924960"
+    },
+    {
+     "src": "뉴시스",
+     "title": "정지소, 母 재혼 고백 \"남동생과 성 달라\"",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924629"
     }
    ]
   },
@@ -1122,38 +1154,6 @@
    ]
   },
   {
-   "kw": "눈물",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[종합] 김영희의 눈물 “나 자신을 미워하기도”…‘KBS 연예대상’ 대상",
-     "link": "https://sports.donga.com/ent/article/all/20261227/135269711/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "강소라, 투바투 영상에 눈물",
-     "link": "https://www.newsis.com/view/NISX20261227_0003924662"
-    },
-    {
-     "src": "조선일보",
-     "title": "[전문] ‘대상’ 김영희, 축하 문자에 또 눈물…10살 연하 ♥남편은 때아닌 생색 \"기도 보람있네\"",
-     "link": "https://www.chosun.com/entertainments/celebrity/2026/12/27/HE3DQYJSGVQWGOJUHA2GENRZME/"
-    },
-    {
-     "src": "조선일보",
-     "title": "이효리 “개싸움 말리다 손 부러져, 지금도 셋째 손톱 없다”…뜻밖 선물에 눈물 왈칵",
-     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/27/HE2TEMRWMZRTMODFGEYDIZBZHE/"
-    }
-   ]
-  },
-  {
    "kw": "같은",
    "nsrc": 3,
    "srcs": [
@@ -1250,10 +1250,10 @@
    ]
   },
   {
-   "kw": "박진영",
+   "kw": "출격",
    "nsrc": 3,
    "srcs": [
-    "뉴시스",
+    "SBS",
     "동아일보",
     "연합뉴스"
    ],
@@ -1261,18 +1261,18 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "박진영, 연말 콘서트 마쳐…\"환갑에 전성기 퍼포먼스 목표\"",
-     "link": "https://www.yna.co.kr/view/AKR20261227032900005"
+     "title": "[2027 가요계] SM·YG·JYP 신인 출격…뉴진스 3년 만에 컴백",
+     "link": "https://www.yna.co.kr/view/AKR20261222082000005"
     },
     {
      "src": "동아일보",
-     "title": "환갑 전성기 선언한 박진영, 전설이 아닌 ‘현역’으로 남는 법",
-     "link": "https://sports.donga.com/ent/article/all/20261227/135271683/1"
+     "title": "아이쇼스피드·롱샷 뭉친다…‘역주행’ 베스티도 출격 (MBC 가요대제전)",
+     "link": "https://sports.donga.com/ent/article/all/20261227/135270474/1"
     },
     {
-     "src": "뉴시스",
-     "title": "JYP 박진영 \"5년간 제 전성기 드리겠다\"",
-     "link": "https://www.newsis.com/view/NISX20261227_0003924563"
+     "src": "SBS",
+     "title": "'악마 판사' 박신혜, 이번엔 김건우와 정의 구현…'지옥에서 온 판사2' 출격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907954&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
