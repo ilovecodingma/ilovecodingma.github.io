@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-28 12:00",
+ "updated": "2026-12-28 13:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -18166,7 +18166,7 @@
    "expires": ""
   },
   {
-   "query": "모두의 AI 출시",
+   "query": "모두의 AI 사용법",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -18175,7 +18175,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/modu-ai-launch-dec-15-train-booking-guide/",
-   "registered": "2026-12-10",
+   "registered": "2026-12-28",
    "expires": ""
   },
   {
