@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-28 08:00",
+ "updated": "2026-12-28 09:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -9417,7 +9417,7 @@
    "expires": ""
   },
   {
-   "query": "실업급여 수급 조건",
+   "query": "실업급여 조건",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -9426,7 +9426,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/unemployment-benefit-conditions/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-28",
    "expires": ""
   },
   {
@@ -10431,19 +10431,6 @@
    "expires": ""
   },
   {
-   "query": "실업급여 금액·기간",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/unemployment-benefit-amount-period/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "행복주택",
    "tier": "장기",
    "signal": [
@@ -10977,7 +10964,7 @@
    "expires": ""
   },
   {
-   "query": "양도세 2주택 비과세 특례",
+   "query": "일시적 2주택 비과세",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -10986,7 +10973,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/temporary-two-homes-marriage-inheritance-cgt/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-28",
    "expires": ""
   },
   {
@@ -12524,7 +12511,7 @@
    "expires": ""
   },
   {
-   "query": "2027 실업급여 상하한액",
+   "query": "2027년 실업급여 금액",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -12533,7 +12520,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/unemployment-benefit-cap-floor-2027/",
-   "registered": "2026-11-05",
+   "registered": "2026-12-28",
    "expires": ""
   },
   {
@@ -25872,6 +25859,19 @@
    "status": "작성",
    "page": "/money/tools/teacher-pay-step-calculator/",
    "registered": "2026-12-10",
+   "expires": ""
+  },
+  {
+   "query": "실업급여 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/unemployment/",
+   "registered": "2026-12-28",
    "expires": ""
   },
   {

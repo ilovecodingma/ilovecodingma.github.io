@@ -5602,7 +5602,7 @@ def calc_pages():
                     '<aside class="cc-out" aria-live="polite"><div class="cc-hero"><span class="cc-hl" id="ch-l"></span><b class="cc-hv" id="ch-v"></b></div><dl class="cc-list" id="co"></dl>'
                     '<details><summary>계산 과정 보기</summary><ul id="cs"></ul></details></aside></div>'
                     '<div class="cc-bar" id="cbar"><span></span><b></b></div>'
-                    '<p class="note">참고용 계산이야. 실제 금액은 사업장 규정·계약·공식 안내에 따라 달라질 수 있어.</p>'
+                    '<p class="note">참고용 계산입니다. 실제 금액은 사업장 규정과 계약, 공식 안내에 따라 달라질 수 있습니다.</p>'
                     + '<div class="cc-sec">' + secs + '</div>' + (f'<p class="hm-links">{rel}</p>' if rel else '') + css + js)
             ld_ = {'@context': 'https://schema.org', '@graph': [{'@type': 'WebApplication', 'name': C['name'], 'url': SITE + p_, 'applicationCategory': 'FinanceApplication', 'operatingSystem': 'Web', 'inLanguage': 'ko',
                                                                     'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'KRW'}}] + ([fld_] if fld_ else [])}
@@ -5613,11 +5613,13 @@ def calc_pages():
     old = [('salary', '연봉 실수령액 계산기'), ('severance', '퇴직금 계산기'), ('unemployment', '실업급여 계산기'), ('loan', '대출 이자 계산기'), ('pension', '연금저축·IRP 세액공제 계산기'),
            ('dividend', '배당 계산기'), ('stocktax', '주식 세금 계산기'), ('fx', '환율 계산기')]
     for k_, n_ in old:
+        if os.path.exists(os.path.join(CALC_DIR, k_ + '.json')):   # 새 규격(calcs)으로 옮긴 계산기는 위에서 이미 나열
+            continue
         if os.path.exists(os.path.join(ROOT, 'money', 'tools', k_, 'index.html')):
-            cards = f'<li><a href="/money/tools/{k_}/"><b>🧮 {E(n_)}</b><span>{E(n_)} — 입력하면 바로 계산돼</span></a></li>' + cards
+            cards = f'<li><a href="/money/tools/{k_}/"><b>🧮 {E(n_)}</b><span>{E(n_)}</span></a></li>' + cards
     if cards:
-        page('/money/tools/', '계산기 모음 2026 — 연봉 실수령액·퇴직금·주휴수당·실업급여', '연봉 실수령액, 퇴직금, 실업급여, 주휴수당 같은 돈 계산을 숫자만 넣으면 바로 해 주는 계산기 모음이야. 기준일과 공식 근거도 적었어.',
-             f'<p class="bc"><a href="/">홈</a> › 계산기</p><h1>🧮 계산기 모음</h1><p>숫자만 넣으면 바로 계산돼. 계산 방법과 공식 근거는 각 계산기 아래에 있어.</p><p>물건 값을 비교할 때는 <a href="/price/">최저가 찾기</a>에서 새 상품 판매처와 중고 장터를 한 번에 조회할 수 있어.</p><ul class="gm-g">{cards}</ul>',
+        page('/money/tools/', '계산기 모음 2026 — 연봉 실수령액·퇴직금·주휴수당·실업급여', '연봉 실수령액, 퇴직금, 실업급여, 주휴수당 같은 돈 계산을 숫자만 넣어 바로 해 볼 수 있는 계산기 모음입니다. 기준일과 공식 근거도 적었습니다.',
+             f'<p class="bc"><a href="/">홈</a> › 계산기</p><h1>🧮 계산기 모음</h1><p>숫자만 넣으면 바로 계산합니다. 계산 방법과 공식 근거는 각 계산기 아래에 있어.</p><p>물건 값을 비교할 때는 <a href="/price/">최저가 찾기</a>에서 새 상품 판매처와 중고 장터를 한 번에 조회할 수 있어.</p><ul class="gm-g">{cards}</ul>',
              [('루리 줍줍', '/'), ('계산기', '/money/tools/')])
         urls.append('/money/tools/')
     try:   # 최저가 찾기(11/10) — 화면만 여기서 만들고 조회는 따로 둔 Worker(worker_price)가 한다. 실패해도 빌드는 간다.
@@ -6983,13 +6985,15 @@ def tool_pages():
     urls = []
     TOOL_HELP.update(TOOL_HELP_NEW)
     for k, (n, d) in TOOLS.items():
+        if os.path.exists(os.path.join(CALC_DIR, k + '.json')):   # 새 규격(calcs/<k>.json)으로 옮긴 계산기는 calc_pages 가 만든다 (2026-12-28)
+            continue
         others = ''.join(f'<a href="/money/tools/{k2}/">{E(n2)}</a>' for k2, (n2, _) in TOOLS.items() if k2 != k)
         tt = TOOL_T.get(k, f'{n} — 2026 기준 간단 계산')
         fq = TOOL_FAQ.get(k, [])
         ld = {'@context': 'https://schema.org', '@graph': [{'@type': 'WebApplication', 'name': tt, 'url': f'{SITE}/money/tools/{k}/', 'applicationCategory': 'FinanceApplication', 'operatingSystem': 'Any', 'inLanguage': 'ko', 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'KRW'}, 'description': d}]
               + ([{'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in fq]}] if fq else [])}
         extra = (('<h2>자주 묻는 질문</h2>' + ''.join(f'<details class="faq"><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in fq)) if fq else '') \
-            + f'<p class="note">기준일 {TOOL_DATE.get(k, "2026-10-18")} · 출처: {TOOL_SRC.get(k, "")}. 참고용 계산이야. 실제 금액은 해당 기관 안내로 확인해.</p>' + rel_block(*TOOL_REL.get(k, ('', [])))
+            + f'<p class="note">기준일 {TOOL_DATE.get(k, "2026-10-18")} · 출처: {TOOL_SRC.get(k, "")}. 참고용 계산입니다. 실제 금액은 해당 기관 안내를 따릅니다.</p>' + rel_block(*TOOL_REL.get(k, ('', [])))
         page(f'/money/tools/{k}/', tt, d,
              f'<p class="bc"><a href="/">홈</a> › <a href="/analyst/">머니</a> › {E(n)}</p><h1>🧮 {E(tt)}</h1><p>{E(d)}</p>'
              f'<section id="mtool" data-tool="{k}"><noscript>자바스크립트가 필요해.</noscript></section>{TOOL_HELP.get(k, '')}{extra}<p class="hm-links">{others}<a href="/money/policy/">🏛️ 근거: 투자 정책 정리</a></p>'
