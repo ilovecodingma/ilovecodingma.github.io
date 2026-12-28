@@ -1,7 +1,79 @@
 {
- "at": "2026-12-28 19:30",
+ "at": "2026-12-28 20:30",
  "nitems": 514,
  "cands": [
+  {
+   "kw": "내년",
+   "nsrc": 7,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 32,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "KBS, 내년 설 특집공연 핑클 컴백쇼 개최…'나우핑클'",
+     "link": "https://www.yna.co.kr/view/AKR20261228107000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "더보이즈 영훈, 내년 2월 입대…\"더 건강해질 수 있는 시간\"",
+     "link": "https://www.yna.co.kr/view/AKR20261228069000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "SM 신인 보이그룹 익스틴스, 내년 1월 11일 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261228038800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "허남준·장근석·박희순의 생존 복수극…'화폐개혁' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261228031900005"
+    }
+   ]
+  },
+  {
+   "kw": "선물",
+   "nsrc": 7,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 12,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "LGU+, 장기고객 4천명에 '듄: 파트 3' IMAX 관람 선물",
+     "link": "https://www.yna.co.kr/view/AKR20261223031900017"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] 악뮤, 환아 45명에게 특별한 선물…1억 기부까지",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135276552/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 키키, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612252622H"
+    },
+    {
+     "src": "세계일보",
+     "title": "120억 펜트하우스 장윤정, 집에 냉장고만 5대…“선물 보관용 따로 있어”",
+     "link": "https://www.segye.com/newsView/20261228506563"
+    }
+   ]
+  },
   {
    "kw": "에이티즈",
    "nsrc": 7,
@@ -39,77 +111,6 @@
    ]
   },
   {
-   "kw": "선물",
-   "nsrc": 7,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "LGU+, 장기고객 4천명에 '듄: 파트 3' IMAX 관람 선물",
-     "link": "https://www.yna.co.kr/view/AKR20261223031900017"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 악뮤, 환아 45명에게 특별한 선물…1억 기부까지",
-     "link": "https://sports.donga.com/ent/article/all/20261228/135276552/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 키키, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612252622H"
-    },
-    {
-     "src": "세계일보",
-     "title": "120억 펜트하우스 장윤정, 집에 냉장고만 5대…“선물 보관용 따로 있어”",
-     "link": "https://www.segye.com/newsView/20261228506563"
-    }
-   ]
-  },
-  {
-   "kw": "내년",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 30,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "KBS, 내년 설 특집공연 핑클 컴백쇼 개최…'나우핑클'",
-     "link": "https://www.yna.co.kr/view/AKR20261228107000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "더보이즈 영훈, 내년 2월 입대…\"더 건강해질 수 있는 시간\"",
-     "link": "https://www.yna.co.kr/view/AKR20261228069000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "SM 신인 보이그룹 익스틴스, 내년 1월 11일 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261228038800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "허남준·장근석·박희순의 생존 복수극…'화폐개혁' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261228031900005"
-    }
-   ]
-  },
-  {
    "kw": "데뷔",
    "nsrc": 6,
    "srcs": [
@@ -120,7 +121,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 18,
+   "n": 19,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -145,36 +146,36 @@
    ]
   },
   {
-   "kw": "허경환",
+   "kw": "연예대상",
    "nsrc": 5,
    "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
+    "동아일보",
+    "연합뉴스",
     "조선일보",
-    "헤럴드경제"
+    "한겨레",
+    "한국경제"
    ],
-   "n": 13,
+   "n": 24,
    "headlines": [
     {
-     "src": "세계일보",
-     "title": "허경환, 서장훈에 축의금 5억 요구…김광규 “난 30만원 이상 안 해”",
-     "link": "https://www.segye.com/newsView/20261228505544"
+     "src": "연합뉴스",
+     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
+     "link": "https://www.yna.co.kr/view/AKR20261227002000005"
     },
     {
-     "src": "세계일보",
-     "title": "‘47세 예비 아빠’ 허경환, 미모의 9세 연하 예비신부 공개…“현명하고 예쁜 사람”",
-     "link": "https://www.segye.com/newsView/20261228501866"
+     "src": "동아일보",
+     "title": "[공식] 유재석vs이서진vs지석진, ‘2026 SBS 연예대상’ 후보 6인 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135279771/1"
     },
     {
-     "src": "헤럴드경제",
-     "title": "‘결혼·임신’ 허경환, 9세 연하 예비 신부 공개…알고보니 배우 닮은꼴",
-     "link": "https://biz.heraldcorp.com/article/10981247"
+     "src": "한겨레",
+     "title": "연예대상은 시들한데…실내화 신고 수다 떤 ‘핑계고’ 시상식 돌풍 비결",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293979.html"
     },
     {
-     "src": "SBS",
-     "title": "\"3년 동안 한 번도 안 불렀다\"…'틈만나면' 첫 출격 허경환, 섭섭함 토로",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911915&plink=RSSLINK&cooper=RSSREADER"
+     "src": "한국경제",
+     "title": "김영희, 'KBS 연예대상' 대상…\"경험만큼 두꺼운 책 없다\" [종합]",
+     "link": "https://www.hankyung.com/article/202612273372H"
     }
    ]
   },
@@ -188,7 +189,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -247,74 +248,6 @@
    ]
   },
   {
-   "kw": "악뮤",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "악뮤 소속사 영감의 샘터, 전남대어린이병원에 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261228099200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 악뮤, 환아 45명에게 특별한 선물…1억 기부까지",
-     "link": "https://sports.donga.com/ent/article/all/20261228/135276552/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "악뮤 이수현, 인스타 계정 폭파 선언 “평생 유행 쫓아가며 못살아”",
-     "link": "https://biz.heraldcorp.com/article/10981331"
-    },
-    {
-     "src": "뉴시스",
-     "title": "악뮤 이찬혁 \"새 회사 차려 감사한 한 해\"",
-     "link": "https://www.newsis.com/view/NISX20261228_0003926579"
-    }
-   ]
-  },
-  {
-   "kw": "연하",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
-     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
-    },
-    {
-     "src": "세계일보",
-     "title": "‘47세 예비 아빠’ 허경환, 미모의 9세 연하 예비신부 공개…“현명하고 예쁜 사람”",
-     "link": "https://www.segye.com/newsView/20261228501866"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘결혼·임신’ 허경환, 9세 연하 예비 신부 공개…알고보니 배우 닮은꼴",
-     "link": "https://biz.heraldcorp.com/article/10981247"
-    },
-    {
-     "src": "뉴시스",
-     "title": "주영훈, 12살 연하 이윤미에 어떻게 다가갔나…\"싸이월드 검색\"",
-     "link": "https://www.newsis.com/view/NISX20261228_0003926453"
-    }
-   ]
-  },
-  {
    "kw": "해명",
    "nsrc": 5,
    "srcs": [
@@ -345,40 +278,6 @@
      "src": "뉴시스",
      "title": "[엔터, 지금 뉴시스] 시끌시끌한 연예계?…폭로·해명·사과 릴레이",
      "link": "https://www.newsis.com/view/NISX20261228_0003926382"
-    }
-   ]
-  },
-  {
-   "kw": "컴백",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[2027 가요계] SM·YG·JYP 신인 출격…뉴진스 3년 만에 컴백",
-     "link": "https://www.yna.co.kr/view/AKR20261222082000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "핑클, 22년 만 완전체 컴백 준비…KBS '핑클컴퍼니' 내달 첫선",
-     "link": "https://www.yna.co.kr/view/AKR20261223054100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "핑클 완전체 컴백, 내년 1월 ‘핑클컴퍼니’→‘나우핑클’까지",
-     "link": "https://sports.donga.com/ent/article/all/20261228/135277213/1"
-    },
-    {
-     "src": "SBS",
-     "title": "뉴진스 해린, 2인조 컴백 앞두고 밝힌 속내 \"나 자신을 믿겠다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912312&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -417,6 +316,40 @@
    ]
   },
   {
+   "kw": "연하",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘47세 예비 아빠’ 허경환, 미모의 9세 연하 예비신부 공개…“현명하고 예쁜 사람”",
+     "link": "https://www.segye.com/newsView/20261228501866"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘결혼·임신’ 허경환, 9세 연하 예비 신부 공개…알고보니 배우 닮은꼴",
+     "link": "https://biz.heraldcorp.com/article/10981247"
+    },
+    {
+     "src": "뉴시스",
+     "title": "주영훈, 12살 연하 이윤미에 어떻게 다가갔나…\"싸이월드 검색\"",
+     "link": "https://www.newsis.com/view/NISX20261228_0003926453"
+    }
+   ]
+  },
+  {
    "kw": "출격",
    "nsrc": 5,
    "srcs": [
@@ -451,40 +384,6 @@
    ]
   },
   {
-   "kw": "예비",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "‘47세 예비 아빠’ 허경환, 미모의 9세 연하 예비신부 공개…“현명하고 예쁜 사람”",
-     "link": "https://www.segye.com/newsView/20261228501866"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘결혼·임신’ 허경환, 9세 연하 예비 신부 공개…알고보니 배우 닮은꼴",
-     "link": "https://biz.heraldcorp.com/article/10981247"
-    },
-    {
-     "src": "SBS",
-     "title": "‘결혼 발표’ 허경환, 결혼 비하인드 최초 공개! 베일에 싸인 예비 신부의 정체는?",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909708&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "허경환, 9세 연하 예비 신부 공개…태명 '콩이'·러브스토리도 털어놔",
-     "link": "https://www.newsis.com/view/NISX20261227_0003924560"
-    }
-   ]
-  },
-  {
    "kw": "정가네",
    "nsrc": 4,
    "srcs": [
@@ -493,7 +392,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 27,
+   "n": 24,
    "headlines": [
     {
      "src": "동아일보",
@@ -518,72 +417,6 @@
    ]
   },
   {
-   "kw": "연예대상",
-   "nsrc": 4,
-   "srcs": [
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 24,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
-     "link": "https://www.yna.co.kr/view/AKR20261227002000005"
-    },
-    {
-     "src": "한겨레",
-     "title": "연예대상은 시들한데…실내화 신고 수다 떤 ‘핑계고’ 시상식 돌풍 비결",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293979.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "김영희, 'KBS 연예대상' 대상…\"경험만큼 두꺼운 책 없다\" [종합]",
-     "link": "https://www.hankyung.com/article/202612273372H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토] 귀여운 아이들과 함께 등장한 '슈퍼맨이 돌아왔다' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612273362H"
-    }
-   ]
-  },
-  {
-   "kw": "기부",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "악뮤 소속사 영감의 샘터, 전남대어린이병원에 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261228099200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'놀면 뭐하니?', 8년 연속 기부…올해 수익금 3억8천만원 전달",
-     "link": "https://www.yna.co.kr/view/AKR20261225038300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "신민아, 연말 맞아 총 2억6천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261224135600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
-     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
-    }
-   ]
-  },
-  {
    "kw": "류승룡",
    "nsrc": 4,
    "srcs": [
@@ -592,7 +425,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 12,
+   "n": 11,
    "headlines": [
     {
      "src": "동아일보",
@@ -617,35 +450,35 @@
    ]
   },
   {
-   "kw": "억원",
+   "kw": "허경환",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
     "세계일보",
-    "연합뉴스",
-    "조선일보"
+    "헤럴드경제"
    ],
    "n": 10,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "악뮤 소속사 영감의 샘터, 전남대어린이병원에 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261228099200005"
+     "src": "세계일보",
+     "title": "허경환, 서장훈에 축의금 5억 요구…김광규 “난 30만원 이상 안 해”",
+     "link": "https://www.segye.com/newsView/20261228505544"
     },
     {
-     "src": "연합뉴스",
-     "title": "[게시판] 빅뱅 대성, 고려대의료원에 2억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261224045400530"
+     "src": "세계일보",
+     "title": "‘47세 예비 아빠’ 허경환, 미모의 9세 연하 예비신부 공개…“현명하고 예쁜 사람”",
+     "link": "https://www.segye.com/newsView/20261228501866"
     },
     {
-     "src": "연합뉴스",
-     "title": "방미통위, 전업 크리에이터 육성해 16억원 매출 성과",
-     "link": "https://www.yna.co.kr/view/AKR20261223130500017"
+     "src": "헤럴드경제",
+     "title": "‘결혼·임신’ 허경환, 9세 연하 예비 신부 공개…알고보니 배우 닮은꼴",
+     "link": "https://biz.heraldcorp.com/article/10981247"
     },
     {
-     "src": "연합뉴스",
-     "title": "영진위 내년 사업비 1천89억원 역대 최대…올해보다 23.4%↑",
-     "link": "https://www.yna.co.kr/view/AKR20261222075000005"
+     "src": "SBS",
+     "title": "\"3년 동안 한 번도 안 불렀다\"…'틈만나면' 첫 출격 허경환, 섭섭함 토로",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911915&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -683,6 +516,39 @@
    ]
   },
   {
+   "kw": "가득",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토] 황서현, '사랑스러운 매력 가득~' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612273358H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] 인순이, '언제나 존재감 가득' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263327H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] A2O 라이트, '깜찍함 가득~' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612252620H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] A2O 소울, '등장만으로 무대 가득~' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612252618H"
+    }
+   ]
+  },
+  {
    "kw": "어벤져스",
    "nsrc": 4,
    "srcs": [
@@ -712,39 +578,6 @@
      "src": "SBS",
      "title": "'어벤져스: 둠스데이', 2주 연속 주말 박스오피스 1위…500만 돌파 눈앞",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911956&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "공연",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "더보이즈, 24∼27일 KSPO돔 공연…새 소속사서 첫 콘서트",
-     "link": "https://www.yna.co.kr/view/AKR20261224108400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'아프리카'·'로잔나' 美 밴드 토토, 내년 19년 만 내한 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261223123700005"
-    },
-    {
-     "src": "SBS",
-     "title": "[스브스夜] '비서진' 리사, \"아빠 손 잡고 버진로드 들어가는 것이 꿈\"···라스베이거스 레지던시 공연 피날레",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910198&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "61세 이승환, 공연에 관한 소신 밝혀 \"재미없는 공연 죄악\"",
-     "link": "https://www.newsis.com/view/NISX20261228_0003926090"
     }
    ]
   },
@@ -782,101 +615,35 @@
    ]
   },
   {
-   "kw": "가득",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "[포토] 황서현, '사랑스러운 매력 가득~' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612273358H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토] 인순이, '언제나 존재감 가득' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612263327H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] A2O 라이트, '깜찍함 가득~' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612252620H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] A2O 소울, '등장만으로 무대 가득~' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612252618H"
-    }
-   ]
-  },
-  {
-   "kw": "핑클",
+   "kw": "악뮤",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
     "연합뉴스",
-    "조선일보"
+    "헤럴드경제"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "KBS, 내년 설 특집공연 핑클 컴백쇼 개최…'나우핑클'",
-     "link": "https://www.yna.co.kr/view/AKR20261228107000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "핑클, 22년 만 완전체 컴백 준비…KBS '핑클컴퍼니' 내달 첫선",
-     "link": "https://www.yna.co.kr/view/AKR20261223054100005"
+     "title": "악뮤 소속사 영감의 샘터, 전남대어린이병원에 1억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261228099200005"
     },
     {
      "src": "동아일보",
-     "title": "핑클 완전체 컴백, 내년 1월 ‘핑클컴퍼니’→‘나우핑클’까지",
-     "link": "https://sports.donga.com/ent/article/all/20261228/135277213/1"
+     "title": "[공식] 악뮤, 환아 45명에게 특별한 선물…1억 기부까지",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135276552/1"
     },
     {
-     "src": "동아일보",
-     "title": "[공식] 핑클 컴백쇼 ‘나우핑클’, 27년 1월 21일 개최",
-     "link": "https://sports.donga.com/ent/article/all/20261228/135277053/1"
-    }
-   ]
-  },
-  {
-   "kw": "새해",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "KBS, 새해 뉴스 전면 개편…'뉴스9' 평일 이소정·김승휘 진행",
-     "link": "https://www.yna.co.kr/view/AKR20261228082100005"
+     "src": "헤럴드경제",
+     "title": "악뮤 이수현, 인스타 계정 폭파 선언 “평생 유행 쫓아가며 못살아”",
+     "link": "https://biz.heraldcorp.com/article/10981331"
     },
     {
-     "src": "연합뉴스",
-     "title": "스키즈·한로로부터 마룬5까지…새해 벽두부터 풍성한 콘서트",
-     "link": "https://www.yna.co.kr/view/AKR20261226050800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "스트레이 키즈·아이들, 美 CNN 새해 전야 특집 방송 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261224051800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "성시경은 무대서 해 넘기고, 스키즈는 새해 첫날부터 고척돔",
-     "link": "https://sports.donga.com/ent/article/all/20261228/135276163/1"
+     "src": "뉴시스",
+     "title": "악뮤 이찬혁 \"새 회사 차려 감사한 한 해\"",
+     "link": "https://www.newsis.com/view/NISX20261228_0003926579"
     }
    ]
   },
@@ -980,101 +747,68 @@
    ]
   },
   {
-   "kw": "코르티스",
+   "kw": "공연",
    "nsrc": 4,
    "srcs": [
     "SBS",
+    "뉴시스",
     "연합뉴스",
-    "조선일보",
-    "한국경제"
+    "조선일보"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261225026251005"
+     "title": "더보이즈, 24∼27일 KSPO돔 공연…새 소속사서 첫 콘서트",
+     "link": "https://www.yna.co.kr/view/AKR20261224108400005"
     },
     {
      "src": "연합뉴스",
-     "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
-     "link": "https://www.yna.co.kr/view/AKR20261225026200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "코르티스 성현, 무릎 부상…안무 없이 연말 무대 소화",
-     "link": "https://www.yna.co.kr/view/AKR20261222173400005"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 코르티스, '개성 넘치는 스타일' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612252597H"
-    }
-   ]
-  },
-  {
-   "kw": "나우핑클",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "KBS, 내년 설 특집공연 핑클 컴백쇼 개최…'나우핑클'",
-     "link": "https://www.yna.co.kr/view/AKR20261228107000005"
-    },
-    {
-     "src": "동아일보",
-     "title": "핑클 완전체 컴백, 내년 1월 ‘핑클컴퍼니’→‘나우핑클’까지",
-     "link": "https://sports.donga.com/ent/article/all/20261228/135277213/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 핑클 컴백쇼 ‘나우핑클’, 27년 1월 21일 개최",
-     "link": "https://sports.donga.com/ent/article/all/20261228/135277053/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "핑클, 22년 만에 완전체 컴백…KBS 설 특집 '나우핑클' 출격",
-     "link": "https://www.newsis.com/view/NISX20261228_0003926000"
-    }
-   ]
-  },
-  {
-   "kw": "법적",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "에이티즈 소속사, 멤버 열애설에 \"허위 사실 유포 법적 대응\"",
-     "link": "https://www.yna.co.kr/view/AKR20261228080400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'방송콘텐츠 제작역량평가 법적 근거 마련' 방송법 개정안 추진",
-     "link": "https://www.yna.co.kr/view/AKR20261223076500017"
-    },
-    {
-     "src": "세계일보",
-     "title": "에이티즈 산, 반복되는 열애설에 결국 입 열었다…소속사 “무관용 법적 대응”",
-     "link": "https://www.segye.com/newsView/20261228502342"
+     "title": "'아프리카'·'로잔나' 美 밴드 토토, 내년 19년 만 내한 공연",
+     "link": "https://www.yna.co.kr/view/AKR20261223123700005"
     },
     {
      "src": "SBS",
-     "title": "에이티즈 산, 열애설 직접 부인…소속사도 \"허위 사실 유포 법적 대응\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912537&plink=RSSLINK&cooper=RSSREADER"
+     "title": "[스브스夜] '비서진' 리사, \"아빠 손 잡고 버진로드 들어가는 것이 꿈\"···라스베이거스 레지던시 공연 피날레",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910198&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "61세 이승환, 공연에 관한 소신 밝혀 \"재미없는 공연 죄악\"",
+     "link": "https://www.newsis.com/view/NISX20261228_0003926090"
+    }
+   ]
+  },
+  {
+   "kw": "촬영",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "박서진, 민화 전시에 사진 촬영 지원까지…팬♥ 터졌다",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135279823/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘정가네’ 감독 “소와 함께 하는 촬영, ‘소고기 회식 금지령’ 내렸다”",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135277665/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘정가네’ 옹성우 “촬영 마치고 군대까지 다녀와…오래 기다린 만큼 개봉 기뻐”",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135277525/1"
+    },
+    {
+     "src": "SBS",
+     "title": "염정아X문가영, 투톱 스릴러로 만났다…'투피스' 촬영 시작",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911968&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -1145,6 +879,39 @@
    ]
   },
   {
+   "kw": "컴백",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[2027 가요계] SM·YG·JYP 신인 출격…뉴진스 3년 만에 컴백",
+     "link": "https://www.yna.co.kr/view/AKR20261222082000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "핑클, 22년 만 완전체 컴백 준비…KBS '핑클컴퍼니' 내달 첫선",
+     "link": "https://www.yna.co.kr/view/AKR20261223054100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "핑클 완전체 컴백, 내년 1월 ‘핑클컴퍼니’→‘나우핑클’까지",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135277213/1"
+    },
+    {
+     "src": "SBS",
+     "title": "뉴진스 해린, 2인조 컴백 앞두고 밝힌 속내 \"나 자신을 믿겠다\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912312&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "김영희",
    "nsrc": 4,
    "srcs": [
@@ -1174,39 +941,6 @@
      "src": "한국경제",
      "title": "[포토] 정범균-김영희, '말자쇼' 사랑해 주셔서 감사합니다 (KBS 연예대상)",
      "link": "https://www.hankyung.com/article/202612263311H"
-    }
-   ]
-  },
-  {
-   "kw": "촬영",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘정가네’ 감독 “소와 함께 하는 촬영, ‘소고기 회식 금지령’ 내렸다”",
-     "link": "https://sports.donga.com/ent/article/all/20261228/135277665/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘정가네’ 옹성우 “촬영 마치고 군대까지 다녀와…오래 기다린 만큼 개봉 기뻐”",
-     "link": "https://sports.donga.com/ent/article/all/20261228/135277525/1"
-    },
-    {
-     "src": "SBS",
-     "title": "염정아X문가영, 투톱 스릴러로 만났다…'투피스' 촬영 시작",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911968&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "서장훈, 크리스마스 없는 인생 \"선수 때는 경기, 은퇴 후엔 촬영\"",
-     "link": "https://www.newsis.com/view/NISX20261228_0003925301"
     }
    ]
   },
@@ -1277,39 +1011,6 @@
    ]
   },
   {
-   "kw": "성탄절",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[박스오피스] 성탄절 연휴에도 '어벤져스' 1위…'듄3'은 예매율 선두",
-     "link": "https://www.yna.co.kr/view/AKR20261228037300005"
-    },
-    {
-     "src": "SBS",
-     "title": "\"성탄절 잘 보내이소\"…'국제시장2' 이성민·강하늘, '진만' 가족 7인 셀카 공개",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908059&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "탑♥나나, 열애 인정 후 첫 성탄절 함께",
-     "link": "https://www.newsis.com/view/NISX20261228_0003925155"
-    },
-    {
-     "src": "조선일보",
-     "title": "악뮤, 성탄절 병동 깜짝 공연 이어 1억원 기부…지역 환아 치료비 지원",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/28/GVQWINTFGZRGEYRUGYYDONBWGA/"
-    }
-   ]
-  },
-  {
    "kw": "입성",
    "nsrc": 4,
    "srcs": [
@@ -1339,6 +1040,301 @@
      "src": "뉴시스",
      "title": "엔플라잉, 데뷔 11년 만에 케이스포돔 입성…내년 6월 '엔콘6'",
      "link": "https://www.newsis.com/view/NISX20261227_0003925014"
+    }
+   ]
+  },
+  {
+   "kw": "재혼",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "디즈니+ \"'재혼 황후', 전 세계서 가장 많이 본 로컬 콘텐츠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261224043200005"
+    },
+    {
+     "src": "세계일보",
+     "title": "“오글거린다”던 K-로판, 세계가 봤다…‘재혼 황후’ 예상 밖 글로벌 대박",
+     "link": "https://www.segye.com/newsView/20261225505904"
+    },
+    {
+     "src": "뉴시스",
+     "title": "서인영, 재혼 이틀만에…\"대폭발 하지 말고 이번엔 잘 살길\"",
+     "link": "https://www.newsis.com/view/NISX20261228_0003926302"
+    },
+    {
+     "src": "조선일보",
+     "title": "'1억 꽃장식' 포기한 서인영, 재혼 케이크엔 장미꽃 가득..\"세상에서 젤 아름다워\"",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GA2DOMDDG4YDCZTFGE3TMOLDMI/"
+    }
+   ]
+  },
+  {
+   "kw": "성시경",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "성시경, 크리스마스이브에 발라드 신곡 발표",
+     "link": "https://www.yna.co.kr/view/AKR20261223045800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "성시경, 日모델과 통했다…술 취향 찰떡 (더 미친맛집)",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135278253/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] 성시경-나연-신동엽, '저희가 오늘의 MC입니다' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263310H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "SBS, 특집 '성시경 with friends 자, 오늘은 2026' 오늘 방송",
+     "link": "https://www.newsis.com/view/NISX20261228_0003926303"
+    }
+   ]
+  },
+  {
+   "kw": "유재석",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[공식] 유재석vs이서진vs지석진, ‘2026 SBS 연예대상’ 후보 6인 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135279771/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] 장항준-윤종신-유재석, '기분 좋은 미소' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263332H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "허경환 혼전임신 고백에 유재석 \"미안해할 필요 없어\"",
+     "link": "https://www.newsis.com/view/NISX20261228_0003925539"
+    },
+    {
+     "src": "조선일보",
+     "title": "'작곡비 사기·강제추행 벌금' 유재환, 또 박명수·유재석·윤도현 이름 팔았다…또 작곡 의뢰인 모집 논란 [Oh!쎈 이슈]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MRTGGMJQHE3GKNJTGQZGENTEGE/"
+    }
+   ]
+  },
+  {
+   "kw": "건물",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "김지훈, 정직 3개월→건물 상속…기뻐하다 병원행 (시고르 아모르)",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135276442/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "권상우, 유기견 입양 행사 위해 430억 건물 통째로 내줬다…“손태영이 부탁해”",
+     "link": "https://www.segye.com/newsView/20261228501820"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "제니 ‘이라크 대사관 건물’ 200억에 사더니…싹 밀고 빌딩 짓는다",
+     "link": "https://biz.heraldcorp.com/article/10981025"
+    },
+    {
+     "src": "뉴시스",
+     "title": "권상우, 430억 성수동 건물 유기견 위해 무료로 내줬다",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924968"
+    }
+   ]
+  },
+  {
+   "kw": "예비",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "‘47세 예비 아빠’ 허경환, 미모의 9세 연하 예비신부 공개…“현명하고 예쁜 사람”",
+     "link": "https://www.segye.com/newsView/20261228501866"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘결혼·임신’ 허경환, 9세 연하 예비 신부 공개…알고보니 배우 닮은꼴",
+     "link": "https://biz.heraldcorp.com/article/10981247"
+    },
+    {
+     "src": "SBS",
+     "title": "‘결혼 발표’ 허경환, 결혼 비하인드 최초 공개! 베일에 싸인 예비 신부의 정체는?",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909708&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "허경환, 9세 연하 예비 신부 공개…태명 '콩이'·러브스토리도 털어놔",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924560"
+    }
+   ]
+  },
+  {
+   "kw": "재개",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "불륜 논란에 방송 하차했던 숙행, 1년 만에 SNS 재개…“용기 내서 올려봅니다”",
+     "link": "https://www.segye.com/newsView/20261228501788"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘상간 소송 패소’ 숙행, 1년 만에 SNS 재개 “용기 내서”…신곡 발표까지",
+     "link": "https://biz.heraldcorp.com/article/10981601"
+    },
+    {
+     "src": "SBS",
+     "title": "'신보 공백 12년' 서태지, 부모 돌봄 근황 고백…은퇴엔 선 긋고 작업 재개 여지",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909149&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "숙행, 상간 소송 패소 후 SNS 재개…\"용기 내서\"",
+     "link": "https://www.newsis.com/view/NISX20261227_0003925007"
+    }
+   ]
+  },
+  {
+   "kw": "깜짝",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "헤럴드경제",
+     "title": "더보이즈 영훈, 내년 2월 입대 깜짝 발표…“누구나 가는 것이고 당연한 일”",
+     "link": "https://biz.heraldcorp.com/article/10981641"
+    },
+    {
+     "src": "SBS",
+     "title": "베개 싸움에 잔디밭 질주…JYP 새 보이그룹 오브더블루, 데뷔 전 MV 깜짝 공개",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911060&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'얼굴 반쪽' 송가인, 크리스마스트리로 깜짝 변신 \"송트리\"",
+     "link": "https://www.newsis.com/view/NISX20261228_0003926299"
+    },
+    {
+     "src": "조선일보",
+     "title": "지연수, 건강검진받고 충격 “하나도 안 보여..의사도 깜짝 놀랄 정도”",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GA2TIM3BMVSWCOJWMZRTOOBQMM/"
+    }
+   ]
+  },
+  {
+   "kw": "가요대전",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "한국경제"
+   ],
+   "n": 26,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토+] 유재필,'SBS 가요대전 레드카펫 MC입니다'",
+     "link": "https://www.hankyung.com/article/202612252624H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 키키, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612252622H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] A2O 라이트, '깜찍함 가득~' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612252620H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] A2O 소울, '등장만으로 무대 가득~' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612252618H"
+    }
+   ]
+  },
+  {
+   "kw": "옹성우",
+   "nsrc": 3,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 12,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘정가네’ 옹성우 “촬영 마치고 군대까지 다녀와…오래 기다린 만큼 개봉 기뻐”",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135277525/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 옹성우 '멋짐 폭발'",
+     "link": "https://www.segye.com/newsView/20261228513871"
+    },
+    {
+     "src": "조선일보",
+     "title": "옹성우, “음메~~~~~~” 소울음 성대모사 하는 옹배우 ‘정가네’",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GY3GGNBZGIYTIZDDHE3DGYTBMU/"
+    },
+    {
+     "src": "조선일보",
+     "title": "[사진]옹성우, '빛나는 발걸음으로'",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/28/MJSGKNLDGY2GMOLFGMYDSYZVMY/"
     }
    ]
   }

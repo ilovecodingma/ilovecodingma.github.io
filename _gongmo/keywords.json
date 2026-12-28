@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-28 20:00",
+ "updated": "2026-12-28 21:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -9508,19 +9508,6 @@
    "expires": ""
   },
   {
-   "query": "출산휴가·배우자휴가",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/maternity-leave/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "해고예고·부당해고 구제",
    "tier": "장기",
    "signal": [
@@ -11328,19 +11315,6 @@
    "expires": ""
   },
   {
-   "query": "이직확인서 발급",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/job-separation-certificate-issue-employer-refuse/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "납세증명서 발급",
    "tier": "장기",
    "signal": [
@@ -12745,7 +12719,7 @@
    "expires": ""
   },
   {
-   "query": "2027 출산휴가 급여 상한",
+   "query": "출산휴가 급여 2027",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -12754,7 +12728,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/maternity-spouse-leave-pay-cap-2027/",
-   "registered": "2026-11-06",
+   "registered": "2026-12-28",
    "expires": ""
   },
   {

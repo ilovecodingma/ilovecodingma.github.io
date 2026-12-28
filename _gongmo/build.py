@@ -4148,7 +4148,7 @@ def guide_merged_pages():
         return 0
     n = 0
     for d, v in json.load(open(f, encoding='utf-8')).items():
-        to, p = f'/money/guide/{v["keep"]}/', f'/{d}/' if '/' in d else f'/money/guide/{d}/'
+        to, p = f'/{v["keep"]}/' if '/' in v["keep"] else f'/money/guide/{v["keep"]}/', f'/{d}/' if '/' in d else f'/money/guide/{d}/'
         page(p, (v.get('title') or '대표 글로 이동')[:60], '이 글은 같은 내용을 다룬 대표 글로 합쳐졌습니다.',
              f'<meta http-equiv="refresh" content="0; url={to}"><p>이 글은 같은 내용을 다룬 <a href="{to}">대표 글</a>로 합쳐졌습니다.</p>',
              [('루리 줍줍', '/'), ('생활 돈 가이드', '/money/guide/')], noindex=True, canon=to)
