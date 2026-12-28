@@ -1,7 +1,43 @@
 {
- "at": "2026-12-29 05:30",
+ "at": "2026-12-29 06:30",
  "nitems": 514,
  "cands": [
+  {
+   "kw": "내년",
+   "nsrc": 7,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 31,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "KBS, 내년 설 특집공연 핑클 컴백쇼 개최…'나우핑클'",
+     "link": "https://www.yna.co.kr/view/AKR20261228107000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "더보이즈 영훈, 내년 2월 입대…\"더 건강해질 수 있는 시간\"",
+     "link": "https://www.yna.co.kr/view/AKR20261228069000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "SM 신인 보이그룹 익스틴스, 내년 1월 11일 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261228038800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "허남준·장근석·박희순의 생존 복수극…'화폐개혁' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261228031900005"
+    }
+   ]
+  },
   {
    "kw": "선물",
    "nsrc": 7,
@@ -35,41 +71,6 @@
      "src": "세계일보",
      "title": "120억 펜트하우스 장윤정, 집에 냉장고만 5대…“선물 보관용 따로 있어”",
      "link": "https://www.segye.com/newsView/20261228506563"
-    }
-   ]
-  },
-  {
-   "kw": "내년",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 30,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "KBS, 내년 설 특집공연 핑클 컴백쇼 개최…'나우핑클'",
-     "link": "https://www.yna.co.kr/view/AKR20261228107000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "더보이즈 영훈, 내년 2월 입대…\"더 건강해질 수 있는 시간\"",
-     "link": "https://www.yna.co.kr/view/AKR20261228069000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "SM 신인 보이그룹 익스틴스, 내년 1월 11일 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261228038800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "허남준·장근석·박희순의 생존 복수극…'화폐개혁' 내년 방송",
-     "link": "https://www.yna.co.kr/view/AKR20261228031900005"
     }
    ]
   },
@@ -511,39 +512,6 @@
      "src": "SBS",
      "title": "[스브스夜] '비서진' 리사, \"아빠 손 잡고 버진로드 들어가는 것이 꿈\"···라스베이거스 레지던시 공연 피날레",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910198&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "가득",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "[포토] 황서현, '사랑스러운 매력 가득~' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612273358H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토] 인순이, '언제나 존재감 가득' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612263327H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] A2O 라이트, '깜찍함 가득~' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612252620H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] A2O 소울, '등장만으로 무대 가득~' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612252618H"
     }
    ]
   },
@@ -1329,6 +1297,38 @@
      "src": "한국경제",
      "title": "\"소고기 회식 금지\"…연기 천재 송아지와 함께 '정가네' 온다 [종합]",
      "link": "https://www.hankyung.com/article/202612286610H"
+    }
+   ]
+  },
+  {
+   "kw": "투어",
+   "nsrc": 3,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 권진아, 부산서 라이브 투어 마쳐…\"가수 꿈 키운 곳\"",
+     "link": "https://www.yna.co.kr/view/AKR20261228146800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "빅뱅, 일본 4대 돔 투어 마쳐…48만5천명 동원",
+     "link": "https://www.yna.co.kr/view/AKR20261228057600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "트와이스 미사모, 내년 일본서 도쿄 돔 등 8회 투어",
+     "link": "https://www.yna.co.kr/view/AKR20261225026100005"
+    },
+    {
+     "src": "SBS",
+     "title": "빅뱅, 일본 4대 돔 투어 성황…10회 전석 매진·48만 5000명 동원",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912258&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   }
