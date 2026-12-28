@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-28 10:00",
+ "updated": "2026-12-28 11:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -13993,7 +13993,7 @@
    "expires": ""
   },
   {
-   "query": "한능검 시험 일정",
+   "query": "한능검 시험 일정·접수",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -14002,7 +14002,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/korean-history-test-2027-schedule/",
-   "registered": "2026-11-10",
+   "registered": "2026-12-28",
    "expires": ""
   },
   {
@@ -14886,19 +14886,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/suneung-score-certificate-online-issue-guide/",
-   "registered": "2026-12-06",
-   "expires": ""
-  },
-  {
-   "query": "한능검 81회 성적 발표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/korean-history-test-81-result-certificate-print-guide/",
    "registered": "2026-12-06",
    "expires": ""
   },
@@ -23349,19 +23336,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/toeic-registration-calendar-dec-feb-open-dates-guide/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "한국사능력검정시험 82회 접수",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/korean-history-exam-82-registration-before-notice-guide/",
    "registered": "2026-12-14",
    "expires": ""
   },
