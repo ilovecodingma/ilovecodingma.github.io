@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-28 09:00",
+ "updated": "2026-12-28 10:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -25846,6 +25846,32 @@
    "status": "작성",
    "page": "/money/tools/public-security-pay-step-calculator/",
    "registered": "2026-12-15",
+   "expires": ""
+  },
+  {
+   "query": "연봉 실수령액 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/salary/",
+   "registered": "2026-12-28",
+   "expires": ""
+  },
+  {
+   "query": "퇴직금 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/severance/",
+   "registered": "2026-12-28",
    "expires": ""
   },
   {

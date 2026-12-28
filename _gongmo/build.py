@@ -5618,8 +5618,8 @@ def calc_pages():
         if os.path.exists(os.path.join(ROOT, 'money', 'tools', k_, 'index.html')):
             cards = f'<li><a href="/money/tools/{k_}/"><b>🧮 {E(n_)}</b><span>{E(n_)}</span></a></li>' + cards
     if cards:
-        page('/money/tools/', '계산기 모음 2026 — 연봉 실수령액·퇴직금·주휴수당·실업급여', '연봉 실수령액, 퇴직금, 실업급여, 주휴수당 같은 돈 계산을 숫자만 넣어 바로 해 볼 수 있는 계산기 모음입니다. 기준일과 공식 근거도 적었습니다.',
-             f'<p class="bc"><a href="/">홈</a> › 계산기</p><h1>🧮 계산기 모음</h1><p>숫자만 넣으면 바로 계산합니다. 계산 방법과 공식 근거는 각 계산기 아래에 있어.</p><p>물건 값을 비교할 때는 <a href="/price/">최저가 찾기</a>에서 새 상품 판매처와 중고 장터를 한 번에 조회할 수 있어.</p><ul class="gm-g">{cards}</ul>',
+        page('/money/tools/', '계산기 모음 — 2027년 연봉 실수령액·퇴직금·실업급여·4대보험·재산세', '연봉 실수령액, 퇴직금, 실업급여, 주휴수당 같은 돈 계산을 숫자만 넣어 바로 해 볼 수 있는 계산기 모음입니다. 기준일과 공식 근거도 적었습니다.',
+             f'<p class="bc"><a href="/">홈</a> › 계산기</p><h1>🧮 계산기 모음</h1><p>숫자만 넣으면 바로 계산합니다. 계산 방법과 공식 근거는 각 계산기 아래에 있습니다.</p><p>물건 값을 비교할 때는 <a href="/price/">최저가 찾기</a>에서 새 상품 판매처와 중고 장터를 한 번에 조회할 수 있습니다.</p><ul class="gm-g">{cards}</ul>',
              [('루리 줍줍', '/'), ('계산기', '/money/tools/')])
         urls.append('/money/tools/')
     try:   # 최저가 찾기(11/10) — 화면만 여기서 만들고 조회는 따로 둔 Worker(worker_price)가 한다. 실패해도 빌드는 간다.
@@ -6945,7 +6945,7 @@ def rel_block(pat, links):
     return ('<section class="rel"><h2>📎 같이 보면 좋은</h2><ul>' + ''.join(f'<li><a href="{u}">{E(t)}</a></li>' for u, t in L[:8]) + '</ul></section>') if L else ''
 
 
-TOOL_REL = {'salary': (r'연봉|월급|4대보험|연말정산|세금', [('/money/tools/salary/table/', '2026 연봉 실수령액표'), ('/money/tools/severance/', '퇴직금 계산기'), ('/money/tools/pension/', '연금저축 IRP 세액공제 계산기'), ('/money/age/', '나이별 돈 관리 원칙')]),
+TOOL_REL = {'salary': (r'연봉|월급|4대보험|연말정산|세금', [('/money/tools/salary/table/', '2027년 연봉 실수령액 표'), ('/money/tools/severance/', '퇴직금 계산기'), ('/money/tools/pension/', '연금저축 IRP 세액공제 계산기'), ('/money/age/', '나이별 돈 관리 원칙')]),
             'severance': (r'퇴직|퇴사|실업|IRP', [('/money/tools/unemployment/', '실업급여 계산기'), ('/money/tools/salary/', '연봉 실수령액 계산기'), ('/money/tools/pension/', 'IRP 세액공제 계산기')]),
             'unemployment': (r'실업|퇴사|구직|청년', [('/money/tools/severance/', '퇴직금 계산기'), ('/apply/', '지원금·청약 일정'), ('/money/tools/salary/', '연봉 실수령액 계산기')]),
             'loan': (r'대출|금리|주담대|청약', [('/apply/recommend/', '청약 가점 추천'), ('/money/policy/', '2026 투자 정책 정리')]),
@@ -6956,18 +6956,22 @@ TOOL_REL = {'salary': (r'연봉|월급|4대보험|연말정산|세금', [('/mone
 
 
 def salary_table():
-    import paycalc
-    rows = ''.join(f'<tr><td>{a // 10000:,}만원</td><td>{won_txt(int(r["m"]))}</td><td>{int(r["p"] + r["h"] + r["l"] + r["e"]):,}원</td><td>{int(r["it"] + r["lt"]):,}원</td><td><b>{int(r["net"]):,}원</b></td></tr>'
-                   for a in range(20_000_000, 100_000_001, 1_000_000) for r in [paycalc.salary(a)])
-    r40, r30, r60 = paycalc.salary(40_000_000), paycalc.salary(30_000_000), paycalc.salary(60_000_000)
-    body = (f'<p class="bc"><a href="/">홈</a> › <a href="/analyst/">머니</a> › <a href="/money/tools/salary/">연봉 실수령액 계산기</a> › 실수령액표</p><h1>📋 연봉 실수령액 표 2026 (2,000만~1억)</h1>'
-            f'<p>2026년 4대보험 요율과 소득세 기본세율로 연봉 100만원 단위 월 실수령액을 계산한 표야. 비과세 식대 월 20만원, 본인 1명(부양가족 없음) 기준이야. 예를 들어 연봉 3,000만원은 월 약 {int(r30["net"]):,}원, 4,000만원은 약 {int(r40["net"]):,}원, 6,000만원은 약 {int(r60["net"]):,}원을 받아. '
-            f'연봉이 1,000만원 오를 때 실수령액은 생각보다 덜 늘어나는데, 소득세 세율 구간이 올라가고 4대보험도 함께 늘기 때문이야. 부양가족이 있거나 비과세가 다르면 <a href="/money/tools/salary/">계산기</a>에 직접 넣어 봐.</p>'
-            f'<div class="tbl-w"><table class="info sal-t"><tr><th>연봉</th><th>월 세전</th><th>4대보험</th><th>소득세+지방세</th><th>월 실수령액</th></tr>{rows}</table></div>'
-            f'<p class="note">기준일 {TOOL_DATE.get("salary", "2026-10-18")} · 출처: {TOOL_SRC["salary"]}. 참고용 계산이며 회사 간이세액표와 소득세가 조금 다를 수 있어.</p>'
-            + rel_block(r'연봉|월급|4대보험|연말정산', [('/money/tools/salary/', '연봉 실수령액 계산기'), ('/money/tools/severance/', '퇴직금 계산기'), ('/money/tools/unemployment/', '실업급여 계산기')]))
-    page('/money/tools/salary/table/', '연봉 실수령액 표 2026 — 2,000만~1억 월급 (4대보험·세금 공제 후)', f'2026년 4대보험·소득세 기준 연봉 실수령액표. 연봉 4,000만원 월 {int(r40["net"]):,}원 등 2,000만~1억 원을 100만원 단위로 정리.',
-         body + '<link rel="stylesheet" href="/assets/money/tools.css?v=2">', [('루리 줍줍', '/'), ('머니', '/analyst/'), ('연봉 실수령액 계산기', '/money/tools/salary/'), ('실수령액표', '/money/tools/salary/table/')])
+    """연봉 100만원 단위 실수령액 표 — 2027년 요율과 2026년 비교 (2026-12-28 다시 씀, 계산식은 pay27.py = calcs/salary.json)."""
+    from pay27 import net
+    L_ = [(a, net(a), net(a, 2026)) for a in range(20_000_000, 100_000_001, 1_000_000)]
+    rows = ''.join(f'<tr><td>{"1억원" if a == 100_000_000 else f"{a // 10000:,}만원"}</td><td>{x["m"]:,}원</td><td>{x["p"] + x["h"] + x["l"] + x["e"]:,}원</td><td>{x["it"] + x["lt"]:,}원</td><td><b>{x["net"]:,}원</b></td><td>{o["net"]:,}원</td></tr>' for a, x, o in L_)
+    v = {a: (x['net'], o['net']) for a, x, o in L_}
+    n3, n4, n5, n6 = (v[k * 10_000_000][0] for k in (3, 4, 5, 6))
+    diff = v[40_000_000][1] - n4
+    body = (f'<p class="bc"><a href="/">홈</a> › <a href="/money/tools/">계산기</a> › <a href="/money/tools/salary/">연봉 실수령액 계산기</a> › 실수령액 표</p><h1>📋 2027년 연봉 실수령액 표 (2,000만원~1억원)</h1>'
+            f'<p>2027년 연봉 3,000만원의 월 실수령액은 {n3:,}원, 4,000만원은 {n4:,}원, 5,000만원은 {n5:,}원, 6,000만원은 {n6:,}원입니다. 식대 20만원이 비과세이고 부양가족이 없는 직장인 기준입니다.</p>'
+            f'<p>같은 연봉이면 2026년보다 조금 적게 받습니다. 연봉 4,000만원은 한 달 {diff:,}원이 줄어듭니다. 국민연금 본인 부담이 4.75%에서 5.0%로 오르고 장기요양보험료도 조금 올랐습니다. 부양가족이 있거나 비과세 금액이 다르면 <a href="/money/tools/salary/">연봉 실수령액 계산기</a>에 넣어 계산합니다.</p>'
+            f'<h2>연봉별 월 실수령액</h2><div class="tbl-w"><table class="info sal-t"><tr><th>연봉</th><th>월 세전</th><th>4대보험</th><th>소득세·지방세</th><th>2027년 실수령액</th><th>2026년 실수령액</th></tr>{rows}</table></div>'
+            '<h2>월급 명세서와 다른 이유</h2><p>회사는 국세청 간이세액표로 소득세를 먼저 떼고 이듬해 2월 연말정산에서 맞춥니다. 이 표는 1년 세금을 계산해 12로 나눈 금액이라 한 달 소득세가 몇만원 다를 수 있습니다. 간이세액표로 계산한 금액은 <a href="/money/guide/salary-take-home-2027-table/">2027 연봉 실수령액 간이세액표 기준</a>에 있습니다.</p>'
+            '<p class="note">기준: 국민연금법 부칙 제4조, 국민건강보험법 시행령 제44조, 고용산재보험료징수법 시행령 제12조, 소득세법 제47조·제50조·제55조·제59조 · 확인일 2026-12-28 · 고용보험은 현행 0.9%로 계산했습니다.</p>'
+            '<p class="hm-links"><a href="/money/tools/salary/">연봉 실수령액 계산기</a><a href="/money/tools/four-insurance-calculator-2027/">2027년 4대보험 계산기</a><a href="/money/tools/severance/">퇴직금 계산기</a><a href="/money/tools/unemployment/">실업급여 계산기</a></p>')
+    page('/money/tools/salary/table/', '2027년 연봉 실수령액 표 — 2,000만원~1억원 월급, 4대보험·세금 떼고 받는 돈', f'2027년 요율로 계산한 연봉 100만원 단위 월 실수령액 표입니다. 연봉 3,000만원은 {n3:,}원, 4,000만원은 {n4:,}원, 5,000만원은 {n5:,}원입니다. 4대보험과 소득세, 2026년 실수령액과의 차이도 함께 볼 수 있습니다.',
+         body + '<link rel="stylesheet" href="/assets/money/tools.css?v=2">', [('루리 줍줍', '/'), ('계산기', '/money/tools/'), ('연봉 실수령액 계산기', '/money/tools/salary/'), ('실수령액 표', '/money/tools/salary/table/')])
     return ['/money/tools/salary/table/']
 
 
