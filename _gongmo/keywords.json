@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-29 00:00",
+ "updated": "2026-12-29 01:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -13300,19 +13300,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/fixed-term-2year-rehire-permanent-conversion/",
-   "registered": "2026-11-06",
-   "expires": ""
-  },
-  {
-   "query": "생활안정자금 혼례비",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/workers-welfare-loan-wedding-interest-subsidy/",
    "registered": "2026-11-06",
    "expires": ""
   },
