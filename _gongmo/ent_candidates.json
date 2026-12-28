@@ -1,6 +1,6 @@
 {
- "at": "2026-12-28 12:30",
- "nitems": 508,
+ "at": "2026-12-28 13:30",
+ "nitems": 509,
  "cands": [
   {
    "kw": "허경환",
@@ -13,7 +13,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 30,
+   "n": 25,
    "headlines": [
     {
      "src": "동아일보",
@@ -48,7 +48,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 23,
+   "n": 24,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -83,8 +83,13 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 22,
+   "n": 23,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "걸스데이·'미스트롯' 출신…여성 밴드 한강시스터즈 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261228083700005"
+    },
     {
      "src": "연합뉴스",
      "title": "SM 신인 보이그룹 익스틴스, 내년 1월 11일 데뷔",
@@ -99,11 +104,6 @@
      "src": "연합뉴스",
      "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
      "link": "https://www.yna.co.kr/view/AKR20261225026200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
-     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
     }
    ]
   },
@@ -118,7 +118,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 16,
+   "n": 15,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -153,7 +153,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -213,6 +213,40 @@
    ]
   },
   {
+   "kw": "기부",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'놀면 뭐하니?', 8년 연속 기부…올해 수익금 3억8천만원 전달",
+     "link": "https://www.yna.co.kr/view/AKR20261225038300005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "신민아, 연말 맞아 총 2억6천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261224135600005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
+     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "동방신기 최강창민, 크리스마스 맞아 5천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261224056800005"
+    }
+   ]
+  },
+  {
    "kw": "크리스마",
    "nsrc": 5,
    "srcs": [
@@ -222,7 +256,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 12,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -235,14 +269,14 @@
      "link": "https://www.yna.co.kr/view/AKR20261223045800005"
     },
     {
-     "src": "연합뉴스",
-     "title": "[가요소식] 빅스 켄, 24∼25일 크리스마스 콘서트",
-     "link": "https://www.yna.co.kr/view/AKR20261221128100005"
-    },
-    {
      "src": "동아일보",
      "title": "재하, 크리스마스에 깜짝 라이브 방송으로 만나고 싶은 가수 1위",
      "link": "https://sports.donga.com/ent/article/all/20261228/135275303/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 키키, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612252622H"
     }
    ]
   },
@@ -281,36 +315,36 @@
    ]
   },
   {
-   "kw": "예비",
+   "kw": "위해",
    "nsrc": 5,
    "srcs": [
     "SBS",
     "뉴시스",
+    "동아일보",
     "세계일보",
-    "조선일보",
-    "헤럴드경제"
+    "조선일보"
    ],
    "n": 8,
    "headlines": [
     {
-     "src": "세계일보",
-     "title": "‘47세 예비 아빠’ 허경환, 미모의 9세 연하 예비신부 공개…“현명하고 예쁜 사람”",
-     "link": "https://www.segye.com/newsView/20261228501866"
+     "src": "동아일보",
+     "title": "공유, 소아암 어린이 위해 또 1억 기부…누적 후원액 2억",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135275640/1"
     },
     {
-     "src": "헤럴드경제",
-     "title": "‘결혼·임신’ 허경환, 9세 연하 예비 신부 공개…알고보니 배우 닮은꼴",
-     "link": "https://biz.heraldcorp.com/article/10981247"
+     "src": "세계일보",
+     "title": "권상우, 유기견 입양 행사 위해 430억 건물 통째로 내줬다…“손태영이 부탁해”",
+     "link": "https://www.segye.com/newsView/20261228501820"
     },
     {
      "src": "SBS",
-     "title": "‘결혼 발표’ 허경환, 결혼 비하인드 최초 공개! 베일에 싸인 예비 신부의 정체는?",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909708&plink=RSSLINK&cooper=RSSREADER"
+     "title": "신민아, 연말에도 나눔 실천… 소외계층 위해 2억 6천만 원 기부",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908845&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "허경환, 9세 연하 예비 신부 공개…태명 '콩이'·러브스토리도 털어놔",
-     "link": "https://www.newsis.com/view/NISX20261227_0003924560"
+     "title": "김나영, 올해도 선행 이어가…한부모 여성 가장 위해 1억원 기부",
+     "link": "https://www.newsis.com/view/NISX20261228_0003925260"
     }
    ]
   },
@@ -349,40 +383,6 @@
    ]
   },
   {
-   "kw": "보이그룹",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "SM 신인 보이그룹 익스틴스, 내년 1월 11일 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261228038800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] SM 신인 보이그룹 익스틴스, 2027년 1월 11일 데뷔",
-     "link": "https://sports.donga.com/ent/article/all/20261228/135274079/1"
-    },
-    {
-     "src": "SBS",
-     "title": "'SM 신인' 익스틴스, 내년 1월 11일 데뷔…9인조 보이그룹",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912128&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "베개 싸움에 잔디밭 질주…JYP 새 보이그룹 오브더블루, 데뷔 전 MV 깜짝 공개",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911060&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "익스틴스",
    "nsrc": 5,
    "srcs": [
@@ -417,6 +417,40 @@
    ]
   },
   {
+   "kw": "보이그룹",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "SM 신인 보이그룹 익스틴스, 내년 1월 11일 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261228038800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] SM 신인 보이그룹 익스틴스, 2027년 1월 11일 데뷔",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135274079/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'SM 신인' 익스틴스, 내년 1월 11일 데뷔…9인조 보이그룹",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912128&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "베개 싸움에 잔디밭 질주…JYP 새 보이그룹 오브더블루, 데뷔 전 MV 깜짝 공개",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911060&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "둠스데이",
    "nsrc": 5,
    "srcs": [
@@ -447,6 +481,40 @@
      "src": "SBS",
      "title": "'어벤져스: 둠스데이'에는 왜 '톰스파'가 아닌 '샘스파'가 나왔을까",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908174&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "예비",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "‘47세 예비 아빠’ 허경환, 미모의 9세 연하 예비신부 공개…“현명하고 예쁜 사람”",
+     "link": "https://www.segye.com/newsView/20261228501866"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘결혼·임신’ 허경환, 9세 연하 예비 신부 공개…알고보니 배우 닮은꼴",
+     "link": "https://biz.heraldcorp.com/article/10981247"
+    },
+    {
+     "src": "SBS",
+     "title": "‘결혼 발표’ 허경환, 결혼 비하인드 최초 공개! 베일에 싸인 예비 신부의 정체는?",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909708&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "허경환, 9세 연하 예비 신부 공개…태명 '콩이'·러브스토리도 털어놔",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924560"
     }
    ]
   },
@@ -551,39 +619,6 @@
    ]
   },
   {
-   "kw": "기부",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'놀면 뭐하니?', 8년 연속 기부…올해 수익금 3억8천만원 전달",
-     "link": "https://www.yna.co.kr/view/AKR20261225038300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "신민아, 연말 맞아 총 2억6천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261224135600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
-     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "동방신기 최강창민, 크리스마스 맞아 5천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261224056800005"
-    }
-   ]
-  },
-  {
    "kw": "남편",
    "nsrc": 4,
    "srcs": [
@@ -592,7 +627,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 9,
    "headlines": [
     {
      "src": "동아일보",
@@ -605,14 +640,14 @@
      "link": "https://sports.donga.com/ent/article/all/20261228/135274004/1"
     },
     {
-     "src": "동아일보",
-     "title": "남편 안 보이면 극심한 불안…아내 “죽은 건 아닌지 걱정” (결혼 지옥)",
-     "link": "https://sports.donga.com/ent/article/all/20261228/135274017/1"
-    },
-    {
      "src": "헤럴드경제",
      "title": "가비 ‘혼전임신·결혼’ 발표에 악담 눈살…“남편, 아이에 안 좋은 말 자제해달라”",
      "link": "https://biz.heraldcorp.com/article/10980990"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김지영, 日여행 영상에 남편 비난 폭발 \"도를 넘는 인신공격\"",
+     "link": "https://www.newsis.com/view/NISX20261228_0003925196"
     }
    ]
   },
@@ -749,72 +784,6 @@
    ]
   },
   {
-   "kw": "예비신부",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "허경환, 예비신부는 9살 연하 직장인…첫 만남서 안 웃겼더니 통했다",
-     "link": "https://sports.donga.com/ent/article/all/20261228/135274873/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "‘47세 예비 아빠’ 허경환, 미모의 9세 연하 예비신부 공개…“현명하고 예쁜 사람”",
-     "link": "https://www.segye.com/newsView/20261228501866"
-    },
-    {
-     "src": "뉴시스",
-     "title": "허경환 예비신부 \"오빠는 키만 작은 사람\"",
-     "link": "https://www.newsis.com/view/NISX20261227_0003924822"
-    },
-    {
-     "src": "조선일보",
-     "title": "허경환 먼저 대시했다!..\"♥예비신부 모임에서 첫 만남\" 러브스토리 '최초공개'",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GFRWEOBXGAZGKNZZGU2TAMDEHA/"
-    }
-   ]
-  },
-  {
-   "kw": "위해",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "권상우, 유기견 입양 행사 위해 430억 건물 통째로 내줬다…“손태영이 부탁해”",
-     "link": "https://www.segye.com/newsView/20261228501820"
-    },
-    {
-     "src": "SBS",
-     "title": "신민아, 연말에도 나눔 실천… 소외계층 위해 2억 6천만 원 기부",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908845&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김나영, 올해도 선행 이어가…한부모 여성 가장 위해 1억원 기부",
-     "link": "https://www.newsis.com/view/NISX20261228_0003925260"
-    },
-    {
-     "src": "뉴시스",
-     "title": "너무 마른 37세 효민…가요대전 위해 40㎏대까지 감량",
-     "link": "https://www.newsis.com/view/NISX20261228_0003925342"
-    }
-   ]
-  },
-  {
    "kw": "주년",
    "nsrc": 4,
    "srcs": [
@@ -848,35 +817,35 @@
    ]
   },
   {
-   "kw": "깜짝",
+   "kw": "예비신부",
    "nsrc": 4,
    "srcs": [
-    "SBS",
+    "뉴시스",
     "동아일보",
-    "조선일보",
-    "헤럴드경제"
+    "세계일보",
+    "조선일보"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "재하, 크리스마스에 깜짝 라이브 방송으로 만나고 싶은 가수 1위",
-     "link": "https://sports.donga.com/ent/article/all/20261228/135275303/1"
+     "title": "허경환, 예비신부는 9살 연하 직장인…첫 만남서 안 웃겼더니 통했다",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135274873/1"
     },
     {
-     "src": "헤럴드경제",
-     "title": "더보이즈 영훈, 내년 2월 입대 깜짝 발표…“누구나 가는 것이고 당연한 일”",
-     "link": "https://biz.heraldcorp.com/article/10981641"
+     "src": "세계일보",
+     "title": "‘47세 예비 아빠’ 허경환, 미모의 9세 연하 예비신부 공개…“현명하고 예쁜 사람”",
+     "link": "https://www.segye.com/newsView/20261228501866"
     },
     {
-     "src": "SBS",
-     "title": "베개 싸움에 잔디밭 질주…JYP 새 보이그룹 오브더블루, 데뷔 전 MV 깜짝 공개",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911060&plink=RSSLINK&cooper=RSSREADER"
+     "src": "뉴시스",
+     "title": "허경환 예비신부 \"오빠는 키만 작은 사람\"",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924822"
     },
     {
      "src": "조선일보",
-     "title": "안은진 표정관리 실패!...깜짝 놀란 박보검 '행복 어록' 뭐길래? [순간포착]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GZTGKNJTG4ZDEOLDHEZDSMJZGQ/"
+     "title": "허경환 먼저 대시했다!..\"♥예비신부 모임에서 첫 만남\" 러브스토리 '최초공개'",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GFRWEOBXGAZGKNZZGU2TAMDEHA/"
     }
    ]
   },
@@ -914,7 +883,7 @@
    ]
   },
   {
-   "kw": "화폐개혁",
+   "kw": "허남준",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -947,7 +916,7 @@
    ]
   },
   {
-   "kw": "허남준",
+   "kw": "화폐개혁",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1079,6 +1048,39 @@
    ]
   },
   {
+   "kw": "입성",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
+     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
+    },
+    {
+     "src": "SBS",
+     "title": "\"에너지 가득 채우겠다\"…아이브, 내년 도쿄 국립경기장 입성",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909338&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "엔플라잉, 데뷔 11년 만에 케이스포돔 입성…내년 6월 '엔콘6'",
+     "link": "https://www.newsis.com/view/NISX20261227_0003925014"
+    },
+    {
+     "src": "조선일보",
+     "title": "헤비, 女 버추얼 솔로 최초 올림픽홀 입성…내년 2월 첫 단독 콘서트",
+     "link": "https://www.chosun.com/entertainments/music/2026/12/28/MEZTQZJYMI2TGYRZGBRDAOJTMI/"
+    }
+   ]
+  },
+  {
    "kw": "같은",
    "nsrc": 4,
    "srcs": [
@@ -1112,35 +1114,35 @@
    ]
   },
   {
-   "kw": "이지현",
+   "kw": "깜짝",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
-    "세계일보",
+    "SBS",
+    "동아일보",
     "조선일보",
     "헤럴드경제"
    ],
    "n": 5,
    "headlines": [
     {
-     "src": "세계일보",
-     "title": "쥬얼리 이지현, 미용실 주 1일 근무 해명…“주 5일 몸이 부서져라 일해”",
-     "link": "https://www.segye.com/newsView/20261228502006"
+     "src": "동아일보",
+     "title": "재하, 크리스마스에 깜짝 라이브 방송으로 만나고 싶은 가수 1위",
+     "link": "https://sports.donga.com/ent/article/all/20261228/135275303/1"
     },
     {
      "src": "헤럴드경제",
-     "title": "‘쥬얼리’ 이지현, 미용실 주1회 근무설에 해명 “몸 부서져라 하고 있어”",
-     "link": "https://biz.heraldcorp.com/article/10981516"
+     "title": "더보이즈 영훈, 내년 2월 입대 깜짝 발표…“누구나 가는 것이고 당연한 일”",
+     "link": "https://biz.heraldcorp.com/article/10981641"
     },
     {
-     "src": "뉴시스",
-     "title": "쥬얼리 이지현, '주 1일 근무설'에 \"몸이 부서져라 일해\"",
-     "link": "https://www.newsis.com/view/NISX20261227_0003925013"
+     "src": "SBS",
+     "title": "베개 싸움에 잔디밭 질주…JYP 새 보이그룹 오브더블루, 데뷔 전 MV 깜짝 공개",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911060&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "뉴시스",
-     "title": "이지현, 싱글맘 고충 토로 \"5살 아들 혼자 남탕 보냈다\"",
-     "link": "https://www.newsis.com/view/NISX20261227_0003924634"
+     "src": "조선일보",
+     "title": "안은진 표정관리 실패!...깜짝 놀란 박보검 '행복 어록' 뭐길래? [순간포착]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GZTGKNJTG4ZDEOLDHEZDSMJZGQ/"
     }
    ]
   },
@@ -1207,39 +1209,6 @@
      "src": "뉴시스",
      "title": "K팝 넘어 클래식·재즈로…SM클래식스, 해외 무대 넓힌다",
      "link": "https://www.newsis.com/view/NISX20261227_0003924924"
-    }
-   ]
-  },
-  {
-   "kw": "입성",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "아이브, 내년 7월 도쿄 국립경기장 입성…데뷔 5년 7개월만",
-     "link": "https://www.yna.co.kr/view/AKR20261224066200005"
-    },
-    {
-     "src": "SBS",
-     "title": "\"에너지 가득 채우겠다\"…아이브, 내년 도쿄 국립경기장 입성",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909338&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "엔플라잉, 데뷔 11년 만에 케이스포돔 입성…내년 6월 '엔콘6'",
-     "link": "https://www.newsis.com/view/NISX20261227_0003925014"
-    },
-    {
-     "src": "조선일보",
-     "title": "헤비, 여성 버추얼 솔로 최초 올림픽홀 입성…데뷔 2년 만에 첫 단독 콘서트",
-     "link": "https://www.chosun.com/entertainments/music/2026/12/28/GRRGMOLBMEZWKNZWMZRDSMZZHA/"
     }
    ]
   },
@@ -1339,6 +1308,39 @@
      "src": "조선일보",
      "title": "기안84가 기획하고 소연이 작곡했다…유스피어, ‘사랑타령’ 멜론 핫 100 최고 20위",
      "link": "https://www.chosun.com/entertainments/music/2026/12/28/MRQTIYJTGNSTIYLFHEYTIOJRMM/"
+    }
+   ]
+  },
+  {
+   "kw": "아빠",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "세계일보",
+     "title": "‘47세 예비 아빠’ 허경환, 미모의 9세 연하 예비신부 공개…“현명하고 예쁜 사람”",
+     "link": "https://www.segye.com/newsView/20261228501866"
+    },
+    {
+     "src": "SBS",
+     "title": "[스브스夜] '비서진' 리사, \"아빠 손 잡고 버진로드 들어가는 것이 꿈\"···라스베이거스 레지던시 공연 피날레",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910198&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "박수홍 딸, 폭풍 성장 근황…갈수록 아빠 판박이",
+     "link": "https://www.newsis.com/view/NISX20261228_0003925398"
+    },
+    {
+     "src": "조선일보",
+     "title": "전교 1등 제자, 8살 연상 고3 담임과 결혼하더니…두 아이 아빠 된 뒤 군대 갔다 ('아침마당')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MYYDEZBQGZTDIMBTMFSGENRXG4/"
     }
    ]
   }
