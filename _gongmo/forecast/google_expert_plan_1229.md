@@ -19,18 +19,18 @@
 - [x] four-insurance-loss-report-late-cancel (상실신고)
 - [x] risk-assessment-fine-50-workers-2027 (위험성평가, 1/1 시행)
 - [x] industrial-insurance-prevention-rate-risk-assessment-discount (산재예방요율, 막힘)
-- [ ] payslip-issuance-obligation-check (임금명세서 과태료 별표, 막힘)
-- [ ] ordinary-wage-hourly-calculation-2024-supreme-court (통상임금, 막힘)
-- [ ] work-rules-change-consent-article-94 (취업규칙, 막힘)
-- [ ] dismissal-written-notice-effect-article-27 + dismissal-written-notice-without-document-invalid (해고 서면통지, 합치기)
-- [ ] industrial-accident-claim + industrial-accident-benefits (산재 신청, 합치기, 막힘)
-- [ ] commute-accident-industrial-insurance-criteria-2027 + icy-road… + company-dinner… (출퇴근재해, 합치기)
+- [x] (12/29) payslip-issuance-obligation-check (임금명세서 과태료 별표, 막힘)
+- [x] (12/29) ordinary-wage-hourly-calculation-2024-supreme-court (통상임금, 막힘)
+- [x] (12/29) work-rules-change-consent-article-94 (취업규칙, 막힘)
+- [x] (12/29) dismissal-written-notice-effect-article-27 + dismissal-written-notice-without-document-invalid (해고 서면통지, 합치기)
+- [x] (12/29) industrial-accident-claim + industrial-accident-benefits (산재 신청, 합치기, 막힘)
+- [x] (12/29) commute-accident-industrial-insurance-criteria-2027 + icy-road… + company-dinner… (출퇴근재해, 합치기)
 - [ ] employer-industrial-insurance-report-deadline-calendar-2027 (산재 신고 기한, 막힘)
 - [ ] employment-industrial-wage-total-report-march-15-2027 + wage-total-report-2027… (보수총액, 합치기, 2월 안에)
 - [ ] recommended-resignation-employer-disadvantage (이직확인서 코드)
-- [ ] family-member-four-insurance-obligation (가족 직원 4대보험, 노출 118·14위) → 다음 차례
+- [x] family-member-four-insurance-obligation (12/29)
 ### 2축 공무원·군경
-- [ ] 봉급표·수당 확정 반영 (국무회의 뒤) → 봉급표 묶음 서로 걸기
+- [x] 봉급표·수당 확정 반영 (국무회의 뒤) → 봉급표 묶음 서로 걸기
 - [ ] civil-servant-initial-step-career-recognition-2027-guide (초임호봉 획정)
 - [ ] civil-servant-regular-step-increase-rules-2027-guide (승급)
 - [ ] civil-servant-discipline-pay-cut-salary-2027-guide (징계 감액)

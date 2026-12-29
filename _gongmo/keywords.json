@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-29 12:00",
+ "updated": "2026-12-29 13:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -9859,19 +9859,6 @@
    "expires": ""
   },
   {
-   "query": "산재 신청 방법·요양급여·휴업급여",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/industrial-accident-benefits/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "교통 범칙금·과태료 납부와 이의제기",
    "tier": "장기",
    "signal": [
@@ -10132,7 +10119,7 @@
    "expires": ""
   },
   {
-   "query": "산재 신청 절차·서류",
+   "query": "산재 신청",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -10141,7 +10128,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/industrial-accident-claim/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -11939,7 +11926,7 @@
    "expires": ""
   },
   {
-   "query": "가족 4대보험",
+   "query": "가족 직원 4대보험",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -11948,7 +11935,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/family-member-four-insurance-obligation/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -12394,7 +12381,7 @@
    "expires": ""
   },
   {
-   "query": "2027년 공무원 봉급 확정 시기",
+   "query": "2027 공무원 봉급 인상률",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -12403,7 +12390,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/civil-servant-pay-2027-schedule/",
-   "registered": "2026-11-05",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -13707,7 +13694,7 @@
    "expires": ""
   },
   {
-   "query": "교사 봉급표·호봉",
+   "query": "2027 교원 봉급표",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -13716,11 +13703,11 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/teacher-pay-2027-salary-table/",
-   "registered": "2026-11-10",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
-   "query": "경찰·소방 봉급표",
+   "query": "2027 경찰·소방 봉급표",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -13729,11 +13716,11 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/police-fire-pay-2027-salary-table/",
-   "registered": "2026-11-10",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
-   "query": "군 간부 봉급표",
+   "query": "2027 군인 봉급표",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -13742,7 +13729,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/military-officer-pay-2027-salary-table/",
-   "registered": "2026-11-10",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -13772,7 +13759,7 @@
    "expires": ""
   },
   {
-   "query": "2027 공무원 수당 인상",
+   "query": "2027 공무원 수당",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -13781,7 +13768,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/civil-servant-allowance-2027/",
-   "registered": "2026-11-10",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -14149,7 +14136,7 @@
    "expires": ""
   },
   {
-   "query": "공안직 봉급표",
+   "query": "2027 공안직 봉급표",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -14158,7 +14145,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/public-security-pay-2027-salary-table/",
-   "registered": "2026-11-19",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -14344,7 +14331,7 @@
    "expires": ""
   },
   {
-   "query": "2027 공무원 봉급표 직종별",
+   "query": "2027 공무원 봉급표",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -14353,7 +14340,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/civil-servant-pay-2027-salary-table-all-occupations/",
-   "registered": "2026-11-19",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -15527,7 +15514,7 @@
    "expires": ""
   },
   {
-   "query": "통상임금 계산법·2024 대법원 전원합의체",
+   "query": "통상임금 계산",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -15536,11 +15523,11 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/ordinary-wage-hourly-calculation-2024-supreme-court/",
-   "registered": "2026-12-09",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
-   "query": "취업규칙 불리한 변경 동의 (근로기준법 제94조)",
+   "query": "취업규칙 변경",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -15549,11 +15536,11 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/work-rules-change-consent-article-94/",
-   "registered": "2026-12-09",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
-   "query": "해고 서면통지 효력 (근로기준법 제27조)",
+   "query": "해고 서면통지",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -15562,7 +15549,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/dismissal-written-notice-effect-article-27/",
-   "registered": "2026-12-09",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -16927,19 +16914,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/seoul-owl-night-bus-n-route-time-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "회식·송년회 사고 산재 기준",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/company-dinner-commute-accident-industrial-injury-guide/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -18517,19 +18491,6 @@
    "expires": ""
   },
   {
-   "query": "빙판길 출퇴근 사고 산재",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/icy-road-commute-fall-industrial-accident-2026/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "직장 내 괴롭힘 우울증 산재",
    "tier": "장기",
    "signal": [
@@ -19947,19 +19908,6 @@
    "expires": ""
   },
   {
-   "query": "해고 서면 통지와 구제신청",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/dismissal-written-notice-without-document-invalid/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "신호위반 범칙금·과태료·벌점",
    "tier": "장기",
    "signal": [
@@ -20402,7 +20350,7 @@
    "expires": ""
   },
   {
-   "query": "공무원 시간외근무수당 계산",
+   "query": "공무원 시간외근무수당",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -20411,7 +20359,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/civil-servant-overtime-pay-formula-2027-guide/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -22300,7 +22248,7 @@
    "expires": ""
   },
   {
-   "query": "출퇴근재해 산재 인정 기준",
+   "query": "출퇴근 산재",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -22309,7 +22257,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/commute-accident-industrial-insurance-criteria-2027/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -22482,7 +22430,7 @@
    "expires": ""
   },
   {
-   "query": "교사와 9급·7급 같은 호봉 봉급 비교",
+   "query": "교사와 9급·7급 봉급 비교",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -22491,11 +22439,11 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/teacher-vs-grade9-grade7-step-pay-gap-2026/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
-   "query": "9급·8급·7급 호봉별 월·연 봉급",
+   "query": "9급·8급·7급 호봉표",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -22504,11 +22452,11 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/grade9-8-7-step-annual-bonggeup-2026-table/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
-   "query": "6급·5급·4급 호봉별 봉급",
+   "query": "6급·5급·4급 호봉표",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -22517,7 +22465,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/grade6-5-4-step-bonggeup-2026-table/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -22547,7 +22495,7 @@
    "expires": ""
   },
   {
-   "query": "부사관 하사·중사·상사·원사 봉급표",
+   "query": "2027 부사관 월급",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -22556,7 +22504,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/military-nco-pay-ha-jung-sang-wonsa-2026-table/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -22573,20 +22521,7 @@
    "expires": ""
   },
   {
-   "query": "공무원 보수 3.5% 인상과 2027년 3.9% 예산안",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/civil-servant-pay-raise-3-5-percent-2026-vs-2027-39-budget/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "공무원 봉급과 수당 합친 연 수령액 계산",
+   "query": "공무원 연봉 계산",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -22595,7 +22530,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/civil-servant-annual-pay-composition-grade9-grade7-2026-calc/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -25498,7 +25433,7 @@
    "expires": ""
   },
   {
-   "query": "군무원 봉급표 2027",
+   "query": "2027 군무원 봉급표",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -25507,7 +25442,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/military-civilian-pay-2027-salary-table/",
-   "registered": "2026-12-22",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
