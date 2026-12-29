@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-29 11:00",
+ "updated": "2026-12-29 12:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -13590,7 +13590,7 @@
    "expires": ""
   },
   {
-   "query": "4대보험 상실신고 지연",
+   "query": "4대보험 상실신고 안 해줄 때",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -13599,7 +13599,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/four-insurance-loss-report-late-cancel/",
-   "registered": "2026-11-10",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -17048,7 +17048,7 @@
    "expires": ""
   },
   {
-   "query": "위험성평가 과태료 50인 이상",
+   "query": "위험성평가 과태료 2027",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -17057,7 +17057,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/risk-assessment-fine-50-workers-2027/",
-   "registered": "2026-12-10",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -22365,7 +22365,7 @@
    "expires": ""
   },
   {
-   "query": "산재예방요율",
+   "query": "산재예방요율 할인율",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -22374,7 +22374,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/industrial-insurance-prevention-rate-risk-assessment-discount/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
