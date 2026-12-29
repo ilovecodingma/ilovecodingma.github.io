@@ -418,15 +418,24 @@ DEAD_GUIDES_1223 = {'/money/guide/car-tax-prepay/', '/money/guide/private-pensio
 _DEL_HREF = re.compile(r'<a\b[^>]*href="(/[^"#?]*)"[^>]*>(.*?)</a>', re.S)
 
 
+# 2026-12-29 묶음째 내린 곳: 커뮤니티 인기글·검색 급상승 자동 글. 2주 방문 0(사용자 12/23 「0회인것들은 이제 다 폐기혀」), 사실 확인 전 글이라 애드센스에도 불리. 되살리려면 줄에서 뺀다
+DEAD_DIRS = ('/talk/', '/mag/', '/hot/', '/trend/', '/kw/', '/pick/', '/satire/', '/ssul/', '/plaza/', '/devtrend/')
+for _dd in DEAD_DIRS:
+    for _r, _ds, _fs in os.walk(os.path.join(ROOT, _dd.strip('/'))):
+        if 'index.html' in _fs:
+            try:
+                os.remove(os.path.join(_r, 'index.html'))
+            except OSError:
+                pass
+
+
 def _strip_del_links(body):
-    if not DEL_PAGES:
-        return body
     import urllib.parse as _up
-    return _DEL_HREF.sub(lambda m: m.group(2) if (m.group(1) in DEL_PAGES or m.group(1) in DEAD_GUIDES_1223 or _up.unquote(m.group(1)) in DEL_PAGES) else m.group(0), body)
+    return _DEL_HREF.sub(lambda m: m.group(2) if (m.group(1).startswith(DEAD_DIRS) or m.group(1) in DEL_PAGES or m.group(1) in DEAD_GUIDES_1223 or _up.unquote(m.group(1)) in DEL_PAGES) else m.group(0), body)
 
 
 def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noindex=False, og=None, lang='ko', canon=None):
-    if path in DEL_PAGES:
+    if path in DEL_PAGES or path.startswith(DEAD_DIRS):
         NOINDEX.add(path)
         _f = os.path.join(ROOT, path.strip('/'), 'index.html')
         if os.path.exists(_f):
