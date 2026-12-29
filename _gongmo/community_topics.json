@@ -1,41 +1,22 @@
 {
  "date": "2026-12-29",
- "updated": "2026-12-29 18:52",
+ "updated": "2026-12-29 19:51",
  "sites": 11,
- "npost": 2504,
+ "npost": 2506,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "MLB파크",
-   "np": 12,
-   "nc": 830,
+   "np": 13,
+   "nc": 813,
    "topics": [
     {
-     "t": "성탄절 화재로 사망한 세 남매 주택",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 161,
-     "issue_np": 2,
-     "issue_nc": 161,
-     "kw": [
-      "성탄절",
-      "사망",
-      "화재",
-      "남매"
-     ],
-     "top_post": {
-      "t": "성탄절 화재로 사망한 세 남매 주택",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612280120835187&m=view",
-      "nc": 161
-     }
-    },
-    {
      "t": "결혼을 강력하게 추천하는 유부녀",
-     "nsite": 4,
+     "nsite": 3,
      "np_here": 1,
-     "nc_here": 157,
-     "issue_np": 4,
-     "issue_nc": 180,
+     "nc_here": 166,
+     "issue_np": 3,
+     "issue_nc": 169,
      "kw": [
       "강력",
       "결혼",
@@ -44,24 +25,24 @@
      "top_post": {
       "t": "결혼을 강력하게 추천하는 유부녀",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612290120847838&m=view",
-      "nc": 157
+      "nc": 166
      }
     },
     {
-     "t": "남편 친구들 술상",
+     "t": "그래서 대법원장 탄핵 되는건가요",
      "nsite": 2,
      "np_here": 1,
-     "nc_here": 120,
+     "nc_here": 101,
      "issue_np": 2,
-     "issue_nc": 123,
+     "issue_nc": 101,
      "kw": [
-      "남편",
-      "친구"
+      "대법원장",
+      "탄핵"
      ],
      "top_post": {
-      "t": "남편 친구들 술상",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612290120848741&m=view",
-      "nc": 120
+      "t": "그래서 대법원장 탄핵 되는건가요",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612290120845414&m=view",
+      "nc": 101
      }
     },
     {
@@ -83,6 +64,23 @@
      }
     },
     {
+     "t": "40번이나 찍었다는 영화 장면",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 83,
+     "issue_np": 2,
+     "issue_nc": 84,
+     "kw": [
+      "장면",
+      "영화"
+     ],
+     "top_post": {
+      "t": "40번이나 찍었다는 영화 장면",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612290120845708&m=view",
+      "nc": 83
+     }
+    },
+    {
      "t": "신입한테 우리집에서 살라고 하면 성희롱임?",
      "nsite": 3,
      "np_here": 1,
@@ -90,8 +88,8 @@
      "issue_np": 3,
      "issue_nc": 113,
      "kw": [
-      "신입",
-      "희롱"
+      "희롱",
+      "신입"
      ],
      "top_post": {
       "t": "신입한테 우리집에서 살라고 하면 성희롱임?",
@@ -107,8 +105,8 @@
      "issue_np": 4,
      "issue_nc": 70,
      "kw": [
-      "사고",
       "FSD",
+      "사고",
       "어제"
      ],
      "top_post": {
@@ -125,8 +123,8 @@
      "issue_np": 6,
      "issue_nc": 94,
      "kw": [
-      "트럼프",
       "공습",
+      "트럼프",
       "쿠바",
       "성공"
      ],
@@ -137,29 +135,29 @@
      }
     },
     {
-     "t": "최근 해외에서 난리난 한국 음식 레시피",
-     "nsite": 4,
+     "t": "공공기관 지방이전은 대국민 사기극이죠.",
+     "nsite": 2,
      "np_here": 1,
-     "nc_here": 36,
-     "issue_np": 5,
-     "issue_nc": 121,
+     "nc_here": 44,
+     "issue_np": 2,
+     "issue_nc": 103,
      "kw": [
-      "한국",
-      "해외",
-      "브랜드"
+      "이전",
+      "공공",
+      "기관"
      ],
      "top_post": {
-      "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612290120846080&m=view",
-      "nc": 36
+      "t": "공공기관 이전은 광역시 몇개로 몰빵하는게 맞는듯;;;;;;",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612290120848882&m=view",
+      "nc": 44
      }
     }
    ]
   },
   {
    "name": "인스티즈",
-   "np": 8,
-   "nc": 480,
+   "np": 9,
+   "nc": 528,
    "topics": [
     {
      "t": "현재 누리꾼과 설전한 승헌쓰 앙딱정.",
@@ -179,20 +177,20 @@
      }
     },
     {
-     "t": "절친들에게 손절당한 예비신부와 파혼 고민",
+     "t": "현재 말 많은 승헌쓰 논란 및 1억 기부",
      "nsite": 2,
-     "np_here": 1,
-     "nc_here": 122,
-     "issue_np": 2,
-     "issue_nc": 166,
+     "np_here": 2,
+     "nc_here": 128,
+     "issue_np": 3,
+     "issue_nc": 128,
      "kw": [
-      "신부",
-      "예비"
+      "기부",
+      "승헌쓰"
      ],
      "top_post": {
-      "t": "절친들에게 손절당한 예비신부와 파혼 고민",
-      "u": "https://www.instiz.net/pt/7938570?green=1",
-      "nc": 122
+      "t": "현재 말 많은 승헌쓰 논란 및 1억 기부",
+      "u": "https://www.instiz.net/pt/7941247?green=1",
+      "nc": 75
      }
     },
     {
@@ -214,41 +212,59 @@
      }
     },
     {
+     "t": "허경환 예비신부는 마케팅 회사 다니는 165㎝ 9세 연하 비연예인이었다",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 55,
+     "issue_np": 2,
+     "issue_nc": 82,
+     "kw": [
+      "예비",
+      "연하",
+      "신부"
+     ],
+     "top_post": {
+      "t": "허경환 예비신부는 마케팅 회사 다니는 165㎝ 9세 연하 비연예인이었다",
+      "u": "https://www.instiz.net/pt/7940834?green=1",
+      "nc": 55
+     }
+    },
+    {
      "t": "해리포터 드라마가 얼마나 흥행했냐면",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 35,
+     "nc_here": 37,
      "issue_np": 4,
-     "issue_nc": 35,
+     "issue_nc": 37,
      "kw": [
-      "드라마",
       "해리포터",
+      "드라마",
       "흥행",
       "성적"
      ],
      "top_post": {
       "t": "해리포터 드라마가 얼마나 흥행했냐면",
       "u": "https://www.instiz.net/pt/7941205?green=1",
-      "nc": 35
+      "nc": 37
      }
     },
     {
      "t": "교문 앞 지킴이 어르신께 쪽지를 받아온 초딩 딸",
      "nsite": 4,
      "np_here": 1,
-     "nc_here": 29,
+     "nc_here": 30,
      "issue_np": 5,
-     "issue_nc": 37,
+     "issue_nc": 38,
      "kw": [
       "쪽지",
-      "교문",
       "초딩",
-      "어르신"
+      "교문",
+      "지킴이"
      ],
      "top_post": {
       "t": "교문 앞 지킴이 어르신께 쪽지를 받아온 초딩 딸",
       "u": "https://www.instiz.net/pt/7941276?green=1",
-      "nc": 29
+      "nc": 30
      }
     },
     {
@@ -267,32 +283,168 @@
       "u": "https://www.instiz.net/pt/7940906?green=1",
       "nc": 26
      }
-    },
+    }
+   ]
+  },
+  {
+   "name": "클리앙",
+   "np": 9,
+   "nc": 250,
+   "topics": [
     {
-     "t": "11살 어린 일본 간호사에게 반한 한국 유튜버",
-     "nsite": 3,
+     "t": "공공기관 지방이전은 대국민 사기극이죠.",
+     "nsite": 2,
      "np_here": 1,
-     "nc_here": 16,
-     "issue_np": 3,
-     "issue_nc": 19,
+     "nc_here": 59,
+     "issue_np": 2,
+     "issue_nc": 103,
      "kw": [
-      "간호사",
-      "한국",
-      "유튜버",
-      "일본"
+      "이전",
+      "공공",
+      "기관"
      ],
      "top_post": {
-      "t": "한국 간호사 출신 간호사 환장하겠네",
-      "u": "https://www.instiz.net/pt/7940912?green=1",
-      "nc": 16
+      "t": "공공기관 지방이전은 대국민 사기극이죠.",
+      "u": "https://www.clien.net/service/board/park/19316934?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 59
+     }
+    },
+    {
+     "t": "한은 노조위원장 반박문 게시",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 55,
+     "issue_np": 2,
+     "issue_nc": 78,
+     "kw": [
+      "노조",
+      "위원장",
+      "반박문"
+     ],
+     "top_post": {
+      "t": "한국은행 노조위원장의 이재명 대통령의 X글에 대한 반박문",
+      "u": "https://www.clien.net/service/board/park/19316470?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 55
+     }
+    },
+    {
+     "t": "순경 공채 여성 합격자 70% 넘자...'통합채용 재검토해야'",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 49,
+     "issue_np": 4,
+     "issue_nc": 52,
+     "kw": [
+      "순경",
+      "합격자",
+      "여성",
+      "공채"
+     ],
+     "top_post": {
+      "t": "순경 공채 여성 합격자 70% 넘자...'통합채용 재검토해야'",
+      "u": "https://www.clien.net/service/board/park/19316328?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 49
+     }
+    },
+    {
+     "t": "토끼풀이 취재했네요 교복행진에 대해서",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 20,
+     "issue_np": 3,
+     "issue_nc": 23,
+     "kw": [
+      "교복",
+      "행진"
+     ],
+     "top_post": {
+      "t": "토끼풀이 취재했네요 교복행진에 대해서",
+      "u": "https://www.clien.net/service/board/park/19316385?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 20
+     }
+    },
+    {
+     "t": "대학생들 시국선언이 잘못된 이유",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 17,
+     "issue_np": 5,
+     "issue_nc": 17,
+     "kw": [
+      "선언",
+      "시국",
+      "대학",
+      "빨갱이"
+     ],
+     "top_post": {
+      "t": "경북대 시국선언에 등장한 '빨갱이는 죽여도 돼'",
+      "u": "https://www.clien.net/service/board/park/19316945?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 17
+     }
+    },
+    {
+     "t": "이재명 대통령께서 분명히 한국은행은 국민 세금으로 운영된다고 하셨거든요?",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 17,
+     "issue_np": 3,
+     "issue_nc": 20,
+     "kw": [
+      "대통령",
+      "이재명",
+      "세금",
+      "한국은행"
+     ],
+     "top_post": {
+      "t": "이재명 대통령께서 분명히 한국은행은 국민 세금으로 운영된다고 하셨거든요?",
+      "u": "https://www.clien.net/service/board/park/19316322?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 17
+     }
+    },
+    {
+     "t": "[긴급] 트럼프 \"쿠바 공습, 완전히 성공적\"",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 13,
+     "issue_np": 6,
+     "issue_nc": 94,
+     "kw": [
+      "공습",
+      "트럼프",
+      "쿠바",
+      "성공"
+     ],
+     "top_post": {
+      "t": "[.쿠바 공습] '더는 못 참겠다'.트럼프 탄핵론",
+      "u": "https://www.clien.net/service/board/park/19316828?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 13
+     }
+    },
+    {
+     "t": "오늘은 무안공항 제주항공 여객기참사 2주기입니다.",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 13,
+     "issue_np": 4,
+     "issue_nc": 45,
+     "kw": [
+      "참사",
+      "제주",
+      "항공",
+      "무안공항"
+     ],
+     "top_post": {
+      "t": "오늘은 무안공항 제주항공 여객기참사 2주기입니다.",
+      "u": "https://www.clien.net/service/board/park/19316701?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 13
      }
     }
    ]
   },
   {
    "name": "개드립",
-   "np": 13,
-   "nc": 289,
+   "np": 10,
+   "nc": 222,
    "topics": [
     {
      "t": "광고 은퇴했다 복귀한 이효리의 해명",
@@ -302,32 +454,15 @@
      "issue_np": 4,
      "issue_nc": 51,
      "kw": [
-      "광고",
       "이효리",
-      "해명",
-      "은퇴"
+      "은퇴",
+      "광고",
+      "해명"
      ],
      "top_post": {
       "t": "광고 은퇴했다 복귀한 이효리의 해명",
       "u": "https://www.dogdrip.net/dogdrip/741851042?sort_index=popular&page=1",
       "nc": 48
-     }
-    },
-    {
-     "t": "절친들에게 손절당한 예비신부와 파혼 고민",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 44,
-     "issue_np": 2,
-     "issue_nc": 166,
-     "kw": [
-      "신부",
-      "예비"
-     ],
-     "top_post": {
-      "t": "허경환 예비신부 사진 본 지인들 반응",
-      "u": "https://www.dogdrip.net/dogdrip/741746440?sort_index=popular&page=1",
-      "nc": 44
      }
     },
     {
@@ -338,8 +473,8 @@
      "issue_np": 3,
      "issue_nc": 113,
      "kw": [
-      "신입",
-      "희롱"
+      "희롱",
+      "신입"
      ],
      "top_post": {
       "t": "신입한테 우리집에서 살라고 하면 성희롱임?",
@@ -357,8 +492,8 @@
      "kw": [
       "참사",
       "제주",
-      "무안공항",
-      "여객기"
+      "항공",
+      "무안공항"
      ],
      "top_post": {
       "t": "12.29 제주항공 여객기 참사 2주기 추모",
@@ -403,24 +538,6 @@
      }
     },
     {
-     "t": "결혼을 강력하게 추천하는 유부녀",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 20,
-     "issue_np": 4,
-     "issue_nc": 180,
-     "kw": [
-      "강력",
-      "결혼",
-      "유부녀"
-     ],
-     "top_post": {
-      "t": "유부녀가 결혼과 출산을 강력추천하는 이유",
-      "u": "https://www.dogdrip.net/dogdrip/741749853?sort_index=popular&page=1",
-      "nc": 20
-     }
-    },
-    {
      "t": "[긴급] 트럼프 \"쿠바 공습, 완전히 성공적\"",
      "nsite": 5,
      "np_here": 1,
@@ -428,8 +545,8 @@
      "issue_np": 6,
      "issue_nc": 94,
      "kw": [
-      "트럼프",
       "공습",
+      "트럼프",
       "쿠바",
       "성공"
      ],
@@ -438,151 +555,51 @@
       "u": "https://www.dogdrip.net/dogdrip/741868775?sort_index=popular&page=1",
       "nc": 19
      }
-    }
-   ]
-  },
-  {
-   "name": "클리앙",
-   "np": 7,
-   "nc": 135,
-   "topics": [
-    {
-     "t": "순경 공채 여성 합격자 70% 넘자...'통합채용 재검토해야'",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 49,
-     "issue_np": 4,
-     "issue_nc": 52,
-     "kw": [
-      "합격자",
-      "순경",
-      "공채",
-      "여성"
-     ],
-     "top_post": {
-      "t": "순경 공채 여성 합격자 70% 넘자...'통합채용 재검토해야'",
-      "u": "https://www.clien.net/service/board/park/19316328?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 49
-     }
     },
     {
-     "t": "토끼풀이 취재했네요 교복행진에 대해서",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 20,
-     "issue_np": 3,
-     "issue_nc": 23,
-     "kw": [
-      "행진",
-      "교복"
-     ],
-     "top_post": {
-      "t": "토끼풀이 취재했네요 교복행진에 대해서",
-      "u": "https://www.clien.net/service/board/park/19316385?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 20
-     }
-    },
-    {
-     "t": "이재명 대통령께서 분명히 한국은행은 국민 세금으로 운영된다고 하셨거든요?",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 17,
-     "issue_np": 3,
-     "issue_nc": 20,
-     "kw": [
-      "대통령",
-      "국민",
-      "세금",
-      "이재명"
-     ],
-     "top_post": {
-      "t": "이재명 대통령께서 분명히 한국은행은 국민 세금으로 운영된다고 하셨거든요?",
-      "u": "https://www.clien.net/service/board/park/19316322?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 17
-     }
-    },
-    {
-     "t": "대학생들 시국선언이 잘못된 이유",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 16,
-     "issue_np": 5,
-     "issue_nc": 16,
-     "kw": [
-      "시국",
-      "선언",
-      "대학",
-      "등장"
-     ],
-     "top_post": {
-      "t": "경북대 시국선언에 등장한 '빨갱이는 죽여도 돼'",
-      "u": "https://www.clien.net/service/board/park/19316945?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 16
-     }
-    },
-    {
-     "t": "[긴급] 트럼프 \"쿠바 공습, 완전히 성공적\"",
+     "t": "미국이 쿠바 공격한 공식적인 이유 뜸",
      "nsite": 5,
      "np_here": 1,
-     "nc_here": 13,
-     "issue_np": 6,
-     "issue_nc": 94,
+     "nc_here": 19,
+     "issue_np": 8,
+     "issue_nc": 42,
      "kw": [
-      "트럼프",
-      "공습",
       "쿠바",
-      "성공"
+      "미국",
+      "공격",
+      "공습"
      ],
      "top_post": {
-      "t": "[.쿠바 공습] '더는 못 참겠다'.트럼프 탄핵론",
-      "u": "https://www.clien.net/service/board/park/19316828?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 13
+      "t": "미국에 맞서는 쿠바군 총참모부 회의 모습..",
+      "u": "https://www.dogdrip.net/dogdrip/741849713?sort_index=popular&page=1",
+      "nc": 19
      }
     },
     {
-     "t": "오늘은 무안공항 제주항공 여객기참사 2주기입니다.",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 13,
-     "issue_np": 4,
-     "issue_nc": 45,
-     "kw": [
-      "참사",
-      "제주",
-      "무안공항",
-      "여객기"
-     ],
-     "top_post": {
-      "t": "오늘은 무안공항 제주항공 여객기참사 2주기입니다.",
-      "u": "https://www.clien.net/service/board/park/19316701?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 13
-     }
-    },
-    {
-     "t": "교문 앞 지킴이 어르신께 쪽지를 받아온 초딩 딸",
+     "t": "[속보] 트럼프 \"미군, 쿠바 정밀 타격 시작\"",
      "nsite": 4,
      "np_here": 1,
-     "nc_here": 7,
-     "issue_np": 5,
-     "issue_nc": 37,
+     "nc_here": 19,
+     "issue_np": 4,
+     "issue_nc": 19,
      "kw": [
-      "쪽지",
-      "교문",
-      "초딩",
-      "어르신"
+      "쿠바",
+      "트럼프",
+      "속보",
+      "타격"
      ],
      "top_post": {
-      "t": "교문 앞 지킴이 어르신께 쪽지를 받아온 초딩 딸",
-      "u": "https://www.clien.net/service/board/park/19316870?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 7
+      "t": "트럼프,쿠바 공격 개시",
+      "u": "https://www.dogdrip.net/dogdrip/741782531?sort_index=popular&page=1",
+      "nc": 19
      }
     }
    ]
   },
   {
    "name": "보배드림",
-   "np": 19,
-   "nc": 42,
+   "np": 20,
+   "nc": 43,
    "topics": [
     {
      "t": "[긴급] 트럼프 \"쿠바 공습, 완전히 성공적\"",
@@ -592,8 +609,8 @@
      "issue_np": 6,
      "issue_nc": 94,
      "kw": [
-      "트럼프",
       "공습",
+      "트럼프",
       "쿠바",
       "성공"
      ],
@@ -604,24 +621,6 @@
      }
     },
     {
-     "t": "결혼을 강력하게 추천하는 유부녀",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 4,
-     "issue_nc": 180,
-     "kw": [
-      "강력",
-      "결혼",
-      "유부녀"
-     ],
-     "top_post": {
-      "t": "결혼을 강력 추천하는 언냐",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1058972&vdate=",
-      "nc": 3
-     }
-    },
-    {
      "t": "순경 공채 여성 합격자 70% 넘자...'통합채용 재검토해야'",
      "nsite": 4,
      "np_here": 1,
@@ -629,10 +628,10 @@
      "issue_np": 4,
      "issue_nc": 52,
      "kw": [
-      "합격자",
       "순경",
-      "공채",
-      "여성"
+      "합격자",
+      "여성",
+      "공채"
      ],
      "top_post": {
       "t": "순경 공채 여성 합격자 70% 넘자...경찰직협의 말",
@@ -659,6 +658,24 @@
      }
     },
     {
+     "t": "결혼을 강력하게 추천하는 유부녀",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 3,
+     "issue_nc": 169,
+     "kw": [
+      "강력",
+      "결혼",
+      "유부녀"
+     ],
+     "top_post": {
+      "t": "결혼을 강력 추천하는 언냐",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1058972&vdate=",
+      "nc": 3
+     }
+    },
+    {
      "t": "신입한테 우리집에서 살라고 하면 성희롱임?",
      "nsite": 3,
      "np_here": 1,
@@ -666,8 +683,8 @@
      "issue_np": 3,
      "issue_nc": 113,
      "kw": [
-      "신입",
-      "희롱"
+      "희롱",
+      "신입"
      ],
      "top_post": {
       "t": "신입직원한테 우리집에서 살라고 하면 성희롱임?",
@@ -683,10 +700,10 @@
      "issue_np": 4,
      "issue_nc": 51,
      "kw": [
-      "광고",
       "이효리",
-      "해명",
-      "은퇴"
+      "은퇴",
+      "광고",
+      "해명"
      ],
      "top_post": {
       "t": "광고 은퇴 번복한 이효리의 해명",
@@ -704,8 +721,8 @@
      "kw": [
       "참사",
       "제주",
-      "무안공항",
-      "여객기"
+      "항공",
+      "무안공항"
      ],
      "top_post": {
       "t": "오늘은 12.29 무안공항 참사일입니다",
@@ -734,8 +751,8 @@
   },
   {
    "name": "네이트판",
-   "np": 3,
-   "nc": 42,
+   "np": 1,
+   "nc": 25,
    "topics": [
     {
      "t": "다음주에 일본여행가는데 온천에가거든요 근데 제가 그때쯤 ㅅㄹ터질것같은데 탐폰하고 가도 되...",
@@ -753,46 +770,37 @@
       "u": "https://pann.nate.com/talk/375800379",
       "nc": 25
      }
-    },
+    }
+   ]
+  },
+  {
+   "name": "아카라이브",
+   "np": 1,
+   "nc": 23,
+   "topics": [
     {
-     "t": "수영장에서 여자친구랑",
-     "nsite": 3,
+     "t": "한은 노조위원장 반박문 게시",
+     "nsite": 2,
      "np_here": 1,
-     "nc_here": 10,
-     "issue_np": 5,
-     "issue_nc": 10,
+     "nc_here": 23,
+     "issue_np": 2,
+     "issue_nc": 78,
      "kw": [
-      "여자",
-      "친구"
+      "노조",
+      "위원장",
+      "반박문"
      ],
      "top_post": {
-      "t": "안녕하세요 20대 후반 남자입니다 제게는 두달 좀 넘게 사귄 여자친구가 있습니다. 제가 요 며...",
-      "u": "https://pann.nate.com/talk/375797413",
-      "nc": 10
-     }
-    },
-    {
-     "t": "나이 차 21살 국제 결혼 부부의 삶",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 7,
-     "issue_np": 3,
-     "issue_nc": 7,
-     "kw": [
-      "결혼",
-      "나이"
-     ],
-     "top_post": {
-      "t": "어린 나이에 결혼할 남자 만나서 그 한명에 얽매여서 놀고싶은거도 눈치보고 그 나이에 즐길수 ...",
-      "u": "https://pann.nate.com/talk/375797429",
-      "nc": 7
+      "t": "한은 노조위원장 반박문 게시",
+      "u": "https://arca.live/b/live/193629189?p=1",
+      "nc": 23
      }
     }
    ]
   },
   {
    "name": "루리웹",
-   "np": 28,
+   "np": 22,
    "nc": 0,
    "topics": [
     {
@@ -803,8 +811,8 @@
      "issue_np": 6,
      "issue_nc": 94,
      "kw": [
-      "트럼프",
       "공습",
+      "트럼프",
       "쿠바",
       "성공"
      ],
@@ -834,24 +842,6 @@
      }
     },
     {
-     "t": "결혼을 강력하게 추천하는 유부녀",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 180,
-     "kw": [
-      "강력",
-      "결혼",
-      "유부녀"
-     ],
-     "top_post": {
-      "t": "결혼을 강력하게 추천하는 유부녀",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77899261?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
      "t": "어제자 fsd 사고영상",
      "nsite": 4,
      "np_here": 1,
@@ -859,8 +849,8 @@
      "issue_np": 4,
      "issue_nc": 70,
      "kw": [
-      "사고",
       "FSD",
+      "사고",
       "어제"
      ],
      "top_post": {
@@ -908,19 +898,37 @@
     {
      "t": "[속보] 트럼프 \"미군, 쿠바 정밀 타격 시작\"",
      "nsite": 4,
-     "np_here": 2,
+     "np_here": 1,
      "nc_here": 0,
-     "issue_np": 5,
+     "issue_np": 4,
      "issue_nc": 19,
      "kw": [
       "쿠바",
-      "속보",
       "트럼프",
+      "속보",
       "타격"
      ],
      "top_post": {
       "t": "[속보] 트럼프 \"쿠바를 해방시킬 때가 되었습니다!\"",
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77888195?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "결혼을 강력하게 추천하는 유부녀",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 169,
+     "kw": [
+      "강력",
+      "결혼",
+      "유부녀"
+     ],
+     "top_post": {
+      "t": "결혼을 강력하게 추천하는 유부녀",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77899261?m=all&t=now",
       "nc": 0
      }
     },
@@ -946,7 +954,7 @@
   },
   {
    "name": "SLR클럽",
-   "np": 10,
+   "np": 9,
    "nc": 0,
    "topics": [
     {
@@ -976,8 +984,8 @@
      "issue_np": 4,
      "issue_nc": 70,
      "kw": [
-      "사고",
       "FSD",
+      "사고",
       "어제"
      ],
      "top_post": {
@@ -994,10 +1002,10 @@
      "issue_np": 4,
      "issue_nc": 52,
      "kw": [
-      "합격자",
       "순경",
-      "공채",
-      "여성"
+      "합격자",
+      "여성",
+      "공채"
      ],
      "top_post": {
       "t": "순경 공채 여성 합격자 70% 넘자...'통합채용 재검토해야'..",
@@ -1010,12 +1018,12 @@
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 5,
+     "issue_np": 4,
      "issue_nc": 19,
      "kw": [
       "쿠바",
-      "속보",
       "트럼프",
+      "속보",
       "타격"
      ],
      "top_post": {
@@ -1030,12 +1038,12 @@
      "np_here": 2,
      "nc_here": 0,
      "issue_np": 5,
-     "issue_nc": 16,
+     "issue_nc": 17,
      "kw": [
-      "시국",
       "선언",
+      "시국",
       "대학",
-      "등장"
+      "빨갱이"
      ],
      "top_post": {
       "t": "그런데 정말 시국선언이 옳고 그르고를 떠나서 민주당의 무능은",
@@ -1068,8 +1076,8 @@
      "issue_np": 3,
      "issue_nc": 23,
      "kw": [
-      "행진",
-      "교복"
+      "교복",
+      "행진"
      ],
      "top_post": {
       "t": "교복행진, 정치와 거리 멀다더니?",
@@ -1078,19 +1086,19 @@
      }
     },
     {
-     "t": "나이 차 21살 국제 결혼 부부의 삶",
+     "t": "딴건 모르겠는데 삼권분립은 긁히네",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 7,
+     "issue_nc": 0,
      "kw": [
-      "결혼",
-      "나이"
+      "분립",
+      "삼권"
      ],
      "top_post": {
-      "t": "나이 43에 결혼하면",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680808",
+      "t": "대학생들이 정말 삼권분립 문제라고 생각하는거라면",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680815",
       "nc": 0
      }
     }
@@ -1098,7 +1106,7 @@
   },
   {
    "name": "더쿠",
-   "np": 13,
+   "np": 14,
    "nc": 0,
    "topics": [
     {
@@ -1146,10 +1154,10 @@
      "issue_np": 4,
      "issue_nc": 52,
      "kw": [
-      "합격자",
       "순경",
-      "공채",
-      "여성"
+      "합격자",
+      "여성",
+      "공채"
      ],
      "top_post": {
       "t": "순경 공채 여성 합격자 70% 넘자...\"통합채용 재검토해야\"",
@@ -1163,12 +1171,12 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 5,
-     "issue_nc": 37,
+     "issue_nc": 38,
      "kw": [
       "쪽지",
-      "교문",
       "초딩",
-      "어르신"
+      "교문",
+      "지킴이"
      ],
      "top_post": {
       "t": "교문 앞 지킴이 어르신께 쪽지를 받아온 초딩 딸",
@@ -1217,12 +1225,12 @@
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 5,
+     "issue_np": 4,
      "issue_nc": 19,
      "kw": [
       "쿠바",
-      "속보",
       "트럼프",
+      "속보",
       "타격"
      ],
      "top_post": {
@@ -1237,12 +1245,12 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 5,
-     "issue_nc": 16,
+     "issue_nc": 17,
      "kw": [
-      "시국",
       "선언",
+      "시국",
       "대학",
-      "등장"
+      "빨갱이"
      ],
      "top_post": {
       "t": "경북대 시국선언에 등장한 \"빨갱이는 죽여도 돼\"",
@@ -1254,7 +1262,7 @@
   },
   {
    "name": "오늘의유머",
-   "np": 3,
+   "np": 2,
    "nc": 0,
    "topics": [
     {
@@ -1263,33 +1271,16 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 5,
-     "issue_nc": 16,
+     "issue_nc": 17,
      "kw": [
-      "시국",
       "선언",
+      "시국",
       "대학",
-      "등장"
+      "빨갱이"
      ],
      "top_post": {
       "t": "대학생들 시국선언이 잘못된 이유",
       "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484303&s_no=484303&page=1",
-      "nc": 0
-     }
-    },
-    {
-     "t": "나이 차 21살 국제 결혼 부부의 삶",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 7,
-     "kw": [
-      "결혼",
-      "나이"
-     ],
-     "top_post": {
-      "t": "나이 차 21살 국제 결혼 부부의 삶",
-      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484284&s_no=484284&page=1",
       "nc": 0
      }
     },

@@ -18,6 +18,15 @@ CSS = ('<style>.ex{max-width:920px;margin:0 auto}.ex h2{margin:26px 0 8px}.ex ta
        '.ex .nt{font-size:13px;color:#64748b;margin:6px 0}.ex .ex-g{margin:14px 0}</style>')
 
 
+def _card(eid):
+    try:
+        import interest as I
+        f = I.family_of(eid)
+        return I.exam_card(f) if f else ''
+    except Exception:
+        return ''
+
+
 def _load():
     p = os.path.join(DATA, 'exams_2027.json')
     if not os.path.exists(p):
@@ -220,7 +229,7 @@ def pages(page):
         _pr = _prep_html(eid, x['name'])
         body = (f'<div class="ex"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험 일정</a> › {E(x["name"])}</p><h1>{E(x["name"])} {_badge(x)}</h1>'
                 f'<p>{E(x["name"])}의 접수 기간과 시험일, 발표일입니다. 「작년 기준」으로 표시한 날짜는 지난 회차 일정이며, 새 공고가 나오면 바뀝니다.</p>'
-                + tb + off + gl + (_cut_html(c) if c else '') + _pr[0] + _study_html(eid) + '<p><a href="/exam/">← 시험 일정 전체</a></p></div>' + CSS)
+                + tb + off + _card(eid) + gl + (_cut_html(c) if c else '') + _pr[0] + _study_html(eid) + '<p><a href="/exam/">← 시험 일정 전체</a></p></div>' + CSS)
         page(f'/exam/{eid}/', f'{x["name"]} 일정·접수·발표일' + (' · 컷' if c else '') + ' — 가난한 박과장',
              f'{x["name"]}의 접수 기간, 시험일, 발표일' + (', 예상 컷' if c else '') + '을 공식 출처와 함께 정리했습니다.', body,
              [('홈', '/'), ('시험 일정', '/exam/'), (x['name'], f'/exam/{eid}/')], ld=_pr[1])

@@ -3529,7 +3529,7 @@ def jn_preview(t):
     return out
 
 
-JN_ASSET = '<link rel="stylesheet" href="/assets/join/join.css?v=3"><script defer src="/assets/join/join.js?v=4"></script>'
+JN_ASSET = '<link rel="stylesheet" href="/assets/join/join.css?v=3"><script defer src="/assets/join/join.js?v=5"></script>'
 _WATCH = None
 
 
@@ -3552,6 +3552,14 @@ def watch_cta(slug):
     sm = {'remind': f'{w["when"]} · 무료 · 언제든 해지할 수 있습니다', 'multi': '무료 · 언제든 해지할 수 있습니다'}.get(kd, f'예상 시기 {w["when"]} · 무료 · 이 소식만 한 번 보냅니다')
     return (f'<aside class="jn" data-w="{w["k"]}"><div><b>{E(w["name"])}, {hd}</b><p>{E(w["what"])}</p><small>{E(sm)}</small></div>'
             f'<button class="jn-b" type="button">메일로 받기</button></aside>' + JN_ASSET)
+
+
+def _exam_cta(slug):
+    try:
+        import interest as _I
+        return _I.exam_cta(slug)
+    except Exception as _e:
+        print('시험 알림 카드 실패(카드 없이 계속)', repr(_e)[:120]); return ''
 
 
 def join_cta(t):
@@ -4315,7 +4323,7 @@ def kin_guides():
         _tm = _topic_more(g, GN, _TOP, hubs=_THUB)
         if _tm:   # 첫 섹션 바로 뒤(읽다 나가기 전에 보이는 자리)
             secs = secs.replace('</section>', '</section>' + _tm, 1)
-        _wc = watch_cta(g['slug'])
+        _wc = watch_cta(g['slug']) or _exam_cta(g['slug'])
         if _wc:   # 첫 답 바로 뒤
             secs = secs.replace('</section>', '</section>' + _wc, 1)
         if _unf_g:

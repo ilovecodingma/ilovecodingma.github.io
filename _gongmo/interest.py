@@ -5,6 +5,7 @@
   exams  = 시험 계열 키 (FAMILIES) → 일정(접수·시험일 D-7/3/1/0) + 오늘의 문제(문제은행) + 시험 새 글
   topics = 분야 키 (FIELDS)       → 마감 임박(돈·주거·공모전) + 새 소식(전 분야)
 알림 종류는 sch(일정·마감) / qz(오늘의 문제, 시험 한정) / nw(새 소식), 분야는 켜고 끄는 방식(목록에 있으면 켬)."""
+import html
 import os, re, json, hashlib, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -23,7 +24,7 @@ FAMILIES = {
     'police': ('경찰공무원', ['police-'], []),
     'teacher': ('교원임용', ['teacher-'], []),
     'mma': ('병무청·군 채용', ['mma-', 'military-'], []),
-    'gisa': ('기사(Q-net)', ['qnet-gisa-'], ['engineer-info-processing-basic']),
+    'gisa': ('기사(Q-net)', ['qnet-gisa-', 'engineer-'], ['engineer-info-processing-basic']),
     'gineungsa': ('기능사(Q-net)', ['qnet-gineungsa-', 'qnet-gineungjang-'], ['electric-basic', 'heavy-equipment-safety-basic']),
     'gisulsa': ('기술사(Q-net)', ['qnet-gisulsa-'], []),
     'realtor': ('공인중개사', ['qnet-realtor-'], ['realtor-law-basic']),
@@ -297,3 +298,31 @@ def catalog(day=None):
         if ex or nb:
             fams.append({'k': k, 'n': name, 'e': len(ex), 'q': nb, 'nx': nxt[0].isoformat() if nxt else ''})
     return {'fams': fams, 'fields': [{'k': k, 'n': n, 'd': d} for k, (n, d) in FIELDS.items()]}
+
+
+# ── 시험 글·시험 일정 쪽의 「접수일 메일」 카드(2026-12-29 회원 유치) ────────────
+JOIN_ASSET = '<link rel="stylesheet" href="/assets/join/join.css?v=3"><script defer src="/assets/join/join.js?v=5"></script>'
+EXAM_RX = [('toeic', r'toeic'), ('korhist', r'korean-history'), ('teacher', r'teacher-exam'), ('realtor', r'licensed-realtor'), ('socialw', r'social-worker-1'),
+           ('carework', r'care-worker'), ('kuksiwon', r'kuksiwon|nurse-(licensing|national)|national-exam-2027'), ('gumjeong', r'gumjeong'),
+           ('gisa', r'engineer-2027|info-processing-engineer|national-technical-qualification'), ('fire', r'fire.*(exam|recruit)|firefighter'), ('police', r'police-officer.*exam'),
+           ('mma', r'^mma-|military-civilian|army-|navy-|air-force|marine-'), ('civil', r'civil-servant.*exam|civil-9|psat|driving-civil|nursing-civil'), ('csat', r'suneung|mock-exam')]
+
+
+def exam_soon(fam, day=None):
+    """앞으로 90일 안에 확정된 접수·시험 날짜가 있는 시험만 카드를 붙인다(보낼 것이 없는 약속을 하지 않게)."""
+    return exam_upcoming({fam}, day or datetime.date.today(), 90)
+
+
+def exam_card(fam):
+    L = exam_soon(fam) if fam in FAMILIES else []
+    if not L:
+        return ''
+    nm = FAMILIES[fam][0]
+    return (f'<aside class="jn" data-e="{fam}"><div><b>{nm} 접수일과 시험일, 메일로 받기</b><p>다음 일정: {html.escape(L[0][1])}</p>'
+            '<small>2주 안의 접수 시작·마감·시험일을 매주 월요일에 한 통으로 보냅니다 · 무료 · 언제든 해지할 수 있습니다</small></div>'
+            f'<button class="jn-b" type="button">메일로 받기</button></aside>' + JOIN_ASSET)
+
+
+def exam_cta(slug):
+    f = next((k for k, r in EXAM_RX if re.search(r, slug)), None)
+    return exam_card(f) if f else ''
