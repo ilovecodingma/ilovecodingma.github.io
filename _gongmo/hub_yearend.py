@@ -26,7 +26,7 @@ def slugs(): return [s for _h, _d, l in GROUPS for s, _t in l]
 def body(names):
     """names: 있는 글 {주소: 이름}. 없는 글은 뺀다."""
     n = sum(s in names for s in slugs())
-    b = (f'<p class="bc"><a href="/">홈</a> › <a href="/money/guide/">생활 가이드</a> › 연말정산</p><h1>2027 연말정산 모음</h1><p>{E(LEAD)}</p>'
+    b = (f'<p class="bc"><a href="/">홈</a> › <a href="/money/guide/">제도 가이드</a> › 연말정산</p><h1>2027 연말정산 모음</h1><p>{E(LEAD)}</p>'
          '<h2>날짜 순서</h2><div class="tblw"><table class="xb"><thead><tr><th>날짜</th><th>할 일</th></tr></thead><tbody>'
          + ''.join(f'<tr><td>{E(a)}</td><td>{E(c)}</td></tr>' for a, c in DATES) + '</tbody></table></div>'
          f'<p class="g-calc"><span>총급여와 쓴 돈을 넣으면 돌려받을지 미리 볼 수 있습니다.</span><a href="{CALC}">내 연말정산 계산하기</a></p>')

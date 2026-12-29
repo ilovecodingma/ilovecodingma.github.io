@@ -17,7 +17,7 @@
     var mark = function (el) {
       var at = el.dataset.w ? '/me/#watch' : '/me/#topics';
       el.classList.add('done'); var b = el.querySelector('.jn-b'); if (b) { b.textContent = '신청 완료'; b.onclick = function () { location.href = at; }; }
-      var s = el.querySelector('small'); if (s) s.innerHTML = '내 공간에서 확인하거나 해지할 수 있습니다. <a href="' + at + '">확인하기</a>';
+      var s = el.querySelector('small'); if (s) s.innerHTML = '마이페이지에서 확인하거나 해지할 수 있습니다. <a href="' + at + '">확인하기</a>';
     };
     var askMail = function (el) {   // 카카오 가입자는 이메일이 없다 → 받을 주소를 한 번 묻는다
       if (!el || el.querySelector('.jn-m')) return;

@@ -33,7 +33,7 @@ def _body(d, root):
         if s.get('ul'):
             out += '<ul class="gm-l">' + ''.join(f'<li>{E(x)}</li>' for x in s['ul']) + '</ul>'
     rel = [(u, n) for u, n in d.get('related', []) if os.path.exists(os.path.join(root, u.strip('/'), 'index.html'))]
-    rel += [('/exam/', '시험 일정 보기'), ('/exam/cards/', '암기 카드집')]
+    rel += [('/exam/', '시험 일정 보기'), ('/exam/cards/', '암기 카드')]
     out += ('<aside class="selfdev" style="margin:22px 0;padding:16px 18px;border:2px solid #fbbf24;border-radius:12px;background:#fffbeb"><b>🏃 오늘 할 일 하나</b>'
             '<p style="margin:6px 0 8px">계획은 읽는 것으로 끝나지 않습니다. 시험을 목표로 정하고 오늘 분량부터 시작하세요.</p>'
             '<ul style="margin:0;padding-left:18px;line-height:1.9">' + ''.join(f'<li><a href="{E(u)}" data-selfdev="1">{E(n)}</a></li>' for u, n in rel) + '</ul></aside>'

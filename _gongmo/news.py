@@ -216,31 +216,31 @@ def judge(a, sig, cl_n, cl_out, cat=''):
     why, sc = [], 65
     t = a['t']
     if OPINION.search(t) or OPINION.search(a['u']):
-        return None, 'opinion', ['🗣️ 사설·칼럼 같은 의견 글이라 확인 신호 점수를 매기지 않아요']
+        return None, 'opinion', ['🗣️ 사설·칼럼 같은 의견 글이라 확인 신호 점수를 매기지 않습니다']
     excl = '단독' in t[:8]
     if cl_n >= 4:
-        sc += 20; why.append(f'✅ {cl_n}개 언론사가 같은 사건을 보도했어요')
+        sc += 20; why.append(f'✅ {cl_n}개 언론사가 같은 사건을 보도했습니다')
     elif cl_n >= 2:
-        sc += 10; why.append(f'✅ {cl_n}개 언론사가 같은 사건을 보도했어요')
+        sc += 10; why.append(f'✅ {cl_n}개 언론사가 같은 사건을 보도했습니다')
     elif excl:
-        why.append('🔎 단독 보도라 아직 다른 언론사 확인 전이에요')
+        why.append('🔎 단독 보도라 아직 다른 언론사 확인 전입니다')
     else:
-        why.append('🔎 아직 이 언론사만 보도했어요')
+        why.append('🔎 아직 이 언론사만 보도했습니다')
     if sig.get('body'):
         if sig['commu']:
-            sc -= 20; why.append('⚠️ 온라인 커뮤니티·SNS 글을 출처로 썼어요')
+            sc -= 20; why.append('⚠️ 온라인 커뮤니티·SNS 글을 출처로 썼습니다')
         if sig['named'] >= 2:
-            sc += 10; why.append('✅ 실명 기관·인물 출처가 있어요')
+            sc += 10; why.append('✅ 실명 기관·인물 출처가 있습니다')
         elif sig['named'] == 0 and sig['anon']:
-            sc -= 10; why.append('⚠️ 출처가 익명(관계자·알려졌다)뿐이에요')
+            sc -= 10; why.append('⚠️ 출처가 익명(관계자·알려졌다)뿐입니다')
         elif sig['named'] == 0:
-            why.append('🔎 말한 사람·기관이 따로 없는 기사예요')
+            why.append('🔎 말한 사람·기관이 따로 없는 기사입니다')
         if sig.get('miss_num'):
-            sc -= min(30, 15 * len(sig['miss_num'])); why.append(f'❌ 제목 숫자({", ".join(sig["miss_num"])})가 본문에 없어요')
+            sc -= min(30, 15 * len(sig['miss_num'])); why.append(f'❌ 제목 숫자({", ".join(sig["miss_num"])})가 본문에 없습니다')
         if sig.get('miss_q'):
-            sc -= 10; why.append('❌ 제목의 인용문이 본문 내용과 달라요')
+            sc -= 10; why.append('❌ 제목의 인용문이 본문 내용과 다릅니다')
     else:
-        why.append('🔎 본문을 가져오지 못해 출처·제목-본문 일치는 확인 불가예요(허위라는 뜻 아님)')
+        why.append('🔎 본문을 가져오지 못해 출처·제목-본문 일치는 확인 불가입니다(허위라는 뜻 아님)')
     bait = [w for w in BAIT if w in t and not (w == '?' and t.rstrip().endswith('?') is False)]
     if t.rstrip().endswith('?'):
         bait = [w for w in bait if w not in ('?',)] + ['물음표 제목']
@@ -253,11 +253,11 @@ def judge(a, sig, cl_n, cl_out, cat=''):
         if eb:
             sc -= min(30, 10 * len(eb)); why.append('🎣 연예 낚시 표현: ' + ', '.join(eb))
         if sig.get('sns'):
-            sc -= 15; why.append('📱 연예인 SNS 글·사진을 옮겨 쓴 기사예요')
+            sc -= 15; why.append('📱 연예인 SNS 글·사진을 옮겨 쓴 기사입니다')
     if cat == '정치' and POL_QUOTE.search(t):
-        why.append('🗣️ 발언 전달 기사: 따옴표 안은 말한 사람의 주장이에요. 말한 내용이 사실인지는 따로 확인해야 합니다')
+        why.append('🗣️ 발언 전달 기사: 따옴표 안은 말한 사람의 주장입니다. 말한 내용이 사실인지는 따로 확인해야 합니다')
     if PROMO_T.search(t) and cl_n <= 1:
-        sc -= 10; why.append('📢 기업·상품 홍보성 기사로 보여요')
+        sc -= 10; why.append('📢 기업·상품 홍보성 기사로 보입니다')
     sc = max(0, min(100, sc))
     g = 'ok' if sc >= 75 else ('warn' if sc >= 50 else 'bad')
     if not sig.get('body') and g == 'ok':
@@ -269,40 +269,40 @@ def checks(a, sig, cl_n, cat=''):
     """항목별 확인 표: [항목, 상태, 근거]. 상태 = 확인 / 주의 / 확인 불가 / 해당 없음 / 참고.
     2026-10-19 사용자: 무엇을 확인했고 무엇을 확인 못 했는지, 확인 실패를 허위로 처리하지 말 것."""
     t, body = a['t'], sig.get('body')
-    C = [['같은 사건 보도', '참고', f'언론사 {cl_n}곳(같은 언론사 기사는 1곳으로 셈). 보도한 곳이 많아도 내용이 사실이라는 뜻은 아니에요.']]
+    C = [['같은 사건 보도', '참고', f'언론사 {cl_n}곳(같은 언론사 기사는 1곳으로 셈). 보도한 곳이 많아도 내용이 사실이라는 뜻은 아닙니다.']]
     if not body:
-        C.append(['출처(말한 사람·기관)', '확인 불가', '본문을 가져오지 못했어요.'])
+        C.append(['출처(말한 사람·기관)', '확인 불가', '본문을 가져오지 못했습니다.'])
     elif sig.get('commu'):
-        C.append(['출처(말한 사람·기관)', '주의', '본문이 온라인 커뮤니티·SNS 글을 출처로 들었어요.'])
+        C.append(['출처(말한 사람·기관)', '주의', '본문이 온라인 커뮤니티·SNS 글을 출처로 들었습니다.'])
     elif sig.get('named', 0) >= 2:
         C.append(['출처(말한 사람·기관)', '확인', f'실명 기관·인물이 말한 문장 {sig["named"]}곳.'])
     elif sig.get('anon'):
-        C.append(['출처(말한 사람·기관)', '주의', '「관계자」「알려졌다」 같은 익명 출처만 있어요.'])
+        C.append(['출처(말한 사람·기관)', '주의', '「관계자」「알려졌다」 같은 익명 출처만 있습니다.'])
     else:
-        C.append(['출처(말한 사람·기관)', '참고', '말한 사람·기관이 따로 나오지 않는 기사예요.'])
+        C.append(['출처(말한 사람·기관)', '참고', '말한 사람·기관이 따로 나오지 않는 기사입니다.'])
     nums = [n.strip() for n in NUM.findall(t) if re.sub(r'\D', '', n)]
     if not nums:
-        C.append(['제목 숫자 ↔ 본문', '해당 없음', '제목에 숫자가 없어요.'])
+        C.append(['제목 숫자 ↔ 본문', '해당 없음', '제목에 숫자가 없습니다.'])
     elif not body:
-        C.append(['제목 숫자 ↔ 본문', '확인 불가', '본문을 가져오지 못해 비교하지 못했어요.'])
+        C.append(['제목 숫자 ↔ 본문', '확인 불가', '본문을 가져오지 못해 비교하지 못했습니다.'])
     elif sig.get('miss_num'):
         C.append(['제목 숫자 ↔ 본문', '주의', '본문에서 찾지 못한 숫자: ' + ', '.join(sig['miss_num'])])
     else:
         C.append(['제목 숫자 ↔ 본문', '확인', '제목의 숫자가 본문에 있어요: ' + ', '.join(nums[:3])])
     if not QUOTE.findall(t):
-        C.append(['제목 인용문 ↔ 본문', '해당 없음', '제목에 따옴표 인용이 없어요.'])
+        C.append(['제목 인용문 ↔ 본문', '해당 없음', '제목에 따옴표 인용이 없습니다.'])
     elif not body:
-        C.append(['제목 인용문 ↔ 본문', '확인 불가', '본문을 가져오지 못해 비교하지 못했어요.'])
+        C.append(['제목 인용문 ↔ 본문', '확인 불가', '본문을 가져오지 못해 비교하지 못했습니다.'])
     elif sig.get('miss_q'):
         C.append(['제목 인용문 ↔ 본문', '주의', '본문과 표현이 많이 다른 인용: ' + ', '.join(sig['miss_q'])])
     else:
-        C.append(['제목 인용문 ↔ 본문', '확인', '제목의 인용 표현이 본문에도 있어요.'])
+        C.append(['제목 인용문 ↔ 본문', '확인', '제목의 인용 표현이 본문에도 있습니다.'])
     bait = [w for w in BAIT if w in t and w != '?'] + (['물음표 제목'] if t.rstrip().endswith('?') else [])
     if a.get('ent') or cat == '연예·문화':
         bait += [w for w in ENT_BAIT if w in t]
     C.append(['낚시 표현(제목)', '주의' if bait else '확인', ('있음: ' + ', '.join(dict.fromkeys(bait))) if bait else '없음'])
     if OPINION.search(t) or OPINION.search(a['u']):
-        C.append(['글 종류', '참고', '사설·칼럼 같은 의견 글이에요.'])
+        C.append(['글 종류', '참고', '사설·칼럼 같은 의견 글입니다.'])
     return C
 
 

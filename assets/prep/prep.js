@@ -194,7 +194,7 @@ ${member() ? '' : '<p class="pp-login">🔒 준비 보드는 <b>회원 전용</b
   async function init() {
     for (let i = 0; i < 40 && !window.JUP; i++) await new Promise(r => setTimeout(r, 100));
     J = window.JUP || null; load();
-    const [d, c] = await Promise.all([fetch('/assets/prep/data.json?v=1').then(r => r.json()), fetch('/data.json').then(r => r.json()).catch(() => ({ items: [] }))]);
+    const [d, c] = await Promise.all([fetch('/assets/prep/data.json?v=2').then(r => r.json()), fetch('/data.json').then(r => r.json()).catch(() => ({ items: [] }))]);
     G = d.genres; C = c.items || [];
     route(); counter(); tips();
     await syncServer(); route();

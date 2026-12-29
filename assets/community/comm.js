@@ -58,7 +58,7 @@ ${(() => { try { return localStorage.getItem('jupjup_join_t'); } catch { return 
     const dl = e => { const p = e.split('-'), n = new Date(); return Math.round((Date.UTC(+p[0], p[1] - 1, +p[2]) - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5); };
     const fl = favs.map(f => ({ ...f, l: dl(f.end) })).filter(f => f.l >= 0).sort((a, b) => a.l - b.l).slice(0, 5);
     b.innerHTML = st.t ? `<button class="cm-me">${esc(st.n)} ▾</button><div class="cm-menu" hidden>
-<a href="/me/">내 공간 <small>메일 알림·시험 목표</small></a><a href="/exam/">시험 일정</a><a href="/exam/bank/">문제은행</a><a href="/money/tools/">계산기</a>${(() => { try { return localStorage.getItem('jupjup_adm') ? '<a href="/admin/">관리자 <small>방문자·가입자</small></a>' : ''; } catch { return ''; } })()}
+<a href="/me/">마이페이지 <small>메일 알림·시험 목표</small></a><a href="/exam/">시험 일정</a><a href="/exam/bank/">문제은행</a><a href="/money/tools/">계산기</a>${(() => { try { return localStorage.getItem('jupjup_adm') ? '<a href="/admin/">관리자 <small>방문자·가입자</small></a>' : ''; } catch { return ''; } })()}
 ${fl.length ? '<b>저장한 공고</b>' + fl.map(f => `<a class="cm-fv" href="/c/${esc(f.id)}/"><em>${f.l ? 'D-' + f.l : 'D-DAY'}</em>${esc(f.title)}</a>`).join('') : ''}
 <button class="cm-out">로그아웃</button> <button class="cm-del" style="background:none;border:0;color:#94a3b8;font-size:12px;text-decoration:underline;cursor:pointer">회원 탈퇴</button></div>` : '<button class="cm-in">로그인</button>';
     const me = b.querySelector('.cm-me'), menu = b.querySelector('.cm-menu');

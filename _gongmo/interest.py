@@ -301,7 +301,7 @@ def catalog(day=None):
 
 
 # ── 시험 글·시험 일정 쪽의 「접수일 메일」 카드(2026-12-29 회원 유치) ────────────
-JOIN_ASSET = '<link rel="stylesheet" href="/assets/join/join.css?v=3"><script defer src="/assets/join/join.js?v=5"></script>'
+JOIN_ASSET = '<link rel="stylesheet" href="/assets/join/join.css?v=3"><script defer src="/assets/join/join.js?v=6"></script>'
 EXAM_RX = [('toeic', r'toeic'), ('korhist', r'korean-history'), ('teacher', r'teacher-exam'), ('realtor', r'licensed-realtor'), ('socialw', r'social-worker-1'),
            ('carework', r'care-worker'), ('kuksiwon', r'kuksiwon|nurse-(licensing|national)|national-exam-2027'), ('gumjeong', r'gumjeong'),
            ('gisa', r'engineer-2027|info-processing-engineer|national-technical-qualification'), ('fire', r'fire.*(exam|recruit)|firefighter'), ('police', r'police-officer.*exam'),

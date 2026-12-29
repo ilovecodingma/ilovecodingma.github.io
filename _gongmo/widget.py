@@ -227,7 +227,7 @@ def widget_page(page, say, D):
 {say('o_present', '블로그·카페에 붙이면 <b>이번 주 마감 공모전</b>이 매시간 알아서 바뀝니다. 회원가입도, 비용도 없습니다.')}
 <p>가난한 박과장이 매시간 정리하는 마감 공모전·지원금·핫이슈 목록을 내 블로그나 카페, 홈페이지에 그대로 띄울 수 있는 무료 위젯입니다. 공모전·대외활동 정보를 올리는 블로그라면 글마다 목록을 새로 쓰지 않아도 됩니다. 위젯 안에는 광고가 없고, 항목을 누르면 가난한 박과장 상세 페이지(마감·상금·자격·준비 일정)로 이동합니다.</p>
 <section class="wg"><h2>1. 위젯 고르기</h2><div class="wg-f">
-<label>종류<select id="wk"><option value="contest">이번 주 마감 공모전 TOP5</option><option value="apply">이번 주 지원금·청약 마감</option><option value="hot">오늘의 핫이슈 3</option><option value="dday">D-day 카운터 (공모전 1개)</option></select></label>
+<label>종류<select id="wk"><option value="contest">이번 주 마감 공모전 5건</option><option value="apply">이번 주 지원금·청약 마감</option><option value="hot">오늘의 주요 이슈 3건</option><option value="dday">남은 날짜 표시 (공모전 1개)</option></select></label>
 <label id="wcl">분야<select id="wc">{opts}</select></label><label id="wil" hidden>공모전<select id="wi">{ids}</select></label>
 <label>개수<select id="wn"><option>3</option><option selected>5</option><option>7</option><option>10</option></select></label>
 <label>크기<select id="ws"><option value="300x380">작게 300×380</option><option value="360x480" selected>보통 360×480</option><option value="600x420">넓게 600×420</option></select></label>
@@ -244,7 +244,7 @@ def widget_page(page, say, D):
 <li><b>네이버 카페·디시</b>: iframe 이 막혀 있어서 이미지 + 링크 방식이 좋습니다. 이미지 주소로 그림을 넣고 아래에 사이트 링크를 한 줄 적어 주세요.</li></ul>
 <p class="note">위젯 목록은 매시간 갱신됩니다. 공모전 정보는 각 주최 기관 공고를 정리한 것이라, 응모 전 공식 공고를 꼭 확인하세요. 위젯을 붙인 뒤 문제가 있으면 <a href="/contact/">문의</a>로 알려 주세요.</p>
 <link rel="stylesheet" href="/assets/widget/widget.css?v=2"><script defer src="/assets/widget/widget.js?v=3"></script>'''
-    page('/widget/', '공모전 위젯 무료 — 블로그에 이번 주 마감 공모전 자동 표시', '블로그·카페·홈페이지에 이번 주 마감 공모전 TOP5, 지원금·청약 마감, 오늘의 핫이슈, D-day 카운터를 무료로 붙이세요. 이미지·iframe·텍스트 3가지 방식, 매시간 자동 갱신.',
+    page('/widget/', '공모전 위젯 무료 — 블로그에 이번 주 마감 공모전 자동 표시', '블로그·카페·홈페이지에 이번 주 마감 공모전 5건, 지원금·청약 마감, 오늘의 주요 이슈, 남은 날짜 표시를 무료로 붙이세요. 이미지·iframe·텍스트 3가지 방식, 매시간 자동 갱신.',
          body, [('가난한 박과장', '/'), ('공모전', '/contest/'), ('위젯', '/widget/')])
 
 

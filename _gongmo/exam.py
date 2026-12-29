@@ -147,8 +147,8 @@ def _badge(x):
     if x.get('status') == '작년 시기' or (by and by < 2027):
         return '<span class="bd" title="2027년 공고 전이라 지난 회차 일정입니다">작년 기준</span>'
     if x.get('status') == '확정':
-        return '<span class="bd ok">확정</span>' + ('<span class="bd">접수 마감</span>' if _closed(x) else '')
-    return f'<span class="bd">{E(x["status"])}</span>' if x.get('status') else ''
+        return '<span class="bd ok">공고 확정</span>' + ('<span class="bd">접수 마감</span>' if _closed(x) else '')
+    return f'<span class="bd">{E({"보도": "언론 보도"}.get(x["status"], x["status"]))}</span>' if x.get('status') else ''
 
 
 def _key(x):
@@ -237,7 +237,7 @@ def pages(page):
         rows = [('접수', _period(x)), ('시험일', _d(x.get('exam_date')) + (f' <small>({E(x["exam_note"])})</small>' if x.get('exam_note') else '')),
                 ('발표일', _d(x.get('result_date')) + (f' <small>({E(x["result_note"])})</small>' if x.get('result_note') else '')),
                 ('응시료', _d(x.get('fee'))), ('시행 기관', _d(x.get('organizer')))]
-        tb = '<div class="tw"><table><tbody>' + ''.join(f'<tr><th>{k}</th><td>{v}</td></tr>' for k, v in rows) + '</tbody></table></div>'
+        tb = '<div class="tw"><table><tbody>' + ''.join(f'<tr><th>{k}</th><td>{v[2:] if v.startswith("- <small>") else v}</td></tr>' for k, v in rows if v != '-') + '</tbody></table></div>'
         off = f'<p><a href="{E(x["official_url"])}" target="_blank" rel="noopener nofollow">공식 사이트에서 확인하기 →</a></p>' if x.get('official_url') else ''
         gl = f'<p class="ex-g"><a href="/money/guide/{E(x["guide_slug"])}/">이 시험 일정 가이드 자세히 보기 →</a></p>' if guide_ok(x.get('guide_slug')) else ''
         _pr = _prep_html(eid, x['name'])

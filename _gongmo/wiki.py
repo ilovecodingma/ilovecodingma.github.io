@@ -200,7 +200,7 @@ def hub(arts, page_fn, site, aw=''):
             f'<div class="wk-chips">{chips}</div></header>'
             + (f'<section class="wk-start"><h2>최근 확인한 가이드 <small>확인일이 가장 최근인 5편</small></h2><div class="wk-sgrid">{st}</div></section>' if st else '')
             + cards + '<link rel="stylesheet" href="/assets/wiki/wiki.css?v=4"><script defer src="/assets/wiki/wiki.js?v=4"></script>')
-    page_fn('/wiki/', '위키 — 급여·세금·복지·시험·신청 절차 주제별 찾기', f'공식 출처로 확인한 생활 돈 가이드 {len(byg.get("money", []))}편과 신청 절차, 시험 글을 주제별로 정리했습니다. 제도 이름이나 상황을 적어 필요한 글을 찾을 수 있습니다.',
+    page_fn('/wiki/', '위키 — 급여·세금·복지·시험·신청 절차 주제별 찾기', f'공식 출처로 확인한 제도 가이드 {len(byg.get("money", []))}편과 신청 절차, 시험 글을 주제별로 정리했습니다. 제도 이름이나 상황을 적어 필요한 글을 찾을 수 있습니다.',
             body, [('가난한 박과장', '/'), ('위키', '/wiki/')])
 
 

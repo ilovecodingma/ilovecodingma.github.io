@@ -201,10 +201,10 @@ def run(urls, page):
     by0 = {}
     for u in low:
         by0.setdefault(next((a for a in AREA_HUBS if u.startswith(a)), '기타'), []).append(u)
-    NM = {'/lab/': '수상작·분석', '/issue/': '이슈', '/analyst/': '분석', '/money/': '돈·생활 가이드', '/hot/': '요즘 뜨는 주제', '/pick/': '추천', '/fridge/': '냉장고', '/ssul/': '이야기', '기타': '기타'}
+    NM = {'/lab/': '수상작·분석', '/issue/': '이슈', '/analyst/': '분석', '/money/': '제도 가이드', '/hot/': '요즘 뜨는 주제', '/pick/': '추천', '/fridge/': '냉장고', '/ssul/': '이야기', '기타': '기타'}
     secs = ''.join(f'<h2>{E(NM.get(k, k))}</h2><ul>' + ''.join(f'<li><a href="{E(u)}">{E(_title(u) or u)}</a></li>' for u in lst) + '</ul>' for k, lst in by0.items())
     page('/more/', '함께 보면 좋은 글 모음', '검색이나 목록에서 놓치기 쉬운 가이드·이슈·분석 글을 분야별로 모았습니다.',
-         '<div class="sk"><p class="bc"><a href="/">홈</a> › 놓치기 쉬운 글</p><h1>함께 보면 좋은 글 모음</h1><p>목록 깊숙이 있어 잘 보이지 않는 글을 분야별로 모았습니다.</p>' + secs + '</div>', [('홈', '/'), ('놓치기 쉬운 글', '/more/')])
+         '<div class="sk"><p class="bc"><a href="/">홈</a> › 놓치기 쉬운 글</p><h1>함께 보면 좋은 글 모음</h1><p>지난 글을 분야별로 모았습니다.</p>' + secs + '</div>', [('홈', '/'), ('놓치기 쉬운 글', '/more/')])
     sm.add('/more/')
     # A
     pri = [(u, _title(u)) for u in _hot_search(sm)] or [(u, _title(u)) for u in PRIORITY if os.path.exists(_f(u))]

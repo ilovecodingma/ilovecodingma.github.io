@@ -195,7 +195,8 @@ def pages(page):
     for d in banks:
         src = d.get('source') or {}
         srct = (f'출처: <a href="{E(src["url"])}" target="_blank" rel="noopener nofollow">{E(src.get("name", "공식 자료"))}</a>' if src.get('url') else E(src.get('name', '')))
-        lic = f' · 이용 조건: {E(src["license"])}' if src.get('license') else ''
+        l_ = src.get('license') or ''   # 2026-12-30: 작업 메모 같은 말(기출 접근 불가, 파이썬 검증)이 화면에 나와 셋으로 정리
+        lic = '' if not l_ else (f' · 이용 조건: {E(l_)}' if '공공누리' in l_ else ' · 만든 방법: ' + ('기출 유형을 참고해 새로 작성' if '기출을 분석' in l_ or '유형만 참고' in l_ else ('교과 범위에 맞춰 새로 작성' if '성취기준' in l_ or '강의계획' in l_ else '법령과 공식 자료를 근거로 새로 작성')))
         note = (('실제 기출의 유형을 참고해 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.'
                  if d.get('method') == 'rework' else '공식 자료를 바탕으로 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.')
                 if d.get('kind') != 'public' else '기관이 재사용을 허용한 기출문제를 이용 조건에 맞춰 실었습니다.')
@@ -209,21 +210,21 @@ def pages(page):
         _n = len(d['questions'])
         _setup = ('<div class="setup" id="bk-setup"><h2>풀이 방식 고르기</h2>'
                   f'<div class="row"><b>문제 수</b><span class="grp" data-k="n"><button data-n="10">10</button><button data-n="20">20</button><button data-n="all" class="on">전체 {_n}</button></span><input type="number" id="bk-n" min="1" max="{_n}" placeholder="직접 입력" aria-label="문제 수 직접 입력"></div>'
-                  '<div class="row"><b>방식</b><span class="grp" data-k="m"><button data-m="p" class="on">풀고 채점</button><button data-m="t">시간제</button></span></div>'
-                  '<div class="row"><b>순서</b><span class="grp" data-k="o"><button data-o="seq" class="on">순서대로</button><button data-o="shuf">섞기</button></span></div>'
+                  '<div class="row"><b>방식</b><span class="grp" data-k="m"><button data-m="p" class="on">다 풀고 채점</button><button data-m="t">시간 재고 풀기</button></span></div>'
+                  '<div class="row"><b>순서</b><span class="grp" data-k="o"><button data-o="seq" class="on">순서대로</button><button data-o="shuf">문제 순서 섞기</button></span></div>'
                   '<div class="row"><b>범위</b><span class="grp" data-k="r"><button data-r="all" class="on">전체</button><button data-r="wrong" hidden>지난번 틀린 문제</button></span></div>'
                   '<p class="nt" id="bk-info"></p><div class="bar"><button id="bk-start">시작</button></div></div>')
         _rl=[x for x in banks if x['id']!=d['id'] and x.get('category')==d.get('category')][:3]
         if len(_rl)<3: _rl+= [x for x in banks if x['id']!=d['id'] and x not in _rl][:3-len(_rl)]
-        _relh=('<div class="rel"><h2>다른 연습문제</h2><ul>'+''.join(f'<li><a href="/exam/bank/{E(x["id"])}/">{E(x["name"])} 문제은행</a> <small>문제 {len(x["questions"])}개</small></li>' for x in _rl)+'</ul><p><a href="/exam/bank/">문제은행 전체</a> · <a href="/wiki/">박과장 위키</a> · <a href="/exam/">시험 일정</a> · <a href="/me/">내 학습 기록</a></p></div>')
-        body = (f'<div class="bk"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험</a> › <a href="/exam/bank/">문제은행</a> › {E(d["name"])}</p><h1>{E(d["name"])} 문제은행 {_badge(d)}</h1>'
+        _relh=('<div class="rel"><h2>다른 연습문제</h2><ul>'+''.join(f'<li><a href="/exam/bank/{E(x["id"])}/">{E(x["name"])} 문제은행</a> <small>문제 {len(x["questions"])}개</small></li>' for x in _rl)+'</ul><p><a href="/exam/bank/">문제은행 전체</a> · <a href="/wiki/">박과장 위키</a> · <a href="/exam/">시험 일정</a> · <a href="/me/">마이페이지</a></p></div>')
+        body = (f'<div class="bk"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험 일정</a> › <a href="/exam/bank/">문제은행</a> › {E(d["name"])}</p><h1>{E(d["name"])} 문제은행 {_badge(d)}</h1>'
                 f'<p class="nt">{srct}{lic}</p>{AINOTE}<p>{E(note)}</p>' + _notes(d['id']) + (f'<p><a href="{eu}">이 시험의 일정·접수·발표일 보기 →</a></p>' if eu else '')
                 + '<div class="play" id="bk-play">' + _setup
                 + '<div id="bk-res"></div><p class="clk" id="bk-clock" hidden></p><form id="bk-sheet" onsubmit="return false" hidden></form>'
                 '<div class="bar" id="bk-gbar" hidden><button id="bk-grade">채점하기</button></div><div class="bar"><button class="g" id="bk-reset" hidden>설정으로 돌아가기</button></div></div>'
                 f'<section class="bk-all" id="bk-all"><h2>문제와 풀이 전체 보기 <small>{_n}문제</small></h2><p class="nt">위에서 시험처럼 풀거나, 여기서 한 문제씩 풀이를 펼쳐 볼 수도 있습니다.</p>{lst}</section><script type="application/json" id="bk-data">{data}</script>' + _relh + '</div>' + CSS + CSS2 + JS)
         page(f'/exam/bank/{d["id"]}/', f'{d["name"]} 문제은행 — 무료 연습문제 {len(d["questions"])}개 — 가난한 박과장', f'{d["name"]} 연습문제 {len(d["questions"])}개를 한 문제씩 풀고 정답·해설과 근거를 확인할 수 있습니다. 틀린 문제만 다시 풀 수도 있습니다.', body,
-             [('홈', '/'), ('시험', '/exam/'), ('문제은행', '/exam/bank/'), (d['name'], f'/exam/bank/{d["id"]}/')])
+             [('홈', '/'), ('시험 일정', '/exam/'), ('문제은행', '/exam/bank/'), (d['name'], f'/exam/bank/{d["id"]}/')])
         urls.append(f'/exam/bank/{d["id"]}/')
     def _li(L):
         return ''.join(f'<li data-b="{E(d["id"])}"><a href="/exam/bank/{E(d["id"])}/"><b>{E(d["name"])}</b></a> {_badge(d)} <small>문제 {len(d["questions"])}개</small></li>' for d in L)
@@ -235,11 +236,11 @@ def pages(page):
         _L = [d for d in banks if _fn(d.get('category') or '')]
         if _L:
             li += '<h2>' + _gn + ' <small>' + str(len(_L)) + '개</small></h2><ul>' + _li(_L) + '</ul>'
-    hub = ('<div class="bk"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험</a> › 문제은행</p><h1>시험 문제은행</h1>'
-           '<div id="d3"></div><script defer src="/assets/daily/d3.js?v=2"></script>''<p><a href="/exam/cards/"><b>암기 카드집</b></a> — 같은 문항을 카드로 넘기며 외우기</p>'
+    hub = ('<div class="bk"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험 일정</a> › 문제은행</p><h1>문제은행</h1>'
+           '<div id="d3"></div><script defer src="/assets/daily/d3.js?v=2"></script>''<p><a href="/exam/cards/"><b>암기 카드</b></a> — 같은 문항을 카드로 넘기며 외우기</p>'
            '<p>시험별 연습문제와 풀이입니다. 공식 자료를 바탕으로 AI로 만들고 다른 AI로 한 번 더 대조했습니다.</p>'
            f'{li}</div>' + HUBJS + CSS + CSS2)
-    page('/exam/bank/', '시험 문제은행 — 자격증·공무원·수능 무료 연습문제 — 가난한 박과장', '자격증·공무원·수능 시험별 연습문제를 풀고 정답과 해설, 근거 링크를 확인할 수 있습니다. 틀린 문제만 다시 풀 수도 있습니다.', hub, [('홈', '/'), ('시험', '/exam/'), ('문제은행', '/exam/bank/')])
+    page('/exam/bank/', '문제은행 — 자격증·공무원·수능 무료 연습문제 — 가난한 박과장', '자격증·공무원·수능 시험별 연습문제를 풀고 정답과 해설, 근거 링크를 확인할 수 있습니다. 틀린 문제만 다시 풀 수도 있습니다.', hub, [('홈', '/'), ('시험 일정', '/exam/'), ('문제은행', '/exam/bank/')])
     urls.append('/exam/bank/')
     print('시험 문제은행', len(banks), '종')
     return urls

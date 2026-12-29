@@ -122,7 +122,7 @@ def hero(ic):   # 2026-12-29 사용자 「전반적 컨셉도 점잖게」: 흐�
             '<label class="sr" for="hq">검색어</label><input id="hq" type="search" placeholder="4대보험, 봉급표, 연말정산" autocomplete="off" enterkeyhint="search"><button type="submit" class="go">검색</button></div>'
             '<div class="res" id="hr" aria-live="polite"></div></form>'
             f'<div class="ct-chips"><small>자주 찾는 내용</small>{chips}</div></div></section>'
-            '<nav class="ct-paths" aria-label="바로가기"><a href="/money/guide/"><b>생활 가이드</b><span>급여, 세금, 보험, 복지 신청</span></a>'
+            '<nav class="ct-paths" aria-label="바로가기"><a href="/money/guide/"><b>제도 가이드</b><span>급여, 세금, 보험, 복지 신청</span></a>'
             '<a href="/exam/"><b>시험 일정</b><span>접수, 시험일, 합격 발표</span></a>'
             '<a href="/money/tools/"><b>계산기</b><span>실수령액, 4대보험, 호봉</span></a></nav>')
 
@@ -160,7 +160,7 @@ def _guide_blocks():
     for nm, slugs in GUIDE_GROUPS:
         li = ''.join(f'<li><a href="/money/guide/{sl}/">{E(re.split(r" — | \(|\? ", G[sl]["title"])[0][:34])}</a></li>' for sl in slugs if sl in G and _exists(f'/money/guide/{sl}/'))
         if li:
-            cols.append('<div>' + _hd(nm, ('/money/guide/', '가이드 전체')) + f'<ul class="ct-list">{li}</ul></div>')
+            cols.append('<div>' + _hd(nm, ('/money/guide/', '제도 가이드 전체')) + f'<ul class="ct-list">{li}</ul></div>')
     li = ''.join(f'<li><a href="{u}">{E(t)}</a></li>' for u, t in PROC_PAGES if _exists(u))
     if li:
         cols.append('<div>' + _hd('신청·재발급 절차', ('/guide/', '절차 글 전체')) + f'<ul class="ct-list">{li}</ul></div>')
@@ -208,7 +208,7 @@ def sections(ctx, ic):
         left = '<div>' + _hd('문제은행', ('/exam/bank/', '전체')) + '<ul class="ct-list">' + ''.join(
             f'<li><a href="{u}">{E(nm)} <small style="color:#56616e">· 문제 {n}개</small></a></li>' for u, nm, n in bk) + '</ul></div>'
     if ar:
-        right = '<div>' + _hd('시험 뉴스·글', ('/exam/articles/', '전체')) + '<ul class="ct-list">' + ''.join(
+        right = '<div>' + _hd('시험 글', ('/exam/articles/', '전체')) + '<ul class="ct-list">' + ''.join(
             f'<li><a href="{E(u)}">{E(t)}</a></li>' for u, t in ar) + '</ul></div>'
     if left or right:
         out += f'<section class="ct-sec"><div class="ct-two">{left}{right}</div></section>'
@@ -216,7 +216,7 @@ def sections(ctx, ic):
         _tp = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'home_top.json'), encoding='utf-8')).get('items', [])
         _tp = [x for x in _tp if _exists(x['url'])]
         if _tp:
-            out += '<section class="ct-sec">' + _hd('많이 찾는 글', ('/money/guide/', '가이드 전체')) + '<ul class="ct-list">' + ''.join(f'<li><a href="{E(x["url"])}">{E(x["title"])}</a></li>' for x in _tp) + '</ul></section>'
+            out += '<section class="ct-sec">' + _hd('많이 찾는 글', ('/money/guide/', '제도 가이드 전체')) + '<ul class="ct-list">' + ''.join(f'<li><a href="{E(x["url"])}">{E(x["title"])}</a></li>' for x in _tp) + '</ul></section>'
     except Exception:
         pass
     n_c = ctx.get('n_contest')

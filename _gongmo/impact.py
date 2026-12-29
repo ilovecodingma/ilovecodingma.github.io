@@ -44,7 +44,7 @@ def card(text, d0=None, srcs=None, market=None, head='💥 내 생활에 미칠 
         for who, what, how, url in r['lines'][:3]:
             li += f'<li><b>{E(who)}</b> → {E(what)} → ' + (f'<a href="{E(url)}">{E(how)}</a>' if url else E(how)) + '</li>'
     g = [max(r['gauge'][i] for r in rs) for i in range(3)]
-    gauge = ''.join(f'<span class="l{v}">{nm} {LV[v]}</span>' for nm, v in zip(('💳 내 지갑', '🏠 내 일상', '📅 내 일정'), g))
+    gauge = ''.join(f'<span class="l{v}">{nm} {LV[v]}</span>' for nm, v in zip(('💳 돈', '🏠 일상', '📅 일정'), g))
     extra = ''
     for o, t in (srcs or [])[:6]:
         ns = nums_in(t)
@@ -64,7 +64,7 @@ def card(text, d0=None, srcs=None, market=None, head='💥 내 생활에 미칠 
             elif a and a[0] != s['pts'][-1][0]:
                 last = s['pts'][-1]
                 extra += (f'<p class="ip-x">📈 지금까지: {E(s["name"])} {a[0][5:].replace("-", "/")} {a[1]:,.2f} → {last[0][5:].replace("-", "/")} {last[1]:,.2f} '
-                          f'({(last[1] / a[1] - 1) * 100:+.1f}%) · 7일 뒤 다시 확인해요 <small>({E(s["src"])})</small></p>')
+                          f'({(last[1] / a[1] - 1) * 100:+.1f}%) · 7일 뒤 다시 확인합니다 <small>({E(s["src"])})</small></p>')
             break
     return (f'<section class="ip"><h3>{head}</h3><div class="ip-g">{gauge}</div><ul>{li}</ul>{extra}'
-            '<p class="ip-n">주제별로 미리 정해 둔 일반 정보예요. 개인 상황마다 다르고, 투자 권유가 아니에요.</p></section>' + CSS)
+            '<p class="ip-n">주제별로 미리 정해 둔 일반 정보입니다. 개인 상황마다 다르고, 투자 권유가 아닙니다.</p></section>' + CSS)

@@ -23,7 +23,7 @@
   }
   const STATE = { '': '찜', applied: '✅ 냈다', won: '🏆 당첨', lost: '😢 아쉬움' };
   if (!J.st.t) {
-    M.innerHTML = `<section class="me-hero" style="display:block"><h1>내 공간</h1><p class="note">가입하면 시험 목표와 할 일, 저장한 공고, 푼 문제 기록을 저장하고 마감 알림을 메일로 받을 수 있습니다.</p>
+    M.innerHTML = `<section class="me-hero" style="display:block"><h1>마이페이지</h1><p class="note">가입하면 시험 목표와 할 일, 저장한 공고, 푼 문제 기록을 저장하고 마감 알림을 메일로 받을 수 있습니다.</p>
 <button class="btn2 me-join">로그인 또는 가입</button></section>` + gjHTML();
     gajum({}, null);
     M.querySelector('.me-join').onclick = () => J.authModal(() => location.reload()); return;

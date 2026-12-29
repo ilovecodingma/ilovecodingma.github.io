@@ -94,7 +94,7 @@ def build(ROOT, page, say):
 <p class="lw-bs">{badges}</p><details><summary>💬 {E(one)} <em>해설 펼치기</em></summary><ul class="lw-t">{"".join(f'<li><b>{E(t)}</b>{E(d)}</li>' for t, d in tech)}</ul><a class="lw-src" href="{E(r["s"])}" target="_blank" rel="noopener nofollow">출처 보기</a></details></article>'''
             mx.append((r, {t for t, _ in tech}))
         cmp_ = compare(rows)
-        body = f'''<p class="bc"><a href="/">홈</a> › <a href="/lab/">수상 연구소</a></p>
+        body = f'''<p class="bc"><a href="/">홈</a> › <a href="/lab/">수상작 분석</a></p>
 <section class="lw-head"><p class="lw-k">{E(g)} · {E(th)}</p><h1>{E(c)}</h1><p>{E(o)}{f" · {y}년" if y else ""}{f" · 응모 {int(n):,}편" if n else ""} · 수상작 {len(rows)}개</p></section>
 {say('think', f'이 공모전의 수상작을 하나씩 분석했습니다. {"응모 " + format(int(n), ",") + "편 중에서 뽑힌 문구예요. " if n else ""}어떤 점이 달랐는지 정리했습니다.')}
 {matrix(mx, med)}{f'<section class="lw-cmp"><h2>🥇 1등과 나머지는 뭐가 달랐을까</h2><ul>{cmp_}</ul></section>' if cmp_ else ''}
@@ -103,8 +103,8 @@ def build(ROOT, page, say):
 <p class="lb-foot">수상 문구는 주최 기관 발표·보도에서 짧게 인용했고 출처를 붙였어요. 수상자 정보는 싣지 않아요.</p>
 <link rel="stylesheet" href="/assets/lab/lab.css?v=3">'''
         top = rows[0]['p']
-        page(url, f'{c} 수상작 분석 — 루리의 수상 연구소', f'{c}({o}) 수상작 {len(rows)}개를 구조·기법별로 해설. 대상작: {top[:40]}', body,
-             [('가난한 박과장', '/'), ('수상 연구소', '/lab/'), (c[:30], url)])
+        page(url, f'{c} 수상작 분석', f'{c}({o}) 수상작 {len(rows)}개를 구조·기법별로 해설. 대상작: {top[:40]}', body,
+             [('가난한 박과장', '/'), ('수상작 분석', '/lab/'), (c[:30], url)])
         cards.append({'url': url, 'c': c, 'o': o, 'y': y, 'g': g, 'th': th, 'n': n, 'cnt': len(rows), 'top': top, 'gr': rows[0].get('gr') or '', 'one': anatomy(rows[0], med)[2]})
     return cards, urls, D
 
@@ -116,7 +116,7 @@ def index_html(cards, D):
     GEN = {'슬로건': '✍️ 슬로건', '표어': '📢 표어', '네이밍': '🏷️ 네이밍', '삼행시': '🎤 삼행시'}
     secs = ''.join(f'<section class="lx-sec" id="g-{E(g)}"><h2>{GEN.get(g, g)} 수상작 <small>{sum(1 for c in cards if c["g"] == g)}개 공모전</small></h2><ol class="lx-list lx-row">' + ''.join(li(c) for c in cards if c['g'] == g) + '</ol></section>' for g in sorted({c['g'] for c in cards}, key=lambda g: ['슬로건', '표어', '네이밍', '삼행시'].index(g) if g in ['슬로건', '표어', '네이밍', '삼행시'] else 9))
     pct = lambda x: round((x or 0) * 100)
-    return f'''<section class="lb-hero"><img src="/assets/ruri/p/office_think.webp" alt="루리" width="300" height="415"><div><p class="lb-kick">루리의 수상 연구소</p><h1>실제 수상작을 <em>한 편씩</em> 분석했습니다</h1>
+    return f'''<section class="lb-hero"><img src="/assets/ruri/p/office_think.webp" alt="루리" width="300" height="415"><div><p class="lb-kick">수상작 분석</p><h1>실제 수상작을 <em>한 편씩</em> 분석했습니다</h1>
 <p>공모전 <b>{len(cards)}개</b>, 수상작 <b>{D["count"]}개</b>. 작품마다 선정 이유를 해설했습니다.</p></div></section>
 <div class="lx-f">{"".join(f'<a href="#g-{E(g)}">{E(g)}</a>' for g in gs)}<select class="lx-th"><option value="">주제 전체</option>{"".join(f"<option>{E(t)}</option>" for t in ths)}</select></div>
 {secs}

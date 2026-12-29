@@ -45,16 +45,16 @@ def pages(page, banks):
         if len(cs) < 5:
             continue
         data = json.dumps({'id': d['id'], 'cards': cs}, ensure_ascii=False).replace('</', '<' + chr(92) + '/')
-        body = (f'<div class="cd"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험</a> › <a href="/exam/cards/">카드집</a> › {E(d["name"])}</p>'
-                f'<h1>{E(d["name"])} 카드집</h1><p class="nt">문제 {len(cs)}장. 앞면에서 정답을 떠올리고 눌러서 뒤집어라. 외운 카드와 헷갈린 카드는 이 브라우저에만 남는다.</p>'
+        body = (f'<div class="cd"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험 일정</a> › <a href="/exam/cards/">암기 카드</a> › {E(d["name"])}</p>'
+                f'<h1>{E(d["name"])} 암기 카드</h1><p class="nt">문제 {len(cs)}장. 앞면에서 정답을 떠올리고 눌러서 뒤집어라. 외운 카드와 헷갈린 카드는 이 브라우저에만 저장됩니다.</p>'
                 '<div class="bar"><button id="cd-m-all">전체</button><button id="cd-m-todo">안 외운 것만</button><button id="cd-m-hard">헷갈린 것만</button><button id="cd-shuf">섞기</button></div>'
                 '<p class="nt" id="cd-st"></p><div id="cd-box"></div>'
                 f'<p><a href="/exam/bank/{E(d["id"])}/">같은 문제를 시험처럼 풀기 →</a> · <a href="/me/">내 목표 정하기</a></p>'
                 '<section class="cd-all"><h2>정답 한눈에 보기 <small>' + str(len(cs)) + '장</small></h2><p class="nt">카드 앞면 질문과 정답만 줄로 모았어. 시험 직전에 훑어보는 용도야.</p><ol class="cd-l">' + ''.join(f'<li><p>{E(c["q"])}</p><p><b>정답</b> {E(c["c"][c["a"]]) if isinstance(c["a"], int) and 0 <= c["a"] < len(c["c"]) else ""}</p></li>' for c in cs) + '</ol></section>'
                 f'<script type="application/json" id="cd-data">{data}</script></div>' + CSS + JS)
-        page(f'/exam/cards/{d["id"]}/', f'{d["name"]} 암기 카드집 — 무료 카드 {len(cs)}장 — 가난한 박과장',
+        page(f'/exam/cards/{d["id"]}/', f'{d["name"]} 암기 카드 — 무료 카드 {len(cs)}장 — 가난한 박과장',
              f'{d["name"]} 문제를 카드로 넘기며 외운다. 외운 카드와 헷갈린 카드를 따로 모아 다시 본다.', body,
-             [('홈', '/'), ('시험', '/exam/'), ('카드집', '/exam/cards/'), (d['name'], f'/exam/cards/{d["id"]}/')])
+             [('홈', '/'), ('시험 일정', '/exam/'), ('암기 카드', '/exam/cards/'), (d['name'], f'/exam/cards/{d["id"]}/')])
         urls.append(f'/exam/cards/{d["id"]}/')
         hub += f'<li><a href="/exam/cards/{E(d["id"])}/"><b>{E(d["name"])}</b></a> <small>카드 {len(cs)}장</small></li>'
     if urls:
@@ -80,10 +80,10 @@ def pages(page, banks):
             grp += '<h2>기타</h2><ul class="hl">' + ''.join(item(b) for b in rest) + '</ul>'
         if grp:
             hub = grp
-        body = ('<div class="cd"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험</a> › 카드집</p><h1>암기 카드집</h1>'
-                '<p class="nt">문제은행 문항을 카드로 넘긴다. 앞면은 문제, 뒷면은 정답과 풀이. 가입 없이 쓰고, 외운 카드는 이 브라우저에 남는다.</p>'
+        body = ('<div class="cd"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험 일정</a> › 암기 카드</p><h1>암기 카드</h1>'
+                '<p class="nt">문제은행 문항을 카드로 넘긴다. 앞면은 문제, 뒷면은 정답과 풀이. 가입 없이 쓰고, 외운 카드는 이 브라우저에 저장됩니다.</p>'
                 f'{hub}</div>' + CSS)
-        page('/exam/cards/', '암기 카드집 — 시험 문제를 카드로 외우기 — 가난한 박과장', '시험 문제은행 문항을 카드로 넘기며 외운다. 외운 카드·헷갈린 카드를 따로 모아 다시 본다.', body,
-             [('홈', '/'), ('시험', '/exam/'), ('카드집', '/exam/cards/')])
+        page('/exam/cards/', '암기 카드 — 시험 문제를 카드로 외우기 — 가난한 박과장', '문제은행 문항을 카드로 넘기며 외운다. 외운 카드·헷갈린 카드를 따로 모아 다시 본다.', body,
+             [('홈', '/'), ('시험 일정', '/exam/'), ('암기 카드', '/exam/cards/')])
         urls.append('/exam/cards/')
     return urls

@@ -103,7 +103,7 @@ def _new_guides_sec():
     except Exception:
         return ''
     li = ''.join(f'<li><a href="/money/guide/{x["slug"]}/"><b>{E(_short(x["title"], 60))}</b><span>{E(x["name"])}</span></a></li>' for x in g)
-    return f'<section class="hm-sec"><div class="hm-h"><h2>새로 올라온 생활 가이드</h2><a href="/money/guide/">전체 보기 →</a></div><ul class="hm-nl">{li}</ul></section>'
+    return f'<section class="hm-sec"><div class="hm-h"><h2>새로 올라온 제도 가이드</h2><a href="/money/guide/">전체 보기 →</a></div><ul class="hm-nl">{li}</ul></section>'
 
 
 def _today_hot_sec():
@@ -296,7 +296,7 @@ def _field_sections():
         blocks += f'<div class="hm-fb"><h3>{icon.get(f, "📌")} {E(f)}</h3><ul>{li}</ul></div>'
     if not blocks:
         return ''
-    return f'<section class="hm-sec"><div class="hm-h"><h2>분야별 새 글</h2><a href="/money/guide/">가이드 전체 →</a></div><div class="hm-fld">{blocks}</div></section>'
+    return f'<section class="hm-sec"><div class="hm-h"><h2>분야별 새 글</h2><a href="/money/guide/">제도 가이드 전체 →</a></div><div class="hm-fld">{blocks}</div></section>'
 
 
 # ───────── 홈 개편 (2026-11-03): 검색 하나 → 지금 읽을 글 → 마감 임박 → 생활 가이드 → 주제 탐색 ─────────
@@ -380,7 +380,7 @@ def _read_candidates(ctx):
         if not os.path.exists(os.path.join(root, 'money', 'guide', g['slug'], 'index.html')):
             continue
         m = re.search(r'확인일\s*(\d{4}-\d{2}-\d{2})', g.get('basis') or '')
-        out.append((f'/money/guide/{g["slug"]}/', g.get('name') or '생활 가이드', g.get('home_title') or g.get('h1') or g['title'], g.get('home_sum') or g.get('lead') or g.get('desc') or '', m.group(1) if m else ''))
+        out.append((f'/money/guide/{g["slug"]}/', g.get('name') or '제도 가이드', g.get('home_title') or g.get('h1') or g['title'], g.get('home_sum') or g.get('lead') or g.get('desc') or '', m.group(1) if m else ''))
     return out
 
 
@@ -501,12 +501,12 @@ def _sec_guides(seen):
         seen.add(u); n += 1
         m = re.search(r'확인일\s*(\d{4}-\d{2}-\d{2})', g.get('basis') or '')
         dt = f'<time datetime="{m.group(1)}">{_dstr(m.group(1))} 업데이트</time>' if m else ''
-        li += f'<li><p class="kk">{E(g.get("name") or "생활 가이드")}</p><h3><a href="{u}">{E(_short(_dt(g.get("h1") or g["title"]), 60))}</a></h3><p class="sm">{E(_first_sentences(g.get("lead") or g.get("desc") or "", 70))}</p><p class="mt">{dt}</p></li>'
+        li += f'<li><p class="kk">{E(g.get("name") or "제도 가이드")}</p><h3><a href="{u}">{E(_short(_dt(g.get("h1") or g["title"]), 60))}</a></h3><p class="sm">{E(_first_sentences(g.get("lead") or g.get("desc") or "", 70))}</p><p class="mt">{dt}</p></li>'
         if n == 6:
             break
     if not li:
         return ''
-    return f'<section class="h2-sec" aria-labelledby="s-gd"><div class="h2-hd"><h2 id="s-gd">생활 가이드</h2><a href="/money/guide/">가이드 전체 {_ic("arrow", "sv s")}</a></div><ul class="gd-l">{li}</ul></section>'
+    return f'<section class="h2-sec" aria-labelledby="s-gd"><div class="h2-hd"><h2 id="s-gd">제도 가이드</h2><a href="/money/guide/">제도 가이드 전체 {_ic("arrow", "sv s")}</a></div><ul class="gd-l">{li}</ul></section>'
 
 
 def _page_meta(root, url):
@@ -554,7 +554,7 @@ def _sec_pop(cands, seen, n=6, max_issue=2):
                 pm = _page_meta(root, u)
                 if not pm or not pm[0]:
                     continue
-                pick.append((u, '생활 가이드' if m.group(1) == 'money/guide' else '고민 해결', pm[0], pm[1]))
+                pick.append((u, '제도 가이드' if m.group(1) == 'money/guide' else '고민 해결', pm[0], pm[1]))
             if len(pick) == n:
                 break
         if len(pick) < 4:
@@ -566,7 +566,7 @@ def _sec_pop(cands, seen, n=6, max_issue=2):
             s = _dt(t)
             return t.split('?')[0].strip() + '?' if '?' in t and re.search(r'[은는]$', s) else s
         li = ''.join(f'<li><p class="kk">{E(k)}</p><h3><a href="{E(u)}">{E(_short(ttl(t), 60))}</a></h3><p class="sm">{E(_first_sentences(s, 70))}</p></li>' for u, k, t, s in pick)
-        return (f'<section class="h2-sec" aria-labelledby="s-pop"><div class="h2-hd"><h2 id="s-pop">많이 찾는 글</h2><a href="/money/guide/">가이드 전체 {_ic("arrow", "sv s")}</a></div>'
+        return (f'<section class="h2-sec" aria-labelledby="s-pop"><div class="h2-hd"><h2 id="s-pop">많이 찾는 글</h2><a href="/money/guide/">제도 가이드 전체 {_ic("arrow", "sv s")}</a></div>'
                 f'<ol class="gd-l pp-l">{li}</ol><p class="h2-nt">최근 7일 조회 많은 순.</p></section>')
     except Exception as e:
         print('홈 「많이 찾는 글」 건너뜀', repr(e)[:160])
@@ -596,7 +596,7 @@ def _sec_season(seen, n=6):
         for r in rows:
             seen.add(r[0])
         li = ''.join(f'<li><p class="kk">{E(w)}</p><h3><a href="{E(u)}">{E(_short(lb, 40))}</a></h3><p class="sm">{E(_short(_dt(t), 60))}</p></li>' for u, lb, w, t in rows)
-        return (f'<section class="h2-sec" aria-labelledby="s-ssn"><div class="h2-hd"><h2 id="s-ssn">이번 달 챙길 일정</h2><a href="/money/guide/">가이드 전체 {_ic("arrow", "sv s")}</a></div>'
+        return (f'<section class="h2-sec" aria-labelledby="s-ssn"><div class="h2-hd"><h2 id="s-ssn">이번 달 챙길 일정</h2><a href="/money/guide/">제도 가이드 전체 {_ic("arrow", "sv s")}</a></div>'
                 f'<ul class="gd-l">{li}</ul></section>')
     except Exception as e:
         print('홈 「이번 달 챙길 일정」 건너뜀', repr(e)[:160])
@@ -623,7 +623,7 @@ def _kw_chips(seen, n=10):
 
 def _sec_topics(ctx, seen):
     # 2026-11-10: 11월 방문 기록에서 방문자가 많은 주제 순(생활 가이드 835 · 이슈 408 · 공모전 402 · 고민 해결 205 · 지원금 48 · 레시피 39 …)
-    tp = [('생활 가이드', '/money/guide/', 'guide', '세금·보험·일·집'), ('이슈', '/issue/', 'issue', '요즘 화제를 출처와 함께'), ('공모전', '/contest/', 'contest', f'진행 중 {ctx["n_contest"]}건'),
+    tp = [('제도 가이드', '/money/guide/', 'guide', '세금·보험·일·집'), ('이슈', '/issue/', 'issue', '요즘 화제를 출처와 함께'), ('공모전', '/contest/', 'contest', f'진행 중 {ctx["n_contest"]}건'),
           ('고민 해결', '/qa/', 'guide', '자주 묻는 질문 400여 개'), ('지원금·청약', '/apply/', 'apply', '신청 기간·대상 정리'), ('레시피', '/fridge/', 'recipe', '재료로 찾는 집밥'),
           ('계산기', '/money/tools/salary/', 'calc', '실수령액·퇴직금'), ('최저가 찾기', '/price/', 'calc', '판매처·중고 한 번에'), ('경품 이벤트', '/event/', 'event', '마감순 정리'), ('전자책', '/book/', 'guide', '가이드를 묶은 무료 책'), ('루리 위키', '/wiki/', 'wiki', '문서로 묶은 정보')]
     cards = ''.join(f'<li><a href="{u}">{_ic(ic)}<span><b>{E(n)}</b><small>{E(s)}</small></span></a></li>' for n, u, ic, s in tp)

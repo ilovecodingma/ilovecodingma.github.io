@@ -170,7 +170,7 @@
       bar.querySelector('.more').onclick = () => {
         const sec = sw ? [...sw.querySelectorAll('a')].map(a => `<a href="${a.getAttribute('href')}"><span>${a.textContent.trim().split(' ')[0]}</span><span>${a.textContent.trim().split(' ').slice(1).join(' ')}</span></a>`).join('') : '';
         const sh = document.createElement('div'); sh.className = 'app-sheet';
-        sh.innerHTML = `<div><b>섹션 이동</b><a href="/"><span>🏠</span><span>홈</span></a>${sec}<a href="/me/"><span>👤</span><span>내 공간</span></a><a href="/app/"><span>🔔</span><span>알림 설정</span></a></div>`;
+        sh.innerHTML = `<div><b>섹션 이동</b><a href="/"><span>🏠</span><span>홈</span></a>${sec}<a href="/me/"><span>👤</span><span>마이페이지</span></a><a href="/app/"><span>🔔</span><span>알림 설정</span></a></div>`;
         sh.onclick = e => { if (e.target === sh) sh.remove(); }; document.body.appendChild(sh); ga('app_more');
       };
     };

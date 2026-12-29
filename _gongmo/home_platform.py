@@ -65,8 +65,8 @@ def home_html(devs):
             '<h2>가난한 박과장이 만든 서비스</h2>'
             '<p class="fine" style="margin:0 0 12px">모두 저자가 AI 에이전트와 함께 만들고 직접 운영합니다. 이 기록이 수업의 재료입니다.</p>'
             '<div class="sv">'
-            '<a href="/ruri/"><span class="t">정보성 사이트</span><b>루리 줍줍</b><span class="pd">이슈, 생활 돈 가이드·계산기, 지원금, 공모전, 레시피를 출처와 함께 정리하고 매시간 갱신합니다.</span><span class="go">루리 줍줍 열기 →</span></a>'
-            '<a href="/wiki/"><span class="t">문서 모음</span><b>루리 위키</b><span class="pd">생활 돈 가이드, 응모 가이드, 개발 지식을 문서 형식으로 묶어 둔 곳입니다.</span><span class="go">위키 열기 →</span></a>'
+            '<a href="/ruri/"><span class="t">정보성 사이트</span><b>루리 줍줍</b><span class="pd">이슈, 제도 가이드·계산기, 지원금, 공모전, 레시피를 출처와 함께 정리하고 매시간 갱신합니다.</span><span class="go">루리 줍줍 열기 →</span></a>'
+            '<a href="/wiki/"><span class="t">문서 모음</span><b>루리 위키</b><span class="pd">제도 가이드, 응모 가이드, 개발 지식을 문서 형식으로 묶어 둔 곳입니다.</span><span class="go">위키 열기 →</span></a>'
             '<a href="/dev/"><span class="t">개발 기록</span><b>개발 지식</b><span class="pd">직접 만들고 고치며 확인한 방법을 근거와 함께 적은 글입니다.</span><span class="go">글 보기 →</span></a></div>'
             + '<p class="fine" style="margin-top:14px">루리는 이미지 모델을 파인튜닝하다가 그림이 잘 나와서 버리기 아까워 만든 캐릭터입니다. AI로 만든 마스코트이고, 사이트에서 말을 거는 역할만 합니다.</p>'
             + (f'<h2>최근 개발 기록</h2><ul class="rd">{reads}</ul>' if reads else '')

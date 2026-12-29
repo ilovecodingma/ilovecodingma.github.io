@@ -177,7 +177,7 @@ def _epub(root, slug, title, sub, desc, chapters, cover_rel, edition):
     wrap = lambda t, body: ('<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="ko" xml:lang="ko"><head><meta charset="utf-8"/>'
                             f'<title>{E(t)}</title><link rel="stylesheet" href="style.css"/></head><body>{body}</body></html>')
     files = [('cover.xhtml', wrap(title, f'<div style="text-align:center"><img src="cover.png" alt="{E(title)} 표지" style="max-width:100%"/></div>')),
-             ('intro.xhtml', wrap('이 책에 대하여', f'<h1>{E(title)}</h1><p>{E(sub)}</p><p>{E(desc)}</p><h2>이 책에 대하여</h2><p>이 책은 {PUB}의 생활 가이드 {len(chapters)}편을 묶은 것입니다. '
+             ('intro.xhtml', wrap('이 책에 대하여', f'<h1>{E(title)}</h1><p>{E(sub)}</p><p>{E(desc)}</p><h2>이 책에 대하여</h2><p>이 책은 {PUB}의 제도 가이드 {len(chapters)}편을 묶은 것입니다. '
                                               f'AI가 각 장 끝에 적은 공식 출처를 바탕으로 정리했고, 운영자가 한 건씩 직접 검토한 것은 아닙니다. 제도와 금액은 바뀔 수 있으니 신청 전에 공식 출처를 확인해 주세요. 법률·세무 상담이 아닙니다.</p>'
                                               f'<p>{E(edition)}</p>'))]
     for n, g in enumerate(chapters, 1):
@@ -229,7 +229,7 @@ def build(G, JR, page, root):
         toc = '<ol class="bk-toc">' + ''.join(f'<li><a href="#ch{n}"><b>{n}장</b><span>{E(g["h1"])}</span></a></li>' for n, g in enumerate(ch, 1)) + '</ol>'
         body = (f'<p class="bc"><a href="/">홈</a> › <a href="/book/">전자책</a> › {E(title)}</p>'
                 f'<div class="bk-cv" style="background:linear-gradient(160deg,{colors[0]},{colors[1]})"><small>루리 줍줍 가이드북</small><h1>{E(title)}</h1><p>{E(sub)}</p><p class="ed">{E(edition)}</p></div>' + dl
-                + f'<div class="bk-pre"><b>이 책에 대하여</b><br>{E(desc)} {PUB}의 생활 가이드 {len(ch)}편을 묶었고, AI가 각 장 끝의 공식 출처를 바탕으로 정리했습니다. 운영자가 한 건씩 직접 검토한 것은 아니며, 제도와 금액은 바뀔 수 있으니 신청 전에 공식 출처를 확인해 주세요. 법률·세무 상담이 아닙니다.</div>'
+                + f'<div class="bk-pre"><b>이 책에 대하여</b><br>{E(desc)} {PUB}의 제도 가이드 {len(ch)}편을 묶었고, AI가 각 장 끝의 공식 출처를 바탕으로 정리했습니다. 운영자가 한 건씩 직접 검토한 것은 아니며, 제도와 금액은 바뀔 수 있으니 신청 전에 공식 출처를 확인해 주세요. 법률·세무 상담이 아닙니다.</div>'
                 + '<h2>차례</h2>' + toc + ''.join(_chapter(n, g) for n, g in enumerate(ch, 1))
                 + f'<div class="bk-col"><b>판권</b><br>{E(title)} — {E(sub)}<br>{E(edition)}<br>펴낸 곳: {PUB} · {SITE}<br>무료 배포 · 출처를 밝히면 자유롭게 공유할 수 있습니다. 고칠 곳은 <a href="/contact/">문의</a>로 알려 주세요.</div>' + CSS)
         page(p, f'{title} — {sub} (무료 전자책)', desc, body, [('루리 줍줍', '/'), ('전자책', '/book/'), (title, p)], noindex=True)
@@ -242,12 +242,12 @@ def build(G, JR, page, root):
         + (f'<a href="/book/files/{b["slug"]}.pdf" download>PDF</a>' if os.path.exists(os.path.join(root, 'book', 'files', b['slug'] + '.pdf')) else '')
         + (f'<a href="{b["epub"]}" download>EPUB</a>' if b['epub'] else '') + '</div></div></li>' for b in made)
     body = ('<p class="bc"><a href="/">홈</a> › 전자책</p><h1>루리 줍줍 전자책</h1>'
-            f'<p class="cat-st">생활 가이드를 주제·상황별로 묶은 무료 전자책 {len(made)}권입니다. 장마다 확인일과 공식 출처를 적었고, 웹에서 읽거나 PDF·EPUB 으로 내려받을 수 있습니다.</p>'
+            f'<p class="cat-st">제도 가이드를 주제·상황별로 묶은 무료 전자책 {len(made)}권입니다. 장마다 확인일과 공식 출처를 적었고, 웹에서 읽거나 PDF·EPUB 으로 내려받을 수 있습니다.</p>'
             f'<ul class="bk-g">{cards}</ul>'
-            '<h2>이 전자책은 이렇게 만듭니다</h2><ul class="gm-l"><li>새로 지어낸 글이 아니라, 사이트의 생활 가이드 본문을 그대로 묶습니다. 가이드가 고쳐지면 책도 다음 판에 반영됩니다.</li>'
+            '<h2>이 전자책은 이렇게 만듭니다</h2><ul class="gm-l"><li>새로 지어낸 글이 아니라, 사이트의 제도 가이드 본문을 그대로 묶습니다. 가이드가 고쳐지면 책도 다음 판에 반영됩니다.</li>'
             '<li>AI가 공식 출처를 바탕으로 정리했고, 운영자가 한 건씩 직접 검토한 것은 아닙니다. 장마다 확인일과 출처 주소를 적었습니다.</li>'
             '<li>무료이며, 출처를 밝히면 자유롭게 공유할 수 있습니다. 고칠 곳은 <a href="/contact/">문의</a>로 알려 주세요.</li></ul>' + CSS)
-    page('/book/', '루리 줍줍 전자책 — 연말정산·퇴사·전월세 가이드북 무료 PDF·EPUB', f'연말정산, 퇴사, 전월세·이사, 알바 권리 등 생활 가이드를 묶은 무료 전자책 {len(made)}권. 장마다 확인일과 공식 출처를 적었습니다.',
+    page('/book/', '루리 줍줍 전자책 — 연말정산·퇴사·전월세 가이드북 무료 PDF·EPUB', f'연말정산, 퇴사, 전월세·이사, 알바 권리 등 제도 가이드를 묶은 무료 전자책 {len(made)}권. 장마다 확인일과 공식 출처를 적었습니다.',
          body, [('루리 줍줍', '/'), ('전자책', '/book/')])
     json.dump(made, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'books_built.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('전자책', len(made), '권', [(b['slug'], b['n']) for b in made])
