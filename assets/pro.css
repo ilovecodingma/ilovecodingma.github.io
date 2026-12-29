@@ -226,3 +226,11 @@ main .cs-g a{color:var(--tx)}
 
 /* 날짜 보정(dday.js): 지난 항목은 흐리게, 보정 안내 한 줄 */
 .dd-over{opacity:.55}.dd-note{margin:8px 0 12px;padding:10px 12px;border:1px solid #fde68a;border-radius:8px;background:#fffbeb;color:#92400e;font-size:13.5px;line-height:1.55}
+
+/* 2026-12-29 숫자 표(table.rs): 휴대폰에서도 표 모양 그대로, 첫 칸을 붙잡고 옆으로 민다 */
+@media screen and (max-width:700px){
+  .tblw:has(>table.rs){overflow-x:auto;-webkit-overflow-scrolling:touch}
+  main table.rs{width:100%;min-width:0;font-size:14px;border-collapse:separate;border-spacing:0}
+  main table.rs th,main table.rs td{padding:8px 9px!important;white-space:nowrap;overflow-wrap:normal;min-width:0!important}
+  main table.rs th:first-child,main table.rs td:first-child{position:sticky;left:0;z-index:1;background:var(--card,#fff)!important;white-space:normal;word-break:keep-all;min-width:64px!important;max-width:112px}
+}

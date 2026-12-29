@@ -27,7 +27,7 @@ def resubmit_sitemaps():
         if not os.path.exists(KEY):
             raise RuntimeError('키 없음')
         S = session(); P = urllib.parse.quote(PROP, safe='')
-        for sm in ('sitemap_index.xml', 'sitemap.xml'):
+        for sm in ('sitemap_index.xml', 'sitemap.xml', 'sitemap-money.xml', 'sitemap-etc.xml'):   # 2026-12-29: 생활 가이드 사이트맵을 구글이 12/17 뒤로 안 읽어 감
             r = S.put(f'https://www.googleapis.com/webmasters/v3/sites/{P}/sitemaps/' + urllib.parse.quote(PROP + sm, safe=''), timeout=30)
             res[sm] = r.status_code
     except Exception as e:

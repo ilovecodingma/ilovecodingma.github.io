@@ -27,7 +27,7 @@
 - [x] (12/29) commute-accident-industrial-insurance-criteria-2027 + icy-road… + company-dinner… (출퇴근재해, 합치기)
 - [ ] employer-industrial-insurance-report-deadline-calendar-2027 (산재 신고 기한, 막힘)
 - [ ] employment-industrial-wage-total-report-march-15-2027 + wage-total-report-2027… (보수총액, 합치기, 2월 안에)
-- [ ] recommended-resignation-employer-disadvantage (이직확인서 코드)
+- [x] recommended-resignation-employer-disadvantage (이직확인서 코드)
 - [x] family-member-four-insurance-obligation (12/29)
 ### 2축 공무원·군경
 - [x] 봉급표·수당 확정 반영 (국무회의 뒤) → 봉급표 묶음 서로 걸기

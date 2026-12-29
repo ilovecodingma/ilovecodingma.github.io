@@ -119,7 +119,7 @@ def GN_HTML(TH):
     items = ''.join(f'<a href="{GN_HOME.get(k, by[k][4])}"{" class=on aria-current=page" if k == cur else ""}>{GN_LABEL.get(k, by[k][1])}</a>' for k in GN_MAIN if k in by)
     if PLAT:
         items = f'<a href="/park/"{" class=on aria-current=page" if cur == "park" else ""}>수업</a><a href="/ruri/">루리 줍줍</a>' + items
-    return (f'<nav class="gn" aria-label="주요 주제">{items}<a href="/all/">전체 보기</a>{(f'<span class="gn-cur" aria-current="page">{by[cur][2]} {by[cur][1]}</span>' if cur and cur not in GN_MAIN and cur in by and not (PLAT and cur == 'park') else '')}</nav>'
+    return (f'<nav class="gn" aria-label="주요 주제">{items}<a href="/about/">소개</a>{(f'<span class="gn-cur" aria-current="page">{by[cur][2]} {by[cur][1]}</span>' if cur and cur not in GN_MAIN and cur in by and not (PLAT and cur == 'park') else '')}</nav>'
             '<a class="hd-s" href="/#hq" aria-label="찾아봐"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span>검색</span></a>')
 
 
@@ -281,6 +281,9 @@ def rsp_tables(html_):
         labels = [re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', h)).strip() for h in re.findall(r'<th\b[^>]*>(.*?)</th>', rows[0], re.S)]
         if len(labels) < 3:
             return m.group(0)
+        _cl = [[re.sub(r'<[^>]+>', '', c).strip() for c in re.findall(r'<t[dh]\b[^>]*>(.*?)</t[dh]>', r, re.S)] for r in rows]
+        if len(rows) >= 5 and all(len(c) <= 14 for r in _cl for c in r[1:]) and all(len(r[0]) <= 16 for r in _cl if r):   # 2026-12-29: 금액·점수 표를 카드로 쌓으면 화면 5~6개 길이가 된다
+            return ('<table' + (attrs.replace('class="', 'class="rs ', 1) if 'class="' in attrs else attrs + ' class="rs"') + '>' + inner + '</table>')
         st = {'row': 0}
 
         def row(rm):
@@ -493,7 +496,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 <meta name="theme-color" content="{TH[3] if TH else '#5b21b6'}"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="오늘 뭐하지">
 <link rel="icon" href="/favicon.ico?v=7" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/icon-48.png?v=7"><link rel="icon" type="image/png" sizes="96x96" href="/assets/icons/icon-96.png?v=7"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png?v=7"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7"><link rel="manifest" href="/site.webmanifest"><link rel="alternate" type="application/rss+xml" title="가난한 박과장" href="/rss.xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="/assets/gm.css?v=29"><link rel="stylesheet" href="/assets/ds.css?v=15"><link rel="stylesheet" href="/assets/print.css?v=1"><link rel="stylesheet" href="/assets/pro.css?v=17"><link rel="stylesheet" href="/assets/exam-skin.css?v=1"><script defer src="/assets/print.js?v=1"></script><script src="/assets/img-fallback.js?v=1"></script>{('<link rel="stylesheet" href="/assets/chat/ruri-chat.css?v=9">') if not (TH and TH[0] == 'ai') else ''}{COMM_TAGS}{('<script type="module" src="/assets/chat/ruri-chat.js?v=17"></script>') if not (TH and TH[0] == 'ai') else ''}<link rel="stylesheet" href="/assets/app/shell.css?v=1"><script defer src="/assets/app/app.js?v=5"></script>
+<link rel="stylesheet" href="/assets/gm.css?v=29"><link rel="stylesheet" href="/assets/ds.css?v=15"><link rel="stylesheet" href="/assets/print.css?v=1"><link rel="stylesheet" href="/assets/pro.css?v=18"><link rel="stylesheet" href="/assets/exam-skin.css?v=1"><script defer src="/assets/print.js?v=1"></script><script src="/assets/img-fallback.js?v=1"></script>{('<link rel="stylesheet" href="/assets/chat/ruri-chat.css?v=9">') if not (TH and TH[0] == 'ai') else ''}{COMM_TAGS}{('<script type="module" src="/assets/chat/ruri-chat.js?v=17"></script>') if not (TH and TH[0] == 'ai') else ''}<link rel="stylesheet" href="/assets/app/shell.css?v=1"><script defer src="/assets/app/app.js?v=5"></script>
 {ldh}
 {TH_CSS}
 {GTAG}
@@ -504,9 +507,9 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 {body}{PAGE_INTRO.get(path, '')}
 </main>
 <footer class="ft"><div class="w ft-in"><div class="ft-top"><div class="ft-b">{('<b>가난한 박과장</b><p>퇴근 후 AI로 서비스를 만드는 사이트입니다. 문서 모음은 「박과장 위키」입니다.</p>' if PLAT else '<b>가난한 박과장</b><p>시험 일정·자격증·생활 돈 정보를 공식 출처 기준으로 정리합니다. 문서 모음은 「박과장 위키」입니다.</p>')}<p class="ft-m">문의 <a href="mailto:{MAIL}">{MAIL}</a>{"" if PARTNER == MAIL else f' · 제휴 <a href="mailto:{PARTNER}">{PARTNER}</a>'}</p></div>
-<nav class="ft-g" aria-label="사이트 메뉴">{('<div><b>가난한 박과장</b><a href="/park/#start">하네스 시작</a><a href="/park/">사례 찾기</a><a href="/park/archive/">운영 기록</a><a href="/dev/">개발 지식</a></div>' if PLAT else '')}<div><b>읽을거리</b><a href="/issue/">이슈</a><a href="/money/guide/">생활 가이드</a><a href="/analyst/">애널리스트</a><a href="/fridge/">레시피</a><a href="/games/">웹게임</a></div>
-<div><b>기회 찾기</b><a href="/apply/">지원금·청약</a><a href="/contest/">공모전</a><a href="/today/">오늘 마감</a><a href="/event/">경품 이벤트</a><a href="/exam/">시험 일정·컷</a><a href="/exam/bank/">시험 문제은행</a></div>
-<div><b>도구·탐색</b><a href="/wiki/">박과장 위키</a><a href="/money/tools/salary/">계산기</a><a href="/price/">최저가 찾기</a><a href="/all/">전체 메뉴</a></div>
+<nav class="ft-g" aria-label="사이트 메뉴">{('<div><b>가난한 박과장</b><a href="/park/#start">하네스 시작</a><a href="/park/">사례 찾기</a><a href="/park/archive/">운영 기록</a><a href="/dev/">개발 지식</a></div>' if PLAT else '')}<div><b>읽을거리</b><a href="/issue/">이슈</a><a href="/money/guide/">생활 가이드</a><a href="/analyst/">애널리스트</a><a href="/fridge/">레시피</a></div>
+<div><b>기회 찾기</b><a href="/apply/">지원금·청약</a><a href="/contest/">공모전</a><a href="/exam/">시험 일정·컷</a><a href="/exam/bank/">시험 문제은행</a></div>
+<div><b>도구·탐색</b><a href="/wiki/">박과장 위키</a><a href="/money/tools/salary/">계산기</a><a href="/money/guide/2027-tables-hub/">2027 기준표</a></div>
 <div><b>운영 정보</b><a href="/about/">소개·만드는 방식</a><a href="/corrections/">정정 기록</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></div></nav></div>
 {('<p class="ft-c"><span>외부 채널</span> ' + comm_btns() + '</p>') if COMM_LINKS else ''}
 <p class="ft-n">공고·보도·공개 자료를 AI로 모아 정리했습니다. 정확한 내용은 공식 공고에서 확인하세요. 일부 링크에는 쿠팡 파트너스 수수료가 붙습니다. © 2026 {'가난한 박과장'} · sungprofile.cloud</p></div></footer>{CL_CSS if COMM_LINKS else ''}
@@ -1253,7 +1256,7 @@ def corrections_page(live):
             + (f'<ul class="chk corr">{li}</ul>' if li else '<p class="note">공모전 쪽 기록 없어.</p>')
             + _guide_corr_html()
             + '<style>.corr>li{margin:12px 0}.corr small{color:var(--mu,#6b7280)}.corr ul{margin:4px 0 0 18px}</style>')
-    page('/corrections/', f'공모전 정보 정정 기록 — {len(items)}건에서 {n_fix}곳 고친 내역', f'진행 중 공모전 {len(items)}건에서 공식 원문과 달랐던 {n_fix}곳을 고친 기록이야. AI 대조와 운영자 직접 확인을 나눠 표시해. 틀린 정보는 문의로 받아.',
+    page('/corrections/', (f'공모전 정보 정정 기록 — {len(items)}건에서 {n_fix}곳 고친 내역' if n_fix else '정정 기록 — 틀린 정보를 고친 내역'), f'진행 중 공모전 {len(items)}건에서 공식 원문과 달랐던 {n_fix}곳을 고친 기록이야. AI 대조와 운영자 직접 확인을 나눠 표시해. 틀린 정보는 문의로 받아.',
          body, [('루리 줍줍', '/'), ('정정 기록', '/corrections/')])
 
 
@@ -4101,6 +4104,14 @@ def topic_hub_pages(G, GN, top):
     return urls
 
 
+def _g_quick(rl, slug, n=3):
+    """2026-12-29 PV: 휴대폰에서 다음 글이 화면 7개 아래에 있어 92%가 한 쪽만 보고 나갔다 → 3줄 요약 바로 아래에 짧은 이름으로 이어 볼 글 3개."""
+    L = [(u, t) for u, t in rl if u.startswith(('/money/guide/', '/money/tools/', '/guide/')) and not u.startswith('/money/guide/hub/') and u != f'/money/guide/{slug}/'][:n]
+    if len(L) < 2:
+        return ''
+    return '<nav class="g-quick" aria-label="이어서 볼 글"><b>이어서 볼 글</b>' + ''.join(f'<a href="{E(u)}">{E(t)}</a>' for u, t in L) + '</nav>'
+
+
 def _topic_more(g, GN, top, n=3, hubs=None):
     """가이드 본문 첫 섹션 뒤 「같은 주제에서 많이 찾는 글」(2026-11-10 방문 기록: 가이드로 들어온 사람의 8%만 다음 글로 가고, 절반 가까이가 화면 4분의 1 전에 나간다 → 다음 글을 앞쪽에)."""
     try:
@@ -4112,9 +4123,10 @@ def _topic_more(g, GN, top, n=3, hubs=None):
             _m_ = re.match(r'/money/guide/([^/]+)/$', _u_)
             if _m_ and _m_.group(1) in GN and _m_.group(1) != g['slug'] and _m_.group(1) not in _rel:
                 _rel.append(_m_.group(1))
-        _rel = _rel[:n]
+        _seen = set(_rel[:3])
+        _rel = _rel[3:3 + n]   # 앞 3개는 요약 아래 「이어서 볼 글」에 나간다
         L = [(s_, 2) for s_ in _rel]
-        L += [(s, v) for s, v in (top.get(k, []) if k else []) if s != g['slug'] and s in GN and s not in _rel][:max(0, n - len(L))]
+        L += [(s, v) for s, v in (top.get(k, []) if k else []) if s != g['slug'] and s in GN and s not in _rel and s not in _seen][:max(0, n - len(L))]
         if len(L) < 2:
             return ''
         li = ''.join(f'<li><a href="/money/guide/{s}/">{E(_dt_og(GN[s]["h1"]))}</a></li>' for s, _v in L)
@@ -4270,15 +4282,17 @@ def kin_guides():
                 _rl.append(('/money/guide/hub/2027/', '2027 표·일정 모음'))
         except Exception:
             pass
-        rel = ' · '.join(f'<a href="{E(u)}">{E(t)}</a>' for u, t in _rl)
+        _end = ''.join(f'<li><a href="{E(u)}">{E(t)}</a></li>' for u, t in _rl[:8])
+        rel = ''
         _xi = xlinks()['guide'].get(g['slug']) or []
         if _xi:   # 같은 주제의 최근 이슈
             rel = '관련 이슈: ' + ' · '.join(f'<a href="{E(u)}">{E(t)}</a>' for u, t in _xi) + (' · ' + rel if rel else '')
         if g['slug'] in DIET_GUIDES:   # 다이어트 가이드 하단 관련 링크에 허브·운동 앱을 함께 둔다
             rel = (rel + ' · ' if rel else '') + '<a href="/diet/">🥗 다이어트 도우미</a> · <a href="/diet/workout/">🏃 운동 사이클 뽑기</a>'
         body = (f'<p class="bc"><a href="/">홈</a> › <a href="/money/guide/">생활 돈 가이드</a> › {E(g["name"])}</p>' + guide_cover(g) + f'<h1 class="g-h1">{E(g["h1"])}</h1>' + g_meta
-                + f'<div class="g-sum"><b>3줄 요약</b>{_sum3(g["lead"])}</div>'
+                + f'<div class="g-sum"><b>3줄 요약</b>{_sum3(g["lead"])}</div>' + _g_quick(_rl, g['slug'])
                 + f'<div class="kwn">기준: {E(g["basis"])}' + (f' · <details class="g-src-d"><summary>원문 바로가기 {min(4, len(g["sources"]))}곳</summary> ' + ' · '.join(f'<a href="{E(u)}" target="_blank" rel="noopener">{E(n)}</a>' for n, u in g['sources'][:4]) + '</details>') + '</div>' + g_toc + _jr_nav(g, JIDX, GN) + _alert(g) + _g_stats(g) + _g_flow(g) + secs + _g_chart(g) + _jr_box(g, JIDX, GN) + '<section class="gs gs-faq" id="faq"><h2><span class="gs-n">?</span>자주 묻는 질문</h2>' + faq + '</section>'
+                + (f'<aside class="g-more g-end"><b>다음에 볼 글</b><ul>{_end}</ul></aside>' if _end else '')
                 + join_cta('apply')
                 + _cite_box(g, f'/money/guide/{g["slug"]}/')
                 + f'<section class="g-src" id="src"><h2>📎 공식 출처</h2><ul class="gm-l">{src}</ul>'
@@ -4286,7 +4300,7 @@ def kin_guides():
                 + _g_appendix(g)
                 + selfdev_block(g['slug'], g.get('title',''))
                 + (f'<aside class="say"><img src="/assets/ruri/o_det_think_s.webp" width="56" height="77" alt="루리" loading="lazy"><div class="bub"><b>루리의 한마디</b><div>{E(g["lury_note"])}</div></div></aside>' if g.get('lury_note') else '')
-                + f'<p class="hm-links">{rel} · <a href="/money/guide/">다른 생활 돈 가이드</a></p>' + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=10">' + (f'<script defer src="{E(g["script"])}"></script>' if g.get('script') else ''))
+                + f'<p class="hm-links">{rel + " · " if rel else ""}<a href="/money/guide/">다른 생활 돈 가이드</a></p>' + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=11">' + (f'<script defer src="{E(g["script"])}"></script>' if g.get('script') else ''))
         _og_g = og_art('guide', g['slug'], _dt_og(g['h1']), '생활 가이드 · ' + g['name'])
         _art_g = {'@context': 'https://schema.org', '@type': 'Article', 'headline': g['title'][:110], 'description': g['desc'], 'inLanguage': 'ko',
                   'mainEntityOfPage': SITE + f'/money/guide/{g["slug"]}/', 'image': SITE + _og_g,
@@ -7742,32 +7756,29 @@ def statics(nl, ne):
                 _kc[_i['tier']] += 1
     except Exception:
         pass
-    _opsec = (f'<h2 id="author">누가 만드나요</h2><p>가난한 박과장은 개인 발행인 한 명(Seongsang Park)이 운영합니다. 자료 수집·초안·정리에는 AI(Anthropic Claude)를 쓰고, 공식 출처와 기준일을 달아서 올립니다. 회사나 언론사가 아니며, 특정 기업·정당·증권사에서 돈을 받고 글을 쓰지 않습니다. 직장인과 수험생이 시험 일정·자격증·생활 제도 정보를 한곳에서 확인할 수 있게 정리하는 것이 목표입니다.</p>'
-              f'<h2 id="corrections">오류 제보</h2><p>틀린 내용은 {MAIL}로 알려 주세요. 확인하고 고친 다음 <a href="/corrections/">정정 기록</a>에 남깁니다.</p>'
-              f'<h2 id="method">어떻게 만드나요</h2><p>이 사이트의 자료는 AI(Anthropic Claude)가 수집하고 정리합니다. 사람들이 자주 묻는 질문을 모아 겹치는 것은 한 글로 묶고, 법령·고시·기관 공고에서 답을 찾아 표와 계산 예시로 정리합니다. 기준이 바뀌면 글을 고치고 확인일을 새로 적습니다. 글에는 공식 출처와 기준일을 적습니다. 「AI 대조」는 AI가 공식 원문과 맞춰 본 것이고, 「운영자 검토」는 운영자가 직접 확인해 날짜를 남긴 것입니다. 두 표시는 서로 다른 단계입니다.</p>'
-              f'<p>분석 코너와 문서 모음(위키)도 같은 운영자가 관리합니다. <a href="/wiki/">박과장 위키</a> · <a href="/analyst/rsi/">RSI 현황표</a></p>'
-              f'<h2 id="status">운영 현황</h2><ul class="chk"><li>생활 제도·시험 가이드 {_ng}편</li><li>진행 중 공모전 {nl}건 · 경품 이벤트 {ne}건</li><li>공식 원문과 대조한 공모전 {len(VER)}건(AI 대조)' + (f', 운영자가 직접 확인한 공고 {len(OP_REV)}건(운영자 검토)' if OP_REV else '') + f'</li><li>정정 내역은 <a href="/corrections/">정정 기록</a>에서 볼 수 있습니다.</li></ul>'
-              '<h2 id="updates">업데이트 내역</h2><ul class="chk"><li><b>2026-12-24</b> 자동차세 연납과 연말정산 카드공제처럼 한 주제를 여러 편으로 나눠 둔 글을 한 편씩으로 합쳤습니다.</li><li><b>2026-12-23</b> 30일 넘게 방문이 없던 안내 글 652편을 지우고, 메뉴를 생활 가이드·시험 일정·공모전·시험 뉴스·위키 다섯 갈래로 정리했습니다. 많이 읽히는 글(4대보험·봉급표·세율표·해돋이 등)은 공식 출처를 다시 대조해 표와 계산 예시를 보강했습니다.</li><li><b>2026-12-15</b> 중복되는 안내 글 39개를 하나로 합치고, 내용이 얇은 페이지는 보강하거나 검색에서 뺐습니다. 공무원·경찰·소방 호봉, 4대보험 사업주 부담분, 고향사랑기부 세액공제 등 계산기 7개를 추가했습니다.</li><li><b>2026-11-27</b> 사이트 이름을 「가난한 박과장」으로 바꾸고 자기개발·시험 정보 중심으로 개편했습니다.</li><li><b>2026-11-03</b> 홈 화면을 검색 중심으로 정리했습니다.</li><li><b>2026-10-23</b> 위키 · 재료 → 최저가 연결 · 공식 원문 대조 표시를 추가했습니다.</li></ul>')
-    page('/about/', '소개', '가난한 박과장은 시험 일정·자격증·자기개발 정보를 공식 출처 기준으로 모아 놓는 정보 사이트입니다. 운영자, 자료 만드는 방식(AI 사용), 정정 절차를 적었습니다.',
-         f'''<h1>소개</h1>
-<p class="cat-st">📌 <b>루리 줍줍</b>(sungprofile.cloud)은 공모전·지원금·청약 공고를 마감일·상금·응모 자격 순으로 비교해 보여 주고, 세금·노동·주거·금융 제도는 법령 조문과 공식 문서 링크로 확인한 가이드({_ng}편)로 정리하는 온라인 분석 미디어입니다. {TODAY.isoformat()} 기준 진행 중 공모전 {nl}건, 경품 이벤트 {ne}건을 정리하고 있습니다.</p>
-<p>루리 줍줍(sungprofile.cloud)은 개인 발행인 Seongsang Park이 편집·발행하는 온라인 분석 미디어입니다. 각 글 끝의 「루리의 한마디」 코너는 마스코트 「루리」가 맡고, 사이트 제작과 데이터 정리에는 AI(Anthropic Claude)를 적극적으로 씁니다. 회사나 언론사가 아닌 개인 운영 사이트이며, 특정 기업·정당·증권사에서 돈을 받고 글을 쓰지 않습니다. 일부 상품 링크에는 쿠팡 파트너스 수수료가 붙습니다.</p>
-{_opsec}<h2>편집 방침</h2><p>이 사이트는 이슈·머니·생활·공모전·게임 코너로 구성합니다. 글마다 기준일과 공식 출처를 밝히고, 확인된 내용과 확인되지 않은 내용을 나누어 씁니다. 단기 이슈는 며칠 뒤 내리고, 제도·세금 같은 장기 정보는 기준이 바뀔 때마다 고칩니다. 잘못된 내용은 <a href="/corrections/">정정 기록</a>에 남깁니다.</p><h2>운영 목적</h2><p>뉴스·증권 리포트·공모전·지원금 공고는 여기저기 흩어져 있고, 같은 내용이 제목만 바꿔 반복되는 경우가 많습니다. 루리 줍줍은 이런 정보를 <b>그대로 옮기지 않고</b>, 같은 내용끼리 묶어 숫자를 다시 세고 비교해서 「몇 곳이 말했는지, 무엇이 아직 확인되지 않았는지, 나한테 무슨 뜻인지」를 짧게 정리하는 것을 목표로 합니다.</p>
-<h2>테마별로 하는 일</h2><ul class="chk">
-<li><b>🕵️ 이슈</b>: 언론사 15곳의 RSS 기사를 사건별로 묶고, 보도한 언론사 수·실명 출처·제목 속 숫자와 따옴표가 본문에 있는지 같은 <b>확인 신호</b>로 점수를 매깁니다. 이 점수는 기사의 진실 여부를 판정하는 것이 아니라, 더 확인해 볼 곳을 알려 주는 참고 지표입니다. 사건·사고와 사생활 기사는 일부러 다루지 않습니다.</li>
-<li><b>📊 머니</b>: 증권사 리포트 기사에 나온 목표가·투자의견을 「상향·하향·유지」 노드로 나눠 종목별로 다시 셉니다. 투자 권유나 주가 예측이 아니며, 세금·대출 계산기와 투자 정책 표는 금융위원회·기획재정부·국세청 공식 자료를 확인해 만들었습니다.</li>
-<li><b>🏆 공모전</b>: 진행 중 공모전 {nl}건의 마감·상금·자격·제출물을 같은 형식으로 정리하고, 공고의 자격 문구에서 읽히는 참가 조건·제출 순서·분야와 자격이 비슷한 공모전 비교를 붙입니다. 자격이나 제출물을 확인하지 못한 공고는 「확인 필요」로 표시하고 준비 일정을 추천하지 않습니다. 공고마다 확인 단계(수집 완료 → 공식 원문 확보 → 핵심 조건 대조 → 운영자 직접 검토)를 표시합니다. 현재 {len(VER)}건은 AI가 공식 원문을 열어 대조한 기록이 있고(그중 핵심 조건까지 대조한 건 {sum(1 for v_ in VER.values() if v_.get('level') != 'partial')}건), 운영자가 직접 확인해 날짜를 남긴 공고는 {len(OP_REV)}건입니다. 나머지는 수집 데이터 그대로이고, 대조해서 달랐던 점은 <a href="/corrections/">정정 기록</a>에 공개합니다.</li>
-<li><b>🍳 생활</b>: 지원금·청약 일정, 청약 가점 계산, 경품 이벤트 {ne}건, 냉장고 재료로 고르는 레시피를 정리합니다.</li></ul>
-<h2>콘텐츠 작성 방식</h2><ul class="chk">
-<li><b>출처</b>: 공식 기관 공고, 언론사 RSS, 공개 API(업비트 시세 등)만 씁니다. 사이트의 robots.txt가 수집을 막는 곳은 쓰지 않습니다.</li>
-<li><b>전재 금지</b>: 기사·공고 본문은 옮기지 않고 제목과 원문 링크만 남깁니다. 요약과 해설은 루리 줍줍이 계산하고 쓴 것입니다.</li>
-<li><b>갱신 주기</b>: 이슈·키워드·애널리스트 종합은 매시간, 공모전·지원금·경품 이벤트는 하루 여러 번 자동으로 갱신합니다. 가이드·고민 해결 글은 AI가 공식 자료를 읽고 작성하며, 글마다 확인일과 출처를 적습니다.</li>
-<li><b>자동화와 검토</b>: 수집과 숫자 계산은 프로그램이 하고, 판정 기준(점수 규칙, 제외 키워드, 정책 표)은 운영자가 정하고 고칩니다. 개별 공고와 글을 사람이 한 건씩 검토하지는 않으며, 자동 정리라 오류가 있을 수 있어 모든 페이지에 원문 링크를 함께 두고 오류 신고를 받아 고칩니다.</li>
-<li><b>AI 활용</b>: 사이트 코드와 루리 그림, 수집·정리·해설 문장은 AI(Anthropic Claude)가 만듭니다. 운영자는 규칙과 방향을 정하고 오류 신고를 처리합니다. 제작 과정은 <a href="/ailog/">AI 제작 로그</a>에 공개합니다.</li></ul>
-<h2>광고</h2><p>운영비를 마련하기 위해 Google AdSense 광고를 싣습니다. 광고는 본문과 구분해 표시하며, 광고주가 콘텐츠 내용에 관여하지 않습니다. 자세한 내용은 <a href="/privacy/">개인정보처리방침</a>을 참고하세요.</p>
-<h2>문의와 정정</h2><p>틀린 정보, 삭제 요청, 제휴 문의는 <a href="mailto:{MAIL}">{MAIL}</a> 또는 <a href="/contact/">문의</a> 페이지로 보내 주세요. 정보 오류는 확인하는 대로 고칩니다.</p>''', [('루리 줍줍', '/'), ('소개', '/about/')])
-    page('/contact/', '문의', '루리 줍줍 문의: 공모전·지원금 정보 오류 제보, 이슈·가이드 정정 요청, 새 공모전 등록 요청, 페이지 삭제·수정 요청을 메일로 받아요. 확인 후 정정 기록에 남겨요.',
-         f'''<h1>문의</h1><p>루리 줍줍은 공식 공고와 공개 자료를 AI로 모아 정리합니다. 틀린 곳이나 빠진 곳이 있으면 아래 방법으로 알려 주세요.</p>
+    _new_about = f'''<h1>소개</h1>
+<p class="cat-st">📌 <b>가난한 박과장</b>(sungprofile.cloud)은 직장인과 수험생이 자주 찾는 급여·4대보험·세금·복지 제도와 시험 일정을 법령과 공식 공고에서 찾아 정리하는 개인 사이트입니다. 생활 가이드 {_ng}편이 있습니다.</p>
+<h2 id="author">누가 만드나요</h2><p>개인 발행인 한 명(Seongsang Park)이 운영합니다. 회사나 언론사가 아니며, 특정 기업·정당·증권사에서 돈을 받고 글을 쓰지 않습니다. 각 글 끝의 「루리의 한마디」는 사이트 마스코트 이름을 붙인 짧은 안내입니다.</p>
+<h2 id="topics">무엇을 다루나요</h2><ul class="chk">
+<li><b>급여와 노무</b>: 공무원·군인 봉급표, 최저임금, 4대보험 요율, 통상임금, 해고, 산재</li>
+<li><b>세금</b>: 연말정산, 종합소득세, 자동차세, 양도세와 취득세</li>
+<li><b>복지와 주거</b>: 보훈, 장기요양, 청년 지원, 전세와 청약</li>
+<li><b>시험</b>: 공무원·교원·자격증 시험 일정, 접수와 합격 발표</li></ul>
+<h2 id="method">어떻게 만드나요</h2><ul class="chk">
+<li><b>질문 고르기</b>: 사람들이 실제로 검색하는 말을 모아, 겹치는 질문은 한 글로 묶습니다.</li>
+<li><b>근거 찾기</b>: 법령, 고시, 정부와 기관의 공고를 먼저 봅니다. 언론 보도만 있는 내용은 보도라고 밝힙니다.</li>
+<li><b>계산하기</b>: 금액은 기준표로 직접 계산하고, 확정 전 계산값은 계산값이라고 적습니다.</li>
+<li><b>날짜 적기</b>: 글마다 확인일과 공식 출처를 적고, 기준이 바뀌면 글을 고칩니다.</li></ul>
+<h2 id="ai">AI를 어디에 쓰나요</h2><p>자료 수집, 초안, 표와 계산, 사이트 제작에 AI(Anthropic Claude)를 씁니다. 운영자는 다룰 주제와 작성 기준을 정하고 오류 제보를 처리합니다. 모든 글을 사람이 한 편씩 검토하지는 않으므로 틀린 곳이 있을 수 있습니다. 신청이나 납부 전에는 글에 적힌 공식 출처를 함께 확인해 주세요.</p>
+<h2 id="limits">다루지 않는 것</h2><p>사건·사고와 사생활, 확인되지 않은 소문은 다루지 않습니다. 투자 권유나 주가 예측도 하지 않습니다.</p>
+<h2 id="corrections">틀린 내용을 고치는 방법</h2><p><a href="mailto:{MAIL}">{MAIL}</a>로 글 주소와 틀린 부분을 알려 주세요. 근거를 확인해 고치고 <a href="/corrections/">정정 기록</a>에 남깁니다.</p>
+<h2 id="collections">모아서 보여 주는 코너</h2><p>공모전 {nl}건, 지원금·청약, 경품 이벤트 {ne}건은 공개된 공고를 프로그램이 모아 마감일과 자격을 정리한 목록입니다. 공모전 {len(VER)}건은 AI가 공식 원문과 대조했고, 운영자가 직접 확인한 공고는 {len(OP_REV)}건입니다. 응모하기 전에 원문을 확인해 주세요.</p>
+<p>다른 코너: <a href="/today/">마감 임박 공고</a> · <a href="/event/">경품 이벤트</a> · <a href="/price/">최저가 찾기</a> · <a href="/games/">웹게임</a> · <a href="/ailog/">AI 제작 기록</a> · <a href="/analyst/rsi/">RSI 현황표</a> · <a href="/all/">전체 메뉴</a></p>
+<h2 id="ads">광고와 수익</h2><p>운영비를 마련하려고 광고와 쿠팡 파트너스 링크를 씁니다. 광고주는 글 내용에 관여하지 않습니다. 자세한 내용은 <a href="/privacy/">개인정보처리방침</a>에 있습니다.</p>
+<h2 id="updates">바뀐 내용</h2><ul class="chk"><li><b>2026-12-29</b> 2027년 공무원·군인 봉급과 수당 글을 국무회의 통과 내용으로 고치고, 휴대폰에서 표가 한눈에 보이게 바꿨습니다.</li><li><b>2026-12-24</b> 한 주제를 여러 편으로 나눠 둔 글을 한 편씩으로 합쳤습니다.</li><li><b>2026-11-27</b> 사이트 이름을 「가난한 박과장」으로 바꿨습니다.</li></ul>'''
+    page('/about/', '소개', '가난한 박과장은 급여·4대보험·세금·복지 제도와 시험 일정을 법령과 공식 공고에서 찾아 정리하는 개인 사이트입니다. 운영자, 글 만드는 방식과 AI 사용 범위, 정정 방법을 적었습니다.', _new_about, [('가난한 박과장', '/'), ('소개', '/about/')])
+    page('/contact/', '문의', '가난한 박과장 문의: 공모전·지원금 정보 오류 제보, 이슈·가이드 정정 요청, 새 공모전 등록 요청, 페이지 삭제·수정 요청을 메일로 받아요. 확인 후 정정 기록에 남겨요.',
+         f'''<h1>문의</h1><p>가난한 박과장은 개인이 운영하는 생활 제도·시험 일정 안내 사이트입니다. 틀린 곳이나 빠진 곳이 있으면 아래 방법으로 알려 주세요.</p>
 <h2>문의 종류별 안내</h2>
 <h3>정보 오류 제보·정정 요청</h3><p>이메일 <a href="mailto:{MAIL}">{MAIL}</a> 로 보내 주세요. 틀린 페이지 주소, 틀린 부분, 맞다고 보는 내용과 근거(공식 공고·보도 링크)를 함께 적어 주시면 빨리 확인할 수 있습니다. 확인한 오류는 해당 페이지를 고치고 <a href="/corrections/">정정 기록</a>에 남깁니다.</p>
 <h3>공모전·지원사업 등록 요청</h3><p>공식 공고 주소를 함께 보내 주세요. 주최 기관이 공개한 공고인지, 마감일과 자격 조건이 원문에 있는지 확인한 뒤 반영합니다. 원문에서 확인되지 않는 홍보성 내용은 싣지 않습니다.</p>

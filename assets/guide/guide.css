@@ -120,3 +120,12 @@ body nav.g-toc a i{width:18px;height:18px;font-size:11px;margin-right:4px;vertic
 .g-src-d summary{cursor:pointer;display:inline}
 }
 .g-src-d{display:inline}.g-src-d summary{display:inline;cursor:pointer;color:var(--pri,#6d28d9);font-weight:600}
+
+/* 2026-12-29 요약 바로 아래 이어서 볼 글 */
+.g-quick{margin:12px 0 14px;padding:10px 14px 4px;border:1px solid var(--bd,#e2e8f0);border-radius:10px;background:var(--card,#fff)}
+.g-quick>b{display:block;font-size:13px;color:var(--mu,#475569);margin-bottom:2px}
+.g-quick a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:5px 0;font-size:15.5px;font-weight:700;line-height:1.4;text-decoration:none}
+.g-quick a+a{border-top:1px solid var(--bd,#e2e8f0)}
+.g-quick a::after{content:'›';flex:0 0 auto;font-size:20px;opacity:.6}
+@media print{.g-quick{display:none}}
+@media (max-width:700px){.gx-stats ul{grid-template-columns:1fr 1fr;gap:8px}.gx-stats li{padding:10px 12px}.gx-v{font-size:20px;word-break:keep-all}}
