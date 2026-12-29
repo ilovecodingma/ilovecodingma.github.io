@@ -1,19 +1,125 @@
 {
- "at": "2026-12-29 19:30",
+ "at": "2026-12-29 20:30",
  "nitems": 518,
  "cands": [
   {
-   "kw": "기부",
+   "kw": "대상",
+   "nsrc": 7,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 14,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "방미심위 \"174곳 중 유일하게 법률상 이전 대상 공공기관 아냐\"",
+     "link": "https://www.yna.co.kr/view/AKR20261229171000017"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'KBS대상' 김영희 \"내 아픔도 털어준 '말자 할매', 기적을 선물\"",
+     "link": "https://www.yna.co.kr/view/AKR20261228149900005"
+    },
+    {
+     "src": "동아일보",
+     "title": "MBC 방송연예대상 오늘 개최…기안84·소연 합동 무대 최초 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135287417/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "국카스텐·실리카겔·한로로 이을 신인은? ‘헬로루키’ 대상 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135287081/1"
+    }
+   ]
+  },
+  {
+   "kw": "김민",
+   "nsrc": 7,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "배우 김민, 사랑의열매에 1천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261229143200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "김민, ‘나혼산’ 출연료도 남김없이…1000만 원 통 큰 기부",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135283649/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 김민 '신인상 기대할게요!'",
+     "link": "https://www.segye.com/newsView/20261229517408"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "산불 막은 배우 김민, 예능 출연 수익 1000만원 전액 기부",
+     "link": "https://biz.heraldcorp.com/article/10983368"
+    }
+   ]
+  },
+  {
+   "kw": "연예대상",
    "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 27,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
+     "link": "https://www.yna.co.kr/view/AKR20261227002000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "베스티·리센느 역주행 주인공들, SBS 연예대상 출격",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135287423/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘2026 SBS 연예대상’ 베스티·리센느에 미요시 아야카 시상까지",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135283809/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "연예대상은 시들한데…실내화 신고 수다 떤 ‘핑계고’ 시상식 돌풍 비결",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293979.html"
+    }
+   ]
+  },
+  {
+   "kw": "기부",
+   "nsrc": 5,
    "srcs": [
     "SBS",
     "뉴시스",
     "동아일보",
     "연합뉴스",
-    "조선일보",
     "헤럴드경제"
    ],
-   "n": 25,
+   "n": 24,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -34,111 +140,6 @@
      "src": "연합뉴스",
      "title": "악뮤 소속사 영감의 샘터, 전남대어린이병원에 1억원 기부",
      "link": "https://www.yna.co.kr/view/AKR20261228099200005"
-    }
-   ]
-  },
-  {
-   "kw": "연예대상",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 25,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
-     "link": "https://www.yna.co.kr/view/AKR20261227002000005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘2026 SBS 연예대상’ 베스티·리센느에 미요시 아야카 시상까지",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135283809/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "연예대상은 시들한데…실내화 신고 수다 떤 ‘핑계고’ 시상식 돌풍 비결",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293979.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "김영희, 'KBS 연예대상' 대상…\"경험만큼 두꺼운 책 없다\" [종합]",
-     "link": "https://www.hankyung.com/article/202612273372H"
-    }
-   ]
-  },
-  {
-   "kw": "결혼",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
-     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "정다경 결혼 고민…무속인 “일도 사랑도 힘 조금만 빼면…”",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135285202/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "이혼 조윤희 \"결혼 추천하지만 한 번으로 족해…재혼은 NO\"",
-     "link": "https://www.segye.com/newsView/20261229504417"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘결혼·임신’ 허경환, 9세 연하 예비 신부 공개…알고보니 배우 닮은꼴",
-     "link": "https://biz.heraldcorp.com/article/10981247"
-    }
-   ]
-  },
-  {
-   "kw": "대상",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "방미심위 \"174곳 중 유일하게 법률상 이전 대상 공공기관 아냐\"",
-     "link": "https://www.yna.co.kr/view/AKR20261229171000017"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'KBS대상' 김영희 \"내 아픔도 털어준 '말자 할매', 기적을 선물\"",
-     "link": "https://www.yna.co.kr/view/AKR20261228149900005"
-    },
-    {
-     "src": "동아일보",
-     "title": "국카스텐·실리카겔·한로로 이을 신인은? ‘헬로루키’ 대상 공개",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135287081/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "“와…” ‘말자씨’ 트로피 들고 울었다…김영희, 첫 연예 대상",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293802.html"
     }
    ]
   },
@@ -186,7 +187,7 @@
     "연합뉴스",
     "한국경제"
    ],
-   "n": 17,
+   "n": 16,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -211,104 +212,70 @@
    ]
   },
   {
-   "kw": "선물",
+   "kw": "결혼",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
     "동아일보",
     "연합뉴스",
     "조선일보",
-    "한국경제"
+    "헤럴드경제"
    ],
    "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "'KBS대상' 김영희 \"내 아픔도 털어준 '말자 할매', 기적을 선물\"",
-     "link": "https://www.yna.co.kr/view/AKR20261228149900005"
+     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
     },
     {
      "src": "동아일보",
-     "title": "‘산타 된 GD’ 투어 크루에 커스텀 뱅앤올룹슨 이어폰 선물",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135282974/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 키키, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
-     "link": "https://www.hankyung.com/article/202612252622H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "지드래곤, 산타네…70만원 명품 이어폰 스태프 전원 선물",
-     "link": "https://www.newsis.com/view/NISX20261229_0003927002"
-    }
-   ]
-  },
-  {
-   "kw": "만원",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
-     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
-    },
-    {
-     "src": "동아일보",
-     "title": "80대 사미자, 보험 깨서 집 샀는데…“월 건보료 120만원”",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135283322/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "사미자, 수입 없는데 건보료만 월 120만원…“집 때문에 올랐다더라”",
-     "link": "https://www.segye.com/newsView/20261229502603"
+     "title": "정다경 결혼 고민…무속인 “일도 사랑도 힘 조금만 빼면…”",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135285202/1"
     },
     {
      "src": "헤럴드경제",
-     "title": "산불 막은 배우 김민, 예능 출연 수익 1000만원 전액 기부",
-     "link": "https://biz.heraldcorp.com/article/10983368"
+     "title": "‘결혼·임신’ 허경환, 9세 연하 예비 신부 공개…알고보니 배우 닮은꼴",
+     "link": "https://biz.heraldcorp.com/article/10981247"
+    },
+    {
+     "src": "뉴시스",
+     "title": "안정환·이혜원 결혼 25주년 됐다…안정환 \"건강하자\"",
+     "link": "https://www.newsis.com/view/NISX20261229_0003927560"
     }
    ]
   },
   {
-   "kw": "고백",
+   "kw": "유재석",
    "nsrc": 5,
    "srcs": [
     "SBS",
-    "뉴시스",
     "동아일보",
     "세계일보",
-    "조선일보"
+    "조선일보",
+    "한국경제"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "35기 영자, 6개월 병원 생활 고백…해외여행도 중단 (나는 솔로)",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135283611/1"
+     "title": "유재석 결국 돈 썼다, AI 유료 구독 “답답해서 안 되겠어”",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135286818/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] 장항준-윤종신-유재석, '기분 좋은 미소' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263332H"
     },
     {
      "src": "세계일보",
-     "title": "김송, 얼굴·목 거상수술 고백…악플러에 일침 “성형할 돈이나 모으세요”",
-     "link": "https://www.segye.com/newsView/20261229502430"
+     "title": "[포토] 유재석 '대상 후보의 미소'",
+     "link": "https://www.segye.com/newsView/20261229517460"
     },
     {
      "src": "SBS",
-     "title": "\"내 AI는 아직 내가 유재석인 줄 몰라\"…'틈만나면,' 유재석의 웃픈 고백",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914372&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"정신과약 먹는다고 정신 안 이상해져\"…이하늘, 우울증 치료 경험 고백",
-     "link": "https://www.newsis.com/view/NISX20261229_0003928353"
+     "title": "연봉 5만5000원에 유재석 손잡은 류현진…'런닝맨', 2049 시청률 동시간대 1위",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913142&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -347,142 +314,6 @@
    ]
   },
   {
-   "kw": "이효리",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 작사가 박창학, 35주년 앨범…이효리·이상순 등 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261229049300005"
-    },
-    {
-     "src": "세계일보",
-     "title": "이효리, 반려견 싸움 말리다 큰 부상…“손가락 신경 끊어지고 손톱도 없어”",
-     "link": "https://www.segye.com/newsView/20261229502752"
-    },
-    {
-     "src": "SBS",
-     "title": "이효리·이상순·하림·노영심 힘 보탰다…박창학 데뷔 35주년 음반에 13곡",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914732&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이효리 \"강아지 싸움 말리다 손 부러지고 손톱 잃어\" 눈물",
-     "link": "https://www.newsis.com/view/NISX20261229_0003927070"
-    }
-   ]
-  },
-  {
-   "kw": "시그널",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 최고 종영",
-     "link": "https://www.yna.co.kr/view/AKR20261229036800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "안재홍 마지막 부탁 “배금주 기억해 주세요” (두번째 시그널)",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135283193/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "조진웅 은퇴작 '두번째 시그널' 7.4% 자체 최고 종영",
-     "link": "https://www.segye.com/newsView/20261229505679"
-    },
-    {
-     "src": "SBS",
-     "title": "'시그널2', 절반의 성공…조진웅 악재는 떨치지 못했다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913225&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "걸그룹",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 신인 걸그룹 핍, 내달 '핑크 오로라'로 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261223125700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘ATRP 첫 걸그룹’ 핍(PIPPP) 다섯 멤버 공개…27년 1월 11일 정식 데뷔",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135282448/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "'ATRP 첫 걸그룹' 핍, 베일 벗었다…싱그러운 '5인 비주얼'",
-     "link": "https://www.hankyung.com/article/202612297671H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "日 걸그룹 큐티 스트리트, 내년 1월18일 韓 정식 데뷔…'두근뚜근?'",
-     "link": "https://www.newsis.com/view/NISX20261228_0003926624"
-    }
-   ]
-  },
-  {
-   "kw": "김민",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "배우 김민, 사랑의열매에 1천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261229143200005"
-    },
-    {
-     "src": "동아일보",
-     "title": "김민, ‘나혼산’ 출연료도 남김없이…1000만 원 통 큰 기부",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135283649/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "산불 막은 배우 김민, 예능 출연 수익 1000만원 전액 기부",
-     "link": "https://biz.heraldcorp.com/article/10983368"
-    },
-    {
-     "src": "SBS",
-     "title": "김민, '나혼자산다' 등 출연료 전액 기부…사랑의열매에 1천만 원 쾌척",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914515&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "복귀",
    "nsrc": 5,
    "srcs": [
@@ -513,40 +344,6 @@
      "src": "뉴시스",
      "title": "이소라, '정오의 희망곡' DJ 발탁…17년 만에 MBC 라디오 복귀",
      "link": "https://www.newsis.com/view/NISX20261229_0003927236"
-    }
-   ]
-  },
-  {
-   "kw": "공유",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "공유, 소아암 치료비 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261229020500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "악뮤·공유·이정후, 연말 물들인 ‘어린이 기부’ 릴레이",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135283465/1"
-    },
-    {
-     "src": "SBS",
-     "title": "공유, 소아암 어린이 치료비 1억 원 기부…팬클럽도 10년째 동행",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913928&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "공유, 한국백혈병어린이재단에 1억원 기부",
-     "link": "https://www.newsis.com/view/NISX20261229_0003927975"
     }
    ]
   },
@@ -585,35 +382,35 @@
    ]
   },
   {
-   "kw": "투어",
+   "kw": "미소",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "동아일보",
-    "연합뉴스"
+    "세계일보",
+    "조선일보",
+    "한국경제"
    ],
-   "n": 8,
+   "n": 13,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "[가요소식] 권진아, 부산서 라이브 투어 마쳐…\"가수 꿈 키운 곳\"",
-     "link": "https://www.yna.co.kr/view/AKR20261228146800005"
+     "src": "한국경제",
+     "title": "[포토] 폴킴, '부드러운 미소~' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612273359H"
     },
     {
-     "src": "연합뉴스",
-     "title": "빅뱅, 일본 4대 돔 투어 마쳐…48만5천명 동원",
-     "link": "https://www.yna.co.kr/view/AKR20261228057600005"
+     "src": "한국경제",
+     "title": "[포토] 장항준-윤종신-유재석, '기분 좋은 미소' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263332H"
     },
     {
-     "src": "연합뉴스",
-     "title": "트와이스 미사모, 내년 일본서 도쿄 돔 등 8회 투어",
-     "link": "https://www.yna.co.kr/view/AKR20261225026100005"
+     "src": "세계일보",
+     "title": "[포토] 리센느 미나미 '매력적인 미소'",
+     "link": "https://www.segye.com/newsView/20261229517617"
     },
     {
-     "src": "동아일보",
-     "title": "‘산타 된 GD’ 투어 크루에 커스텀 뱅앤올룹슨 이어폰 선물",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135282974/1"
+     "src": "세계일보",
+     "title": "[포토] 베스티 다혜 '매력적인 미소'",
+     "link": "https://www.segye.com/newsView/20261229517480"
     }
    ]
   },
@@ -626,8 +423,13 @@
     "동아일보",
     "연합뉴스"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
+     "link": "https://www.yna.co.kr/view/AKR20261229177200084"
+    },
     {
      "src": "연합뉴스",
      "title": "일본 재즈 피아니스트 히로미, 내년 5월 내한 공연",
@@ -642,11 +444,39 @@
      "src": "연합뉴스",
      "title": "'아프리카'·'로잔나' 美 밴드 토토, 내년 19년 만 내한 공연",
      "link": "https://www.yna.co.kr/view/AKR20261223123700005"
-    },
+    }
+   ]
+  },
+  {
+   "kw": "리센느",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
     {
      "src": "동아일보",
-     "title": "엑스러브, 日 도쿄 달궜다…내년 1월 서울 단독 공연",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135284929/1"
+     "title": "베스티·리센느 역주행 주인공들, SBS 연예대상 출격",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135287423/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] 리센느, '사랑스러움 가득한 모습에 눈길' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263309H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 리센느 미나미 '매력적인 미소'",
+     "link": "https://www.segye.com/newsView/20261229517617"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 리센느 제나 '시크한 매력'",
+     "link": "https://www.segye.com/newsView/20261229517232"
     }
    ]
   },
@@ -684,68 +514,68 @@
    ]
   },
   {
-   "kw": "소아암",
+   "kw": "만원",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
+    "동아일보",
     "연합뉴스",
-    "조선일보"
+    "헤럴드경제"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "배우 안보현, 소아암·희귀질환 환아에 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261229109300005"
+     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
+     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
     },
     {
-     "src": "연합뉴스",
-     "title": "공유, 소아암 치료비 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261229020500005"
+     "src": "동아일보",
+     "title": "80대 사미자, 보험 깨서 집 샀는데…“월 건보료 120만원”",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135283322/1"
     },
     {
-     "src": "SBS",
-     "title": "안보현, 소아암 및 희귀·난치질환 아동 위해 1억 원 기부",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914540&plink=RSSLINK&cooper=RSSREADER"
+     "src": "헤럴드경제",
+     "title": "산불 막은 배우 김민, 예능 출연 수익 1000만원 전액 기부",
+     "link": "https://biz.heraldcorp.com/article/10983368"
     },
     {
-     "src": "SBS",
-     "title": "공유, 소아암 어린이 치료비 1억 원 기부…팬클럽도 10년째 동행",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913928&plink=RSSLINK&cooper=RSSREADER"
+     "src": "뉴시스",
+     "title": "김민, 출연료 1000만원 사랑의열매 전액 기부",
+     "link": "https://www.newsis.com/view/NISX20261229_0003928188"
     }
    ]
   },
   {
-   "kw": "갤럭시코",
+   "kw": "고백",
    "nsrc": 4,
    "srcs": [
     "SBS",
     "뉴시스",
-    "연합뉴스",
-    "한국경제"
+    "동아일보",
+    "조선일보"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "[방송소식] 윤여정, 'GD 소속사' 갤럭시코퍼레이션와 전속 계약",
-     "link": "https://www.yna.co.kr/view/AKR20261229050600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "갤럭시코퍼레이션 \"GD와 계약 많이 남아…솔로 월드투어 계획\"",
-     "link": "https://www.yna.co.kr/view/AKR20261223093600005"
-    },
-    {
-     "src": "한국경제",
-     "title": "윤여정, 지드래곤과 한솥밥…갤럭시코퍼레이션行",
-     "link": "https://www.hankyung.com/article/202612297602H"
+     "src": "동아일보",
+     "title": "35기 영자, 6개월 병원 생활 고백…해외여행도 중단 (나는 솔로)",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135283611/1"
     },
     {
      "src": "SBS",
-     "title": "지드래곤·송강호 있는 갤럭시코퍼레이션에 새 식구…윤여정 합류",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914720&plink=RSSLINK&cooper=RSSREADER"
+     "title": "\"내 AI는 아직 내가 유재석인 줄 몰라\"…'틈만나면,' 유재석의 웃픈 고백",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914372&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "\"정신과약 먹는다고 정신 안 이상해져\"…이하늘, 우울증 치료 경험 고백",
+     "link": "https://www.newsis.com/view/NISX20261229_0003928353"
+    },
+    {
+     "src": "뉴시스",
+     "title": "나영석 PD, 우울증·번아웃 고백 \"심각하게 병원 가볼 생각 중\"",
+     "link": "https://www.newsis.com/view/NISX20261229_0003928062"
     }
    ]
   },
@@ -783,35 +613,35 @@
    ]
   },
   {
-   "kw": "최고",
+   "kw": "갤럭시코",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "세계일보",
     "연합뉴스",
-    "한겨레"
+    "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 최고 종영",
-     "link": "https://www.yna.co.kr/view/AKR20261229036800005"
+     "title": "[방송소식] 윤여정, 'GD 소속사' 갤럭시코퍼레이션와 전속 계약",
+     "link": "https://www.yna.co.kr/view/AKR20261229050600005"
     },
     {
      "src": "연합뉴스",
-     "title": "\"올해 아시아 최고 승자는 블랙핑크 리사\"<美경제방송>",
-     "link": "https://www.yna.co.kr/view/AKR20261228074800009"
+     "title": "갤럭시코퍼레이션 \"GD와 계약 많이 남아…솔로 월드투어 계획\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223093600005"
     },
     {
-     "src": "연합뉴스",
-     "title": "드라마 '해리 포터' 英서 270만명 시청…7년만에 HBO 최고 기록",
-     "link": "https://www.yna.co.kr/view/AKR20261227014700075"
+     "src": "한국경제",
+     "title": "윤여정, 지드래곤과 한솥밥…갤럭시코퍼레이션行",
+     "link": "https://www.hankyung.com/article/202612297602H"
     },
     {
-     "src": "한겨레",
-     "title": "국민 58% 북한에 비우호적…역대 최고",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294238.html"
+     "src": "SBS",
+     "title": "지드래곤·송강호 있는 갤럭시코퍼레이션에 새 식구…윤여정 합류",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914720&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -849,6 +679,72 @@
    ]
   },
   {
+   "kw": "선물",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'KBS대상' 김영희 \"내 아픔도 털어준 '말자 할매', 기적을 선물\"",
+     "link": "https://www.yna.co.kr/view/AKR20261228149900005"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 키키, '크리스마스 선물 같은 소녀들' (SBS 가요대전)",
+     "link": "https://www.hankyung.com/article/202612252622H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "지드래곤, 산타네…70만원 명품 이어폰 스태프 전원 선물",
+     "link": "https://www.newsis.com/view/NISX20261229_0003927002"
+    },
+    {
+     "src": "조선일보",
+     "title": "[사진]배슬기, '우아한 하트 선물'",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/29/MQ4WEM3GMY3TAZBWMIYDANJXGQ/"
+    }
+   ]
+  },
+  {
+   "kw": "수지",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "수지 \"모순을 지닌 인물에 끌려요…작품 선택 기준 뚜렷해져\"",
+     "link": "https://www.yna.co.kr/view/AKR20261228083900005"
+    },
+    {
+     "src": "한국경제",
+     "title": "수지 \"'실조찬'에서 파란 목도리 한 이유는…\" [인터뷰]",
+     "link": "https://www.hankyung.com/article/202612285524H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "수지 \"연인과 말싸움 하는 거 좋아해…평소에 안 해서\"",
+     "link": "https://www.newsis.com/view/NISX20261229_0003927876"
+    },
+    {
+     "src": "뉴시스",
+     "title": "송혜교, 얼굴 꽁꽁 가린 채 극장 찾았다 \"아름다운 수지\"",
+     "link": "https://www.newsis.com/view/NISX20261229_0003926868"
+    }
+   ]
+  },
+  {
    "kw": "연말",
    "nsrc": 4,
    "srcs": [
@@ -878,39 +774,6 @@
      "src": "뉴시스",
      "title": "42세 한지혜 '엄마랑 붕어빵' 딸 많이 컸네…연말 나들이",
      "link": "https://www.newsis.com/view/NISX20261229_0003927563"
-    }
-   ]
-  },
-  {
-   "kw": "해명",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "세계일보",
-     "title": "김수용, 450억 주식 부자설 해명…“상장폐지만 세 번 당해”",
-     "link": "https://www.segye.com/newsView/20261229505674"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘쥬얼리’ 이지현, 미용실 주1회 근무설에 해명 “몸 부서져라 하고 있어”",
-     "link": "https://biz.heraldcorp.com/article/10981516"
-    },
-    {
-     "src": "뉴시스",
-     "title": "클라라, 13년 전 시구 패션 해명 \"몸매 좋아 보이고 싶었다\"",
-     "link": "https://www.newsis.com/view/NISX20261229_0003926937"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김수용, 450억 주식 부자설 해명 \"상장폐지만 3번\"",
-     "link": "https://www.newsis.com/view/NISX20261229_0003926948"
     }
    ]
   },
@@ -981,45 +844,45 @@
    ]
   },
   {
-   "kw": "조진웅",
+   "kw": "이효리",
    "nsrc": 4,
    "srcs": [
     "SBS",
     "뉴시스",
-    "세계일보",
-    "연합뉴스"
+    "연합뉴스",
+    "조선일보"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 최고 종영",
-     "link": "https://www.yna.co.kr/view/AKR20261229036800005"
-    },
-    {
-     "src": "세계일보",
-     "title": "조진웅 은퇴작 '두번째 시그널' 7.4% 자체 최고 종영",
-     "link": "https://www.segye.com/newsView/20261229505679"
+     "title": "[가요소식] 작사가 박창학, 35주년 앨범…이효리·이상순 등 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261229049300005"
     },
     {
      "src": "SBS",
-     "title": "'시그널2', 절반의 성공…조진웅 악재는 떨치지 못했다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913225&plink=RSSLINK&cooper=RSSREADER"
+     "title": "이효리·이상순·하림·노영심 힘 보탰다…박창학 데뷔 35주년 음반에 13곡",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914732&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "조진웅 은퇴작 '두번째 시그널' 7.4% 자체 최고 종영",
-     "link": "https://www.newsis.com/view/NISX20261229_0003927121"
+     "title": "이효리 \"강아지 싸움 말리다 손 부러지고 손톱 잃어\" 눈물",
+     "link": "https://www.newsis.com/view/NISX20261229_0003927070"
+    },
+    {
+     "src": "뉴시스",
+     "title": "47세 이효리 심경 고백 \"체력적으로 힘들어서 마음 흔들려\"",
+     "link": "https://www.newsis.com/view/NISX20261229_0003926932"
     }
    ]
   },
   {
-   "kw": "두번째",
+   "kw": "시그널",
    "nsrc": 4,
    "srcs": [
+    "SBS",
     "뉴시스",
     "동아일보",
-    "세계일보",
     "연합뉴스"
    ],
    "n": 5,
@@ -1035,9 +898,9 @@
      "link": "https://sports.donga.com/ent/article/all/20261229/135283193/1"
     },
     {
-     "src": "세계일보",
-     "title": "조진웅 은퇴작 '두번째 시그널' 7.4% 자체 최고 종영",
-     "link": "https://www.segye.com/newsView/20261229505679"
+     "src": "SBS",
+     "title": "'시그널2', 절반의 성공…조진웅 악재는 떨치지 못했다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913225&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
@@ -1113,7 +976,73 @@
    ]
   },
   {
-   "kw": "수지",
+   "kw": "더보이즈",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "더보이즈 영훈, 내년 2월 입대…\"더 건강해질 수 있는 시간\"",
+     "link": "https://www.yna.co.kr/view/AKR20261228069000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "더보이즈, 24∼27일 KSPO돔 공연…새 소속사서 첫 콘서트",
+     "link": "https://www.yna.co.kr/view/AKR20261224108400005"
+    },
+    {
+     "src": "동아일보",
+     "title": "더보이즈 에릭, 첫 솔로에 다큐멘터리까지…본격 카운트다운",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135287331/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"더보이즈·더비는 하나\"…KSPO돔 채운 3만4000명, 뜨거운 결속의 4일 [리뷰]",
+     "link": "https://www.hankyung.com/article/202612274230H"
+    }
+   ]
+  },
+  {
+   "kw": "출격",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[2027 가요계] SM·YG·JYP 신인 출격…뉴진스 3년 만에 컴백",
+     "link": "https://www.yna.co.kr/view/AKR20261222082000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "베스티·리센느 역주행 주인공들, SBS 연예대상 출격",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135287423/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "JYP·SM, 보이그룹 동시 출격…내년 1월 11일 '핫 데뷔' 예고",
+     "link": "https://www.hankyung.com/article/202612285622H"
+    },
+    {
+     "src": "SBS",
+     "title": "'나는 신이다' 김진만 EP \"PD들 목숨 걸고 2년 이상 취재\"…마약 다큐 '약한 사람들' 출격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914370&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "많이",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1125,23 +1054,56 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "수지 \"모순을 지닌 인물에 끌려요…작품 선택 기준 뚜렷해져\"",
-     "link": "https://www.yna.co.kr/view/AKR20261228083900005"
+     "title": "디즈니+ \"'재혼 황후', 전 세계서 가장 많이 본 로컬 콘텐츠\"",
+     "link": "https://www.yna.co.kr/view/AKR20261224043200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "갤럭시코퍼레이션 \"GD와 계약 많이 남아…솔로 월드투어 계획\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223093600005"
     },
     {
      "src": "한국경제",
-     "title": "수지 \"'실조찬'에서 파란 목도리 한 이유는…\" [인터뷰]",
-     "link": "https://www.hankyung.com/article/202612285524H"
+     "title": "'저스트 메이크업2' 컬러 샤먼 \"우승 상금 3억, 집값 많이 올라서…\" [인터뷰]",
+     "link": "https://www.hankyung.com/article/202612299066H"
     },
     {
      "src": "뉴시스",
-     "title": "수지 \"연인과 말싸움 하는 거 좋아해…평소에 안 해서\"",
-     "link": "https://www.newsis.com/view/NISX20261229_0003927876"
+     "title": "42세 한지혜 '엄마랑 붕어빵' 딸 많이 컸네…연말 나들이",
+     "link": "https://www.newsis.com/view/NISX20261229_0003927563"
+    }
+   ]
+  },
+  {
+   "kw": "걸그룹",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 신인 걸그룹 핍, 내달 '핑크 오로라'로 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261223125700005"
+    },
+    {
+     "src": "한국경제",
+     "title": "'ATRP 첫 걸그룹' 핍, 베일 벗었다…싱그러운 '5인 비주얼'",
+     "link": "https://www.hankyung.com/article/202612297671H"
     },
     {
      "src": "뉴시스",
-     "title": "송혜교, 얼굴 꽁꽁 가린 채 극장 찾았다 \"아름다운 수지\"",
-     "link": "https://www.newsis.com/view/NISX20261229_0003926868"
+     "title": "日 걸그룹 큐티 스트리트, 내년 1월18일 韓 정식 데뷔…'두근뚜근?'",
+     "link": "https://www.newsis.com/view/NISX20261228_0003926624"
+    },
+    {
+     "src": "뉴시스",
+     "title": "걸그룹·트로트 출신 뭉친 밴드 '한강시스터즈', 내년 1월 데뷔",
+     "link": "https://www.newsis.com/view/NISX20261228_0003925376"
     }
    ]
   },
@@ -1179,39 +1141,6 @@
    ]
   },
   {
-   "kw": "얼굴",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "곽범·김원훈·이선민, 웃음기 싹 뺀 얼굴…무슨 일? (희극왕 오디세이)",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135282245/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "김송, 얼굴·목 거상수술 고백…악플러에 일침 “성형할 돈이나 모으세요”",
-     "link": "https://www.segye.com/newsView/20261229502430"
-    },
-    {
-     "src": "뉴시스",
-     "title": "송혜교, 얼굴 꽁꽁 가린 채 극장 찾았다 \"아름다운 수지\"",
-     "link": "https://www.newsis.com/view/NISX20261229_0003926868"
-    },
-    {
-     "src": "뉴시스",
-     "title": "카리나, '세계서 가장 아름다운 얼굴' 2위…1위는?",
-     "link": "https://www.newsis.com/view/NISX20261228_0003926581"
-    }
-   ]
-  },
-  {
    "kw": "출연료",
    "nsrc": 4,
    "srcs": [
@@ -1245,40 +1174,40 @@
    ]
   },
   {
-   "kw": "부모",
+   "kw": "이소라",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
-    "동아일보",
     "연합뉴스",
-    "조선일보"
+    "한겨레",
+    "한국경제"
    ],
    "n": 4,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "부모 생업에 도전하는 전소미·김민경…tvN 예능 '열혈바지사장'",
-     "link": "https://www.yna.co.kr/view/AKR20261229061900005"
+     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
+     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
     },
     {
-     "src": "동아일보",
-     "title": "[공식] 주종혁은 태권도장, 전소미는 연어집…부모 생업에 뛰어든다",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135283235/1"
+     "src": "한겨레",
+     "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294122.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
+     "link": "https://www.hankyung.com/article/202612297476H"
     },
     {
      "src": "뉴시스",
-     "title": "전소미, 부모 운영 중인 연어전문식당 직접 돕는다",
-     "link": "https://www.newsis.com/view/NISX20261229_0003927828"
-    },
-    {
-     "src": "조선일보",
-     "title": "주종혁X전소미, 부모 가게로 출근..'열혈바지사장' 캐스팅 확정",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GBTGCMLFGIYDQNJRME2DONJSHE/"
+     "title": "이소라, '정오의 희망곡' DJ 발탁…17년 만에 MBC 라디오 복귀",
+     "link": "https://www.newsis.com/view/NISX20261229_0003927236"
     }
    ]
   },
   {
-   "kw": "이소라",
+   "kw": "정오의",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1340,6 +1269,72 @@
      "src": "뉴시스",
      "title": "이소라, '정오의 희망곡' DJ 발탁…17년 만에 MBC 라디오 복귀",
      "link": "https://www.newsis.com/view/NISX20261229_0003927236"
+    }
+   ]
+  },
+  {
+   "kw": "공유",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "공유, 소아암 치료비 1억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261229020500005"
+    },
+    {
+     "src": "동아일보",
+     "title": "악뮤·공유·이정후, 연말 물들인 ‘어린이 기부’ 릴레이",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135283465/1"
+    },
+    {
+     "src": "SBS",
+     "title": "공유, 소아암 어린이 치료비 1억 원 기부…팬클럽도 10년째 동행",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913928&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "공유, 한국백혈병어린이재단에 1억원 기부",
+     "link": "https://www.newsis.com/view/NISX20261229_0003927975"
+    }
+   ]
+  },
+  {
+   "kw": "스타",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'라디오 스타'의 도시 영월, 국민배우 안성기를 기억하다",
+     "link": "https://www.yna.co.kr/view/AKR20261224121700062"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘아역 스타’ 오승윤, 뜻밖의 근황…트로트 오디션 도전 (무명전설2)",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135283767/1"
+    },
+    {
+     "src": "SBS",
+     "title": "최고의 한 해 보낸 인물 '리사'…\"세계 최정상급 스타 반열\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913504&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "6640만 유튜버 방한에 K-팝 스타 총출동…'과잉 의전' 갑론을박",
+     "link": "https://www.newsis.com/view/NISX20261229_0003927691"
     }
    ]
   }
