@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-29 10:00",
+ "updated": "2026-12-29 11:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -22040,7 +22040,7 @@
    "expires": ""
   },
   {
-   "query": "2027 중등 임용 1차 합격자 발표",
+   "query": "2027 중등 임용 1차 합격선",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -22049,7 +22049,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/teacher-exam-2027-secondary-first-round-result-dec-29-guide/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
