@@ -70,7 +70,7 @@ EV_KIND = {'event': '이벤트', 'sweepstakes': '추첨 경품', 'quiz': '퀴즈
            'sns_tag_required': '친구 태그', 'sns_story_required': '스토리 공유', 'sns_capture': '캡처 인증', 'sns_form_only': '폼 응모',
            'sns_comment+form': '댓글+폼', 'sns_purchase': '구매 인증', 'sns_region': '지역 한정', 'sns_other': 'SNS 이벤트'}
 
-COMM_TAGS_TPL = '<link rel="stylesheet" href="/assets/community/comm.css?v=18"><script defer src="/assets/community/comm.js?v=37"></script><script defer src="/assets/community/crew.js?v=2"></script>'
+COMM_TAGS_TPL = '<link rel="stylesheet" href="/assets/community/comm.css?v=18"><script defer src="/assets/community/comm.js?v=38"></script><script defer src="/assets/community/crew.js?v=2"></script>'
 GTAG = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4248498719773262" crossorigin="anonymous"></script>\n'
         '<script async src="https://www.googletagmanager.com/gtag/js?id=G-G9BPFF95GY"></script>\n'
         "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(location.hostname!=='sungprofile.cloud')window['ga-disable-G-G9BPFF95GY']=true;gtag('config','G-G9BPFF95GY');</script>")
@@ -81,7 +81,7 @@ THEMES = [  # (키, 이름, 아이콘, 테마색, 홈, [하위 메뉴], [이 테
     ('contest', '공모전', '🏆', '#6d28d9', '/contest/', [('/contest/', '공모전 찾기'), ('/cat/literature/', '분야별'), ('/prep/', '내 응모 준비'), ('/lab/', '수상작 분석'), ('/community/', '팀원 모집'), ('/guide/', '가이드'), ('/widget/', '위젯')],
      ['/contest/', '/c/', '/cat/', '/prep/', '/lab/', '/community/', '/guide/', '/v/', '/widget/']),
     ('recipe', '식단·레시피', '🥗', '#c2410c', '/fridge/', [('/diet/', '식단 홈'), ('/diet/meal/', '식단표'), ('/fridge/', '레시피 전체'), ('/fridge/h/full/', '든든한 한 끼'), ('/fridge/h/light/', '가볍게'), ('/fridge/h/protein/', '단백질'), ('/fridge/h/night/', '야식 대신'), ('/fridge/solo/', '자취 요리'), ('/fridge/plan/', '장보기'), ('/fridge/c/guk/', '국·찌개'), ('/fridge/c/bap/', '밥'), ('/fridge/c/myeon/', '면'), ('/fridge/c/bokkeum/', '볶음'), ('/fridge/c/banchan/', '반찬')], ['/fridge/']),   # 2026-10-20 사용자: 레시피 유입이 많아 별도 카테고리로
-    ('life', '생활', '🧺', '#0e7490', '/apply/', [('/apply/', '지원금·청약'), ('/apply/recommend/', '청약 추천'), ('/apply/r/', '지역별'), ('/event/', '경품'), ('/qa/', '고민 해결'), ('/plaza/', '광장')], ['/apply/', '/a/', '/event/', '/qa/', '/ssul/', '/plaza/']),
+    ('life', '생활', '🧺', '#0e7490', '/apply/', [('/apply/', '지원금·청약'), ('/apply/recommend/', '청약 추천'), ('/apply/r/', '지역별'), ('/event/', '경품'), ('/plaza/', '광장')], ['/apply/', '/a/', '/event/', '/qa/', '/ssul/', '/plaza/']),
     ('game', '게임', '🎮', '#4f46e5', '/game/', [('/game/', '게임 허브'), ('/game/free/', '무료 게임 기록'), ('/game/release/', '출시 일정'), ('/game/steam-sale/', '세일 달력'), ('/game/refund/', '환불 규정'), ('/game/#timing', '살 타이밍'), ('/game/#contest', '게임 공모전')], ['/game/']),   # 2026-10-20 홍보 세션 기획서: 게임·취미·개발 커뮤니티 콘텐츠
     ('ai', '개발 지식', '🧑‍💻', '#0f172a', '/ailog/', [('/dev/', '기술 블로그'), ('/ailog/', '개발 지식·제작 로그'), ('/dev/faq/', '개발 FAQ'), ('/en/guide/', 'English guides'), ('/class/', '루리의 AI교실'), ('/ailog/#log', 'AI 제작 로그')], ['/ailog/', '/dev/', '/en/', '/class/', '/ai/'])]   # 2026-10-19 사용자: AI 로그 → 개발 지식으로 개편
 
@@ -103,7 +103,7 @@ THEMES = [next(t for t in THEMES if t[0] == k) for k in ('exam', 'study', 'today
 
 
 # 2026-11-05 모바일 점검: 생활 가이드·계산기·고민 해결 글에 「애널리스트 종합·전문가 코멘트」 하위 메뉴가 떠서, 이 주소들은 가이드용 하위 메뉴를 쓴다
-GUIDE_SUB = [('/money/guide/', '생활 가이드'), ('/qa/', '고민 해결'), ('/money/tools/salary/', '계산기'), ('/wiki/', '위키')]
+GUIDE_SUB = [('/money/guide/', '생활 가이드'), ('/guide/', '신청 절차'), ('/money/tools/', '계산기'), ('/wiki/', '위키')]
 GUIDE_SUB_PX = ('/money/guide/', '/money/tools/', '/qa/')
 GN_MAIN = ('money', 'exam', 'wiki')   # 2026-12-23 애드센스 고도화: 방문의 대부분인 생활 가이드를 맨 앞으로, 주제를 5개로 줄이고 이름을 뜻이 바로 보이게(자기개발·식단·게임은 「전체」에서)
 GN_MAIN_1125 = ('park', 'exam', 'issue', 'contest', 'diet', 'wiki')   # 2026-11-25 수험 개편: 시험·이슈·스펙·식단·위키(생활 가이드·보험·세금 등은 위키로)
@@ -5695,15 +5695,16 @@ def calc_pages():
                                                                     'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'KRW'}}] + ([fld_] if fld_ else [])}
             page(p_, C['title'], C['desc'], body, [('루리 줍줍', '/'), ('계산기', '/money/tools/'), (C['name'], p_)], ld_)
             urls.append(p_)
-            cards += f'<li><a href="{p_}"><b>🧮 {E(C["name"])}</b><span>{E(C["desc"][:70])}</span></a></li>'
+            cards += f'<li><a href="{p_}"><b>{E(C["name"])}</b> <span>{E(re.split(r"(?<=다)[.] ", C["desc"])[0].rstrip(".") + ".")}</span></a></li>'
     # 허브: 기존 계산기(디스크에 있는 것)도 같이 나열
+    OLD_CALC_D = {'loan': '원금과 이자율, 기간을 넣으면 달마다 갚을 돈과 총이자를 상환 방식별로 보여 줍니다.', 'pension': '연금저축과 IRP 납입액을 넣으면 연말정산에서 돌려받는 세액공제 금액을 계산합니다.', 'dividend': '배당금에서 세금을 뺀 실제 입금액을 계산합니다.', 'stocktax': '주식을 팔 때 내는 세금을 계산합니다.', 'fx': '환율에 맞춰 원화와 외화 금액을 바꿔 계산합니다.'}
     old = [('salary', '연봉 실수령액 계산기'), ('severance', '퇴직금 계산기'), ('unemployment', '실업급여 계산기'), ('loan', '대출 이자 계산기'), ('pension', '연금저축·IRP 세액공제 계산기'),
            ('dividend', '배당 계산기'), ('stocktax', '주식 세금 계산기'), ('fx', '환율 계산기')]
     for k_, n_ in old:
         if os.path.exists(os.path.join(CALC_DIR, k_ + '.json')):   # 새 규격(calcs)으로 옮긴 계산기는 위에서 이미 나열
             continue
         if os.path.exists(os.path.join(ROOT, 'money', 'tools', k_, 'index.html')):
-            cards = f'<li><a href="/money/tools/{k_}/"><b>🧮 {E(n_)}</b><span>{E(n_)}</span></a></li>' + cards
+            cards = f'<li><a href="/money/tools/{k_}/"><b>{E(n_)}</b> <span>{E(OLD_CALC_D.get(k_, n_))}</span></a></li>' + cards
     if cards:
         page('/money/tools/', '계산기 모음 — 2027년 연봉 실수령액·퇴직금·실업급여·4대보험·재산세', '연봉 실수령액, 퇴직금, 실업급여, 주휴수당 같은 돈 계산을 숫자만 넣어 바로 해 볼 수 있는 계산기 모음입니다. 기준일과 공식 근거도 적었습니다.',
              f'<p class="bc"><a href="/">홈</a> › 계산기</p><h1>🧮 계산기 모음</h1><p>숫자만 넣으면 바로 계산합니다. 계산 방법과 공식 근거는 각 계산기 아래에 있습니다.</p><p>물건 값을 비교할 때는 <a href="/price/">최저가 찾기</a>에서 새 상품 판매처와 중고 장터를 한 번에 조회할 수 있습니다.</p><ul class="gm-g">{cards}</ul>',

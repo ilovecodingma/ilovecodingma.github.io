@@ -20,7 +20,7 @@
     const r = await fetch(API + path, { ...opt, headers: { 'Content-Type': 'application/json', ...(st.t ? { Authorization: 'Bearer ' + st.t } : {}) }, body: opt.body ? JSON.stringify(opt.body) : undefined });
     const j = await r.json().catch(() => ({}));
     if (r.status === 401 && st.t && path !== '/api/login') st.set('');
-    if (!r.ok) throw new Error(j.error || '문제가 생겼어요.');
+    if (!r.ok) throw new Error(j.error || '문제가 생겼습니다.');
     return j;
   }
 
@@ -66,11 +66,11 @@
     if (i) i.onclick = () => authModal(() => location.reload());
     const dlb = b.querySelector('.cm-del');
     if (dlb) dlb.onclick = async () => {   // 회원 탈퇴(2026-11-19): 비밀번호 확인 후 이 계정의 모든 정보 삭제
-      if (!confirm('탈퇴하면 계정과 작성한 글·댓글·찜 등 모든 정보가 삭제되고 되돌릴 수 없어요. 계속할까요?')) return;
+      if (!confirm('탈퇴하면 계정과 작성한 글·댓글·찜 등 모든 정보가 삭제되고 되돌릴 수 없습니다. 계속하시겠습니까?')) return;
       const pw = prompt('비밀번호를 입력해 주세요. (구글·카카오로 가입했다면 「탈퇴」라고 입력)');
       if (pw === null) return;
       try { await api('/api/me/delete', { method: 'POST', body: { password: pw, confirm: pw } }); st.set(''); try { localStorage.removeItem('jupjup_prefs'); localStorage.removeItem('jupjup_prefs_t'); } catch {} alert('탈퇴 처리가 끝났어요.'); location.reload(); }
-      catch (e) { alert((e && e.message) || '탈퇴하지 못했어요. 비밀번호를 확인해 주세요.'); }
+      catch (e) { alert((e && e.message) || '탈퇴하지 못했습니다. 비밀번호를 확인해 주세요.'); }
     };
     if (o) o.onclick = async () => { await api('/api/logout', { method: 'POST' }).catch(() => {}); st.set(''); try { localStorage.removeItem('jupjup_prefs'); localStorage.removeItem('jupjup_prefs_t'); } catch {} location.reload(); };
   }
@@ -84,7 +84,7 @@
     const draw = () => {
       {
         const posts = ALL.filter(p => (!fk || p.kind === fk) && (!fq || ((p.title || '') + ' ' + (p.body || '')).toLowerCase().includes(fq)));
-        list.innerHTML = posts.length ? '' : (ALL.length ? '<li class="cm-empty">조건에 맞는 글이 없어요. 검색어나 분류를 바꿔 보세요.</li>' : `<li class="cm-empty">${esc(el.dataset.empty || (all ? '아직 글이 없어요.' : '아직 후기가 없어요. 응모해 보셨다면 첫 후기를 남겨 주세요!'))}</li>`);
+        list.innerHTML = posts.length ? '' : (ALL.length ? '<li class="cm-empty">조건에 맞는 글이 없습니다. 검색어나 분류를 바꿔 보세요.</li>' : `<li class="cm-empty">${esc(el.dataset.empty || (all ? '아직 글이 없어요.' : '아직 후기가 없어요. 응모해 보셨다면 첫 후기를 남겨 주세요!'))}</li>`);
         posts.forEach(p => {
           const li = document.createElement('li'); li.className = 'cm-post';
           li.innerHTML = `<div class="cm-meta"><span class="cm-k k-${p.kind}">${KIND[p.kind] || '글'}</span>${p.rating ? '<span class="cm-star">' + '★'.repeat(p.rating) + '☆'.repeat(5 - p.rating) + '</span>' : ''}<span>${esc(p.nick || '탈퇴한 회원')}${p.adm ? '<em class="cm-adm">운영자</em>' : ''} · ${ago(p.created)}</span></div>
@@ -100,7 +100,7 @@
     const load = async () => {
       list.innerHTML = '<li class="note">글을 불러오는 중…</li>';
       try { ({ posts: ALL } = await api('/api/posts' + (cid ? '?contest=' + encodeURIComponent(cid) : ''))); draw(); }
-      catch (e) { list.innerHTML = '<li class="note">글을 불러오지 못했어요. 네트워크를 확인하고 다시 시도해 주세요. <button type="button" class="cm-retry btn2">다시 시도</button></li>'; list.querySelector('.cm-retry').onclick = load; }
+      catch (e) { list.innerHTML = '<li class="note">글을 불러오지 못했습니다. 네트워크를 확인하고 다시 시도해 주세요. <button type="button" class="cm-retry btn2">다시 시도</button></li>'; list.querySelector('.cm-retry').onclick = load; }
     };
     const KS0 = (el.dataset.kinds || '').split(',').filter(Boolean);
     if (KS0.length >= 3) {   // 광장처럼 글 종류가 여러 개인 게시판에만 검색·분류 막대
@@ -134,8 +134,8 @@ ${KS.includes('review') ? `<select class="cm-rate"><option value="">별점(후�
     box.innerHTML = '<p class="note">불러오는 중…</p>';
     let comments;
     try { ({ comments } = await api('/api/comments?post=' + pid)); }
-    catch (e) { box.innerHTML = '<p class="note">댓글을 불러오지 못했어요(연결 오류). 잠시 뒤 다시 눌러 주세요.</p>'; box.dataset.err = '1'; return; }   // 2026-11-05: 불러오기 실패를 「댓글 없음」처럼 보이지 않게
-    box.innerHTML = (comments.length ? '' : '<p class="note">아직 댓글이 없어요.</p>') + comments.map(c => `<div class="cm-c"><b>${esc(c.nick || '탈퇴한 회원')}</b> ${esc(c.body)} <small>${ago(c.created)}</small></div>`).join('')
+    catch (e) { box.innerHTML = '<p class="note">댓글을 불러오지 못했습니다(연결 오류). 잠시 뒤 다시 눌러 주세요.</p>'; box.dataset.err = '1'; return; }   // 2026-11-05: 불러오기 실패를 「댓글 없음」처럼 보이지 않게
+    box.innerHTML = (comments.length ? '' : '<p class="note">아직 댓글이 없습니다.</p>') + comments.map(c => `<div class="cm-c"><b>${esc(c.nick || '탈퇴한 회원')}</b> ${esc(c.body)} <small>${ago(c.created)}</small></div>`).join('')
       + `<div class="cm-cf"><input maxlength="1000" placeholder="${st.t ? '댓글 달기' : '로그인하고 댓글 달기'}"><button class="btn2">등록</button></div>`;
     const inp = box.querySelector('input');
     box.querySelector('.cm-cf button').onclick = async () => {
@@ -400,7 +400,7 @@ ${album}<div class="cm-acts"><button class="tm-share">링크 복사</button>${st
   tabs();
 
   // ---- 모든 페이지 댓글·좋아요·조회수 (2026-10-19 사용자: "모든 곳에 추가, 회원가입하면 가능하게") ----
-  const PC_SKIP = [/^\/me\//, /^\/admin\//, /^\/login\//, /^\/widget\//, /^\/og\//, /^\/privacy\//, /^\/terms\//, /^\/contact\//, /^\/(?:today|contest|apply|event|wiki|fridge|news|watch|game|plaza|all|money\/guide|ailog|about)?\/?$/, /^\/cat\/[^/]+\/$/, /^\/diet\/(?:workout|meal)\/$/];   // 앱 화면에는 페이지 댓글을 달지 않는다   // 2026-10-23 UI 2차 15번: 목록·탐색 화면에는 공통 별점·댓글을 달지 않는다
+  const PC_SKIP = [/^\/me\//, /^\/admin\//, /^\/login\//, /^\/widget\//, /^\/og\//, /^\/privacy\//, /^\/terms\//, /^\/contact\//, /^\/(?:today|contest|apply|event|wiki|fridge|news|watch|game|plaza|all|money\/guide|money\/tools|money\/guide\/old|exam|exam\/bank|exam\/articles|guide|more|ailog|about)?\/?$/, /^\/cat\/[^/]+\/$/, /^\/diet\/(?:workout|meal)\/$/];   // 앱 화면에는 페이지 댓글을 달지 않는다   // 2026-10-23 UI 2차 15번: 목록·탐색 화면에는 공통 별점·댓글을 달지 않는다
   const nfmt = n => (+n || 0).toLocaleString('ko-KR');
   const pcPath = () => { let x = location.pathname; try { x = decodeURIComponent(x); } catch {} return /\/$/.test(x) ? x : x + '/'; };
   const pcTitle = () => document.title.replace(/\s*\|\s*(?:루리의 줍줍|가난한 박과장)\s*$/, '').slice(0, 90);
@@ -409,7 +409,7 @@ ${album}<div class="cm-acts"><button class="tm-share">링크 복사</button>${st
     const path = pcPath(), title = pcTitle();
     let d = null;
     try { d = await api('/api/p?page=' + encodeURIComponent(path)); } catch { d = null; }
-    if (!d) { sec.innerHTML = '<p class="note">댓글을 불러오지 못했어요. 잠시 뒤 새로고침 해 주세요.</p>'; return; }
+    if (!d) { sec.innerHTML = '<p class="note">댓글을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.</p>'; return; }
     const paint = () => {
       sec.innerHTML = `<div class="pc-bar">
 <button class="pc-like${d.liked ? ' on' : ''}" aria-pressed="${d.liked}">${d.liked ? '❤️' : '🤍'} 좋아요 <b>${nfmt(d.likes)}</b></button>
@@ -418,9 +418,9 @@ ${album}<div class="cm-acts"><button class="tm-share">링크 복사</button>${st
 <button class="pc-sh">📤 공유</button></div>
 <div class="pc-box"><h2>💬 댓글 <b>${nfmt(d.cms)}</b></h2>
 ${st.t ? `<div class="pc-w"><textarea class="pc-tx" rows="2" maxlength="1000" placeholder="이 페이지에 대해 한마디 남겨 주세요"></textarea><button class="pc-send btn2">등록</button></div><p class="pc-err"></p>`
-        : `<div class="pc-w off"><button class="pc-in btn2">로그인하고 댓글 쓰기</button><small>가입은 이메일·카카오·구글 중 하나면 끝나요.</small></div>`}
+        : `<div class="pc-w off"><button class="pc-in btn2">로그인하고 댓글 쓰기</button><small>이메일·카카오·구글 계정으로 가입할 수 있습니다.</small></div>`}
 <ul class="pc-list">${d.comments.length ? d.comments.map(c => `<li data-id="${c.id}"><div class="pc-m"><b>${esc(c.nick)}</b>${c.adm ? '<em class="cm-adm">운영자</em>' : ''}<span>${ago(c.created)}</span></div><p>${esc(c.body)}</p><div class="pc-a">${c.mine ? '<button class="pc-del">삭제</button>' : '<button class="pc-rp">신고</button>'}</div></li>`).join('')
-        : '<li class="pc-empty">아직 댓글이 없어요. 첫 댓글을 남겨 보세요.</li>'}</ul></div>`;
+        : '<li class="pc-empty">아직 댓글이 없습니다.</li>'}</ul></div>`;
       const like = sec.querySelector('.pc-like');
       like.onclick = async () => {
         if (!st.t) return authModal(() => location.reload());

@@ -104,6 +104,8 @@ def main():
             except Exception:
                 pass
     mails = []
+    import guide_watch as GW
+    users = [{**u, 'email': GW.addr(u)} for u in users]   # 2026-12-29 카카오 가입자는 내 공간에 적은 받을 주소(ml)
     for u in users:
         em = u['email']
         if em.endswith('.login') or em.endswith('@example.com') or (not live and em != OWNER):
@@ -124,6 +126,7 @@ def main():
     try:   # 2026-12-29 가이드 「확정되면 메일로 받기」(guide_watch.json 의 updates). 실패해도 기존 메일은 보낸다
         import guide_watch as GW
         W = q("SELECT u.id, u.email, u.nick, p.data FROM users u JOIN user_prefs p ON p.user_id = u.id WHERE p.data LIKE '%\"gw\":\"_%' AND u.banned = 0")
+        W = [{**u, 'email': GW.addr(u)} for u in W]
         W = [u for u in W if not u['email'].endswith(('.login', '@example.com')) and (live or u['email'] == OWNER)]
         add = [({**u, 'gwid': i}, s_, b_) for u, s_, b_, i in GW.mails(W, SITE, TODAY)]
         nw = len(add); mails += add

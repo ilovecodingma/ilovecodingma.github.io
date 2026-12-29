@@ -214,6 +214,7 @@ def sections(ctx, ic):
         out += f'<section class="ct-sec"><div class="ct-two">{left}{right}</div></section>'
     try:
         _tp = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'home_top.json'), encoding='utf-8')).get('items', [])
+        _tp = [x for x in _tp if _exists(x['url'])]
         if _tp:
             out += '<section class="ct-sec">' + _hd('많이 찾는 글', ('/money/guide/', '가이드 전체')) + '<ul class="ct-list">' + ''.join(f'<li><a href="{E(x["url"])}">{E(x["title"])}</a></li>' for x in _tp) + '</ul></section>'
     except Exception:

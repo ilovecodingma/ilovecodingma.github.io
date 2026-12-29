@@ -22,9 +22,13 @@ def _items():
         return []
     d = d.get('articles', d) if isinstance(d, dict) else d
     out, seen = [], set()
+    try:   # 2026-12-29 검색에서 뺀 글은 첫 화면·시험 글 목록에 걸지 않는다
+        from exam_home import BLOCKED
+    except Exception:
+        BLOCKED = set()
     for x in d:
         u = (x or {}).get('url', '')
-        if not u.startswith('/') or u in seen or not x.get('title'):
+        if not u.startswith('/') or u in seen or u in BLOCKED or not x.get('title'):
             continue
         if not os.path.exists(os.path.join(ROOT, u.strip('/'), 'index.html')):
             continue
@@ -64,7 +68,7 @@ def pages(page):
         head = f'<a href="/exam/{E(k)}/">{E(nm)}</a>' if k in names and os.path.exists(os.path.join(ROOT, 'exam', k, 'index.html')) else E(nm)
         secs += f'<h2>{head} <small>({len(lst)}편)</small></h2><ul>' + ''.join(f'<li><a href="{E(x["url"])}">{E(x["title"])}</a></li>' for x in lst) + '</ul>'
     body = ('<div class="bk"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험</a> › 시험 글 모음</p><h1>시험 글 모음</h1>'
-            f'<p>수능·정시·자격증·공무원 등 시험 관련 글 {len(items)}편을 시험별로 모았어요. 일정과 예상 컷은 <a href="/exam/">시험 허브</a>, 연습문제는 <a href="/exam/bank/">문제은행</a>에서 볼 수 있어요.</p>'
+            f'<p>수능·정시·자격증·공무원 등 시험 관련 글 {len(items)}편을 시험별로 모았습니다. 일정과 예상 컷은 <a href="/exam/">시험 허브</a>, 연습문제는 <a href="/exam/bank/">문제은행</a>에서 볼 수 있습니다.</p>'
             + secs + '</div>')
     page('/exam/articles/', '시험 글 모음 — 수능·정시·자격증 가이드 한곳에 — 가난한 박과장', f'시험 관련 가이드·이슈 글 {len(items)}편을 시험별로 모았습니다. 일정·접수·합격 기준을 한곳에서 찾아보세요.', body,
          [('홈', '/'), ('시험', '/exam/'), ('시험 글 모음', '/exam/articles/')])

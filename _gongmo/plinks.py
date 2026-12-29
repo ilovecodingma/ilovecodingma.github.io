@@ -154,9 +154,16 @@ def _hot_search(sm, n=10):
             if '검색' not in ch:
                 continue
             for u, k in lst:
-                if u in sm and os.path.exists(_f(u)) and u not in ('/', '/money/guide/', '/guide/'):
+                if u in sm and u not in _BL and not _OFF.search(u) and os.path.exists(_f(u)) and u not in ('/', '/money/guide/', '/guide/'):
                     c[u] = c.get(u, 0) + k
     return [u for u, _ in sorted(c.items(), key=lambda x: -x[1])[:n]]
+
+
+try:   # 2026-12-29 검색에서 뺀 글·주제 밖 글은 추천 칸에 걸지 않는다
+    from exam_home import BLOCKED as _BL
+except Exception:
+    _BL = set()
+_OFF = re.compile(r'zodiac|fortune|award|star-')
 
 
 def _newest(sm, n=10):
@@ -168,7 +175,7 @@ def _newest(sm, n=10):
     out = []
     for g in reversed(G):
         u = '/money/guide/' + g['slug'] + '/'
-        if u in sm and os.path.exists(_f(u)):
+        if u in sm and u not in _BL and not _OFF.search(u) and os.path.exists(_f(u)):
             out.append(u)
         if len(out) >= n:
             break
