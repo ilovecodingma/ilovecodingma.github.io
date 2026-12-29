@@ -539,6 +539,8 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
         pass
     doc = _attach_src(_no_disc(_CALM.apply(doc, path), path))   # 2026-12-29 점잖게: 흑화(_dark) 대신 calm.py
     doc = _strip_del_links(doc)
+    if '/wiki/' in doc:
+        doc = re.sub(r'(href=")/wiki/([a-z0-9-]+)/(?:talk/|history/|r\d+/)?(")', lambda m_: m_.group(1) + WIKI_MOVED.get(m_.group(2), f'/wiki/{m_.group(2)}/') + m_.group(3), doc)
     d = os.path.join(ROOT, path.strip('/'))
     os.makedirs(d, exist_ok=True)
     with open(os.path.join(d, 'index.html'), 'w', encoding='utf-8', newline='\n') as f:
@@ -2359,11 +2361,11 @@ def cat_stats(n, cl):
     wk = sum(1 for x in cl if dday(x['end'])[0] <= 7)
     ef = collections.Counter(x['effort'] for x in cl if x.get('effort')).most_common(3)
     big = max((x for x in cl if x['id'] in _vals), key=lambda x: _vals[x['id']], default=None)
-    t = f'지금 접수 중인 {n} 공모전은 {len(cl)}건이고, 이 중 {wk}건이 일주일 안에 마감해. '
+    t = f'지금 접수 중인 {n} 공모전은 {len(cl)}건이고, 이 중 {wk}건이 일주일 안에 마감합니다. '
     if pv:
-        t += f'{_bs}이 숫자로 나온 {len(pv)}건의 중간값은 {won_txt(pv[len(pv) // 2])}, 가장 큰 곳은 「{big["title"][:30]}」({won_txt(_vals[big["id"]])})야. '
+        t += f'{_bs}이 숫자로 나온 {len(pv)}건의 중간값은 {won_txt(pv[len(pv) // 2])}, 가장 큰 곳은 「{big["title"][:30]}」({won_txt(_vals[big["id"]])})입니다. '
     if ef:
-        t += '제출물은 ' + ', '.join(f'{k} {v}건' for k, v in ef) + ' 순으로 많아요.'
+        t += '제출물은 ' + ', '.join(f'{k} {v}건' for k, v in ef) + ' 순으로 많습니다.'
     return f'<p class="cat-st">📌 {E(t)}</p>'
 
 
@@ -3113,7 +3115,7 @@ def build():
         tips = ''.join(f'<li>{E(t)}</li>' for t in TIPS[n])
         body = f'''<p class="bc"><a href="/">홈</a> › {n}</p><section class="dh" data-c="{s}"><span class="ic big">{CAT_ICON[n]}</span><h1>{CAT_T.get(n, n + ' 공모전')}</h1><p class="lead">진행 중 <b>{len(cl)}건</b> · 마감 임박순</p><p class="hm-scope">오늘 {TODAY.month}/{TODAY.day}(한국 시간) 기준 접수 마감 전 · 제목이 같은 공모전은 1건 · {NOW_KST():%m/%d %H:%M} 갱신 · 마감 시각은 공식 공고 확인</p></section>
 {top_answer(n + ' 공모전', cl)}<h2>진행 중 {n} 공모전</h2>{TOOLBAR}<div class="list-h" aria-hidden="true"><span>공모전 · 주최</span><span>참가 대상</span><span>상금</span><span>마감</span></div><ul class="list" id="list">{''.join(card(c) for c in cl[:60])}</ul>{('<details class="rest"><summary>나머지 ' + str(len(cl) - 60) + '건 제목으로 보기</summary><ul>' + ''.join(f'<li><a href="/c/{c["id"]}/">{E(c["title"])}</a> · {ddot(c["end"])[5:]} 마감</li>' for c in cl[60:]) + '</ul></details>') if len(cl) > 60 else ''}<p class="hm-links">{' '.join(f'<a href="/cat/{s2}/">{n2}</a>' for s2, n2 in CATS if s2 != s)}</p><button class="more" id="more" hidden>더 보기</button>
-<h2 class="cat-sub">이 분야 한눈에 보기·응모 팁</h2><p>{CAT_INTRO[n]}</p>{cat_stats(n, cl)}
+<h2 class="cat-sub">이 분야의 공모전 현황과 응모 방법</h2><p>{CAT_INTRO[n]}</p>{cat_stats(n, cl)}
 {say(CAT_OUTFIT[n], f'<b>{n} 공모전 응모 팁</b><ul class="chk">{tips}</ul>')}{'<a class="lab-cta" href="/fridge/"><b>🍳 루리의 냉장고 파먹기</b><span>집에 있는 재료로 만들 수 있는 집밥 레시피 · 요리대회 연습용으로 딱 →</span></a>' if s == 'food' else ''}'''
         fq, ld_ = hub_extra(f'{n} 공모전', sorted(cl, key=lambda c: c['end']), f'/cat/{s}/')
         page(f'/cat/{s}/', f'{CAT_T.get(n, n + " 공모전 모음")} · 진행 중 {len(cl)}건', f'{n} 분야 진행 중 공모전 {len(cl)}건 마감 임박순 정리. {CAT_INTRO[n][:70]}',
@@ -4212,6 +4214,8 @@ MOVED_1229 = {   # 2026-12-29 접수가 끝난 시험 달력 쪽과 가이드로
     **{f'/exam/mma-recruit-{n}/': '/money/guide/air-force-technical-specialist-2027-march-recruit-schedule-guide/' for n in ('navy-2027-03', 'airforce-general-1', 'airforce-general-2')},
     **{f'/wiki/{w}/{t}': '/money/guide/military-enlistment-2027-date-selection-schedule/' for w in ('military-enlistment-2027-third-result-fourth-schedule', 'army-general-soldier-recruitment-schedule') for t in ('', 'talk/', 'history/', 'r1/')},
 }
+WIKI_MOVED = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wiki_moved_1229.json'), encoding='utf-8'))   # 2026-12-29 위키 제도 문서를 같은 주제의 최신 가이드로 합침. 되돌리려면 그 줄과 wiki_data 의 hold 를 뺀다
+MOVED_1229.update({f'/wiki/{w}/{t}': u for w, u in WIKI_MOVED.items() for t in ('', 'talk/', 'history/', 'r1/', 'r2/') if t in ('', 'talk/', 'history/') or os.path.isdir(os.path.join(ROOT, 'wiki', w, t.strip('/')))})
 ISSUE_REDIR = {   # 2026-12-15 서치콘솔 28일 노출이 남은 지난 이슈 주소 → 상시 가이드
     'insurance-rates-2027-1104': '/money/guide/insurance-rates-2027-table/',
     'jongbuse-deduction-14-billion-one-house-1108': '/money/guide/comprehensive-real-estate-tax-rates-exemption/',

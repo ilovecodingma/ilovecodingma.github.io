@@ -195,12 +195,12 @@ def hub(arts, page_fn, site, aw=''):
     st = ''.join(f'<a href="{E(a["u"])}"><b>{E(a["title"][:44])}</b><span>{E(a["desc"])}</span><small>확인일 {E(a["dt"])}</small></a>' for a in start)
     chips = ''.join(f'<a href="#g-{k}">{ic} {E(lb)}</a>' for k, lb, ic, _ in GROUPS if k in byg)
     body = (f'<p class="bc"><a href="/">홈</a> › 위키</p>'
-            '<header class="wk-hero"><h1>위키</h1><p>자기개발·시험·생활 정보 모음.</p>'
+            '<header class="wk-hero"><h1>위키</h1><p>급여·세금·복지·시험·신청 절차를 주제별로 찾아볼 수 있습니다.</p>'
             '<input class="wk-hq" type="search" placeholder="예: 에너지바우처, 근로장려금, 퇴직금" aria-label="위키 검색" autocomplete="off"><div class="wk-sc" role="group" aria-label="검색 범위"><button type="button" class="on" data-s="">전체</button><button type="button" data-s="money">생활 돈</button><button type="button" data-s="guide">가이드</button><button type="button" data-s="dev">개발·기타</button></div><div class="wk-res" aria-live="polite"></div>'
             f'<div class="wk-chips">{chips}</div></header>'
             + (f'<section class="wk-start"><h2>최근 확인한 가이드 <small>확인일이 가장 최근인 5편</small></h2><div class="wk-sgrid">{st}</div></section>' if st else '')
             + cards + '<link rel="stylesheet" href="/assets/wiki/wiki.css?v=4"><script defer src="/assets/wiki/wiki.js?v=4"></script>')
-    page_fn('/wiki/', '위키 — 자기개발·시험 정보·생활 정보 한곳에', f'공식 출처로 확인한 생활 돈 가이드 {len(byg.get("money", []))}편과 응모·고민 해결 가이드, 개발 지식, 평론을 한곳에서 검색하고 읽어요.',
+    page_fn('/wiki/', '위키 — 급여·세금·복지·시험·신청 절차 주제별 찾기', f'공식 출처로 확인한 생활 돈 가이드 {len(byg.get("money", []))}편과 신청 절차, 시험 글을 주제별로 정리했습니다. 제도 이름이나 상황을 적어 필요한 글을 찾을 수 있습니다.',
             body, [('가난한 박과장', '/'), ('위키', '/wiki/')])
 
 
