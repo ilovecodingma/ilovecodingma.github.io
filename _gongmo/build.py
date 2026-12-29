@@ -399,6 +399,8 @@ _GB_F = os.path.join(HERE, 'googlebot_noindex_1221.txt')
 GB_NOINDEX = {l.strip() for l in open(_GB_F, encoding='utf-8') if l.strip()} if os.path.exists(_GB_F) else set()
 
 
+HIDE_PX = ('/contest/', '/c/', '/cat/', '/apply/', '/a/', '/event/', '/fridge/', '/analyst/', '/price/', '/games/', '/game/', '/issue/', '/trend/', '/news/', '/hot/', '/talk/', '/kw/', '/review/', '/today/', '/mag/', '/satire/')
+
 _DEL_F = os.path.join(HERE, 'deleted_pages_1223.txt')
 # 2026-12-23 사용자 승인(애드센스 고도화 「방문 있는 쪽만 남기고 삭제」): 30일 방문 0인 자동 생성 페이지(레시피 상세·게임 DB·수상 연구소·/v/) 1,720쪽을 만들지 않고 지운다. 링크는 글자만 남긴다. 되살리려면 파일에서 줄을 지움
 DEL_PAGES = {l.strip() for l in open(_DEL_F, encoding='utf-8') if l.strip()} if os.path.exists(_DEL_F) else set()
@@ -447,6 +449,8 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
     TH_CSS = '<style>' + ''.join(f'body[data-th={t[0]}]{{--tc:{t[3]}}}' for t in THEMES) + '</style>'
     # 사이트맵 lastmod: 날짜·시각·D-day 처럼 매번 바뀌는 글자는 빼고 내용이 바뀐 날만 갱신
     PAGE_HASH[path] = hashlib.md5(re.sub(r'D-\d+|D-DAY|\d{1,2}:\d{2}|\d{4}-\d{2}-\d{2}|\d{1,2}/\d{1,2}|[\d,]+\s*(?:건|명|개|곳|회|일 남)', '', title + body).encode()).hexdigest()
+    if path.startswith(HIDE_PX):   # 2026-12-29 사용자 승인(「둘다혀」): 모아 온 구역은 쪽은 두고 검색에서만 뺀다. 되돌리려면 HIDE_PX 를 () 로
+        noindex = True
     if noindex:
         NOINDEX.add(path)
     body = rsp_tables(body)
@@ -1263,8 +1267,8 @@ def corrections_page(live):
 CORR_REPORTS = []   # 오류 신고 처리 기록: 신고를 받아 확인한 결과를 여기에 {date, id, 내용, 결과} 로 추가한다(없으면 0건으로 표시)
 
 
-DIET_GUIDES = ['meal-calorie-per-meal', 'energy-requirement-estimation-formula', 'food-calorie-lookup-howto', 'weight-loss-pace-and-yoyo', 'korean-dietary-guidelines-sustainable-meals', 'low-carb-high-fat-vs-korean-standard',
-               'protein-sources-tofu-egg-bean', 'sugar-reduction-seasoning-swap', 'convenience-store-nutrition-label-diet', 'oatmeal-nutrition-and-expiry', 'walking-exercise-calorie-burn', 'walking-posture-and-start-guide']
+DIET_GUIDES = ['meal-calorie-per-meal', 'food-calorie-lookup-howto',
+               'protein-sources-tofu-egg-bean', 'convenience-store-nutrition-label-diet', 'oatmeal-nutrition-and-expiry', 'walking-exercise-calorie-burn']
 DIET_DISCLAIMER = '참고용이야. 아프거나 어지러우면 멈춰. 질환·임신 중이면 전문가한테 물어.'
 
 
