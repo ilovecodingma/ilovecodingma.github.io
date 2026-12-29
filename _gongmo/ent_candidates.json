@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30 01:30",
+ "at": "2026-12-30 02:30",
  "nitems": 519,
  "cands": [
   {
@@ -14,7 +14,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 27,
+   "n": 29,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -49,8 +49,13 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 36,
+   "n": 37,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
+     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
+    },
     {
      "src": "연합뉴스",
      "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
@@ -65,11 +70,6 @@
      "src": "동아일보",
      "title": "‘2026 SBS 연예대상’ 베스티·리센느에 미요시 아야카 시상까지",
      "link": "https://sports.donga.com/ent/article/all/20261229/135283809/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "연예대상은 시들한데…실내화 신고 수다 떤 ‘핑계고’ 시상식 돌풍 비결",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293979.html"
     }
    ]
   },
@@ -348,7 +348,7 @@
    ]
   },
   {
-   "kw": "정오의",
+   "kw": "희망곡",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -382,7 +382,7 @@
    ]
   },
   {
-   "kw": "희망곡",
+   "kw": "정오의",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -548,6 +548,39 @@
    ]
   },
   {
+   "kw": "김연경",
+   "nsrc": 4,
+   "srcs": [
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
+     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "신세계百 센텀시티서 '신인감독 김연경2' 팝업…라커룸 재현",
+     "link": "https://www.yna.co.kr/view/AKR20261223148500030"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 코트를 뜨겁게 달군 '원더독스' 김연경 감독과 선수들 (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299552H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 김연경 '부드러운 미소'",
+     "link": "https://www.segye.com/newsView/20261229518035"
+    }
+   ]
+  },
+  {
    "kw": "소속사",
    "nsrc": 4,
    "srcs": [
@@ -643,6 +676,39 @@
      "src": "뉴시스",
      "title": "김민, 출연료 1000만원 사랑의열매 전액 기부",
      "link": "https://www.newsis.com/view/NISX20261229_0003928188"
+    }
+   ]
+  },
+  {
+   "kw": "유재석",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "유재석 결국 돈 썼다, AI 유료 구독 “답답해서 안 되겠어”",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135286818/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] 장항준-윤종신-유재석, '기분 좋은 미소' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263332H"
+    },
+    {
+     "src": "SBS",
+     "title": "연봉 5만5000원에 유재석 손잡은 류현진…'런닝맨', 2049 시청률 동시간대 1위",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913142&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "입사 34년 훌쩍 넘긴 유재석·김원희, 현실 연차에 깜짝…'틈만나면' 동반 출격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913736&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -779,39 +845,6 @@
    ]
   },
   {
-   "kw": "김연경",
-   "nsrc": 4,
-   "srcs": [
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "신세계百 센텀시티서 '신인감독 김연경2' 팝업…라커룸 재현",
-     "link": "https://www.yna.co.kr/view/AKR20261223148500030"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 코트를 뜨겁게 달군 '원더독스' 김연경 감독과 선수들 (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299552H"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 김연경 '부드러운 미소'",
-     "link": "https://www.segye.com/newsView/20261229518035"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]김연경,'자신감 넘치는 발걸음'",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/29/HBTDIZLDMUYDEOBYMM2DCNRTGM/"
-    }
-   ]
-  },
-  {
    "kw": "신인상",
    "nsrc": 4,
    "srcs": [
@@ -841,39 +874,6 @@
      "src": "조선일보",
      "title": "[사진]이선민-구성환-김신영,'신인상 받고 싶어요'",
      "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/29/MEZTSZLFHAYDSMLFHE3WCOBSGU/"
-    }
-   ]
-  },
-  {
-   "kw": "유재석",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "유재석 결국 돈 썼다, AI 유료 구독 “답답해서 안 되겠어”",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135286818/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토] 장항준-윤종신-유재석, '기분 좋은 미소' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612263332H"
-    },
-    {
-     "src": "SBS",
-     "title": "연봉 5만5000원에 유재석 손잡은 류현진…'런닝맨', 2049 시청률 동시간대 1위",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913142&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "입사 34년 훌쩍 넘긴 유재석·김원희, 현실 연차에 깜짝…'틈만나면' 동반 출격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913736&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -1076,39 +1076,6 @@
    ]
   },
   {
-   "kw": "솔로",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "갤럭시코퍼레이션 \"GD와 계약 많이 남아…솔로 월드투어 계획\"",
-     "link": "https://www.yna.co.kr/view/AKR20261223093600005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "스트레이 키즈 리노, 입대 앞두고 내달 첫 솔로 앨범",
-     "link": "https://www.yna.co.kr/view/AKR20261223057500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "35기 영자, 6개월 병원 생활 고백…해외여행도 중단 (나는 솔로)",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135283611/1"
-    },
-    {
-     "src": "SBS",
-     "title": "'솔로 10주년' 슈퍼주니어 예성, 투어 열기 잇는다…3월 6~7일 앙코르 공연",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913272&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "예고",
    "nsrc": 4,
    "srcs": [
@@ -1303,6 +1270,39 @@
      "src": "뉴시스",
      "title": "6640만 유튜버 방한에 K-팝 스타 총출동…'과잉 의전' 갑론을박",
      "link": "https://www.newsis.com/view/NISX20261229_0003927691"
+    }
+   ]
+  },
+  {
+   "kw": "솔로",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "갤럭시코퍼레이션 \"GD와 계약 많이 남아…솔로 월드투어 계획\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223093600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "35기 영자, 6개월 병원 생활 고백…해외여행도 중단 (나는 솔로)",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135283611/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'솔로 10주년' 슈퍼주니어 예성, 투어 열기 잇는다…3월 6~7일 앙코르 공연",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913272&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "나는 솔로 31기 옥순·영호 폭로전, 법적 책임은 없나?",
+     "link": "https://www.newsis.com/view/NISX20261229_0003928405"
     }
    ]
   },

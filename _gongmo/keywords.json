@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-30 02:00",
+ "updated": "2026-12-30 03:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -11314,19 +11314,6 @@
    "expires": ""
   },
   {
-   "query": "문화누리카드 신청",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/culture-nuri-card-2026-deadline/",
-   "registered": "2026-11-05",
-   "expires": ""
-  },
-  {
    "query": "스포츠강좌이용권",
    "tier": "장기",
    "signal": [
@@ -11860,7 +11847,7 @@
    "expires": ""
   },
   {
-   "query": "문화누리카드 온라인 사용처",
+   "query": "2027 문화누리카드",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -11869,7 +11856,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/culture-nuri-card-online-merchants-use/",
-   "registered": "2026-11-06",
+   "registered": "2026-12-30",
    "expires": ""
   },
   {
