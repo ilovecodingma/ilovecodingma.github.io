@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-29 08:00",
+ "updated": "2026-12-29 09:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -16788,7 +16788,7 @@
    "expires": ""
   },
   {
-   "query": "등록면허세 면허분 2027",
+   "query": "등록면허세 면허분",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -16797,7 +16797,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/registration-license-tax-2027-january/",
-   "registered": "2026-12-10",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
