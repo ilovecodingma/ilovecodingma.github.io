@@ -79,12 +79,24 @@ def _study_html(eid):
         if k in eid and 'speaking' not in eid and os.path.exists(os.path.join(root, 'study', sl, 'index.html')):
             items.append((f'/study/{sl}/', '이 시험 준비 순서'))
             break
-    for u, t in (('/study/exam-d-day-checklist-100-60-30-7/', 'D-100·60·30·7 체크리스트'), ('/study/study-plan-d-day-backward/', 'D-day 에서 거꾸로 짜는 공부 계획'), ('/study/', '공부 계획·공부법 모음')):
+    for u, t in (('/study/exam-d-day-checklist-100-60-30-7/', '시험 100·60·30·7일 전 점검표'), ('/study/study-plan-d-day-backward/', '시험일에서 거꾸로 짜는 공부 계획'), ('/study/', '공부 계획·공부법 모음')):
         if os.path.exists(os.path.join(root, u.strip('/'), 'index.html')):
             items.append((u, t))
     if not items:
         return ''
     return '<h2>🏃 준비 계획 세우기</h2><ul>' + ''.join(f'<li><a href="{E(u)}" data-selfdev="1">{E(t)}</a></li>' for u, t in items) + '</ul><script defer src="/assets/selfdev/selfdev.js?v=1"></script>'
+
+
+def _blk_html(b):
+    h = f'<h2>{E(b["h"])}</h2>'
+    if b.get('p'):
+        h += f'<p>{E(b["p"])}</p>'
+    if b.get('table'):
+        t = b['table']
+        h += '<div class="tw"><table><thead><tr>' + ''.join(f'<th>{E(c)}</th>' for c in t[0]) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join(f'<td>{E(c)}</td>' for c in r) + '</tr>' for r in t[1:]) + '</tbody></table></div>'
+    if b.get('ul'):
+        h += '<ul>' + ''.join(f'<li>{E(c)}</li>' for c in b['ul']) + '</ul>'
+    return h
 
 
 def _prep_html(eid, ename=''):
@@ -99,6 +111,8 @@ def _prep_html(eid, ename=''):
     h = ''
     if d.get('point'):   # 2026-12-10 애드센스: 회차마다 다른 「이 회차에서 볼 것」(작가)
         h += f'<h2>{E(ename)} 이 회차에서 볼 것</h2>' + ''.join(f'<p>{E(x)}</p>' for x in d['point'])
+    for b in d.get('blocks') or []:   # 2026-12-30: 날짜·점수표 같은 본문 묶음 {h,p,ul,table}
+        h += _blk_html(b)
     if d.get('prep'):
         h += '<h2>준비 순서</h2><ol>' + ''.join(f'<li>{E(x)}</li>' for x in d['prep']) + '</ol>'
     fq = [f for f in d.get('faq', []) if f.get('q') and f.get('a')]
@@ -251,7 +265,7 @@ def pages(page):
         if L:
             sec += f'<h2>{E(cat)}</h2><div class="tw"><table>{head}<tbody>' + ''.join(li(x) for x in L) + '</tbody></table></div>'
     hub = ('<div class="ex"><p class="bc"><a href="/">홈</a> › 시험 일정</p><h1>시험 일정·접수·발표일·컷 모음</h1>'
-           f'<p>접수 기간과 시험일, 발표일을 시험별로 모았습니다. 지금 {len(ex)}개가 있습니다. '
+           f'<p>접수 기간과 시험일, 발표일을 시험별로 모았습니다. 현재 시험 {len(ex)}개의 일정이 있습니다. '
            '「작년 기준」으로 표시한 시험은 새 공고가 나오기 전이라 지난 회차 일정을 적었습니다.</p>' + sec + '</div>' + CSS)
     page('/exam/', '시험 일정·접수·발표일·컷 모음 — 수능·공무원·자격증 — 가난한 박과장', '수능, 공무원, 국가자격, 전문자격, 어학시험의 접수 기간·시험일·발표일과 예상 컷을 공식 출처와 함께 모았어.', hub, [('홈', '/'), ('시험 일정', '/exam/')])
     urls += table_pages(page)

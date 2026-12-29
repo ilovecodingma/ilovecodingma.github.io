@@ -255,7 +255,7 @@ def judge(a, sig, cl_n, cl_out, cat=''):
         if sig.get('sns'):
             sc -= 15; why.append('📱 연예인 SNS 글·사진을 옮겨 쓴 기사예요')
     if cat == '정치' and POL_QUOTE.search(t):
-        why.append('🗣️ 발언 전달 기사: 따옴표 안은 말한 사람의 주장이에요. 말한 내용이 맞는지는 따로 확인이 필요해요')
+        why.append('🗣️ 발언 전달 기사: 따옴표 안은 말한 사람의 주장이에요. 말한 내용이 사실인지는 따로 확인해야 합니다')
     if PROMO_T.search(t) and cl_n <= 1:
         sc -= 10; why.append('📢 기업·상품 홍보성 기사로 보여요')
     sc = max(0, min(100, sc))

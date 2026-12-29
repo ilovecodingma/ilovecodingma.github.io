@@ -12,10 +12,10 @@ import urllib.parse as up
 E = html.escape
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-PRIORITY = ['/guide/employment-support-target-veterans-apply/', '/guide/conditional-recipient-self-support-work-duty/', '/money/guide/suneung-2027-admit-card-reissue/',
+PRIORITY = ['/guide/employment-support-target-veterans-apply/', '/guide/conditional-recipient-self-support-work-duty/', '/money/guide/suneung-2027-timetable/',
             '/money/guide/teacher-pay-2027-salary-table/', '/money/guide/industrial-accident-insurance-rate-2027/', '/contest/deadline-11/',
-            '/guide/ulsan-youth-rent-support-2026-apply/', '/guide/daily-worker-short-job-wage-tax-insurance/', '/money/guide/civil-servant-pay-2027-schedule/',
-            '/guide/national-technical-qualification-exam-fee-refund/']
+            '/money/guide/youth-monthly-rent-local-support-2026/', '/guide/daily-worker-short-job-wage-tax-insurance/', '/money/guide/civil-servant-pay-2027-schedule/',
+            '/money/guide/national-technical-qualification-2027-exam-schedule/']
 HOSTS_A = ['/', '/money/guide/', '/guide/', '/issue/', '/contest/', '/money/guide/insurance-rates-2027-table/', '/money/guide/teacher-exam-2027-schedule/',
            '/issue/suneung-day-checklist-1104/', '/issue/insurance-rates-2027-1104/']
 AREA_HUBS = {'/lab/': '/lab/', '/issue/': '/issue/', '/analyst/': '/analyst/', '/money/': '/money/guide/', '/hot/': '/hot/', '/pick/': '/pick/', '/fridge/': '/fridge/', '/ssul/': '/ssul/'}
@@ -33,7 +33,7 @@ try:   # 2026-12-18: 어제 검색 방문 상위 5개(hot_auto.py)가 있으면 
 except Exception:
     pass
 HOT_TOP = ['/', '/issue/']
-HOT_HOSTS = ['/money/guide/suneung-2027-timetable/', '/money/guide/suneung-2027-gachaejeom-after-exam/', '/money/guide/suneung-2027-score-release-date-check/', '/money/guide/suneung-2027-objection-answer/', '/issue/suneung-day-checklist-1104/']
+HOT_HOSTS = ['/money/guide/suneung-2027-timetable/', '/money/guide/suneung-2027-score-release-date-check/', '/issue/suneung-day-checklist-1104/']
 CSS = '<style>.pl{margin:28px 0;padding:14px 16px;border:1px solid #e2e8f0;border-radius:10px}.pl h2{font-size:18px;margin:0 0 8px}.pl ul{margin:0;padding-left:18px}.pl li{margin:4px 0;line-height:1.6}</style>'
 
 

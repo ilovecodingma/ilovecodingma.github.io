@@ -64,7 +64,7 @@ function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(M
 function verdict(p,to){if(to)return '시간이 끝났어요. 실제 시험 시간에 맞춰 연습해 보세요.';if(p>=90)return '아주 잘했어요. 이 실력이면 합격권입니다.';if(p>=70)return '좋아요. 틀린 문제만 다시 보면 됩니다.';if(p>=40)return '절반 정도 맞혔어요. 해설을 읽고 다시 풀어 보세요.';return '기초부터 차근차근 다시 풀어 보세요.'}
 function pool(){return cfg.r==='wrong'?ld().filter(function(i){return Q[i]}):all()}
 function count(){var p=pool().length;var n=cfg.n==='all'?p:parseInt(cfg.n,10);if(!(n>0))n=p;return Math.min(n,p)}
-function refresh(){var n=count();info.textContent=n+'문제 · '+(cfg.m==='t'?'시간제 '+Math.max(1,Math.round(n*SEC/60))+'분 (끝나면 자동 채점)':'시간 제한 없음')+' · '+(cfg.o==='shuf'?'섞어서':'순서대로')}
+function refresh(){var n=count();info.textContent=n+'문제 · '+(cfg.m==='t'?'제한 시간 '+Math.max(1,Math.round(n*SEC/60))+'분 (끝나면 자동 채점)':'시간 제한 없음')+' · '+(cfg.o==='shuf'?'섞어서':'순서대로')}
 function mark(g,v){g.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-'+g.getAttribute('data-k'))===String(v))})}
 setup.querySelectorAll('.grp').forEach(function(g){var k=g.getAttribute('data-k');g.querySelectorAll('button').forEach(function(b){b.onclick=function(){var v=b.getAttribute('data-'+k);cfg[k]=v;if(k==='n')nin.value='';mark(g,v);refresh()}})});
 nin.oninput=function(){var v=parseInt(nin.value,10);if(v>0){cfg.n=String(v);mark(setup.querySelector('.grp[data-k=n]'),'-')}else{cfg.n='all'}refresh()};
@@ -96,9 +96,9 @@ var a=rr.animate([{transform:'translateX(160%) rotate(14deg)',opacity:0},{transf
 a.onfinish=function(){say('이게 뭐야? 1이 붙어 있네?');setTimeout(function(){var r1=one.getBoundingClientRect(),r2=rr.getBoundingClientRect(),dx=r2.left+r2.width*.55-r1.left-r1.width/2,dy=r2.top+r2.height*.72-r1.top-r1.height/2;
 one.style.position='relative';one.style.zIndex=5;var b=one.animate([{transform:'none',opacity:1},{transform:'translate(-18px,-70px) rotate(-20deg) scale(1.2)',opacity:1,offset:.35},{transform:'translate('+dx+'px,'+dy+'px) rotate(300deg) scale(.15)',opacity:.9}],{duration:900,easing:'ease-in',fill:'forwards'});
 b.onfinish=function(){one.style.visibility='hidden';rr.animate([{transform:'none'},{transform:'scale(1.06,.94)'},{transform:'none'}],{duration:260});zz.animate([{transform:'none'},{transform:'translateX(-8px)'},{transform:'none'}],{duration:300});
-setTimeout(function(){say('만점 축하해요!');setTimeout(function(){say('다음 문제도 도전해 보세요.')},1700)},900)}},1100)}}
+setTimeout(function(){say('만점입니다.');setTimeout(function(){say('다음 문제도 도전해 보세요.')},1700)},900)}},1100)}}
 function gate(){var n=count(),list=pool();if(cfg.o==='shuf')list=shuffle(list);list=list.slice(0,n);if(!list.length){res.innerHTML='<p class="nt">풀 문제가 없습니다.</p>';return}
-setup.hidden=true;res.innerHTML='<div class="ai"><b>시작하기 전에</b><br>'+(D.method==='rework'?'실제 기출의 유형을 참고해 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.':'공식 자료를 바탕으로 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.')+'</div><p class="nt">'+list.length+'문제 · '+(cfg.m==='t'?'시간제 '+Math.max(1,Math.round(list.length*SEC/60))+'분. 시간 끝나면 자동 채점':'시간 제한 없음. 다 풀고 채점')+'</p><div class="bar"><button id="b-go">시작</button><button class="g" id="b-no">설정으로</button></div>';
+setup.hidden=true;res.innerHTML='<div class="ai"><b>시작하기 전에</b><br>'+(D.method==='rework'?'실제 기출의 유형을 참고해 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.':'공식 자료를 바탕으로 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.')+'</div><p class="nt">'+list.length+'문제 · '+(cfg.m==='t'?'제한 시간 '+Math.max(1,Math.round(list.length*SEC/60))+'분. 시간 끝나면 자동 채점':'시간 제한 없음. 다 풀고 채점')+'</p><div class="bar"><button id="b-go">시작</button><button class="g" id="b-no">설정으로</button></div>';
 document.getElementById('b-go').onclick=function(){render(list,cfg.m==='t');window.scrollTo(0,0)};document.getElementById('b-no').onclick=function(){res.innerHTML='';setup.hidden=false}}
 document.getElementById('bk-start').onclick=gate;
 gb.onclick=function(){grade(false)};

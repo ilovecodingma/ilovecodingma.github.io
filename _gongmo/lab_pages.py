@@ -96,7 +96,7 @@ def build(ROOT, page, say):
         cmp_ = compare(rows)
         body = f'''<p class="bc"><a href="/">홈</a> › <a href="/lab/">수상 연구소</a></p>
 <section class="lw-head"><p class="lw-k">{E(g)} · {E(th)}</p><h1>{E(c)}</h1><p>{E(o)}{f" · {y}년" if y else ""}{f" · 응모 {int(n):,}편" if n else ""} · 수상작 {len(rows)}개</p></section>
-{say('think', f'이 공모전에서 붙은 작품들을 하나씩 뜯어봤어요. {"응모 " + format(int(n), ",") + "편 중에서 뽑힌 문구예요. " if n else ""}어디가 달랐는지 같이 봐요!')}
+{say('think', f'이 공모전의 수상작을 하나씩 분석했습니다. {"응모 " + format(int(n), ",") + "편 중에서 뽑힌 문구예요. " if n else ""}어떤 점이 달랐는지 정리했습니다.')}
 {matrix(mx, med)}{f'<section class="lw-cmp"><h2>🥇 1등과 나머지는 뭐가 달랐을까</h2><ul>{cmp_}</ul></section>' if cmp_ else ''}
 <section class="lw-list">{works}</section>
 <a class="lab-cta" href="/lab/#diag"><b>🧪 내 문구도 이렇게 분석받기</b><span>수상작 패턴과 비교해 점수와 고칠 점을 알려 줘요 →</span></a>
@@ -116,8 +116,8 @@ def index_html(cards, D):
     GEN = {'슬로건': '✍️ 슬로건', '표어': '📢 표어', '네이밍': '🏷️ 네이밍', '삼행시': '🎤 삼행시'}
     secs = ''.join(f'<section class="lx-sec" id="g-{E(g)}"><h2>{GEN.get(g, g)} 수상작 <small>{sum(1 for c in cards if c["g"] == g)}개 공모전</small></h2><ol class="lx-list lx-row">' + ''.join(li(c) for c in cards if c['g'] == g) + '</ol></section>' for g in sorted({c['g'] for c in cards}, key=lambda g: ['슬로건', '표어', '네이밍', '삼행시'].index(g) if g in ['슬로건', '표어', '네이밍', '삼행시'] else 9))
     pct = lambda x: round((x or 0) * 100)
-    return f'''<section class="lb-hero"><img src="/assets/ruri/p/office_think.webp" alt="루리" width="300" height="415"><div><p class="lb-kick">루리의 수상 연구소</p><h1>실제 수상작을 <em>한 편씩</em> 뜯어봤어요</h1>
-<p>공모전 <b>{len(cards)}개</b>, 수상작 <b>{D["count"]}개</b>. 작품마다 왜 붙었는지 해설을 달았어요.</p></div></section>
+    return f'''<section class="lb-hero"><img src="/assets/ruri/p/office_think.webp" alt="루리" width="300" height="415"><div><p class="lb-kick">루리의 수상 연구소</p><h1>실제 수상작을 <em>한 편씩</em> 분석했습니다</h1>
+<p>공모전 <b>{len(cards)}개</b>, 수상작 <b>{D["count"]}개</b>. 작품마다 선정 이유를 해설했습니다.</p></div></section>
 <div class="lx-f">{"".join(f'<a href="#g-{E(g)}">{E(g)}</a>' for g in gs)}<select class="lx-th"><option value="">주제 전체</option>{"".join(f"<option>{E(t)}</option>" for t in ths)}</select></div>
 {secs}
 <section class="lb-sec lx-sum"><h2>📌 {A.get("n", 0)}개를 다 보고 나니</h2><ul class="lw-t">

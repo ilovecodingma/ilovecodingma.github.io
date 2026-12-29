@@ -33,6 +33,12 @@ def body(names):
     for h, d, l in GROUPS:
         li = ''.join(f'<li><a href="/money/guide/{s}/"><b>{E(names[s])}</b></a><br>{E(t)}</li>' for s, t in l if s in names)
         if li: b += f'<h2>{E(h)}</h2><p>{E(d)}</p><ul class="gm-l">{li}</ul>'
+    import json, os
+    for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hub_yearend_blocks.json'), encoding='utf-8')):
+        b += f'<h2>{E(x["h"])}</h2>' + (f'<p>{E(x["p"])}</p>' if x.get('p') else '')
+        if x.get('table'):
+            t = x['table']; b += '<div class="tblw"><table class="xb"><thead><tr>' + ''.join(f'<th>{E(c)}</th>' for c in t[0]) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join(f'<td>{E(c)}</td>' for c in r) + '</tr>' for r in t[1:]) + '</tbody></table></div>'
+        if x.get('ul'): b += '<ul>' + ''.join(f'<li>{E(c)}</li>' for c in x['ul']) + '</ul>'
     return b, n
 if __name__ == '__main__':
     import json, os
