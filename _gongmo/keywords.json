@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-30 06:00",
+ "updated": "2026-12-30 07:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -18256,7 +18256,7 @@
    "expires": ""
   },
   {
-   "query": "장교 계급별 봉급표",
+   "query": "2027 장교 월급",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -18265,7 +18265,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/military-officer-rank-pay-sowi-daeryeong-2026-table/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-30",
    "expires": ""
   },
   {
