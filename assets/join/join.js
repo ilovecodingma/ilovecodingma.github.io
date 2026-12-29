@@ -18,6 +18,19 @@
       el.classList.add('done'); var b = el.querySelector('.jn-b'); if (b) { b.textContent = '신청 완료'; b.onclick = function () { location.href = at; }; }
       var s = el.querySelector('small'); if (s) s.innerHTML = '내 공간에서 확인하거나 해지할 수 있습니다. <a href="' + at + '">확인하기</a>';
     };
+    var askMail = function (el) {   // 카카오 가입자는 이메일이 없다 → 받을 주소를 한 번 묻는다
+      if (!el || el.querySelector('.jn-m')) return;
+      var f = document.createElement('form'); f.className = 'jn-m';
+      f.innerHTML = '<label>메일 받을 주소를 적어 주세요. 카카오 가입에는 이메일이 들어 있지 않습니다.<input type="email" required maxlength="80" autocomplete="email" placeholder="이메일"></label><button class="jn-b" type="submit">저장</button><p role="alert"></p>';
+      f.onsubmit = function (e) {
+        e.preventDefault(); var v = f.querySelector('input').value.trim(), er = f.querySelector('p');
+        if (!/^[^@\s,;<>]+@[^@\s,;<>]+\.[^@\s,;<>]+$/.test(v)) { er.textContent = '이메일 형식을 확인해 주세요.'; return; }
+        J.api('/api/me').then(function (me) { var d = {}, k, P = me.prefs || {}; for (k in P) d[k] = P[k]; d.ml = v; return J.api('/api/prefs', { method: 'POST', body: { data: d } }); })
+          .then(function () { f.remove(); toast('저장했습니다. 이 주소로 보내 드립니다.'); }).catch(function () { er.textContent = '저장하지 못했습니다. 잠시 뒤에 다시 시도해 주세요.'; });
+      };
+      el.appendChild(f);
+    };
+    var needMail = function (me, P) { return !me.email && !(P || {}).ml; };
     var paint = function (P) { cards.forEach(function (c) { if (has(P, c.dataset.w, c.dataset.t)) mark(c); }); };
     var subscribe = function (v) {
       var w = v.slice(0, 2) === 'w:' ? v.slice(2) : '', t = w ? '' : v.replace(/^t:/, '');
@@ -28,13 +41,13 @@
           if (!MAP[t]) throw new Error('topic');
           var c = list(P.sdt); MAP[t].forEach(function (x) { if (c.indexOf(x) < 0) c.push(x); }); d.sdt = c.join(','); d.xm = '1';
         }
-        return J.api('/api/prefs', { method: 'POST', body: { data: d } }).then(function () { try { J.ga && J.ga('join_topic', { topic: w || t }); } catch (e) {} return d; });
+        return J.api('/api/prefs', { method: 'POST', body: { data: d } }).then(function () { try { J.ga && J.ga('join_topic', { topic: w || t }); } catch (e) {} d.__ask = needMail(me, P); return d; });
       });
     };
     var pend = ''; try { pend = localStorage.getItem(LS) || ''; } catch (e) {}
     if (J.st && J.st.t) {
-      if (pend) { try { localStorage.removeItem(LS); } catch (e) {} subscribe(pend).then(function (d) { toast('신청했습니다. 가입한 이메일로 보내 드립니다.'); paint(d); }).catch(function () {}); }
-      else if (cards.length) J.api('/api/me').then(function (me) { paint(me.prefs); }).catch(function () {});
+      if (pend) { try { localStorage.removeItem(LS); } catch (e) {} subscribe(pend).then(function (d) { toast(d.__ask ? '신청했습니다. 메일 받을 주소를 적어 주세요.' : '신청했습니다. 가입한 이메일로 보내 드립니다.'); paint(d); if (d.__ask) askMail(document.querySelector('.jn.done')); }).catch(function () {}); }
+      else if (cards.length) J.api('/api/me').then(function (me) { paint(me.prefs); if (needMail(me, me.prefs)) askMail(document.querySelector('.jn.done')); }).catch(function () {});
     }
     cards.forEach(function (c) {
       var b = c.querySelector('.jn-b'); if (!b) return;
@@ -42,7 +55,7 @@
         var v = c.dataset.w ? 'w:' + c.dataset.w : 't:' + c.dataset.t;
         if (!(J.st && J.st.t)) { try { localStorage.setItem(LS, v); } catch (e) {} try { J.ga && J.ga('join_click', { topic: v.slice(2) }); } catch (e) {} J.authModal(function () { location.reload(); }); return; }
         b.disabled = true;
-        subscribe(v).then(function () { mark(c); b.disabled = false; toast('신청했습니다. 가입한 이메일로 보내 드립니다.'); }).catch(function () { b.disabled = false; toast('지금은 신청할 수 없습니다. 잠시 뒤에 다시 시도해 주세요.'); });
+        subscribe(v).then(function (d) { mark(c); b.disabled = false; if (d.__ask) askMail(c); else toast('신청했습니다. 가입한 이메일로 보내 드립니다.'); }).catch(function () { b.disabled = false; toast('지금은 신청할 수 없습니다. 잠시 뒤에 다시 시도해 주세요.'); });
       };
     });
   }

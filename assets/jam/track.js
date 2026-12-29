@@ -11,12 +11,7 @@
     ['body', /^\/(diet|fridge|play)\//], ['issue', /^\/(issue|news|hot|trend|talk|satire|mag|today)\//], ['wiki', /^\/(wiki|w|ref|qa)\//]
   ];
   function cat(p) { for (var i = 0; i < CAT.length; i++) if (CAT[i][1].test(p)) return CAT[i][0]; return ''; }
-  try {   // 가입(로그인)하면 갑자기 이세계 미연시가 시작된다 — 아직 시작 안 했으면 /me/ 로
-    if (localStorage.getItem('jupjup_tok') && !localStorage.getItem('jam_seen') && !sessionStorage.getItem('jam_redir')
-        && location.pathname.indexOf('/me/') !== 0 && !/^\/(login|admin)\//.test(location.pathname)) {
-      sessionStorage.setItem('jam_redir', '1'); location.href = '/me/?start=1';
-    }
-  } catch (e) {}
+  // 2026-12-29: 첫 가입 뒤 /me/ 로 강제 이동하던 것을 없앴다. 읽던 글로 돌아간다.
 
   // ── 회원이면 기록을 계정에 저장·복원(기기를 바꿔도 이어진다)
   var API = (document.body && document.body.dataset.api) || 'https://jupjup-api.sung2011103.workers.dev';

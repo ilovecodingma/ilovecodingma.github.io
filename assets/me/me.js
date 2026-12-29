@@ -37,14 +37,14 @@
     const rec = items.filter(x => x.state), won = rec.filter(x => x.state === 'won').length;
     M.innerHTML = `<section class="me-top" style="display:block"><h1>${esc(me.nick || J.st.n)}의 공간</h1></section>
 <section class="me-sec"><h2>🔔 마감 알림</h2><label class="me-sw"><input type="checkbox" class="me-alert" ${P.alert === '1' ? 'checked' : ''}> 찜한 것 마감 3일 전·당일에 메일 받기</label>
-<p class="note">받는 곳: ${esc(me.email || '가입 이메일')} · 매일 아침 8시 · 언제든 끌 수 있습니다</p></section>
+<p class="note">받는 곳: ${esc(me.email || P.ml || '받을 주소가 없습니다')} · 매일 아침 8시 · 언제든 끌 수 있습니다</p></section>
 <section class="me-sec" id="topics"><h2>📬 받을 소식</h2><p class="note">고른 시험과 분야의 소식만 메일로 보냅니다. 휴대폰 알림은 <a href="/app/">앱</a>에서 켭니다.</p>
 <label class="me-sw"><input type="checkbox" class="me-xm" ${P.xm === '1' ? 'checked' : ''}> <b>메일로 받기</b> <small>언제든 끌 수 있습니다</small></label>
 <label class="me-sw"><b>보내는 때</b> <select class="me-xf"><option value="d" ${P.xf !== 'w' ? 'selected' : ''}>매일 아침</option><option value="w" ${P.xf === 'w' ? 'selected' : ''}>월요일에 한 번</option></select></label>
 <p class="note"><b>시험</b></p><div class="me-tp">${(CAT.fams || []).map(f => `<label class="me-sw"><input type="checkbox" data-ex="${f.k}" ${String(P.exams || '').split(',').includes(f.k) ? 'checked' : ''}> <b>${esc(f.n)}</b> <small>${f.nx ? '다음 일정 ' + f.nx.slice(5).replace('-', '.') : '문제 ' + f.q}</small></label>`).join('')}</div>
 <p class="note"><b>분야</b></p><div class="me-tp">${(CAT.fields || []).map(f => `<label class="me-sw"><input type="checkbox" data-sd="${f.k}" ${String(P.sdt || '').split(',').includes(f.k) ? 'checked' : ''}> <b>${esc(f.n)}</b></label>`).join('')}</div>
-<p class="note me-tpn">받는 곳: ${esc(me.email || '가입 이메일')}</p></section>
-<section class="me-sec" id="watch" hidden><h2>확정되면 받을 소식</h2><p class="note">금액이나 일정이 확정되면 한 번 메일로 보냅니다.</p><div class="me-tp me-wt"></div><p class="note me-wtn"></p></section>
+<p class="note me-tpn">받는 곳: ${esc(me.email || P.ml || '받을 주소가 없습니다')}</p></section>
+<section class="me-sec" id="watch" hidden><h2>신청한 소식과 날짜 알림</h2><p class="note">금액이나 일정이 확정되거나 신청 날짜가 다가오면 메일로 보냅니다.</p><div class="me-tp me-wt"></div><p class="note me-wtn"></p></section>${me.email ? '' : `<section class="me-sec" id="mail"><h2>메일 받을 주소</h2><p class="note">카카오 가입에는 이메일이 들어 있지 않습니다. 알림을 받을 주소를 적어 주세요.</p><form class="me-ml"><input type="email" required maxlength="80" autocomplete="email" aria-label="메일 받을 주소" placeholder="이메일" value="${esc(P.ml || '')}" style="min-height:44px;max-width:100%;padding:0 12px;font-size:16px;border:1px solid #9aa6b2;border-radius:4px"> <button type="submit" class="btn2" style="min-height:44px">저장</button></form><p class="note me-mln"></p></section>`}
 <section class="me-sec me-ka" hidden><h2>💬 카카오톡으로 마감 알림 받기</h2><label class="me-sw"><input type="checkbox" class="me-kalert"> 찜한 것 마감 3일 전·1일 전에 카카오톡 「나와의 채팅」으로 받기</label>
 <p class="note me-kanote">매일 아침 8시 30분 · 켤 때 카카오 「메시지 전송」 동의를 한 번 받습니다 · 끄면 동의도 철회됩니다</p></section>
 <section class="me-sec"><h2>⭐ 찜 <small>마감 임박순</small></h2><ul class="me-list">${soon.map(x => row(x)).join('') || '<li class="note">찜한 공고가 없습니다.</li>'}</ul></section>
@@ -71,7 +71,7 @@ ${gjHTML()}
       sec.innerHTML = '<h2>📅 활동 기록 <small>최근 28일</small></h2><div class="me-hm">' + cells + '</div><p class="note">' + days + '일 활동 · 총 ' + tot + '회. 문제 풀이, 습관 체크인, 읽은 글을 합친 횟수입니다.</p>';
       var tp = M.querySelector('#topics'); if (tp) tp.parentNode.insertBefore(sec, tp);
       var old = document.createElement('details'); old.className = 'me-old'; old.innerHTML = '<summary>공모전·청약 기록 · 마감 알림 (예전 기능)</summary>';
-      M.querySelectorAll('.me-sec').forEach(function (e) { if (e.id !== 'topics' && e.id !== 'watch' && !e.classList.contains('me-act')) old.appendChild(e); });
+      M.querySelectorAll('.me-sec').forEach(function (e) { if (e.id !== 'topics' && e.id !== 'watch' && e.id !== 'mail' && !e.classList.contains('me-act')) old.appendChild(e); });
       M.appendChild(old);
     })();
     function row(x, rec) {
@@ -85,10 +85,11 @@ ${gjHTML()}
     });
     const saveX = () => {
       const ex = [...M.querySelectorAll('[data-ex]:checked')].map(x => x.dataset.ex).slice(0, 20), sd = [...M.querySelectorAll('[data-sd]:checked')].map(x => x.dataset.sd), xm = M.querySelector('.me-xm').checked && (ex.length || sd.length);
-      save({ exams: ex.join(','), sdt: sd.join(','), xm: xm ? '1' : '0', xf: M.querySelector('.me-xf').value }).then(() => { M.querySelector('.me-tpn').textContent = xm ? `저장했습니다. 시험 ${ex.length}개·분야 ${sd.length}개를 ${me.email || '가입 이메일'}로 보냅니다.` : '메일을 보내지 않습니다.'; J.ga && J.ga('jam_mail', { n: ex.length + sd.length }); });
+      save({ exams: ex.join(','), sdt: sd.join(','), xm: xm ? '1' : '0', xf: M.querySelector('.me-xf').value }).then(() => { M.querySelector('.me-tpn').textContent = xm ? `저장했습니다. 시험 ${ex.length}개·분야 ${sd.length}개를 ${me.email || P.ml || '받을 주소가 없습니다'}로 보냅니다.` : '메일을 보내지 않습니다.'; J.ga && J.ga('jam_mail', { n: ex.length + sd.length }); });
     };
     M.querySelectorAll('[data-ex],[data-sd],.me-xm,.me-xf').forEach(c => c.onchange = saveX);
-    fetch('/assets/join/watch.json?v=1').then(r => r.json()).then(W => {   // 2026-12-29 가이드 「확정되면 메일로 받기」 신청 확인·해지
+    const mf = M.querySelector('.me-ml'); if (mf) mf.onsubmit = e => { e.preventDefault(); const v = mf.querySelector('input').value.trim(), n = M.querySelector('.me-mln'); save({ ml: v }).then(() => { n.textContent = '저장했습니다. 이 주소로 보냅니다.'; }).catch(() => { n.textContent = '저장하지 못했습니다. 잠시 뒤에 다시 시도해 주세요.'; }); };
+    fetch('/assets/join/watch.json?v=2').then(r => r.json()).then(W => {   // 2026-12-29 가이드 「확정되면 메일로 받기」 신청 확인·해지
       const cur = () => String(P.gw || '').split(',').filter(Boolean), sec = M.querySelector('#watch'), box = sec.querySelector('.me-wt');
       box.innerHTML = W.map(w => `<label class="me-sw"><input type="checkbox" data-gw="${esc(w.k)}" ${cur().includes(w.k) ? 'checked' : ''}> <b>${esc(w.name)}</b> <small>${esc(w.when)}</small></label>`).join('');
       sec.hidden = !W.length;

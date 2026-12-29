@@ -171,6 +171,304 @@
    "slugs": [
     "military-civilian-2027-exam-schedule-guide"
    ]
+  },
+  {
+   "k": "tax",
+   "kind": "remind",
+   "name": "2027년 연말정산 날짜",
+   "what": "간소화 자료가 열리는 날, 회사에 자료를 넘기는 데 동의하는 마감, 최종자료가 나오는 날에 맞춰 메일로 알려 드립니다.",
+   "when": "2027년 1월 15일부터",
+   "until": "2027-01-22",
+   "url": "/money/guide/year-end-tax-simplified-data-supply-schedule/",
+   "slugs": [
+    "wolse-tax-credit",
+    "child-tax-credit",
+    "year-end-donation-deduction-guide",
+    "year-end-dependents-deduction-criteria",
+    "medical-expense-tax-deduction-year-end",
+    "year-end-tax-refund-check-payment-date",
+    "year-end-tax-simplified-data-supply-schedule",
+    "medical-expense-couple-who-claims",
+    "year-end-simplified-data-dependent-consent",
+    "year-end-tax-2027-changes",
+    "year-end-tax-2026-company-submission-calendar",
+    "year-end-tax-preview-service-hometax-guide",
+    "k-pass-refund-vs-year-end-transit-deduction-overlap-guide",
+    "year-end-dec31-deadline-checklist-leave-card-subscription-guide",
+    "credit-card-income-deduction-rate-limit-year-end-2026",
+    "education-expense-tax-credit-year-end-2026",
+    "insurance-premium-tax-credit-year-end-2026",
+    "housing-rent-loan-repayment-income-deduction-year-end",
+    "long-term-mortgage-interest-deduction-year-end",
+    "earned-income-tax-credit-limit-year-end",
+    "additional-personal-deduction-senior-disabled-single-parent",
+    "standard-tax-credit-13man-won-year-end",
+    "mid-year-resign-job-change-year-end-settlement",
+    "earned-income-deduction-table-2026-year-end-guide",
+    "year-end-additional-tax-installment-feb-april-2027",
+    "year-end-deduction-report-form-deadline-feb-2027",
+    "year-end-withholding-receipt-issue-feb-28-2027",
+    "insurance-agent-business-income-year-end-settlement-feb-2027",
+    "year-end-settlement-calculation-order-decision-tax-2026"
+   ],
+   "dates": [
+    {
+     "id": "tax-0115",
+     "date": "2027-01-15",
+     "title": "연말정산 간소화 자료가 열렸습니다",
+     "lines": [
+      "홈택스와 손택스에서 2026년 자료를 조회할 수 있습니다.",
+      "조회되지 않는 의료비는 1월 15일부터 17일까지 신고합니다.",
+      "회사가 일괄제공을 쓰면 1월 19일까지 동의합니다."
+     ],
+     "url": "/money/guide/year-end-tax-simplified-data-supply-schedule/"
+    },
+    {
+     "id": "tax-0118",
+     "date": "2027-01-18",
+     "title": "연말정산 일괄제공 동의는 1월 19일까지입니다",
+     "lines": [
+      "회사가 일괄제공을 쓰는 경우에만 필요합니다.",
+      "동의하지 않으면 자료를 직접 내려받아 회사에 냅니다."
+     ],
+     "url": "/money/guide/year-end-tax-simplified-data-supply-schedule/"
+    },
+    {
+     "id": "tax-0122",
+     "date": "2027-01-22",
+     "title": "연말정산 최종자료가 나오는 날입니다",
+     "lines": [
+      "병원과 카드사가 고쳐 낸 자료까지 반영됩니다.",
+      "먼저 조회했다면 빠진 금액이 채워졌는지 다시 확인합니다."
+     ],
+     "url": "/money/guide/year-end-tax-simplified-data-supply-schedule/"
+    }
+   ]
+  },
+  {
+   "k": "biz",
+   "kind": "remind",
+   "name": "2027년 1~3월 사업장 신고 기한",
+   "what": "원천세, 부가세, 간이지급명세서, 지급명세서, 보수총액 신고 기한이 다가오면 며칠 전에 메일로 알려 드립니다.",
+   "when": "2027년 1월 7일부터",
+   "until": "2027-03-12",
+   "url": "/money/guide/withholding-tax-due-dates-2027-monthly-calendar/",
+   "slugs": [
+    "vat-filing-basics",
+    "four-insurance-enrollment-loss-check",
+    "vat-preliminary-notice-simplified-switch",
+    "bonus-withholding-tax-calculation",
+    "four-insurance-loss-report-late-cancel",
+    "vat-filing-deadline-missed-penalty",
+    "industrial-accident-insurance-rate-2027",
+    "tax-due-dates-november-december",
+    "corporate-tax-rate-2027-table",
+    "industrial-accident-insurance-rate-table-guide",
+    "simplified-taxpayer-under-48m-vat-still-file-jan-25-2027-guide",
+    "simplified-payment-statement-wage-monthly-2027-01-guide",
+    "income-payment-statement-deadline-2027-march-10-table-guide",
+    "national-tax-filing-payment-calendar-2027-by-month",
+    "withholding-tax-due-dates-2027-monthly-calendar",
+    "salary-withholding-tax-rate-adjust-80-120-percent-2027",
+    "minimum-wage-2027-employer-total-labor-cost-table",
+    "employer-four-insurance-burden-by-salary-2027",
+    "nhis-workplace-wage-total-report-march-31-2027",
+    "vat-nondeductible-input-tax-items-guide",
+    "nontaxable-meal-allowance-four-insurance-base-200000",
+    "industrial-insurance-prevention-rate-risk-assessment-discount"
+   ],
+   "dates": [
+    {
+     "id": "biz-0107",
+     "date": "2027-01-07",
+     "title": "원천세 납부 기한은 1월 11일입니다",
+     "lines": [
+      "2026년 12월에 원천징수한 세금을 냅니다.",
+      "반기별 납부 승인을 받았다면 2026년 하반기분도 1월 11일까지입니다."
+     ],
+     "url": "/money/guide/withholding-tax-due-dates-2027-monthly-calendar/"
+    },
+    {
+     "id": "biz-0120",
+     "date": "2027-01-20",
+     "title": "부가세 확정신고는 1월 25일까지입니다",
+     "lines": [
+      "2026년 2기 확정신고와 납부 기한입니다.",
+      "기한을 넘기면 무신고가산세와 납부지연가산세가 붙습니다."
+     ],
+     "url": "/money/guide/vat-filing-deadline-missed-penalty/"
+    },
+    {
+     "id": "biz-0127",
+     "date": "2027-01-27",
+     "title": "하반기 근로소득 간이지급명세서는 2월 1일까지입니다",
+     "lines": [
+      "2026년 7~12월에 지급한 급여를 냅니다.",
+      "2027년 1월 지급분부터는 매월 제출하며 첫 기한은 3월 2일입니다."
+     ],
+     "url": "/money/guide/simplified-payment-statement-wage-monthly-2027-01-guide/"
+    },
+    {
+     "id": "biz-0225",
+     "date": "2027-02-25",
+     "title": "1월분 간이지급명세서는 3월 2일까지입니다",
+     "lines": [
+      "2027년 1월에 지급한 급여의 첫 매월 제출분입니다."
+     ],
+     "url": "/money/guide/simplified-payment-statement-wage-monthly-2027-01-guide/"
+    },
+    {
+     "id": "biz-0305",
+     "date": "2027-03-05",
+     "title": "지급명세서 3월 10일, 보수총액 3월 15일이 기한입니다",
+     "lines": [
+      "근로·퇴직·사업소득 지급명세서는 3월 10일까지입니다.",
+      "고용·산재보험 보수총액 신고는 3월 15일까지입니다."
+     ],
+     "url": "/money/guide/wage-total-report-2027-march-15-industrial-employment-insurance/"
+    }
+   ]
+  },
+  {
+   "k": "jsi",
+   "kind": "remind",
+   "name": "2027학년도 정시 날짜",
+   "what": "원서접수 시작과 마감, 합격자 등록, 추가합격, 추가모집 날짜에 맞춰 메일로 알려 드립니다.",
+   "when": "2027년 1월 4일부터",
+   "until": "2027-02-19",
+   "url": "/money/guide/jeongsi-2027-application-schedule-rules/",
+   "slugs": [
+    "jeongsi-2027-application-schedule-rules",
+    "susi-pass-jeongsi-apply-ban-double-registration",
+    "jeongsi-2027-result-announcement-dates-by-university",
+    "susi-chunwon-additional-admission-schedule-guide",
+    "jeongsi-2027-reflection-ratio-score-conversion-guide",
+    "jeongsi-2027-registration-one-university-rule-guide",
+    "jeongsi-2027-junmundae-susi-pass-rules-guide",
+    "jeongsi-2027-waitlist-rank-call-notice-guide",
+    "jeongsi-2027-recruitment-quota-guide",
+    "korea-univ-jeongsi-2027-score-formula-guide",
+    "snu-jeongsi-2027-schedule-score-formula-guide",
+    "yonsei-jeongsi-2027-schedule-waitlist-guide",
+    "yonsei-jeongsi-2027-english-history-score-formula-guide",
+    "skku-jeongsi-2027-schedule-score-guide",
+    "hanyang-jeongsi-2027-schedule-english-score-guide",
+    "cau-jeongsi-2027-schedule-english-score-guide",
+    "khu-jeongsi-2027-schedule-english-deduction-guide",
+    "ewha-jeongsi-2027-schedule-english-score-guide",
+    "pusan-jeongsi-2027-schedule-english-score-guide",
+    "sogang-jeongsi-2027-schedule-formula-guide",
+    "hufs-jeongsi-2027-schedule-english-score-guide",
+    "konkuk-jeongsi-2027-schedule-english-score-guide",
+    "dongguk-jeongsi-2027-schedule-english-score-guide",
+    "jeongsi-2027-competition-rate-how-to-check-guide",
+    "jeongsi-2027-interview-schedule-by-university-guide",
+    "jeongsi-2027-practical-exam-schedule-by-university-guide",
+    "jeongsi-2027-first-pass-announcement-time-by-university-guide",
+    "susi-registration-giveup-method-2026-guide",
+    "jeongsi-2027-baechipyo-how-to-read"
+   ],
+   "dates": [
+    {
+     "id": "jsi-0104",
+     "date": "2027-01-04",
+     "title": "정시 원서접수가 시작됐습니다",
+     "lines": [
+      "접수는 1월 7일까지이며 대학마다 시작일과 마감 시각이 다릅니다.",
+      "서울대·고려대·연세대·이화여대 등은 1월 6일에 마감합니다."
+     ],
+     "url": "/money/guide/jeongsi-2027-application-schedule-rules/"
+    },
+    {
+     "id": "jsi-0107",
+     "date": "2027-01-07",
+     "title": "정시 원서접수 마지막 날입니다",
+     "lines": [
+      "마감 시각은 17시부터 20시까지 대학마다 다릅니다.",
+      "결제가 끝나면 취소하거나 학과를 바꿀 수 없습니다."
+     ],
+     "url": "/money/guide/jeongsi-2027-application-schedule-rules/"
+    },
+    {
+     "id": "jsi-0209",
+     "date": "2027-02-09",
+     "title": "정시 합격자 등록은 2월 10일부터 12일까지입니다",
+     "lines": [
+      "한 대학에만 등록합니다.",
+      "옮길 때는 먼저 등록한 대학을 포기한 뒤 등록합니다."
+     ],
+     "url": "/money/guide/jeongsi-2027-registration-one-university-rule-guide/"
+    },
+    {
+     "id": "jsi-0218",
+     "date": "2027-02-18",
+     "title": "추가모집은 2월 19일부터 26일까지입니다",
+     "lines": [
+      "접수 기간과 모집인원은 대학마다 다릅니다."
+     ],
+     "url": "/money/guide/jeongsi-2027-recruitment-quota-guide/"
+    }
+   ]
+  },
+  {
+   "k": "sch",
+   "kind": "remind",
+   "name": "2027년 1학기 국가장학금 마감",
+   "what": "1차 신청 마감과 서류·가구원 동의 마감 이틀 전에 메일로 알려 드리고, 2차 신청 날짜가 공지되면 다시 알려 드립니다.",
+   "when": "2027년 1월 5일부터",
+   "until": "2027-03-15",
+   "url": "/money/guide/national-scholarship/",
+   "slugs": [
+    "national-scholarship",
+    "national-scholarship-document-submission",
+    "national-scholarship-1st-2nd-gap",
+    "scholarship-bracket-income-table",
+    "scholarship-household-consent",
+    "national-scholarship-grade-requirement-c-warning",
+    "national-scholarship-amount-by-bracket",
+    "national-scholarship-payment-date",
+    "national-scholarship-type1-type2-multichild",
+    "national-scholarship-income-bracket-lookup-payment-date",
+    "national-scholarship-multi-child",
+    "national-scholarship-2027-bracket-ga-ma-amount",
+    "national-scholarship-2027-freshman-apply",
+    "national-scholarship-2027-esign-app-apply-steps"
+   ],
+   "dates": [
+    {
+     "id": "sch-0105",
+     "date": "2027-01-05",
+     "title": "국가장학금 1차 신청은 1월 7일 18시까지입니다",
+     "lines": [
+      "재학생은 1차 신청이 원칙입니다.",
+      "신청 뒤 서류와 가구원 동의는 1월 14일 18시까지입니다."
+     ],
+     "url": "/money/guide/national-scholarship/"
+    },
+    {
+     "id": "sch-0112",
+     "date": "2027-01-12",
+     "title": "서류 제출과 가구원 동의는 1월 14일 18시까지입니다",
+     "lines": [
+      "신청만 하고 동의가 빠지면 심사가 진행되지 않을 수 있습니다.",
+      "진행 상태는 한국장학재단 누리집에서 확인합니다."
+     ],
+     "url": "/money/guide/national-scholarship/"
+    }
+   ]
+  },
+  {
+   "k": "min",
+   "kind": "multi",
+   "name": "민생지원금 새 지역",
+   "what": "전 주민에게 지원금을 주기로 한 지역이 새로 확인되면 금액과 신청 기간을 메일로 보내 드립니다.",
+   "when": "새 지역이 확인될 때마다",
+   "until": "2027-06-30",
+   "url": "/money/guide/minsaeng-support-fund-2027-latest-status/",
+   "slugs": [
+    "minsaeng-support-fund-2027-latest-status"
+   ],
+   "dates": []
   }
  ],
  "updates": []

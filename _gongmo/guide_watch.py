@@ -2,7 +2,7 @@
 """가이드 「확정되면 메일로 받기」 (2026-12-29 회원 유치). 정의·확정 소식은 guide_watch.json.
 회원 설정 user_prefs 의 gw = 신청한 k 목록(80자까지). 확정되면 updates 에 {"id","k","date","title","lines":[...],"url"} 를 하나 넣는다.
 JupJup_Digest(08:10)가 digest.py 끝에서 mails() 를 불러 보낸다. 같은 회원에게 같은 id 는 한 번만."""
-import os, json, html, datetime
+import os, re, json, html, datetime
 HERE = os.path.dirname(os.path.abspath(__file__))
 F = os.path.join(HERE, 'guide_watch.json')
 SENT = os.path.join(HERE, 'guide_watch_sent.jsonl')
@@ -17,8 +17,16 @@ def load():
 def by_slug(day=None):
     """글 주소 → 아직 확정 전인 알림. 확정됐거나 기한이 지난 것은 카드를 내린다."""
     day = day or datetime.date.today().isoformat()
-    D = load(); done = {u['k'] for u in D['updates']}
+    D = load(); done = {u['k'] for u in D['updates']} - {w['k'] for w in D['watch'] if w.get('kind')}
     return {s: w for w in D['watch'] if w['until'] >= day and w['k'] not in done for s in w['slugs']}
+
+
+def addr(u):
+    """받을 주소. 카카오 가입자는 이메일이 없어 내 공간에 적은 주소(user_prefs 의 ml)를 쓴다."""
+    if not u['email'].endswith('.login'):
+        return u['email']
+    m = str(json.loads(u['data'] or '{}').get('ml') or '').strip().lower()
+    return m if re.fullmatch(r'[^@\s,;<>]+@[^@\s,;<>]+\.[^@\s,;<>]+', m) and not m.endswith('.login') else u['email']
 
 
 def sent():
@@ -49,7 +57,9 @@ def mail(nick, u, site):
 def mails(users, site, today=None):
     """users: [{id,email,nick,data}] → [(회원, 제목, 본문, 기록 표시)]. 14일 지난 소식은 보내지 않는다."""
     today = today or datetime.date.today()
-    U = [u for u in load()['updates'] if 0 <= (today - datetime.date.fromisoformat(u['date'])).days <= 14]
+    D = load()
+    U = [u for u in D['updates'] if 0 <= (today - datetime.date.fromisoformat(u['date'])).days <= 14]
+    U += [{**d, 'k': w['k']} for w in D['watch'] for d in w.get('dates', []) if d['date'] == today.isoformat()]   # 날짜 알림은 그날만
     done, out = sent(), []
     for m in users:
         ks = set(str((json.loads(m['data'] or '{}')).get('gw') or '').split(','))
@@ -67,7 +77,7 @@ if __name__ == '__main__':   # 자료 검사
     print('없는 글', [s for w in D['watch'] for s in w['slugs'] if s not in G] + [w['url'] for w in D['watch'] if w['url'].split('/')[3] not in G])
     print('카드 붙는 글', len(by_slug()), '알림', len(ks), '확정', len(D['updates']))
     t = datetime.date(2027, 1, 4)
-    D['updates'] = [{'id': 't', 'k': 'pay', 'date': '2027-01-03', 'title': '시험', 'lines': ['가 < 나'], 'url': '/x/'}]
+    D['watch'] = []; D['updates'] = [{'id': 't', 'k': 'pay', 'date': '2027-01-03', 'title': '시험', 'lines': ['가 < 나'], 'url': '/x/'}]
     load = lambda: D
     r = mails([{'id': 1, 'email': '', 'nick': '가', 'data': '{"gw":"pay,ktx"}'}, {'id': 2, 'email': '', 'nick': '나', 'data': '{"gw":"ktx"}'}, {'id': 3, 'email': '', 'nick': '다', 'data': '{}'}], 'https://s', t)
     assert [x[0]['id'] for x in r] == [1] and '&lt;' in r[0][2]; print('검사 통과')

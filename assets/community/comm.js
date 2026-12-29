@@ -29,8 +29,8 @@
     try { window.jamEv && jamEv('signup_cta_click', location.pathname); } catch (e) {}
     const m = document.createElement('div'); m.className = 'cm-modal';
     m.innerHTML = `<div class="cm-box" role="dialog" aria-label="로그인"><button class="cm-x" aria-label="닫기">✕</button>
-<h3>로그인</h3><p class="note">처음이면 이메일과 비밀번호로 가입할 수 있습니다.</p>
-<div class="cm-soc"><a class="soc kakao" href="${API}/api/oauth/kakao/start?back=${encodeURIComponent(location.pathname)}">💬 카카오로 시작</a><a class="soc google" href="${API}/api/oauth/google/start?back=${encodeURIComponent(location.pathname)}"><b>G</b> 구글로 시작</a></div><p class="cm-or">또는 이메일로</p><input type="email" class="cm-em" placeholder="이메일" autocomplete="email"><input type="password" class="cm-pw" placeholder="비밀번호 (8자 이상)" autocomplete="current-password">
+${(() => { try { return localStorage.getItem('jupjup_join_t'); } catch { return ''; } })() ? '<h3>메일 받을 계정 만들기</h3><p class="note">가입을 마치면 읽던 글로 돌아오고 신청도 함께 끝납니다. 무료이며 언제든 해지할 수 있습니다.</p>' : '<h3>로그인 · 회원가입</h3><p class="note">처음이면 아래 버튼을 눌러 바로 가입할 수 있습니다.</p>'}
+<div class="cm-soc"><a class="soc kakao" href="${API}/api/oauth/kakao/start?back=${encodeURIComponent(location.pathname)}">카카오로 계속하기</a><a class="soc google" href="${API}/api/oauth/google/start?back=${encodeURIComponent(location.pathname)}"><b>G</b> 구글로 계속하기</a></div><p class="cm-or">또는 이메일로</p><input type="email" class="cm-em" placeholder="이메일" autocomplete="email"><input type="password" class="cm-pw" placeholder="비밀번호 (8자 이상)" autocomplete="current-password">
 <p class="cm-err"></p><div class="cm-row"><button class="cm-join btn2">가입하기</button><button class="cm-login btn2 ghost">로그인</button></div>
 <p class="note">가입하면 <a href="/terms/">이용약관</a>과 <a href="/privacy/">개인정보처리방침</a>에 동의한 것으로 봅니다. 글쓴이 이름은 이메일 앞부분을 가려서(예: abc***) 표시합니다.</p></div>`;
     document.body.appendChild(m);
@@ -43,8 +43,9 @@
     };
     m.querySelector('.cm-login').onclick = () => go('/api/login');
     m.querySelector('.cm-join').onclick = () => go('/api/signup');
-    m.querySelector('.cm-x').onclick = () => m.remove();
-    m.onclick = e => { if (e.target === m) m.remove(); };
+    const shut = () => { try { localStorage.removeItem('jupjup_join_t'); } catch (e) {} m.remove(); };   // 닫으면 신청도 취소(나중에 로그인할 때 저절로 신청되지 않게)
+    m.querySelector('.cm-x').onclick = shut;
+    m.onclick = e => { if (e.target === m) shut(); };
     em.focus();
   }
 

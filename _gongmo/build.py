@@ -70,7 +70,7 @@ EV_KIND = {'event': '이벤트', 'sweepstakes': '추첨 경품', 'quiz': '퀴즈
            'sns_tag_required': '친구 태그', 'sns_story_required': '스토리 공유', 'sns_capture': '캡처 인증', 'sns_form_only': '폼 응모',
            'sns_comment+form': '댓글+폼', 'sns_purchase': '구매 인증', 'sns_region': '지역 한정', 'sns_other': 'SNS 이벤트'}
 
-COMM_TAGS_TPL = '<link rel="stylesheet" href="/assets/community/comm.css?v=18"><script defer src="/assets/community/comm.js?v=38"></script><script defer src="/assets/community/crew.js?v=2"></script>'
+COMM_TAGS_TPL = '<link rel="stylesheet" href="/assets/community/comm.css?v=18"><script defer src="/assets/community/comm.js?v=39"></script><script defer src="/assets/community/crew.js?v=2"></script>'
 GTAG = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4248498719773262" crossorigin="anonymous"></script>\n'
         '<script async src="https://www.googletagmanager.com/gtag/js?id=G-G9BPFF95GY"></script>\n'
         "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(location.hostname!=='sungprofile.cloud')window['ga-disable-G-G9BPFF95GY']=true;gtag('config','G-G9BPFF95GY');</script>")
@@ -529,7 +529,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 <div><b>운영 정보</b><a href="/about/">소개·만드는 방식</a><a href="/corrections/">정정 기록</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></div></nav></div>
 {('<p class="ft-c"><span>외부 채널</span> ' + comm_btns() + '</p>') if COMM_LINKS else ''}
 <p class="ft-n">공고·보도·공개 자료를 AI로 모아 정리했습니다. 정확한 내용은 공식 공고에서 확인하세요. 일부 링크에는 쿠팡 파트너스 수수료가 붙습니다. © 2026 {'가난한 박과장'} · sungprofile.cloud</p></div></footer>{CL_CSS if COMM_LINKS else ''}
-<script defer src="/assets/dday.js?v=2"></script><script defer src="/assets/mydday/mydday.js?v=3"></script><script defer src="/assets/jam/track.js?v=4"></script><script defer src="/assets/jam/hud.js?v=2"></script></body></html>'''
+<script defer src="/assets/dday.js?v=2"></script><script defer src="/assets/mydday/mydday.js?v=3"></script><script defer src="/assets/jam/track.js?v=5"></script><script defer src="/assets/jam/hud.js?v=2"></script></body></html>'''
     doc = RURI_IMG_RX.sub(lambda m_: m_.group(0) if m_.group(1) else '', doc)   # 2026-11-03 사용자 방침: 루리는 메인이 아닌 요소(루리의 한마디 코너)로만. 헤더·푸터·히어로 그림은 뺀다(자산 파일 보존)
     try:
         import hook_exam as _HX
@@ -3529,7 +3529,7 @@ def jn_preview(t):
     return out
 
 
-JN_ASSET = '<link rel="stylesheet" href="/assets/join/join.css?v=2"><script defer src="/assets/join/join.js?v=3"></script>'
+JN_ASSET = '<link rel="stylesheet" href="/assets/join/join.css?v=3"><script defer src="/assets/join/join.js?v=4"></script>'
 _WATCH = None
 
 
@@ -3547,7 +3547,10 @@ def watch_cta(slug):
     w = _WATCH.get(slug)
     if not w:
         return ''
-    return (f'<aside class="jn" data-w="{w["k"]}"><div><b>{E(w["name"])}, 확정되면 메일로 받기</b><p>{E(w["what"])}</p><small>예상 시기 {E(w["when"])} · 무료 · 이 소식만 한 번 보냅니다</small></div>'
+    kd = w.get('kind')
+    hd = {'remind': '메일로 알림 받기', 'multi': '나오면 메일로 받기'}.get(kd, '확정되면 메일로 받기')
+    sm = {'remind': f'{w["when"]} · 무료 · 언제든 해지할 수 있습니다', 'multi': '무료 · 언제든 해지할 수 있습니다'}.get(kd, f'예상 시기 {w["when"]} · 무료 · 이 소식만 한 번 보냅니다')
+    return (f'<aside class="jn" data-w="{w["k"]}"><div><b>{E(w["name"])}, {hd}</b><p>{E(w["what"])}</p><small>{E(sm)}</small></div>'
             f'<button class="jn-b" type="button">메일로 받기</button></aside>' + JN_ASSET)
 
 
@@ -7776,12 +7779,12 @@ def guides(live):
              [('루리 줍줍', '/'), ('응모 가이드', '/guide/'), (t, f'/guide/{s}/')], ld_)
 
 
-PRIV_MEMBER = ('<p>루리 줍줍(sungprofile.cloud)은 커뮤니티(후기·질문 게시판)를 쓰려는 회원에게서 <b>이메일 주소 한 가지</b>만 받습니다. 이름·전화번호·주소 등 다른 정보는 받지 않습니다.</p>'
+PRIV_MEMBER = ('<p>가난한 박과장(sungprofile.cloud)은 메일 알림과 커뮤니티(후기·질문 게시판)를 쓰려는 회원에게서 <b>이메일 주소 한 가지</b>만 받습니다. 이름·전화번호·주소 등 다른 정보는 받지 않습니다.</p>'
                '<h2>회원 정보</h2><ul class="chk"><li>수집 항목: 이메일 주소(필수). 비밀번호는 복원할 수 없는 암호화 값(PBKDF2)으로만 저장합니다.</li>'
-               '<li>이용 목적: 로그인, 게시글·댓글 작성자 구분, 부정 이용 방지, 공모전·지원금 등 서비스 소식 안내 메일 발송(받기 싫으면 메일에 「수신거부」라고 답장하거나 문의 메일로 알리면 바로 제외합니다)</li><li>표시: 글쓴이 이름은 이메일 앞부분을 가린 값(예: sun***)으로만 보입니다.</li>'
+               '<li>알림을 신청한 회원: 고른 관심 분야·시험·소식 항목과, 카카오로 가입한 경우 직접 적은 메일 받을 주소를 저장합니다. 신청한 메일을 보내는 데만 쓰고, 내 공간에서 언제든 바꾸거나 해지할 수 있습니다.</li><li>이용 목적: 로그인, 게시글·댓글 작성자 구분, 부정 이용 방지, 공모전·지원금 등 서비스 소식 안내 메일 발송(받기 싫으면 메일에 「수신거부」라고 답장하거나 문의 메일로 알리면 바로 제외합니다)</li><li>표시: 글쓴이 이름은 이메일 앞부분을 가린 값(예: sun***)으로만 보입니다.</li>'
                '<li>보관: 회원 탈퇴 시 즉시 삭제하며, 작성한 글·댓글은 비공개 처리합니다. 탈퇴·삭제 요청은 문의 메일로도 받습니다.</li>'
                '<li>처리 위탁: 회원·게시판 데이터는 Cloudflare(Workers, D1)에 저장됩니다.</li></ul>'
-               '<p>회원이 아닌 방문자의 이름·연락처 같은 개인정보는 받지 않습니다. 아래 광고·통계·알림 항목을 확인하세요.</p>') if COMM_API else               '<p>루리 줍줍(sungprofile.cloud)은 회원가입 기능이 없으며 이용자의 이름·연락처 같은 개인정보를 받지 않습니다. 아래 광고·통계·알림 항목을 확인하세요.</p>'
+               '<p>회원이 아닌 방문자의 이름·연락처 같은 개인정보는 받지 않습니다. 아래 광고·통계·알림 항목을 확인하세요.</p>') if COMM_API else               '<p>가난한 박과장(sungprofile.cloud)은 회원가입 기능이 없으며 이용자의 이름·연락처 같은 개인정보를 받지 않습니다. 아래 광고·통계·알림 항목을 확인하세요.</p>'
 
 
 def community(live=()):
