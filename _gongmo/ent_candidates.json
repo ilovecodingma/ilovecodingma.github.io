@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30 06:30",
+ "at": "2026-12-30 07:30",
  "nitems": 519,
  "cands": [
   {
@@ -14,7 +14,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 39,
+   "n": 42,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -50,7 +50,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 32,
+   "n": 33,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -120,7 +120,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -188,7 +188,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 17,
+   "n": 18,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -247,26 +247,26 @@
    ]
   },
   {
-   "kw": "허경환",
+   "kw": "결혼",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
-    "세계일보",
+    "동아일보",
+    "연합뉴스",
     "조선일보",
-    "한국경제",
     "헤럴드경제"
    ],
    "n": 10,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "[포토+] 허경환, '예비 신랑의 멋진 미소' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299566H"
+     "src": "연합뉴스",
+     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
     },
     {
-     "src": "세계일보",
-     "title": "[포토] 허경환 '새신랑의 댄스'",
-     "link": "https://www.segye.com/newsView/20261229517899"
+     "src": "동아일보",
+     "title": "정다경 결혼 고민…무속인 “일도 사랑도 힘 조금만 빼면…”",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135285202/1"
     },
     {
      "src": "헤럴드경제",
@@ -275,8 +275,42 @@
     },
     {
      "src": "뉴시스",
-     "title": "결혼하는 허경환, 최우수상 받고 오열 \"몸 사리지 않고 웃기겠다\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928507"
+     "title": "유재석, 결혼·임신 허경환에 \"어디에 말도 못했을 아내 더 사랑해라\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928523"
+    }
+   ]
+  },
+  {
+   "kw": "유재석",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "유재석 결국 돈 썼다, AI 유료 구독 “답답해서 안 되겠어”",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135286818/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] 장항준-윤종신-유재석, '기분 좋은 미소' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263332H"
+    },
+    {
+     "src": "SBS",
+     "title": "연봉 5만5000원에 유재석 손잡은 류현진…'런닝맨', 2049 시청률 동시간대 1위",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913142&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "입사 34년 훌쩍 넘긴 유재석·김원희, 현실 연차에 깜짝…'틈만나면' 동반 출격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913736&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -315,6 +349,40 @@
    ]
   },
   {
+   "kw": "허경환",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토+] 허경환, '예비 신랑의 멋진 미소' (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299566H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 허경환 '새신랑의 댄스'",
+     "link": "https://www.segye.com/newsView/20261229517899"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘결혼·임신’ 허경환, 9세 연하 예비 신부 공개…알고보니 배우 닮은꼴",
+     "link": "https://biz.heraldcorp.com/article/10981247"
+    },
+    {
+     "src": "뉴시스",
+     "title": "결혼하는 허경환, 최우수상 받고 오열 \"몸 사리지 않고 웃기겠다\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928507"
+    }
+   ]
+  },
+  {
    "kw": "복귀",
    "nsrc": 5,
    "srcs": [
@@ -345,6 +413,40 @@
      "src": "뉴시스",
      "title": "25년 만에 복귀 해리 포터, 찬사와 뭇매 사이 \"윙가르디움 레비오사\"",
      "link": "https://www.newsis.com/view/NISX20261229_0003927898"
+    }
+   ]
+  },
+  {
+   "kw": "출격",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[2027 가요계] SM·YG·JYP 신인 출격…뉴진스 3년 만에 컴백",
+     "link": "https://www.yna.co.kr/view/AKR20261222082000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "베스티·리센느 역주행 주인공들, SBS 연예대상 출격",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135287423/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "JYP·SM, 보이그룹 동시 출격…내년 1월 11일 '핫 데뷔' 예고",
+     "link": "https://www.hankyung.com/article/202612285622H"
+    },
+    {
+     "src": "SBS",
+     "title": "'나는 신이다' 김진만 EP \"PD들 목숨 걸고 2년 이상 취재\"…마약 다큐 '약한 사람들' 출격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914370&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -492,7 +594,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 17,
+   "n": 15,
    "headlines": [
     {
      "src": "한국경제",
@@ -513,39 +615,6 @@
      "src": "세계일보",
      "title": "[포토] 김연경 '부드러운 미소'",
      "link": "https://www.segye.com/newsView/20261229518035"
-    }
-   ]
-  },
-  {
-   "kw": "베스티",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "베스티·리센느 역주행 주인공들, SBS 연예대상 출격",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135287423/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘2026 SBS 연예대상’ 베스티·리센느에 미요시 아야카 시상까지",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135283809/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 베스티 강혜연-다혜, '눈부신 미모에 시선강탈' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612309572H"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 베스티 다혜 '눈부신 등장'",
-     "link": "https://www.segye.com/newsView/20261229517892"
     }
    ]
   },
@@ -583,11 +652,11 @@
    ]
   },
   {
-   "kw": "유재석",
+   "kw": "베스티",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "동아일보",
+    "세계일보",
     "조선일보",
     "한국경제"
    ],
@@ -595,23 +664,23 @@
    "headlines": [
     {
      "src": "동아일보",
-     "title": "유재석 결국 돈 썼다, AI 유료 구독 “답답해서 안 되겠어”",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135286818/1"
+     "title": "베스티·리센느 역주행 주인공들, SBS 연예대상 출격",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135287423/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘2026 SBS 연예대상’ 베스티·리센느에 미요시 아야카 시상까지",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135283809/1"
     },
     {
      "src": "한국경제",
-     "title": "[포토] 장항준-윤종신-유재석, '기분 좋은 미소' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612263332H"
+     "title": "[포토+] 베스티 강혜연-다혜, '눈부신 미모에 시선강탈' (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612309572H"
     },
     {
-     "src": "SBS",
-     "title": "연봉 5만5000원에 유재석 손잡은 류현진…'런닝맨', 2049 시청률 동시간대 1위",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913142&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "입사 34년 훌쩍 넘긴 유재석·김원희, 현실 연차에 깜짝…'틈만나면' 동반 출격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913736&plink=RSSLINK&cooper=RSSREADER"
+     "src": "세계일보",
+     "title": "[포토] 베스티 다혜 '눈부신 등장'",
+     "link": "https://www.segye.com/newsView/20261229517892"
     }
    ]
   },
@@ -649,35 +718,35 @@
    ]
   },
   {
-   "kw": "결혼",
+   "kw": "신인상",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "연합뉴스",
+    "조선일보",
     "헤럴드경제"
    ],
    "n": 7,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
-     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
-    },
-    {
      "src": "동아일보",
-     "title": "정다경 결혼 고민…무속인 “일도 사랑도 힘 조금만 빼면…”",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135285202/1"
+     "title": "제로베이스원 김태래·리센느·김민, ’MBC 방송연예대상’ 신인상 수상",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135287834/1"
     },
     {
      "src": "헤럴드경제",
-     "title": "‘결혼·임신’ 허경환, 9세 연하 예비 신부 공개…알고보니 배우 닮은꼴",
-     "link": "https://biz.heraldcorp.com/article/10981247"
+     "title": "방송사고인 줄…‘신인상’ 받은 김민, 수상소감 한마디 없이 쿨하게 퇴장",
+     "link": "https://biz.heraldcorp.com/article/10983483"
     },
     {
      "src": "뉴시스",
-     "title": "5월 결혼 최진실 딸 최준희 \"행복하지 않은 곳에 머무르지 않아\"",
-     "link": "https://www.newsis.com/view/NISX20261229_0003928039"
+     "title": "'출연료 1000만원 기부' 김민, 신인상 받고 침묵 왜?",
+     "link": "https://www.newsis.com/view/NISX20261229_0003928457"
+    },
+    {
+     "src": "조선일보",
+     "title": "“당황스러워” 김민, 수상태도 논란…신인상 받고 묵언 돌발 퇴장에 갑론을박[Oh!쎈 이슈]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/30/ME3TSM3FGVTDIZRQMYZTQOBQGM/"
     }
    ]
   },
@@ -715,40 +784,7 @@
    ]
   },
   {
-   "kw": "김민경",
-   "nsrc": 4,
-   "srcs": [
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "부모 생업에 도전하는 전소미·김민경…tvN 예능 '열혈바지사장'",
-     "link": "https://www.yna.co.kr/view/AKR20261229061900005"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 김간지-김민경-허키 시바세키, '시상하러 왔어요~' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612309576H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 김원훈-김민경-전현무, '전지적 집착 시점' 사랑해 주세요 (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299532H"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 허간민-김민경-시바세키 '시상자로 왔어요!'",
-     "link": "https://www.segye.com/newsView/20261229517856"
-    }
-   ]
-  },
-  {
-   "kw": "갤럭시코",
+   "kw": "퍼레이션",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -781,7 +817,7 @@
    ]
   },
   {
-   "kw": "퍼레이션",
+   "kw": "갤럭시코",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -843,6 +879,39 @@
      "src": "한국경제",
      "title": "김영희, 'KBS 연예대상' 대상…\"경험만큼 두꺼운 책 없다\" [종합]",
      "link": "https://www.hankyung.com/article/202612273372H"
+    }
+   ]
+  },
+  {
+   "kw": "수상",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 조지아영화비평가協에서도 국제영화상 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261229005500075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 수상 행진…카프리영화제서 최우수 국제영화상",
+     "link": "https://www.yna.co.kr/view/AKR20261229002000109"
+    },
+    {
+     "src": "동아일보",
+     "title": "효연, 디지털콘텐츠상 수상 “이유 같지 않은 이유로 악플…” (MBC 방송연예대상)",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135287905/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "제로베이스원 김태래·리센느·김민, ’MBC 방송연예대상’ 신인상 수상",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135287834/1"
     }
    ]
   },
@@ -913,39 +982,6 @@
    ]
   },
   {
-   "kw": "신인상",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "제로베이스원 김태래·리센느·김민, ’MBC 방송연예대상’ 신인상 수상",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135287834/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "방송사고인 줄…‘신인상’ 받은 김민, 수상소감 한마디 없이 쿨하게 퇴장",
-     "link": "https://biz.heraldcorp.com/article/10983483"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'출연료 1000만원 기부' 김민, 신인상 받고 침묵 왜?",
-     "link": "https://www.newsis.com/view/NISX20261229_0003928457"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]이선민-구성환-김신영,'신인상 받고 싶어요'",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/29/MEZTSZLFHAYDSMLFHE3WCOBSGU/"
-    }
-   ]
-  },
-  {
    "kw": "출연료",
    "nsrc": 4,
    "srcs": [
@@ -975,6 +1011,39 @@
      "src": "뉴시스",
      "title": "김민, 출연료 1000만원 사랑의열매 전액 기부",
      "link": "https://www.newsis.com/view/NISX20261229_0003928188"
+    }
+   ]
+  },
+  {
+   "kw": "김민경",
+   "nsrc": 4,
+   "srcs": [
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "부모 생업에 도전하는 전소미·김민경…tvN 예능 '열혈바지사장'",
+     "link": "https://www.yna.co.kr/view/AKR20261229061900005"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 김간지-김민경-허키 시바세키, '시상하러 왔어요~' (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612309576H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 김원훈-김민경-전현무, '전지적 집착 시점' 사랑해 주세요 (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299532H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 허간민-김민경-시바세키 '시상자로 왔어요!'",
+     "link": "https://www.segye.com/newsView/20261229517856"
     }
    ]
   },
@@ -1074,39 +1143,6 @@
      "src": "한국경제",
      "title": "\"더보이즈·더비는 하나\"…KSPO돔 채운 3만4000명, 뜨거운 결속의 4일 [리뷰]",
      "link": "https://www.hankyung.com/article/202612274230H"
-    }
-   ]
-  },
-  {
-   "kw": "출격",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[2027 가요계] SM·YG·JYP 신인 출격…뉴진스 3년 만에 컴백",
-     "link": "https://www.yna.co.kr/view/AKR20261222082000005"
-    },
-    {
-     "src": "동아일보",
-     "title": "베스티·리센느 역주행 주인공들, SBS 연예대상 출격",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135287423/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "JYP·SM, 보이그룹 동시 출격…내년 1월 11일 '핫 데뷔' 예고",
-     "link": "https://www.hankyung.com/article/202612285622H"
-    },
-    {
-     "src": "SBS",
-     "title": "'나는 신이다' 김진만 EP \"PD들 목숨 걸고 2년 이상 취재\"…마약 다큐 '약한 사람들' 출격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914370&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -1305,39 +1341,6 @@
      "src": "뉴시스",
      "title": "나는 솔로 31기 옥순·영호 폭로전, 법적 책임은 없나?",
      "link": "https://www.newsis.com/view/NISX20261229_0003928405"
-    }
-   ]
-  },
-  {
-   "kw": "이병헌",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[공식] 조준영, 영화 ‘남벌’ 합류…이병헌·이동욱·고윤정과 호흡",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135287483/1"
-    },
-    {
-     "src": "SBS",
-     "title": "이병헌 빠진 BH되나…카카오엔터와의 균열에 대두된 결별설",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912991&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "11살 이병헌 아들, 아빠 키 따라잡겠다…폭풍 성장 근황 공개",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928504"
-    },
-    {
-     "src": "조선일보",
-     "title": "이병헌, 글로벌스타인데..日서 ‘이병헌 닮은꼴’ 취급 “한국에서 오셨냐고”",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/29/MI2GCMZYGJSGINDCMQ3DEZBZHA/"
     }
    ]
   }
