@@ -4154,6 +4154,14 @@ def _topic_more(g, GN, top, n=3, hubs=None):
         return ''
 
 
+MOVED_1229 = {   # 2026-12-29 접수가 끝난 시험 달력 쪽과 가이드로 합친 위키 문서 → 지금 맞는 글로 넘긴다(noindex+canonical). 되돌리려면 줄을 지우고 wiki_data 의 hold 를 뺀다
+    **{f'/exam/mma-select-2027-{n}/': '/money/guide/military-enlistment-2027-date-selection-schedule/' for n in (1, 2, 3)},
+    '/exam/mma-physical-2026/': '/money/guide/military-physical-exam-2027-self-select-jan-7-schedule/',
+    '/exam/mma-recruit-army-tech-admin-2027-03/': '/money/guide/army-technical-admin-2027-march-recruit-schedule-score-guide/',
+    '/exam/mma-recruit-army-together-2027-03/': '/money/guide/military-enlistment-2027-date-selection-schedule/',
+    **{f'/exam/mma-recruit-{n}/': '/money/guide/air-force-technical-specialist-2027-march-recruit-schedule-guide/' for n in ('navy-2027-03', 'airforce-general-1', 'airforce-general-2')},
+    **{f'/wiki/{w}/{t}': '/money/guide/military-enlistment-2027-date-selection-schedule/' for w in ('military-enlistment-2027-third-result-fourth-schedule', 'army-general-soldier-recruitment-schedule') for t in ('', 'talk/', 'history/', 'r1/')},
+}
 ISSUE_REDIR = {   # 2026-12-15 서치콘솔 28일 노출이 남은 지난 이슈 주소 → 상시 가이드
     'insurance-rates-2027-1104': '/money/guide/insurance-rates-2027-table/',
     'jongbuse-deduction-14-billion-one-house-1108': '/money/guide/comprehensive-real-estate-tax-rates-exemption/',
@@ -4517,6 +4525,11 @@ def class_pages():
         urls += exam.pages(page)
     except Exception as _e:
         print('시험 허브 건너뜀(사이트는 계속)', repr(_e)[:120])
+    for _mp, _mt in MOVED_1229.items():
+        page(_mp, '새 글로 이동', '이 쪽은 최신 내용으로 다시 쓴 글로 옮겼습니다.',
+             f'<meta http-equiv="refresh" content="0; url={_mt}"><p>이 쪽은 최신 내용으로 다시 쓴 <a href="{_mt}">새 글</a>로 옮겼습니다.</p>',
+             [('홈', '/')], noindex=True, canon=_mt)
+        NOINDEX.add(_mp)
     try:   # 2026-11-21 시험 글 모음(/exam/articles/): 기존 글 주소 유지, 시험별로 묶어 보여 줌
         import exam_articles
         urls += exam_articles.pages(page)
