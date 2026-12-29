@@ -98,14 +98,14 @@ THEMES.append(('study', '공부 계획', '🏃', '#b45309', '/study/', [('/study
 THEMES = [t for t in THEMES if t[0] != 'life']
 THEMES.append(('park', '자기개발', '🎓', '#4338ca', '/park/', [('/park/', '수업 홈'), ('/park/#start', '하네스 시작'), ('/park/archive/', '운영 기록'), ('/dev/', '개발 지식')], ['/park/']))
 THEMES.append(('diet', '다이어트', '🥗', '#16a34a', '/diet/', [('/diet/', '다이어트 허브'), ('/diet/meal/', '레시피 식단표'), ('/diet/workout/', '운동 사이클'), ('/diet/workout/#log', '기록'), ('/money/guide/meal-calorie-per-meal/', '식사 칼로리 가이드')], ['/diet/']))
-THEMES.append(('exam', '시험 정보', '📝', '#1d4ed8', '/exam/', [('/exam/', '시험 일정'), ('/exam/bank/', '문제은행'), ('/exam/articles/', '시험 글'), ('/contest/', '공모전'), ('/diet/', '식단')], ['/exam/', '/me/']))   # 2026-11-25 사용자 「메인은 수험」「교육 집중 개편」
+THEMES.append(('exam', '시험 정보', '📝', '#1d4ed8', '/exam/', [('/exam/', '시험 일정'), ('/exam/bank/', '문제은행'), ('/exam/articles/', '시험 글')], ['/exam/', '/me/']))   # 2026-11-25 사용자 「메인은 수험」「교육 집중 개편」
 THEMES = [next(t for t in THEMES if t[0] == k) for k in ('exam', 'study', 'today', 'recipe', 'watch', 'apply', 'contest', 'event', 'issue', 'money', 'game', 'plaza', 'diet', 'ai', 'wiki', 'park')]
 
 
 # 2026-11-05 모바일 점검: 생활 가이드·계산기·고민 해결 글에 「애널리스트 종합·전문가 코멘트」 하위 메뉴가 떠서, 이 주소들은 가이드용 하위 메뉴를 쓴다
 GUIDE_SUB = [('/money/guide/', '생활 가이드'), ('/qa/', '고민 해결'), ('/money/tools/salary/', '계산기'), ('/wiki/', '위키')]
 GUIDE_SUB_PX = ('/money/guide/', '/money/tools/', '/qa/')
-GN_MAIN = ('money', 'exam', 'contest', 'issue', 'wiki')   # 2026-12-23 애드센스 고도화: 방문의 대부분인 생활 가이드를 맨 앞으로, 주제를 5개로 줄이고 이름을 뜻이 바로 보이게(자기개발·식단·게임은 「전체」에서)
+GN_MAIN = ('money', 'exam', 'wiki')   # 2026-12-23 애드센스 고도화: 방문의 대부분인 생활 가이드를 맨 앞으로, 주제를 5개로 줄이고 이름을 뜻이 바로 보이게(자기개발·식단·게임은 「전체」에서)
 GN_MAIN_1125 = ('park', 'exam', 'issue', 'contest', 'diet', 'wiki')   # 2026-11-25 수험 개편: 시험·이슈·스펙·식단·위키(생활 가이드·보험·세금 등은 위키로)
 GN_MAIN_OLD = ('money', 'issue', 'contest', 'apply')   # 헤더에 항상 보이는 주요 주제(나머지는 「전체」). 2026-11-10 방문 기록 순: 생활 가이드(들어오는 글의 44%) → 이슈 → 공모전 → 지원금. 위키(11월 방문자 5명)는 「전체」로
 GN_HOME = {'park': '/park/', 'money': '/money/guide/', 'issue': '/issue/', 'exam': '/exam/'}
@@ -119,7 +119,7 @@ def GN_HTML(TH):
     items = ''.join(f'<a href="{GN_HOME.get(k, by[k][4])}"{" class=on aria-current=page" if k == cur else ""}>{GN_LABEL.get(k, by[k][1])}</a>' for k in GN_MAIN if k in by)
     if PLAT:
         items = f'<a href="/park/"{" class=on aria-current=page" if cur == "park" else ""}>수업</a><a href="/ruri/">루리 줍줍</a>' + items
-    return (f'<nav class="gn" aria-label="주요 주제">{items}<a href="/about/">소개</a>{(f'<span class="gn-cur" aria-current="page">{by[cur][2]} {by[cur][1]}</span>' if cur and cur not in GN_MAIN and cur in by and not (PLAT and cur == 'park') else '')}</nav>'
+    return (f'<nav class="gn" aria-label="주요 주제">{items}<a href="/money/tools/">계산기</a><a href="/about/">소개</a>{(f'<span class="gn-cur" aria-current="page">{by[cur][2]} {by[cur][1]}</span>' if cur and cur not in GN_MAIN and cur in by and not (PLAT and cur == 'park') else '')}</nav>'
             '<a class="hd-s" href="/#hq" aria-label="찾아봐"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span>검색</span></a>')
 
 
@@ -399,7 +399,7 @@ _GB_F = os.path.join(HERE, 'googlebot_noindex_1221.txt')
 GB_NOINDEX = {l.strip() for l in open(_GB_F, encoding='utf-8') if l.strip()} if os.path.exists(_GB_F) else set()
 
 
-HIDE_PX = ('/contest/', '/c/', '/cat/', '/apply/', '/a/', '/event/', '/fridge/', '/analyst/', '/price/', '/games/', '/game/', '/issue/', '/trend/', '/news/', '/hot/', '/talk/', '/kw/', '/review/', '/today/', '/mag/', '/satire/')
+HIDE_PX = ('/contest/', '/c/', '/cat/', '/apply/', '/a/', '/event/', '/fridge/', '/analyst/', '/price/', '/games/', '/game/', '/issue/', '/trend/', '/news/', '/hot/', '/talk/', '/kw/', '/review/', '/today/', '/mag/', '/satire/', '/lab/', '/prep/', '/widget/', '/qa/', '/class/', '/devtrend/', '/park/', '/evergreen/', '/dev/', '/devlog/', '/ailog/', '/diet/', '/more/', '/all/', '/pick/', '/map/')
 
 _DEL_F = os.path.join(HERE, 'deleted_pages_1223.txt')
 # 2026-12-23 사용자 승인(애드센스 고도화 「방문 있는 쪽만 남기고 삭제」): 30일 방문 0인 자동 생성 페이지(레시피 상세·게임 DB·수상 연구소·/v/) 1,720쪽을 만들지 않고 지운다. 링크는 글자만 남긴다. 되살리려면 파일에서 줄을 지움
@@ -511,9 +511,9 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 {body}{PAGE_INTRO.get(path, '')}
 </main>
 <footer class="ft"><div class="w ft-in"><div class="ft-top"><div class="ft-b">{('<b>가난한 박과장</b><p>퇴근 후 AI로 서비스를 만드는 사이트입니다. 문서 모음은 「박과장 위키」입니다.</p>' if PLAT else '<b>가난한 박과장</b><p>시험 일정·자격증·생활 돈 정보를 공식 출처 기준으로 정리합니다. 문서 모음은 「박과장 위키」입니다.</p>')}<p class="ft-m">문의 <a href="mailto:{MAIL}">{MAIL}</a>{"" if PARTNER == MAIL else f' · 제휴 <a href="mailto:{PARTNER}">{PARTNER}</a>'}</p></div>
-<nav class="ft-g" aria-label="사이트 메뉴">{('<div><b>가난한 박과장</b><a href="/park/#start">하네스 시작</a><a href="/park/">사례 찾기</a><a href="/park/archive/">운영 기록</a><a href="/dev/">개발 지식</a></div>' if PLAT else '')}<div><b>읽을거리</b><a href="/issue/">이슈</a><a href="/money/guide/">생활 가이드</a><a href="/analyst/">애널리스트</a><a href="/fridge/">레시피</a></div>
-<div><b>기회 찾기</b><a href="/apply/">지원금·청약</a><a href="/contest/">공모전</a><a href="/exam/">시험 일정·컷</a><a href="/exam/bank/">시험 문제은행</a></div>
-<div><b>도구·탐색</b><a href="/wiki/">박과장 위키</a><a href="/money/tools/salary/">계산기</a><a href="/money/guide/2027-tables-hub/">2027 기준표</a></div>
+<nav class="ft-g" aria-label="사이트 메뉴">{('<div><b>가난한 박과장</b><a href="/park/#start">하네스 시작</a><a href="/park/">사례 찾기</a><a href="/park/archive/">운영 기록</a><a href="/dev/">개발 지식</a></div>' if PLAT else '')}<div><b>생활 제도</b><a href="/money/guide/">생활 가이드</a><a href="/money/guide/2027-tables-hub/">2027 기준표</a><a href="/money/tools/">계산기</a></div>
+<div><b>시험</b><a href="/exam/">시험 일정</a><a href="/exam/bank/">시험 문제은행</a><a href="/exam/articles/">시험 글</a></div>
+<div><b>더 보기</b><a href="/wiki/">박과장 위키</a><a href="/guide/">신청 절차</a><a href="/contest/">공모전</a></div>
 <div><b>운영 정보</b><a href="/about/">소개·만드는 방식</a><a href="/corrections/">정정 기록</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></div></nav></div>
 {('<p class="ft-c"><span>외부 채널</span> ' + comm_btns() + '</p>') if COMM_LINKS else ''}
 <p class="ft-n">공고·보도·공개 자료를 AI로 모아 정리했습니다. 정확한 내용은 공식 공고에서 확인하세요. 일부 링크에는 쿠팡 파트너스 수수료가 붙습니다. © 2026 {'가난한 박과장'} · sungprofile.cloud</p></div></footer>{CL_CSS if COMM_LINKS else ''}
@@ -7776,8 +7776,8 @@ def statics(nl, ne):
 <h2 id="ai">AI를 어디에 쓰나요</h2><p>자료 수집, 초안, 표와 계산, 사이트 제작에 AI(Anthropic Claude)를 씁니다. 운영자는 다룰 주제와 작성 기준을 정하고 오류 제보를 처리합니다. 모든 글을 사람이 한 편씩 검토하지는 않으므로 틀린 곳이 있을 수 있습니다. 신청이나 납부 전에는 글에 적힌 공식 출처를 함께 확인해 주세요.</p>
 <h2 id="limits">다루지 않는 것</h2><p>사건·사고와 사생활, 확인되지 않은 소문은 다루지 않습니다. 투자 권유나 주가 예측도 하지 않습니다.</p>
 <h2 id="corrections">틀린 내용을 고치는 방법</h2><p><a href="mailto:{MAIL}">{MAIL}</a>로 글 주소와 틀린 부분을 알려 주세요. 근거를 확인해 고치고 <a href="/corrections/">정정 기록</a>에 남깁니다.</p>
-<h2 id="collections">모아서 보여 주는 코너</h2><p>공모전 {nl}건, 지원금·청약, 경품 이벤트 {ne}건은 공개된 공고를 프로그램이 모아 마감일과 자격을 정리한 목록입니다. 공모전 {len(VER)}건은 AI가 공식 원문과 대조했고, 운영자가 직접 확인한 공고는 {len(OP_REV)}건입니다. 응모하기 전에 원문을 확인해 주세요.</p>
-<p>다른 코너: <a href="/today/">마감 임박 공고</a> · <a href="/event/">경품 이벤트</a> · <a href="/price/">최저가 찾기</a> · <a href="/games/">웹게임</a> · <a href="/ailog/">AI 제작 기록</a> · <a href="/analyst/rsi/">RSI 현황표</a> · <a href="/all/">전체 메뉴</a></p>
+<h2 id="collections">모아서 보여 주는 코너</h2><p>공모전, 지원금, 경품 목록은 공개된 공고를 프로그램이 모아 정리한 것입니다. 운영자가 하나씩 확인한 목록이 아니므로 응모하기 전에 원문을 확인해 주세요.</p>
+<p>다른 코너: <a href="/issue/">시험 뉴스</a> · <a href="/apply/">지원금·청약</a> · <a href="/fridge/">레시피</a> · <a href="/analyst/">애널리스트</a> · <a href="/today/">마감 임박 공고</a> · <a href="/event/">경품 이벤트</a> · <a href="/price/">최저가 찾기</a> · <a href="/games/">웹게임</a> · <a href="/ailog/">AI 제작 기록</a> · <a href="/analyst/rsi/">RSI 현황표</a> · <a href="/all/">전체 메뉴</a></p>
 <h2 id="ads">광고와 수익</h2><p>운영비를 마련하려고 광고와 쿠팡 파트너스 링크를 씁니다. 광고주는 글 내용에 관여하지 않습니다. 자세한 내용은 <a href="/privacy/">개인정보처리방침</a>에 있습니다.</p>
 <h2 id="updates">바뀐 내용</h2><ul class="chk"><li><b>2026-12-29</b> 2027년 공무원·군인 봉급과 수당 글을 국무회의 통과 내용으로 고치고, 휴대폰에서 표가 한눈에 보이게 바꿨습니다.</li><li><b>2026-12-24</b> 한 주제를 여러 편으로 나눠 둔 글을 한 편씩으로 합쳤습니다.</li><li><b>2026-11-27</b> 사이트 이름을 「가난한 박과장」으로 바꿨습니다.</li></ul>'''
     page('/about/', '소개', '가난한 박과장은 급여·4대보험·세금·복지 제도와 시험 일정을 법령과 공식 공고에서 찾아 정리하는 개인 사이트입니다. 운영자, 글 만드는 방식과 AI 사용 범위, 정정 방법을 적었습니다.', _new_about, [('가난한 박과장', '/'), ('소개', '/about/')])

@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-29 15:00",
+ "updated": "2026-12-29 16:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -8715,19 +8715,6 @@
    "expires": ""
   },
   {
-   "query": "반려견 한 달 비용 계산기",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/pet-dog-monthly-cost/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "소액결제 환불",
    "tier": "장기",
    "signal": [
@@ -8789,19 +8776,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/eitc-payment-date-apply/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "카드 할부 항변권·부정사용 책임",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/card-installment-dispute/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -8884,19 +8858,6 @@
    "expires": ""
   },
   {
-   "query": "부모급여·아동수당",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/parent-benefit-child-allowance/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "겨울 전기·가스 요금 감면",
    "tier": "장기",
    "signal": [
@@ -8971,19 +8932,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/housing-pension/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "IRP 중도인출·수령",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/irp-withdraw/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -9586,32 +9534,6 @@
    "expires": ""
   },
   {
-   "query": "대출 중도상환수수료",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/prepayment-fee/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "장례 절차와 장제비 지원",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/funeral-support/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "청약 당첨 후 절차",
    "tier": "장기",
    "signal": [
@@ -9621,19 +9543,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/subscription-after-win/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "육아휴직 신청 절차",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/childcare-leave-procedure/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -9664,19 +9573,6 @@
    "expires": ""
   },
   {
-   "query": "온라인 쇼핑 청약철회(7일 환불)와 제한 사유",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/online-purchase-withdrawal/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "연장·야간·휴일근로 가산수당",
    "tier": "장기",
    "signal": [
@@ -9686,19 +9582,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/overtime-night-holiday-pay/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "회사 망해 임금 못 받았을 때 체당금(대지급금)",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/wage-claim-guarantee-fund/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -9777,19 +9660,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/car-tax-late-payment/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "근로계약서 미작성 대응",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/no-written-contract-response/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -9885,19 +9755,6 @@
    "expires": ""
   },
   {
-   "query": "휴게시간과 근로시간 한도 (주 52시간)",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/break-time-working-hours-limit/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "내용증명 보내는 법과 효력",
    "tier": "장기",
    "signal": [
@@ -9989,19 +9846,6 @@
    "expires": ""
   },
   {
-   "query": "당 줄이기와 조미료 대체",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/sugar-reduction-seasoning-swap/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "걷기 운동량과 소모 칼로리",
    "tier": "장기",
    "signal": [
@@ -10011,32 +9855,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/walking-exercise-calorie-burn/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "체중 감량 속도 공식 권고와 체중 유지",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/weight-loss-pace-and-yoyo/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "하루 필요 에너지(유지 칼로리) 계산법과 산출식",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/energy-requirement-estimation-formula/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -10054,32 +9872,6 @@
    "expires": ""
   },
   {
-   "query": "오래 지속할 수 있는 식단의 공식 기준",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/korean-dietary-guidelines-sustainable-meals/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "저탄고지 식단과 한국인 섭취기준 비교",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/low-carb-high-fat-vs-korean-standard/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "오트밀 영양과 보관·소비기한",
    "tier": "장기",
    "signal": [
@@ -10089,19 +9881,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/oatmeal-nutrition-and-expiry/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "올바른 걷기 자세와 시작 방법",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/walking-posture-and-start-guide/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -10171,19 +9950,6 @@
    "expires": ""
   },
   {
-   "query": "한부모가족 지원 2026",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/single-parent-family-support/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "증여세 신고 방법",
    "tier": "장기",
    "signal": [
@@ -10223,19 +9989,6 @@
    "expires": ""
   },
   {
-   "query": "암보험·치아보험 면책기간과 감액기간",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/cancer-dental-insurance-waiting-period/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "종합소득세 신고 대상·세율표·신고 기한",
    "tier": "장기",
    "signal": [
@@ -10245,32 +9998,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/comprehensive-income-tax-rates-filing/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "주택 임대차 계약서 양식과 특약 확인",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/lease-contract-form-special-terms/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "펫보험 가입 조건과 청구 서류",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/pet-insurance-enrollment-claim/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -10366,58 +10093,6 @@
    "expires": ""
   },
   {
-   "query": "국민연금 유족연금",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/nps-survivor-pension/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "공공임대 입주자격",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/public-rental-housing-eligibility/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "임신·출산 진료비 바우처",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/pregnancy-medical-voucher/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "행복주택",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/happy-housing-apply/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "계약 만료 통보·중도해지",
    "tier": "장기",
    "signal": [
@@ -10440,19 +10115,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/commercial-lease-protection-limit/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "종신보험 해지·연금전환·유동화",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/whole-life-insurance-surrender-annuity/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -10492,19 +10154,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/debt-extinctive-prescription-period/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "연금저축 중도인출",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/pension-savings-withdrawal-cancel/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -10639,19 +10288,6 @@
    "expires": ""
   },
   {
-   "query": "중고차 하자 보증·환불",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/used-car-defect-warranty-refund/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "중고거래 사기 신고 순서",
    "tier": "장기",
    "signal": [
@@ -10704,19 +10340,6 @@
    "expires": ""
   },
   {
-   "query": "착오송금 반환",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/mistaken-transfer-return-service/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "등기부 보는 법",
    "tier": "장기",
    "signal": [
@@ -10753,19 +10376,6 @@
    "status": "작성",
    "page": "/money/guide/health-premium-arrears-installment-benefit-limit/",
    "registered": "2026-12-25",
-   "expires": ""
-  },
-  {
-   "query": "아파트 하자보수 청구",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/apartment-defect-warranty-claim-period/",
-   "registered": "2026-11-03",
    "expires": ""
   },
   {
@@ -10830,19 +10440,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/payslip-issuance-obligation-check/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "수습 기간 규칙",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/probation-period-wage-dismissal-rules/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -10986,19 +10583,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/late-filing-amended-return-penalty-tax/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "연금저축 계좌이전",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/pension-savings-account-transfer-tax-rules/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -11328,19 +10912,6 @@
    "expires": ""
   },
   {
-   "query": "가족관계증명서 발급",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/family-relation-certificate-issue-online/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "사망신고·안심상속",
    "tier": "장기",
    "signal": [
@@ -11376,19 +10947,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/car-scrap-deregistration-process/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "장애인 주차표지",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/disabled-parking-permit-issue-apply/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -11454,19 +11012,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/scaling-nhis-coverage-once-a-year/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "The 경기패스 환급",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/gyeonggi-pass-refund-rate-apply/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -11614,19 +11159,6 @@
    "expires": ""
   },
   {
-   "query": "새희망홀씨 조건",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/saehuimang-hongssi-loan-conditions/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "알바 4대보험",
    "tier": "장기",
    "signal": [
@@ -11640,19 +11172,6 @@
    "expires": ""
   },
   {
-   "query": "숨은 보험금 찾기",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/hidden-insurance/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "국민연금 반환일시금·납부예외",
    "tier": "장기",
    "signal": [
@@ -11662,19 +11181,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/nps-refund-lump-sum/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "국민연금 기금 수익률과 연금 지급",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/nps-fund-loss-pension/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -11753,19 +11259,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/move-in-report/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "다문화가족 지원 2026",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/multicultural-family-support/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -11857,19 +11350,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/driver-license-reissue-lost-online/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "독감 무료접종",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/flu-vaccine/",
    "registered": "2026-11-03",
    "expires": ""
   },
@@ -12095,19 +11575,6 @@
    "expires": ""
   },
   {
-   "query": "실업크레딧 신청",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/unemployment-credit-apply/",
-   "registered": "2026-11-05",
-   "expires": ""
-  },
-  {
    "query": "문화누리카드 신청",
    "tier": "장기",
    "signal": [
@@ -12143,19 +11610,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/cold-wave-warning-criteria-shelter/",
-   "registered": "2026-11-05",
-   "expires": ""
-  },
-  {
-   "query": "보일러 가동 전 점검",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/boiler-fire-co-poisoning-checklist/",
    "registered": "2026-11-05",
    "expires": ""
   },
@@ -12221,32 +11675,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/fire-ems-assault-penalty-119/",
-   "registered": "2026-11-05",
-   "expires": ""
-  },
-  {
-   "query": "촉법소년 절도 절차",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/juvenile-theft-protective-case-procedure/",
-   "registered": "2026-11-05",
-   "expires": ""
-  },
-  {
-   "query": "계산 안 한 물건 합의금",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/store-shoplifting-settlement-demand/",
    "registered": "2026-11-05",
    "expires": ""
   },
@@ -12576,19 +12004,6 @@
    "expires": ""
   },
   {
-   "query": "오피스텔 주택 수",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/officetel-housing-count-acquisition-transfer-subscription/",
-   "registered": "2026-11-06",
-   "expires": ""
-  },
-  {
    "query": "수능 수험표 분실",
    "tier": "장기",
    "signal": [
@@ -12810,32 +12225,6 @@
    "expires": ""
   },
   {
-   "query": "생애최초 특별공급",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/special-supply-first-home/",
-   "registered": "2026-11-06",
-   "expires": ""
-  },
-  {
-   "query": "신생아 특별공급",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/special-supply-newborn-priority/",
-   "registered": "2026-11-06",
-   "expires": ""
-  },
-  {
    "query": "신혼희망타운 자격·대출",
    "tier": "장기",
    "signal": [
@@ -12858,19 +12247,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/subscription-rewin-restriction-period/",
-   "registered": "2026-11-06",
-   "expires": ""
-  },
-  {
-   "query": "분양권 전매제한·거주의무",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/resale-restriction-residence-obligation/",
    "registered": "2026-11-06",
    "expires": ""
   },
@@ -13027,19 +12403,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/annual-leave-pay-calculation-payment/",
-   "registered": "2026-11-06",
-   "expires": ""
-  },
-  {
-   "query": "주휴수당 조건·계산",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/weekly-holiday-pay-conditions-calculation/",
    "registered": "2026-11-06",
    "expires": ""
   },
@@ -13369,19 +12732,6 @@
    "expires": ""
   },
   {
-   "query": "기초연금 부부감액",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/basic-pension-couple-reduction-nps-linkage/",
-   "registered": "2026-11-06",
-   "expires": ""
-  },
-  {
    "query": "의료급여 의뢰서·연장승인",
    "tier": "장기",
    "signal": [
@@ -13404,19 +12754,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/beotimmok-loan-property-change-move/",
-   "registered": "2026-11-06",
-   "expires": ""
-  },
-  {
-   "query": "신생아 특례대출 대환·조건",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/newborn-special-loan-refinance-conditions/",
    "registered": "2026-11-06",
    "expires": ""
   },
@@ -13587,19 +12924,6 @@
    "status": "작성",
    "page": "/money/guide/four-insurance-loss-report-late-cancel/",
    "registered": "2026-12-29",
-   "expires": ""
-  },
-  {
-   "query": "실업급여 신청 시기",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/unemployment-apply-deadline-missed-12-months/",
-   "registered": "2026-11-10",
    "expires": ""
   },
   {
@@ -13963,19 +13287,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/after-suneung-license-parttime-rules/",
-   "registered": "2026-11-13",
-   "expires": ""
-  },
-  {
-   "query": "블랙프라이데이 환불 기준",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/black-friday-refund-withdrawal-rules/",
    "registered": "2026-11-13",
    "expires": ""
   },
@@ -14535,19 +13846,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/bankbook-loss-reissue-how-to-guide/",
-   "registered": "2026-12-03",
-   "expires": ""
-  },
-  {
-   "query": "개인정보 유출 조회·쿠팡 유출 대처",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/personal-data-breach-check-coupang-response-guide/",
    "registered": "2026-12-03",
    "expires": ""
   },
@@ -15215,19 +14513,6 @@
    "expires": ""
   },
   {
-   "query": "2027 만 3~5세 무상교육·보육",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/free-education-childcare-age-3-5-2027/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
    "query": "기초연금 1~3월 소급",
    "tier": "장기",
    "signal": [
@@ -15289,19 +14574,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/foreign-service-candidate-exam-2027-schedule-guide/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
-   "query": "2027 9급 필기합격·면접·최종발표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/grade9-2027-written-pass-interview-final-date-guide/",
    "registered": "2026-12-09",
    "expires": ""
   },
@@ -15445,19 +14717,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/workplace-health-checkup-employer-duty-guide/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
-   "query": "일출 시각 고도 보정",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/sunrise-time-altitude-correction-kasi-guide/",
    "registered": "2026-12-09",
    "expires": ""
   },
@@ -15627,45 +14886,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/korail-delay-compensation-refund-guide/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
-   "query": "어린이 독감 2회 접종",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/child-flu-vaccine-two-doses-2026-2027/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
-   "query": "임신부 독감 무료접종",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/pregnant-flu-vaccine-free-2026-2027/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
-   "query": "신생아 입원비 면제·미숙아 지원",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/newborn-inpatient-copay-exemption-premature-support/",
    "registered": "2026-12-09",
    "expires": ""
   },
@@ -16307,19 +15527,6 @@
    "expires": ""
   },
   {
-   "query": "통신분쟁조정 신청",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/telecom-dispute-mediation-tdrc-142246/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
    "query": "2027 설 선물 청탁금지법 한도",
    "tier": "장기",
    "signal": [
@@ -16476,19 +15683,6 @@
    "expires": ""
   },
   {
-   "query": "희귀질환자 의료비 지원 2027 개편",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/rare-disease-medical-expense-support-2027-dependent-rule-abolished/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "4시간 근무 휴게시간 생략",
    "tier": "장기",
    "signal": [
@@ -16541,19 +15735,6 @@
    "expires": ""
   },
   {
-   "query": "문화가 있는 날 매주 수요일 혜택",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/culture-day-every-wednesday-benefits-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "2027 정시 박람회",
    "tier": "장기",
    "signal": [
@@ -16576,19 +15757,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/jeongsi-2027-school-violence-deduction-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "사탐런 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/suneung-2027-social-studies-shift-satamrun-guide/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -16892,19 +16060,6 @@
    "expires": ""
   },
   {
-   "query": "반딧불이버스 노선·시간",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/firefly-night-bus-gangnam-hongdae-route-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "서울 올빼미버스 노선·시간",
    "tier": "장기",
    "signal": [
@@ -16944,19 +16099,6 @@
    "expires": ""
   },
   {
-   "query": "국민연금 출산 크레딧 둘째 15개월",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/nps-childbirth-credit-second-child-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "외래진료 연 300회 초과 본인부담 90%",
    "tier": "장기",
    "signal": [
@@ -16992,19 +16134,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/apartment-remodeling-consent-70-percent-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "정보보호 공시 의무 대상 확대",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/information-security-disclosure-expansion-2027/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -17126,19 +16255,6 @@
    "expires": ""
   },
   {
-   "query": "주택 인허가·착공·준공·거래량 통계",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/housing-supply-permits-starts-transactions-october-2026-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "5등급 차량 운행제한(계절관리제)",
    "tier": "장기",
    "signal": [
@@ -17213,32 +16329,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/hope-2027-sharing-campaign-love-thermometer-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "카드포인트 지역화폐 전환",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/card-point-local-currency-conversion-2027-may-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "안 쓰는 계좌 해지·잔고이전",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/small-dormant-account-close-balance-transfer-guide/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -17620,19 +16710,6 @@
    "expires": ""
   },
   {
-   "query": "ETIAS 시행 시기·수수료",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/etias-start-date-2027-fee-20-euro-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "자동출입국심사 이용 대상·등록",
    "tier": "장기",
    "signal": [
@@ -17724,19 +16801,6 @@
    "expires": ""
   },
   {
-   "query": "고령자 계속고용장려금 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/senior-continued-employment-incentive-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "고령자 고용지원금 2027 신규 신청",
    "tier": "장기",
    "signal": [
@@ -17776,19 +16840,6 @@
    "expires": ""
   },
   {
-   "query": "직업훈련 생계비 대부",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/vocational-training-living-loan-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "재취업지원서비스 500인 확대",
    "tier": "장기",
    "signal": [
@@ -17798,45 +16849,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/reemployment-support-service-500-workers-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "중장년내일센터 이용법",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/middle-aged-naeil-center-programs-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "요양보호사 내일배움카드 국비",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/care-worker-training-naeil-card-refund-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "내일배움카드 특별훈련수당",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/naeil-card-special-training-allowance-2027/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -17893,32 +16905,6 @@
    "expires": ""
   },
   {
-   "query": "의료급여 2027 달라지는 점",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/medical-aid-caregiver-cost-checkup-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "제4차 기초생활보장 종합계획 요약",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/basic-livelihood-4th-plan-2027-2029-summary/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "한부모 아동양육비 2027 중위소득 66%",
    "tier": "장기",
    "signal": [
@@ -17928,32 +16914,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/single-parent-child-support-2027-income-66-percent/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "청소년한부모 아동양육비 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/teen-single-parent-child-support-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "발달재활서비스 2027 소득기준",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/developmental-rehab-voucher-2027-income-table/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -18032,19 +16992,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/fishery-direct-payment-2026-december-payout/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "지역사랑상품권 2027 명절 특별할인",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/local-love-gift-certificate-2027-holiday-special-discount/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -18543,19 +17490,6 @@
    "expires": ""
   },
   {
-   "query": "경기 기후보험 한랭질환 청구",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/gyeonggi-climate-insurance-cold-illness-claim-2026-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "청소년 모두의카드 교통비 환급",
    "tier": "장기",
    "signal": [
@@ -18621,32 +17555,6 @@
    "expires": ""
   },
   {
-   "query": "초3 방과후 프로그램 이용권",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/afterschool-program-voucher-grade3-500k-grade4-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "방과후 자유수강권 신청 자격",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/afterschool-free-tuition-voucher-eligibility-600k-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "교육급여 바우처 신청 기한",
    "tier": "장기",
    "signal": [
@@ -18682,19 +17590,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/child-meal-card-winter-vacation-seoul-10000won/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "초등 1인 1예술·스포츠 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/one-art-one-sport-elementary-2027-vacation-tutoring/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -18764,19 +17659,6 @@
    "expires": ""
   },
   {
-   "query": "2027 노동절 쉬는 날·대체공휴일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/labor-day-2027-may-1-saturday-substitute-holiday-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "2027 제헌절 공휴일·대체공휴일",
    "tier": "장기",
    "signal": [
@@ -18786,19 +17668,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/constitution-day-2027-holiday-july-17-substitute-july-19/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "2027 연차 계획·징검다리 연휴",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/annual-leave-plan-2027-bridge-holidays-max-rest/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -18864,32 +17733,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/january-2027-tax-deadline-calendar-business-car/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "2027 대체공휴일 회사 쉬나요",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/substitute-holiday-2027-company-paid-work-pay/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "2027 현충일 대체공휴일 여부",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/memorial-day-2027-sunday-no-substitute-holiday-rules/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -19020,19 +17863,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/youth-worker-qualification-2027-jan-1-reform-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "상병수당 지급액",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/sickness-benefit-daily-amount-pilot-2027-guide/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -19518,19 +18348,6 @@
    "expires": ""
   },
   {
-   "query": "2027 최저임금 위반 확인·처벌",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/minimum-wage-2027-violation-check-penalty-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "2027년 1월 장애인 고용부담금 부담기초액",
    "tier": "장기",
    "signal": [
@@ -19570,19 +18387,6 @@
    "expires": ""
   },
   {
-   "query": "공무원 응시연령·결격사유",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/civil-servant-exam-age-limit-disqualification-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "7·9급 공채 채용 절차",
    "tier": "장기",
    "signal": [
@@ -19618,32 +18422,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/just-dream-food-support-2027-300-sites/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "산후도우미 소득 기준표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/maternal-newborn-health-care-income-table-2026/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "가임력 검사비 지원",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/fertility-check-support-20-49-ages/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -20220,32 +18998,6 @@
    "expires": ""
   },
   {
-   "query": "2027 부처님오신날 연차",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/buddha-birthday-2027-may-13-thursday-leave-plan/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 어린이날 연차",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/childrens-day-2027-may-5-wednesday-leave-plan/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "2027 삼일절 연휴",
    "tier": "장기",
    "signal": [
@@ -20255,32 +19007,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/samiljeol-2027-march-1-monday-three-day-weekend/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 광복절 대체공휴일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/liberation-day-2027-august-16-substitute-holiday/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 개천절 한글날 대체공휴일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/gaecheonjeol-hangul-day-2027-october-4-11-substitute-holidays/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -20307,19 +19033,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/new-year-2027-january-1-friday-december-31-leave/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 요일별 공휴일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/monday-public-holidays-2027-weekday-holiday-table/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -20532,19 +19245,6 @@
    "expires": ""
   },
   {
-   "query": "독감 유행주의보 치료제 급여",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/influenza-2026-2027-advisory-antiviral-coverage/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "국가장학금 가나다라마 구간 금액",
    "tier": "장기",
    "signal": [
@@ -20737,19 +19437,6 @@
    "status": "작성",
    "page": "/money/guide/2027-born-jan-june-childcare-benefit-retroactive-table/",
    "registered": "2026-12-25",
-   "expires": ""
-  },
-  {
-   "query": "육아휴직 급여 총액 계산",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/parental-leave-pay-total-2027-12-18-months-calc/",
-   "registered": "2026-12-11",
    "expires": ""
   },
   {
@@ -20961,19 +19648,6 @@
    "expires": ""
   },
   {
-   "query": "예비군 훈련참가비 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/reserve-training-pay-2027-table/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "예비군 연차별 훈련 시간",
    "tier": "장기",
    "signal": [
@@ -20983,19 +19657,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/reserve-training-hours-by-year-2027-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "예비군 훈련 연기 방법",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/reserve-training-postpone-howto-2027/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -21026,19 +19687,6 @@
    "expires": ""
   },
   {
-   "query": "입영 연기 방법",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/enlistment-postponement-howto-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "병역판정검사 2027",
    "tier": "장기",
    "signal": [
@@ -21048,19 +19696,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/military-physical-exam-2027-age20-enlist-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 국방예산 장병·예비군 처우",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/defense-budget-2027-soldier-reserve-benefits-table/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -21208,45 +19843,6 @@
    "expires": ""
   },
   {
-   "query": "주민등록증 최초 발급 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/resident-id-first-issue-2010-born-2027-period-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "재혼가정 등본 표기 2026.10.29",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/remarried-family-certificate-segwon-donggeoin-2026-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "여권 사진 규격 2026",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/passport-photo-spec-3-5x4-5-6months-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "개명신고 가족관계등록",
    "tier": "장기",
    "signal": [
@@ -21256,19 +19852,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/name-change-report-1month-family-register-passport-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "주민등록 신고 과태료 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/resident-registration-lost-card-fines-calendar-2027-guide/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -21286,19 +19869,6 @@
    "expires": ""
   },
   {
-   "query": "지방세 납부지연 가산세 계산",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/local-tax-late-payment-surcharge-calc-3-percent-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "주민세 개인분 제외 대상",
    "tier": "장기",
    "signal": [
@@ -21312,19 +19882,6 @@
    "expires": ""
   },
   {
-   "query": "주민세 종업원분·사업소분",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/resident-tax-employee-business-site-rates-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "평창송어축제 2027 일정",
    "tier": "장기",
    "signal": [
@@ -21334,19 +19891,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/pyeongchang-trout-festival-2027-schedule-hours-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "평창송어축제 텐트낚시 예약",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/pyeongchang-trout-tent-fishing-reservation-cancel-2027-guide/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -21403,19 +19947,6 @@
    "expires": ""
   },
   {
-   "query": "인제 빙어축제 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/inje-smelt-festival-2027-schedule-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "강릉 해맞이 행사 2027",
    "tier": "장기",
    "signal": [
@@ -21438,19 +19969,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/winter-festival-2027-jan-feb-calendar-table/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 해돋이 시각 조회",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/sunrise-time-lookup-kasi-2027-new-year-guide/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -21559,32 +20077,6 @@
    "expires": ""
   },
   {
-   "query": "청년내일저축계좌",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/youth-tomorrow-savings-account-2026-30-10-1440-guide/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
-   "query": "재테크 계좌 혜택 비교",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/savings-account-tax-benefit-comparison-2027-table-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "장애인연금 부가급여 금액표 2026",
    "tier": "장기",
    "signal": [
@@ -21663,32 +20155,6 @@
    "expires": ""
   },
   {
-   "query": "동물보호법 개정 2027 시행일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/animal-protection-act-2027-10-28-changes/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "펫호텔 안 찾아가면 유기",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/pet-hotel-hospital-not-picked-up-abandonment-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "개식용 종식 2027 일정",
    "tier": "장기",
    "signal": [
@@ -21698,58 +20164,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/dog-meat-ban-2027-02-07-schedule/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "동물학대 처벌과 사육금지",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/animal-abuse-penalty-keeping-ban-5-years-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "광견병 예방접종",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/rabies-vaccination-dog-cat-yearly-2026-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "신종펫숍 규제 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/new-type-pet-shop-breeder-license-renewal-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "반려동물 교통수단 규정",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/pet-transport-train-bus-subway-car-rules-2026/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -21776,32 +20190,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/nps-premium-rate-2026-2033-yearly-table/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "국민연금 기준소득월액 상한·하한 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/nps-income-cap-6590000-floor-410000-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "상여금·성과급 4대보험 계산",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/bonus-incentive-four-insurance-deduction-2027/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -21880,45 +20268,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/korean-age-calculation-birthday-2027-examples/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "연 나이 적용 법 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/age-law-yeon-nai-exceptions-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 만 17·18·19세 출생연도",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/age-17-18-19-2027-birth-year-id-license-vote/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "띠 계산법",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/zodiac-calculation-formula-birth-year/",
    "registered": "2026-12-11",
    "expires": ""
   },
@@ -22352,32 +20701,6 @@
    "expires": ""
   },
   {
-   "query": "순경·소방사 응시연령·운전면허",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/police-firefighter-exam-age-limit-driver-license-2027-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "경찰 경력경쟁채용 순경 응시요건",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/police-career-competitive-hiring-sunkyung-requirements-2027-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "순경 2차 최종합격 발표·신임교육",
    "tier": "장기",
    "signal": [
@@ -22764,19 +21087,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/2027-nps-premium-increase-rate-10-percent/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "2027 최저임금 인상률",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/2027-minimum-wage-increase-rate-3-7-percent/",
    "registered": "2026-12-14",
    "expires": ""
   },
@@ -23275,19 +21585,6 @@
    "expires": ""
   },
   {
-   "query": "2027 4대보험 월급별 공제표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/four-insurance-2027-monthly-salary-deduction-calculator/",
-   "registered": "2026-12-15",
-   "expires": ""
-  },
-  {
    "query": "어벤져스 둠스데이 보기 전 마블 순서",
    "tier": "장기",
    "signal": [
@@ -23466,19 +21763,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/taeyeon-fly-seoul-concert-2027-01/",
-   "registered": "2026-12-16",
-   "expires": ""
-  },
-  {
-   "query": "구직촉진수당 65만원 인상",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/national-employment-support-2027-65man/",
    "registered": "2026-12-16",
    "expires": ""
   },
@@ -23717,19 +22001,6 @@
    "expires": ""
   },
   {
-   "query": "잠실 야구장 2027 이전",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/jamsil-baseball-stadium-2027-dome-relocation/",
-   "registered": "2026-12-16",
-   "expires": ""
-  },
-  {
    "query": "SCHD 배당 일정·세금",
    "tier": "장기",
    "signal": [
@@ -23752,19 +22023,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/vix-index-meaning-check-today/",
-   "registered": "2026-12-16",
-   "expires": ""
-  },
-  {
-   "query": "관리종목 지정·상장폐지 사유",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/krx-administrative-issue-designation-reasons/",
    "registered": "2026-12-16",
    "expires": ""
   },
@@ -23899,32 +22157,6 @@
    "expires": ""
   },
   {
-   "query": "연말 단체 선물 예산별",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/year-end-group-gift-ideas-budget-2026/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
-   "query": "연말 홈파티 음식 메뉴",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/year-end-party-food-menu-home/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
    "query": "현대차·기아 12월 구매 조건",
    "tier": "장기",
    "signal": [
@@ -24016,45 +22248,6 @@
    "expires": ""
   },
   {
-   "query": "중국산 전기버스 점유율·보조금",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/chinese-electric-bus-share-subsidy-accidents-2026/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
-   "query": "임영웅 스타디움 2 영화",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/im-hero-the-stadium-2-movie-guide/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
-   "query": "국가도로망 수정계획 신규 노선",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/national-road-network-plan-2026-new-routes/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
    "query": "2026 국산차 모델별 판매 순위",
    "tier": "장기",
    "signal": [
@@ -24081,19 +22274,6 @@
    "expires": ""
   },
   {
-   "query": "강백호 FA 한화 계약·보상",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/kang-baek-ho-fa-contract-2026/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
    "query": "한국은행 지방 이전 논란",
    "tier": "장기",
    "signal": [
@@ -24103,19 +22283,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/bank-of-korea-relocation-debate-2026/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
-   "query": "밍크고래 혼획 신고·위판",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/minke-whale-bycatch-report-auction-price/",
    "registered": "2026-12-17",
    "expires": ""
   },
@@ -24198,19 +22365,6 @@
    "expires": ""
   },
   {
-   "query": "대법원장 탄핵 절차",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/chief-justice-impeachment-procedure-korea/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
    "query": "메이플스토리 2026 겨울 업데이트 일정",
    "tier": "장기",
    "signal": [
@@ -24250,19 +22404,6 @@
    "expires": ""
   },
   {
-   "query": "펄어비스 도깨비 출시·영상",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/pearl-abyss-dokkaebi-release-date-gameplay/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
    "query": "김도영 2027 연봉·계약",
    "tier": "장기",
    "signal": [
@@ -24289,71 +22430,6 @@
    "expires": ""
   },
   {
-   "query": "2025년 건설업조사 매출 감소",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/construction-industry-revenue-drop-2025-statistics/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
-   "query": "삼성전자 텍사스 투자 180조",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/samsung-texas-taylor-investment-180-trillion/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
-   "query": "아틀라스 현대차 공장 투입",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/boston-dynamics-atlas-hyundai-factory-2027/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
-   "query": "2025 신혼부부통계 요약",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/newlywed-statistics-2025-housing-children-income/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
-   "query": "두번째 시그널 방송시간·시청률",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/second-signal-broadcast-time-ott-ratings/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
    "query": "2026년 12월 정기예금 금리 비교",
    "tier": "장기",
    "signal": [
@@ -24367,19 +22443,6 @@
    "expires": ""
   },
   {
-   "query": "2026 명인전 신진서 결과·일정",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/myeongin-baduk-2026-shin-jin-seo-schedule/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
    "query": "우리은행·SC제일은행 해킹 대응",
    "tier": "장기",
    "signal": [
@@ -24389,19 +22452,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/woori-bank-hacking-data-leak-check-response/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
-   "query": "헌법소원심판 절차",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/constitutional-complaint-procedure-korea/",
    "registered": "2026-12-17",
    "expires": ""
   },
@@ -24428,32 +22478,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/kospi-2026-year-review-5000/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
-   "query": "2030 월드컵 개최국 자동 출전·아시아 쿼터",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/world-cup-2030-hosts-asia-slots/",
-   "registered": "2026-12-17",
-   "expires": ""
-  },
-  {
-   "query": "2026 크리스마스 마켓·트리 행사",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/christmas-market-tree-events-2026-seoul-busan/",
    "registered": "2026-12-17",
    "expires": ""
   },
@@ -24575,45 +22599,6 @@
    "expires": ""
   },
   {
-   "query": "지갑 승인 피싱 예방",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/crypto-wallet-approval-drain-scam-prevention/",
-   "registered": "2026-12-18",
-   "expires": ""
-  },
-  {
-   "query": "홈플러스 사태 정리",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/homeplus-mbk-crisis-store-closing-gift-card-2026/",
-   "registered": "2026-12-18",
-   "expires": ""
-  },
-  {
-   "query": "마이크론 실적·메모리 공급난",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/micron-earnings-dec-2026-memory-shortage-korea/",
-   "registered": "2026-12-18",
-   "expires": ""
-  },
-  {
    "query": "2027 기아 타스만 가격·트림",
    "tier": "장기",
    "signal": [
@@ -24649,32 +22634,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/christmas-tree-new-year-waste-sorting-guide-2026/",
-   "registered": "2026-12-18",
-   "expires": ""
-  },
-  {
-   "query": "보험 해약환급금 조회·해지 손실",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/insurance-surrender-value-check-cancel-loss-guide/",
-   "registered": "2026-12-18",
-   "expires": ""
-  },
-  {
-   "query": "김하성 계약·연봉 현황",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/kim-ha-seong-contract-salary-2027/",
    "registered": "2026-12-18",
    "expires": ""
   },
@@ -24718,19 +22677,6 @@
    "expires": ""
   },
   {
-   "query": "북한 가상자산 탈취와 거래소 점검",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/north-korea-crypto-hack-2026-exchange-safety-check/",
-   "registered": "2026-12-18",
-   "expires": ""
-  },
-  {
    "query": "2027년 마라톤 대회 일정",
    "tier": "장기",
    "signal": [
@@ -24757,19 +22703,6 @@
    "expires": ""
   },
   {
-   "query": "이스타항공 수하물·좌석 요금",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/eastar-jet-baggage-fee-seat-selection-guide/",
-   "registered": "2026-12-21",
-   "expires": ""
-  },
-  {
    "query": "12월·1월 탄생석과 탄생화",
    "tier": "장기",
    "signal": [
@@ -24779,19 +22712,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/december-january-birthstone-birth-flower-gift-table/",
-   "registered": "2026-12-21",
-   "expires": ""
-  },
-  {
-   "query": "한국마사회 신입 채용",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/kra-korea-racing-authority-recruitment-2027-guide/",
    "registered": "2026-12-21",
    "expires": ""
   },
@@ -24831,19 +22751,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/free-calendar-2027-bank-post-office-guide/",
-   "registered": "2026-12-21",
-   "expires": ""
-  },
-  {
-   "query": "2027년 무료 가계부",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/free-household-ledger-2027-app-excel-guide/",
    "registered": "2026-12-21",
    "expires": ""
   },
@@ -24913,19 +22820,6 @@
    "expires": ""
   },
   {
-   "query": "기후동행패스 2027 요금",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/climate-companion-card-2027-price-coverage-guide/",
-   "registered": "2026-12-21",
-   "expires": ""
-  },
-  {
    "query": "퇴직연금 수익률 비교",
    "tier": "장기",
    "signal": [
@@ -24978,45 +22872,6 @@
    "expires": ""
   },
   {
-   "query": "제네시스 GV90 가격·트림",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/genesis-gv90-price-trim-release-2026/",
-   "registered": "2026-12-21",
-   "expires": ""
-  },
-  {
-   "query": "2027 자동차보험료 전망",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/car-insurance-premium-2027-outlook/",
-   "registered": "2026-12-21",
-   "expires": ""
-  },
-  {
-   "query": "금 투자 방법 비교 2026",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/gold-investment-methods-tax-fee-comparison-2026/",
-   "registered": "2026-12-21",
-   "expires": ""
-  },
-  {
    "query": "12월 31일까지 돈 되는 일",
    "tier": "장기",
    "signal": [
@@ -25039,19 +22894,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/yeouido-national-assembly-dec-23-2026-rally-traffic-control/",
-   "registered": "2026-12-21",
-   "expires": ""
-  },
-  {
-   "query": "2027 실손보험료 인상률",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/silson-insurance-premium-2027-by-generation/",
    "registered": "2026-12-21",
    "expires": ""
   },
@@ -25134,19 +22976,6 @@
    "expires": ""
   },
   {
-   "query": "스파이더맨 영화 보는 순서",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/spider-man-movies-watch-order/",
-   "registered": "2026-12-21",
-   "expires": ""
-  },
-  {
    "query": "GTX-C 노선 현황·정차역",
    "tier": "장기",
    "signal": [
@@ -25169,58 +22998,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/white-christmas-2026-seoul-snow-forecast-kma/",
-   "registered": "2026-12-21",
-   "expires": ""
-  },
-  {
-   "query": "주식 단타 거래 비용 계산",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/stock-day-trading-fee-tax-cost-calc/",
-   "registered": "2026-12-21",
-   "expires": ""
-  },
-  {
-   "query": "반값여행 2027 계획·신청",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/half-price-travel-2027-regional-tourism-support-apply/",
-   "registered": "2026-12-21",
-   "expires": ""
-  },
-  {
-   "query": "스토킹 신고·보호 절차",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/stalking-report-protection-order-victim-guide-2026/",
-   "registered": "2026-12-21",
-   "expires": ""
-  },
-  {
-   "query": "카투사 선발·추첨·경쟁률",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/katusa-2027-selection-result-date-apply-guide/",
    "registered": "2026-12-21",
    "expires": ""
   },
@@ -25303,19 +23080,6 @@
    "expires": ""
   },
   {
-   "query": "선택적 모병제 3년 기술부사관",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/selective-volunteer-military-technical-nco-3year-2027/",
-   "registered": "2026-12-21",
-   "expires": ""
-  },
-  {
    "query": "설날 상차림·탕국",
    "tier": "장기",
    "signal": [
@@ -25338,19 +23102,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/dawn-delivery-regulation-2026-what-changes/",
-   "registered": "2026-12-22",
-   "expires": ""
-  },
-  {
-   "query": "전기요금 지역별 차등(산업용)",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/electricity-regional-differential-rate-2027-april-industrial/",
    "registered": "2026-12-22",
    "expires": ""
   },
@@ -25390,19 +23141,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/bank-seal-lost-change-password-reset-guide/",
-   "registered": "2026-12-22",
-   "expires": ""
-  },
-  {
-   "query": "종합병원 기준·본인부담",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/general-hospital-criteria-beds-departments-copay-guide/",
    "registered": "2026-12-22",
    "expires": ""
   },
@@ -25481,19 +23219,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/income-tax-rate-2027-table/",
-   "registered": "2026-12-23",
-   "expires": ""
-  },
-  {
-   "query": "등기권리증 분실 재발급",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/property-deed-registration-certificate-lost-reissue-guide/",
    "registered": "2026-12-23",
    "expires": ""
   },

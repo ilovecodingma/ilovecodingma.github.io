@@ -111,7 +111,7 @@ def hero(ic):
             '<a href="/exam/"><b>자격증·시험</b><span>접수·시험일·합격 발표</span></a></div>'
 
             '<nav class="ct-tabs" aria-label="바로가기"><a href="/money/guide/">생활 가이드</a><a href="/money/guide/2027-tables-hub/">2027 기준표</a><a href="/money/tools/salary/">계산기</a><a href="/exam/">전체 시험 일정</a><a href="/exam/bank/">문제은행</a><a href="/exam/articles/">시험 글</a>'
-            '<a href="/issue/">시험 뉴스</a><a href="/contest/">공모전</a><a href="/diet/">식단</a><a href="/plaza/">이야기방</a><a href="/wiki/">위키</a></nav>')
+            '<a href="/wiki/">위키</a></nav>')
 
 
 WEIRD = {}   # 2026-12-15 애드센스 품질: 조롱조 소제목(「니가 뭘 따야 하는지도 모르지?」 등) 제거
