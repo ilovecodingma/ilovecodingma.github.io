@@ -11,3 +11,8 @@ livelihood-benefit-payday-december-2026-18th (12월분 지급이 끝나 달력 �
 
 - medical-aid-referral-extension-approval: 외래 30%와 제외 대상은 의료급여법 시행규칙 별표 1의2를 직접 못 봄, 연장승인 일수는 인천시 안내만 봄. 원문으로 대조할 것 (연출 k33b)
 - basic-livelihood, livelihood-benefit-2027-median-income-35-percent: 생활준비금 500만원과 근로소득 공제(34세 이하 60만원, 65세 이상·등록 장애인 20만원, 나머지 30%)는 2026년 9월 복지부 안내 값. 1월에 2027년 안내로 다시 대조할 것 (연출 k33c·k33d)
+
+## 연말 시상식 (12/30 결정)
+방송이 끝난 안내 글 5편도 1/3 에 구글만 막음(글은 두고 지난 일 말투로 고침, 수상 결과를 보도로 확인하면 결과 글로 바꿔 막지 않음):
+sbs-gayo-daejeon-2026-lineup-time, sbs-drama-awards-2026-date-mc, kbs-entertainment-awards-2026-date-mc, sbs-entertainment-awards-2026-date-mc, mbc-drama-awards-2026-date-mc
+apan-star-awards-2026-date-winners 는 수상 결과가 있어 그대로 둠. 이 5편을 가리키는 관련 글 링크도 같이 확인.

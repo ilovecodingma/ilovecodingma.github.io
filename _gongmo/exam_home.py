@@ -118,7 +118,7 @@ def hero(ic):   # 2026-12-29 사용자 「전반적 컨셉도 점잖게」: 흐�
     return ('<div class="ct"><section class="ct-hero" aria-labelledby="h2-t"><div>'
             '<h1 id="h2-t">급여·세금·복지 제도와 시험 일정을 근거와 함께 정리합니다</h1>'
             '<p class="lead">법령과 고시, 정부 발표를 찾아 2027년 기준 금액과 신청 절차를 정리했습니다. 글마다 확인한 날짜와 출처를 적습니다.</p>'
-            '<form class="h2-s" role="search" action="/wiki/"><div class="row"><label class="sr" for="hs">검색 범위</label><select id="hs"><option value="">전체</option><option value="w">가이드</option><option value="a">지원금</option><option value="c">공모전</option></select>'
+            '<form class="h2-s" role="search" action="/wiki/"><div class="row"><label class="sr" for="hs">검색 범위</label><select id="hs"><option value="">전체</option><option value="w">제도 가이드</option><option value="a">지원금</option><option value="c">공모전</option></select>'
             '<label class="sr" for="hq">검색어</label><input id="hq" type="search" placeholder="4대보험, 봉급표, 연말정산" autocomplete="off" enterkeyhint="search"><button type="submit" class="go">검색</button></div>'
             '<div class="res" id="hr" aria-live="polite"></div></form>'
             f'<div class="ct-chips"><small>자주 찾는 내용</small>{chips}</div></div></section>'

@@ -1,54 +1,20 @@
 {
- "at": "2026-12-30 00:30",
+ "at": "2026-12-30 01:30",
  "nitems": 519,
  "cands": [
   {
-   "kw": "연예대상",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 35,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
-     "link": "https://www.yna.co.kr/view/AKR20261227002000005"
-    },
-    {
-     "src": "동아일보",
-     "title": "베스티·리센느 역주행 주인공들, SBS 연예대상 출격",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135287423/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘2026 SBS 연예대상’ 베스티·리센느에 미요시 아야카 시상까지",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135283809/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "연예대상은 시들한데…실내화 신고 수다 떤 ‘핑계고’ 시상식 돌풍 비결",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293979.html"
-    }
-   ]
-  },
-  {
    "kw": "대상",
-   "nsrc": 6,
+   "nsrc": 7,
    "srcs": [
     "뉴시스",
     "동아일보",
     "세계일보",
     "연합뉴스",
+    "조선일보",
     "한겨레",
     "한국경제"
    ],
-   "n": 26,
+   "n": 27,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -69,6 +35,41 @@
      "src": "동아일보",
      "title": "제로베이스원 김태래·리센느·김민, ’MBC 방송연예대상’ 신인상 수상",
      "link": "https://sports.donga.com/ent/article/all/20261229/135287834/1"
+    }
+   ]
+  },
+  {
+   "kw": "연예대상",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 36,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
+     "link": "https://www.yna.co.kr/view/AKR20261227002000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "베스티·리센느 역주행 주인공들, SBS 연예대상 출격",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135287423/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘2026 SBS 연예대상’ 베스티·리센느에 미요시 아야카 시상까지",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135283809/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "연예대상은 시들한데…실내화 신고 수다 떤 ‘핑계고’ 시상식 돌풍 비결",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293979.html"
     }
    ]
   },
@@ -211,7 +212,7 @@
    ]
   },
   {
-   "kw": "전현무",
+   "kw": "허경환",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -224,23 +225,23 @@
    "headlines": [
     {
      "src": "한국경제",
-     "title": "[포토+] 장도연-전현무-미나미, '저희가 오늘의 MC입니다' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299568H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 김원훈-김민경-전현무, '전지적 집착 시점' 사랑해 주세요 (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299532H"
+     "title": "[포토+] 허경환, '예비 신랑의 멋진 미소' (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299566H"
     },
     {
      "src": "세계일보",
-     "title": "[포토] 장도연-전현무-미나미 '2026 방송연예대상 MC'",
-     "link": "https://www.segye.com/newsView/20261229517580"
+     "title": "[포토] 허경환 '새신랑의 댄스'",
+     "link": "https://www.segye.com/newsView/20261229517899"
     },
     {
      "src": "헤럴드경제",
-     "title": "“좋은 예능인 아니었다”…전현무, 소감 논란에 결국 ‘90도 사과’",
-     "link": "https://biz.heraldcorp.com/article/10983487"
+     "title": "‘결혼·임신’ 허경환, 9세 연하 예비 신부 공개…알고보니 배우 닮은꼴",
+     "link": "https://biz.heraldcorp.com/article/10981247"
+    },
+    {
+     "src": "뉴시스",
+     "title": "80억 수원 건물주 허경환, 기존 한강뷰 전셋집에서 신혼살림",
+     "link": "https://www.newsis.com/view/NISX20261229_0003927609"
     }
    ]
   },
@@ -279,7 +280,7 @@
    ]
   },
   {
-   "kw": "허경환",
+   "kw": "전현무",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -292,23 +293,23 @@
    "headlines": [
     {
      "src": "한국경제",
-     "title": "[포토+] 허경환, '예비 신랑의 멋진 미소' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299566H"
+     "title": "[포토+] 장도연-전현무-미나미, '저희가 오늘의 MC입니다' (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299568H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 김원훈-김민경-전현무, '전지적 집착 시점' 사랑해 주세요 (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299532H"
     },
     {
      "src": "세계일보",
-     "title": "[포토] 허경환 '새신랑의 댄스'",
-     "link": "https://www.segye.com/newsView/20261229517899"
+     "title": "[포토] 장도연-전현무-미나미 '2026 방송연예대상 MC'",
+     "link": "https://www.segye.com/newsView/20261229517580"
     },
     {
      "src": "헤럴드경제",
-     "title": "‘결혼·임신’ 허경환, 9세 연하 예비 신부 공개…알고보니 배우 닮은꼴",
-     "link": "https://biz.heraldcorp.com/article/10981247"
-    },
-    {
-     "src": "뉴시스",
-     "title": "80억 수원 건물주 허경환, 기존 한강뷰 전셋집에서 신혼살림",
-     "link": "https://www.newsis.com/view/NISX20261229_0003927609"
+     "title": "“좋은 예능인 아니었다”…전현무, 소감 논란에 결국 ‘90도 사과’",
+     "link": "https://biz.heraldcorp.com/article/10983487"
     }
    ]
   },
@@ -347,7 +348,7 @@
    ]
   },
   {
-   "kw": "희망곡",
+   "kw": "정오의",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -381,7 +382,7 @@
    ]
   },
   {
-   "kw": "정오의",
+   "kw": "희망곡",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -423,7 +424,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 23,
+   "n": 22,
    "headlines": [
     {
      "src": "동아일보",
@@ -617,8 +618,8 @@
    "nsrc": 4,
    "srcs": [
     "뉴시스",
-    "동아일보",
     "연합뉴스",
+    "조선일보",
     "헤럴드경제"
    ],
    "n": 7,
@@ -629,11 +630,6 @@
      "link": "https://www.yna.co.kr/view/AKR20261224102700371"
     },
     {
-     "src": "동아일보",
-     "title": "80대 사미자, 보험 깨서 집 샀는데…“월 건보료 120만원”",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135283322/1"
-    },
-    {
      "src": "헤럴드경제",
      "title": "산불 막은 배우 김민, 예능 출연 수익 1000만원 전액 기부",
      "link": "https://biz.heraldcorp.com/article/10983368"
@@ -642,6 +638,11 @@
      "src": "뉴시스",
      "title": "'출연료 1000만원 기부' 김민, 신인상 받고 침묵 왜?",
      "link": "https://www.newsis.com/view/NISX20261229_0003928457"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김민, 출연료 1000만원 사랑의열매 전액 기부",
+     "link": "https://www.newsis.com/view/NISX20261229_0003928188"
     }
    ]
   },
@@ -943,39 +944,6 @@
    ]
   },
   {
-   "kw": "복귀",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
-     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
-    },
-    {
-     "src": "한겨레",
-     "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294122.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
-     "link": "https://www.hankyung.com/article/202612297476H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "25년 만에 복귀 해리 포터, 찬사와 뭇매 사이 \"윙가르디움 레비오사\"",
-     "link": "https://www.newsis.com/view/NISX20261229_0003927898"
-    }
-   ]
-  },
-  {
    "kw": "라디오",
    "nsrc": 4,
    "srcs": [
@@ -1005,6 +973,39 @@
      "src": "한국경제",
      "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
      "link": "https://www.hankyung.com/article/202612297476H"
+    }
+   ]
+  },
+  {
+   "kw": "복귀",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
+     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
+    },
+    {
+     "src": "한겨레",
+     "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294122.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
+     "link": "https://www.hankyung.com/article/202612297476H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "25년 만에 복귀 해리 포터, 찬사와 뭇매 사이 \"윙가르디움 레비오사\"",
+     "link": "https://www.newsis.com/view/NISX20261229_0003927898"
     }
    ]
   },

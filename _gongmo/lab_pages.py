@@ -48,7 +48,7 @@ def anatomy(it, med):
     names = [t for t, _ in tech if t not in ('길이', '작명 의미')]
     from fr_extra import josa as _jo
     _nm = "·".join(names[:3])
-    one = (f'{_nm}{_jo(_nm, "을", "를")} 겹쳐 쓴 게 이 문구의 힘이에요.' if len(names) >= 2 else f'{names[0]} 하나로 승부한 담백한 문구예요.' if names else '군더더기 없이 메시지만 남긴 문구예요.')
+    one = (f'{_nm}{_jo(_nm, "을", "를")} 겹쳐 쓴 게 이 문구의 힘이에요.' if len(names) >= 2 else f'{names[0]} 하나를 살린 간결한 문구입니다.' if names else '군더더기 없이 메시지만 남긴 문구예요.')
     seg = ' <i>/</i> '.join(f'<span class="lw-c">{E(c)}</span>' for c in cs)
     return seg, tech, one
 

@@ -78,7 +78,7 @@ THEMES = [  # (키, 이름, 아이콘, 테마색, 홈, [하위 메뉴], [이 테
     ('issue', '이슈', '🕵️', '#b45309', '/news/', [('/trend/', '이슈 트렌드'), ('/hot/', '핫이슈'), ('/news/', '루리 뉴스'), ('/talk/', '커뮤니티 이슈'), ('/kw/', '인기 키워드'), ('/satire/', '루리 풍자'), ('/mag/', '매거진'), ('/review/', '평론')],
      ['/trend/', '/hot/', '/news/', '/talk/', '/kw/', '/satire/', '/mag/', '/review/']),
     ('money', '머니', '📊', '#047857', '/analyst/', [('/analyst/', '애널리스트 종합'), ('/money/experts/', '전문가 코멘트'), ('/money/guide/', '제도 가이드'), ('/money/policy/', '투자 정책'), ('/money/age/', '나이별 원칙'), ('/money/tools/salary/', '계산기'), ('/analyst/coin/btc/', '코인')], ['/analyst/', '/money/']),
-    ('contest', '공모전', '🏆', '#6d28d9', '/contest/', [('/contest/', '공모전 찾기'), ('/cat/literature/', '분야별'), ('/prep/', '응모 준비'), ('/lab/', '수상작 분석'), ('/guide/', '가이드'), ('/widget/', '위젯')],
+    ('contest', '공모전', '🏆', '#6d28d9', '/contest/', [('/contest/', '공모전 찾기'), ('/cat/literature/', '분야별'), ('/prep/', '응모 준비'), ('/lab/', '수상작 분석'), ('/guide/', '응모 가이드'), ('/widget/', '위젯')],
      ['/contest/', '/c/', '/cat/', '/prep/', '/lab/', '/community/', '/guide/', '/v/', '/widget/']),
     ('recipe', '식단·레시피', '🥗', '#c2410c', '/fridge/', [('/diet/', '식단 홈'), ('/diet/meal/', '식단표'), ('/fridge/', '레시피 전체'), ('/fridge/h/full/', '든든한 한 끼'), ('/fridge/h/light/', '가볍게'), ('/fridge/h/protein/', '단백질'), ('/fridge/h/night/', '야식 대신'), ('/fridge/solo/', '자취 요리'), ('/fridge/plan/', '장보기'), ('/fridge/c/guk/', '국·찌개'), ('/fridge/c/bap/', '밥'), ('/fridge/c/myeon/', '면'), ('/fridge/c/bokkeum/', '볶음'), ('/fridge/c/banchan/', '반찬')], ['/fridge/']),   # 2026-10-20 사용자: 레시피 유입이 많아 별도 카테고리로
     ('life', '생활', '🧺', '#0e7490', '/apply/', [('/apply/', '지원금·청약'), ('/apply/recommend/', '청약 추천'), ('/apply/r/', '지역별'), ('/event/', '경품'), ('/plaza/', '광장')], ['/apply/', '/a/', '/event/', '/qa/', '/ssul/', '/plaza/']),
@@ -93,7 +93,7 @@ THEMES += [   # 2026-10-23 사용자 「런처·주제별 메인 분리」: 생�
     ('event', '경품', '🎁', '#db2777', '/event/', [('/event/', '경품·이벤트')], ['/event/']),
     ('plaza', '광장', '🗣️', '#0891b2', '/plaza/', [('/plaza/', '광장'), ('/qa/', '고민 해결'), ('/ssul/', '썰')], ['/plaza/', '/qa/', '/ssul/']),
     ('watch', '웹툰·애니', '🎯', '#9333ea', '/watch/', [('/watch/', '오늘의 추천'), ('/watch/#webtoon', '웹툰'), ('/watch/#anime', '애니')], ['/watch/']),
-    ('wiki', '루리 위키', '📚', '#0f766e', '/wiki/', [('/wiki/', '위키 홈'), ('/money/guide/', '제도 가이드'), ('/guide/', '응모 가이드'), ('/ailog/', '개발 지식')], ['/wiki/'])]
+    ('wiki', '루리 위키', '📚', '#0f766e', '/wiki/', [('/wiki/', '위키 홈'), ('/money/guide/', '제도 가이드'), ('/guide/', '절차·응모 가이드'), ('/ailog/', '개발 지식')], ['/wiki/'])]
 THEMES.append(('study', '공부 계획', '🏃', '#b45309', '/study/', [('/study/', '자기개발 허브'), ('/exam/', '시험 일정'), ('/exam/cards/', '암기 카드')], ['/study/']))   # 2026-12-02 자기개발 허브
 THEMES = [t for t in THEMES if t[0] != 'life']
 THEMES.append(('park', '자기개발', '🎓', '#4338ca', '/park/', [('/park/', '수업 홈'), ('/park/#start', '하네스 시작'), ('/park/archive/', '운영 기록'), ('/dev/', '개발 지식')], ['/park/']))
@@ -103,6 +103,8 @@ THEMES = [next(t for t in THEMES if t[0] == k) for k in ('exam', 'study', 'today
 
 
 # 2026-11-05 모바일 점검: 생활 가이드·계산기·고민 해결 글에 「애널리스트 종합·전문가 코멘트」 하위 메뉴가 떠서, 이 주소들은 가이드용 하위 메뉴를 쓴다
+_DEAD_MENU = {'/trend/', '/hot/', '/talk/', '/kw/', '/satire/', '/mag/', '/plaza/', '/ssul/'}   # 2026-12-30: 없앤 코너가 메뉴에 글자로 남던 것을 뺌
+THEMES = [(k_, '고민 해결' if k_ == 'plaza' else n_, i_, c_, '/qa/' if h_ == '/plaza/' else h_, [x_ for x_ in sub_ if x_[0] not in _DEAD_MENU], pre_) for k_, n_, i_, c_, h_, sub_, pre_ in THEMES]
 GUIDE_SUB = [('/money/guide/', '제도 가이드'), ('/guide/', '절차·응모 가이드'), ('/money/tools/', '계산기'), ('/wiki/', '위키')]
 GUIDE_SUB_PX = ('/money/guide/', '/money/tools/', '/qa/')
 GN_MAIN = ('money', 'exam', 'wiki')   # 2026-12-23 애드센스 고도화: 방문의 대부분인 생활 가이드를 맨 앞으로, 주제를 5개로 줄이고 이름을 뜻이 바로 보이게(자기개발·식단·게임은 「전체」에서)
@@ -1270,7 +1272,7 @@ def corrections_page(live):
     n_fix = sum(len(x[3]) for x in items)
     li = ''.join(f'<li><a href="/c/{cid}/"><b>{E(t[:46])}</b></a> <small>{E(d)} · {E(lab)}</small><ul>' + ''.join(f'<li>{E(c_)}</li>' for c_ in cs) + '</ul></li>' for d, cid, t, cs, lab in items)
     body = (f'<p class="bc"><a href="/">홈</a> › 정정 기록</p><h1>정정 기록</h1>'
-            f'<p class="lead" style="display:block">공식 원문과 달랐던 곳의 기록입니다. 진행 중인 공모전 {len(items)}건에서 {n_fix}곳 고쳤어.</p>'
+            f'<p class="lead" style="display:block">공식 원문과 달랐던 곳의 기록입니다. ' + (f' 진행 중인 공모전 {len(items)}건에서 {n_fix}곳을 고쳤습니다.' if items else '') + '</p>'
             '<p class="note">AI가 원문 열어 대조한 결과야. 운영자가 직접 본 건 아니야. '
             f'틀린 내용을 발견하면 <a href="/contact/">문의</a>로 알려 주세요. 처리한 신고 {len(CORR_REPORTS)}건.</p>'
             + (f'<ul class="chk corr">{li}</ul>' if li else '<p class="note">공모전 쪽 기록 없어.</p>')
@@ -2187,7 +2189,7 @@ def ap_card(a):
 
 
 APPLY_INTRO = '''<p>아파트 청약, 공공임대, 공모주 청약, 지원금 신청처럼 <b>기간 안에 신청만 하면 되는 기회</b>를 모았어. 신청은 공식 사이트에서만 해.</p>
-<h2>어디서 신청해?</h2><ul class="chk"><li><b>아파트 청약</b>: 한국부동산원 청약홈(applyhome.co.kr). 청약통장 가입 기간·납입 횟수가 순위를 가른다.</li>
+<h2>어디서 신청해?</h2><ul class="chk"><li><b>아파트 청약</b>: 한국부동산원 청약홈(applyhome.co.kr). 청약통장 가입 기간·납입 횟수가 순위를 가릅니다.</li>
 <li><b>공공임대</b>: LH청약플러스(apply.lh.or.kr), SH·GH 등 지역 공사. 소득·자산 기준부터 확인해.</li>
 <li><b>공모주</b>: 증권사 앱에서 청약. 증거금(신청금액의 50% 안팎)이 필요하고, 배정 후 남은 돈은 환불돼.</li>
 <li><b>지원금</b>: 정부24·복지로·지자체 홈페이지. 대부분 본인인증 후 온라인으로 신청해.</li></ul>
@@ -2292,7 +2294,7 @@ def review_pages():
     page('/review/', '루리의 평론 — 오늘 이슈·정책·지원금 해설 칼럼', '오늘 뜬 이슈·정책·지원금·공모전 하나를 골라 무슨 일인지, 쟁점은 무엇인지, 나한테 뭐가 달라지는지, 남은 질문은 무엇인지 짚는 해설 칼럼.',
          '<p class="bc"><a href="/">홈</a> › <a href="/news/">이슈</a> › 평론</p><h1>🖋️ 루리의 평론</h1>'
          '<section class="pg-intro"><h2>평론 작성 방식</h2><p>하루에 한 가지 이슈·정책·지원금·공모전을 골라 <b>무슨 일 → 쟁점(찬반 나란히) → 독자에게 달라지는 점 → 남은 질문</b> 순서로 정리합니다. 사실은 기사·공식 자료 링크를 달고, 운영자 의견은 「💭 루리의 시선」 상자로 따로 표시해. 투자 관련 글은 전망 정리일 뿐 투자 권유가 아니야. 정치인 비방·연예인 사생활은 다루지 않아.</p></section>'
-         f'<ul class="list">{li}</ul>' + rel_block('', [('/news/', '오늘의 기사 확인 신호'), ('/hot/', '핫이슈'), ('/mag/', '데일리 매거진')]),
+         f'<ul class="list">{li}</ul>' + rel_block('', [('/news/', '오늘의 기사 확인 신호'), ('/hot/', '핫이슈'), ('/mag/', '매거진')]),
          [('루리 줍줍', '/'), ('평론', '/review/')], noindex=not R)
     return urls, R
 
@@ -3413,7 +3415,7 @@ def prep_page():
 <section id="prep" aria-label="공모전 준비 보드">
 <h2>🧰 준비 도구</h2><div class="pp-tools"><div class="pp-tool"><h3>📏 분량 계산기 <small>글자 수·원고지 매수·A4 쪽수</small></h3><div id="pp-count"><noscript>자바스크립트가 필요해.</noscript></div></div>
 <div class="pp-links"><a href="/lab/#diag"><b>🏆 내 문구 진단</b>슬로건·네이밍을 수상작 공식과 비교</a><a href="/lab/"><b>🔬 수상작 분석</b>실제 수상작과 분석</a><a href="/qa/"><b>💬 고민 해결</b>준비하다 막힌 것들</a></div></div>
-<section id="tips"><h2>🍯 장르별 공모전 꿀팁 <small>루리 팁 + 회원들이 직접 나눈 팁</small></h2><div class="tp-chips"></div><ul class="tp-list">{seed}</ul><div class="tp-form"></div></section>
+<section id="tips"><h2>🍯 장르별 공모전 꿀팁 <small>직접 정리한 내용과 회원이 나눈 도움말</small></h2><div class="tp-chips"></div><ul class="tp-list">{seed}</ul><div class="tp-form"></div></section>
 </section><link rel="stylesheet" href="/assets/prep/prep.css?v=3"><script defer src="/assets/prep/prep.js?v=5"></script>'''
     page('/prep/', '공모전 응모 준비 — 마감 역산 일정·체크리스트·꿀팁', '공모전을 고르면 마감일에 맞춘 준비 일정과 장르별 체크리스트를 만들어 줘. 슬로건·수기·디자인·영상·사진·정책 제안 꿀팁과 분량 계산기까지.',
          body, [('루리 줍줍', '/'), ('응모 준비', '/prep/')])
@@ -4230,6 +4232,7 @@ MOVED_1229 = {   # 2026-12-29 접수가 끝난 시험 달력 쪽과 가이드로
 WIKI_MOVED = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wiki_moved_1229.json'), encoding='utf-8'))   # 2026-12-29 위키 제도 문서를 같은 주제의 최신 가이드로 합침. 되돌리려면 그 줄과 wiki_data 의 hold 를 뺀다
 MOVED_1229.update({f'/wiki/{w}/{t}': u for w, u in WIKI_MOVED.items() for t in ('', 'talk/', 'history/', 'r1/', 'r2/') if t in ('', 'talk/', 'history/') or os.path.isdir(os.path.join(ROOT, 'wiki', w, t.strip('/')))})
 MOVED_1229.update({f'/guide/{w}/': u for w, u in GUIDE_MOVED.items()})
+MOVED_1229['/money/guide/hub/work/'] = '/money/guide/t/work/'
 ISSUE_REDIR = {   # 2026-12-15 서치콘솔 28일 노출이 남은 지난 이슈 주소 → 상시 가이드
     'insurance-rates-2027-1104': '/money/guide/insurance-rates-2027-table/',
     'jongbuse-deduction-14-billion-one-house-1108': '/money/guide/comprehensive-real-estate-tax-rates-exemption/',
@@ -4432,7 +4435,7 @@ def kin_guides():
     GUIDE_HUBS = [('2027', '2027 표·일정', '📅', r'2027', '2027년 보험료율·공휴일·시험 일정·봉급표·세율 등 연말~연초에 많이 찾는 표와 일정을 한곳에 모았습니다.'),
                   ('year-end', '연말정산', '🧾', r'^year-end|medical-expense-tax|tax-refund', '연말정산 준비 순서, 공제 항목, 간소화 자료 제공 일정과 환급 시기를 한곳에 모았습니다.'),
                   ('heating', '난방·에너지', '🔥', r'energy|heating|electric|water-pipe|boiler|gas-', '난방비·전기요금 계산과 에너지 지원 제도, 겨울철 동파 예방까지 모았습니다.'),
-                  ('work', '일·직장', '💼', r'minimum-wage|retire|four-insur|nps|unemploy|overtime|severance|parttime|weekly', '최저임금, 4대보험, 퇴직금·퇴직연금, 실업급여, 알바 권리를 모았습니다.')]
+                  ]   # 2026-12-30: 'work' 모음은 주제 쪽 /money/guide/t/work/ 와 겹쳐 뺌(MOVED_1229 로 넘김)
     _hub_cards = ''
     for _hk, _hn, _hi, _hp, _hd in GUIDE_HUBS:
         _hgl = [g_ for g_ in guides_shown(G) if re.search(_hp, g_['slug'])]
@@ -5334,7 +5337,7 @@ def mag_pages(live, aps):
              [('루리 줍줍', '/'), ('매거진', '/mag/'), (kdate(d), f'/mag/{d}/')])
         urls.append(f'/mag/{d}/')
         cards.append(f'<li><a href="/mag/{d}/"><small>제{m["no"]}호</small><b>{kdate(d)}</b><span>{E(" · ".join(tops))}</span></a></li>')
-    page('/mag/', '루리 줍줍 데일리 — 매일 정보 매거진', '매일 한 장으로 보는 정치 이슈 기사 확인 신호, 커뮤니티 화제, 마감 임박 공모전, 새 지원금·청약, 오늘 메뉴. 루리 줍줍 데일리 매거진 전체 호.',
+    page('/mag/', '루리 줍줍 데일리 — 매일 정보 매거진', '매일 한 장으로 보는 정치 이슈 기사 확인 신호, 커뮤니티 화제, 마감 임박 공모전, 새 지원금·청약, 오늘 메뉴. 루리 줍줍 매거진 전체 호.',
          '<p class="bc"><a href="/">홈</a> › 매거진</p><h1>📰 루리 줍줍 데일리</h1>' + say('o_present', '매일 한 장으로 정리해 줄게. 오늘 호는 하루 동안 계속 새 소식으로 바뀌어!')
          + f'<ul class="mg-idx">{"".join(cards)}</ul>' + css, [('루리 줍줍', '/'), ('매거진', '/mag/')])
     return urls
@@ -6503,7 +6506,7 @@ def plaza_page():
 def all_page():
     # 전체 메뉴 (2026-10-18 홈 단순화로 빠진 기능 모음)
     G = [('🕵️ 이슈', [('/news/', '기사 확인 신호', '언론사 기사 묶음·기사 확인 신호'), ('/talk/', '커뮤니티 이슈', '여러 커뮤니티에 동시에 뜬 화제'), ('/kw/', '인기 키워드', '검색 급상승 이유'),
-                       ('/satire/', '루리 풍자', '매일 한 컷 만평'), ('/mag/', '데일리 매거진', '이슈 리딩·하루 정보 한 장'), ('/review/', '루리의 평론', '이슈·정책 해설 칼럼')]),
+                       ('/satire/', '루리 풍자', '매일 한 컷 만평'), ('/mag/', '매거진', '이슈 리딩·하루 정보 한 장'), ('/review/', '루리의 평론', '이슈·정책 해설 칼럼')]),
          ('📊 투자 정보', [('/analyst/', '애널리스트 분석', '목표가 상향·하향 노드 트리'), ('/analyst/coin/btc/', '코인 전망', '비트코인·이더리움 강세·약세')]),
          ('🏆 공모전', [('/', '공모전 찾기', '질문 몇 개로 딱 맞는 공모전'), ('/cat/literature/', '분야별 공모전', '문학·아이디어·디자인·영상·IT·요리'), ('/prep/', '응모 준비', '마감 역산 일정·체크리스트·도움말'),
                        ('/lab/', '수상작 분석', '당선작 구조·당선 공식'), ('/guide/', '응모 가이드', '공모전 처음이라면')]),
@@ -7794,7 +7797,7 @@ def qa_pages(live):
         art = {'@type': 'Article', 'headline': q['title'], 'description': q['desc'], 'datePublished': '2026-10-17', **({'dateModified': q['mod']} if q.get('mod') else {}),
                'author': {'@type': 'Person', 'name': 'Seongsang Park'}}
         ld_ = {'@context': 'https://schema.org', '@graph': [art, {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': a, 'acceptedAnswer': {'@type': 'Answer', 'text': b}} for a, b in q['faq']]}]} if q.get('faq') else {'@context': 'https://schema.org', **art}
-        page(f'/guide/{q["slug"]}/', q['title'], q['desc'], f'<p class="bc"><a href="/">홈</a> › <a href="/qa/">자주 겪는 문제</a></p><article><h1>{E(q["title"])}</h1>{say(["o_suit", "o_cardigan", "o_desk", "o_present"][i % 4], E(q["desc"]))}{q["body"]}{share_bar(q["title"])}</article><p class="qa-more"><a href="/qa/">다른 글 보기</a> · <a href="/money/guide/">제도 가이드 전체</a></p>{foot}',
+        page(f'/guide/{q["slug"]}/', q['title'], q['desc'], f'<p class="bc"><a href="/">홈</a> › <a href="/qa/">자주 겪는 문제</a></p><article><h1>{E(q["title"])}</h1>{q["body"] if q["body"].lstrip().startswith("<p") else say("o_suit", E(q["desc"])) + q["body"]}{share_bar(q["title"])}</article><p class="qa-more"><a href="/qa/">다른 글 보기</a> · <a href="/money/guide/">제도 가이드 전체</a></p>{foot}',
              [('홈', '/'), ('자주 겪는 문제', '/qa/'), (q['title'], f'/guide/{q["slug"]}/')], ld_)
 
 
@@ -7823,7 +7826,7 @@ PRIV_MEMBER = ('<p>가난한 박과장(sungprofile.cloud)은 메일 알림과 �
                '<h2>회원 정보</h2><ul class="chk"><li>수집 항목: 이메일 주소(필수). 비밀번호는 복원할 수 없는 암호화 값(PBKDF2)으로만 저장합니다.</li>'
                '<li>알림을 신청한 회원: 고른 관심 분야·시험·소식 항목과, 카카오로 가입한 경우 직접 적은 메일 받을 주소를 저장합니다. 신청한 메일을 보내는 데만 쓰고, 마이페이지에서 언제든 바꾸거나 해지할 수 있습니다.</li><li>이용 목적: 로그인, 게시글·댓글 작성자 구분, 부정 이용 방지, 공모전·지원금 등 서비스 소식 안내 메일 발송(받기 싫으면 메일에 「수신거부」라고 답장하거나 문의 메일로 알리면 바로 제외합니다)</li><li>표시: 글쓴이 이름은 이메일 앞부분을 가린 값(예: sun***)으로만 보입니다.</li>'
                '<li>보관: 회원 탈퇴 시 즉시 삭제하며, 작성한 글·댓글은 비공개 처리합니다. 탈퇴·삭제 요청은 문의 메일로도 받습니다.</li>'
-               '<li>처리 위탁: 회원·게시판 데이터는 Cloudflare(Workers, D1)에 저장됩니다.</li></ul>'
+               '<li>처리 위탁: 회원·댓글 데이터는 Cloudflare(Workers, D1)에 저장됩니다.</li></ul>'
                '<p>회원이 아닌 방문자의 이름·연락처 같은 개인정보는 받지 않습니다. 아래 광고·통계·알림 항목을 확인하세요.</p>') if COMM_API else               '<p>가난한 박과장(sungprofile.cloud)은 회원가입 기능이 없으며 이용자의 이름·연락처 같은 개인정보를 받지 않습니다. 아래 광고·통계·알림 항목을 확인하세요.</p>'
 
 
@@ -7914,8 +7917,8 @@ def statics(nl, ne):
 <ul class="chk">
 <li><b>공모전·행사 주최 기관</b>: 진행 중이거나 곧 열리는 공모전을 공식 공고 주소와 함께 보내 주시면 확인 후 <a href="/contest/">공모전 목록</a>에 정리해요. 공고 내용과 달라진 점이 있으면 알려 주세요. 목록에 올리는 것은 정보 정리이고, 별도 비용을 받지 않아요.</li>
 <li><b>블로그·카페·커뮤니티 운영자</b>: 이번 주 마감 공모전을 자동으로 보여 주는 <a href="/widget/">무료 위젯</a>을 붙일 수 있어요. 쓰시는 곳의 주소를 알려 주시면 표시 방식 맞춤을 같이 봐요.</li>
-<li><b>정보 인용·공동 콘텐츠</b>: <a href="/guide/">가이드</a>나 <a href="/lab/">수상작 분석</a>을 인용하거나 함께 만드는 제안이요. 출처를 밝히고 원문 링크를 거는 조건이면 돼요.</li>
-<li><b>크리에이터·미디어</b>: 영상·뉴스레터·강의 같은 곳에서 공모전·지원금 정보를 함께 다루는 제안이요.</li>
+<li><b>정보 인용·공동 콘텐츠</b>: <a href="/guide/">가이드</a>나 <a href="/lab/">수상작 분석</a>을 인용하거나 함께 만드는 제안입니다. 출처를 밝히고 원문 링크를 거는 조건이면 돼요.</li>
+<li><b>크리에이터·미디어</b>: 영상·뉴스레터·강의 같은 곳에서 공모전·지원금 정보를 함께 다루는 제안입니다.</li>
 <li><b>광고·제휴</b>: 배너·제휴 링크 제안은 광고임을 표시하는 조건으로 검토해요.</li></ul>
 <h2>제안서에 적어 주세요</h2>
 <ol class="chk"><li>누구인지: 기관·회사·채널 이름과 확인할 수 있는 링크</li><li>제안하는 협업 종류와 하고 싶은 일</li><li>일정과 기간</li><li>근거가 되는 공식 공고·자료 주소</li><li>회신받을 연락처</li></ol>

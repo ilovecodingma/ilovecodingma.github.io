@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-30 01:00",
+ "updated": "2026-12-30 02:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -19634,7 +19634,7 @@
    "expires": ""
   },
   {
-   "query": "4대보험 계산기",
+   "query": "4대보험 계산기 2026",
    "tier": "장기",
    "signal": [
     "서치콘솔",
@@ -19643,7 +19643,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/tools/four-insurance-calculator/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-30",
    "expires": ""
   },
   {
