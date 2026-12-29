@@ -399,7 +399,7 @@ _GB_F = os.path.join(HERE, 'googlebot_noindex_1221.txt')
 GB_NOINDEX = {l.strip() for l in open(_GB_F, encoding='utf-8') if l.strip()} if os.path.exists(_GB_F) else set()
 
 
-HIDE_PX = ('/contest/', '/c/', '/cat/', '/apply/', '/a/', '/event/', '/fridge/', '/analyst/', '/price/', '/games/', '/game/', '/issue/', '/trend/', '/news/', '/hot/', '/talk/', '/kw/', '/review/', '/today/', '/mag/', '/satire/', '/lab/', '/prep/', '/widget/', '/qa/', '/class/', '/devtrend/', '/park/', '/evergreen/', '/dev/', '/devlog/', '/ailog/', '/diet/', '/more/', '/all/', '/pick/', '/map/')
+HIDE_PX = ('/contest/', '/c/', '/cat/', '/apply/', '/a/', '/event/', '/fridge/', '/analyst/', '/price/', '/games/', '/game/', '/issue/', '/trend/', '/news/', '/hot/', '/talk/', '/kw/', '/review/', '/today/', '/mag/', '/satire/', '/lab/', '/prep/', '/widget/', '/qa/', '/class/', '/devtrend/', '/park/', '/evergreen/', '/dev/', '/devlog/', '/ailog/', '/diet/', '/more/', '/all/', '/pick/', '/map/', '/collab/')
 
 _DEL_F = os.path.join(HERE, 'deleted_pages_1223.txt')
 # 2026-12-23 사용자 승인(애드센스 고도화 「방문 있는 쪽만 남기고 삭제」): 30일 방문 0인 자동 생성 페이지(레시피 상세·게임 DB·수상 연구소·/v/) 1,720쪽을 만들지 않고 지운다. 링크는 글자만 남긴다. 되살리려면 파일에서 줄을 지움
@@ -4045,12 +4045,24 @@ def topic_top(G, days=7, keep=5):
     return top
 
 
+def guides_shown(G):
+    """목록·추천에 내보일 가이드(2026-12-29 사용자 「애드센스 통과 가능하게」): 검색에서 뺀 글은 목록에서도 뺀다. 주소로는 그대로 열린다."""
+    return [g for g in G if f'/money/guide/{g["slug"]}/' not in THIN_FORCE_NOINDEX]
+
+
+def guides_deep(G):
+    """공식 자료와 다시 대조해 고쳐 쓴 가이드(deep_done.txt)만."""
+    p = os.path.join(HERE, 'deep_done.txt')
+    d = set(open(p, encoding='utf-8').read().split()) if os.path.exists(p) else set()
+    return [g for g in guides_shown(G) if g['slug'] in d]
+
+
 def topic_hubs(G):
     """주제 허브(2026-11-10): ({key: [가이드…] 최신순}, {key: 허브 주소}). 머리말이 있고 글이 3편 이상인 주제만 허브를 만든다."""
     T, M = guide_topics()
     by = collections.OrderedDict()
     for t in sorted(T.values(), key=lambda t: t.get('order', 99)):
-        L = [g for g in G[::-1] if M.get(g['slug']) == t['key']]
+        L = [g for g in guides_shown(G)[::-1] if M.get(g['slug']) == t['key']]
         if L:
             by[t['key']] = L
     return by, {k: f'/money/guide/t/{k}/' for k, L in by.items() if len(L) >= 3 and (T[k].get('intro') or '').strip()}
@@ -4330,21 +4342,21 @@ def kin_guides():
              '<li><a class="card" data-c="guide" href="/money/tools/unemployment/"><span class="ic">🧮</span><div class="cb"><h3 class="t">실업급여 계산기</h3><p class="o">가입 기간·나이별 받는 날 수와 금액</p></div></a></li>'
              '<li><a class="card" data-c="guide" href="/money/tools/salary/"><span class="ic">🧮</span><div class="cb"><h3 class="t">연봉 실수령액 계산기</h3><p class="o">4대보험·소득세 뺀 월급</p></div></a></li>')
     # 2026-10-23 화면 개선 12번: 검색 + 상황별 시작(그리드) / 제도 사전(검색 가능 목록) 분리, 인쇄 버튼은 개별 글 보조 메뉴로
-    _JT = {'resign': ('퇴사할 때', '퇴직금·보험·실업급여를 순서대로 확인해.'), 'housing': ('이사·집 구할 때', '집 구하고 이사하는 순서대로 확인해.'),
-           'parttime': ('알바할 때', '알바 시작부터 임금 받기까지 순서대로 확인해.'), 'finance': ('결제·빚 문제가 생겼을 때', '모르는 결제부터 대출 취소까지 순서대로 확인해.')}
+    _JT = {'resign': ('퇴사할 때', '퇴직금·보험·실업급여를 순서대로 확인합니다.'), 'housing': ('이사·집 구할 때', '집 구하고 이사하는 순서대로 확인합니다.'),
+           'parttime': ('알바할 때', '알바 시작부터 임금 받기까지 순서대로 확인합니다.'), 'finance': ('결제·빚 문제가 생겼을 때', '모르는 결제부터 대출 취소까지 순서대로 확인합니다.')}
     _jg = ''.join(f'<a class="mg-jc" href="/money/guide/journey/{j["slug"]}/"><i>{j["icon"]}</i><b>{E(_JT.get(j["slug"], (j["name"], ""))[0])}</b><span>{E(_JT.get(j["slug"], ("", re.sub(chr(32) + "+", " ", j["lead"])[:46]))[1])}</span></a>' for j in JR)
-    GUIDE_HUBS = [('2027', '2027 표·일정', '📅', r'2027', '2027년 보험료율·공휴일·시험 일정·봉급표·세율 등 연말~연초에 많이 찾는 표와 일정을 한곳에 모았어.'),
-                  ('year-end', '연말정산', '🧾', r'^year-end|medical-expense-tax|tax-refund', '연말정산 준비 순서, 공제 항목, 간소화 자료 제공 일정과 환급 시기를 한곳에 모았어.'),
-                  ('heating', '난방·에너지', '🔥', r'energy|heating|electric|water-pipe|boiler|gas-', '난방비·전기요금 계산과 에너지 지원 제도, 겨울철 동파 예방까지 모았어.'),
-                  ('work', '일·직장', '💼', r'minimum-wage|retire|four-insur|nps|unemploy|overtime|severance|parttime|weekly', '최저임금, 4대보험, 퇴직금·퇴직연금, 실업급여, 알바 권리를 모았어.')]
+    GUIDE_HUBS = [('2027', '2027 표·일정', '📅', r'2027', '2027년 보험료율·공휴일·시험 일정·봉급표·세율 등 연말~연초에 많이 찾는 표와 일정을 한곳에 모았습니다.'),
+                  ('year-end', '연말정산', '🧾', r'^year-end|medical-expense-tax|tax-refund', '연말정산 준비 순서, 공제 항목, 간소화 자료 제공 일정과 환급 시기를 한곳에 모았습니다.'),
+                  ('heating', '난방·에너지', '🔥', r'energy|heating|electric|water-pipe|boiler|gas-', '난방비·전기요금 계산과 에너지 지원 제도, 겨울철 동파 예방까지 모았습니다.'),
+                  ('work', '일·직장', '💼', r'minimum-wage|retire|four-insur|nps|unemploy|overtime|severance|parttime|weekly', '최저임금, 4대보험, 퇴직금·퇴직연금, 실업급여, 알바 권리를 모았습니다.')]
     _hub_cards = ''
     for _hk, _hn, _hi, _hp, _hd in GUIDE_HUBS:
-        _hgl = [g_ for g_ in G if re.search(_hp, g_['slug'])]
+        _hgl = [g_ for g_ in guides_shown(G) if re.search(_hp, g_['slug'])]
         if len(_hgl) < 3:
             continue
         _hli = ''.join(f'<li><a href="/money/guide/{g_["slug"]}/"><b>{E(g_["h1"])}</b><span>{E(_sum3(g_["lead"]).replace("<li>", "").replace("</li>", " ")[:90] if False else re.sub(r"\s+", " ", g_["lead"])[:90])}…</span></a></li>' for g_ in _hgl[::-1])
         _hp_ = f'/money/guide/hub/{_hk}/'
-        page(_hp_, f'{_hn} 가이드 모음 — 공식 출처로 정리한 {len(_hgl)}편', _hd, f'<p class="bc"><a href="/">홈</a> › <a href="/money/guide/">생활 돈 가이드</a> › {_hn}</p><h1>{_hi} {_hn} 가이드 모음</h1><p class="cat-st">{E(_hd)} 모두 {len(_hgl)}편. 글마다 확인일과 공식 출처를 적었어.</p><ul class="hm-nl">{_hli}</ul>' + GAME_CSS,
+        page(_hp_, f'{_hn} 가이드 모음 — 공식 출처로 정리한 {len(_hgl)}편', _hd, f'<p class="bc"><a href="/">홈</a> › <a href="/money/guide/">생활 돈 가이드</a> › {_hn}</p><h1>{_hi} {_hn} 가이드 모음</h1><p class="cat-st">{E(_hd)} 모두 {len(_hgl)}편. 글마다 확인일과 공식 출처를 적었습니다.</p><ul class="hm-nl">{_hli}</ul>' + GAME_CSS,
              [('루리 줍줍', '/'), ('머니', '/analyst/'), ('생활 돈 가이드', '/money/guide/'), (_hn, _hp_)])
         urls.append(_hp_)
         _hub_cards += f'<a class="mg-jc" href="{_hp_}"><i>{_hi}</i><b>{_hn}</b><span>{len(_hgl)}편 · {E(_hd[:40])}</span></a>'
@@ -4370,7 +4382,7 @@ def kin_guides():
     if _THUB:   # 2026-11-10: 주제 표(guide_topics.json)가 있으면 그 16개 주제로 묶고 허브로 잇는다
         _T16, _M16 = guide_topics()
         _tg = collections.OrderedDict((k, list(v)) for k, v in _TBY.items())
-        _rest = [g for g in G if _M16.get(g['slug']) not in _TBY]
+        _rest = [g for g in guides_shown(G) if _M16.get(g['slug']) not in _TBY]
         if _rest:
             _tg['etc'] = _rest
         _tn = {k: _T16[k]['name'] for k in _TBY}; _tn['etc'] = '그 밖의 생활 정보'
@@ -4380,22 +4392,22 @@ def kin_guides():
     _topics = ''.join(f'<details class="mg-t" id="t-{k}"><summary><b>{E(_tn[k])}</b><small>{len(v)}편</small></summary>{_tall(k)}<ul class="mg-d">{"".join(_row(g) for g in v)}</ul></details>' for k, v in _tg.items() if v)
     import random as _rnd
     _rg = _rnd.Random(f'{TODAY.isoformat()}-{datetime.datetime.now().hour}')
-    _pick = _rg.sample(G, min(8, len(G)))
+    _gd = guides_deep(G) or guides_shown(G); _pick = _rg.sample(_gd, min(8, len(_gd)))
     _pk = ''.join(f'<li><a href="/money/guide/{g["slug"]}/"><b>{E(g["h1"])}</b><span>{E(re.sub(chr(32) + "+", " ", g["lead"])[:70])}…</span></a></li>' for g in _pick)
     print('생활 가이드 주제 분포', {_tn[k]: len(v) for k, v in _tg.items()})
     # 시즌 묶음(2026-11-05 마케터 요청): 제목에 다음 해 연도가 든 가이드를 「○○년에 달라지는 제도」로 맨 위에 모은다. 「달라지는 제도 총정리」류를 맨 앞에.
     _ny = str(TODAY.year + 1)
-    _season = [g for g in G if _ny in (g['name'] + ' ' + g['h1'])]
+    _season = [g for g in guides_deep(G) if _ny in (g['name'] + ' ' + g['h1'])]
     _season.sort(key=lambda g: (0 if re.search(r'달라지는|바뀌는|총정리|확정', g['h1']) and re.search(r'제도', g['h1']) else 1, -G.index(g)))
     _ssn = (f'<h2 class="mg-h2">{_ny}년에 달라지는 제도 <small>{len(_season)}편</small></h2><ul class="mg-p">'
             + ''.join(f'<li><a href="/money/guide/{g["slug"]}/"><b>{E(g["h1"])}</b><span>{E(re.sub(chr(32) + "+", " ", g["lead"])[:70])}…</span></a></li>' for g in _season[:10]) + '</ul>') if len(_season) >= 3 else ''
-    page('/money/guide/', '생활 돈 가이드 — 근로장려금·국민내일배움카드·월세 세액공제·퇴직금 (공식 출처 정리)', '근로장려금, 국민내일배움카드, 월세 세액공제와 청년월세 지원, 퇴직금을 국세청·고용노동부·고용24 등 공식 안내로 정리했어. 계산기도 있어.',
-         '<p class="bc"><a href="/">홈</a> › 생활 돈 가이드</p><h1 class="mg-h1">생활 돈 가이드</h1><p class="mg-sub">세금·일·집·복지 제도를 공식 출처와 확인일을 적어 정리했어. 궁금한 제도를 검색하거나 주제를 펼쳐 봐.</p>'
+    page('/money/guide/', '생활 돈 가이드 — 근로장려금·국민내일배움카드·월세 세액공제·퇴직금 (공식 출처 정리)', '근로장려금, 국민내일배움카드, 월세 세액공제와 청년월세 지원, 퇴직금을 국세청·고용노동부·고용24 등 공식 안내로 정리했습니다. 계산기도 있습니다.',
+         '<p class="bc"><a href="/">홈</a> › 생활 돈 가이드</p><h1 class="mg-h1">생활 돈 가이드</h1><p class="mg-sub">세금·일·집·복지 제도를 공식 출처와 확인일을 적어 정리했습니다. 궁금한 제도를 검색하거나 주제를 펼쳐 보면 됩니다.</p>'
          '<input id="mgq" class="mg-q" type="search" placeholder="예: 퇴직금, 월세, 실업급여, 에너지바우처" aria-label="가이드 검색" autocomplete="off">'
-         '<ul class="mg-d mg-r" id="mgr" hidden></ul><p class="note" id="mgn" hidden>일치하는 가이드가 없어. 검색어를 줄여 봐.</p>'
+         '<ul class="mg-d mg-r" id="mgr" hidden></ul><p class="note" id="mgn" hidden>일치하는 가이드가 없습니다. 검색어를 줄여 보세요.</p>'
          f'<div id="mgb">{_ssn}<div class="mg-hd"><h2 class="mg-h2">오늘의 추천 가이드</h2><button type="button" class="mg-re" id="mgre">다른 글 보기</button></div><ul class="mg-p" id="mgp">{_pk}</ul>'
          f'<h2 class="mg-h2">상황별로 시작하기</h2><div class="mg-j">{_jg}</div>'
-         f'<h2 class="mg-h2">주제별로 찾기 <small>전체 {len(G)}편</small></h2><div class="mg-j mg-h">{_hub_cards}</div><div class="mg-ts" id="mgl">{_topics}</div>'
+         f'<h2 class="mg-h2">주제별로 찾기 <small>전체 {sum(len(v) for v in _tg.values())}편</small></h2><div class="mg-j mg-h">{_hub_cards}</div><div class="mg-ts" id="mgl">{_topics}</div>'
          + f'<h2 class="mg-h2">계산기</h2><ul class="list">{tools}</ul></div>' + kin_ans_links('/money/guide/') + join_cta('apply') + GAME_CSS
          + '<style>.mg-h1{font-size:clamp(26px,5.4vw,36px);margin:4px 0 6px;letter-spacing:-.02em}.mg-sub{margin:0 0 14px;color:var(--mu);line-height:1.65;max-width:680px}.mg-q{width:100%;max-width:560px;box-sizing:border-box;min-height:50px;padding:0 16px;font:inherit;font-size:16px;border:1.5px solid #64748b;border-radius:8px;background:var(--card);color:var(--tx)}.mg-q:focus{outline:none;border-color:var(--brand,#6d28d9);box-shadow:0 0 0 3px rgba(109,40,217,.18)}'
            '.mg-hd{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.mg-h2{font-size:20px;margin:30px 0 10px;letter-spacing:-.02em}.mg-h2 small{color:var(--mu);font-size:14px;font-weight:600;margin-left:6px}'
@@ -7773,6 +7785,8 @@ def statics(nl, ne):
 <li><b>근거 찾기</b>: 법령, 고시, 정부와 기관의 공고를 먼저 봅니다. 언론 보도만 있는 내용은 보도라고 밝힙니다.</li>
 <li><b>계산하기</b>: 금액은 기준표로 직접 계산하고, 확정 전 계산값은 계산값이라고 적습니다.</li>
 <li><b>날짜 적기</b>: 글마다 확인일과 공식 출처를 적고, 기준이 바뀌면 글을 고칩니다.</li></ul>
+<h3>글 하나를 만드는 예</h3><p><a href="/money/guide/civil-servant-pay-2027-salary-table-all-occupations/">2027년 공무원 봉급표</a>는 이렇게 만들었습니다. 2026년 12월 29일 국무회의에서 공무원보수규정 개정안이 통과되자 인사혁신처 보도자료에서 인상률 3.9%와 7~9급 1호봉 인상률 5.9%를 확인했습니다. 일반직 봉급은 개정안 별표 3의 금액과 맞춰 보았고, 9급 1호봉은 2,258,800원입니다. 군인처럼 새 별표가 아직 공포되지 않은 직종은 인상률로 계산한 값이라고 글에 적었습니다. 관보에 새 별표가 실리면 계산값을 공포된 금액으로 바꿉니다.</p>
+<p><a href="/money/guide/industrial-accident-claim/">산재 신청 방법</a>은 산업재해보상보험법과 시행령에서 보상 기준과 신청 기한을 찾고, 휴업급여를 월급별로 계산해 표로 만들었습니다. 이런 대조와 계산에도 AI를 쓰므로, 잘못된 곳을 알려 주시면 근거를 다시 확인해 고칩니다.</p>
 <h2 id="ai">AI를 어디에 쓰나요</h2><p>자료 수집, 초안, 표와 계산, 사이트 제작에 AI(Anthropic Claude)를 씁니다. 운영자는 다룰 주제와 작성 기준을 정하고 오류 제보를 처리합니다. 모든 글을 사람이 한 편씩 검토하지는 않으므로 틀린 곳이 있을 수 있습니다. 신청이나 납부 전에는 글에 적힌 공식 출처를 함께 확인해 주세요.</p>
 <h2 id="limits">다루지 않는 것</h2><p>사건·사고와 사생활, 확인되지 않은 소문은 다루지 않습니다. 투자 권유나 주가 예측도 하지 않습니다.</p>
 <h2 id="corrections">틀린 내용을 고치는 방법</h2><p><a href="mailto:{MAIL}">{MAIL}</a>로 글 주소와 틀린 부분을 알려 주세요. 근거를 확인해 고치고 <a href="/corrections/">정정 기록</a>에 남깁니다.</p>

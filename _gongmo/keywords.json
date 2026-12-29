@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-29 16:00",
+ "updated": "2026-12-29 17:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -9417,7 +9417,7 @@
    "expires": ""
   },
   {
-   "query": "개인사업자 부가세 신고",
+   "query": "부가세 신고",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -9426,7 +9426,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/vat-filing-basics/",
-   "registered": "2026-11-03",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -12147,7 +12147,7 @@
    "expires": ""
   },
   {
-   "query": "2027년 국민연금 인상",
+   "query": "국민연금 인상률",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -12156,7 +12156,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/nps-pension-increase-2027/",
-   "registered": "2026-11-06",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -13057,7 +13057,7 @@
    "expires": ""
   },
   {
-   "query": "2027 공무원연금 인상",
+   "query": "공무원·군인연금 인상률",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -13066,7 +13066,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/civil-servant-pension-increase-2027/",
-   "registered": "2026-11-10",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -15436,19 +15436,6 @@
    "expires": ""
   },
   {
-   "query": "부가세 확정신고 1월 25일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/vat-final-return-jan-25-individual-2026-second-half/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
    "query": "1인 미디어 사업자등록",
    "tier": "장기",
    "signal": [
@@ -15592,7 +15579,7 @@
    "expires": ""
   },
   {
-   "query": "간이과세자 부가세 신고",
+   "query": "간이과세자 부가세",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -15601,7 +15588,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/simplified-taxpayer-under-48m-vat-still-file-jan-25-2027-guide/",
-   "registered": "2026-12-09",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -18049,19 +18036,6 @@
    "expires": ""
   },
   {
-   "query": "2027 부가가치세 신고 기한 달력",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/vat-filing-due-dates-2027-calendar/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "2027 국세 신고·납부 월별 달력",
    "tier": "장기",
    "signal": [
@@ -19345,45 +19319,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/vat-nondeductible-input-tax-items-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "부가세 신고 서식 작성 순서",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/vat-jan-25-2027-documents-hometax-order-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "카드매출 세액공제 계산표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/card-sales-vat-credit-1-3-percent-calculation-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "부가세 무실적 신고",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/vat-zero-sales-no-activity-report-ars-1544-9944/",
    "registered": "2026-12-11",
    "expires": ""
   },

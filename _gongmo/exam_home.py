@@ -178,7 +178,8 @@ def sections(ctx, ic):
     for nm, sub, keys in CATS12:
         n = sum(cnt.get(k, 0) for k in keys)
         href = '/park/' if nm == '자기개발' else '/exam/'
-        n = n or (1 if nm == '자기개발' else 0)
+        if nm == '자기개발':   # 2026-12-29 검색에서 뺀 구역이라 첫 화면에서 내림
+            continue
         if not n:   # 2026-12-23 애드센스: 「준비 중」 빈 분야는 홈에 내보이지 않는다(공사 중 사이트로 보이는 원인)
             continue
         tiles += (f'<a class="ct-cat{"" if n else " off"}" href="{href}"><b>{E(nm)}</b><span>{E(sub)}</span>'
@@ -212,10 +213,11 @@ def sections(ctx, ic):
     except Exception:
         pass
     n_c = ctx.get('n_contest')
-    out += ('<section class="ct-sec">' + _hd('공모전', ('/contest/', '공모전 찾기'))
+    if False:   # 2026-12-29 애드센스 정리: 공모전 칸은 첫 화면에서 내리고 바닥글 링크만 남김
+        out += ('<section class="ct-sec">' + _hd('공모전', ('/contest/', '공모전 찾기'))
             + '<div class="ct-ban"><img src="/assets/ruri/o_sn_point.webp" alt="" width="84" height="116"><div><b>학생·취준생이 낼 수 있는 공모전'
             + (f' {n_c}건' if n_c else '') + '</b><span>마감이 가까운 순서로 정리했습니다.</span></div></div></section>')
-    out += ('<section class="ct-sec"><div class="ct-two"><a class="ct-ban" href="/diet/"><div><b>식단</b><span>집밥 레시피와 재료 가격.</span></div></a>'
+    out += ('<section class="ct-sec"><div class="ct-two"><a class="ct-ban" href="/money/tools/"><div><b>계산기</b><span>연봉 실수령액·4대보험·호봉을 계산합니다.</span></div></a>'
             '<a class="ct-ban" href="/wiki/"><div><b>위키 · 생활 정보</b><span>세금·보험·지원금 용어와 제도를 문서로 정리했습니다.</span></div></a></div></section>')
     out += join + '</div>'
     out += '<link rel="stylesheet" href="/assets/home/home2.css?v=11"><link rel="stylesheet" href="/assets/home/ct.css?v=8"><script defer src="/assets/home/ct-bg.js?v=4"></script><script defer src="/assets/home/ct-fx.js?v=9"></script><script defer src="/assets/home/home2.js?v=3"></script>'
