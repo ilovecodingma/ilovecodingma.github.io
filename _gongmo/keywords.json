@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-30 04:00",
+ "updated": "2026-12-30 05:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -16527,7 +16527,7 @@
    "expires": ""
   },
   {
-   "query": "2027 아동수당·생계급여 지급일",
+   "query": "2027 복지급여 지급일",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -16536,7 +16536,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/child-allowance-livelihood-benefit-payment-dates-2027-calendar/",
-   "registered": "2026-12-10",
+   "registered": "2026-12-30",
    "expires": ""
   },
   {
@@ -18279,32 +18279,6 @@
    "status": "작성",
    "page": "/money/guide/civil-servant-annual-pay-composition-grade9-grade7-2026-calc/",
    "registered": "2026-12-29",
-   "expires": ""
-  },
-  {
-   "query": "기초연금 12월 지급일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/basic-pension-payday-december-2026-24th-christmas/",
-   "registered": "2026-12-14",
-   "expires": ""
-  },
-  {
-   "query": "생계급여 12월 지급일",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/livelihood-benefit-payday-december-2026-18th/",
-   "registered": "2026-12-14",
    "expires": ""
   },
   {

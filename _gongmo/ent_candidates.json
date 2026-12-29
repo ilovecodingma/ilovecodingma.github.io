@@ -1,55 +1,20 @@
 {
- "at": "2026-12-30 03:30",
+ "at": "2026-12-30 04:30",
  "nitems": 519,
  "cands": [
   {
-   "kw": "대상",
+   "kw": "연예대상",
    "nsrc": 7,
    "srcs": [
+    "SBS",
     "뉴시스",
     "동아일보",
-    "세계일보",
     "연합뉴스",
     "조선일보",
     "한겨레",
     "한국경제"
    ],
-   "n": 29,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "방미심위 \"174곳 중 유일하게 법률상 이전 대상 공공기관 아냐\"",
-     "link": "https://www.yna.co.kr/view/AKR20261229171000017"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'KBS대상' 김영희 \"내 아픔도 털어준 '말자 할매', 기적을 선물\"",
-     "link": "https://www.yna.co.kr/view/AKR20261228149900005"
-    },
-    {
-     "src": "동아일보",
-     "title": "효연, 디지털콘텐츠상 수상 “이유 같지 않은 이유로 악플…” (MBC 방송연예대상)",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135287905/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "제로베이스원 김태래·리센느·김민, ’MBC 방송연예대상’ 신인상 수상",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135287834/1"
-    }
-   ]
-  },
-  {
-   "kw": "연예대상",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 37,
+   "n": 39,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -70,6 +35,42 @@
      "src": "동아일보",
      "title": "‘2026 SBS 연예대상’ 베스티·리센느에 미요시 아야카 시상까지",
      "link": "https://sports.donga.com/ent/article/all/20261229/135283809/1"
+    }
+   ]
+  },
+  {
+   "kw": "대상",
+   "nsrc": 7,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 31,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "방미심위 \"174곳 중 유일하게 법률상 이전 대상 공공기관 아냐\"",
+     "link": "https://www.yna.co.kr/view/AKR20261229171000017"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'KBS대상' 김영희 \"내 아픔도 털어준 '말자 할매', 기적을 선물\"",
+     "link": "https://www.yna.co.kr/view/AKR20261228149900005"
+    },
+    {
+     "src": "동아일보",
+     "title": "효연, 디지털콘텐츠상 수상 “이유 같지 않은 이유로 악플…” (MBC 방송연예대상)",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135287905/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "제로베이스원 김태래·리센느·김민, ’MBC 방송연예대상’ 신인상 수상",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135287834/1"
     }
    ]
   },
@@ -212,6 +213,40 @@
    ]
   },
   {
+   "kw": "김연경",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
+     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "신세계百 센텀시티서 '신인감독 김연경2' 팝업…라커룸 재현",
+     "link": "https://www.yna.co.kr/view/AKR20261223148500030"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 코트를 뜨겁게 달군 '원더독스' 김연경 감독과 선수들 (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299552H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 김연경 '부드러운 미소'",
+     "link": "https://www.segye.com/newsView/20261229518035"
+    }
+   ]
+  },
+  {
    "kw": "허경환",
    "nsrc": 5,
    "srcs": [
@@ -348,7 +383,7 @@
    ]
   },
   {
-   "kw": "희망곡",
+   "kw": "정오의",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -382,7 +417,7 @@
    ]
   },
   {
-   "kw": "정오의",
+   "kw": "희망곡",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
@@ -548,39 +583,6 @@
    ]
   },
   {
-   "kw": "김연경",
-   "nsrc": 4,
-   "srcs": [
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "신세계百 센텀시티서 '신인감독 김연경2' 팝업…라커룸 재현",
-     "link": "https://www.yna.co.kr/view/AKR20261223148500030"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 코트를 뜨겁게 달군 '원더독스' 김연경 감독과 선수들 (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299552H"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 김연경 '부드러운 미소'",
-     "link": "https://www.segye.com/newsView/20261229518035"
-    }
-   ]
-  },
-  {
    "kw": "소속사",
    "nsrc": 4,
    "srcs": [
@@ -647,39 +649,6 @@
    ]
   },
   {
-   "kw": "만원",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
-     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "산불 막은 배우 김민, 예능 출연 수익 1000만원 전액 기부",
-     "link": "https://biz.heraldcorp.com/article/10983368"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'출연료 1000만원 기부' 김민, 신인상 받고 침묵 왜?",
-     "link": "https://www.newsis.com/view/NISX20261229_0003928457"
-    },
-    {
-     "src": "뉴시스",
-     "title": "김민, 출연료 1000만원 사랑의열매 전액 기부",
-     "link": "https://www.newsis.com/view/NISX20261229_0003928188"
-    }
-   ]
-  },
-  {
    "kw": "유재석",
    "nsrc": 4,
    "srcs": [
@@ -709,6 +678,39 @@
      "src": "SBS",
      "title": "입사 34년 훌쩍 넘긴 유재석·김원희, 현실 연차에 깜짝…'틈만나면' 동반 출격",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913736&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "최초",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
+     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "MBC 방송연예대상 오늘 개최…기안84·소연 합동 무대 최초 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135287417/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "안효섭, 톰 행크스·잭 블랙까지 제쳤다…한국 배우 최초 기록",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135285666/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김연경, 女 운동선수 최초 MBC 연예대상 '대상'…\"말이 안 되는 순간\"(종합)",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928491"
     }
    ]
   },
@@ -808,6 +810,39 @@
      "src": "한국경제",
      "title": "김영희, 'KBS 연예대상' 대상…\"경험만큼 두꺼운 책 없다\" [종합]",
      "link": "https://www.hankyung.com/article/202612273372H"
+    }
+   ]
+  },
+  {
+   "kw": "만원",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김희재 팬클럽, 사랑의열매에 2천300만원 기부…6년째 나눔",
+     "link": "https://www.yna.co.kr/view/AKR20261224102700371"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "산불 막은 배우 김민, 예능 출연 수익 1000만원 전액 기부",
+     "link": "https://biz.heraldcorp.com/article/10983368"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'출연료 1000만원 기부' 김민, 신인상 받고 침묵 왜?",
+     "link": "https://www.newsis.com/view/NISX20261229_0003928457"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김민, 출연료 1000만원 사랑의열매 전액 기부",
+     "link": "https://www.newsis.com/view/NISX20261229_0003928188"
     }
    ]
   },
@@ -944,39 +979,6 @@
    ]
   },
   {
-   "kw": "복귀",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
-     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
-    },
-    {
-     "src": "한겨레",
-     "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294122.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
-     "link": "https://www.hankyung.com/article/202612297476H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "25년 만에 복귀 해리 포터, 찬사와 뭇매 사이 \"윙가르디움 레비오사\"",
-     "link": "https://www.newsis.com/view/NISX20261229_0003927898"
-    }
-   ]
-  },
-  {
    "kw": "라디오",
    "nsrc": 4,
    "srcs": [
@@ -1006,6 +1008,39 @@
      "src": "한국경제",
      "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
      "link": "https://www.hankyung.com/article/202612297476H"
+    }
+   ]
+  },
+  {
+   "kw": "복귀",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
+     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
+    },
+    {
+     "src": "한겨레",
+     "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294122.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
+     "link": "https://www.hankyung.com/article/202612297476H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "25년 만에 복귀 해리 포터, 찬사와 뭇매 사이 \"윙가르디움 레비오사\"",
+     "link": "https://www.newsis.com/view/NISX20261229_0003927898"
     }
    ]
   },
@@ -1303,39 +1338,6 @@
      "src": "뉴시스",
      "title": "나는 솔로 31기 옥순·영호 폭로전, 법적 책임은 없나?",
      "link": "https://www.newsis.com/view/NISX20261229_0003928405"
-    }
-   ]
-  },
-  {
-   "kw": "깜짝",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "日 시부야 전광판에 뜬 크리스탈…정규 앨범 ‘Solitary’ 깜짝 예고",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135283885/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "더보이즈 영훈, 내년 2월 입대 깜짝 발표…“누구나 가는 것이고 당연한 일”",
-     "link": "https://biz.heraldcorp.com/article/10981641"
-    },
-    {
-     "src": "SBS",
-     "title": "입사 34년 훌쩍 넘긴 유재석·김원희, 현실 연차에 깜짝…'틈만나면' 동반 출격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913736&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "조선일보",
-     "title": "'활동중단' 덱스, 시상자로 깜짝 등장..\"MBC 막내아들이다\" [순간포착]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/30/MUZWGYJTHBQWMYJUGNQTEY3BGY/"
     }
    ]
   }
