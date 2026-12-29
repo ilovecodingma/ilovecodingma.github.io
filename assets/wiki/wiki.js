@@ -15,9 +15,9 @@
         if (q.value.trim().toLowerCase() !== v) return;
         var tk = v.split(/\s+/), r = d.filter(function (a) { var h = (a.t + ' ' + (a.d || '')).toLowerCase(); return tk.every(function (t) { return h.indexOf(t) >= 0; }); }).slice(0, 20);
         sr.textContent = ''; sr.hidden = false; if (near) near.hidden = true;
-        if (!r.length) { var n = document.createElement('li'); n.className = 'no'; n.textContent = '일치하는 글이 없어요.'; sr.appendChild(n); return; }
+        if (!r.length) { var n = document.createElement('li'); n.className = 'no'; n.textContent = '일치하는 글이 없습니다.'; sr.appendChild(n); return; }
         r.forEach(function (a) { var li = document.createElement('li'), x = document.createElement('a'); x.href = a.u; x.textContent = a.t; li.appendChild(x); sr.appendChild(li); });
-      }).catch(function () { sr.hidden = false; var n = document.createElement('li'); n.className = 'no'; n.textContent = '목록을 불러오지 못했어요. 위키 홈에서 찾아 주세요.'; sr.appendChild(n); });
+      }).catch(function () { sr.hidden = false; var n = document.createElement('li'); n.className = 'no'; n.textContent = '목록을 불러오지 못했습니다. 위키 홈에서 찾아 주세요.'; sr.appendChild(n); });
     });
   }
   // 오른쪽 목차: 지금 읽는 소제목 강조
@@ -40,7 +40,7 @@
       load().then(function (d) {
         var tk = v.split(/\s+/), ok = SC[scope];
         var r = d.filter(function (a) { if (ok && ok.indexOf(a.g) < 0) return false; var h = (a.t + ' ' + a.d).toLowerCase(); return tk.every(function (t) { return h.indexOf(t) >= 0; }); }).slice(0, 8);
-        if (!r.length) { var p = document.createElement('p'); p.textContent = '일치하는 글이 없어요. 범위를 「전체」로 바꿔 보세요.'; res.appendChild(p); return; }
+        if (!r.length) { var p = document.createElement('p'); p.textContent = '일치하는 글이 없습니다. 범위를 「전체」로 바꿔 보세요.'; res.appendChild(p); return; }
         r.forEach(function (a) {
           var x = document.createElement('a'); x.href = a.u;
           var t = document.createElement('b'); t.textContent = a.t; x.appendChild(t);

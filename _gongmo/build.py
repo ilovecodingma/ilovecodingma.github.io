@@ -70,7 +70,7 @@ EV_KIND = {'event': '이벤트', 'sweepstakes': '추첨 경품', 'quiz': '퀴즈
            'sns_tag_required': '친구 태그', 'sns_story_required': '스토리 공유', 'sns_capture': '캡처 인증', 'sns_form_only': '폼 응모',
            'sns_comment+form': '댓글+폼', 'sns_purchase': '구매 인증', 'sns_region': '지역 한정', 'sns_other': 'SNS 이벤트'}
 
-COMM_TAGS_TPL = '<link rel="stylesheet" href="/assets/community/comm.css?v=18"><script defer src="/assets/community/comm.js?v=40"></script><script defer src="/assets/community/crew.js?v=2"></script>'
+COMM_TAGS_TPL = '<link rel="stylesheet" href="/assets/community/comm.css?v=18"><script defer src="/assets/community/comm.js?v=41"></script><script defer src="/assets/community/crew.js?v=3"></script>'
 GTAG = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4248498719773262" crossorigin="anonymous"></script>\n'
         '<script async src="https://www.googletagmanager.com/gtag/js?id=G-G9BPFF95GY"></script>\n'
         "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(location.hostname!=='sungprofile.cloud')window['ga-disable-G-G9BPFF95GY']=true;gtag('config','G-G9BPFF95GY');</script>")
@@ -512,7 +512,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 <meta name="theme-color" content="{TH[3] if TH else '#5b21b6'}"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="오늘 뭐하지">
 <link rel="icon" href="/favicon.ico?v=8" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/icon-48.png?v=8"><link rel="icon" type="image/png" sizes="96x96" href="/assets/icons/icon-96.png?v=8"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png?v=8"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=8"><link rel="manifest" href="/site.webmanifest"><link rel="alternate" type="application/rss+xml" title="가난한 박과장" href="/rss.xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="/assets/gm.css?v=29"><link rel="stylesheet" href="/assets/ds.css?v=15"><link rel="stylesheet" href="/assets/print.css?v=1"><link rel="stylesheet" href="/assets/pro.css?v=18"><link rel="stylesheet" href="/assets/exam-skin.css?v=1"><script defer src="/assets/print.js?v=1"></script><script src="/assets/img-fallback.js?v=1"></script>{('<link rel="stylesheet" href="/assets/chat/ruri-chat.css?v=9">') if not (TH and TH[0] == 'ai') else ''}{COMM_TAGS}{('<script type="module" src="/assets/chat/ruri-chat.js?v=17"></script>') if not (TH and TH[0] == 'ai') else ''}<link rel="stylesheet" href="/assets/app/shell.css?v=1"><script defer src="/assets/app/app.js?v=5"></script>
+<link rel="stylesheet" href="/assets/gm.css?v=29"><link rel="stylesheet" href="/assets/ds.css?v=15"><link rel="stylesheet" href="/assets/print.css?v=1"><link rel="stylesheet" href="/assets/pro.css?v=18"><link rel="stylesheet" href="/assets/exam-skin.css?v=1"><script defer src="/assets/print.js?v=1"></script><script src="/assets/img-fallback.js?v=1"></script>{('<link rel="stylesheet" href="/assets/chat/ruri-chat.css?v=9">') if not (TH and TH[0] == 'ai') else ''}{COMM_TAGS}{('<script type="module" src="/assets/chat/ruri-chat.js?v=17"></script>') if not (TH and TH[0] == 'ai') else ''}<link rel="stylesheet" href="/assets/app/shell.css?v=1"><script defer src="/assets/app/app.js?v=6"></script>
 {ldh}
 {TH_CSS}
 {GTAG}
@@ -529,7 +529,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 <div><b>운영 정보</b><a href="/about/">소개·만드는 방식</a><a href="/corrections/">정정 기록</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></div></nav></div>
 {('<p class="ft-c"><span>외부 채널</span> ' + comm_btns() + '</p>') if COMM_LINKS else ''}
 <p class="ft-n">공고·보도·공개 자료를 AI로 모아 정리했습니다. 정확한 내용은 공식 공고에서 확인하세요. 일부 링크에는 쿠팡 파트너스 수수료가 붙습니다. © 2026 {'가난한 박과장'} · sungprofile.cloud</p></div></footer>{CL_CSS if COMM_LINKS else ''}
-<script defer src="/assets/dday.js?v=2"></script><script defer src="/assets/mydday/mydday.js?v=3"></script><script defer src="/assets/jam/track.js?v=5"></script><script defer src="/assets/jam/hud.js?v=2"></script></body></html>'''
+<script defer src="/assets/dday.js?v=2"></script><script defer src="/assets/mydday/mydday.js?v=4"></script><script defer src="/assets/jam/track.js?v=5"></script><script defer src="/assets/jam/hud.js?v=2"></script></body></html>'''
     doc = RURI_IMG_RX.sub(lambda m_: m_.group(0) if m_.group(1) else '', doc)   # 2026-11-03 사용자 방침: 루리는 메인이 아닌 요소(루리의 한마디 코너)로만. 헤더·푸터·히어로 그림은 뺀다(자산 파일 보존)
     try:
         import hook_exam as _HX
@@ -1323,13 +1323,13 @@ def diet_pages():
     app = ('<p class="bc"><a href="/">홈</a> › <a href="/diet/">다이어트 도우미</a> › 운동 사이클</p><h1>🏃 운동 사이클</h1>'
            f'<p class="note">{E(DIET_DISCLAIMER)}</p><div id="dtw"><p class="note">불러오는 중…</p></div>'
            '<noscript><p class="note">자바스크립트 켜. 동작 설명은 <a href="/diet/">다이어트 도우미</a>에 있어.</p></noscript>'
-           '<link rel="stylesheet" href="/assets/diet/workout.css?v=5"><script defer src="/assets/diet/habit.js?v=1"></script><script defer src="/assets/diet/workout.js?v=3"></script>')
+           '<link rel="stylesheet" href="/assets/diet/workout.css?v=5"><script defer src="/assets/diet/habit.js?v=2"></script><script defer src="/assets/diet/workout.js?v=3"></script>')
     page('/diet/workout/', '운동 사이클 뽑기·타이머·기록', '시간·부위·장소를 고르면 운동 사이클을 무작위로 짜고 타이머로 진행하며 완료를 기록해(참고용, 기록은 이 기기에만 저장).',
          app, [('루리 줍줍', '/'), ('다이어트 도우미', '/diet/'), ('운동 사이클', '/diet/workout/')], noindex=True)
     meal = ('<p class="bc"><a href="/">홈</a> › <a href="/diet/">다이어트 도우미</a> › 레시피 식단표</p><h1>🗓️ 레시피 식단표</h1>'
             f'<p class="note">{E(DIET_DISCLAIMER)}</p><div id="dtm"><p class="note">불러오는 중…</p></div>'
             '<noscript><p class="note">자바스크립트 켜. 레시피는 <a href="/fridge/">오늘 뭐 먹지</a>에 있어.</p></noscript>'
-            '<link rel="stylesheet" href="/assets/diet/workout.css?v=5"><script defer src="/assets/diet/habit.js?v=1"></script><script defer src="/assets/diet/meal.js?v=3"></script>')
+            '<link rel="stylesheet" href="/assets/diet/workout.css?v=5"><script defer src="/assets/diet/habit.js?v=2"></script><script defer src="/assets/diet/meal.js?v=3"></script>')
     page('/diet/meal/', '레시피 식단표 — 7일 식단·장보기·먹은 끼니 체크', '조리 시간·성향·빼고 싶은 재료를 고르면 레시피로 7일 식단표를 짜고 장보기 목록을 만들어(참고용, 기록은 이 기기에만 저장).',
          meal, [('루리 줍줍', '/'), ('다이어트 도우미', '/diet/'), ('레시피 식단표', '/diet/meal/')], noindex=True)
     return ['/diet/']
@@ -1440,7 +1440,7 @@ def share_bar(t, x='', en=False):
     L = ('Share', 'Share…', 'KakaoTalk', '🔗 Copy link', 'Naver Blog', 'BAND') if en else ('공유', '공유하기', '카카오톡', '🔗 링크 복사', '네이버 블로그', '밴드')
     return (f'<div class="shr" data-t="{E(t)}" data-x="{E(x or t)}"' + (f' data-k="{E(KAKAO_JS)}"' if KAKAO_JS else '') + (' data-en="1"' if en else '') + f'><b>📤 {L[0]}</b>'
             f'<button data-s="native">{L[1]}</button><button data-s="kakao"' + ('' if KAKAO_JS else ' hidden') + f'>{L[2]}</button><button data-s="copy">{L[3]}</button>'
-            f'<button data-s="nblog">{L[4]}</button><button data-s="band">{L[5]}</button><button data-s="x">X</button><button data-s="fb">Facebook</button></div><script defer src="/assets/share.js?v=2"></script>')
+            f'<button data-s="nblog">{L[4]}</button><button data-s="band">{L[5]}</button><button data-s="x">X</button><button data-s="fb">Facebook</button></div><script defer src="/assets/share.js?v=3"></script>')
 
 
 NP_BROKEN = []   # 잘려 게시하지 않은 공고 핵심 추출(빌드마다 비우고 다시 채움)
@@ -1957,7 +1957,7 @@ def detail(c, live):
 <div class="panel"><h2 class="qs-h">전체 정보</h2><table class="info">{tb}</table>{_hist_html}</div>
 {chk_all}
 {ver_block(c)}{np_html}{'' if _v.get('conflicts') else c_insight(c, live)}
-{('<section id="finder" data-id="' + c['id'] + '" data-v="' + TODAY.strftime('%m%d') + '"></section><script defer src="/assets/finder/finder.js?v=3"></script>') if c in live else ''}
+{('<section id="finder" data-id="' + c['id'] + '" data-v="' + TODAY.strftime('%m%d') + '"></section><script defer src="/assets/finder/finder.js?v=4"></script>') if c in live else ''}
 {'<a class="lab-cta" href="/lab/#diag"><b>🏆 이런 공모전 수상작은 어떻게 생겼을까?</b><span>수상작 300여 개를 분석한 당선 공식과 내 문구 진단 →</span></a>' if re.search(r'슬로건|표어|네이밍|명칭|캐치프레이즈|삼행시|N행시|이행시|애칭', c['title']) else ''}
 {('<h2>비슷한 공모전</h2><ul class="list">' + simh + '</ul>') if simh else ''}
 <details class="fold"><summary>공고 캡처 · 수집 이력 · 분류 정보</summary>{shot_html}{hist_html}<p class="note">분야: {catl}. 상금·자격·기간은 공고 원문에서 자동으로 정리한 값이라 오차가 있을 수 있어. 최종 기준은 주최 측 공식 공고야.</p></details>
@@ -2866,7 +2866,7 @@ def build():
 <h2 class="cs-lh">루리에게 맞춤 추천받기</h2>
 <section id="consult" aria-label="루리 공모전 맞춤 추천"><noscript><p>맞춤 추천은 자바스크립트가 필요해. 위 목록은 그대로 쓸 수 있어.</p></noscript></section>
 <section class="qa-home"><h2>공모전 준비 가이드 <a href="/guide/contest-rules-reading-eligibility-deadline/">자격·마감 읽는 법 →</a></h2><ul class="list"><li><a class="card" data-c="guide" href="/guide/contest-rules-reading-eligibility-deadline/"><span class="ic">📄</span><div class="cb"><h3 class="t">공고문에서 자격·마감 읽는 법</h3><p class="o">응모 자격, 마감 시각, 제출 규격을 공고문 어디서 확인하는지 정리했어.</p></div></a></li><li><a class="card" data-c="guide" href="/guide/contest-deadline-day-mistakes/"><span class="ic">⏰</span><div class="cb"><h3 class="t">마감 당일 흔한 실수</h3><p class="o">파일 형식, 접수 시각, 증빙 누락처럼 마감 날 자주 생기는 실수를 모았어.</p></div></a></li><li><a class="card" data-c="guide" href="/guide/contest-entry-fee-scam-check/"><span class="ic">🛡️</span><div class="cb"><h3 class="t">참가비 요구 공모전, 확인할 점</h3><p class="o">참가비를 받는 공모전이 안전한지 신청 전에 살펴볼 항목이야.</p></div></a></li></ul></section><p class="cs-foot"><b>빠른 모음</b> <a href="/contest/univ/">대학생</a> · <a href="/contest/youth/">청소년</a> · <a href="/contest/week/">이번 주 마감</a> · <a href="/contest/ai-video/">AI 영상</a> · <a href="/cat/global/">해외</a><br>진행 중 공모전 {len(live)}건(오늘 {TODAY.month}/{TODAY.day} 한국 시간 기준 접수 마감 전)의 마감일·상금·응모 자격·접수 방법을 정리해 두고, 루리가 상황에 맞는 것만 골라 줘.</p>
-<link rel="stylesheet" href="/assets/home/consult.css?v=17"><script defer src="/assets/home/consult.js?v=14"></script>'''
+<link rel="stylesheet" href="/assets/home/consult.css?v=17"><script defer src="/assets/home/consult.js?v=15"></script>'''
     _il = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': f'진행 중 공모전 {YR}', 'numberOfItems': len(live), 'itemListElement': [{'@type': 'ListItem', 'position': k + 1, 'url': f'{SITE}/c/{c["id"]}/', 'name': c['title']} for k, c in enumerate(live_rec[:30])]}
     page('/contest/', '루리 공모전 추천 상담 — 진행 중 공모전 ' + str(len(live)) + '건', f'진행 중인 공모전 {len(live)}건을 마감 임박순·상금순으로. 질문 몇 개면 루리가 딱 맞는 공모전을 골라 줘.',
          contest_home, [('루리 줍줍', '/'), ('공모전', '/contest/')], _il)
@@ -3399,7 +3399,7 @@ def prep_page():
 <h2>🧰 준비 도구</h2><div class="pp-tools"><div class="pp-tool"><h3>📏 분량 계산기 <small>글자 수·원고지 매수·A4 쪽수</small></h3><div id="pp-count"><noscript>자바스크립트가 필요해.</noscript></div></div>
 <div class="pp-links"><a href="/lab/#diag"><b>🏆 내 문구 진단</b>슬로건·네이밍을 수상작 공식과 비교</a><a href="/lab/"><b>🔬 수상 연구소</b>실제 수상작과 분석</a><a href="/qa/"><b>💬 고민 해결</b>준비하다 막힌 것들</a></div></div>
 <section id="tips"><h2>🍯 장르별 공모전 꿀팁 <small>루리 팁 + 회원들이 직접 나눈 팁</small></h2><div class="tp-chips"></div><ul class="tp-list">{seed}</ul><div class="tp-form"></div></section>
-</section><link rel="stylesheet" href="/assets/prep/prep.css?v=3"><script defer src="/assets/prep/prep.js?v=3"></script>'''
+</section><link rel="stylesheet" href="/assets/prep/prep.css?v=3"><script defer src="/assets/prep/prep.js?v=4"></script>'''
     page('/prep/', '루리의 공모전 준비실 — 마감 역산 일정·체크리스트·꿀팁', '공모전을 고르면 마감일에 맞춘 준비 일정과 장르별 체크리스트를 만들어 줘. 슬로건·수기·디자인·영상·사진·정책 제안 꿀팁과 분량 계산기까지.',
          body, [('루리 줍줍', '/'), ('준비실', '/prep/')])
 
@@ -3805,7 +3805,7 @@ def _cite_box(g, path):
             f'<p>인용: 루리 줍줍(<a href="{SITE}{path}">{SITE}{path}</a>)</p>'
             + ('<button type="button" class="cite-cp">📋 표 복사하기 (엑셀·문서에 붙여넣기)</button>' if has_tbl else '')
             + '<style>.cite-box{padding:10px 14px;border:1px solid var(--bd,#e5e7eb);border-radius:12px;background:var(--card,#fff);margin:16px 0;font-size:13.5px;line-height:1.7}.cite-box h2{font-size:15px;margin:0 0 4px}.cite-box p{margin:2px 0}.cite-cp{margin-top:6px;min-height:40px;padding:0 14px;border:1px solid var(--bd,#d1d5db);border-radius:8px;background:transparent;color:inherit;font:inherit;cursor:pointer}</style>'
-            '<script defer src="/assets/money/cite.js?v=1"></script></section>')
+            '<script defer src="/assets/money/cite.js?v=2"></script></section>')
 
 
 def _jr_nav(g, JIDX, GN):
@@ -4204,6 +4204,7 @@ def _topic_more(g, GN, top, n=3, hubs=None):
 MOVED_1229 = {   # 2026-12-29 접수가 끝난 시험 달력 쪽과 가이드로 합친 위키 문서 → 지금 맞는 글로 넘긴다(noindex+canonical). 되돌리려면 줄을 지우고 wiki_data 의 hold 를 뺀다
     **{f'/wiki/military-civilian-2027-exam-schedule/{t}': '/money/guide/military-civilian-2027-exam-schedule-guide/' for t in ('', 'talk/', 'history/', 'r1/')},
     **{f'/exam/mma-select-2027-{n}/': '/money/guide/military-enlistment-2027-date-selection-schedule/' for n in (1, 2, 3)},
+    '/ai-trend/': '/news/',
     '/exam/mma-physical-2026/': '/money/guide/military-physical-exam-2027-self-select-jan-7-schedule/',
     '/exam/mma-recruit-army-tech-admin-2027-03/': '/money/guide/army-technical-admin-2027-march-recruit-schedule-score-guide/',
     '/exam/mma-recruit-army-together-2027-03/': '/money/guide/military-enlistment-2027-date-selection-schedule/',
@@ -4554,7 +4555,7 @@ def class_pages():
                 f'<p class="cl-st" data-st></p></div>'
                 f'<div class="cl-paid" data-paid="{n}">🔒 추가 자료 자리 — 실습 파일·템플릿 같은 추가 자료는 준비되면 여기에 안내할게요.</div>'
                 f'<p class="hm-links">{prev} {"·" if prev and nxt else ""} {nxt} · <a href="/class/">전체 강의</a></p>' + join_cta('ai') + CSS
-                + '<script defer src="/assets/class/class.js?v=1"></script>')
+                + '<script defer src="/assets/class/class.js?v=2"></script>')
         page(p, f'{n}강. {l["title"]} — 루리의 AI교실', f'{l["topic"]}. 복사해서 바로 쓰는 프롬프트와 체크리스트로 따라 하는 {n}강.', body,
              [('루리 줍줍', '/'), ('루리의 AI교실', '/class/'), (f'{n}강', p)])
         urls.append(p)
@@ -4563,7 +4564,7 @@ def class_pages():
     idx = (f'<p class="bc"><a href="/">홈</a> › 루리의 AI교실</p><h1>🎓 루리의 AI교실</h1>'
            f'<p class="cat-st">📌 AI에게 일 시키는 법부터 엑셀·이메일·회의록·PPT까지, 복사해서 바로 써 보는 10강이야. 영상이 없는 강의도 프롬프트와 체크리스트는 볼 수 있어.</p>' + NOTE
            + '<div class="cl-bar"><i data-bar></i></div><p class="cl-st" data-all></p>'
-           + f'<ul class="list">{cards}</ul>' + join_cta('ai') + CSS + '<script defer src="/assets/class/class.js?v=1"></script>')
+           + f'<ul class="list">{cards}</ul>' + join_cta('ai') + CSS + '<script defer src="/assets/class/class.js?v=2"></script>')
     page('/class/', '루리의 AI교실 — 프롬프트 기본부터 엑셀·이메일·PPT까지 10강', '프롬프트 복사 버튼과 체크리스트로 따라 하는 AI 활용 10강. 엑셀 수식, 매크로, 업무 이메일, 회의록, PPT, 문서 요약.', idx,
          [('루리 줍줍', '/'), ('루리의 AI교실', '/class/')])
     urls.append('/class/')
@@ -7109,7 +7110,7 @@ def tool_pages():
         page(f'/money/tools/{k}/', tt, d,
              f'<p class="bc"><a href="/">홈</a> › <a href="/analyst/">머니</a> › {E(n)}</p><h1>🧮 {E(tt)}</h1><p>{E(d)}</p>'
              f'<section id="mtool" data-tool="{k}"><noscript>자바스크립트가 필요해.</noscript></section>{TOOL_HELP.get(k, '')}{extra}<p class="hm-links">{others}<a href="/money/policy/">🏛️ 근거: 투자 정책 정리</a></p>'
-             '<link rel="stylesheet" href="/assets/money/tools.css?v=2"><link rel="stylesheet" href="/assets/mag/mag.css?v=10"><script defer src="/assets/money/tools.js?v=2"></script>',
+             '<link rel="stylesheet" href="/assets/money/tools.css?v=2"><link rel="stylesheet" href="/assets/mag/mag.css?v=10"><script defer src="/assets/money/tools.js?v=3"></script>',
              [('루리 줍줍', '/'), ('머니', '/analyst/'), (n, f'/money/tools/{k}/')], ld)
         urls.append(f'/money/tools/{k}/')
     return urls + salary_table()
@@ -7329,7 +7330,7 @@ def news_page():
 {news_brief()}{join_cta('issue')}{hot_top(3)}{news_impact()}
 <h2 class="nbh" id="rank">🕵️ 이슈 순위와 기사 확인 신호</h2><section id="news" aria-label="이슈 순위와 기사 채점">{news_static()}</section>
 <details class="nw-how"><summary>채점은 이렇게 해</summary><ul><li><b>교차 보도</b> — 같은 사건을 여러 언론사가 보도하면 가점, 한 곳뿐이면 표시만 해.</li><li><b>출처</b> — 실명 기관·인물 출처는 가점, 익명 관계자뿐이거나 온라인 커뮤니티·SNS 글이 출처면 감점.</li><li><b>제목-본문 일치</b> — 제목의 숫자·인용문이 본문에 없으면 감점.</li><li><b>숫자 엇갈림</b> — 같은 사건인데 언론사마다 사망·부상자 수가 다르면 따로 표시해.</li><li><b>낚시·홍보</b> — 「충격」「결국」「이것」 같은 낚시 표현, 기업 홍보성 기사는 감점.</li></ul><p>기사 본문은 채점에만 쓰고 이 사이트에 옮겨 싣지 않아. 제목을 누르면 원래 언론사 기사로 이동해.</p></details>
-<link rel="stylesheet" href="/assets/news/news.css?v=7"><script defer src="/assets/news/news.js?v=5"></script>'''
+<link rel="stylesheet" href="/assets/news/news.css?v=7"><script defer src="/assets/news/news.js?v=6"></script>'''
     page('/news/', '루리 뉴스 — 오늘의 이슈 브리핑·기사 확인 신호 (언론사 15곳)', '언론사 15곳 기사를 매시간 모아 같은 사건끼리 묶고, 교차 보도·출처·제목-본문 일치·숫자 엇갈림·낚시 표현으로 기사마다 점수를 매겨. 지금 가장 많이 보도된 이슈 순위.',
          body, [('루리 줍줍', '/'), ('기사 확인 신호', '/news/')])
 
@@ -7397,7 +7398,7 @@ def watch_pages():
          f'<p class="lead" style="display:block">장르만 고르면 바로 오늘의 추천이 나와. 기분·길이·재밌게 본 작품을 더하면 줄거리 키워드와 비슷한 작품 관계까지 반영해. 지금 {cnt}을 모아 뒀어.</p>'
          '<div id="watch"><div class="wt-sk" aria-hidden="true"><i class="a"></i><i class="b"></i><i></i><i></i><i></i></div><p class="note wt-skn">추천을 준비하고 있어…</p><noscript><style>.wt-sk,.wt-skn{display:none}</style>자바스크립트를 켜면 설문 추천을 쓸 수 있어.</noscript></div>' + ssr
          + '<p class="wt-foot">웹툰 정보는 네이버웹툰 공개 목록, 애니 정보는 AniList 공개 데이터를 모아 정리했어. 작품의 표지·제목에 대한 권리는 각 작가·제작사·서비스에 있고, 이 페이지는 작품을 소개하고 원본 서비스로 연결해. 줄거리 원문은 저장하지 않고 핵심 낱말만 추천 계산에 써. 설문 선택값은 개인 식별 없이 장르 선호 집계에만 써.</p>'
-         '<link rel="stylesheet" href="/assets/watch/watch.css?v=3"><script defer src="/assets/watch/watch.js?v=4"></script>',
+         '<link rel="stylesheet" href="/assets/watch/watch.css?v=3"><script defer src="/assets/watch/watch.js?v=5"></script>',
          [('루리 줍줍', '/'), ('웹툰·애니 추천', '/watch/')])
     return ['/watch/']
 
@@ -7474,7 +7475,7 @@ FR_CATS = [('guk', '국물', '🍲', '국·찌개·탕', '국물 요리'), ('bap
            ('jorim', '조림', '🐟', '조림·찜', '조림·찜 요리'), ('banchan', '반찬', '🥗', '반찬·무침·나물', '반찬'), ('jeon', '전', '🥞', '전·부침개', '전·부침개')]
 
 
-REC_TAGS = '<link rel="stylesheet" href="/assets/fridge/recommend.css?v=3"><script defer src="/assets/fridge/recommend.js?v=3"></script>'   # 오늘 뭐 먹지? (2026-10-20)
+REC_TAGS = '<link rel="stylesheet" href="/assets/fridge/recommend.css?v=3"><script defer src="/assets/fridge/recommend.js?v=4"></script>'   # 오늘 뭐 먹지? (2026-10-20)
 
 
 def rec_pop():
@@ -7610,7 +7611,7 @@ def fridge_page():
                 + relsec
                 + (f'<details class="fr-cr"><summary>사진 출처</summary><p>{"<br>".join(cr)}</p></details>' if cr else '')
                 + '<p class="note">직접 조리 시험을 완료한 레시피로 소개하지 않다. 분량이 적힌 메뉴는 해당 분량을 우선하고, 분량이 없는 메뉴는 재현성 보완이 필요한 조리 아이디어이다. 시간은 예상값이며 사진은 직접 조리 결과를 보증하지 않다. 보관 시에는 <a href="https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety">USDA의 남은 음식 안전 안내</a>처럼 얕은 용기에 나누어 신속히 냉장해. 일반적인 부패하기 쉬운 음식은 실온 2시간 이내, 32℃를 넘는 더운 환경은 1시간 이내가 기준이며 이미 오래 방치한 음식은 재가열로 해결하지 않다. 이는 모든 메뉴의 보관 일수를 보증하는 안내가 아니다. 안전 안내 확인: 2026-10-20.</p></article>'
-                + '<link rel="stylesheet" href="/assets/fridge/fridge.css?v=14"><link rel="stylesheet" href="/assets/fridge/recipe.css?v=7"><link rel="stylesheet" href="/assets/fridge/health.css?v=2"><script defer src="/assets/fridge/recipe.js?v=5"></script>')
+                + '<link rel="stylesheet" href="/assets/fridge/fridge.css?v=14"><link rel="stylesheet" href="/assets/fridge/recipe.css?v=7"><link rel="stylesheet" href="/assets/fridge/health.css?v=2"><script defer src="/assets/fridge/recipe.js?v=6"></script>')
         def how_step(k, t):
             nm = re.split(r'[,.]', t)[0].strip()[:45] or f'{k}단계'
             d_ = {'@type': 'HowToStep', 'name': nm, 'text': t, 'url': f'{SITE}{u}#step{k}'}
@@ -7821,7 +7822,7 @@ def community(live=()):
 def me_pages():
     """내 공간(가입 혜택 모음) · 관리자 (2026-10-17)"""
     page('/me/', '내 공간 — 찜·응모 기록·마감 알림', '찜한 공모전·청약, 응모 기록, 마감 알림 메일, 자격 프로필, 청약 가점 계산기를 한곳에서.',
-         '''<div id="jam-stat"></div><link rel="stylesheet" href="/assets/jam/stat.css?v=2"><script defer src="/assets/jam/stat.js?v=5"></script><section id="me" aria-label="내 공간"></section>''' + (('<section class="me-sec"><h2>💬 톡방</h2><p class="note">공모전·지원금 마감 소식을 매일 전합니다.</p><p class="ft-c">' + comm_btns() + '</p></section>') if COMM_LINKS else '') + '''<link rel="stylesheet" href="/assets/me/me.css?v=4"><script defer src="/assets/me/me.js?v=9"></script>''', [('루리 줍줍', '/'), ('내 공간', '/me/')])
+         '''<div id="jam-stat"></div><link rel="stylesheet" href="/assets/jam/stat.css?v=2"><script defer src="/assets/jam/stat.js?v=5"></script><section id="me" aria-label="내 공간"></section>''' + (('<section class="me-sec"><h2>💬 톡방</h2><p class="note">공모전·지원금 마감 소식을 매일 전합니다.</p><p class="ft-c">' + comm_btns() + '</p></section>') if COMM_LINKS else '') + '''<link rel="stylesheet" href="/assets/me/me.css?v=4"><script defer src="/assets/me/me.js?v=10"></script>''', [('루리 줍줍', '/'), ('내 공간', '/me/')])
     page('/login/', '로그인', '루리 줍줍 로그인 — 내 공간으로 이동해.', '<p>내 공간으로 이동하고 있어… <a href="/me/">이동하지 않으면 여기를 눌러 줘</a></p><script>location.replace("/me/"+location.search+location.hash)</script>', noindex=True)   # 2026-10-19 /login/ 404 → 내 공간(로그인 화면 포함)
     page('/admin/', '관리자', '관리자', '''<section id="admin"></section><section id="gsc-admin"></section><link rel="stylesheet" href="/assets/me/me.css?v=4"><script defer src="/assets/me/admin.js?v=8"></script>''', noindex=True)
 
@@ -7873,15 +7874,18 @@ def statics(nl, ne):
 <h2 id="ads">광고와 수익</h2><p>운영비를 마련하려고 광고와 쿠팡 파트너스 링크를 씁니다. 광고주는 글 내용에 관여하지 않습니다. 자세한 내용은 <a href="/privacy/">개인정보처리방침</a>에 있습니다.</p>
 <h2 id="updates">바뀐 내용</h2><ul class="chk"><li><b>2026-12-29</b> 2027년 공무원·군인 봉급과 수당 글을 국무회의 통과 내용으로 고치고, 휴대폰에서 표가 한눈에 보이게 바꿨습니다. 화면은 흰 바탕으로 바꾸고, 글과 관계없는 장식과 게임 표시를 뺐습니다.</li><li><b>2026-12-24</b> 한 주제를 여러 편으로 나눠 둔 글을 한 편씩으로 합쳤습니다.</li><li><b>2026-11-27</b> 사이트 이름을 「가난한 박과장」으로 바꿨습니다.</li></ul>'''
     page('/about/', '소개', '가난한 박과장은 급여·4대보험·세금·복지 제도와 시험 일정을 법령과 공식 공고에서 찾아 정리하는 개인 사이트입니다. 운영자, 글 만드는 방식과 AI 사용 범위, 정정 방법을 적었습니다.', _new_about, [('가난한 박과장', '/'), ('소개', '/about/')])
-    page('/contact/', '문의', '가난한 박과장 문의: 공모전·지원금 정보 오류 제보, 이슈·가이드 정정 요청, 새 공모전 등록 요청, 페이지 삭제·수정 요청을 메일로 받습니다. 확인한 오류는 고친 뒤 정정 기록에 남깁니다.',
+    page('/contact/', '문의', '급여·세금·복지 제도 글과 시험 일정의 오류 제보, 정정·삭제 요청, 계정과 메일 알림 문의, 제휴 문의를 메일로 받습니다. 문의할 때 함께 적으면 좋은 내용과 처리 기준을 정리했습니다.',
          f'''<h1>문의</h1><p>가난한 박과장은 개인이 운영하는 생활 제도·시험 일정 안내 사이트입니다. 틀린 곳이나 빠진 곳이 있으면 아래 방법으로 알려 주세요.</p>
 <h2>문의 종류별 안내</h2>
 <h3>정보 오류 제보·정정 요청</h3><p>이메일 <a href="mailto:{MAIL}">{MAIL}</a> 로 보내 주세요. 틀린 페이지 주소, 틀린 부분, 맞다고 보는 내용과 근거(공식 공고·보도 링크)를 함께 적어 주시면 빨리 확인할 수 있습니다. 확인한 오류는 해당 페이지를 고치고 <a href="/corrections/">정정 기록</a>에 남깁니다.</p>
+<ul><li>금액이나 세율이 다르면 몇 년도 기준인지와 근거 조문·고시 이름을 적어 주세요.</li><li>시험 일정이 다르면 시험 이름과 회차, 시행 기관 공고 주소를 적어 주세요.</li><li>계산기 결과가 다르면 입력한 값과 나온 값, 맞다고 보는 값을 적어 주세요.</li><li>화면이 깨지면 기기와 브라우저 이름, 화면 갈무리를 보내 주세요.</li></ul>
+<h3>회원 계정·메일 알림</h3><p>메일 알림은 로그인한 뒤 <a href="/me/">마이페이지</a>에서 켜고 끌 수 있습니다. 로그인이 되지 않거나 알림이 오지 않으면 가입 방법(구글·카카오)과 문제가 생긴 날짜를 적어 주세요. 비밀번호와 인증번호는 묻지 않으며, 보내서도 안 됩니다.</p>
 <h3>공모전·지원사업 등록 요청</h3><p>공식 공고 주소를 함께 보내 주세요. 주최 기관이 공개한 공고인지, 마감일과 자격 조건이 원문에 있는지 확인한 뒤 반영합니다. 원문에서 확인되지 않는 홍보성 내용은 싣지 않습니다.</p>
 <h3>삭제·수정 요청</h3><p>게재를 원하지 않는 주최 측이나 본인 정보가 포함됐다고 보는 분은 해당 주소와 사유를 보내 주세요. 확인 후 삭제하거나 수정합니다.</p>
 <h3>제휴·광고 문의</h3><p>제휴·광고 문의는 <a href="mailto:{PARTNER}">{PARTNER}</a> 로 보내 주세요. 광고·제휴 여부와 관계없이 글의 사실 확인 기준은 같습니다. 협업 제안 형식은 <a href="/collab/">협업 제안하기</a>에 정리했습니다.</p>
-<h2>처리 원칙</h2><p>공식 공고나 보도로 확인되지 않는 내용은 고치지 않고 「확인 필요」로 표시합니다. 개인정보(주민번호·연락처·계좌 등)는 메일 본문에 적지 마세요. 이슈·가이드를 작성하는 방식과 운영자 정보는 <a href="/about/">소개 페이지</a>에서 볼 수 있고, 개인정보 처리 방식은 <a href="/privacy/">개인정보처리방침</a>에 있습니다.</p>
-<p class="note">공개 게시판(GitHub Issues 등)에 남기셔도 되지만 개인정보는 올리지 마세요.</p>''', [('루리 줍줍', '/'), ('문의', '/contact/')])
+<h2>답할 수 없는 문의</h2><p>세금 신고 대행, 개별 사건의 법률 판단, 지원금 수급 여부 확정, 투자 상담은 하지 않습니다. 세금은 국세상담센터 126, 임금과 근로조건은 고용노동부 1350, 복지 급여는 보건복지상담센터 129, 어느 기관인지 모를 때는 정부민원안내콜센터 110에서 안내합니다.</p>
+<h2>처리 원칙</h2><p>법령, 고시, 공식 공고처럼 근거를 확인할 수 있는 내용만 고칩니다. 개인정보(주민번호·연락처·계좌 등)는 메일 본문에 적지 마세요. 이슈·가이드를 작성하는 방식과 운영자 정보는 <a href="/about/">소개 페이지</a>에서 볼 수 있고, 개인정보 처리 방식은 <a href="/privacy/">개인정보처리방침</a>에 있습니다.</p>
+<p class="note">공개 게시판(GitHub Issues 등)에 남겨도 되지만 개인정보는 올리지 마세요.</p>''', [('루리 줍줍', '/'), ('문의', '/contact/')])
     _sub = urllib.parse.quote('[협업제안] 기관/회사명 - 제안 한 줄')
     _body = urllib.parse.quote('1. 누구인지(기관·회사·채널명과 링크):' + chr(10) + '2. 제안하는 협업 종류:' + chr(10) + '3. 하고 싶은 일(한두 문단):' + chr(10) + '4. 일정과 기간:' + chr(10) + '5. 공식 공고·자료 주소:' + chr(10) + '6. 회신받을 연락처:' + chr(10))
     page('/collab/', '협업 제안하기 — 공모전 주최·기관·크리에이터·제휴', '루리 줍줍에 협업을 제안하는 방법: 공모전 주최 기관의 공고 등록, 블로그·카페 위젯 연동, 정보 인용·공동 콘텐츠, 광고 제휴. 제안서에 적을 내용과 우리가 하지 않는 일을 정리했어요.',

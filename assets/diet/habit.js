@@ -50,18 +50,18 @@
   function card() {
     var s = streak(), w = week(), wn = w.filter(function (x) { return x.on; }).length, todayOn = w.some(function (x) { return x.t && x.on; });
     var head = s > 0 ? '🔥 <b>' + s + '일 연속</b> 달성 중' : '오늘 첫 기록을 남겨 볼까요?';
-    var sub = todayOn ? '오늘 기록 완료! 내일도 이어 가요.' : (s > 0 ? '오늘 하나만 하면 ' + (s + 1) + '일 연속이 돼요.' : '운동 한 번 또는 식단표 끼니 체크 하나면 돼요.');
+    var sub = todayOn ? '오늘 기록 완료! 내일도 이어 가요.' : (s > 0 ? '오늘 하나만 하면 ' + (s + 1) + '일 연속이 됩니다.' : '운동 한 번 또는 식단표 끼니 체크 하나면 됩니다.');
     var cells = w.map(function (x) { return '<span class="hb-d' + (x.on ? ' on' : '') + (x.t ? ' t' : '') + (x.fut ? ' f' : '') + '" title="' + x.k + '"><small>' + x.n + '</small><i>' + (x.on ? '✔' : '') + '</i></span>'; }).join('');
     var inst = '';
     if (!standalone() && !dismissed()) {
       inst = '<div class="hb-inst"><button type="button" id="hb-inst" class="dt-2"' + (ios() ? ' hidden' : ' hidden') + '>📲 홈 화면에 추가</button>'
-        + (ios() ? '<small id="hb-ios">아이폰은 공유 버튼 → 「홈 화면에 추가」를 누르면 앱처럼 열려요.</small>' : '')
+        + (ios() ? '<small id="hb-ios">아이폰은 공유 버튼 → 「홈 화면에 추가」를 누르면 앱처럼 열립니다.</small>' : '')
         + '<button type="button" id="hb-x" class="hb-x" aria-label="설치 안내 닫기">닫기</button></div>';
     }
     return '<section class="dt-card hb"><div class="hb-top"><div><div class="hb-h">' + head + '</div><div class="hb-s">' + sub + '</div></div><div class="hb-wk"><b>' + wn + '</b>/7<small>이번 주</small></div></div>'
       + '<div class="hb-week">' + cells + '</div>'
       + inst
-      + '<p class="dt-note">기록은 이 기기에만 저장돼요. 알림은 <a href="/app/">앱 알림 설정</a>에서 켤 수 있어요.</p></section>';
+      + '<p class="dt-note">기록은 이 기기에만 저장됩니다. 알림은 <a href="/app/">앱 알림 설정</a>에서 켤 수 있습니다.</p></section>';
   }
   function wire(root) {
     var b = root.querySelector('#hb-inst'), x = root.querySelector('#hb-x');

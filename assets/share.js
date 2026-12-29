@@ -27,7 +27,7 @@
       if (s === 'kakao') loadKakao(key).then(K => K.Share.sendDefault({ objectType: 'feed',
         content: { title: t.slice(0, 200), description: (x !== t ? x : desc).slice(0, 200), imageUrl: og, link: { mobileWebUrl: link('kakao'), webUrl: link('kakao') } },
         buttons: [{ title: bar.dataset.en ? 'Open' : '자세히 보기', link: { mobileWebUrl: link('kakao'), webUrl: link('kakao') } }] })).catch(() => {});
-      if (s === 'copy') (navigator.clipboard ? navigator.clipboard.writeText(link('copy')) : Promise.reject()).then(() => { b.textContent = bar.dataset.en ? '✅ Copied' : '✅ 복사했어요'; }).catch(() => prompt(bar.dataset.en ? 'Copy this link' : '복사해서 쓰세요', link('copy')));
+      if (s === 'copy') (navigator.clipboard ? navigator.clipboard.writeText(link('copy')) : Promise.reject()).then(() => { b.textContent = bar.dataset.en ? '✅ Copied' : '✅ 복사했습니다'; }).catch(() => prompt(bar.dataset.en ? 'Copy this link' : '복사해서 쓰세요', link('copy')));
       if (s === 'nblog') open('https://blog.naver.com/openapi/share?url=' + encodeURIComponent(link('nblog')) + '&title=' + encodeURIComponent(t), '_blank', 'noopener');
       if (s === 'band') open('https://band.us/plugin/share?body=' + encodeURIComponent(x + '\n' + link('band')) + '&route=' + encodeURIComponent(location.host), '_blank', 'noopener');
       if (s === 'x') open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(x) + '&url=' + encodeURIComponent(link('x')), '_blank', 'noopener');

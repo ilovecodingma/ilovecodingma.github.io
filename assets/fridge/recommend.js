@@ -22,7 +22,7 @@
     fast: ['⏱ 15분 이내', function (m) { return m.m <= 15; }], solo: ['🏠 혼밥(재료 3개↓)', function (m) { return m.need.length <= 3 && m.m <= 20; }],
     mild: ['🙂 안 매움', function (m) { return m.t.indexOf('안 매움') >= 0; }], spicy: ['🌶 매콤', function (m) { return m.t.indexOf('매움') >= 0; }],
     snack: ['🍺 안주·야식', function (m) { return m.t.indexOf('안주') >= 0 || m.t.indexOf('간식') >= 0; }], kid: ['🧒 아이랑', function (m) { return m.t.indexOf('아이') >= 0; }],
-    pop: ['🔥 지금 인기', function (m) { return m.pv > 0; }], fav: ['⭐ 찜한 메뉴', function (m) { return !!S.fav[m.n]; }]
+    pop: ['🔥 지금 인기', function (m) { return m.pv > 0; }], fav: ['⭐ 저장한 메뉴', function (m) { return !!S.fav[m.n]; }]
   };
   var WX = { rainy: ['☔ 비 오는 날', ['국물', '전']], cold: ['🧣 쌀쌀한 날', ['국물', '조림']], hot: ['☀️ 더운 날', ['면', '반찬']], gap: ['🌗 일교차 큰 날', ['국물', '밥']], mild: ['🌤️ 선선한 날', ['볶음', '밥', '조림']] };
 
@@ -53,7 +53,7 @@
     var pref = {}; Object.keys(S.made).forEach(function (k) { pref[S.made[k]] = (pref[S.made[k]] || 0) + 1; }); if (pref[m.cat]) sc += Math.min(1, pref[m.cat] * .3);
     if (S.seen[m.n] && Date.now() - S.seen[m.n] < 3 * 864e5) sc -= 1.4;
     sc += seed(m.n + ctx.salt) * 1.3;
-    why.unshift(SLOT.k + '엔'); if (SLOT.k) why[0] = SLOT.k + (m.t.indexOf('든든') >= 0 ? '엔 든든하게' : m.t.indexOf('가벼움') >= 0 ? '엔 가볍게' : '에 어울려요');
+    why.unshift(SLOT.k + '엔'); if (SLOT.k) why[0] = SLOT.k + (m.t.indexOf('든든') >= 0 ? '엔 든든하게' : m.t.indexOf('가벼움') >= 0 ? '엔 가볍게' : '에 어울립니다');
     return { m: m, sc: sc, why: why };
   }
   function diversify(L, n) {
@@ -84,7 +84,7 @@
       return '<article class="rec-pick"><a class="rec-img" href="/fridge/r/' + esc(encodeURI(m.slug)) + '/" data-n="' + esc(m.n) + '">' + img + '</a><div class="rec-body"><h3><a href="/fridge/r/' + esc(encodeURI(m.slug)) + '/" data-n="' + esc(m.n) + '">' + esc(m.n) + '</a></h3>'
         + '<p class="rec-meta"><em>⏱ ' + m.m + '분</em><em>' + ['쉬움', '보통', '어려움'][m.lv] + '</em><em>' + esc(m.cat) + '</em></p><p class="rec-why">💡 ' + esc(why.join(' · ')) + '</p>'
         + '<p class="rec-need">필수 재료 ' + m.need.map(esc).join(', ') + '</p></div></article>'
-        + '<div class="rec-act"><a class="rec-go" href="/fridge/r/' + esc(encodeURI(m.slug)) + '/" data-n="' + esc(m.n) + '">레시피 보기 →</a><button type="button" class="rec-re">🔄 다른 메뉴</button><button type="button" class="rec-fav' + (S.fav[m.n] ? ' on' : '') + '" aria-label="찜" title="찜">' + (S.fav[m.n] ? '⭐' : '☆') + '</button><button type="button" class="rec-no" aria-label="이 메뉴는 별로예요" title="별로예요">👎</button></div>';
+        + '<div class="rec-act"><a class="rec-go" href="/fridge/r/' + esc(encodeURI(m.slug)) + '/" data-n="' + esc(m.n) + '">레시피 보기 →</a><button type="button" class="rec-re">🔄 다른 메뉴</button><button type="button" class="rec-fav' + (S.fav[m.n] ? ' on' : '') + '" aria-label="찜" title="찜">' + (S.fav[m.n] ? '⭐' : '☆') + '</button><button type="button" class="rec-no" aria-label="이 메뉴는 별로입니다" title="별로입니다">👎</button></div>';
     }
     function altHtml(x) {
       var m = x.m, img = m.ph ? '<img src="/assets/fridge/ph/t/' + esc(encodeURI(m.slug)) + '.webp" width="112" height="84" loading="lazy" alt="">' : '<span class="rec-e s">' + m.e + '</span>';
@@ -97,7 +97,7 @@
         : ids.map(function (k) { return CHIPS[k] ? '<button type="button" class="rec-chip' + (k === st.chip ? ' on' : '') + '" data-c="' + k + '">' + CHIPS[k][0] + '</button>' : ''; }).join('');
       var alts = o.slice(1 + st.i, 1 + st.i + N); if (alts.length < N) alts = alts.concat(o.slice(0, Math.min(o.length, N - alts.length)).filter(function (x) { return x !== cur; }));
       host.innerHTML = '<div class="rec"><div class="rec-h"><b>' + title + '</b><small>' + sub + '</small></div>' + (chips ? '<div class="rec-chips" role="group" aria-label="조건">' + chips + '</div>' : '')
-        + (cur ? pickHtml(cur) + (alts.length ? '<div class="rec-alts" aria-label="다른 추천">' + alts.map(altHtml).join('') + '</div>' : '') : '<p class="rec-empty">조건에 맞는 메뉴가 없어요. 다른 조건을 눌러 보세요.</p>')
+        + (cur ? pickHtml(cur) + (alts.length ? '<div class="rec-alts" aria-label="다른 추천">' + alts.map(altHtml).join('') + '</div>' : '') : '<p class="rec-empty">조건에 맞는 메뉴가 없습니다. 다른 조건을 눌러 보세요.</p>')
         + '<p class="rec-foot"><a href="/fridge/">🧊 내 냉장고 재료로 찾기</a></p></div>';
       if (cur) { S.seen[cur.m.n] = Date.now(); LSset('jupjup_rec_seen', S.seen); }
       wire();

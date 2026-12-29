@@ -23,9 +23,9 @@
     .then(async r => { const d = await r.json().catch(() => ({})); if (!r.ok) throw new Error(d.error || '잠시 뒤에 다시 해 주세요.'); return d; });
 
   async function subscribe(opt) {
-    if (!canPush()) throw new Error(ios && !standalone() ? '아이폰은 먼저 홈 화면에 추가한 뒤, 그 앱에서 알림을 켜 주세요.' : '이 브라우저는 알림을 지원하지 않아요. 크롬·엣지·사파리 최신판에서 해 주세요.');
+    if (!canPush()) throw new Error(ios && !standalone() ? '아이폰은 먼저 홈 화면에 추가한 뒤, 그 앱에서 알림을 켜 주세요.' : '이 브라우저는 알림을 지원하지 않습니다. 크롬·엣지·사파리 최신판에서 해 주세요.');
     const perm = await Notification.requestPermission();
-    if (perm !== 'granted') throw new Error('알림이 차단돼 있어요. 브라우저 주소창 왼쪽 자물쇠 → 알림 → 허용으로 바꿔 주세요.');
+    if (perm !== 'granted') throw new Error('알림이 차단돼 있습니다. 브라우저 주소창 왼쪽 자물쇠 → 알림 → 허용으로 바꿔 주세요.');
     const reg = await ready();
     const sub = (await reg.pushManager.getSubscription()) || await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key() });
     await post('/api/push/sub', { sub: sub.toJSON(), cats: opt.cats, newc: opt.newc ? 1 : 0, dl: opt.dl ? 1 : 0, meal: opt.meal === false ? 0 : 1, fit: opt.fit ? 1 : 0, fh: opt.fh == null ? 19 : opt.fh, dl2: opt.dl2 ? 1 : 0 });
@@ -46,27 +46,27 @@
   const ROOT = document.getElementById('app-page');
   function paintInstall() {
     const el = ROOT && ROOT.querySelector('.ap-inst'); if (!el) return;
-    if (standalone()) { el.innerHTML = '<p class="ap-ok">✅ 지금 앱으로 보고 있어요. 아래에서 알림만 켜면 끝!</p>'; return; }
+    if (standalone()) { el.innerHTML = '<p class="ap-ok">✅ 지금 앱으로 보고 있습니다. 아래에서 알림만 켜면 끝!</p>'; return; }
     if (prompt) {
-      el.innerHTML = '<button class="ap-btn ap-install">📲 홈 화면에 앱 설치하기</button><p class="ap-sm">설치해도 용량은 거의 안 차요(1MB 미만). 언제든 지울 수 있어요.</p>';
+      el.innerHTML = '<button class="ap-btn ap-install">📲 홈 화면에 앱 설치하기</button><p class="ap-sm">설치해도 용량을 거의 쓰지 않습니다(1MB 미만). 언제든 지울 수 있습니다.</p>';
       el.querySelector('.ap-install').onclick = async () => { prompt.prompt(); const r = await prompt.userChoice.catch(() => ({})); ga('app_install_click', { outcome: r && r.outcome }); prompt = null; paintInstall(); };
       return;
     }
     el.innerHTML = ios
-      ? '<ol class="ap-steps"><li>사파리 아래쪽 <b>공유 버튼(□↑)</b>을 눌러요</li><li><b>홈 화면에 추가</b>를 눌러요</li><li>홈 화면의 <b>오늘 뭐하지</b> 앱을 열고, 아래에서 알림을 켜요</li></ol><p class="ap-sm">아이폰은 iOS 16.4 이상, 사파리에서만 설치·알림이 돼요.</p>'
-      : '<ol class="ap-steps"><li>크롬 오른쪽 위 <b>⋮ 메뉴</b>를 눌러요</li><li><b>홈 화면에 추가</b> 또는 <b>앱 설치</b>를 눌러요</li><li>홈 화면의 <b>오늘 뭐하지</b> 앱으로 열면 끝!</li></ol><p class="ap-sm">PC 크롬·엣지는 주소창 오른쪽 <b>설치(⊕)</b> 아이콘을 눌러도 돼요.</p>';
+      ? '<ol class="ap-steps"><li>사파리 아래쪽 <b>공유 버튼(□↑)</b>을 누릅니다</li><li><b>홈 화면에 추가</b>를 누릅니다</li><li>홈 화면의 <b>오늘 뭐하지</b> 앱을 열고, 아래에서 알림을 켭니다</li></ol><p class="ap-sm">아이폰은 iOS 16.4 이상, 사파리에서만 설치·알림이 됩니다.</p>'
+      : '<ol class="ap-steps"><li>크롬 오른쪽 위 <b>⋮ 메뉴</b>를 누릅니다</li><li><b>홈 화면에 추가</b> 또는 <b>앱 설치</b>를 누릅니다</li><li>홈 화면의 <b>오늘 뭐하지</b> 앱으로 열면 끝!</li></ol><p class="ap-sm">PC 크롬·엣지는 주소창 오른쪽 <b>설치(⊕)</b> 아이콘을 눌러도 됩니다.</p>';
   }
   async function paintPush() {
     const el = ROOT.querySelector('.ap-push'), cats = JSON.parse(ROOT.dataset.cats || '[]');
     const on = await isOn(), cur = Object.assign({ cats: [], newc: true, dl: true, meal: true, fit: false, fh: 19, dl2: false }, get() || {});
     el.innerHTML = `<input type="checkbox" class="ap-meal" hidden>
-<p class="ap-sm">관심 분야를 고르면 <b>새 소식이 올라온 날 저녁에 한 번</b>, <b>인기 공모전 마감 3일 전</b>에 폰으로 알려 드려요. 하루 최대 2번이에요.</p>
-<div class="ap-cats">${cats.map(([s, n, i]) => `<button data-c="${s}" class="${cur.cats.includes(s) ? 'on' : ''}">${i} ${esc(n)}</button>`).join('')}</div><p class="ap-sm">하나도 안 고르면 전체 분야로 받아요.</p>
+<p class="ap-sm">관심 분야를 고르면 <b>새 소식이 올라온 날 저녁에 한 번</b>, <b>인기 공모전 마감 3일 전</b>에 폰으로 알려 드립니다. 하루 최대 2번입니다.</p>
+<div class="ap-cats">${cats.map(([s, n, i]) => `<button data-c="${s}" class="${cur.cats.includes(s) ? 'on' : ''}">${i} ${esc(n)}</button>`).join('')}</div><p class="ap-sm">하나도 안 고르면 전체 분야로 받습니다.</p>
 <label class="ap-sw"><input type="checkbox" class="ap-newc" ${cur.newc ? 'checked' : ''}> 🆕 새 공모전 올라오면 (저녁 7시쯤 모아서)</label>
 <label class="ap-sw"><input type="checkbox" class="ap-dl" ${cur.dl ? 'checked' : ''}> ⏰ 인기 공모전 마감 3일 전 (아침 9시쯤)</label>
 <label class="ap-sw"><input type="checkbox" class="ap-dl2" ${cur.dl2 ? 'checked' : ''}> 📅 고른 분야 마감 <b>7일 전·하루 전</b> (아침 9시쯤, 마감일이 확정된 것만)</label>
 <label class="ap-sw"><input type="checkbox" class="ap-fit" ${cur.fit ? 'checked' : ''}> 💪 <b>오늘 운동했나요?</b> 하루 한 번 알림 · <select class="ap-fh" aria-label="알림 시각">${[9, 11, 17, 19].map(h => `<option value="${h}" ${+cur.fh === h ? 'selected' : ''}>${h < 12 ? '오전 ' + h : '오후 ' + (h > 12 ? h - 12 : 12)}시</option>`).join('')}</select></label>
-<button class="ap-btn ap-on">${on ? '💾 알림 설정 저장' : '🔔 알림 켜기'}</button>${on ? '<button class="ap-off">알림 끄기</button>' : ''}<p class="ap-msg">${on ? '✅ 알림이 켜져 있어요.' : ''}</p>`;
+<button class="ap-btn ap-on">${on ? '💾 알림 설정 저장' : '🔔 알림 켜기'}</button>${on ? '<button class="ap-off">알림 끄기</button>' : ''}<p class="ap-msg">${on ? '✅ 알림이 켜져 있습니다.' : ''}</p>`;
     el.querySelectorAll('.ap-cats button').forEach(b => b.onclick = () => b.classList.toggle('on'));
     const msg = el.querySelector('.ap-msg');
     el.querySelector('.ap-on').onclick = async () => {
@@ -74,7 +74,7 @@
       msg.textContent = '설정하는 중…';
       try {
         const reg = await subscribe(opt);
-        if (!on) reg.showNotification('🔔 알림이 켜졌어요!', { body: '메뉴 추천과 새 공모전 소식을 루리가 챙겨 드릴게요.', icon: '/assets/icons/icon-192.png', tag: 'jupjup-hello', data: { url: '/app/' } });
+        if (!on) reg.showNotification('🔔 알림이 켜졌습니다.', { body: '메뉴 추천과 새 공모전 소식을 알려 드립니다.', icon: '/assets/icons/icon-192.png', tag: 'jupjup-hello', data: { url: '/app/' } });
         ga('push_on', { cats: opt.cats.join(',') || 'all', meal: opt.meal ? 1 : 0 }); paintPush();
       } catch (e) { msg.textContent = '⚠️ ' + e.message; }
     };
@@ -85,17 +85,17 @@
     for (let i = 0; i < 40 && !window.JUP; i++) await new Promise(r => setTimeout(r, 100));
     const J = window.JUP;
     if (!J || !J.st.t) {
-      el.innerHTML = '<p class="ap-sm">회원이면 찜한 공모전 마감 메일, 관심 분야 새 공모전 메일도 받을 수 있어요.</p><button class="ap-btn ghost ap-login">로그인하고 메일 알림 받기</button>';
+      el.innerHTML = '<p class="ap-sm">회원이면 저장한 공모전 마감 메일, 관심 분야 새 공모전 메일도 받을 수 있습니다.</p><button class="ap-btn ghost ap-login">로그인하고 메일 알림 받기</button>';
       el.querySelector('.ap-login').onclick = () => J && J.authModal(() => location.reload());
       return;
     }
     const me = await J.api('/api/me').catch(() => null); if (!me) return;
     const P = me.prefs || {}, save = d => J.api('/api/prefs', { method: 'POST', body: { data: { ...P, ...d } } }).then(() => Object.assign(P, d));
     el.innerHTML = me.email ? `<p class="ap-sm">받는 주소: <b>${esc(me.email)}</b></p>
-<label class="ap-sw"><input type="checkbox" class="ap-m1" ${P.alert === '1' ? 'checked' : ''}> ⏰ 찜한 공모전 마감 3일 전·당일 메일</label>
+<label class="ap-sw"><input type="checkbox" class="ap-m1" ${P.alert === '1' ? 'checked' : ''}> ⏰ 저장한 공모전 마감 3일 전·당일 메일</label>
 <label class="ap-sw"><input type="checkbox" class="ap-m2" ${P.anew === '1' ? 'checked' : ''}> 🆕 관심 분야 새 공모전 메일 (위에서 고른 분야, 하루 한 통)</label><p class="ap-msg ap-mmsg"></p>`
-      : '<p class="ap-sm">카카오 등 이메일이 없는 계정이에요. 메일 알림 대신 위의 폰 알림을 켜 주세요.</p>';
-    const m = el.querySelector('.ap-mmsg'), done = () => { m.textContent = '✅ 저장했어요.'; };
+      : '<p class="ap-sm">카카오 등 이메일이 없는 계정입니다. 메일 알림 대신 위의 폰 알림을 켜 주세요.</p>';
+    const m = el.querySelector('.ap-mmsg'), done = () => { m.textContent = '✅ 저장했습니다.'; };
     const c1 = el.querySelector('.ap-m1'), c2 = el.querySelector('.ap-m2');
     if (c1) c1.onchange = () => save({ alert: c1.checked ? '1' : '0' }).then(done);
     if (c2) c2.onchange = () => { const cats = [...ROOT.querySelectorAll('.ap-cats button.on')].map(b => b.dataset.c).join(','); save({ anew: c2.checked ? '1' : '0', acats: cats }).then(done); ga('mail_new_toggle', { on: c2.checked }); };
@@ -183,7 +183,7 @@
       addEventListener('beforeinstallprompt', e => {
         e.preventDefault(); const ev = e;
         if (n < 2 || Date.now() - last < 7 * 864e5) return;
-        const b = document.createElement('div'); b.className = 'app-ins'; b.innerHTML = '<span>📲 <b>오늘 뭐하지</b> 앱을 설치하면<br>시험 일정·마감 소식을 알려 드려요</span><button class="go">설치</button><button class="no">나중에</button>';
+        const b = document.createElement('div'); b.className = 'app-ins'; b.innerHTML = '<span>📲 <b>오늘 뭐하지</b> 앱을 설치하면<br>시험 일정·마감 소식을 알려 드립니다</span><button class="go">설치</button><button class="no">나중에</button>';
         document.body.appendChild(b); localStorage.setItem('jupjup_ins_ask', Date.now()); ga('app_install_banner');
         b.querySelector('.no').onclick = () => b.remove();
         b.querySelector('.go').onclick = async () => { ev.prompt(); const r = await ev.userChoice.catch(() => ({})); ga('app_install_click', { outcome: r && r.outcome, from: 'banner' }); b.remove(); };

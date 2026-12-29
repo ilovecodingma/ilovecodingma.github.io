@@ -19,7 +19,7 @@
     });
     try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {}
     var out = $('.pet-out');
-    if (!items.length) { out.innerHTML = '<p class="kwn">쓰는 항목의 금액과 주기를 넣으면 한 달 비용으로 바꿔 줘요.</p>'; return; }
+    if (!items.length) { out.innerHTML = '<p class="kwn">지출 항목의 금액과 주기를 입력하면 월 비용으로 환산합니다.</p>'; return; }
     items.sort(function (x, y) { return y[1] - x[1]; });
     out.innerHTML = '<p>🐶 한 달 평균 <b>' + f(tot) + '원</b> · 1년 <b>' + f(tot * 12) + '원</b></p><p class="kwn">가장 큰 항목: ' + items.slice(0, 3).map(function (x) { return x[0] + ' ' + f(x[1]) + '원(' + Math.round(x[1] / tot * 100) + '%)'; }).join(' · ') + '</p>';
   }

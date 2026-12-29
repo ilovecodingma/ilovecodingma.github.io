@@ -23,7 +23,7 @@
   }
   const STATE = { '': '찜', applied: '✅ 냈다', won: '🏆 당첨', lost: '😢 아쉬움' };
   if (!J.st.t) {
-    M.innerHTML = `<section class="me-hero" style="display:block"><h1>내 공간</h1><p class="note">가입하면 시험 목표와 할 일, 찜한 공고, 푼 문제 기록을 저장하고 마감 알림을 메일로 받을 수 있습니다.</p>
+    M.innerHTML = `<section class="me-hero" style="display:block"><h1>내 공간</h1><p class="note">가입하면 시험 목표와 할 일, 저장한 공고, 푼 문제 기록을 저장하고 마감 알림을 메일로 받을 수 있습니다.</p>
 <button class="btn2 me-join">로그인 또는 가입</button></section>` + gjHTML();
     gajum({}, null);
     M.querySelector('.me-join').onclick = () => J.authModal(() => location.reload()); return;
@@ -36,7 +36,7 @@
     const soon = items.filter(x => x.fav && x.state === '' && (left(x.end) ?? 99) >= 0).sort((a, b) => (left(a.end) ?? 999) - (left(b.end) ?? 999));
     const rec = items.filter(x => x.state), won = rec.filter(x => x.state === 'won').length;
     M.innerHTML = `<section class="me-top" style="display:block"><h1>${esc(me.nick || J.st.n)}의 공간</h1></section>
-<section class="me-sec"><h2>🔔 마감 알림</h2><label class="me-sw"><input type="checkbox" class="me-alert" ${P.alert === '1' ? 'checked' : ''}> 찜한 것 마감 3일 전·당일에 메일 받기</label>
+<section class="me-sec"><h2>🔔 마감 알림</h2><label class="me-sw"><input type="checkbox" class="me-alert" ${P.alert === '1' ? 'checked' : ''}> 저장한 것 마감 3일 전·당일에 메일 받기</label>
 <p class="note">받는 곳: ${esc(me.email || P.ml || '받을 주소가 없습니다')} · 매일 아침 8시 · 언제든 끌 수 있습니다</p></section>
 <section class="me-sec" id="topics"><h2>📬 받을 소식</h2><p class="note">고른 시험과 분야의 소식만 메일로 보냅니다. 휴대폰 알림은 <a href="/app/">앱</a>에서 켭니다.</p>
 <label class="me-sw"><input type="checkbox" class="me-xm" ${P.xm === '1' ? 'checked' : ''}> <b>메일로 받기</b> <small>언제든 끌 수 있습니다</small></label>
@@ -45,9 +45,9 @@
 <p class="note"><b>분야</b></p><div class="me-tp">${(CAT.fields || []).map(f => `<label class="me-sw"><input type="checkbox" data-sd="${f.k}" ${String(P.sdt || '').split(',').includes(f.k) ? 'checked' : ''}> <b>${esc(f.n)}</b></label>`).join('')}</div>
 <p class="note me-tpn">받는 곳: ${esc(me.email || P.ml || '받을 주소가 없습니다')}</p></section>
 <section class="me-sec" id="watch" hidden><h2>신청한 소식과 날짜 알림</h2><p class="note">금액이나 일정이 확정되거나 신청 날짜가 다가오면 메일로 보냅니다.</p><div class="me-tp me-wt"></div><p class="note me-wtn"></p></section>${me.email ? '' : `<section class="me-sec" id="mail"><h2>메일 받을 주소</h2><p class="note">카카오 가입에는 이메일이 들어 있지 않습니다. 알림을 받을 주소를 적어 주세요.</p><form class="me-ml"><input type="email" required maxlength="80" autocomplete="email" aria-label="메일 받을 주소" placeholder="이메일" value="${esc(P.ml || '')}" style="min-height:44px;max-width:100%;padding:0 12px;font-size:16px;border:1px solid #9aa6b2;border-radius:4px"> <button type="submit" class="btn2" style="min-height:44px">저장</button></form><p class="note me-mln"></p></section>`}
-<section class="me-sec me-ka" hidden><h2>💬 카카오톡으로 마감 알림 받기</h2><label class="me-sw"><input type="checkbox" class="me-kalert"> 찜한 것 마감 3일 전·1일 전에 카카오톡 「나와의 채팅」으로 받기</label>
+<section class="me-sec me-ka" hidden><h2>💬 카카오톡으로 마감 알림 받기</h2><label class="me-sw"><input type="checkbox" class="me-kalert"> 저장한 것 마감 3일 전·1일 전에 카카오톡 「나와의 채팅」으로 받기</label>
 <p class="note me-kanote">매일 아침 8시 30분 · 켤 때 카카오 「메시지 전송」 동의를 한 번 받습니다 · 끄면 동의도 철회됩니다</p></section>
-<section class="me-sec"><h2>⭐ 찜 <small>마감 임박순</small></h2><ul class="me-list">${soon.map(x => row(x)).join('') || '<li class="note">찜한 공고가 없습니다.</li>'}</ul></section>
+<section class="me-sec"><h2>⭐ 찜 <small>마감 임박순</small></h2><ul class="me-list">${soon.map(x => row(x)).join('') || '<li class="note">저장한 공고가 없습니다.</li>'}</ul></section>
 <section class="me-sec"><h2>📒 응모 기록</h2><ul class="me-list">${rec.map(x => row(x, true)).join('') || '<li class="note">공고 페이지에서 「냈다」를 누르면 여기에 모입니다.</li>'}</ul></section>
 <section class="me-sec"><h2>🎯 자격 프로필 <small>추천에서 맞지 않는 공고를 뺍니다</small></h2><div class="me-prof">
 <label>나이대 <select data-k="age">${['선택 안 함', '10대', '20대', '30대', '40대', '50대 이상'].map(v => `<option${P.age === v ? ' selected' : ''}>${v}</option>`).join('')}</select></label>
@@ -56,7 +56,7 @@
 <label>주택 <select data-k="house">${['선택 안 함', '무주택', '1주택', '다주택'].map(v => `<option${P.house === v ? ' selected' : ''}>${v}</option>`).join('')}</select></label></div><p class="note me-saved"></p></section>
 ${gjHTML()}
 <section class="me-sec"><h2>🏆 내 문구 진단 기록</h2><ul class="me-list">${lab.map(h => `<li><q>${esc(h.q)}</q> <b>${h.score}점</b> <small>${esc(h.th || '')}</small></li>`).join('') || '<li class="note"><a href="/lab/#diag">수상 연구소</a>에서 문구를 진단하면 여기에 남습니다.</li>'}</ul></section>
-<section class="me-sec me-links"><a href="/exam/bank/">📝 문제은행</a><a href="/lab/">🏆 수상 연구소</a><a href="/">💬 루리 상담</a></section>`;
+<section class="me-sec me-links"><a href="/exam/bank/">📝 문제은행</a><a href="/lab/">🏆 수상 연구소</a><a href="/">💬 상담</a></section>`;
     (function () {   // 2026-11-27 프로필 개편: 활동 기록(28일) 위로, 예전 공모전·청약 기능은 접는다
       var A = {}; try { A = JSON.parse(localStorage.getItem('jam_act') || '{}'); } catch (e) {}
       var D = A.d || {}, cells = '', tot = 0, days = 0, now = new Date();
@@ -101,7 +101,7 @@ ${gjHTML()}
     const kh = (location.hash.match(/kalert=(on|fail)/) || [])[1];
     J.api('/api/kakao/alert').then(r => {
       if (!r.ready) return; ka.hidden = false; kc.checked = !!r.on;
-      if (kh) { kn.textContent = kh === 'on' && r.on ? '✅ 켰습니다. 찜한 공고의 마감 3일 전·1일 전 아침 8시 30분에 카카오톡으로 보냅니다.' : '⚠️ 연결하지 못했습니다. 「메시지 전송」 동의를 확인하고 다시 켜 주세요.'; history.replaceState(null, '', location.pathname); }
+      if (kh) { kn.textContent = kh === 'on' && r.on ? '✅ 켰습니다. 저장한 공고의 마감 3일 전·1일 전 아침 8시 30분에 카카오톡으로 보냅니다.' : '⚠️ 연결하지 못했습니다. 「메시지 전송」 동의를 확인하고 다시 켜 주세요.'; history.replaceState(null, '', location.pathname); }
     }).catch(() => {});
     kc.onchange = () => {
       if (kc.checked) J.api('/api/kakao/alert/start', { method: 'POST', body: {} }).then(r => { location.href = r.url; }).catch(() => { kc.checked = false; });

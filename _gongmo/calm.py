@@ -3,6 +3,7 @@
 모든 쪽이 만들어질 때 마지막에 한 번 거친다(build.py page()). 되돌리려면 build.py 에서 _dark(doc) 로 바꾸면 된다."""
 import re
 import polite_tail as _P
+import wording as _W
 
 DARK_CSS = '<link rel="stylesheet" href="/assets/exam-skin.css?v=1">'
 CALM_CSS = '<link rel="stylesheet" href="/assets/calm.css?v=2">'
@@ -48,6 +49,10 @@ def noemo(t):
     return re.sub('\x01(\\d+)\x01', lambda m: keep[int(m.group(1))], t)
 
 
+def _WF(t, path):
+    return t if path.startswith(_W.SKIP) else _W.fix(t, path)
+
+
 def plain(path):
     return not path.startswith(GAMES)
 
@@ -72,10 +77,10 @@ def apply(doc, path):
     for i, p in enumerate(parts):
         if i % 2:
             if p.startswith('<script type="application/ld+json"'):
-                parts[i] = _EMO.sub('', name(p))
+                parts[i] = _WF(_EMO.sub('', name(p)), path)
             continue
         t = name(noemo(p)).replace('<i></i>', '')
         if not path.startswith(_P.SKIP):
             t = _P.fix(t)
-        parts[i] = t.replace('생활 돈 가이드', '생활 가이드').replace('줍줍 확인일', '확인일').replace('언제든 끌 수 있어<', '언제든 해지할 수 있습니다<')
+        parts[i] = _WF(t.replace('생활 돈 가이드', '생활 가이드').replace('줍줍 확인일', '확인일').replace('언제든 끌 수 있어<', '언제든 해지할 수 있습니다<'), path)
     return ''.join(parts)

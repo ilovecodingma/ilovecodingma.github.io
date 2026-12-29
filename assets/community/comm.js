@@ -59,7 +59,7 @@ ${(() => { try { return localStorage.getItem('jupjup_join_t'); } catch { return 
     const fl = favs.map(f => ({ ...f, l: dl(f.end) })).filter(f => f.l >= 0).sort((a, b) => a.l - b.l).slice(0, 5);
     b.innerHTML = st.t ? `<button class="cm-me">${esc(st.n)} ▾</button><div class="cm-menu" hidden>
 <a href="/me/">내 공간 <small>메일 알림·시험 목표</small></a><a href="/exam/">시험 일정</a><a href="/exam/bank/">문제은행</a><a href="/money/tools/">계산기</a>${(() => { try { return localStorage.getItem('jupjup_adm') ? '<a href="/admin/">관리자 <small>방문자·가입자</small></a>' : ''; } catch { return ''; } })()}
-${fl.length ? '<b>찜한 공고</b>' + fl.map(f => `<a class="cm-fv" href="/c/${esc(f.id)}/"><em>${f.l ? 'D-' + f.l : 'D-DAY'}</em>${esc(f.title)}</a>`).join('') : ''}
+${fl.length ? '<b>저장한 공고</b>' + fl.map(f => `<a class="cm-fv" href="/c/${esc(f.id)}/"><em>${f.l ? 'D-' + f.l : 'D-DAY'}</em>${esc(f.title)}</a>`).join('') : ''}
 <button class="cm-out">로그아웃</button> <button class="cm-del" style="background:none;border:0;color:#94a3b8;font-size:12px;text-decoration:underline;cursor:pointer">회원 탈퇴</button></div>` : '<button class="cm-in">로그인</button>';
     const me = b.querySelector('.cm-me'), menu = b.querySelector('.cm-menu');
     if (me) { me.onclick = e => { e.stopPropagation(); menu.hidden = !menu.hidden; }; document.addEventListener('click', e => { if (!b.contains(e.target)) menu.hidden = true; }); }
@@ -85,7 +85,7 @@ ${fl.length ? '<b>찜한 공고</b>' + fl.map(f => `<a class="cm-fv" href="/c/${
     const draw = () => {
       {
         const posts = ALL.filter(p => (!fk || p.kind === fk) && (!fq || ((p.title || '') + ' ' + (p.body || '')).toLowerCase().includes(fq)));
-        list.innerHTML = posts.length ? '' : (ALL.length ? '<li class="cm-empty">조건에 맞는 글이 없습니다. 검색어나 분류를 바꿔 보세요.</li>' : `<li class="cm-empty">${esc(el.dataset.empty || (all ? '아직 글이 없어요.' : '아직 후기가 없어요. 응모해 보셨다면 첫 후기를 남겨 주세요!'))}</li>`);
+        list.innerHTML = posts.length ? '' : (ALL.length ? '<li class="cm-empty">조건에 맞는 글이 없습니다. 검색어나 분류를 바꿔 보세요.</li>' : `<li class="cm-empty">${esc(el.dataset.empty || (all ? '아직 글이 없습니다.' : '아직 후기가 없습니다. 응모해 보셨다면 첫 후기를 남겨 주세요!'))}</li>`);
         posts.forEach(p => {
           const li = document.createElement('li'); li.className = 'cm-post';
           li.innerHTML = `<div class="cm-meta"><span class="cm-k k-${p.kind}">${KIND[p.kind] || '글'}</span>${p.rating ? '<span class="cm-star">' + '★'.repeat(p.rating) + '☆'.repeat(5 - p.rating) + '</span>' : ''}<span>${esc(p.nick || '탈퇴한 회원')}${p.adm ? '<em class="cm-adm">운영자</em>' : ''} · ${ago(p.created)}</span></div>
@@ -118,7 +118,7 @@ ${fl.length ? '<b>찜한 공고</b>' + fl.map(f => `<a class="cm-fv" href="/c/${
       const KS = (el.dataset.kinds || 'review,qna,tip').split(',').filter(Boolean);
       form.innerHTML = `<div class="cm-kinds">${KS.map((k, i) => `<label><input type="radio" name="k" value="${k}"${i ? '' : ' checked'}> ${KIND[k] || k}</label>`).join('')}
 ${KS.includes('review') ? `<select class="cm-rate"><option value="">별점(후기)</option>${[5, 4, 3, 2, 1].map(n => `<option value="${n}">${'★'.repeat(n)}</option>`).join('')}</select>` : ''}</div>
-<input class="cm-ti" maxlength="80" placeholder="제목"><textarea class="cm-tx" maxlength="3000" rows="5" placeholder="${esc(el.dataset.ph || '응모 과정, 결과, 팁을 나눠 주세요. 개인정보(전화번호·주소)는 쓰지 마세요.')}"></textarea>
+<input class="cm-ti" maxlength="80" placeholder="제목"><textarea class="cm-tx" maxlength="3000" rows="5" placeholder="${esc(el.dataset.ph || '응모 과정, 결과, 팁을 적어 주세요. 개인정보(전화번호·주소)는 쓰지 마세요.')}"></textarea>
 <p class="cm-err"></p><button class="cm-send btn2">올리기</button>`;
       form.querySelector('.cm-send').onclick = async () => {
         const k = form.querySelector('input[name=k]:checked').value;
@@ -154,22 +154,22 @@ ${KS.includes('review') ? `<select class="cm-rate"><option value="">별점(후�
 
 
 
-  // ---- 원정대 꾸리기 창 (공용) ----
+  // ---- 팀 만들기 창 (공용) ----
   async function createTeam(cid, title, onDone) {
     if (!st.t) return authModal(() => createTeam(cid, title, onDone));
     const m = document.createElement('div'); m.className = 'cm-modal';
-    let pick = `<p class="note">💗 히로인: ${esc(title)}</p>`, cs = [];
+    let pick = `<p class="note">공모전: ${esc(title)}</p>`, cs = [];
     if (!cid) {
       cs = await fetch('/assets/community/contests.json').then(r => r.json()).catch(() => []);
-      pick = `<input class="tm-cq" list="tm-cl" placeholder="공략할 히로인(공모전) 검색 — 없으면 비워 두세요"><datalist id="tm-cl">${cs.map(c => `<option value="${esc(c.t)}"></option>`).join('')}</datalist>`;
+      pick = `<input class="tm-cq" list="tm-cl" placeholder="공모전 검색 — 없으면 비워 두세요"><datalist id="tm-cl">${cs.map(c => `<option value="${esc(c.t)}"></option>`).join('')}</datalist>`;
     }
-    m.innerHTML = `<div class="cm-box tm-box" role="dialog" aria-label="원정대 꾸리기"><button class="cm-x" aria-label="닫기">✕</button><h3>💘 원정대 꾸리기</h3>${pick}
-<input class="tm-nm" maxlength="60" placeholder="원정대 이름 (예: 영상 공모전 같이 깰 사람)">
-<textarea class="tm-in" maxlength="2000" rows="4" placeholder="어떤 원정대인지, 지금 몇 명이고 어떤 대원을 찾는지 적어 주세요."></textarea>
+    m.innerHTML = `<div class="cm-box tm-box" role="dialog" aria-label="팀 만들기"><button class="cm-x" aria-label="닫기">✕</button><h3>💘 팀 만들기</h3>${pick}
+<input class="tm-nm" maxlength="60" placeholder="팀 이름 (예: 영상 공모전 준비 팀)">
+<textarea class="tm-in" maxlength="2000" rows="4" placeholder="어떤 팀인지, 지금 몇 명이고 어떤 팀원을 찾는지 적어 주세요."></textarea>
 <input class="tm-rl" maxlength="200" placeholder="찾는 역할, 쉼표로 (예: 기획, 디자인, 영상 편집)">
 <div class="tm-row"><label>정원 <select class="tm-sz">${[2, 3, 4, 5, 6, 8, 10].map(n => `<option${n === 4 ? ' selected' : ''}>${n}</option>`).join('')}</select>명</label><label>모집 마감 <input type="date" class="tm-dl"></label></div>
-<input class="tm-ct" maxlength="300" placeholder="연락 방법 (예: 카카오톡 오픈채팅 링크) — 수락한 대원에게만 보여요">
-<p class="cm-err"></p><button class="tm-send btn2">💘 원정대 출발!</button></div>`;
+<input class="tm-ct" maxlength="300" placeholder="연락 방법 (예: 카카오톡 오픈채팅 링크) — 수락한 팀원에게만 보입니다">
+<p class="cm-err"></p><button class="tm-send btn2">팀 만들기</button></div>`;
     document.body.appendChild(m);
     m.querySelector('.cm-x').onclick = () => m.remove(); m.onclick = e => { if (e.target === m) m.remove(); };
     const q = s => m.querySelector(s);
@@ -188,29 +188,29 @@ ${KS.includes('review') ? `<select class="cm-rate"><option value="">별점(후�
   const tag = s => `<span class="tm-role">${esc(s)}</span>`;
   async function teams(el) {
     const cid = el.dataset.contest || '', title = el.dataset.title || '', all = 'all' in el.dataset;
-    el.innerHTML = `<div class="cm-head"><h2>💘 ${all ? '팀원 모집' : '이 공모전 팀원 모집'}</h2><button class="tm-new btn2">💘 원정대 꾸리기</button></div>
+    el.innerHTML = `<div class="cm-head"><h2>💘 ${all ? '팀원 모집' : '이 공모전 팀원 모집'}</h2><button class="tm-new btn2">💘 팀 만들기</button></div>
 ${all ? '<div class="tm-mine" hidden></div>' : ''}<div class="cm-form" hidden></div><ul class="tm-list"><li class="note">불러오는 중…</li></ul>`;
     const list = el.querySelector('.tm-list'), form = el.querySelector('.cm-form');
     const load = async () => {
       try {
         const { teams } = await api('/api/teams' + (cid ? '?contest=' + encodeURIComponent(cid) : ''));
-        list.innerHTML = teams.length ? '' : `<li class="cm-empty">${all ? '아직 결성된 원정대가 없어요. 첫 원정대를 만들어 보세요!' : '아직 이 히로인을 노리는 원정대가 없어요. 원정대를 꾸려 같이 나갈 사람을 모아 보세요!'}</li>`;
+        list.innerHTML = teams.length ? '' : `<li class="cm-empty">${all ? '아직 만들어진 팀이 없습니다.' : '아직 이 공모전에 참가하는 팀이 없습니다. 팀을 만들어 팀원을 모집해 보세요.'}</li>`;
         teams.forEach(t => {
           const li = document.createElement('li'); li.className = 'tm-card' + (t.status === 'closed' ? ' closed' : '');
           const pr = t.prefs || {}; li.style.setProperty('--tc', pr.color || '#7c3aed');
           const full = t.cnt >= t.size;
-          li.innerHTML = `<div class="cm-meta"><span class="tm-st ${t.status === 'closed' || full ? 'off' : 'on'}">${t.status === 'closed' ? '모집 마감' : full ? '정원 참' : '대원 모집 중'}</span><span>👥 ${t.cnt}/${t.size}명</span>${t.deadline ? `<span>~${esc(t.deadline.slice(5).replace('-', '/'))}</span>` : ''}<span>${esc(t.leader || '탈퇴한 회원')} · ${ago(t.created)}</span></div>
+          li.innerHTML = `<div class="cm-meta"><span class="tm-st ${t.status === 'closed' || full ? 'off' : 'on'}">${t.status === 'closed' ? '모집 마감' : full ? '정원 참' : '팀원 모집 중'}</span><span>👥 ${t.cnt}/${t.size}명</span>${t.deadline ? `<span>~${esc(t.deadline.slice(5).replace('-', '/'))}</span>` : ''}<span>${esc(t.leader || '탈퇴한 회원')} · ${ago(t.created)}</span></div>
 ${pr.cover ? `<div class="tm-ccov" style="background-image:url(${imgUrl(pr.cover)})"></div>` : ''}<h3>${esc(pr.emoji || '🚩')} ${esc(t.name)}</h3>${all && t.contest_id !== 'free' ? `<a class="cm-on" href="/c/${esc(t.contest_id)}/">📌 ${esc(t.contest_title || t.contest_id)}</a>` : ''}<p class="cm-body">${esc(t.intro)}</p>
-<div class="tm-roles">${t.roles ? t.roles.split(',').map(tag).join('') : ''}</div><div class="cm-acts"><button class="tm-open btn2 ghost">살펴보기 · 합류</button></div>`;
+<div class="tm-roles">${t.roles ? t.roles.split(',').map(tag).join('') : ''}</div><div class="cm-acts"><button class="tm-open btn2 ghost">살펴보기 · 참가</button></div>`;
           li.querySelector('.tm-open').onclick = () => teamModal(t.id, load);
           list.appendChild(li);
         });
-      } catch (e) { list.innerHTML = '<li class="note">팀 목록을 불러오지 못했어요.</li>'; }
+      } catch (e) { list.innerHTML = '<li class="note">팀 목록을 불러오지 못했습니다.</li>'; }
       const mine = el.querySelector('.tm-mine');
       if (mine && st.t) {
         const { teams: my } = await api('/api/myteams').catch(() => ({ teams: [] }));
         mine.hidden = !my.length;
-        mine.innerHTML = '<h3>🚩 내 원정대</h3>' + my.map(t => `<button class="tm-my" data-id="${t.id}">${t.leader ? '👑' : t.state === 'accepted' ? '✅' : '⏳'} ${esc(t.name)}${t.leader && t.waiting ? ` <b class="tm-wait">신청 ${t.waiting}</b>` : ''}${!t.leader && t.state === 'pending' ? ' <small>대장 답 기다리는 중</small>' : ''}${t.state === 'rejected' ? ' <small>거절됨</small>' : ''}</button>`).join('');
+        mine.innerHTML = '<h3>🚩 내 팀</h3>' + my.map(t => `<button class="tm-my" data-id="${t.id}">${t.leader ? '👑' : t.state === 'accepted' ? '✅' : '⏳'} ${esc(t.name)}${t.leader && t.waiting ? ` <b class="tm-wait">신청 ${t.waiting}</b>` : ''}${!t.leader && t.state === 'pending' ? ' <small>팀장 확인 대기 중</small>' : ''}${t.state === 'rejected' ? ' <small>거절됨</small>' : ''}</button>`).join('');
         mine.querySelectorAll('.tm-my').forEach(b => b.onclick = () => teamModal(+b.dataset.id, load));
       }
     };
@@ -227,23 +227,23 @@ ${pr.cover ? `<div class="tm-ccov" style="background-image:url(${imgUrl(pr.cover
         else { const r = Math.min(1, 1280 / Math.max(im.width, im.height)); c.width = Math.round(im.width * r); c.height = Math.round(im.height * r); x.drawImage(im, 0, 0, c.width, c.height); }
         let q = 0.82, d = c.toDataURL('image/webp', q); while (d.length > 400000 && q > 0.4) { q -= 0.12; d = c.toDataURL('image/webp', q); }
         URL.revokeObjectURL(im.src); ok(d);
-      }; im.onerror = () => no(new Error('이미지를 읽지 못했어요.')); im.src = URL.createObjectURL(file);
+      }; im.onerror = () => no(new Error('이미지를 읽지 못했습니다.')); im.src = URL.createObjectURL(file);
     });
   }
   const pick = () => new Promise(ok => { const i = document.createElement('input'); i.type = 'file'; i.accept = 'image/*'; i.onchange = () => ok(i.files[0]); i.click(); });
   const imgUrl = (id, priv) => API + '/api/img/' + id + (priv && st.t ? '?t=' + st.t : '');
   const COLORS = ['#7c3aed', '#ec4899', '#f97316', '#eab308', '#22c55e', '#06b6d4', '#3b82f6', '#334155'];
   const EMOJIS = ['🚩', '🚀', '🔥', '🎬', '✍️', '🎨', '💡', '📸', '🎯', '🏆', '⚡', '🌱'];
-  // 원정대 설정: 내 꾸미기처럼 탭(기본 정보 / 표지 / 색·깃발)
+  // 팀 설정: 내 꾸미기처럼 탭(기본 정보 / 표지 / 색·깃발)
   async function teamSettings(id, d, done) {
     const t = d.team, pr = d.prefs || {};
     const m = document.createElement('div'); m.className = 'cm-modal';
-    m.innerHTML = `<div class="cm-box tm-box ts-box"><button class="cm-x" aria-label="닫기">✕</button><h3>⚙️ 원정대 설정</h3>
+    m.innerHTML = `<div class="cm-box tm-box ts-box"><button class="cm-x" aria-label="닫기">✕</button><h3>⚙️ 팀 설정</h3>
 <div class="vn-tabs ts-tabs"><button data-t="info" class="on">📝 기본 정보</button><button data-t="cover">🖼 표지</button><button data-t="look">🎨 색·깃발</button></div>
-<div class="ts-p" data-p="info"><input class="tm-nm" maxlength="60" value="${esc(t.name)}" placeholder="원정대 이름"><textarea class="tm-in" maxlength="2000" rows="4">${esc(t.intro)}</textarea>
+<div class="ts-p" data-p="info"><input class="tm-nm" maxlength="60" value="${esc(t.name)}" placeholder="팀 이름"><textarea class="tm-in" maxlength="2000" rows="4">${esc(t.intro)}</textarea>
 <input class="tm-rl" maxlength="200" value="${esc(t.roles)}" placeholder="찾는 역할, 쉼표로"><div class="tm-row"><label>정원 <select class="tm-sz">${[2, 3, 4, 5, 6, 8, 10].map(n => `<option${n === t.size ? ' selected' : ''}>${n}</option>`).join('')}</select>명</label><label>모집 마감 <input type="date" class="tm-dl" value="${esc(t.deadline)}"></label></div>
-<input class="tm-ct" maxlength="300" value="${esc(t.contact)}" placeholder="연락 방법 (수락한 대원에게만 보여요)"></div>
-<div class="ts-p" data-p="cover" hidden><div class="ts-cover" style="${pr.cover ? `background-image:url(${imgUrl(pr.cover)})` : ''}">${pr.cover ? '' : '표지 없음'}</div><button class="btn2 ts-up">📷 표지 사진 올리기</button><p class="note">가로 16:9로 맞춰 줄여 올려요. 누구나 볼 수 있어요.</p></div>
+<input class="tm-ct" maxlength="300" value="${esc(t.contact)}" placeholder="연락 방법 (수락한 팀원에게만 보입니다)"></div>
+<div class="ts-p" data-p="cover" hidden><div class="ts-cover" style="${pr.cover ? `background-image:url(${imgUrl(pr.cover)})` : ''}">${pr.cover ? '' : '표지 없음'}</div><button class="btn2 ts-up">📷 표지 사진 올리기</button><p class="note">가로 16:9로 맞춰 줄여 올립니다. 누구나 볼 수 있습니다.</p></div>
 <div class="ts-p" data-p="look" hidden><b>테마 색</b><div class="ts-colors">${COLORS.map(c => `<button data-c="${c}" style="background:${c}" class="${(pr.color || COLORS[0]) === c ? 'on' : ''}"></button>`).join('')}</div>
 <b>깃발</b><div class="ts-emojis">${EMOJIS.map(e => `<button data-e="${e}" class="${(pr.emoji || '🚩') === e ? 'on' : ''}">${e}</button>`).join('')}</div></div>
 <p class="cm-err"></p><button class="btn2 ts-save">저장</button></div>`;
@@ -278,24 +278,24 @@ ${pr.cover ? `<div class="tm-ccov" style="background-image:url(${imgUrl(pr.cover
       const contact = t.contact ? (/^https?:\/\//.test(t.contact) ? `<a href="${esc(t.contact)}" target="_blank" rel="noopener nofollow">${esc(t.contact)}</a>` : esc(t.contact)) : '';
       let act = '';
       if (me_.leader) {
-        act = `<h4>합류 신청 ${d.applicants.length}명</h4>${d.applicants.length ? d.applicants.map(a => `<div class="tm-app"><b>${esc(a.nick || '탈퇴한 회원')}</b>${a.role ? ' ' + tag(a.role) : ''}<p>${esc(a.msg) || '<span class="note">한마디 없음</span>'}</p><button class="btn2" data-ok="${a.uid}">수락</button> <button class="btn2 ghost" data-no="${a.uid}">거절</button></div>`).join('') : '<p class="note">아직 합류 신청이 없어요. 링크를 뿌려 대원을 모아 보세요.</p>'}
-<div class="cm-row"><button class="btn2 ghost tm-tg">${t.status === 'open' ? '모집 마감하기' : '다시 모집하기'}</button><button class="btn2 ghost tm-del">원정대 해산</button></div>`;
-      } else if (me_.state === 'accepted') act = `<p class="tm-okmsg">💖 이 원정대의 대원이에요!</p><button class="btn2 ghost tm-lv">원정대 나가기</button>`;
-      else if (me_.state === 'pending') act = '<p class="note">⏳ 합류 신청을 보냈어요. 대장이 수락하면 연락 방법이 여기 보여요.</p>';
-      else if (t.status !== 'open') act = '<p class="note">모집이 끝난 원정대예요.</p>';
-      else act = `<h4>이 원정대에 합류 신청</h4>${me_.state === 'rejected' ? '<p class="note">지난 신청은 거절됐어요. 다시 신청할 수 있어요.</p>' : ''}
+        act = `<h4>참가 신청 ${d.applicants.length}명</h4>${d.applicants.length ? d.applicants.map(a => `<div class="tm-app"><b>${esc(a.nick || '탈퇴한 회원')}</b>${a.role ? ' ' + tag(a.role) : ''}<p>${esc(a.msg) || '<span class="note">한마디 없음</span>'}</p><button class="btn2" data-ok="${a.uid}">수락</button> <button class="btn2 ghost" data-no="${a.uid}">거절</button></div>`).join('') : '<p class="note">아직 참가 신청이 없습니다. 링크를 공유해 팀원을 모집해 보세요.</p>'}
+<div class="cm-row"><button class="btn2 ghost tm-tg">${t.status === 'open' ? '모집 마감하기' : '다시 모집하기'}</button><button class="btn2 ghost tm-del">팀 삭제</button></div>`;
+      } else if (me_.state === 'accepted') act = `<p class="tm-okmsg">이 팀의 팀원입니다.</p><button class="btn2 ghost tm-lv">팀 나가기</button>`;
+      else if (me_.state === 'pending') act = '<p class="note">⏳ 참가 신청을 보냈습니다. 팀장이 수락하면 연락 방법이 여기 보입니다.</p>';
+      else if (t.status !== 'open') act = '<p class="note">모집이 끝난 팀입니다.</p>';
+      else act = `<h4>이 팀에 참가 신청</h4>${me_.state === 'rejected' ? '<p class="note">지난 신청은 거절됐습니다. 다시 신청할 수 있습니다.</p>' : ''}
 <select class="tm-ar"><option value="">맡고 싶은 역할</option>${roles.map(r => `<option>${esc(r)}</option>`).join('')}<option>기타</option></select>
-<textarea class="tm-am" maxlength="500" rows="3" placeholder="간단한 자기소개, 해 본 것, 가능한 시간 등. 전화번호는 쓰지 마세요."></textarea><p class="cm-err"></p><button class="btn2 tm-ap">💌 합류 신청</button>`;
+<textarea class="tm-am" maxlength="500" rows="3" placeholder="간단한 자기소개, 해 본 것, 가능한 시간 등. 전화번호는 쓰지 마세요."></textarea><p class="cm-err"></p><button class="btn2 tm-ap">💌 참가 신청</button>`;
       const pr = d.prefs || {}, col = pr.color || '#7c3aed';
       m.querySelector('.tm-box').style.setProperty('--tc', col);
       const head = `<div class="tm-cov" style="${pr.cover ? `background-image:url(${imgUrl(pr.cover)})` : `background:linear-gradient(135deg,${col},#1e1b4b)`}"><span class="tm-flag">${esc(pr.emoji || '🚩')}</span></div>`;
-      const album = (me_.leader || me_.state === 'accepted') ? `<h4>📸 원정대 사진첩 <small>대원끼리만 봐요</small></h4><div class="tm-album">${(d.album || []).map(a => `<figure><img src="${imgUrl(a.id, true)}" alt="" loading="lazy"><figcaption>${esc(a.nick || '')}${a.caption ? ' · ' + esc(a.caption) : ''}${a.mine || me_.leader ? ` <button data-rm="${a.id}">지우기</button>` : ''}</figcaption></figure>`).join('') || '<p class="note">아직 사진이 없어요. 시안·참고 자료를 올려 보세요.</p>'}</div><div class="cm-row"><input class="tm-cap" maxlength="100" placeholder="사진 설명 (선택)"><button class="btn2 tm-pic">📷 사진 올리기</button></div>` : '';
-      body.innerHTML = head + (me_.leader ? '<button class="btn2 tm-set">⚙️ 원정대 설정</button>' : '') + `<div class="cm-meta"><span class="tm-st ${t.status === 'open' ? 'on' : 'off'}">${t.status === 'open' ? '대원 모집 중' : '모집 마감'}</span><span>👥 ${d.members.length}/${t.size}명</span>${t.deadline ? `<span>마감 ${esc(t.deadline)}</span>` : ''}</div>
+      const album = (me_.leader || me_.state === 'accepted') ? `<h4>📸 팀 사진첩 <small>팀원끼리만 봅니다</small></h4><div class="tm-album">${(d.album || []).map(a => `<figure><img src="${imgUrl(a.id, true)}" alt="" loading="lazy"><figcaption>${esc(a.nick || '')}${a.caption ? ' · ' + esc(a.caption) : ''}${a.mine || me_.leader ? ` <button data-rm="${a.id}">지우기</button>` : ''}</figcaption></figure>`).join('') || '<p class="note">아직 사진이 없습니다. 시안·참고 자료를 올려 보세요.</p>'}</div><div class="cm-row"><input class="tm-cap" maxlength="100" placeholder="사진 설명 (선택)"><button class="btn2 tm-pic">📷 사진 올리기</button></div>` : '';
+      body.innerHTML = head + (me_.leader ? '<button class="btn2 tm-set">⚙️ 팀 설정</button>' : '') + `<div class="cm-meta"><span class="tm-st ${t.status === 'open' ? 'on' : 'off'}">${t.status === 'open' ? '팀원 모집 중' : '모집 마감'}</span><span>👥 ${d.members.length}/${t.size}명</span>${t.deadline ? `<span>마감 ${esc(t.deadline)}</span>` : ''}</div>
 <h3>${esc(t.name)}</h3>${t.contest_id !== 'free' ? `<a class="cm-on" href="/c/${esc(t.contest_id)}/">📌 ${esc(t.contest_title || t.contest_id)}</a>` : t.contest_title ? `<p class="note">📌 ${esc(t.contest_title)}</p>` : ''}
 <p class="cm-body">${esc(t.intro)}</p>${roles.length ? `<div class="tm-roles">찾는 역할 ${roles.map(tag).join('')}</div>` : ''}
-<h4>대원</h4><div class="tm-mem">${d.members.map(x => `<span>${x.role === '팀장' ? '👑' : '🙂'} ${esc(x.nick || '탈퇴한 회원')}${x.role ? ' · ' + esc(x.role === '팀장' ? '대장' : x.role) : ''}</span>`).join('')}</div>
+<h4>팀원</h4><div class="tm-mem">${d.members.map(x => `<span>${x.role === '팀장' ? '👑' : '🙂'} ${esc(x.nick || '탈퇴한 회원')}${x.role ? ' · ' + esc(x.role === '팀장' ? '팀장' : x.role) : ''}</span>`).join('')}</div>
 ${contact ? `<div class="tm-ct2">📞 연락 방법: ${contact}</div>` : ''}
-${st.t ? act : '<button class="btn2 tm-login">가입하고 합류 신청</button>'}
+${st.t ? act : '<button class="btn2 tm-login">가입하고 참가 신청</button>'}
 ${album}<div class="cm-acts"><button class="tm-share">링크 복사</button>${st.t && !me_.leader ? '<button class="tm-rp">신고</button>' : ''}</div>`;
       const q = s => body.querySelector(s);
       if (q('.tm-set')) q('.tm-set').onclick = () => teamSettings(id, d, draw);
@@ -317,7 +317,7 @@ ${album}<div class="cm-acts"><button class="tm-share">링크 복사</button>${st
       };
       if (q('.tm-login')) q('.tm-login').onclick = () => authModal(draw);
       if (q('.tm-rp')) q('.tm-rp').onclick = e => report(e.currentTarget, 't:' + id);
-      q('.tm-share').onclick = e => { const u = location.origin + '/community/#team-' + id; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => e.target.textContent = '복사됐어요', () => prompt('링크', u)); };
+      q('.tm-share').onclick = e => { const u = location.origin + '/community/#team-' + id; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => e.target.textContent = '복사됐습니다', () => prompt('링크', u)); };
     };
     draw();
   }
@@ -369,7 +369,7 @@ ${album}<div class="cm-acts"><button class="tm-share">링크 복사</button>${st
   new MutationObserver(ms => ms.forEach(m => { if (m.type === 'attributes') wearOne(m.target); else m.addedNodes.forEach(n => { if (n.nodeType === 1) { if (n.tagName === 'IMG') wearOne(n); else n.querySelectorAll && n.querySelectorAll('img[src^="/assets/ruri/"]').forEach(wearOne); } }); }))
     .observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ['src'] });
   fetch('/assets/ruri/poses.json').then(r => r.ok ? r.json() : null).catch(() => null).then(j => { POSES = j; wearAll(); }); syncPrefs();
-  // ---- 찜·냈어요 (상세 페이지 .my-acts, 챗봇 찜) → 로그인하면 계정에 저장 ----
+  // ---- 찜·냈습니다 (상세 페이지 .my-acts, 챗봇 찜) → 로그인하면 계정에 저장 ----
   const FAVK = 'jupjup_fav_v1', lfav = () => { try { return JSON.parse(localStorage.getItem(FAVK) || '[]'); } catch { return []; } };
   const lfavSet = l => { try { localStorage.setItem(FAVK, JSON.stringify(l)); } catch {} };
   const pushItem = it => st.t ? api('/api/items', { method: 'POST', body: it }).catch(() => {}) : Promise.resolve();
@@ -387,7 +387,7 @@ ${album}<div class="cm-acts"><button class="tm-share">링크 복사</button>${st
     let cur = { fav: lfav().some(f => 'c:' + f.id === id) ? 1 : 0, state: '' };
     if (st.t) { const r = await api('/api/items').catch(() => null); const x = r && r.items.find(x => x.id === id); if (x) cur = x; }
     const prepBtn = () => { if (!id.startsWith('c:')) return ''; let on = false; try { on = !!JSON.parse(localStorage.getItem('jupjup_prep_v1') || '{}')[id]; } catch {} return `<a class="ma-prep" href="/prep/#${esc(id)}">${on && st.t ? '📋 준비 보드' : '📋 준비 시작'}${st.t ? '' : ' <small>회원 전용</small>'}</a>`; };
-    const paint = () => { el.innerHTML = `<button class="ma-fav${cur.fav ? ' on' : ''}">${cur.fav ? '⭐ 찜함 · 알림 받는 중' : '☆ 찜 · 마감 알림'}</button><button class="ma-app${cur.state ? ' on' : ''}">${{ '': '✅ 냈어요', applied: '✅ 냈어요 기록됨', won: '🏆 당첨!', lost: '😢 아쉬움' }[cur.state] || '✅ 냈어요'}</button>${st.t ? '' : '<small>로그인하면 기록이 저장되고 마감 3일 전에 메일로 알려 줘요.</small>'}${prepBtn()}<button class="ma-share">👥 팀원 모집</button>`;
+    const paint = () => { el.innerHTML = `<button class="ma-fav${cur.fav ? ' on' : ''}">${cur.fav ? '⭐ 찜함 · 알림 받는 중' : '☆ 찜 · 마감 알림'}</button><button class="ma-app${cur.state ? ' on' : ''}">${{ '': '✅ 제출함', applied: '✅ 제출함 기록됨', won: '🏆 당첨!', lost: '😢 아쉬움' }[cur.state] || '✅ 제출함'}</button>${st.t ? '' : '<small>로그인하면 기록이 저장되고 마감 3일 전에 메일로 알려 줍니다.</small>'}${prepBtn()}<button class="ma-share">👥 팀원 모집</button>`;
       el.querySelector('.ma-share').onclick = () => window.JCREW && JCREW.share({ title, text: `「${title}」 같이 준비할 사람을 찾습니다. 마감 ${end ? end.slice(5).replace('-', '/') : ''} · 가난한 박과장`, path: location.pathname });
       el.querySelector('.ma-fav').onclick = () => { if (!st.t) return authModal(() => location.reload()); cur.fav = cur.fav ? 0 : 1; pushItem({ id, title, end, fav: cur.fav });
         const l = lfav().filter(f => 'c:' + f.id !== id); if (cur.fav && id.startsWith('c:')) l.push({ id: id.slice(2), title, end }); lfavSet(l); ga(cur.fav ? 'fav_add' : 'fav_remove', { id }); paint(); };
@@ -418,7 +418,7 @@ ${album}<div class="cm-acts"><button class="tm-share">링크 복사</button>${st
 <span class="pc-n">👁 조회 ${nfmt(d.views)}</span><span class="pc-n">💬 댓글 ${nfmt(d.cms)}</span>${d.fav ? `<span class="pc-n">⭐ 찜 ${nfmt(d.fav)}</span>` : ''}
 <button class="pc-sh">📤 공유</button></div>
 <div class="pc-box"><h2>💬 댓글 <b>${nfmt(d.cms)}</b></h2>
-${st.t ? `<div class="pc-w"><textarea class="pc-tx" rows="2" maxlength="1000" placeholder="이 페이지에 대해 한마디 남겨 주세요"></textarea><button class="pc-send btn2">등록</button></div><p class="pc-err"></p>`
+${st.t ? `<div class="pc-w"><textarea class="pc-tx" rows="2" maxlength="1000" placeholder="의견을 남겨 주세요"></textarea><button class="pc-send btn2">등록</button></div><p class="pc-err"></p>`
         : `<div class="pc-w off"><button class="pc-in btn2">로그인하고 댓글 쓰기</button><small>이메일·카카오·구글 계정으로 가입할 수 있습니다.</small></div>`}
 <ul class="pc-list">${d.comments.length ? d.comments.map(c => `<li data-id="${c.id}"><div class="pc-m"><b>${esc(c.nick)}</b>${c.adm ? '<em class="cm-adm">운영자</em>' : ''}<span>${ago(c.created)}</span></div><p>${esc(c.body)}</p><div class="pc-a">${c.mine ? '<button class="pc-del">삭제</button>' : '<button class="pc-rp">신고</button>'}</div></li>`).join('')
         : '<li class="pc-empty">아직 댓글이 없습니다.</li>'}</ul></div>`;

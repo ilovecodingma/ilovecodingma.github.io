@@ -1,4 +1,4 @@
-// 루리의 AI교실 — 프롬프트 복사, 체크리스트, 진행 표시. 진행은 이 브라우저(localStorage)에만 저장해요.
+// 루리의 AI교실 — 프롬프트 복사, 체크리스트, 진행 표시. 진행은 이 브라우저(localStorage)에만 저장합니다.
 (function () {
   var KEY = 'jupjup_class_v1', S = {};
   try { S = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
@@ -25,6 +25,6 @@
     for (var k in S) got += done(k);
     total = 10 * 7;
     bar.style.width = Math.min(100, Math.round(got / total * 100)) + '%';
-    var al = document.querySelector('[data-all]'); if (al) al.textContent = got ? '내 진행: 체크 ' + got + '개 (이 브라우저에만 저장돼요)' : '체크리스트를 체크하면 진행이 여기에 표시돼요(이 브라우저에만 저장).';
+    var al = document.querySelector('[data-all]'); if (al) al.textContent = got ? '내 진행: 체크 ' + got + '개 (이 브라우저에만 저장됩니다)' : '체크리스트를 체크하면 진행이 여기에 표시돼요(이 브라우저에만 저장).';
   }
 })();

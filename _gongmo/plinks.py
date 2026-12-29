@@ -203,13 +203,13 @@ def run(urls, page):
         by0.setdefault(next((a for a in AREA_HUBS if u.startswith(a)), '기타'), []).append(u)
     NM = {'/lab/': '수상작·분석', '/issue/': '이슈', '/analyst/': '분석', '/money/': '돈·생활 가이드', '/hot/': '요즘 뜨는 주제', '/pick/': '추천', '/fridge/': '냉장고', '/ssul/': '이야기', '기타': '기타'}
     secs = ''.join(f'<h2>{E(NM.get(k, k))}</h2><ul>' + ''.join(f'<li><a href="{E(u)}">{E(_title(u) or u)}</a></li>' for u in lst) + '</ul>' for k, lst in by0.items())
-    page('/more/', '놓치기 쉬운 글 모음 — 루리 줍줍', '검색이나 목록에서 놓치기 쉬운 가이드·이슈·분석 글을 분야별로 모았습니다.',
-         '<div class="sk"><p class="bc"><a href="/">홈</a> › 놓치기 쉬운 글</p><h1>놓치기 쉬운 글 모음</h1><p>목록 깊숙이 있어 잘 보이지 않는 글을 분야별로 모았습니다.</p>' + secs + '</div>', [('홈', '/'), ('놓치기 쉬운 글', '/more/')])
+    page('/more/', '함께 보면 좋은 글 모음', '검색이나 목록에서 놓치기 쉬운 가이드·이슈·분석 글을 분야별로 모았습니다.',
+         '<div class="sk"><p class="bc"><a href="/">홈</a> › 놓치기 쉬운 글</p><h1>함께 보면 좋은 글 모음</h1><p>목록 깊숙이 있어 잘 보이지 않는 글을 분야별로 모았습니다.</p>' + secs + '</div>', [('홈', '/'), ('놓치기 쉬운 글', '/more/')])
     sm.add('/more/')
     # A
     pri = [(u, _title(u)) for u in _hot_search(sm)] or [(u, _title(u)) for u in PRIORITY if os.path.exists(_f(u))]
     newest = [(u, _title(u)) for u in _newest(sm)]
-    blockA = ('<section class="pl"><h2>지금 많이 찾는 가이드</h2><ul>' + ''.join(f'<li><a href="{E(u)}">{E(t)}</a></li>' for u, t in pri) + '<li><a href="/more/">놓치기 쉬운 글 모음 →</a></li></ul>'
+    blockA = ('<section class="pl"><h2>지금 많이 찾는 가이드</h2><ul>' + ''.join(f'<li><a href="{E(u)}">{E(t)}</a></li>' for u, t in pri) + '<li><a href="/more/">함께 보면 좋은 글 모음 →</a></li></ul>'
               + ('<h2>새로 올라온 글</h2><ul>' + ''.join(f'<li><a href="{E(u)}">{E(t)}</a></li>' for u, t in newest) + '</ul>' if newest else '') + '</section>' + CSS)
     nA = sum(_inject(u, blockA) for u in HOSTS_A if u in sm)
     # B: /more/ 모음(분야별) + 분야 허브 블록
@@ -222,6 +222,6 @@ def run(urls, page):
         hub = AREA_HUBS.get(k)
         if not hub or hub not in sm:
             continue
-        blk = ('<section class="pl"><h2>이 분야의 다른 글</h2><ul>' + ''.join(f'<li><a href="{E(u)}">{E(_title(u) or u)}</a></li>' for u in lst[:60]) + '</ul></section>' + CSS)
+        blk = ('<section class="pl"><h2>이 분야의 다른 글</h2><ul>' + ''.join(f'<li><a href="{E(u)}">{E(_title(u) or u)}</a></li>' for u in [x for x in lst if 'content="noindex' not in _read(x)[:6000]][:60]) + '</ul></section>' + CSS)
         nB += _inject(hub, blk)
     return dict(hot=hot(urls), ld_fixed=fix_ld(urls), low=len(low), hosts_a=nA, hubs_b=nB, by={k: len(v) for k, v in by.items()}), low

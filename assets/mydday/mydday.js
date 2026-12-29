@@ -40,7 +40,7 @@
       box.querySelector('button').onclick = function () {
         var id = box.querySelector('select').value, e = L.filter(function (x) { return x.id === id; })[0]; if (!e) return;
         put({ id: e.id, name: e.name, date: e.date }); var o = document.getElementById('mydd-bar'); if (o) o.remove(); bar();
-        document.getElementById('mydd-msg').textContent = '저장했어요 — ' + tag(left(e.date)); ev('save');
+        document.getElementById('mydd-msg').textContent = '저장했습니다 — ' + tag(left(e.date)); ev('save');
       };
       anchor.parentNode.insertBefore(box, anchor.tagName === 'ASIDE' ? anchor : anchor.nextSibling);
     }).catch(function () {});

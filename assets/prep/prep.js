@@ -70,19 +70,19 @@
     const list = (member() ? Object.entries(S) : []).sort((a, b) => (a[1].done - b[1].done) || left(a[1].end) - left(b[1].end));
     const cards = list.map(([id, b]) => {
       const l = left(b.end), p = prog(b), gg = genre(b.g), nx = plan(b).find(s => !(b.steps || [])[s.i]);
-      return `<li><a href="#${esc(id)}" class="pp-card${b.done ? ' done' : ''}"><span class="pp-ic">${gg.icon}</span><div><b>${esc(b.title)}</b><em class="${l <= 3 && l >= 0 ? 'hot' : ''}">${b.done ? '✅ 냈어요' : dlab(l)}</em><small>${b.done ? '결과 기다리는 중' : nx ? '다음: ' + esc(nx.name) + ' (' + md(nx.d) + ')' : '모든 단계 완료!'}</small><i class="pp-bar"><i style="width:${p}%"></i></i></div></a></li>`;
+      return `<li><a href="#${esc(id)}" class="pp-card${b.done ? ' done' : ''}"><span class="pp-ic">${gg.icon}</span><div><b>${esc(b.title)}</b><em class="${l <= 3 && l >= 0 ? 'hot' : ''}">${b.done ? '✅ 제출함' : dlab(l)}</em><small>${b.done ? '결과 기다리는 중' : nx ? '다음: ' + esc(nx.name) + ' (' + md(nx.d) + ')' : '모든 단계 완료!'}</small><i class="pp-bar"><i style="width:${p}%"></i></i></div></a></li>`;
     }).join('');
     top.innerHTML = `<section class="pp-start"><h2>📋 어떤 공모전을 준비할까요?</h2><div class="pp-search"><input type="search" placeholder="공모전 이름으로 찾기 (예: 슬로건, 숏폼, 수기)" aria-label="공모전 찾기"><ul class="pp-res"></ul></div>
-<p class="pp-or">찾아서 누르면 마감일에 맞춘 <b>준비 일정·체크리스트</b>가 바로 만들어져요.</p></section>
+<p class="pp-or">찾아서 누르면 마감일에 맞춘 <b>준비 일정·체크리스트</b>가 바로 만들어집니다.</p></section>
 ${list.length ? `<section class="pp-mine"><h2>🗂️ 내 준비 보드 <small>${list.length}개</small></h2><ul>${cards}</ul></section>`
-      : (member() ? '<p class="pp-empty">아직 준비 중인 공모전이 없어요. 위에서 찾거나, 공모전 상세 페이지의 「📋 준비 시작」을 눌러 보세요.</p>' : '')}
-${member() ? '' : '<p class="pp-login">🔒 준비 보드는 <b>회원 전용</b>이에요. 가입하면 마감까지 할 일·체크리스트·메모가 저장되고 마감 알림도 받아요. <button class="pp-in">가입·로그인</button></p>'}`;
+      : (member() ? '<p class="pp-empty">아직 준비 중인 공모전이 없습니다. 위에서 찾거나, 공모전 상세 페이지의 「📋 준비 시작」을 눌러 보세요.</p>' : '')}
+${member() ? '' : '<p class="pp-login">🔒 준비 보드는 <b>회원 전용</b>입니다. 가입하면 마감까지 할 일·체크리스트·메모가 저장되고 마감 알림도 받습니다. <button class="pp-in">가입·로그인</button></p>'}`;
     const inp = top.querySelector('input'), res = top.querySelector('.pp-res');
     inp.oninput = () => {
       const q = inp.value.trim().toLowerCase(); if (!q) { res.innerHTML = ''; return; }
       const hit = C.filter(c => left(c.end) >= 0 && (c.title + ' ' + (c.org || '') + ' ' + (c.tags || []).join(' ') + ' ' + (c.effort || '')).toLowerCase().includes(q))
         .sort((a, b) => left(a.end) - left(b.end)).slice(0, 8);
-      res.innerHTML = hit.length ? hit.map(c => `<li><button data-id="${esc(c.id)}"><span>${genre(genreOf(c)).icon}</span><b>${esc(c.title)}</b><em>${dlab(left(c.end))}</em></button></li>`).join('') : '<li class="pp-none">찾는 공모전이 없어요. 다른 단어로 찾아보세요.</li>';
+      res.innerHTML = hit.length ? hit.map(c => `<li><button data-id="${esc(c.id)}"><span>${genre(genreOf(c)).icon}</span><b>${esc(c.title)}</b><em>${dlab(left(c.end))}</em></button></li>`).join('') : '<li class="pp-none">찾는 공모전이 없습니다. 다른 단어로 찾아보세요.</li>';
       res.querySelectorAll('button').forEach(b => b.onclick = () => startBoard(C.find(c => c.id === b.dataset.id)));
     };
     const li = top.querySelector('.pp-in'); if (li) li.onclick = () => J.authModal(() => location.reload());
@@ -100,7 +100,7 @@ ${member() ? '' : '<p class="pp-login">🔒 준비 보드는 <b>회원 전용</b
     top.innerHTML = `<section class="pp-board pp-lock"><p class="pp-back"><a href="#">← 준비실</a></p>
 <header><span class="pp-ic big">${gg.icon}</span><div><small>${esc(gg.name)} 준비</small><h2>${esc(c ? c.title : '공모전 준비 보드')}</h2>${c ? `<p><em>${dlab(left(c.end))}</em> ${md(c.end)} 마감</p>` : ''}</div></header>
 <div class="pp-veil"><ol class="pp-steps">${pl.map(s => `<li><label><input type="checkbox" disabled><span class="pp-d">${md(s.d)}</span><span><b>${esc(s.name)}</b><small>${esc(s.desc)}</small></span></label></li>`).join('')}</ol>
-<div class="pp-gate"><b>🔒 준비 보드는 회원 전용이에요</b><p>가입하면 마감까지 날짜별 할 일, 장르별 체크리스트, 메모가 저장되고 폰·PC 어디서나 이어서 볼 수 있어요. 마감 알림도 같이 받아요.</p><button class="pp-join">구글로 3초 가입·로그인</button></div></div></section>`;
+<div class="pp-gate"><b>🔒 준비 보드는 회원 전용입니다</b><p>가입하면 마감까지 날짜별 할 일, 장르별 체크리스트, 메모가 저장되고 폰·PC 어디서나 이어서 볼 수 있습니다. 마감 알림도 같이 받습니다.</p><button class="pp-join">구글로 3초 가입·로그인</button></div></div></section>`;
     top.querySelector('.pp-join').onclick = () => J && J.authModal(() => location.reload());
     window.scrollTo(0, Math.max(0, top.getBoundingClientRect().top + window.scrollY - 70));
   }
@@ -112,11 +112,11 @@ ${member() ? '' : '<p class="pp-login">🔒 준비 보드는 <b>회원 전용</b
     const checks = checksOf(b).map((c, i) => `<li><label><input type="checkbox" data-k="checks" data-i="${i}" ${(b.checks || [])[i] ? 'checked' : ''}><span>${esc(c)}</span></label></li>`).join('');
     top.innerHTML = `<section class="pp-board"><p class="pp-back"><a href="#">← 내 준비 보드</a></p>
 <header><span class="pp-ic big">${gg.icon}</span><div><small>${esc(gg.name)} 준비</small><h2>${esc(b.title)}</h2><p><em class="${l <= 3 && l >= 0 ? 'hot' : ''}">${dlab(l)}</em> ${b.end ? md(b.end) + ' 마감' : ''} · 진행 <b class="pp-pc">${p}%</b></p><i class="pp-bar"><i style="width:${p}%"></i></i></div></header>
-<div class="pp-acts"><a href="${esc(b.url)}">📄 공고 보기</a><button class="pp-ics">📅 캘린더에 넣기</button><button class="pp-done${b.done ? ' on' : ''}">${b.done ? '✅ 냈어요' : '✅ 다 냈어요'}</button><button class="pp-share">📤 공유하기</button></div>
-<h3>🗓️ 마감까지 준비 일정</h3>${l >= 0 && l < maxOff(gg) ? '<p class="pp-note">마감이 가까워서 일정을 촘촘하게 줄였어요.</p>' : ''}
+<div class="pp-acts"><a href="${esc(b.url)}">📄 공고 보기</a><button class="pp-ics">📅 캘린더에 넣기</button><button class="pp-done${b.done ? ' on' : ''}">${b.done ? '✅ 제출함' : '✅ 모두 제출함'}</button><button class="pp-share">📤 공유하기</button></div>
+<h3>🗓️ 마감까지 준비 일정</h3>${l >= 0 && l < maxOff(gg) ? '<p class="pp-note">마감이 가까워서 일정을 촘촘하게 줄였습니다.</p>' : ''}
 <ol class="pp-steps">${steps}</ol>
 <h3>✔️ 내기 전 체크리스트</h3><ul class="pp-checks">${checks}</ul>
-<h3>📝 메모 <small>아이디어·후보·링크 무엇이든</small></h3><textarea class="pp-memo" rows="6" placeholder="예) 후보: 1) … 2) …  /  담당자 메일: …">${esc(b.memo || '')}</textarea><p class="pp-saved" hidden>저장했어요</p>
+<h3>📝 메모 <small>아이디어·후보·링크 무엇이든</small></h3><textarea class="pp-memo" rows="6" placeholder="예) 후보: 1) … 2) …  /  담당자 메일: …">${esc(b.memo || '')}</textarea><p class="pp-saved" hidden>저장했습니다</p>
 <h3>🍯 ${esc(gg.name)} 꿀팁</h3><ul class="pp-tips">${gg.tips.slice(0, 3).map(t => `<li>${esc(t)}</li>`).join('')}</ul><p class="pp-more"><a href="#tips" data-g="${esc(gg.g)}">꿀팁 더 보기·공유하기 →</a>${b.g === 'slogan' ? ' · <a href="/lab/#diag">🏆 내 문구 진단 받기</a>' : ''}</p>
 <section class="cm-crew pp-crew" data-contest="${esc(id.slice(2))}" data-title="${esc(b.title)}"></section><p class="pp-del"><button>이 보드 지우기</button></p></section>`;
     if (window.JCREW) JCREW.mount(top.querySelector('.pp-crew'));
@@ -149,7 +149,7 @@ ${member() ? '' : '<p class="pp-login">🔒 준비 보드는 <b>회원 전용</b
   // ---- 분량 계산기 ----
   function counter() {
     const el = document.getElementById('pp-count'); if (!el) return;
-    el.innerHTML = '<textarea rows="5" placeholder="여기에 글을 붙여 넣으면 바로 세어 줘요"></textarea><div class="pp-cnt"></div>';
+    el.innerHTML = '<textarea rows="5" placeholder="여기에 글을 붙여 넣으면 바로 세어 줍니다"></textarea><div class="pp-cnt"></div>';
     const ta = el.querySelector('textarea'), out = el.querySelector('.pp-cnt');
     const run = () => {
       const v = ta.value.replace(/\r/g, ''), a = v.length, b = v.replace(/\s/g, '').length, by = new TextEncoder().encode(v).length;
@@ -169,7 +169,7 @@ ${member() ? '' : '<p class="pp-login">🔒 준비 보드는 <b>회원 전용</b
     list.innerHTML = seed;
     const r = J ? await J.api('/api/tips?g=' + g).catch(() => ({ tips: [] })) : { tips: [] };
     if (curG !== g) return;
-    list.innerHTML = r.tips.map(t => `<li><span class="tp-who">👤 ${esc(t.nick || '회원')}${J.ago ? ' · ' + esc(J.ago(t.created)) : ''}</span><p>${esc(t.body)}</p><button class="tp-like${t.liked ? ' on' : ''}" data-id="${t.id}">👍 도움돼요 <b>${t.likes}</b></button></li>`).join('') + seed;
+    list.innerHTML = r.tips.map(t => `<li><span class="tp-who">👤 ${esc(t.nick || '회원')}${J.ago ? ' · ' + esc(J.ago(t.created)) : ''}</span><p>${esc(t.body)}</p><button class="tp-like${t.liked ? ' on' : ''}" data-id="${t.id}">👍 도움됩니다 <b>${t.likes}</b></button></li>`).join('') + seed;
     list.querySelectorAll('.tp-like').forEach(b => b.onclick = async () => {
       if (!J.st.t) return J.authModal(() => tipsTab(curG));
       const x = await J.api('/api/tips/' + b.dataset.id + '/like', { method: 'POST' }).catch(() => null);
@@ -182,11 +182,11 @@ ${member() ? '' : '<p class="pp-login">🔒 준비 보드는 <b>회원 전용</b
     box.querySelector('.tp-chips').innerHTML = G.map(g => `<button data-g="${g.g}">${g.icon} ${esc(g.name)}</button>`).join('');
     box.querySelectorAll('.tp-chips button').forEach(b => b.onclick = () => tipsTab(b.dataset.g));
     const f = box.querySelector('.tp-form');
-    f.innerHTML = `<h3>✍️ 내 꿀팁 공유하기</h3><select aria-label="장르">${G.map(g => `<option value="${g.g}">${g.icon} ${esc(g.name)}</option>`).join('')}</select><textarea rows="3" maxlength="1000" placeholder="직접 해 보고 알게 된 것, 떨어져 보고 깨달은 것 무엇이든요. (예: ○○시 공모전은 접수 확인 메일이 안 와서 전화로 확인했어요)"></textarea><button class="tp-send">공유하기</button><p class="tp-msg" hidden></p>`;
+    f.innerHTML = `<h3>✍️ 내 꿀팁 공유하기</h3><select aria-label="장르">${G.map(g => `<option value="${g.g}">${g.icon} ${esc(g.name)}</option>`).join('')}</select><textarea rows="3" maxlength="1000" placeholder="직접 해 보고 알게 된 것, 떨어져 보고 배운 것을 적어 주세요. (예: ○○시 공모전은 접수 확인 메일이 안 와서 전화로 확인했습니다)"></textarea><button class="tp-send">공유하기</button><p class="tp-msg" hidden></p>`;
     f.querySelector('.tp-send').onclick = async () => {
       if (!(J && J.st.t)) return J && J.authModal(() => location.reload());
       const msg = f.querySelector('.tp-msg'), ta = f.querySelector('textarea'), g = f.querySelector('select').value;
-      try { await J.api('/api/tips', { method: 'POST', body: { g, body: ta.value } }); ta.value = ''; msg.textContent = '공유했어요! 고마워요 🙌'; msg.hidden = false; ga('tip_share', { g }); tipsTab(g); }
+      try { await J.api('/api/tips', { method: 'POST', body: { g, body: ta.value } }); ta.value = ''; msg.textContent = '공유했습니다. '; msg.hidden = false; ga('tip_share', { g }); tipsTab(g); }
       catch (e) { msg.textContent = e.message; msg.hidden = false; }
     };
     tipsTab('all');

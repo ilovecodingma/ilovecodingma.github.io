@@ -54,8 +54,8 @@
   var cp = A.querySelector('.rp-copy');
   if (cp) cp.onclick = function () {
     var miss = [].filter.call(A.querySelectorAll('.rp-ing li[data-need]'), function (li) { return !li.querySelector('input').checked; }).map(function (li) { return li.getAttribute('data-i'); });
-    var txt = '🛒 ' + TITLE + ' 장보기\n' + (miss.length ? miss.map(function (x) { return '□ ' + x; }).join('\n') : '(필수 재료가 모두 있어요!)') + '\n\n' + location.href.split('#')[0];
-    var done = function () { toast(miss.length ? '장보기 목록을 복사했어요 (' + miss.length + '개)' : '필수 재료가 모두 있어요!'); ga('rp_copy', { n: miss.length }); };
+    var txt = '🛒 ' + TITLE + ' 장보기\n' + (miss.length ? miss.map(function (x) { return '□ ' + x; }).join('\n') : '(필수 재료가 모두 있습니다.)') + '\n\n' + location.href.split('#')[0];
+    var done = function () { toast(miss.length ? '장보기 목록을 복사했습니다 (' + miss.length + '개)' : '필수 재료가 모두 있습니다.'); ga('rp_copy', { n: miss.length }); };
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, function () { prompt('복사해 가세요', txt); }); else prompt('복사해 가세요', txt);
   };
 
@@ -72,7 +72,7 @@
   }
   function startTimer(label, s) {
     var r = { label: label, left: s, done: false }; running.push(r); paintBar(); ga('rp_timer', { s: s });
-    r.id = setInterval(function () { r.left--; if (r.left <= 0) { clearInterval(r.id); r.done = true; beep(); speak(label + ' 타이머가 끝났어요.', true); toast('⏱ ' + label + ' 끝!'); } paintBar(); }, 1000);
+    r.id = setInterval(function () { r.left--; if (r.left <= 0) { clearInterval(r.id); r.done = true; beep(); speak(label + ' 타이머가 끝났습니다.', true); toast('⏱ ' + label + ' 끝!'); } paintBar(); }, 1000);
   }
   function timers() {
     [].forEach.call(A.querySelectorAll('.rp-tmb'), function (b) { b.remove(); });
@@ -99,7 +99,7 @@
   function stopSpeak() { if (TTS) speechSynthesis.cancel(); curU = null; }
   window.addEventListener('pagehide', stopSpeak);
   var stepText = function (i) { return steps[i].querySelector('p').textContent; };
-  var introText = function () { var ing = [].map.call(A.querySelectorAll('.rp-ing li[data-need]'), function (li) { return li.getAttribute('data-i'); }); return TITLE + ' 만드는 방법을 알려 드릴게요. 필수 재료는 ' + ing.join(', ') + '입니다. ' + cur + '인분 기준이에요.'; };
+  var introText = function () { var ing = [].map.call(A.querySelectorAll('.rp-ing li[data-need]'), function (li) { return li.getAttribute('data-i'); }); return TITLE + ' 만드는 방법을 알려 드리겠습니다. 필수 재료는 ' + ing.join(', ') + '입니다. ' + cur + '인분 기준입니다.'; };
 
   /* ── 요리 모드 ── */
   var ov = null, idx = -1, auto = false, wl = null;
@@ -110,7 +110,7 @@
     ov = h('div', 'rp-cook'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', TITLE + ' 요리 모드');
     ov.innerHTML = '<div class="ck-top"><b></b><span class="ck-prog"></span><button type="button" class="ck-x" aria-label="닫기">✕</button></div><div class="ck-body"><div class="ck-img"></div><div class="ck-n"></div><p class="ck-t"></p><div class="ck-tm"></div></div>' +
       '<div class="ck-ctl"><button type="button" class="ck-prev">◀ 이전</button>' + (TTS ? '<button type="button" class="ck-say">🔊 읽어 주기</button>' : '') + '<button type="button" class="ck-next">다음 ▶</button></div>' +
-      '<div class="ck-opt">' + (TTS ? '<label><input type="checkbox" class="ck-auto"> 자동으로 읽고 넘기기</label><label>속도 <select class="ck-rate"><option value="0.8">느리게</option><option value="1">보통</option><option value="1.2">빠르게</option><option value="1.4">아주 빠르게</option></select></label>' : '<span class="ck-na">이 브라우저는 음성 읽기를 지원하지 않아요.</span>') + '</div>';
+      '<div class="ck-opt">' + (TTS ? '<label><input type="checkbox" class="ck-auto"> 자동으로 읽고 넘기기</label><label>속도 <select class="ck-rate"><option value="0.8">느리게</option><option value="1">보통</option><option value="1.2">빠르게</option><option value="1.4">아주 빠르게</option></select></label>' : '<span class="ck-na">이 브라우저는 음성 읽기를 지원하지 않습니다.</span>') + '</div>';
     document.body.appendChild(ov); document.documentElement.classList.add('ck-lock'); wake();
     ov.querySelector('.ck-top b').textContent = TITLE;
     ov.querySelector('.ck-x').onclick = closeCook;
@@ -130,7 +130,7 @@
     idx = i;
     var img = ov.querySelector('.ck-img'), n = ov.querySelector('.ck-n'), t = ov.querySelector('.ck-t'), tm = ov.querySelector('.ck-tm'), pr = ov.querySelector('.ck-prog');
     img.innerHTML = ''; tm.innerHTML = '';
-    if (i === -1) { n.textContent = '시작하기 전에'; t.textContent = introText().replace(' 만드는 방법을 알려 드릴게요.', ''); var m0 = A.querySelector('.rp-hero img'); if (m0) img.appendChild(m0.cloneNode()); pr.textContent = '재료 확인'; }
+    if (i === -1) { n.textContent = '시작하기 전에'; t.textContent = introText().replace(' 만드는 방법을 알려 드리겠습니다.', ''); var m0 = A.querySelector('.rp-hero img'); if (m0) img.appendChild(m0.cloneNode()); pr.textContent = '재료 확인'; }
     else if (i >= steps.length) { n.textContent = '완성!'; t.textContent = '맛있게 드세요. 다음 메뉴가 궁금하면 아래 「함께 먹으면 좋은 메뉴」를 확인해 보세요.'; var m1 = A.querySelector('.rp-hero img'); if (m1) img.appendChild(m1.cloneNode()); pr.textContent = '끝'; }
     else {
       n.textContent = (i + 1) + ' / ' + steps.length + '단계'; t.textContent = stepText(i); pr.textContent = (i + 1) + '/' + steps.length;
@@ -159,9 +159,9 @@
   if (bar) {
     var fb = h('button', 'rp-mini'), pb = h('button', 'rp-mini');
     fb.type = pb.type = 'button';
-    var pf = function () { fb.textContent = fav[TITLE] ? '⭐ 찜했어요' : '☆ 찜하기'; fb.classList.toggle('on', !!fav[TITLE]); pb.textContent = plan.indexOf(TITLE) >= 0 ? '✅ 식단에 담김' : '📅 식단에 담기'; pb.classList.toggle('on', plan.indexOf(TITLE) >= 0); };
-    fb.onclick = function () { if (fav[TITLE]) delete fav[TITLE]; else fav[TITLE] = Date.now(); LSset('jupjup_rec_fav', fav); ga('rp_fav', { on: !!fav[TITLE] }); pf(); toast(fav[TITLE] ? '찜 목록에 담았어요' : '찜을 뺐어요'); };
-    pb.onclick = function () { var i = plan.indexOf(TITLE); if (i >= 0) plan.splice(i, 1); else plan.push(TITLE); LSset('jupjup_plan', plan); ga('rp_plan', { on: i < 0 }); pf(); toast(i < 0 ? '식단에 담았어요 · 식단표에서 장보기 목록을 볼 수 있어요' : '식단에서 뺐어요'); };
+    var pf = function () { fb.textContent = fav[TITLE] ? '⭐ 저장했습니다' : '☆ 찜하기'; fb.classList.toggle('on', !!fav[TITLE]); pb.textContent = plan.indexOf(TITLE) >= 0 ? '✅ 식단에 담김' : '📅 식단에 담기'; pb.classList.toggle('on', plan.indexOf(TITLE) >= 0); };
+    fb.onclick = function () { if (fav[TITLE]) delete fav[TITLE]; else fav[TITLE] = Date.now(); LSset('jupjup_rec_fav', fav); ga('rp_fav', { on: !!fav[TITLE] }); pf(); toast(fav[TITLE] ? '저장 목록에 담았습니다' : '저장을 해제했습니다'); };
+    pb.onclick = function () { var i = plan.indexOf(TITLE); if (i >= 0) plan.splice(i, 1); else plan.push(TITLE); LSset('jupjup_plan', plan); ga('rp_plan', { on: i < 0 }); pf(); toast(i < 0 ? '식단에 담았습니다 · 식단표에서 장보기 목록을 볼 수 있습니다' : '식단에서 뺐습니다'); };
     var row = h('div', 'rp-minis'); row.appendChild(fb); row.appendChild(pb); var lk = h('a', 'rp-mini', '🛒 식단·장보기 보기'); lk.href = '/fridge/plan/'; row.appendChild(lk); bar.appendChild(row); pf();
   }
   setServ(cur === BASE ? BASE : cur);

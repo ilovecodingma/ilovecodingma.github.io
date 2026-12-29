@@ -8,7 +8,7 @@
   const left = e => { const p = e.split('-'); return Math.round(Date.UTC(+p[0], p[1] - 1, +p[2]) / 864e5) - today; };
   const KEY = 'jupjup_consult_v1';
   const Q = [
-    { k: 'can', multi: true, ask: '먼저, 뭘 잘하거나 해 보고 싶어요? 여러 개 골라도 돼요.', pose: 'think',
+    { k: 'can', multi: true, ask: '먼저, 뭘 잘하거나 해 보고 싶어요? 여러 개 골라도 됩니다.', pose: 'think',
       opts: { '✍️ 글·슬로건': '글 슬로건 네이밍 표어 시 수필 수기 에세이 문학 백일장 삼행시', '💡 아이디어·기획': '아이디어 정책 제안 기획 창업 마케팅', '🎨 그림·디자인': '디자인 캐릭터 포스터 일러스트 웹툰 그림 로고',
               '🎬 영상·사진': '영상 숏폼 사진 UCC 릴스 촬영 영화', '💻 코딩·AI': 'AI 해커톤 개발 데이터 SW 코딩 앱', '🎲 아무거나': '' } },
     { k: 'who', ask: '지금 어떤 상황이에요? 자격에 맞는 것만 고를게요.', pose: 'point',
@@ -25,17 +25,17 @@
 
   // 청약·지원금 상담 (2026-10-17 사용자 "청약 상담도 메인 상담기능에")
   const AQ = [
-    { k: 'kinds', multi: true, ask: '어떤 걸 찾아요? 여러 개 골라도 돼요.', pose: 'think',
+    { k: 'kinds', multi: true, ask: '어떤 걸 찾아요? 여러 개 골라도 됩니다.', pose: 'think',
       opts: { '🏠 아파트 분양': 'apt', '🏘️ 임대·전세임대': 'rent', '💰 지원금·보조금': 'grant', '📈 공모주': 'ipo' } },
     { k: 'region', ask: '어느 지역이 좋아요?', pose: 'point',
       opts: { '서울': /서울/, '경기·인천': /경기|인천|수원|성남|고양|용인|화성|부천|안산|안양|남양주|평택|시흥|파주|김포|의정부|광명|하남|오산|이천|양주|구리|군포|의왕|포천|여주|동두천|과천|가평|양평|연천/,
               '부산·울산·경남': /부산|울산|경남|창원|김해|양산|진주|거제|통영|사천|밀양/, '대구·경북': /대구|경북|포항|구미|경산|안동|김천|영주|경주/,
               '대전·세종·충청': /대전|세종|충북|충남|청주|천안|아산|충주|제천|논산|당진|서산/, '광주·전라': /광주|전북|전남|전주|익산|군산|여수|순천|목포|나주/,
               '강원·제주': /강원|제주|춘천|원주|강릉|속초|서귀포/, '🌏 어디든': null } },
-    { k: 'who', ask: '어떤 상황이에요? 우선순위가 달라져요.', pose: 'think',
-      opts: { '🎓 청년·대학생': /청년|대학생|사회초년|취업준비|1인/, '💍 신혼·아이 있는 집': /신혼|신생아|출산|육아|자녀|다자녀|한부모/, '🏡 무주택 일반': /무주택|일반|국민|공공/, '🤷 상관없어요': null } },
+    { k: 'who', ask: '어떤 상황이에요? 우선순위가 달라집니다.', pose: 'think',
+      opts: { '🎓 청년·대학생': /청년|대학생|사회초년|취업준비|1인/, '💍 신혼·아이 있는 집': /신혼|신생아|출산|육아|자녀|다자녀|한부모/, '🏡 무주택 일반': /무주택|일반|국민|공공/, '🤷 상관없습니다': null } },
     { k: 'when', ask: '마지막! 언제까지 넣을 수 있는 게 좋아요?', pose: 'wink',
-      opts: { '⚡ 이번 주 안': 7, '📅 한 달 안': 31, '🗓️ 상관없어요': 9999 } },
+      opts: { '⚡ 이번 주 안': 7, '📅 한 달 안': 31, '🗓️ 상관없습니다': 9999 } },
   ];
   let REC_W = null; fetch('/assets/rec_w.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(w => { REC_W = w; }).catch(() => {});
   let apps = null, mode = 'contest';
@@ -45,7 +45,7 @@
 
   S.innerHTML = `<div class="cs-stage"><p class="cs-title">이 공모전이나<br><em>해 볼까?</em></p><div class="cs-ruri"><img alt="루리" width="300" height="415"></div>
 <div class="cs-talk"><span class="cs-name">루리 · 공모전 상담</span><p class="cs-say"></p><div class="cs-opts"></div><form class="cs-free" hidden><input maxlength="40" placeholder="관심 주제가 있으면 적어 주세요 (예: 환경, 반려동물, 부산)"><button>추천받기</button></form></div></div>
-<div class="cs-dday" hidden><div class="cs-head"><h2>⏰ 마감 임박 D-3</h2><span class="cs-sum">오늘 안 내면 놓쳐요</span></div><div class="cs-strip"></div></div><div class="cs-res" hidden role="dialog" aria-label="루리 추천"><div class="cs-pbox"><button type="button" class="cs-x" aria-label="닫기">✕</button><div class="cs-ptop"><img class="cs-pr" alt="" width="300" height="415"><div><b class="cs-pname">루리의 추천</b><p class="cs-psay"></p></div></div><div class="cs-head"><h2>이 공모전이나 해 볼까?</h2><span class="cs-sum"></span></div><ol class="cs-list"></ol>
+<div class="cs-dday" hidden><div class="cs-head"><h2>⏰ 마감 임박 D-3</h2><span class="cs-sum">오늘 안 내면 놓칩니다</span></div><div class="cs-strip"></div></div><div class="cs-res" hidden role="dialog" aria-label="루리 추천"><div class="cs-pbox"><button type="button" class="cs-x" aria-label="닫기">✕</button><div class="cs-ptop"><img class="cs-pr" alt="" width="300" height="415"><div><b class="cs-pname">루리의 추천</b><p class="cs-psay"></p></div></div><div class="cs-head"><h2>이 공모전이나 해 볼까?</h2><span class="cs-sum"></span></div><ol class="cs-list"></ol>
 <div class="cs-act"><button class="cs-more">더 보기</button><button class="cs-redo">처음부터 다시</button></div></div></div>`;
   const img = S.querySelector('.cs-ruri img'), say = S.querySelector('.cs-say'), opts = S.querySelector('.cs-opts'), free = S.querySelector('.cs-free');
   const res = S.querySelector('.cs-res'), list = S.querySelector('.cs-list');
@@ -61,7 +61,7 @@
     const QS = mode === 'apply' ? AQ : Q;
     if (mode === 'apply' && n >= QS.length) { prof = { ...ans, mode }; try { localStorage.setItem(KEY, JSON.stringify(prof)); } catch {} ga('consult_done', { mode, kinds: (ans.kinds || []).join(','), region: ans.region, who: ans.who }); opts.innerHTML = ''; recommend(); return; }
     if (n >= QS.length) {
-      await talk('좋아요! 관심 있는 주제가 있으면 하나만 더 알려 주세요. 없으면 바로 추천할게요.', 'v');
+      await talk('좋아요! 관심 있는 주제가 있으면 하나만 더 알려 주세요. 없으면 바로 추천하겠습니다.', 'v');
       opts.innerHTML = '<button class="cs-go">✨ 바로 추천받기</button>'; free.hidden = false; free.querySelector('input').focus({ preventScroll: true });
       const go = topic => { free.hidden = true; opts.innerHTML = ''; prof = { ...ans, topic, mode }; try { localStorage.setItem(KEY, JSON.stringify(prof)); } catch {} ga('consult_done', { can: (ans.can || []).join(','), who: ans.who, time: ans.time, want: ans.want }); recommend(); };
       opts.querySelector('.cs-go').onclick = () => go('');
@@ -113,8 +113,8 @@
       // ③ 실현 가능성: 남은 주말·일수로 쓸 수 있는 시간 vs 제출물 예상 작업 시간
       const we = Math.floor((l + new Date(Date.now() + 324e5).getUTCDay()) / 7), avail = Math.min(hrs, we * 8 + l);   // 상담에서 고른 「쓸 수 있는 시간」 전체와 남은 기간 중 작은 쪽
       const feas = Math.max(0, Math.min(1.2, avail / h[1]));
-      if (feas >= 1 && we >= 1) why.push(`남은 주말 ${we}번이면 충분`); else if (feas < 0.5) why.push('시간이 빠듯해요');
-      // ④ 개인화: 내가 본·찜한 공모전의 분야·제출물과 겹치면 가산, 최근 본 건 조금 감점
+      if (feas >= 1 && we >= 1) why.push(`남은 주말 ${we}번이면 충분`); else if (feas < 0.5) why.push('시간이 빠듯합니다');
+      // ④ 개인화: 내가 본·저장한 공모전의 분야·제출물과 겹치면 가산, 최근 본 건 조금 감점
       let pers = 0; [...i.tags, i.effort || ''].forEach(t => { if (iv.get(t)) pers += iv.get(t) / ivn; }); pers = Math.min(1, pers);
       if (seen.slice(-10).includes(i.id)) pers -= 0.3;
       // 관심(상담 답·주제)
@@ -124,10 +124,10 @@
       if (pref === 'prize' && i.pv) int += Math.min(1, Math.log10(i.pv) - 5);
       if (pref === 'chance' && prob >= 0.8) { int += 0.5; why.push('경쟁 덜할 가능성(추정)'); }
       if (pref === 'soon' && l <= 7) { int += 0.5; why.push('곧 마감'); }
-      if (time === 'quick' && h[1] <= 4) why.push('금방 낼 수 있어요');
+      if (time === 'quick' && h[1] <= 4) why.push('금방 낼 수 있습니다');
       const s = W.fit * fit + W.val * val * 2 + W.feas * feas + W.pers * pers + W.int * int - (l <= 1 ? 0.5 : 0);
       Object.assign(det, { fit: +fit.toFixed(2), val: +val.toFixed(2), feas: +feas.toFixed(2), pers: +pers.toFixed(2), int: +int.toFixed(2), s: +s.toFixed(2) });
-      if (!why.length) why.push('관심 분야와 비슷해요');
+      if (!why.length) why.push('관심 분야와 비슷합니다');
       return { i, s, why: [...new Set(why)], l, det };
     }).filter(x => x && x.l >= (LATE ? 1 : 0) && x.s > 0).sort((a, b) => b.s - a.s);
     // ⑤ 다양성(MMR 비슷하게): 같은 분야·같은 주최가 연속 2개를 넘지 않게
@@ -142,9 +142,9 @@
     ranked.forEach(x => x.pct = Math.max(41, Math.min(98, Math.round(58 + 40 * x.s / top))));
     shown = 0; list.innerHTML = ''; more(); openPop();
     const n = ranked.length, hot = ranked.slice(0, 5).some(x => x.l <= 3);
-    res.querySelector('.cs-sum').textContent = `우리 DB ${items.length}건 중 ${Math.min(n, 99)}건이 맞았어요`;
-    talk(!n ? '음… 딱 맞는 게 지금은 없어요. 조건을 조금 바꿔 볼까요?' : hot ? `이거 어때요? 근데 <b>마감이 코앞</b>인 게 있어요. 하려면 지금!` : `<b>${esc(ranked[0].i.title)}</b> 이거나 해 볼래요? 제일 잘 맞아요!`, !n ? 'awkward' : hot ? 'surprise' : 'v');
-    const line = !n ? '음… 딱 맞는 게 지금은 없어요. 조건을 조금 바꿔 볼까요?' : hot ? '이거 어때요? 근데 <b>마감이 코앞</b>인 게 있어요. 하려면 지금!' : `<b>${esc(ranked[0].i.title)}</b> 이거나 해 볼래요? 제일 잘 맞아요!`;
+    res.querySelector('.cs-sum').textContent = `우리 DB ${items.length}건 중 ${Math.min(n, 99)}건이 맞았습니다`;
+    talk(!n ? '음… 딱 맞는 게 지금은 없습니다. 조건을 조금 바꿔 볼까요?' : hot ? `이거 어때요? 근데 <b>마감이 코앞</b>인 게 있습니다. 하려면 지금!` : `<b>${esc(ranked[0].i.title)}</b> 이거나 해 볼래요? 제일 잘 맞습니다.`, !n ? 'awkward' : hot ? 'surprise' : 'v');
+    const line = !n ? '음… 딱 맞는 게 지금은 없습니다. 조건을 조금 바꿔 볼까요?' : hot ? '이거 어때요? 근데 <b>마감이 코앞</b>인 게 있습니다. 하려면 지금!' : `<b>${esc(ranked[0].i.title)}</b> 이거나 해 볼래요? 제일 잘 맞습니다.`;
     res.querySelector('.cs-psay').innerHTML = line; res.querySelector('.cs-pr').src = pose(!n ? 'awkward' : hot ? 'surprise' : 'v');
     opts.innerHTML = '<button type="button" class="cs-again">✨ 추천 다시 보기</button><button type="button" class="cs-redo2">🔄 다시 상담</button>';
     opts.querySelector('.cs-again').onclick = openPop; opts.querySelector('.cs-redo2').onclick = restart;
@@ -178,8 +178,8 @@
     shown = 0; list.innerHTML = ''; more(); openPop();
     const n = ranked.length, hot = ranked.slice(0, 5).some(x => x.l <= 3);
     res.querySelector('.cs-head h2').textContent = '이 청약이나 넣어 볼까?';
-    res.querySelector('.cs-sum').textContent = `청약·신청 ${apps.length}건 중 ${n}건이 맞았어요`;
-    const line = !n ? '음… 지금 조건엔 열려 있는 게 없어요. 지역이나 기간을 넓혀 볼까요?' : hot ? '이거 봐요! <b>곧 마감</b>인 게 있어요. 서류 미리 챙겨요!' : `<b>${esc(ranked[0].i.title)}</b> 이거 넣어 볼래요? 제일 잘 맞아요!`;
+    res.querySelector('.cs-sum').textContent = `청약·신청 ${apps.length}건 중 ${n}건이 맞았습니다`;
+    const line = !n ? '음… 지금 조건엔 열려 있는 게 없습니다. 지역이나 기간을 넓혀 볼까요?' : hot ? '이거 봅니다! <b>곧 마감</b>인 게 있습니다. 서류 미리 챙깁니다!' : `<b>${esc(ranked[0].i.title)}</b> 이거 넣어 볼래요? 제일 잘 맞습니다.`;
     res.querySelector('.cs-psay').innerHTML = line; res.querySelector('.cs-pr').src = pose(!n ? 'awkward' : hot ? 'surprise' : 'v');
     talk(line, !n ? 'awkward' : hot ? 'surprise' : 'v');
     opts.innerHTML = '<button type="button" class="cs-again">✨ 추천 다시 보기</button><button type="button" class="cs-redo2">🔄 다시 상담</button>';
@@ -195,7 +195,7 @@
 <span class="cs-th">${i.th ? `<img src="/assets/shots/${i.id}.webp" alt="" loading="lazy">` : '<em>🏆</em>'}</span>
 <span class="cs-b"><span class="cs-match"><i style="width:${pct}%"></i><b>일치도 ${pct}%</b></span><strong>${esc(i.title)}</strong>
 <span class="cs-why">💬 ${esc(why.slice(0, 3).join(' · '))}</span>
-<span class="cs-meta"><em class="${l <= 3 ? 'hot' : ''}">${l ? 'D-' + l : 'D-DAY'}</em>${i.pv ? esc(i.prize.split('·')[0]) : ''} · ${esc(i.org || '')}</span></span></a>${det ? `<details class="cs-det"><summary>점수 세부(추정)</summary><p>적합도 ${det.fit} · 기대 가치 ${det.val}(1인당 약 ${Math.round(det.per / 1e4).toLocaleString()}만원 × 당선 가능성 ${det.prob}, 추정) · 실현 가능성 ${det.feas} · 개인화 ${det.pers} · 관심 일치 ${det.int} → ${det.s}. 당선 가능성은 실제 경쟁률이 아니라 제출물 난이도·자격 범위로 추정한 값이에요.</p></details>` : ''}</li>`).join(''));
+<span class="cs-meta"><em class="${l <= 3 ? 'hot' : ''}">${l ? 'D-' + l : 'D-DAY'}</em>${i.pv ? esc(i.prize.split('·')[0]) : ''} · ${esc(i.org || '')}</span></span></a>${det ? `<details class="cs-det"><summary>점수 세부(추정)</summary><p>적합도 ${det.fit} · 기대 가치 ${det.val}(1인당 약 ${Math.round(det.per / 1e4).toLocaleString()}만원 × 당선 가능성 ${det.prob}, 추정) · 실현 가능성 ${det.feas} · 개인화 ${det.pers} · 관심 일치 ${det.int} → ${det.s}. 당선 가능성은 실제 경쟁률이 아니라 제출물 난이도·자격 범위로 추정한 값입니다.</p></details>` : ''}</li>`).join(''));
     S.querySelector('.cs-more').hidden = shown >= ranked.length;
     list.querySelectorAll('.cs-card > a:not([data-l])').forEach(a => { a.dataset.l = 1; a.addEventListener('click', () => { try { const id = a.getAttribute('href').split('/')[2]; window.JUP && JUP.api && JUP.api('/api/rec', { method: 'POST', body: { ev: 'click', ids: [id] } }).catch(() => {}); } catch (e) {} }); });
   }
@@ -215,12 +215,12 @@
   fetch('/data.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
     items = d.items;
     const age = (Date.now() - new Date(String(d.updated).replace(' ', 'T') + ':00+09:00')) / 36e5;
-    if (age > 3) S.insertAdjacentHTML('afterbegin', `<p class="cs-stale">⏳ 공모전 목록 마지막 갱신이 ${Math.floor(age)}시간 전(${esc(d.updated)})이에요. 마감 여부는 공식 공고로 확인해 주세요.</p>`);
+    if (age > 3) S.insertAdjacentHTML('afterbegin', `<p class="cs-stale">⏳ 공모전 목록 마지막 갱신이 ${Math.floor(age)}시간 전(${esc(d.updated)})입니다. 마감 여부는 공식 공고로 확인해 주세요.</p>`);
     const dd = items.map(i => ({ i, l: left(i.end) })).filter(x => x.l >= (LATE ? 1 : 0) && x.l <= 3).sort((a, b) => a.l - b.l || (b.i.pv || 0) - (a.i.pv || 0)).slice(0, 12);
     if (dd.length) { S.querySelector('.cs-dday').hidden = false;
       S.querySelector('.cs-strip').innerHTML = dd.map(({ i, l }) => `<a class="cs-dc" href="/c/${i.id}/"><span class="cs-dth">${i.th ? `<img src="/assets/shots/${i.id}.webp" alt="" loading="lazy">` : '<em>⏰</em>'}<b class="${l <= 1 ? 'hot' : ''}">${l ? 'D-' + l : 'D-DAY'}</b></span><strong>${esc(i.title)}</strong><small>${i.pv ? esc(i.prize.split('·')[0]) : esc(i.org || '')}</small></a>`).join(''); }
     try { prof = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { prof = null; }
-    if (prof) { mode = prof.mode || 'contest'; if (mode === 'apply') { S.querySelector('.cs-title').innerHTML = '이 청약이나<br><em>넣어 볼까?</em>'; S.querySelector('.cs-name').textContent = '루리 · 청약 상담'; } talk('또 왔네! 오늘은 <b>이거나 해 볼까?</b> 지난번 얘기한 거 기준으로 새로 골라 왔어요.', 'wave').then(recommend); }
+    if (prof) { mode = prof.mode || 'contest'; if (mode === 'apply') { S.querySelector('.cs-title').innerHTML = '이 청약이나<br><em>넣어 볼까?</em>'; S.querySelector('.cs-name').textContent = '루리 · 청약 상담'; } talk('또 왔네! 오늘은 <b>이거나 해 볼까?</b> 지난번 얘기한 거 기준으로 새로 골라 왔습니다.', 'wave').then(recommend); }
     else choose();
-  }).catch(() => { S.insertAdjacentHTML('afterbegin', '<p class="cs-stale">공모전 목록을 불러오지 못했어요. 잠시 뒤 새로고침하거나 <a href="/contest/week/">이번 주 마감 목록</a>을 봐 주세요.</p>'); });
+  }).catch(() => { S.insertAdjacentHTML('afterbegin', '<p class="cs-stale">공모전 목록을 불러오지 못했습니다. 잠시 뒤 새로고침하거나 <a href="/contest/week/">이번 주 마감 목록</a>을 봐 주세요.</p>'); });
 })();

@@ -70,15 +70,15 @@
     var gmain = cfg.genres.filter(function (x) { return MAIN.indexOf(x[0]) >= 0; }), gx = cfg.genres.filter(function (x) { return MAIN.indexOf(x[0]) < 0; });
     var gxOn = gx.some(function (x) { return st.g.indexOf(x[0]) >= 0; });
     var g = '<p class="wt-l">장르</p><div class="wt-opts"><button type="button" class="wt-o wt-all' + (!st.g.length ? ' on' : '') + '">🔥 전체 인기</button>' + gmain.map(gbtn).join('') + '</div>'
-      + (gx.length ? '<details class="wt-xg"' + (gxOn ? ' open' : '') + '><summary>분위기·소재 추가 조건 <small>(장르와 함께 쓰면 더 좁혀져요)</small></summary><div class="wt-opts">' + gx.map(gbtn).join('') + '</div></details>' : '');
+      + (gx.length ? '<details class="wt-xg"' + (gxOn ? ' open' : '') + '><summary>분위기·소재 추가 조건 <small>(장르와 함께 쓰면 더 좁혀집니다)</small></summary><div class="wt-opts">' + gx.map(gbtn).join('') + '</div></details>' : '');
     var more = '<div class="wt-adv"><button type="button" class="wt-advb">🎛 ' + (adv ? '접기' : '더 정확하게 (기분 · 길이 · 본 작품)') + '</button>';
     if (adv) {
       more += '<p class="wt-l">지금 기분</p><div class="wt-opts">' + cfg.moods.map(function (m) { return '<button type="button" class="wt-o wt-m' + (st.mood === m.k ? ' on' : '') + '" data-v="' + m.k + '">' + m.e + ' ' + esc(m.label) + '</button>'; }).join('') + '</div>'
         + '<p class="wt-l">' + (kind === 'webtoon' ? '보는 방식' : '길이') + '</p><div class="wt-opts">' + cfg.modes.map(function (m) { return '<button type="button" class="wt-o wt-mo' + ((st.mode || 'any') === m.k ? ' on' : '') + '" data-v="' + m.k + '">' + m.e + ' ' + esc(m.label) + '</button>'; }).join('') + '</div>'
-        + '<p class="wt-l">재밌게 본 작품 <small>(비슷한 작품을 찾아 드려요 · 최대 5개)</small></p><input class="wt-search" type="search" placeholder="작품 이름을 입력해 보세요" aria-label="작품 검색"><div class="wt-sres"></div><div class="wt-picked">' + st.seen.map(function (i) { var it = DATA[kind].by[i]; return it ? '<span class="wt-pk" data-i="' + i + '">' + esc(it.t.slice(0, 16)) + ' ✕</span>' : ''; }).join('') + '</div>';
+        + '<p class="wt-l">재밌게 본 작품 <small>(비슷한 작품을 찾아 드립니다 · 최대 5개)</small></p><input class="wt-search" type="search" placeholder="작품 이름을 입력해 보세요" aria-label="작품 검색"><div class="wt-sres"></div><div class="wt-picked">' + st.seen.map(function (i) { var it = DATA[kind].by[i]; return it ? '<span class="wt-pk" data-i="' + i + '">' + esc(it.t.slice(0, 16)) + ' ✕</span>' : ''; }).join('') + '</div>';
     }
     more += '</div>';
-    return '<section class="wt-card"><p class="wt-q"><small>장르를 고르면 오늘의 추천이 바로 나와요 · 최대 3개</small>어떤 ' + (kind === 'webtoon' ? '웹툰' : '애니') + '이 보고 싶어요?</p>' + g + more + '</section>';
+    return '<section class="wt-card"><p class="wt-q"><small>장르를 고르면 오늘의 추천이 바로 나옵니다 · 최대 3개</small>어떤 ' + (kind === 'webtoon' ? '웹툰' : '애니') + '이 보고 싶어요?</p>' + g + more + '</section>';
   }
   function card(x, st, i) {
     var it = x.it, meta = kind === 'webtoon' ? (it.fin ? '완결' : (it.days.join('·') ? it.days.join('·') + ' 연재' : '연재 중')) + ' · ' + (it.age === 'RATE_15' ? '15세' : it.age === 'RATE_12' ? '12세' : it.age === 'RATE_18' ? '18세' : '전체') + (it.sc ? ' · ★' + it.sc.toFixed(2) + '/10' : '') : [it.fmt === 'MOVIE' ? '극장판' : it.fmt === 'TV' ? 'TV' : it.fmt, it.ep ? it.ep + '화' : '', it.year || '', it.sc ? '★' + (it.sc / 10).toFixed(2) + '/10' : ''].filter(Boolean).join(' · ');
@@ -87,19 +87,19 @@
       + '<div class="wt-b"><h3>' + esc(it.t) + '</h3><p class="wt-m">' + esc(meta) + '</p>' + (it.sub ? '<p class="wt-sub">' + esc(it.sub) + '</p>' : '')
       + '<p class="wt-tg">' + it.tags.slice(0, 4).map(function (t) { return '<em>#' + esc(gl(t)) + '</em>'; }).join('') + '</p>'
       + (x.why.length ? '<p class="wt-why">💡 ' + esc(x.why.join(' · ')) + '</p>' : '') + (ott ? '<p class="wt-ott">볼 수 있는 곳 ' + ott + '</p>' : '')
-      + '<div class="wt-ac"><a class="wt-go" href="' + esc(it.url) + '" target="_blank" rel="noopener nofollow" data-id="' + it.id + '">' + esc(it.site) + '에서 보기 →</a><button type="button" class="wt-up' + (st.fav[it.id] ? ' on' : '') + '" data-id="' + it.id + '" aria-label="좋아요">👍</button><button type="button" class="wt-dn" data-id="' + it.id + '" aria-label="별로예요">👎</button></div></div></article>';
+      + '<div class="wt-ac"><a class="wt-go" href="' + esc(it.url) + '" target="_blank" rel="noopener nofollow" data-id="' + it.id + '">' + esc(it.site) + '에서 보기 →</a><button type="button" class="wt-up' + (st.fav[it.id] ? ' on' : '') + '" data-id="' + it.id + '" aria-label="좋아요">👍</button><button type="button" class="wt-dn" data-id="' + it.id + '" aria-label="별로입니다">👎</button></div></div></article>';
   }
   function results(st) {
     var R = rank(st, salt), top = R.top, cfg = cfgOf();
     var sum = st.g.length ? st.g.slice(0, 3).map(gl).join(' · ') : '오늘의 인기';
     var mood = (cfg.moods.filter(function (m) { return m.k === st.mood; })[0] || {}).label;
-    return '<section class="wt-res"><div class="wt-rh"><div><h2>🎯 오늘의 추천 <small>' + esc(sum) + (mood ? ' · ' + esc(mood) : '') + '</small></h2><p class="note">' + (R.all.length ? '조건에 맞는 ' + R.all.length + '편 중 오늘 고른 6편이에요. 내일이면 바뀌어요. 인기·별점 순에 고른 조건을 맞춘 추천이며, 개인 취향 학습은 아니에요.' : '') + '</p></div><div class="wt-ra"><button type="button" class="wt-re">🔄 다른 추천</button></div></div>'
-      + (top.length ? '<div class="wt-list">' + top.map(function (x, i) { return card(x, st, i); }).join('') + '</div>' : '<p class="wt-empty">고른 조건에 맞는 작품이 없어요. 장르나 조건을 줄여 보세요.</p>') + '</section>';
+    return '<section class="wt-res"><div class="wt-rh"><div><h2>🎯 오늘의 추천 <small>' + esc(sum) + (mood ? ' · ' + esc(mood) : '') + '</small></h2><p class="note">' + (R.all.length ? '조건에 맞는 ' + R.all.length + '편 중 오늘 고른 6편입니다. 내일이면 바뀝니다. 인기·별점 순에 고른 조건을 맞춘 추천이며, 개인 취향 학습은 아닙니다.' : '') + '</p></div><div class="wt-ra"><button type="button" class="wt-re">🔄 다른 추천</button></div></div>'
+      + (top.length ? '<div class="wt-list">' + top.map(function (x, i) { return card(x, st, i); }).join('') + '</div>' : '<p class="wt-empty">고른 조건에 맞는 작품이 없습니다. 장르나 조건을 줄여 보세요.</p>') + '</section>';
   }
   function statsBox() {
     var s = STATS[kind]; if (!s || !s.n || s.n < 5 || !s.cnt || !s.cnt.g) return '<div class="wt-stats" hidden></div>';
     var g = Object.keys(s.cnt.g).map(function (k) { return [k, s.cnt.g[k]]; }).sort(function (a, b) { return b[1] - a[1]; }).slice(0, 6), mx = g[0][1] || 1;
-    return '<section class="wt-stats"><h2>📊 다른 사람들은 이런 장르를 골라요 <small>' + s.n + '명</small></h2>' + g.map(function (x) { return '<div class="wt-bar"><span>' + esc(gl(x[0])) + '</span><i style="--w:' + Math.round(x[1] / mx * 100) + '%"></i><em>' + x[1] + '</em></div>'; }).join('') + '</section>';
+    return '<section class="wt-stats"><h2>📊 다른 사람들은 이런 장르를 고릅니다 <small>' + s.n + '명</small></h2>' + g.map(function (x) { return '<div class="wt-bar"><span>' + esc(gl(x[0])) + '</span><i style="--w:' + Math.round(x[1] / mx * 100) + '%"></i><em>' + x[1] + '</em></div>'; }).join('') + '</section>';
   }
   function fetchStats() {
     if (STATS[kind] !== undefined) return; STATS[kind] = null;
