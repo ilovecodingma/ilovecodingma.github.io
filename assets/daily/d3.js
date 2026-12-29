@@ -30,7 +30,7 @@
     var day = ds(new Date()), st = streak(o, day);
     function head() { return '<h2>오늘의 3문제' + (st ? '<span class="st">' + st + '일 연속</span>' : '') + '</h2>'; }
     if (o.days[day] != null) { done(o.days[day], true); return; }
-    box.innerHTML = '<div class="d3">' + head() + '<p>' + (st ? '어제까지 ' + st + '일 연속이다. 오늘 안 풀면 끊긴다.' : '가입 없이 풀어. 하루 3문제, 1분이면 끝난다.') + '</p><button class="b" type="button" id="d3s">오늘 문제 풀기</button> <a class="b g" href="/exam/bank/">문제은행 전체</a></div>';
+    box.innerHTML = '<div class="d3">' + head() + '<p>' + (st ? '어제까지 ' + st + '일 연속으로 풀었습니다.' : '가입하지 않아도 하루에 세 문제를 풀 수 있습니다.') + '</p><button class="b" type="button" id="d3s">오늘 문제 풀기</button> <a class="b g" href="/exam/bank/">문제은행 전체</a></div>';
     document.getElementById('d3s').onclick = start;
     function start() {
       var ok = 0, cnt = 0, h = '<div class="d3">' + head();
@@ -45,7 +45,7 @@
             if (el.getAttribute('data-d')) return; el.setAttribute('data-d', '1');
             var k = +b.getAttribute('data-k'), right = k === q.a; if (right) ok++;
             b.classList.add(right ? 'ok' : 'no'); if (!right) el.querySelectorAll('.o')[q.a].classList.add('ok');
-            var e = el.querySelector('.e'); e.hidden = false; e.textContent = (right ? '맞았다. ' : '틀렸다. 정답 ' + (q.a + 1) + '번. ') + (q.e || '');
+            var e = el.querySelector('.e'); e.hidden = false; e.textContent = (right ? '정답입니다. ' : '오답입니다. 정답은 ' + (q.a + 1) + '번. ') + (q.e || '');
             if (++cnt === qs.length) {
               o.days[day] = ok; sv(o);
               try { if (window.jamQ) window.jamQ('daily3', qs.length, Math.round(ok / qs.length * 100)); } catch (x) {}
@@ -57,9 +57,9 @@
     }
     function done(score, again) {
       st = streak(o, day);
-      var r = '<div class="d3">' + head() + '<p><b>' + score + '/' + qs.length + '</b> ' + (again ? '오늘 건 이미 풀었다. 내일 또 와라.' : (score === qs.length ? '다 맞혔다. 내일도 하면 믿어 주지.' : '틀린 건 풀이 읽어라. 내일 또 나온다.')) + '</p>';
-      if (st >= 2) r += '<p>' + st + '일 연속. 끊지 마라.</p>';
-      if (!tok) r += '<p>이 기록은 이 브라우저에만 남는다. 가입하면 계정에 쌓이고 헬조선 생존 확률이 나온다. 전부 무료다.</p><button class="b" type="button" id="d3j">가입하고 살아남기</button>';
+      var r = '<div class="d3">' + head() + '<p><b>' + score + '/' + qs.length + '</b> ' + (again ? '오늘 문제는 이미 풀었습니다. 내일 새 문제가 나옵니다.' : (score === qs.length ? '모두 맞혔습니다.' : '틀린 문제는 풀이를 확인해 보세요.')) + '</p>';
+      if (st >= 2) r += '<p>' + st + '일 연속으로 풀었습니다.</p>';
+      if (!tok) r += '<p>기록은 이 브라우저에만 남습니다. 가입하면 계정에 저장됩니다.</p><button class="b" type="button" id="d3j">가입하기</button>';
       r += '<a class="b g" href="/exam/bank/">더 풀기 · 문제은행</a></div>';
       box.innerHTML = r;
       var j = document.getElementById('d3j'); if (j) j.onclick = join;

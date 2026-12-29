@@ -46,7 +46,7 @@
   S.innerHTML = `<div class="cs-stage"><p class="cs-title">이 공모전이나<br><em>해 볼까?</em></p><div class="cs-ruri"><img alt="루리" width="300" height="415"></div>
 <div class="cs-talk"><span class="cs-name">루리 · 공모전 상담</span><p class="cs-say"></p><div class="cs-opts"></div><form class="cs-free" hidden><input maxlength="40" placeholder="관심 주제가 있으면 적어 주세요 (예: 환경, 반려동물, 부산)"><button>추천받기</button></form></div></div>
 <div class="cs-dday" hidden><div class="cs-head"><h2>⏰ 마감 임박 D-3</h2><span class="cs-sum">오늘 안 내면 놓쳐요</span></div><div class="cs-strip"></div></div><div class="cs-res" hidden role="dialog" aria-label="루리 추천"><div class="cs-pbox"><button type="button" class="cs-x" aria-label="닫기">✕</button><div class="cs-ptop"><img class="cs-pr" alt="" width="300" height="415"><div><b class="cs-pname">루리의 추천</b><p class="cs-psay"></p></div></div><div class="cs-head"><h2>이 공모전이나 해 볼까?</h2><span class="cs-sum"></span></div><ol class="cs-list"></ol>
-<div class="cs-act"><button class="cs-more">더 보여줘</button><button class="cs-redo">다시 상담할래</button></div></div></div>`;
+<div class="cs-act"><button class="cs-more">더 보기</button><button class="cs-redo">처음부터 다시</button></div></div></div>`;
   const img = S.querySelector('.cs-ruri img'), say = S.querySelector('.cs-say'), opts = S.querySelector('.cs-opts'), free = S.querySelector('.cs-free');
   const res = S.querySelector('.cs-res'), list = S.querySelector('.cs-list');
   let typing;
@@ -62,7 +62,7 @@
     if (mode === 'apply' && n >= QS.length) { prof = { ...ans, mode }; try { localStorage.setItem(KEY, JSON.stringify(prof)); } catch {} ga('consult_done', { mode, kinds: (ans.kinds || []).join(','), region: ans.region, who: ans.who }); opts.innerHTML = ''; recommend(); return; }
     if (n >= QS.length) {
       await talk('좋아요! 관심 있는 주제가 있으면 하나만 더 알려 주세요. 없으면 바로 추천할게요.', 'v');
-      opts.innerHTML = '<button class="cs-go">✨ 그냥 추천해 줘</button>'; free.hidden = false; free.querySelector('input').focus({ preventScroll: true });
+      opts.innerHTML = '<button class="cs-go">✨ 바로 추천받기</button>'; free.hidden = false; free.querySelector('input').focus({ preventScroll: true });
       const go = topic => { free.hidden = true; opts.innerHTML = ''; prof = { ...ans, topic, mode }; try { localStorage.setItem(KEY, JSON.stringify(prof)); } catch {} ga('consult_done', { can: (ans.can || []).join(','), who: ans.who, time: ans.time, want: ans.want }); recommend(); };
       opts.querySelector('.cs-go').onclick = () => go('');
       free.onsubmit = e => { e.preventDefault(); go(free.querySelector('input').value.trim()); };

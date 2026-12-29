@@ -27,12 +27,12 @@
   // ---- 로그인/가입 창 ----
   function authModal(onDone) {
     try { window.jamEv && jamEv('signup_cta_click', location.pathname); } catch (e) {}
-    const m = document.createElement('div'); m.className = 'cm-modal cm-game';
+    const m = document.createElement('div'); m.className = 'cm-modal';
     m.innerHTML = `<div class="cm-box" role="dialog" aria-label="로그인"><button class="cm-x" aria-label="닫기">✕</button>
-<small class="cm-sys">SYS//HELL-JOSEON.EXE</small><h3>헬조선 생존기</h3><p class="note">가입하면 바로 시작된다. 눈 뜨면 이세계다. 이메일과 비밀번호만 있으면 돼.</p>
+<h3>로그인</h3><p class="note">처음이면 이메일과 비밀번호로 가입할 수 있습니다.</p>
 <div class="cm-soc"><a class="soc kakao" href="${API}/api/oauth/kakao/start?back=${encodeURIComponent(location.pathname)}">💬 카카오로 시작</a><a class="soc google" href="${API}/api/oauth/google/start?back=${encodeURIComponent(location.pathname)}"><b>G</b> 구글로 시작</a></div><p class="cm-or">또는 이메일로</p><input type="email" class="cm-em" placeholder="이메일" autocomplete="email"><input type="password" class="cm-pw" placeholder="비밀번호 (8자 이상)" autocomplete="current-password">
-<p class="cm-err"></p><div class="cm-row"><button class="cm-join btn2">▶ NEW GAME <small>처음이면 가입</small></button><button class="cm-login btn2 ghost">CONTINUE <small>로그인</small></button></div>
-<p class="note">가입하면 <a href="/terms/">이용약관</a>과 <a href="/privacy/">개인정보처리방침</a>에 동의한 것으로 본다. 글쓴이 이름은 이메일 앞부분을 가려서(예: sun***) 표시해요.</p></div>`;
+<p class="cm-err"></p><div class="cm-row"><button class="cm-join btn2">가입하기</button><button class="cm-login btn2 ghost">로그인</button></div>
+<p class="note">가입하면 <a href="/terms/">이용약관</a>과 <a href="/privacy/">개인정보처리방침</a>에 동의한 것으로 봅니다. 글쓴이 이름은 이메일 앞부분을 가려서(예: abc***) 표시합니다.</p></div>`;
     document.body.appendChild(m);
     const em = m.querySelector('.cm-em'), pw = m.querySelector('.cm-pw'), er = m.querySelector('.cm-err');
     fetch(API + '/api/oauth/ready').then(r => r.json()).then(r => { m.querySelectorAll('.soc').forEach(a => { if (!r[a.classList.contains('kakao') ? 'kakao' : 'google']) a.remove(); }); if (!m.querySelector('.soc')) { const s = m.querySelector('.cm-soc'), o = m.querySelector('.cm-or'); s && s.remove(); o && o.remove(); } }).catch(() => {});
@@ -387,7 +387,7 @@ ${album}<div class="cm-acts"><button class="tm-share">링크 복사</button>${st
     if (st.t) { const r = await api('/api/items').catch(() => null); const x = r && r.items.find(x => x.id === id); if (x) cur = x; }
     const prepBtn = () => { if (!id.startsWith('c:')) return ''; let on = false; try { on = !!JSON.parse(localStorage.getItem('jupjup_prep_v1') || '{}')[id]; } catch {} return `<a class="ma-prep" href="/prep/#${esc(id)}">${on && st.t ? '📋 준비 보드' : '📋 준비 시작'}${st.t ? '' : ' <small>회원 전용</small>'}</a>`; };
     const paint = () => { el.innerHTML = `<button class="ma-fav${cur.fav ? ' on' : ''}">${cur.fav ? '⭐ 찜함 · 알림 받는 중' : '☆ 찜 · 마감 알림'}</button><button class="ma-app${cur.state ? ' on' : ''}">${{ '': '✅ 냈어요', applied: '✅ 냈어요 기록됨', won: '🏆 당첨!', lost: '😢 아쉬움' }[cur.state] || '✅ 냈어요'}</button>${st.t ? '' : '<small>로그인하면 기록이 저장되고 마감 3일 전에 메일로 알려 줘요.</small>'}${prepBtn()}<button class="ma-share">👥 팀원 모집</button>`;
-      el.querySelector('.ma-share').onclick = () => window.JCREW && JCREW.share({ title, text: `「${title}」 같이 준비할래? 마감 ${end ? end.slice(5).replace('-', '/') : ''} · 루리의 줍줍`, path: location.pathname });
+      el.querySelector('.ma-share').onclick = () => window.JCREW && JCREW.share({ title, text: `「${title}」 같이 준비할 사람을 찾습니다. 마감 ${end ? end.slice(5).replace('-', '/') : ''} · 가난한 박과장`, path: location.pathname });
       el.querySelector('.ma-fav').onclick = () => { if (!st.t) return authModal(() => location.reload()); cur.fav = cur.fav ? 0 : 1; pushItem({ id, title, end, fav: cur.fav });
         const l = lfav().filter(f => 'c:' + f.id !== id); if (cur.fav && id.startsWith('c:')) l.push({ id: id.slice(2), title, end }); lfavSet(l); ga(cur.fav ? 'fav_add' : 'fav_remove', { id }); paint(); };
       el.querySelector('.ma-app').onclick = () => { if (!st.t) return authModal(() => location.reload()); cur.state = cur.state ? '' : 'applied'; pushItem({ id, title, end, state: cur.state }); ga('applied', { id, on: !!cur.state }); paint(); }; };
@@ -403,7 +403,7 @@ ${album}<div class="cm-acts"><button class="tm-share">링크 복사</button>${st
   const PC_SKIP = [/^\/me\//, /^\/admin\//, /^\/login\//, /^\/widget\//, /^\/og\//, /^\/privacy\//, /^\/terms\//, /^\/contact\//, /^\/(?:today|contest|apply|event|wiki|fridge|news|watch|game|plaza|all|money\/guide|ailog|about)?\/?$/, /^\/cat\/[^/]+\/$/, /^\/diet\/(?:workout|meal)\/$/];   // 앱 화면에는 페이지 댓글을 달지 않는다   // 2026-10-23 UI 2차 15번: 목록·탐색 화면에는 공통 별점·댓글을 달지 않는다
   const nfmt = n => (+n || 0).toLocaleString('ko-KR');
   const pcPath = () => { let x = location.pathname; try { x = decodeURIComponent(x); } catch {} return /\/$/.test(x) ? x : x + '/'; };
-  const pcTitle = () => document.title.replace(/\s*\|\s*루리의 줍줍\s*$/, '').slice(0, 90);
+  const pcTitle = () => document.title.replace(/\s*\|\s*(?:루리의 줍줍|가난한 박과장)\s*$/, '').slice(0, 90);
 
   async function pcLoad(sec) {
     const path = pcPath(), title = pcTitle();

@@ -1,4 +1,4 @@
-/* 상태창 + 가입 후 설정(직업→목표→목표일, 전부 객관식) + 목표 달성 플랜 + 헬조선 생존 확률.
+/* 목표 설정(직업→목표→목표일)과 오늘 할 일. 2026-12-29 게임 화면(생존 확률·캐릭터·능력치) 제거.
    기록: jam_act(기기 안) / 프로필: 서버 user_prefs(job·goal·gdate·gstart) / 템플릿: goals.json / 문구: lines.json(매일 갱신).
    대상: <div id="jam-stat"></div> */
 (function () {
@@ -32,10 +32,10 @@
   var solved = q30.reduce(function (a, x) { return a + x.n; }, 0), right = q30.reduce(function (a, x) { return a + x.s; }, 0), acc = solved ? right / solved : 0;
   function cl(v) { return Math.max(0, Math.min(100, Math.round(v))); }
   var S = [
-    { k: '지력', v: cl(acc * 40 + Math.min(solved / 150, 1) * 40 + Math.min(sum('dev', 'wiki') / 20, 1) * 20), to: '/exam/bank/', quest: '문제 10개 풀어' },
+    { k: '지력', v: cl(acc * 40 + Math.min(solved / 150, 1) * 40 + Math.min(sum('dev', 'wiki') / 20, 1) * 20), to: '/exam/bank/', quest: '문제 10개 풀기' },
     { k: '끈기', v: cl(Math.min(streak / 10, 1) * 60 + active.length / 30 * 40), to: '/', quest: '오늘 도장 찍어' },
-    { k: '스펙', v: cl(Math.min(sum('exam', 'spec') / 25, 1) * 100), to: '/exam/', quest: '시험 일정이나 봐' },
-    { k: '생활력', v: cl(Math.min(sum('money') / 15, 1) * 100), to: '/apply/', quest: '받을 돈이나 확인해' },
+    { k: '스펙', v: cl(Math.min(sum('exam', 'spec') / 25, 1) * 100), to: '/exam/', quest: '시험 일정 보기' },
+    { k: '생활력', v: cl(Math.min(sum('money') / 15, 1) * 100), to: '/apply/', quest: '받을 수 있는 지원금 확인' },
     { k: '눈치', v: cl(Math.min(sum('issue') / 15, 1) * 100), to: '/issue/', quest: '세상 돌아가는 건 알아라' },
     { k: '체력', v: cl(Math.min(sum('body') / 10, 1) * 100), to: '/diet/', quest: '밥이나 챙겨 먹어' }
   ];
@@ -46,23 +46,15 @@
   var G = null, L = null, X = null, P = null, loggedIn = !!tok();
   try { if (loggedIn && !DEMO) localStorage.setItem('jam_seen', '1'); } catch (e) {}
   function lsP() { try { return JSON.parse(localStorage.getItem('jam_prof') || 'null'); } catch (e) { return null; } }
-  var TITLE = { zero: '아직 아무것도 안 한 자', low: '잠이 오는 자', mid: '근근이 버티는 자', good: '그나마 사람 구실 하는 자', high: '살아남을 것 같은 자', max: '헬조선 졸업반' };
-  var IMG = { zero: 'wrong3_1', low: 'wrong3_2', mid: 'hero_1', good: 'dday_1', high: 'perfect_1', max: 'perfect_2' };
-  var DEF = {
-    zero: ['기록이 없다. 니 헬조선 생존 확률 {p}%. 일단 하나라도 해라.'], low: ['{p}%. 이 점수로 취직하겠냐?', '{p}%다. 남들은 이미 뭐 땄다더라. {low}부터 올려라.'],
-    mid: ['{p}%. {low}이 발목 잡는다. 그것부터 해라.'], good: ['{p}%. 그래도 {high}은 봐줄 만하다. 나머지는 왜 그 모양이냐.'],
-    high: ['{p}%. 니가? 이 정도라고? 방심하지 마라.'], max: ['{p}%. 인정은 안 해. 다음 달에도 이러는지 보자.']
-  };
-
   // ── 목표 찾기: 시험 목표('exam:<계열>')는 시험 데이터로 플랜을 즉석에서 짠다
   function goalOf(id) {
     if (/^exam:/.test(id || '')) {
       var f = X && X.fams.filter(function (x) { return 'exam:' + x.k === id; })[0]; if (!f) return null;
       var u = f.banks.length ? '/exam/bank/' + f.banks[0] + '/' : '/exam/bank/';
       return { id: id, name: f.name + ' 시험', phases: [
-        { name: '개념 잡기', share: .35, tasks: [{ t: '문제 5개 풀고 풀이를 읽어라', cat: 'bank', qty: 5, url: u }, { t: '시험 일정부터 확인해라', cat: 'exam', qty: 1, url: '/exam/' }] },
-        { name: '문제 풀이', share: .4, tasks: [{ t: '문제 15개 풀어라. 틀린 건 다시', cat: 'bank', qty: 15, url: u }] },
-        { name: '실전 감각', share: .25, tasks: [{ t: '시간제로 문제 25개 풀어라', cat: 'bank', qty: 25, url: u }] }] };
+        { name: '개념 잡기', share: .35, tasks: [{ t: '문제 5개 풀고 풀이 읽기', cat: 'bank', qty: 5, url: u }, { t: '시험 일정 확인', cat: 'exam', qty: 1, url: '/exam/' }] },
+        { name: '문제 풀이', share: .4, tasks: [{ t: '문제 15개 풀기', cat: 'bank', qty: 15, url: u }] },
+        { name: '실전 감각', share: .25, tasks: [{ t: '시간을 재고 문제 25개 풀기', cat: 'bank', qty: 25, url: u }] }] };
     }
     return G.goals.filter(function (g) { return g.id === id; })[0] || null;
   }
@@ -125,27 +117,14 @@
     return S.map(function (s) { var c = '', k, on = Math.round(s.v / 10); for (k = 0; k < 10; k++) c += '<u' + (k < on ? ' class="on"' : '') + '></u>'; return '<div class="js-r"><span>' + s.k + '</span><i>' + c + '</i><em>' + s.v + '</em></div>'; }).join('');
   }
 
-  function viewGuest() {
-    box.innerHTML = '<section class="js js-lock"><div class="js-top"><div class="js-gauge">' + gaugeSvg(null) + '</div><div class="js-id"><small>// 헬조선 생존 확률</small><h2>??%</h2>'
-      + '<p class="js-t">LV.' + lv + ' · 미등록</p><p class="js-say2">가입해야 목표를 정하고 생존 확률이 나온다. 가입 안 한 놈한테 알림도 안 간다.</p>'
-      + '<p><a class="js-btn" href="/me/">가입하고 목표 정하기</a></p></div></div>'
-      + '<div class="js-g"><div class="js-rad">' + radar() + '</div><div class="js-bars"><small class="js-sub">// 능력치 6 (활동 기록)</small>' + bars() + '</div></div></section>';
-  }
+  function viewGuest() { box.innerHTML = ''; }
 
   var wiz = { job: '', goal: '', gdate: '', fam: '' };
   var DATES = [['2주 안에', 14], ['한 달', 30], ['두 달', 60], ['석 달', 90], ['여섯 달', 180], ['1년', 365]];
   // ── 이세계 미연시: 루리가 말하고, 선택지로 직업·목표·기한을 고른다
-  var INTRO = [
-    ['눈 떴냐. 여기는 헬조선이다. 니는 방금 죽었다. 월급은 안 오르는데 월세만 올라서.', 'wrong3_2'],
-    ['나는 루리. 니 전속 비서다. 살려 줄 테니 말 잘 들어라.', 'hero_1'],
-    ['상태창부터 열자. …상태창 오픈.', 'dday_1']
-  ];
   var VN_LINE = {
-    1: ['일단 니 정체부터 불어라. 직업이 뭐냐.', 'hero_2'],
-    2: ['목표 없이 살아남을 줄 알았냐? 하나 골라라. 우리가 준비한 시험도 있다.', 'dday_2'],
-    r: ['시험이냐. 언제 보는데. 일정에 있으면 골라라.', 'timeout_1'],
-    q: ['여기 없는 목표냐. 적어 봐라. 요청하면 내가 플랜을 새로 짠다. 최대 하루 걸린다.', 'study_2'],
-    3: ['기한은 정해야 플랜이 나온다. 언제까지 할 거냐.', 'timeout_2']
+    1: ['하는 일을 골라 주세요.'], 2: ['목표를 골라 주세요. 시험을 고르면 일정에 맞춰 할 일을 나눕니다.'], r: ['시험일을 골라 주세요.'],
+    q: ['목록에 없는 목표를 적어 주세요. 하루 안에 계획을 추가합니다.'], 3: ['언제까지 할지 골라 주세요.']
   };
   function typeIn(el, txt) {
     var k = 0, t; el.textContent = '';
@@ -153,31 +132,24 @@
     t = setInterval(function () { k += 2; el.textContent = txt.slice(0, k); if (k >= txt.length) fin(); }, 28);
     el.onclick = fin;
   }
-  function vnFrame(img, line, inner, cls) {
-    box.innerHTML = '<section class="js js-wiz js-vn ' + (cls || '') + '"><div class="js-vnbg"></div><img class="js-por" src="/assets/ruri/sc_' + img + '.webp" alt="" width="220">'
-      + '<div class="js-dlg"><b class="js-nm">루리 <small>전속 서큐버스 비서</small></b><p class="js-tx"></p></div><div class="js-ch">' + inner + '</div><p class="js-msg" id="js-msg"></p></section>';
-    typeIn(box.querySelector('.js-tx'), line);
-  }
-  function viewIntro(n) {
-    var it = INTRO[n];
-    vnFrame(it[1], it[0], '<button class="js-next" id="js-next">' + (n < INTRO.length - 1 ? '▶ 다음' : '▶ 상태창 열기') + '</button>', n === INTRO.length - 1 ? 'js-open' : '');
-    document.getElementById('js-next').onclick = function () { if (n < INTRO.length - 1) viewIntro(n + 1); else viewWizard(1); };
+  function vnFrame(img, line, inner) {
+    box.innerHTML = '<section class="js js-wiz"><h2>목표와 할 일</h2><p class="js-tx">' + line + '</p><div class="js-ch">' + inner + '</div><p class="js-msg" id="js-msg"></p></section>';
   }
   function viewWizard(step) {
-    if (step === 0) return viewIntro(0);
+    if (step === 0) step = 1;
     var vn = VN_LINE[step], h = '';
     if (step === 1) {
       h = '<div class="js-opt">' + G.jobs.map(function (j) { return '<button data-job="' + j.id + '"' + (wiz.job === j.id ? ' class="on"' : '') + '>' + esc(j.name) + '</button>'; }).join('') + '</div>';
     } else if (step === 2) {
       var job = G.jobs.filter(function (j) { return j.id === wiz.job; })[0];
-      h = '<p class="js-hd">우리가 준비한 시험</p><div class="js-opt">' + ((X && X.fams) || []).map(function (f) { return '<button data-fam="' + f.k + '">' + esc(f.name) + '</button>'; }).join('') + '</div>'
-        + '<p class="js-hd">' + esc(job.name) + ' 목표</p><div class="js-opt js-col">' + job.goals.map(function (id) { var g = G.goals.filter(function (x) { return x.id === id; })[0]; return g ? '<button data-goal="' + g.id + '"><b>' + esc(g.name) + '</b><small>' + esc(g.desc) + '</small></button>' : ''; }).join('') + '</div>'
-        + '<p class="js-hd">여기 없는 목표</p><div class="js-opt"><button class="js-req" data-req="1">+ 목표 추가 요청하기</button></div>'
+      h = '<p class="js-hd">시험</p><div class="js-opt">' + ((X && X.fams) || []).map(function (f) { return '<button data-fam="' + f.k + '">' + esc(f.name) + '</button>'; }).join('') + '</div>'
+        + '<p class="js-hd">' + esc(job.name) + ' 목표</p><div class="js-opt js-col">' + job.goals.map(function (id) { var g = G.goals.filter(function (x) { return x.id === id; })[0]; return g ? '<button data-goal="' + g.id + '"><b>' + esc(g.name) + '</b></button>' : ''; }).join('') + '</div>'
+        + '<p class="js-hd">목록에 없는 목표</p><div class="js-opt"><button class="js-req" data-req="1">+ 목표 추가 요청하기</button></div>'
         + '<p><button class="js-ghost" data-back="1">← 직업 다시</button></p>';
     } else if (step === 'r') {
       var f = X.fams.filter(function (x) { return x.k === wiz.fam; })[0];
-      h = (f.exams.length ? '<div class="js-opt js-col">' + f.exams.map(function (e) { return '<button data-ed="' + e.date + '"><b>' + esc(e.name) + '</b><small>시험일 ' + e.date + (e.reg_end ? ' · 접수 마감 ' + e.reg_end : '') + '</small></button>'; }).join('') + '</div><p class="js-hd">일정에 없으면</p>' : '')
-        + '<div class="js-opt"><button data-ed="">내가 날짜를 고른다</button></div><p><button class="js-ghost" data-back="2">← 목표 다시</button></p>';
+      h = (f.exams.length ? '<div class="js-opt js-col">' + f.exams.map(function (e) { return '<button data-ed="' + e.date + '"><b>' + esc(e.name) + '</b><small>시험일 ' + e.date + (e.reg_end ? ' · 접수 마감 ' + e.reg_end : '') + '</small></button>'; }).join('') + '</div><p class="js-hd">일정에 없는 경우</p>' : '')
+        + '<div class="js-opt"><button data-ed="">직접 고르기</button></div><p><button class="js-ghost" data-back="2">← 목표 다시</button></p>';
     } else if (step === 'q') {
       h = '<div class="js-ask"><input id="js-rq" maxlength="40" placeholder="예: 정보처리기사 실기 합격"><button class="js-btn" id="js-rqgo">요청</button></div><p><button class="js-ghost" data-back="2">← 돌아가기</button></p>';
     } else {
@@ -195,18 +167,18 @@
     var go = document.getElementById('js-rqgo');
     if (go) go.onclick = function () {
       var t = (document.getElementById('js-rq').value || '').trim(), m = document.getElementById('js-msg');
-      if (t.length < 2) { m.textContent = '두 글자는 써라.'; return; }
-      go.disabled = true; m.textContent = '보내는 중이다…';
-      call('/api/goal/req', { job: wiz.job, text: t }).then(function () { m.textContent = '접수했다. 최대 하루 안에 플랜을 세워서 목록에 넣어 둔다. 내일 다시 와라.'; }).catch(function (e) { go.disabled = false; m.textContent = (e.message || '실패') + ' 다시 눌러라.'; });
+      if (t.length < 2) { m.textContent = '두 글자 이상 적어 주세요.'; return; }
+      go.disabled = true; m.textContent = '보내는 중입니다.';
+      call('/api/goal/req', { job: wiz.job, text: t }).then(function () { m.textContent = '접수했습니다. 하루 안에 목록에 추가합니다.'; }).catch(function (e) { go.disabled = false; m.textContent = (e.message || '실패') + ' 다시 시도해 주세요.'; });
     };
   }
   function saveProfile() {
-    var msg = document.getElementById('js-msg'); if (msg) msg.textContent = '저장 중이다…';
+    var msg = document.getElementById('js-msg'); if (msg) msg.textContent = '저장하는 중입니다.';
     var np = { job: wiz.job, goal: wiz.goal, gdate: wiz.gdate, gstart: ymd(now) };
-    if (!/^\d{4}-\d\d-\d\d$/.test(np.gdate)) { if (msg) msg.textContent = '날짜가 이상하다.'; return; }
+    if (!/^\d{4}-\d\d-\d\d$/.test(np.gdate)) { if (msg) msg.textContent = '날짜를 확인해 주세요.'; return; }
     call('/api/me').then(function (m) { var pf = Object.assign({}, m.prefs || {}, np); return call('/api/prefs', { data: pf }); })
-      .then(function () { P = np; try { localStorage.setItem('jam_prof', JSON.stringify(np)); } catch (e) {} try { window.jamEv && jamEv('goal_set', np.goal); } catch (e) {} vnFrame('perfect_1', '좋아, 플랜 짰다. 도망치면 알림으로 쫓아간다.', '<button class="js-next" id="js-next">▶ 상태창 보기</button>', 'js-open'); document.getElementById('js-next').onclick = view; })
-      .catch(function (e) { if (msg) msg.textContent = (e.message || '실패') + ' 다시 눌러라.'; });
+      .then(function () { P = np; try { localStorage.setItem('jam_prof', JSON.stringify(np)); } catch (e) {} try { window.jamEv && jamEv('goal_set', np.goal); } catch (e) {} vnFrame('perfect_1', '목표를 저장했습니다.', '<button class="js-next" id="js-next">할 일 보기</button>', 'js-open'); document.getElementById('js-next').onclick = view; })
+      .catch(function (e) { if (msg) msg.textContent = (e.message || '실패') + ' 다시 시도해 주세요.'; });
   }
 
   function achHtml() {
@@ -222,25 +194,17 @@
     if (pl.expired) {
       var won = pl.adh >= 0.6;
       if (won) { try { localStorage.setItem('jam_ach_extra', JSON.stringify({ goal_done: 1 })); window.dispatchEvent(new Event('jam:update')); } catch (e) {} }
-      box.innerHTML = '<section class="js ' + (won ? 'js-max' : 'js-low') + '"><h3>' + (won ? '목표 달성' : '기한이 지났다') + '</h3><p>' + esc(pl.goal.name) + (won ? ' — 플랜 이행 ' + Math.round(pl.adh * 100) + '%. 업적을 받았다. 인정은 하는데 칭찬은 안 한다.' : ' 목표일이 지났다. 플랜 이행 ' + Math.round(pl.adh * 100) + '%. 못 했네. 다시 정해라.') + '</p><p><button class="js-btn" id="js-reset">새 목표 정하기</button></p></section>'; document.getElementById('js-reset').onclick = function () { P = null; wiz = { job: '', goal: '', gdate: '', fam: '' }; viewWizard(1); }; return; }
+      box.innerHTML = '<section class="js ' + (won ? 'js-max' : 'js-low') + '"><h3>' + (won ? '목표 달성' : '목표일이 지났습니다') + '</h3><p>' + esc(pl.goal.name) + (won ? ' — 계획 이행 ' + Math.round(pl.adh * 100) + '%' : ' — 계획 이행 ' + Math.round(pl.adh * 100) + '%') + '</p><p><button class="js-btn" id="js-reset">새 목표 정하기</button></p></section>'; document.getElementById('js-reset').onclick = function () { P = null; wiz = { job: '', goal: '', gdate: '', fam: '' }; viewWizard(1); }; return; }
     try { localStorage.setItem('jam_surv', JSON.stringify({ v: c.surv, d: ymd(now) })); window.dispatchEvent(new Event('jam:update')); } catch (e) {}
-    var seed = parseInt(ymd(now).replace(/-/g, ''), 10), pool = (L && L.tier && L.tier[c.tier]) || DEF[c.tier];
-    var line = pool[seed % pool.length].replace(/\{p\}/g, c.surv).replace(/\{low\}/g, byLow[0].k).replace(/\{high\}/g, byHigh[0].k);
-    var ex = (L && L.stat && L.stat[byLow[0].k]) ? L.stat[byLow[0].k][seed % L.stat[byLow[0].k].length] : '';
     var tk = pl.tasks.map(function (x) {
-      if (x.t.cat === 'habit') return '<li class="' + (x.f >= 1 ? 'ok' : '') + '"><span>' + (x.f >= 1 ? '✔' : '□') + '</span> ' + esc(x.t.t) + ' ' + (x.f >= 1 ? '<em class="js-done">오늘 했다</em>' : '<button class="js-chk" data-chk="1">했다 ▶ 체크인</button>') + '</li>';
+      if (x.t.cat === 'habit') return '<li class="' + (x.f >= 1 ? 'ok' : '') + '"><span>' + (x.f >= 1 ? '✔' : '□') + '</span> ' + esc(x.t.t) + ' ' + (x.f >= 1 ? '<em class="js-done">완료</em>' : '<button class="js-chk" data-chk="1">완료로 표시</button>') + '</li>';
       return '<li class="' + (x.f >= 1 ? 'ok' : '') + '"><span>' + (x.f >= 1 ? '✔' : '□') + '</span> <a href="' + esc(x.t.url || '/') + '">' + esc(x.t.t) + '</a></li>';
     }).join('');
     var allDone = pl.tasks.length && pl.tasks.every(function (x) { return x.f >= 1; });
     var phs = pl.goal.phases.map(function (p, k) { return '<span class="' + (k === pl.cur.idx ? 'on' : k < pl.cur.idx ? 'pass' : '') + '">' + esc(p.name) + '</span>'; }).join('');
-    box.innerHTML = '<section class="js js-' + c.tier + '"><div class="js-top"><div class="js-gauge">' + gaugeSvg(c.surv) + '</div>'
-      + '<div class="js-id"><small>// 헬조선 생존 확률</small><h2>' + c.surv + '%</h2><p class="js-t">' + esc(pl.job.name) + ' LV.' + lv + ' · ' + TITLE[c.tier] + '</p>'
-      + '<div class="js-x"><i><b style="width:' + Math.max(2, Math.min(100, gain)) + '%"></b></i><small>NEXT LV ' + Math.max(0, nxt - xp) + ' XP</small></div></div></div>'
-      + '<div class="js-goal"><small class="js-sub">// 목표</small><b>' + esc(pl.goal.name) + '</b><span>D-' + pl.left + ' · ' + P.gdate + '</span><i><b style="width:' + pl.pct + '%"></b></i><div class="js-ph">' + phs + '</div></div>'
-      + '<p class="js-say"><img src="/assets/ruri/sc_' + IMG[c.tier] + '.webp" alt="" width="64" height="85"><span>' + line + (ex ? '<br><small>' + ex + '</small>' : '') + '</span></p>'
-      + '<div class="js-q"><b>// 오늘 할 일 — ' + esc(pl.cur.ph.name) + '</b><ul class="js-tk">' + tk + '</ul>' + (allDone ? '<p class="js-ok">오늘 치는 끝냈다. 내일도 하는지 보자.</p>' : '') + '</div>'
-      + '<div class="js-g"><div class="js-rad">' + radar() + '</div><div class="js-bars"><small class="js-sub">// 능력치 6</small>' + bars() + '</div></div>'
-      + achHtml() + '<p class="js-m">푼 문제 ' + solved + ' · 정답률 ' + Math.round(acc * 100) + '% · 연속 ' + streak + '일 · 플랜 이행 ' + Math.round(pl.adh * 100) + '% · <a href="#" id="js-edit">목표 바꾸기</a></p></section>';
+    box.innerHTML = '<section class="js"><h2>목표와 할 일</h2><div class="js-goal"><b>' + esc(pl.goal.name) + '</b><span>D-' + pl.left + ' · ' + P.gdate + '</span><i><b style="width:' + pl.pct + '%"></b></i><div class="js-ph">' + phs + '</div></div>'
+      + '<div class="js-q"><b>오늘 할 일 · ' + esc(pl.cur.ph.name) + '</b><ul class="js-tk">' + tk + '</ul>' + (allDone ? '<p class="js-ok">오늘 할 일을 모두 마쳤습니다.</p>' : '') + '</div>'
+      + '<p class="js-m">푼 문제 ' + solved + ' · 정답률 ' + Math.round(acc * 100) + '% · 연속 ' + streak + '일 · 계획 이행 ' + Math.round(pl.adh * 100) + '% · <a href="#" id="js-edit">목표 바꾸기</a></p></section>';
     var chk = box.querySelector('[data-chk]');
     if (chk) chk.onclick = function () { if (window.jamHabit && window.jamHabit()) { var k = ymd(now); D[k] = D[k] || { v: {}, p: [] }; D[k].v.habit = 1; view(); } };
     var ed = document.getElementById('js-edit'); if (ed) ed.onclick = function (e) { e.preventDefault(); P = null; wiz = { job: '', goal: '', gdate: '', fam: '' }; viewWizard(1); };
@@ -255,11 +219,10 @@
       var pe = JSON.parse(localStorage.getItem('jam_pend') || 'null');
       if (pe && loggedIn && G && X) { localStorage.removeItem('jam_pend'); if (!(P && P.goal) && pe.fam && /^\d{4}-\d\d-\d\d$/.test(pe.gdate || '') && (Date.now() - (pe.t || 0)) < 864e5 * 3) { wiz = { job: 'examinee', goal: 'exam:' + pe.fam, gdate: pe.gdate, fam: pe.fam }; saveProfile(); return; } else if (pe.goal && G && !(P && P.goal) && (Date.now() - (pe.t || 0)) < 864e5 * 3) { var gg = goalOf(pe.goal); if (gg) { var dd = new Date(now); dd.setDate(dd.getDate() + Math.max(gg.min_days || 30, 30)); wiz = { job: pe.goal === 'freelance' ? 'free' : 'corp', goal: pe.goal, gdate: ymd(dd), fam: '' }; saveProfile(); return; } } }
     } catch (e) {}
-    if (!G) { box.innerHTML = '<p class="js-m">상태창을 못 불러왔다. 새로고침해라.</p>'; return; }
+    if (!G) { box.innerHTML = '<p class="js-m">목표를 불러오지 못했습니다. 새로고침해 주세요.</p>'; return; }
     view();
   });
   }
   var pr = (window.jamPull && !window.JAM_DEMO) ? window.jamPull() : Promise.resolve();
-  function withHud() { return new Promise(function (ok) { if (window.JAM_ACH) return ok(); var sc = document.createElement('script'); sc.src = '/assets/jam/hud.js?v=1'; sc.onload = sc.onerror = function () { ok(); }; document.head.appendChild(sc); setTimeout(ok, 1500); }); }
-  pr.then(withHud, withHud).then(run, run);
+  pr.then(run, run);
 })();

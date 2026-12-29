@@ -31,7 +31,7 @@
   }
   if (fix() && !root.querySelector('.dd-note')) {
     var note = document.createElement('p'); note.className = 'dd-note';
-    note.textContent = '이 화면은 ' + (+p[1]) + '/' + (+p[2]) + '에 만든 화면이에요. 마감까지 남은 날은 오늘(' + (now.getUTCMonth() + 1) + '/' + now.getUTCDate() + ', 한국 시간) 기준으로 다시 계산했고, 이미 지난 항목은 「마감」으로 표시했어요.';
+    note.textContent = '이 화면은 ' + (+p[1]) + '/' + (+p[2]) + '에 만든 화면입니다. 마감까지 남은 날은 오늘(' + (now.getUTCMonth() + 1) + '/' + now.getUTCDate() + ', 한국 시간) 기준으로 다시 계산했고, 이미 지난 항목은 「마감」으로 표시했습니다.';
     var h = root.querySelector('h1'); if (h && h.parentNode) h.parentNode.insertBefore(note, h.nextSibling); else root.insertBefore(note, root.firstChild);
   }
 })();

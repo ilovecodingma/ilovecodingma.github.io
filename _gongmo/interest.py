@@ -114,12 +114,12 @@ _ED = {'reg_start': ('접수', '시작'), 'reg_end': ('접수', '마감'), 'exam
 
 def exam_copy(kind, n, name, date):
     if kind == 'reg_start':
-        return ('접수 오늘 열린다' if n == 0 else f'접수 시작까지 {n}일', f'{name}. 원서는 냈냐? 남들은 이미 넣었다더라.' if n == 0 else f'{name}. 준비 안 해 놓고 열리면 또 늦는다.')
+        return ('오늘 접수를 시작합니다' if n == 0 else f'접수 시작까지 {n}일', f'{name}. 접수 기간과 준비 서류를 확인해 주세요.' if n == 0 else f'{name}. 사진과 응시 자격을 미리 확인해 주세요.')
     if kind == 'reg_end':
-        return {7: ('접수 마감 7일 남았다', f'{name}. 원서 아직이면 오늘 해라.'), 3: ('원서는 냈냐? 3일 남았다', f'{name}. 마감 날 접속 폭주하면 니 책임이다.'),
-                1: ('내일 접수 끝이다', f'{name}. 또 미루면 다음 회차까지 기다려라.'), 0: ('오늘이 접수 마감이다', f'{name}. 지금 안 내면 올해는 구경만 해라.')}[n]
-    return {7: ('시험 7일 남았다. 잠이 오냐?', f'{name} · {date}. 아직도 책 안 폈지?'), 3: ('3일 남았다. 니 점수에 잠이 오냐?', f'{name} · {date}. 남들은 이미 마무리 중이다.'),
-            1: ('내일이 시험이다', f'{name} · {date}. 지금 놀 때가 아니다.'), 0: ('오늘 시험이다', f'{name}. 일어나라. 신분증은 챙겼냐.')}[n]
+        return {7: ('접수 마감 7일 전입니다', f'{name}. 아직 접수하지 않았다면 일정을 확인해 주세요.'), 3: ('접수 마감 3일 전입니다', f'{name}. 마감일에는 접속이 몰릴 수 있습니다.'),
+                1: ('내일 접수가 끝납니다', f'{name}. 마감 시각을 확인해 주세요.'), 0: ('오늘 접수가 끝납니다', f'{name}. 마감 시각을 확인해 주세요.')}[n]
+    return {7: ('시험 7일 전입니다', f'{name} · {date}'), 3: ('시험 3일 전입니다', f'{name} · {date}. 시험장과 준비물을 확인해 주세요.'),
+            1: ('내일 시험입니다', f'{name} · {date}. 신분증과 수험표를 챙겨 주세요.'), 0: ('오늘 시험입니다', f'{name}. 신분증을 챙겨 주세요.')}[n]
 
 
 def exam_events(fams, day, offs=(7, 3, 1, 0)):
@@ -180,7 +180,7 @@ def pick_quiz(fams, *seed):
 def quiz_msg(z, *seed):
     mk = '①②③④⑤'
     body = short(z['q'].replace('\n', ' '), 120) + '\n' + ' '.join(f'{mk[i]} {short(c, 22)}' for i, c in enumerate(z['choices'][:5]))
-    ti = pick(['오늘의 문제. 풀 수 있냐?', '니 점수에 잠이 오냐? 이거나 풀어라', '이것도 모르면서 원서를 냈냐', '1문제만 풀어라. 그것도 귀찮냐?', '남들은 이미 풀었다더라'], *seed)
+    ti = '오늘의 문제'
     return {'title': f'{z["fam"]} · {ti}', 'body': body, 'url': f'/exam/bank/{z["slug"]}/?src=push_qz', 'tag': 'jam-qz'}
 
 
@@ -198,15 +198,15 @@ def field_deadlines(topics, day, offs=(3, 1, 0)):
                     d = pdate(a['end'])
                     if d and (d - day).days in offs:
                         n = (d - day).days
-                        ti = {'money': {3: '지원금 마감 3일 남았다. 또 놓칠래', 1: '내일 마감이다. 또 놓칠래', 0: '오늘 마감이다. 안 받아 가면 니 손해다'},
-                              'house': {3: '청약 마감 3일 남았다. 월세 계속 낼 거냐', 1: '청약 내일 마감이다. 구경만 할 거냐', 0: '오늘 청약 마감이다. 내 집은 남의 얘기냐'}}[t].get(n, f'마감 {n}일 남았다. 놓치면 니 손해다')
+                        ti = {'money': {3: '지원금 신청 마감 3일 전입니다', 1: '지원금 신청이 내일 마감됩니다', 0: '지원금 신청이 오늘 마감됩니다'},
+                              'house': {3: '청약 마감 3일 전입니다', 1: '청약이 내일 마감됩니다', 0: '청약이 오늘 마감됩니다'}}[t].get(n, f'마감 {n}일 전입니다')
                         out.append({'n': n, 'k': t, 'title': ti, 'body': short(a['title'], 60), 'url': f'/a/{a["id"]}/?src=push_sch', 'pv': 0})
         elif t == 'contest':
             for c in (rd('data.json') or {}).get('items') or []:
                 d = pdate(c.get('end'))
                 if d and (d - day).days in offs:
                     n = (d - day).days
-                    out.append({'n': n, 'k': t, 'title': {3: '공모전 마감 3일 남았다. 스펙 한 줄 비었지?', 1: '내일 공모전 마감이다. 또 구경만 할래', 0: '오늘 공모전 마감이다. 안 내면 아무 일도 안 생긴다'}.get(n, f'공모전 마감 {n}일 남았다. 스펙 한 줄 비었지?'),
+                    out.append({'n': n, 'k': t, 'title': {3: '공모전 마감 3일 전입니다', 1: '공모전이 내일 마감됩니다', 0: '공모전이 오늘 마감됩니다'}.get(n, f'공모전 마감 {n}일 전입니다'),
                                 'body': short(c['title'], 50) + (f' · {c["prize"]}' if c.get('prize') else ''), 'url': f'/c/{c["id"]}/?src=push_sch', 'pv': c.get('pv') or 0})
     return sorted(out, key=lambda x: (x['n'], -x['pv']))
 

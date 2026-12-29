@@ -393,7 +393,10 @@ def conflict(titles):
 
 def main():
     t0 = time.time()
-    cache = json.load(open(CACHE, encoding='utf-8')) if os.path.exists(CACHE) else {}
+    try:   # 2026-12-29 쓰다 끊긴 파일 때문에 12/2 부터 27일 멈춤 → 깨졌으면 새로 시작
+        cache = json.load(open(CACHE, encoding='utf-8')) if os.path.exists(CACHE) else {}
+    except ValueError:
+        cache = {}
     with cf.ThreadPoolExecutor(8) as ex:
         arts = [a for lst in ex.map(feed, SRC) for a in lst]
     now = time.time()
@@ -412,7 +415,9 @@ def main():
             except Exception:
                 pass
     cache = {k: v for k, v in cache.items() if now - v.get('ts', now) < 72 * 3600}
-    json.dump(cache, open(CACHE, 'w', encoding='utf-8'), ensure_ascii=False)
+    with open(CACHE + '.tmp', 'w', encoding='utf-8') as fp:
+        json.dump(cache, fp, ensure_ascii=False)
+    os.replace(CACHE + '.tmp', CACHE)
     # 같은 사건 묶기(제목 명사 겹침 + 묶음끼리 합치기, group() 설명 참고)
     gid = group(arts)
     fd = lambda i: gid[i]

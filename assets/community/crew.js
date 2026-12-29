@@ -33,7 +33,7 @@
     if (!await ready()) return;
     if ('all' in el.dataset) return all(el);
     const cid = el.dataset.contest, title = el.dataset.title || '';
-    const shareIt = () => share({ title: title + ' 같이 준비해요', text: `「${title}」 같이 준비할 사람 모여요! 루리의 줍줍에서 원정대 꾸리는 중 🚩`, path: '/c/' + cid + '/' });
+    const shareIt = () => share({ title: title + ' 같이 준비해요', text: `「${title}」 같이 준비할 사람 모여요! 가난한 박과장에서 팀원을 찾고 있습니다.`, path: '/c/' + cid + '/' });
     const load = async () => {
       const d = await J.api('/api/crew?c=' + encodeURIComponent(cid)).catch(() => null);
       if (!d) { el.innerHTML = ''; return; }

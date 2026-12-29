@@ -70,7 +70,7 @@ EV_KIND = {'event': '이벤트', 'sweepstakes': '추첨 경품', 'quiz': '퀴즈
            'sns_tag_required': '친구 태그', 'sns_story_required': '스토리 공유', 'sns_capture': '캡처 인증', 'sns_form_only': '폼 응모',
            'sns_comment+form': '댓글+폼', 'sns_purchase': '구매 인증', 'sns_region': '지역 한정', 'sns_other': 'SNS 이벤트'}
 
-COMM_TAGS_TPL = '<link rel="stylesheet" href="/assets/community/comm.css?v=18"><script defer src="/assets/community/comm.js?v=36"></script><script defer src="/assets/community/crew.js?v=1"></script>'
+COMM_TAGS_TPL = '<link rel="stylesheet" href="/assets/community/comm.css?v=18"><script defer src="/assets/community/comm.js?v=37"></script><script defer src="/assets/community/crew.js?v=2"></script>'
 GTAG = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4248498719773262" crossorigin="anonymous"></script>\n'
         '<script async src="https://www.googletagmanager.com/gtag/js?id=G-G9BPFF95GY"></script>\n'
         "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(location.hostname!=='sungprofile.cloud')window['ga-disable-G-G9BPFF95GY']=true;gtag('config','G-G9BPFF95GY');</script>")
@@ -143,7 +143,7 @@ REVIEWS = []   # 평론 (review_pages 가 채움, rss_feed 가 읽음)
 
 PAGE_INTRO = {k: f'<section class="pg-intro"><h2>{h}</h2>{v}</section>' for k, (h, v) in {  # 2026-10-18 애드센스 보강: 목록·홈에 운영자가 쓴 안내문
  '/': ('루리 줍줍이 뭐냐면', '<p>개인 개발자 혼자 AI랑 만드는 생활 정보 사이트야. 기사·공고를 그대로 안 옮기고 묶어서 숫자를 다시 계산해. 그래서 나한테 뭔 뜻인지만 남겨.</p><ul class="chk"><li><b>🕵️ 이슈</b>: 기사 15곳을 묶어 확인 점수를 매겨. 진실 판정 아니야.</li><li><b>📊 머니</b>: 증권사 목표가를 종목별로 다시 세. 투자 권유 아니야.</li><li><b>🏆 공모전</b>·<b>🍳 생활</b>: 마감·상금·자격을 같은 형식으로 정리해. 지원금·청약·경품도 마감순이야.</li></ul><p>원문 링크는 다 달아놨어. 틀렸으면 <a href="/contact/">문의</a>. 만드는 과정은 <a href="/ailog/">AI 제작 로그</a>.</p>'),
- '/guide/': ('응모 가이드', '<p>제안서, 분량, 영상 저작권, 상금 세금(기타소득 22%), 수상 사칭 사기. 응모 전후에 걸리는 것만 정리했어.</p>'),
+ '/guide/': ('응모 가이드', '<p>제안서, 분량, 영상 저작권, 상금 세금(기타소득 22%), 수상 사칭 사기. 응모 전후에 확인할 내용을 정리했습니다.</p>'),
  '/qa/': ('고민 해결', '<p>사람들이 자주 묻는 것만 골라 답했어. 공식 기준 있는 건 정부24·청약홈 보고 썼어. 사정 따라 달라지면 어디 물어야 하는지 적어놨어.</p>'),
  '/mag/': ('루리의 이슈 리딩', '<p>하루 한 장. 기사 확인 신호, 커뮤니티 화제, 마감 임박 공모전, 새 지원금. 지난 호도 날짜별로 있어.</p>'),
  '/kw/': ('인기 키워드', '<p>구글 급상승 주제를 관련 보도랑 같이 봐. 오늘 순위만 보고 다음 달 수요를 판단하지 마. 네이버 데이터랩은 실제 데이터 있을 때만 표시해.</p>'),
@@ -361,6 +361,9 @@ def _attach_src(doc):
     return re.sub(r'<h2>(?:📎[^<]*|출처)</h2>(<ul class="gm-l">.*?</ul>)', lambda m: '<details class="att"><summary>📎 출처·확인일</summary>' + m.group(1) + '</details>', doc, flags=re.S)
 
 
+import calm as _CALM
+
+
 def _dark(doc):
     doc = re.sub(r'@media\s*\(\s*prefers-color-scheme\s*:\s*dark\s*\)', '@media all', doc)
     return doc.replace('<meta charset="utf-8">', '<meta charset="utf-8"><meta name="color-scheme" content="dark">', 1)
@@ -396,7 +399,7 @@ _DEAD_RE = re.compile(r'<a\b[^>]*href="(%s)"[^>]*>(.*?)</a>' % '|'.join(re.escap
 
 _GB_F = os.path.join(HERE, 'googlebot_noindex_1221.txt')
 # 2026-12-21 사용자 승인(「구글에만 숨기기」): 구글이 사이트 전체를 낮게 평가(12/13~) → 30일 검색 방문 5명 미만 글은 구글에만 noindex(다음·네이버·빙은 그대로). 최근 14일 글·계절 글 제외. 되돌리려면 파일에서 줄을 지우면 됨
-GB_NOINDEX = {l.strip() for l in open(_GB_F, encoding='utf-8') if l.strip()} if os.path.exists(_GB_F) else set()
+GB_NOINDEX = ({l.strip() for l in open(_GB_F, encoding='utf-8') if l.strip()} if os.path.exists(_GB_F) else set()) | {'/money/guide/old/'}
 
 
 HIDE_PX = ('/contest/', '/c/', '/cat/', '/apply/', '/a/', '/event/', '/fridge/', '/analyst/', '/price/', '/games/', '/game/', '/issue/', '/trend/', '/news/', '/hot/', '/talk/', '/kw/', '/review/', '/today/', '/mag/', '/satire/', '/lab/', '/prep/', '/widget/', '/qa/', '/class/', '/devtrend/', '/park/', '/evergreen/', '/dev/', '/devlog/', '/ailog/', '/diet/', '/more/', '/all/', '/pick/', '/map/', '/collab/')
@@ -498,14 +501,14 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 <meta property="og:image" content="{SITE}{og or "/assets/ruri/og.jpg"}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}{og or "/assets/ruri/og.jpg"}">
 <meta name="theme-color" content="{TH[3] if TH else '#5b21b6'}"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="오늘 뭐하지">
-<link rel="icon" href="/favicon.ico?v=7" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/icon-48.png?v=7"><link rel="icon" type="image/png" sizes="96x96" href="/assets/icons/icon-96.png?v=7"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png?v=7"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=7"><link rel="manifest" href="/site.webmanifest"><link rel="alternate" type="application/rss+xml" title="가난한 박과장" href="/rss.xml">
+<link rel="icon" href="/favicon.ico?v=8" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/icon-48.png?v=8"><link rel="icon" type="image/png" sizes="96x96" href="/assets/icons/icon-96.png?v=8"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png?v=8"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=8"><link rel="manifest" href="/site.webmanifest"><link rel="alternate" type="application/rss+xml" title="가난한 박과장" href="/rss.xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="/assets/gm.css?v=29"><link rel="stylesheet" href="/assets/ds.css?v=15"><link rel="stylesheet" href="/assets/print.css?v=1"><link rel="stylesheet" href="/assets/pro.css?v=18"><link rel="stylesheet" href="/assets/exam-skin.css?v=1"><script defer src="/assets/print.js?v=1"></script><script src="/assets/img-fallback.js?v=1"></script>{('<link rel="stylesheet" href="/assets/chat/ruri-chat.css?v=9">') if not (TH and TH[0] == 'ai') else ''}{COMM_TAGS}{('<script type="module" src="/assets/chat/ruri-chat.js?v=17"></script>') if not (TH and TH[0] == 'ai') else ''}<link rel="stylesheet" href="/assets/app/shell.css?v=1"><script defer src="/assets/app/app.js?v=5"></script>
 {ldh}
 {TH_CSS}
 {GTAG}
 </head><body data-th="{TH[0] if TH else 'hub'}"{(' data-api="' + COMM_API + '"') if COMM_API else ''}>
-<header class="hd"><div class="w hd-in"><a class="logo" href="/"><img class="logo-av" src="/assets/icons/icon-48.png?v=7" width="32" height="32" alt="가난한 박과장"><span>가난한 <b>박과장</b></span></a>{GN_HTML(TH)}</div>
+<header class="hd"><div class="w hd-in"><a class="logo" href="/"><img class="logo-av" src="/assets/icons/icon-48.png?v=8" width="32" height="32" alt="가난한 박과장"><span>가난한 <b>박과장</b></span></a>{GN_HTML(TH)}</div>
 {('<nav class="tb w" aria-label="' + TH[1] + ' 세부 메뉴">' + "".join(f'<a href="{u}"{" class=on aria-current=page" if (path == u or (u != TH[4] and path.startswith(u))) else ""}>{n}</a>' for u, n in (GUIDE_SUB if path.startswith(GUIDE_SUB_PX) else TH[5])) + '</nav>') if TH else ''}</header>
 <main class="w">
 {body}{PAGE_INTRO.get(path, '')}
@@ -517,7 +520,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 <div><b>운영 정보</b><a href="/about/">소개·만드는 방식</a><a href="/corrections/">정정 기록</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></div></nav></div>
 {('<p class="ft-c"><span>외부 채널</span> ' + comm_btns() + '</p>') if COMM_LINKS else ''}
 <p class="ft-n">공고·보도·공개 자료를 AI로 모아 정리했습니다. 정확한 내용은 공식 공고에서 확인하세요. 일부 링크에는 쿠팡 파트너스 수수료가 붙습니다. © 2026 {'가난한 박과장'} · sungprofile.cloud</p></div></footer>{CL_CSS if COMM_LINKS else ''}
-<script defer src="/assets/dday.js?v=1"></script><script defer src="/assets/mydday/mydday.js?v=2"></script><script defer src="/assets/jam/track.js?v=4"></script><script defer src="/assets/jam/hud.js?v=2"></script></body></html>'''
+<script defer src="/assets/dday.js?v=2"></script><script defer src="/assets/mydday/mydday.js?v=3"></script><script defer src="/assets/jam/track.js?v=4"></script><script defer src="/assets/jam/hud.js?v=2"></script></body></html>'''
     doc = RURI_IMG_RX.sub(lambda m_: m_.group(0) if m_.group(1) else '', doc)   # 2026-11-03 사용자 방침: 루리는 메인이 아닌 요소(루리의 한마디 코너)로만. 헤더·푸터·히어로 그림은 뺀다(자산 파일 보존)
     try:
         import hook_exam as _HX
@@ -525,7 +528,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
         if _hx: doc = doc.replace('</main>', _hx + '</main>', 1)
     except Exception:
         pass
-    doc = _attach_src(_no_disc(_dark(doc), path))   # 2026-11-27 흑화·불친절 컨셉
+    doc = _attach_src(_no_disc(_CALM.apply(doc, path), path))   # 2026-12-29 점잖게: 흑화(_dark) 대신 calm.py
     doc = _strip_del_links(doc)
     d = os.path.join(ROOT, path.strip('/'))
     os.makedirs(d, exist_ok=True)
@@ -2000,7 +2003,7 @@ var en=sp('c-end','마감','');en.appendChild(el('b','',i.end.slice(5).replace('
 if(i.th){var im=el('img','th');im.src='/assets/shots/'+i.id+'.webp';im.width=72;im.height=45;im.loading='lazy';im.alt='';a.appendChild(im)}li.appendChild(a);ul.appendChild(li)});
 $('more').hidden=r.length<=shown}
 ['q','due','sort','tg','ai'].forEach(function(i){$(i).addEventListener('input',function(){shown=PAGE;render()})});document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#list a'))save()});window.addEventListener('pagehide',save);$('more').onclick=function(){shown+=PAGE;render()};
-fetch('/data.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){items=d.items.map(function(i){i.left=dn(i.end)-T;i.hay=(i.title+' '+i.org+' '+i.field+' '+i.tags.join(' ')).toLowerCase();return i});var y=restore();render();try{if(y&&(performance.getEntriesByType('navigation')[0]||{}).type==='back_forward')setTimeout(function(){window.scrollTo(0,y)},60)}catch(e){}}).catch(function(){var u=document.querySelector('.list');if(u)u.insertAdjacentHTML('beforebegin','<p class="note">목록을 새로 불러오지 못해 마지막으로 만든 목록을 보여 줄게. 마감 여부는 공식 공고로 확인해.</p>')});
+fetch('/data.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){items=d.items.map(function(i){i.left=dn(i.end)-T;i.hay=(i.title+' '+i.org+' '+i.field+' '+i.tags.join(' ')).toLowerCase();return i});var y=restore();render();try{if(y&&(performance.getEntriesByType('navigation')[0]||{}).type==='back_forward')setTimeout(function(){window.scrollTo(0,y)},60)}catch(e){}}).catch(function(){var u=document.querySelector('.list');if(u)u.insertAdjacentHTML('beforebegin','<p class="note">목록을 새로 불러오지 못해 마지막으로 만든 목록을 보여 드립니다. 마감 여부는 공식 공고에서 확인하세요.</p>')});
 })();</script>''' % (json.dumps(CAT_ICON, ensure_ascii=False), json.dumps(SLUG, ensure_ascii=False), json.dumps(cat, ensure_ascii=False))
 
 
@@ -2323,7 +2326,7 @@ def build_apply(aps):
 <ul class="list" id="ap-list">{lst}</ul><p class="hm-more"><button class="btn2" id="ap-more" hidden>더 보기</button> · <a href="/apply/month/{TODAY:%Y-%m}/">달별 일정</a> · <a href="/apply/r/">지역별</a></p>
 <details class="fold"><summary>신청 전에 알아 둘 것</summary>{APPLY_INTRO}</details>
 {join_cta('apply')}
-<link rel="stylesheet" href="/assets/apply/ap.css?v=1"><script defer src="/assets/apply/ap.js?v=2"></script><script defer src="/assets/view/one.js?v=2"></script>''',
+<link rel="stylesheet" href="/assets/apply/ap.css?v=1"><script defer src="/assets/apply/ap.js?v=2"></script><script defer src="/assets/view/one.js?v=3"></script>''',
          [('루리 줍줍', '/'), ('지원금·청약', '/apply/')])
 
 
@@ -2854,7 +2857,7 @@ def build():
 <h2 class="cs-lh">루리에게 맞춤 추천받기</h2>
 <section id="consult" aria-label="루리 공모전 맞춤 추천"><noscript><p>맞춤 추천은 자바스크립트가 필요해. 위 목록은 그대로 쓸 수 있어.</p></noscript></section>
 <section class="qa-home"><h2>공모전 준비 가이드 <a href="/guide/contest-rules-reading-eligibility-deadline/">자격·마감 읽는 법 →</a></h2><ul class="list"><li><a class="card" data-c="guide" href="/guide/contest-rules-reading-eligibility-deadline/"><span class="ic">📄</span><div class="cb"><h3 class="t">공고문에서 자격·마감 읽는 법</h3><p class="o">응모 자격, 마감 시각, 제출 규격을 공고문 어디서 확인하는지 정리했어.</p></div></a></li><li><a class="card" data-c="guide" href="/guide/contest-deadline-day-mistakes/"><span class="ic">⏰</span><div class="cb"><h3 class="t">마감 당일 흔한 실수</h3><p class="o">파일 형식, 접수 시각, 증빙 누락처럼 마감 날 자주 생기는 실수를 모았어.</p></div></a></li><li><a class="card" data-c="guide" href="/guide/contest-entry-fee-scam-check/"><span class="ic">🛡️</span><div class="cb"><h3 class="t">참가비 요구 공모전, 확인할 점</h3><p class="o">참가비를 받는 공모전이 안전한지 신청 전에 살펴볼 항목이야.</p></div></a></li></ul></section><p class="cs-foot"><b>빠른 모음</b> <a href="/contest/univ/">대학생</a> · <a href="/contest/youth/">청소년</a> · <a href="/contest/week/">이번 주 마감</a> · <a href="/contest/ai-video/">AI 영상</a> · <a href="/cat/global/">해외</a><br>진행 중 공모전 {len(live)}건(오늘 {TODAY.month}/{TODAY.day} 한국 시간 기준 접수 마감 전)의 마감일·상금·응모 자격·접수 방법을 정리해 두고, 루리가 상황에 맞는 것만 골라 줘.</p>
-<link rel="stylesheet" href="/assets/home/consult.css?v=17"><script defer src="/assets/home/consult.js?v=13"></script>'''
+<link rel="stylesheet" href="/assets/home/consult.css?v=17"><script defer src="/assets/home/consult.js?v=14"></script>'''
     _il = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': f'진행 중 공모전 {YR}', 'numberOfItems': len(live), 'itemListElement': [{'@type': 'ListItem', 'position': k + 1, 'url': f'{SITE}/c/{c["id"]}/', 'name': c['title']} for k, c in enumerate(live_rec[:30])]}
     page('/contest/', '루리 공모전 추천 상담 — 진행 중 공모전 ' + str(len(live)) + '건', f'진행 중인 공모전 {len(live)}건을 마감 임박순·상금순으로. 질문 몇 개면 루리가 딱 맞는 공모전을 골라 줘.',
          contest_home, [('루리 줍줍', '/'), ('공모전', '/contest/')], _il)
@@ -3094,7 +3097,7 @@ def build():
       page('/', '가난한 박과장 — 2027 기준표·생활 제도 가이드와 시험 일정',
          f'세금·4대보험·봉급표 같은 2027년 기준표와 생활 신청 절차를 공식 출처와 확인일을 달아 정리하고, 자격증·시험 일정과 공모전 마감을 함께 안내합니다.',
          SC.home_html(sc_ctx), full_title=True, ld={'@context': 'https://schema.org', '@graph': [  # 2026-10-19 구글 검색 결과 사이트 이름·로고
-             {'@type': 'WebSite', '@id': SITE + '/#website', 'name': NAME, 'alternateName': ['가난한 박과장과 헬조선 살아남기', '루리 줍줍'], 'url': SITE + '/', 'publisher': {'@id': SITE + '/#org'}},
+             {'@type': 'WebSite', '@id': SITE + '/#website', 'name': NAME, 'url': SITE + '/', 'publisher': {'@id': SITE + '/#org'}},
              {'@type': 'Organization', '@id': SITE + '/#org', 'name': NAME, 'url': SITE + '/', 'logo': {'@type': 'ImageObject', 'url': SITE + '/assets/icons/icon-512.png', 'width': 512, 'height': 512}}]})
     for s, n in CATS:
         cl = sorted([c for c in live if n in c['tags']], key=lambda c: (c['end'], -(c.get('pv') or 0)))   # 제목·선택 상자·실제 순서를 모두 「마감 임박순」으로 맞춘다
@@ -3474,14 +3477,11 @@ def game_pages(live):
     return ['/game/']
 
 
-JN_TOPICS = {   # 2026-10-20 사용자 「그 사람이 듣고 싶은 정보를 회원가입하면 보내 주는 서비스」「가입 유도」: 키 → (아이콘, 제목, 보내는 때)
-    'recipe': ('🍳', '오늘 뭐 먹지, 아침마다 알려 줘', '매일 아침 · 이메일'),
-    'apply': ('💰', '새 지원금·마감 임박 청약을 놓치지 않게', '새 공고와 마감 3일 전 · 이메일'),
-    'contest': ('🏆', '마감 임박 공모전을 놓치지 않게', '마감 3일 전 · 이메일'),
-    'issue': ('📺', '루리 뉴스 브리핑을 메일로', '매일 아침 · 이메일'),
-    'game': ('🎮', '이번 주 무료 게임·스팀 할인을 먼저', '새 무료 게임이 풀릴 때 · 이메일'),
-    'money': ('📊', '전문가 말 vs 시세 요약을 메일로', '매일 아침 · 이메일'),
-    'event': ('🎁', '이벤트 알림 받기 — 오늘 마감하는 경품 이벤트를 이메일로', '매일 아침 · 이메일 · 경품을 받는 버튼이 아니라 알림 신청이야')}
+JN_TOPICS = {   # 2026-10-20 사용자 「그 사람이 듣고 싶은 정보를 회원가입하면 보내 주는 서비스」「가입 유도」: 키 → (아이콘, 제목, 보내는 때). 2026-12-29: 실제로 메일이 나가는 주제만 남김(digest.py FIELDS). 게임·시세·경품은 보내는 메일이 없어 뺐다
+    'recipe': ('', '오늘의 메뉴를 아침마다 메일로 받기', '매일 아침 · 이메일'),
+    'apply': ('', '지원금·청약 마감을 메일로 받기', '새 공고와 마감 3일 전 · 이메일'),
+    'contest': ('', '공모전 마감을 메일로 받기', '마감 3일 전 · 이메일'),
+    'issue': ('', '하루 뉴스 요약을 메일로 받기', '매일 아침 · 이메일')}
 _JNP = {}
 JN_BTN = {'recipe': '메뉴 알림 받기', 'apply': '지원금 알림 받기', 'contest': '공모전 알림 받기', 'issue': '뉴스 브리핑 받기', 'game': '게임 알림 받기', 'money': '요약 메일 받기', 'event': '이벤트 알림 받기'}
 
@@ -3520,14 +3520,36 @@ def jn_preview(t):
     return out
 
 
+JN_ASSET = '<link rel="stylesheet" href="/assets/join/join.css?v=2"><script defer src="/assets/join/join.js?v=3"></script>'
+_WATCH = None
+
+
+def watch_cta(slug):
+    """「확정되면 메일로 받기」 카드(2026-12-29 회원 유치). 아직 확정 전인 금액·일정이 있는 글에만(guide_watch.json)."""
+    global _WATCH
+    if _WATCH is None:
+        try:
+            import guide_watch as GW
+            _WATCH = GW.by_slug()
+            os.makedirs(os.path.join(ROOT, 'assets', 'join'), exist_ok=True)
+            json.dump([{'k': w['k'], 'name': w['name'], 'when': w['when'], 'url': w['url']} for w in GW.load()['watch']], open(os.path.join(ROOT, 'assets', 'join', 'watch.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+        except Exception as _e:
+            print('확정 알림 카드 준비 실패(카드 없이 계속)', repr(_e)[:120]); _WATCH = {}
+    w = _WATCH.get(slug)
+    if not w:
+        return ''
+    return (f'<aside class="jn" data-w="{w["k"]}"><div><b>{E(w["name"])}, 확정되면 메일로 받기</b><p>{E(w["what"])}</p><small>예상 시기 {E(w["when"])} · 무료 · 이 소식만 한 번 보냅니다</small></div>'
+            f'<button class="jn-b" type="button">메일로 받기</button></aside>' + JN_ASSET)
+
+
 def join_cta(t):
     """가입 유도 카드 한 장(페이지당 하나, 팝업 없음). 누르면 가입 창 → 그 주제를 메일로 받기(assets/join/join.js)."""
     if t not in JN_TOPICS:
         return ''
     ic, ti, when = JN_TOPICS[t]
     pv = jn_preview(t)
-    return (f'<aside class="jn" data-t="{t}"><div><b>📬 {ic} {E(ti)}</b>' + (f'<p>{E(pv)}</p>' if pv else '') + f'<small>{E(when)} · 가입 무료 · 언제든 끌 수 있어</small></div>'
-            f'<button class="jn-b" type="button">{JN_BTN.get(t, "알림 받기")}</button></aside><link rel="stylesheet" href="/assets/join/join.css?v=1"><script defer src="/assets/join/join.js?v=1"></script>')
+    return (f'<aside class="jn" data-t="{t}"><div><b>{E(ti)}</b>' + (f'<p>{E(pv)}</p>' if pv else '') + f'<small>{E(when)} · 가입 무료 · 언제든 해지할 수 있습니다</small></div>'
+            f'<button class="jn-b" type="button">{JN_BTN.get(t, "알림 받기")}</button></aside>' + JN_ASSET)
 
 
 SELFDEV_MAP = [   # 2026-12-02 마케터(개발 겸임): 글 → 대표 시험 페이지 (글 끝 자기개발 블록용). 없는 경로는 링크하지 않는다
@@ -3543,7 +3565,7 @@ def selfdev_block(slug, title=''):
     eid = next((e for k, e in SELFDEV_MAP if k in sl), None)
     if not eid or not os.path.exists(os.path.join(ROOT, 'exam', eid, 'index.html')):
         return ''
-    links = [(f'/exam/{eid}/', '🎯 이 시험을 내 목표로 정하기 (D-day·접수일 확인)')]
+    links = [(f'/exam/{eid}/', '🎯 이 시험의 접수일·시험일 보기')]
     if os.path.exists(os.path.join(ROOT, 'exam', 'bank', eid, 'index.html')):
         links.append((f'/exam/bank/{eid}/', '📝 오늘 문제 풀기'))
     if os.path.exists(os.path.join(ROOT, 'exam', 'cards', 'index.html')):
@@ -3552,16 +3574,16 @@ def selfdev_block(slug, title=''):
         links.append(('/study/', '📖 공부 계획·공부법 보기'))
     links.append(('/exam/', '📅 다른 시험 일정 보기'))
     li = ''.join(f'<li><a href="{E(u)}" data-selfdev="1">{E(t)}</a></li>' for u, t in links)
-    return ('<aside class="selfdev" style="margin:22px 0;padding:16px 18px;border:2px solid #fbbf24;border-radius:12px;background:#fffbeb">'
-            '<b>🏃 목표로 이어가기</b><p style="margin:6px 0 8px">읽고 끝내지 말고 오늘 할 일 하나를 정하자. 목표로 정하면 일정과 문제가 따라온다.</p>'
+    return ('<aside class="selfdev" style="margin:22px 0;padding:16px 18px;border:1px solid #dce1e7;border-radius:4px;background:#fafbfc">'
+            '<b>시험 준비 이어 보기</b><p style="margin:6px 0 8px">시험을 목표로 저장하면 접수일과 시험일, 풀 문제를 한곳에서 볼 수 있습니다.</p>'
             f'<ul style="margin:0;padding-left:18px;line-height:1.9">{li}</ul></aside><script defer src="/assets/selfdev/selfdev.js?v=1"></script>')
 
 
 def join_home():
     """홈: 주제를 골라 받는 입구(눌러서 /me/ 의 소식 설정으로)."""
     chips = ''.join(f'<a href="/me/?t={k}#topics">{ic} {E(ti.split(",")[0][:14])}</a>' for k, (ic, ti, _) in JN_TOPICS.items())
-    return ('<section class="hm-sec jn-home"><h2>📬 원하는 소식만 골라 받기</h2><p class="kwn">가입하면 고른 주제 새 소식을 메일로 보내줘. 마감 임박·새 공고·무료 게임·오늘의 메뉴까지. 끄는 것도 한 번에.</p>'
-            f'<p class="hm-chips">{chips}</p></section><link rel="stylesheet" href="/assets/join/join.css?v=1">')
+    return ('<section class="hm-sec jn-home"><h2>📬 원하는 소식만 골라 받기</h2><p class="kwn">가입하면 고른 주제의 새 소식을 메일로 보내 드립니다. 언제든 해지할 수 있습니다.</p>'
+            f'<p class="hm-chips">{chips}</p></section><link rel="stylesheet" href="/assets/join/join.css?v=2">')
 
 
 def _gd(x):
@@ -4047,7 +4069,12 @@ def topic_top(G, days=7, keep=5):
 
 def guides_shown(G):
     """목록·추천에 내보일 가이드(2026-12-29 사용자 「애드센스 통과 가능하게」): 검색에서 뺀 글은 목록에서도 뺀다. 주소로는 그대로 열린다."""
-    return [g for g in G if f'/money/guide/{g["slug"]}/' not in THIN_FORCE_NOINDEX]
+    return [g for g in G if f'/money/guide/{g["slug"]}/' not in THIN_FORCE_NOINDEX and f'/money/guide/{g["slug"]}/' not in GB_NOINDEX]
+
+
+def guides_old(G):
+    """구글에서만 뺀 글. 목록에서 내리고 /money/guide/old/ 한 쪽에 모은다(다음·네이버가 찾아가는 길은 남긴다)."""
+    return [g for g in G if f'/money/guide/{g["slug"]}/' not in THIN_FORCE_NOINDEX and f'/money/guide/{g["slug"]}/' in GB_NOINDEX]
 
 
 def guides_deep(G):
@@ -4155,6 +4182,7 @@ def _topic_more(g, GN, top, n=3, hubs=None):
 
 
 MOVED_1229 = {   # 2026-12-29 접수가 끝난 시험 달력 쪽과 가이드로 합친 위키 문서 → 지금 맞는 글로 넘긴다(noindex+canonical). 되돌리려면 줄을 지우고 wiki_data 의 hold 를 뺀다
+    **{f'/wiki/military-civilian-2027-exam-schedule/{t}': '/money/guide/military-civilian-2027-exam-schedule-guide/' for t in ('', 'talk/', 'history/', 'r1/')},
     **{f'/exam/mma-select-2027-{n}/': '/money/guide/military-enlistment-2027-date-selection-schedule/' for n in (1, 2, 3)},
     '/exam/mma-physical-2026/': '/money/guide/military-physical-exam-2027-self-select-jan-7-schedule/',
     '/exam/mma-recruit-army-tech-admin-2027-03/': '/money/guide/army-technical-admin-2027-march-recruit-schedule-score-guide/',
@@ -4275,6 +4303,9 @@ def kin_guides():
         _tm = _topic_more(g, GN, _TOP, hubs=_THUB)
         if _tm:   # 첫 섹션 바로 뒤(읽다 나가기 전에 보이는 자리)
             secs = secs.replace('</section>', '</section>' + _tm, 1)
+        _wc = watch_cta(g['slug'])
+        if _wc:   # 첫 답 바로 뒤
+            secs = secs.replace('</section>', '</section>' + _wc, 1)
         if _unf_g:
             secs += ('<details class="gs-un" style="margin:20px 0 8px;border:1px solid var(--bd,#e2e8f0);border-radius:12px;padding:0 16px"><summary style="cursor:pointer;padding:12px 0;min-height:44px;font-weight:700">'
                      f'이 글에서 확인하지 못한 것</summary>{_unf_g}</details>')
@@ -4317,7 +4348,7 @@ def kin_guides():
                 + f'<div class="g-sum"><b>3줄 요약</b>{_sum3(g["lead"])}</div>' + _g_quick(_rl, g['slug'])
                 + f'<div class="kwn">기준: {E(g["basis"])}' + (f' · <details class="g-src-d"><summary>원문 바로가기 {min(4, len(g["sources"]))}곳</summary> ' + ' · '.join(f'<a href="{E(u)}" target="_blank" rel="noopener">{E(n)}</a>' for n, u in g['sources'][:4]) + '</details>') + '</div>' + g_toc + _jr_nav(g, JIDX, GN) + _alert(g) + _g_stats(g) + _g_flow(g) + secs + _g_chart(g) + _jr_box(g, JIDX, GN) + '<section class="gs gs-faq" id="faq"><h2><span class="gs-n">?</span>자주 묻는 질문</h2>' + faq + '</section>'
                 + (f'<aside class="g-more g-end"><b>다음에 볼 글</b><ul>{_end}</ul></aside>' if _end else '')
-                + join_cta('apply')
+                + ('' if _wc else join_cta('apply'))
                 + _cite_box(g, f'/money/guide/{g["slug"]}/')
                 + f'<section class="g-src" id="src"><h2>📎 공식 출처</h2><ul class="gm-l">{src}</ul>'
                 + f'<p class="note">편집 방식: 위에 적은 출처를 바탕으로 AI 도구를 써서 정리했습니다. 확인일 이후 바뀐 값은 글을 갱신할 때 고칩니다. 기준 금액과 신청 기간은 해마다 바뀔 수 있으니 신청 전에 공식 출처를 확인하고, 개별 사정은 {E(g["contact"])}에 문의하세요. 틀린 곳을 <a href="/contact/">문의</a>로 알려 주시면 고치고 <a href="/corrections/">정정 기록</a>에 남깁니다.</p></section>'
@@ -4409,13 +4440,17 @@ def kin_guides():
     _season.sort(key=lambda g: (0 if re.search(r'달라지는|바뀌는|총정리|확정', g['h1']) and re.search(r'제도', g['h1']) else 1, -G.index(g)))
     _ssn = (f'<h2 class="mg-h2">{_ny}년에 달라지는 제도 <small>{len(_season)}편</small></h2><ul class="mg-p">'
             + ''.join(f'<li><a href="/money/guide/{g["slug"]}/"><b>{E(g["h1"])}</b><span>{E(re.sub(chr(32) + "+", " ", g["lead"])[:70])}…</span></a></li>' for g in _season[:10]) + '</ul>') if len(_season) >= 3 else ''
+    _old = guides_old(G)
+    page('/money/guide/old/', '아직 새로 고치지 않은 생활 가이드 모음', '공식 자료와 다시 대조하기 전인 생활 가이드를 한곳에 모았습니다. 고친 글은 생활 돈 가이드 목록으로 옮깁니다.',
+         '<p class="bc"><a href="/">홈</a> › <a href="/money/guide/">생활 돈 가이드</a> › 새로 고치지 않은 글</p><h1>아직 새로 고치지 않은 글 모음</h1><p class="cat-st">공식 자료와 다시 대조해 고쳐 쓰기 전인 글입니다. 고친 글은 주제별 목록으로 옮깁니다.</p><ul class="hm-nl">' + ''.join(f'<li><a href="/money/guide/{g["slug"]}/"><b>{E(g["name"])}</b></a></li>' for g in _old) + '</ul>',
+         [('루리 줍줍', '/'), ('생활 돈 가이드', '/money/guide/'), ('새로 고치지 않은 글', '/money/guide/old/')])
     page('/money/guide/', '생활 돈 가이드 — 근로장려금·국민내일배움카드·월세 세액공제·퇴직금 (공식 출처 정리)', '근로장려금, 국민내일배움카드, 월세 세액공제와 청년월세 지원, 퇴직금을 국세청·고용노동부·고용24 등 공식 안내로 정리했습니다. 계산기도 있습니다.',
          '<p class="bc"><a href="/">홈</a> › 생활 돈 가이드</p><h1 class="mg-h1">생활 돈 가이드</h1><p class="mg-sub">세금·일·집·복지 제도를 공식 출처와 확인일을 적어 정리했습니다. 궁금한 제도를 검색하거나 주제를 펼쳐 보면 됩니다.</p>'
          '<input id="mgq" class="mg-q" type="search" placeholder="예: 퇴직금, 월세, 실업급여, 에너지바우처" aria-label="가이드 검색" autocomplete="off">'
          '<ul class="mg-d mg-r" id="mgr" hidden></ul><p class="note" id="mgn" hidden>일치하는 가이드가 없습니다. 검색어를 줄여 보세요.</p>'
          f'<div id="mgb">{_ssn}<div class="mg-hd"><h2 class="mg-h2">오늘의 추천 가이드</h2><button type="button" class="mg-re" id="mgre">다른 글 보기</button></div><ul class="mg-p" id="mgp">{_pk}</ul>'
          f'<h2 class="mg-h2">상황별로 시작하기</h2><div class="mg-j">{_jg}</div>'
-         f'<h2 class="mg-h2">주제별로 찾기 <small>전체 {sum(len(v) for v in _tg.values())}편</small></h2><div class="mg-j mg-h">{_hub_cards}</div><div class="mg-ts" id="mgl">{_topics}</div>'
+         f'<h2 class="mg-h2">주제별로 찾기 <small>전체 {sum(len(v) for v in _tg.values())}편</small></h2><div class="mg-j mg-h">{_hub_cards}</div><div class="mg-ts" id="mgl">{_topics}</div><p class="note"><a href="/money/guide/old/">아직 새로 고치지 않은 글 모음</a></p>'
          + f'<h2 class="mg-h2">계산기</h2><ul class="list">{tools}</ul></div>' + kin_ans_links('/money/guide/') + join_cta('apply') + GAME_CSS
          + '<style>.mg-h1{font-size:clamp(26px,5.4vw,36px);margin:4px 0 6px;letter-spacing:-.02em}.mg-sub{margin:0 0 14px;color:var(--mu);line-height:1.65;max-width:680px}.mg-q{width:100%;max-width:560px;box-sizing:border-box;min-height:50px;padding:0 16px;font:inherit;font-size:16px;border:1.5px solid #64748b;border-radius:8px;background:var(--card);color:var(--tx)}.mg-q:focus{outline:none;border-color:var(--brand,#6d28d9);box-shadow:0 0 0 3px rgba(109,40,217,.18)}'
            '.mg-hd{display:flex;align-items:baseline;justify-content:space-between;gap:12px}.mg-h2{font-size:20px;margin:30px 0 10px;letter-spacing:-.02em}.mg-h2 small{color:var(--mu);font-size:14px;font-weight:600;margin-left:6px}'
@@ -6051,7 +6086,7 @@ def kw_pages():
             bd = play['list'] + arch + note + css
         if i == 0:
             page('/kw/', '오늘의 인기 키워드 — 검색 급상승 이유 정리', f'{kdate(d)} 구글 검색 급상승 키워드와 왜 떴는지: ' + ', '.join(x['k'] for x in L[:6]),
-                 f'<p class="bc"><a href="/">홈</a> › 인기 키워드</p><h1>🔎 오늘의 인기 키워드</h1><script defer src="/assets/view/one.js?v=1"></script>' + say('o_det_wave', '구글 급상승 목록과 시그널 순위에 등장한 말을 모았다. 관련 보도는 배경 자료일 뿐, 검색 증가 원인을 입증하진 않아.') + play['top'] + bd,
+                 f'<p class="bc"><a href="/">홈</a> › 인기 키워드</p><h1>🔎 오늘의 인기 키워드</h1><script defer src="/assets/view/one.js?v=3"></script>' + say('o_det_wave', '구글 급상승 목록과 시그널 순위에 등장한 말을 모았다. 관련 보도는 배경 자료일 뿐, 검색 증가 원인을 입증하진 않아.') + play['top'] + bd,
                  [('루리 줍줍', '/'), ('인기 키워드', '/kw/')], og=og_k)
         page(f'/kw/{d}/', f'{kdate(d)} 인기 키워드 — 검색 급상승 정리', f'{kdate(d)} 구글 검색 급상승 키워드: ' + ', '.join(x['k'] for x in L[:8]),
              f'<p class="bc"><a href="/">홈</a> › <a href="/kw/">인기 키워드</a> › {kdate(d)}</p><h1>🔎 {kdate(d)} 인기 키워드</h1>' + bd, [('루리 줍줍', '/'), ('인기 키워드', '/kw/'), (kdate(d), f'/kw/{d}/')], noindex=True)
@@ -6871,7 +6906,7 @@ def cp_auto(path, title, body):
     """방문 많은 정보글(/money/guide/ /guide/ /contest/ /exam/)에 주제 맞는 쿠팡 카드 한 줄. 이미 카드·링크가 있으면 안 붙임. 맞는 주제가 없으면 오늘의 특가 1개."""
     if not CP.get('on') or 'link.coupang.com' in body or 'cp-line' in body:
         return ''
-    if not (re.match(r'^/(money/guide|guide|exam)/[^/]+/$', path) or re.match(r'^/contest/[^/]+/$', path)):
+    if not (re.match(r'^/(money/guide|guide)/[^/]+/$', path) or re.match(r'^/contest/[^/]+/$', path)):
         return ''
     t = title or ''
     if path.startswith('/contest/') or (path.startswith('/guide/') and CONTEST_T.search(t)):
@@ -6883,10 +6918,7 @@ def cp_auto(path, title, body):
     elif re.search(r'팥죽|떡국|김장|차례상|제사상|오곡밥|송편|부럼', t):
         key, ttl = '요리 냄비', '음식 만들 때 많이 찾는 물건:'
     else:
-        d = (CP.get('default') or [None])[0]
-        if not d:
-            return ''
-        return cp_box('', '쇼핑 참고:', 1, fill='').replace('제공받다.', '제공받습니다.')
+        return ''   # 2026-12-29 사용자 「애드센스 통과 가능할 정도로」: 글과 상관없는 특가 줄은 뺐다. 되돌리려면 cp_box('', '쇼핑 참고:', 1, fill='') 를 돌려준다
     return cp_box(key, ttl, 2, strict=True).replace('제공받다.', '제공받습니다.')
 
 
@@ -7008,10 +7040,10 @@ def salary_table():
     diff = v[40_000_000][1] - n4
     body = (f'<p class="bc"><a href="/">홈</a> › <a href="/money/tools/">계산기</a> › <a href="/money/tools/salary/">연봉 실수령액 계산기</a> › 실수령액 표</p><h1>📋 2027년 연봉 실수령액 표 (2,000만원~1억원)</h1>'
             f'<p>2027년 연봉 3,000만원의 월 실수령액은 {n3:,}원, 4,000만원은 {n4:,}원, 5,000만원은 {n5:,}원, 6,000만원은 {n6:,}원입니다. 식대 20만원이 비과세이고 부양가족이 없는 직장인 기준입니다.</p>'
-            f'<p>같은 연봉이면 2026년보다 조금 적게 받습니다. 연봉 4,000만원은 한 달 {diff:,}원이 줄어듭니다. 국민연금 본인 부담이 4.75%에서 5.0%로 오르고 장기요양보험료도 조금 올랐습니다. 부양가족이 있거나 비과세 금액이 다르면 <a href="/money/tools/salary/">연봉 실수령액 계산기</a>에 넣어 계산합니다.</p>'
+            f'<p>같은 연봉이면 2026년보다 조금 적게 받습니다. 연봉 4,000만원은 한 달 {diff:,}원이 줄어듭니다. 국민연금 본인 부담이 4.75%에서 5.0%로, 고용보험이 0.9%에서 1.0%로 오르고 장기요양보험료도 조금 오릅니다. 부양가족이 있거나 비과세 금액이 다르면 <a href="/money/tools/salary/">연봉 실수령액 계산기</a>에 넣어 계산합니다.</p>'
             f'<h2>연봉별 월 실수령액</h2><div class="tbl-w"><table class="info sal-t"><tr><th>연봉</th><th>월 세전</th><th>4대보험</th><th>소득세·지방세</th><th>2027년 실수령액</th><th>2026년 실수령액</th></tr>{rows}</table></div>'
             '<h2>월급 명세서와 다른 이유</h2><p>회사는 국세청 간이세액표로 소득세를 먼저 떼고 이듬해 2월 연말정산에서 맞춥니다. 이 표는 1년 세금을 계산해 12로 나눈 금액이라 한 달 소득세가 몇만원 다를 수 있습니다. 간이세액표로 계산한 금액은 <a href="/money/guide/salary-take-home-2027-table/">2027 연봉 실수령액 간이세액표 기준</a>에 있습니다.</p>'
-            '<p class="note">기준: 국민연금법 부칙 제4조, 국민건강보험법 시행령 제44조, 고용산재보험료징수법 시행령 제12조, 소득세법 제47조·제50조·제55조·제59조 · 확인일 2026-12-28 · 고용보험은 현행 0.9%로 계산했습니다.</p>'
+            '<p class="note">기준: 국민연금법 부칙 제4조, 국민건강보험법 시행령 제44조, 고용산재보험료징수법 시행령 제12조, 소득세법 제47조·제50조·제55조·제59조 · 확인일 2026-12-29 · 2027년 고용보험은 1.0%로 계산했습니다.</p>'
             '<p class="hm-links"><a href="/money/tools/salary/">연봉 실수령액 계산기</a><a href="/money/tools/four-insurance-calculator-2027/">2027년 4대보험 계산기</a><a href="/money/tools/severance/">퇴직금 계산기</a><a href="/money/tools/unemployment/">실업급여 계산기</a></p>')
     page('/money/tools/salary/table/', '2027년 연봉 실수령액 표 — 2,000만원~1억원 월급, 4대보험·세금 떼고 받는 돈', f'2027년 요율로 계산한 연봉 100만원 단위 월 실수령액 표입니다. 연봉 3,000만원은 {n3:,}원, 4,000만원은 {n4:,}원, 5,000만원은 {n5:,}원입니다. 4대보험과 소득세, 2026년 실수령액과의 차이도 함께 볼 수 있습니다.',
          body + '<link rel="stylesheet" href="/assets/money/tools.css?v=2">', [('루리 줍줍', '/'), ('계산기', '/money/tools/'), ('연봉 실수령액 계산기', '/money/tools/salary/'), ('실수령액 표', '/money/tools/salary/table/')])
@@ -7345,18 +7377,18 @@ def app_page():
     except Exception as _e:
         print('jam_exams 실패', repr(_e)[:80])
     json.dump(_IN.catalog(), open(os.path.join(ROOT, 'assets', 'app', 'jam.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    faq = [('알림은 얼마나 오냐?', '고른 시험 접수·시험일 D-7·3·1·당일, 지원금·청약·공모전 마감 3일 전부터, 오늘의 문제는 니가 고른 시각에 하나. 새 소식은 저녁에 모아서 한 번. 고른 것만 온다.'),
-           ('가입해야 하냐?', '알림은 가입해야 받는다. 가입하면 이세계가 시작되고 목표를 정한다. 목표에 맞는 퀘스트가 폰으로 날아온다.'),
-           ('목표가 목록에 없다.', '목표 정하는 화면에서 「목표 추가 요청하기」를 눌러라. 최대 하루 안에 내가 플랜을 새로 세워 놓는다.'),
-           ('아이폰도 되냐?', 'iOS 16.4 이상 사파리에서 홈 화면에 추가하고, 그 앱을 열어서 알림을 켜라.'),
-           ('끄고 싶다.', '이 화면에서 알림 끄기를 누르거나 폰 설정 → 알림에서 sungprofile.cloud 를 꺼라.')]
-    body = f'''<div id="jam-stat"></div><link rel="stylesheet" href="/assets/jam/stat.css?v=1"><script defer src="/assets/jam/stat.js?v=4"></script>
-<section id="jam"><noscript>자바스크립트를 켜야 시험을 고를 수 있다.</noscript></section>
+    faq = [('알림은 얼마나 자주 오나요?', '고른 시험 접수·시험일 D-7·3·1·당일, 지원금·청약·공모전 마감 3일 전부터, 오늘의 문제는 고른 시각에 하나, 새 소식은 저녁에 한 번 보냅니다. 고른 항목만 보냅니다.'),
+           ('가입해야 하나요?', '알림을 받으려면 가입이 필요합니다. 목표를 정하면 그에 맞는 할 일을 함께 보냅니다.'),
+           ('목표가 목록에 없습니다.', '목표를 고르는 화면에서 「목표 추가 요청하기」를 누르면 하루 안에 추가합니다.'),
+           ('아이폰도 되나요?', 'iOS 16.4 이상 사파리에서 홈 화면에 추가하고, 그 앱을 열어 알림을 켜면 됩니다.'),
+           ('어떻게 끄나요?', '이 화면에서 알림 끄기를 누르거나 휴대폰 설정 → 알림에서 sungprofile.cloud 를 끄면 됩니다.')]
+    body = f'''<div id="jam-stat"></div><link rel="stylesheet" href="/assets/jam/stat.css?v=2"><script defer src="/assets/jam/stat.js?v=5"></script>
+<section id="jam"><noscript>자바스크립트를 켜야 시험을 고를 수 있습니다.</noscript></section>
 <h2 style="max-width:640px;margin:24px auto 8px;font-size:17px">자주 묻는 질문</h2><div style="max-width:640px;margin:0 auto" class="jm-card">{"".join(f"<details><summary><b>{E(q)}</b></summary><p class='jm-sm'>{E(a)}</p></details>" for q, a in faq)}</div>
-<p class="note" style="max-width:640px;margin:14px auto">알림을 켜면 브라우저가 만든 알림 주소와 고른 시험·분야만 저장한다. 이름·전화번호는 안 받는다. 끄면 바로 지운다.</p>
-<link rel="stylesheet" href="/assets/app/jam.css?v=1"><script defer src="/assets/app/jam.js?v=1"></script>'''
-    page('/app/', '잠이 오냐 — 시험 일정·오늘의 문제 알림 앱', '관심 시험 접수·시험일 D-day, 오늘의 문제, 지원금·청약·공모전 마감을 폰 알림과 메일로 쪼아 주는 앱. 무료.',
-         body, [('가난한 박과장', '/'), ('잠이 오냐', '/app/')])
+<p class="note" style="max-width:640px;margin:14px auto">알림을 켜면 브라우저가 만든 알림 주소와 고른 시험·분야만 저장합니다. 이름과 전화번호는 받지 않으며, 끄면 바로 지웁니다.</p>
+<link rel="stylesheet" href="/assets/app/jam.css?v=1"><script defer src="/assets/app/jam.js?v=2"></script>'''
+    page('/app/', '시험 일정·오늘의 문제 알림 앱', '관심 시험 접수·시험일 D-day, 오늘의 문제, 지원금·청약·공모전 마감을 휴대폰 알림과 메일로 알려 드립니다. 무료입니다.',
+         body, [('가난한 박과장', '/'), ('일정 알림', '/app/')])
 
 
 FR_SUB = {'돼지고기': '소고기나 닭고기', '소고기': '돼지고기', '닭고기': '돼지고기', '스팸': '햄이나 소시지', '햄': '스팸이나 소시지', '소시지': '햄이나 스팸', '국수': '라면 사리',
@@ -7749,14 +7781,14 @@ def community(live=()):
     # 팀 만들 때 고르는 공모전 목록 (진행 중만)
     with open(os.path.join(ROOT, 'assets', 'community', 'contests.json'), 'w', encoding='utf-8', newline='\n') as f:
         json.dump([{'id': c['id'], 't': c['title'], 'e': c['end'], 'p': c.get('prize', ''), 'pv': c.get('pv', 0), 'g': (c.get('tags') or [''])[0], 'i': CAT_ICON.get((c.get('tags') or ['기타'])[0], '💗'), 'th': c.get('th', 0)} for c in live], f, ensure_ascii=False, separators=(',', ':'))
-    page('/community/', '내 상태창으로 이동', '원정대는 없어졌어. 자기개발은 내 상태창에서 관리해.',
-         '<meta http-equiv="refresh" content="0;url=/me/"><p>원정대는 없어졌다. <a href="/me/">내 상태창으로 가</a>.</p>', [('홈', '/')], noindex=True)
+    page('/community/', '내 공간으로 이동', '이 쪽은 내 공간으로 옮겼습니다.',
+         '<meta http-equiv="refresh" content="0;url=/me/"><p><a href="/me/">내 공간으로 이동</a></p>', [('홈', '/')], noindex=True)
 
 
 def me_pages():
     """내 공간(가입 혜택 모음) · 관리자 (2026-10-17)"""
     page('/me/', '내 공간 — 찜·응모 기록·마감 알림', '찜한 공모전·청약, 응모 기록, 마감 알림 메일, 자격 프로필, 청약 가점 계산기를 한곳에서.',
-         '''<div id="jam-stat"></div><link rel="stylesheet" href="/assets/jam/stat.css?v=1"><script defer src="/assets/jam/stat.js?v=4"></script><section id="me" aria-label="내 공간"></section>''' + (('<section class="me-sec"><h2>💬 톡방</h2><p class="note">공모전·지원금 마감 소식을 매일 나눠.</p><p class="ft-c">' + comm_btns() + '</p></section>') if COMM_LINKS else '') + '''<link rel="stylesheet" href="/assets/me/me.css?v=4"><script defer src="/assets/me/me.js?v=7"></script>''', [('루리 줍줍', '/'), ('내 공간', '/me/')])
+         '''<div id="jam-stat"></div><link rel="stylesheet" href="/assets/jam/stat.css?v=2"><script defer src="/assets/jam/stat.js?v=5"></script><section id="me" aria-label="내 공간"></section>''' + (('<section class="me-sec"><h2>💬 톡방</h2><p class="note">공모전·지원금 마감 소식을 매일 전합니다.</p><p class="ft-c">' + comm_btns() + '</p></section>') if COMM_LINKS else '') + '''<link rel="stylesheet" href="/assets/me/me.css?v=4"><script defer src="/assets/me/me.js?v=9"></script>''', [('루리 줍줍', '/'), ('내 공간', '/me/')])
     page('/login/', '로그인', '루리 줍줍 로그인 — 내 공간으로 이동해.', '<p>내 공간으로 이동하고 있어… <a href="/me/">이동하지 않으면 여기를 눌러 줘</a></p><script>location.replace("/me/"+location.search+location.hash)</script>', noindex=True)   # 2026-10-19 /login/ 404 → 내 공간(로그인 화면 포함)
     page('/admin/', '관리자', '관리자', '''<section id="admin"></section><section id="gsc-admin"></section><link rel="stylesheet" href="/assets/me/me.css?v=4"><script defer src="/assets/me/admin.js?v=8"></script>''', noindex=True)
 
@@ -7786,8 +7818,8 @@ def statics(nl, ne):
     except Exception:
         pass
     _new_about = f'''<h1>소개</h1>
-<p class="cat-st">📌 <b>가난한 박과장</b>(sungprofile.cloud)은 직장인과 수험생이 자주 찾는 급여·4대보험·세금·복지 제도와 시험 일정을 법령과 공식 공고에서 찾아 정리하는 개인 사이트입니다. 생활 가이드 {_ng}편이 있습니다.</p>
-<h2 id="author">누가 만드나요</h2><p>개인 발행인 한 명(Seongsang Park)이 운영합니다. 회사나 언론사가 아니며, 특정 기업·정당·증권사에서 돈을 받고 글을 쓰지 않습니다. 각 글 끝의 「루리의 한마디」는 사이트 마스코트 이름을 붙인 짧은 안내입니다.</p>
+<p class="cat-st">📌 <b>가난한 박과장</b>(sungprofile.cloud)은 직장인과 수험생이 자주 찾는 급여·4대보험·세금·복지 제도와 시험 일정을 법령과 공식 공고에서 찾아 정리하는 개인 사이트입니다. 글마다 근거와 확인일을 적고, 바뀐 숫자가 나오면 같은 글을 고칩니다.</p>
+<h2 id="author">누가 만드나요</h2><p>개인 발행인 한 명(Seongsang Park)이 운영합니다. 회사나 언론사가 아니며, 특정 기업·정당·증권사에서 돈을 받고 글을 쓰지 않습니다. 각 글 끝의 「덧붙이는 말」은 글을 읽은 뒤 바로 할 일을 적은 짧은 안내입니다.</p>
 <h2 id="topics">무엇을 다루나요</h2><ul class="chk">
 <li><b>급여와 노무</b>: 공무원·군인 봉급표, 최저임금, 4대보험 요율, 통상임금, 해고, 산재</li>
 <li><b>세금</b>: 연말정산, 종합소득세, 자동차세, 양도세와 취득세</li>
@@ -7806,9 +7838,9 @@ def statics(nl, ne):
 <h2 id="collections">모아서 보여 주는 코너</h2><p>공모전, 지원금, 경품 목록은 공개된 공고를 프로그램이 모아 정리한 것입니다. 운영자가 하나씩 확인한 목록이 아니므로 응모하기 전에 원문을 확인해 주세요.</p>
 <p>다른 코너: <a href="/issue/">시험 뉴스</a> · <a href="/apply/">지원금·청약</a> · <a href="/fridge/">레시피</a> · <a href="/analyst/">애널리스트</a> · <a href="/today/">마감 임박 공고</a> · <a href="/event/">경품 이벤트</a> · <a href="/price/">최저가 찾기</a> · <a href="/games/">웹게임</a> · <a href="/ailog/">AI 제작 기록</a> · <a href="/analyst/rsi/">RSI 현황표</a> · <a href="/all/">전체 메뉴</a></p>
 <h2 id="ads">광고와 수익</h2><p>운영비를 마련하려고 광고와 쿠팡 파트너스 링크를 씁니다. 광고주는 글 내용에 관여하지 않습니다. 자세한 내용은 <a href="/privacy/">개인정보처리방침</a>에 있습니다.</p>
-<h2 id="updates">바뀐 내용</h2><ul class="chk"><li><b>2026-12-29</b> 2027년 공무원·군인 봉급과 수당 글을 국무회의 통과 내용으로 고치고, 휴대폰에서 표가 한눈에 보이게 바꿨습니다.</li><li><b>2026-12-24</b> 한 주제를 여러 편으로 나눠 둔 글을 한 편씩으로 합쳤습니다.</li><li><b>2026-11-27</b> 사이트 이름을 「가난한 박과장」으로 바꿨습니다.</li></ul>'''
+<h2 id="updates">바뀐 내용</h2><ul class="chk"><li><b>2026-12-29</b> 2027년 공무원·군인 봉급과 수당 글을 국무회의 통과 내용으로 고치고, 휴대폰에서 표가 한눈에 보이게 바꿨습니다. 화면은 흰 바탕으로 바꾸고, 글과 관계없는 장식과 게임 표시를 뺐습니다.</li><li><b>2026-12-24</b> 한 주제를 여러 편으로 나눠 둔 글을 한 편씩으로 합쳤습니다.</li><li><b>2026-11-27</b> 사이트 이름을 「가난한 박과장」으로 바꿨습니다.</li></ul>'''
     page('/about/', '소개', '가난한 박과장은 급여·4대보험·세금·복지 제도와 시험 일정을 법령과 공식 공고에서 찾아 정리하는 개인 사이트입니다. 운영자, 글 만드는 방식과 AI 사용 범위, 정정 방법을 적었습니다.', _new_about, [('가난한 박과장', '/'), ('소개', '/about/')])
-    page('/contact/', '문의', '가난한 박과장 문의: 공모전·지원금 정보 오류 제보, 이슈·가이드 정정 요청, 새 공모전 등록 요청, 페이지 삭제·수정 요청을 메일로 받아요. 확인 후 정정 기록에 남겨요.',
+    page('/contact/', '문의', '가난한 박과장 문의: 공모전·지원금 정보 오류 제보, 이슈·가이드 정정 요청, 새 공모전 등록 요청, 페이지 삭제·수정 요청을 메일로 받습니다. 확인한 오류는 고친 뒤 정정 기록에 남깁니다.',
          f'''<h1>문의</h1><p>가난한 박과장은 개인이 운영하는 생활 제도·시험 일정 안내 사이트입니다. 틀린 곳이나 빠진 곳이 있으면 아래 방법으로 알려 주세요.</p>
 <h2>문의 종류별 안내</h2>
 <h3>정보 오류 제보·정정 요청</h3><p>이메일 <a href="mailto:{MAIL}">{MAIL}</a> 로 보내 주세요. 틀린 페이지 주소, 틀린 부분, 맞다고 보는 내용과 근거(공식 공고·보도 링크)를 함께 적어 주시면 빨리 확인할 수 있습니다. 확인한 오류는 해당 페이지를 고치고 <a href="/corrections/">정정 기록</a>에 남깁니다.</p>

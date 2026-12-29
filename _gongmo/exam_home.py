@@ -31,7 +31,22 @@ CHIPS = [('수능', 'csat-2028'), ('한능검', 'korean-history-81'), ('토익',
          ('공인중개사', 'qnet-realtor-38'), ('9급 공무원', 'civil-9-2027')]
 
 
+def _blocked():
+    here = os.path.dirname(os.path.abspath(__file__))
+    out = set()
+    for f in ('googlebot_noindex_1221.txt', 'noindex_guides_1215.txt'):
+        p = os.path.join(here, f)
+        if os.path.exists(p):
+            out |= {l.strip() for l in open(p, encoding='utf-8') if l.strip()}
+    return out
+
+
+BLOCKED = _blocked()   # 2026-12-29 검색에서 뺀 글은 첫 화면에 걸지 않는다
+
+
 def _exists(u):
+    if u in BLOCKED:
+        return False
     return os.path.exists(os.path.join(ROOT, u.strip('/'), 'index.html'))
 
 
@@ -95,23 +110,21 @@ def _stats():
             '<li><b>' + str(nq) + '</b><span>안 푼 문제</span></li></ul>')
 
 
-def hero(ic):
-    stats = _stats()
-    chips = ''.join(f'<a href="/exam/{i}/">{E(n)}</a>' for n, i in CHIPS if _exists(f'/exam/{i}/'))
-    return ('<div class="ct"><div class="ct-tick" aria-hidden="true"><div class="ct-tick-in"><span>이번 달 접수 일정부터 확인</span><span>오늘 한 문제만 풀어도 충분</span><span>시험 D-day를 한눈에</span><span>지원금·공모전 마감도 같이</span><span>퇴근 후 30분 공부 계획</span><span>자격증 하나씩 차근차근</span><span>이번 달 접수 일정부터 확인</span><span>오늘 한 문제만 풀어도 충분</span><span>시험 D-day를 한눈에</span><span>지원금·공모전 마감도 같이</span><span>퇴근 후 30분 공부 계획</span><span>자격증 하나씩 차근차근</span></div></div><canvas id="ct-bg" aria-hidden="true"></canvas><section class="ct-hero" aria-labelledby="h2-t"><div>'
-            '<h1 id="h2-t">가난한 박과장과 <b>헬조선 <mark>살아남기</mark></b></h1>'
-            '<p class="lead">세금·4대보험·봉급표 같은 2027년 기준표와 생활 신청 절차를 공식 출처와 확인일을 달아 정리합니다. 시험 일정과 공모전 마감도 함께 볼 수 있습니다.</p>'
-
-            '<form class="h2-s" role="search" action="/wiki/"><div class="row"><label class="sr" for="hs">검색 범위</label><select id="hs"><option value="">전체</option><option value="c">공모전</option><option value="a">지원금</option><option value="w">가이드</option><option value="r">식단</option></select>'
-            '<label class="sr" for="hq">검색어</label><input id="hq" type="search" placeholder="궁금한 제도·시험 검색 (4대보험, 봉급표, 한능검)" autocomplete="off" enterkeyhint="search"><button type="submit" class="go">검색</button></div>'
+def hero(ic):   # 2026-12-29 사용자 「전반적 컨셉도 점잖게」: 흐르는 띠·3D 배경·「헬조선 살아남기」 제거
+    G = '/money/guide/'
+    pop = [('공무원 봉급표', G + 'civil-servant-pay-2027-salary-table-all-occupations/'), ('4대보험 요율', G + 'insurance-rates-2027-table/'), ('실업급여', G + 'unemployment-benefit-cap-floor-2027/'),
+           ('연말정산 간소화', G + 'year-end-tax-simplified-data-supply-schedule/'), ('정시 일정', G + 'jeongsi-2027-application-schedule-rules/'), ('한국사능력검정', G + 'korean-history-test-2027-schedule/')]
+    chips = ''.join(f'<a href="{u}">{E(n)}</a>' for n, u in pop if _exists(u))
+    return ('<div class="ct"><section class="ct-hero" aria-labelledby="h2-t"><div>'
+            '<h1 id="h2-t">급여·세금·복지 제도와 시험 일정을 근거와 함께 정리합니다</h1>'
+            '<p class="lead">법령과 고시, 정부 발표를 찾아 2027년 기준 금액과 신청 절차를 정리했습니다. 글마다 확인한 날짜와 출처를 적습니다.</p>'
+            '<form class="h2-s" role="search" action="/wiki/"><div class="row"><label class="sr" for="hs">검색 범위</label><select id="hs"><option value="">전체</option><option value="w">가이드</option><option value="a">지원금</option><option value="c">공모전</option></select>'
+            '<label class="sr" for="hq">검색어</label><input id="hq" type="search" placeholder="4대보험, 봉급표, 연말정산" autocomplete="off" enterkeyhint="search"><button type="submit" class="go">검색</button></div>'
             '<div class="res" id="hr" aria-live="polite"></div></form>'
-            f'<div class="ct-chips"><small>자주 찾는 시험</small>{chips}</div>{stats}</div>'
-            '<div class="ct-ruri"><img src="/assets/ruri/o_sn_point.webp" width="260" height="360" alt="박과장의 전속 비서 루리"><span class="ct-stamp">오늘도<br>한 걸음</span></div></section>'
-            '<div class="ct-paths"><a href="/money/guide/"><b>생활 가이드</b><span>세금·보험·급여·신청 절차</span></a>'
-            '<a href="/exam/"><b>자격증·시험</b><span>접수·시험일·합격 발표</span></a></div>'
-
-            '<nav class="ct-tabs" aria-label="바로가기"><a href="/money/guide/">생활 가이드</a><a href="/money/guide/2027-tables-hub/">2027 기준표</a><a href="/money/tools/salary/">계산기</a><a href="/exam/">전체 시험 일정</a><a href="/exam/bank/">문제은행</a><a href="/exam/articles/">시험 글</a>'
-            '<a href="/wiki/">위키</a></nav>')
+            f'<div class="ct-chips"><small>자주 찾는 내용</small>{chips}</div></div></section>'
+            '<nav class="ct-paths" aria-label="바로가기"><a href="/money/guide/"><b>생활 가이드</b><span>급여, 세금, 보험, 복지 신청</span></a>'
+            '<a href="/exam/"><b>시험 일정</b><span>접수, 시험일, 합격 발표</span></a>'
+            '<a href="/money/tools/"><b>계산기</b><span>실수령액, 4대보험, 호봉</span></a></nav>')
 
 
 WEIRD = {}   # 2026-12-15 애드센스 품질: 조롱조 소제목(「니가 뭘 따야 하는지도 모르지?」 등) 제거
@@ -164,15 +177,9 @@ def sections(ctx, ic):
         cnt[x.get('category')] = cnt.get(x.get('category'), 0) + 1
     out = hero(ic)
     out += _guide_blocks()
-    join = ('<section class="ct-sec" id="join"><div class="ct-hd"><h2>가입하면 해주는 것 <small>전부 무료</small></h2></div><ul class="ct-grid">'
-            '<li><a class="ct-card" href="/me/"><span class="d far">상태창</span><h3>나의 학습 상태</h3><p>능력치 6개와 레벨이 활동할 때마다 쌓입니다</p></a></li>'
-            '<li><a class="ct-card" href="/me/"><span class="d far">플랜</span><h3>목표 · 기한 · 할 일</h3><p>시험·자격증·습관 중 고르면 계획을 짜 드립니다</p></a></li>'
-            '<li><a class="ct-card" href="/app/"><span class="d far">퀘스트</span><h3>오늘의 퀘스트 알림</h3><p>앱을 설치하면 목표에 맞는 알림을 보내 드립니다</p></a></li>'
-            '<li><a class="ct-card" href="/exam/bank/"><span class="d far">기록</span><h3>점수 · 틀린 문제 저장</h3><p>휴대폰과 PC 어디서든 이어서 풀 수 있습니다</p></a></li>'
-            '<li><a class="ct-card" href="/me/"><span class="d far">업적</span><h3>목표 달성 업적</h3><p>목표를 이루면 업적이 기록됩니다</p></a></li>'
-            '<li><a class="ct-card" href="/me/"><span class="d far">요청</span><h3>없는 목표 추가 요청</h3><p>요청하시면 하루 안에 계획을 추가합니다</p></a></li></ul>'
-            '<p style="margin:14px 0"><button type="button" class="ct-join" onclick="if(window.JUP&&JUP.authModal){JUP.authModal(function(){location.href=&#39;/me/&#39;})}else{location.href=&#39;/me/&#39;}" style="padding:12px 26px;border:0;border-radius:12px;background:linear-gradient(90deg,#6c7bff,#ff5c9a);color:#fff;font-weight:800;font-size:16px;cursor:pointer">무료로 가입하기</button></p></section><script>try{if(localStorage.getItem("jupjup_tok"))document.getElementById("join").hidden=true}catch(e){}</script>')
-    out += '<section class="ct-sec"><div id="d3"></div><script defer src="/assets/daily/d3.js?v=1"></script></section>'
+    join = ('<section class="ct-sec" id="join"><div class="ct-hd"><h2>회원 기능</h2></div><p class="ct-note">무료로 가입하면 시험 목표와 할 일을 저장하고, 푼 문제와 틀린 문제를 휴대폰과 PC에서 이어 볼 수 있습니다.</p>'
+            '<p style="margin:14px 0"><button type="button" class="ct-join" onclick="if(window.JUP&&JUP.authModal){JUP.authModal(function(){location.href=&#39;/me/&#39;})}else{location.href=&#39;/me/&#39;}">가입하기</button></p></section><script>try{if(localStorage.getItem("jupjup_tok"))document.getElementById("join").hidden=true}catch(e){}</script>')
+    out += '<section class="ct-sec"><div id="d3"></div><script defer src="/assets/daily/d3.js?v=2"></script></section>'
     # 2026-11-27 사용자 「이거 메인에서 없애」: 자기개발(AI 에이전트 서비스·개발 지식·기술 블로그) 블록 제거 — 주소는 그대로
     tiles = ''
     for nm, sub, keys in CATS12:
@@ -185,7 +192,6 @@ def sections(ctx, ic):
         tiles += (f'<a class="ct-cat{"" if n else " off"}" href="{href}"><b>{E(nm)}</b><span>{E(sub)}</span>'
                   f'<em>{("AI·코딩·습관" if nm == "자기개발" else f"{n}개 시험 일정") if n else "준비 중"}</em></a>')
     out += '<section class="ct-sec">' + _hd('분야별로 찾기', ('/exam/', '전체 일정')) + f'<div class="ct-cats">{tiles}</div></section>'
-    out += '<div class="ct-tape" aria-hidden="true"><span>일정 확인 · 문제 풀이 · 자격증 취득 · 일정 확인 · 문제 풀이 · 자격증 취득 · 일정 확인 · 문제 풀이 · 자격증 취득 · </span></div>'
     up = _upcoming(ex)
     if up:
         li = ''
@@ -200,7 +206,7 @@ def sections(ctx, ic):
     left = right = ''
     if bk:
         left = '<div>' + _hd('문제은행', ('/exam/bank/', '전체')) + '<ul class="ct-list">' + ''.join(
-            f'<li><a href="{u}">{E(nm)} <small style="color:#9aa4c4">· 문제 {n}개</small></a></li>' for u, nm, n in bk) + '</ul></div>'
+            f'<li><a href="{u}">{E(nm)} <small style="color:#56616e">· 문제 {n}개</small></a></li>' for u, nm, n in bk) + '</ul></div>'
     if ar:
         right = '<div>' + _hd('시험 뉴스·글', ('/exam/articles/', '전체')) + '<ul class="ct-list">' + ''.join(
             f'<li><a href="{E(u)}">{E(t)}</a></li>' for u, t in ar) + '</ul></div>'
@@ -209,7 +215,7 @@ def sections(ctx, ic):
     try:
         _tp = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'home_top.json'), encoding='utf-8')).get('items', [])
         if _tp:
-            out += '<section class="ct-sec">' + _hd('요즘 제일 많이 찾는 글', ('/money/guide/', '가이드 전체')) + '<ul class="ct-list">' + ''.join(f'<li><a href="{E(x["url"])}">{E(x["title"])}</a></li>' for x in _tp) + '</ul></section>'
+            out += '<section class="ct-sec">' + _hd('많이 찾는 글', ('/money/guide/', '가이드 전체')) + '<ul class="ct-list">' + ''.join(f'<li><a href="{E(x["url"])}">{E(x["title"])}</a></li>' for x in _tp) + '</ul></section>'
     except Exception:
         pass
     n_c = ctx.get('n_contest')
@@ -217,8 +223,6 @@ def sections(ctx, ic):
         out += ('<section class="ct-sec">' + _hd('공모전', ('/contest/', '공모전 찾기'))
             + '<div class="ct-ban"><img src="/assets/ruri/o_sn_point.webp" alt="" width="84" height="116"><div><b>학생·취준생이 낼 수 있는 공모전'
             + (f' {n_c}건' if n_c else '') + '</b><span>마감이 가까운 순서로 정리했습니다.</span></div></div></section>')
-    out += ('<section class="ct-sec"><div class="ct-two"><a class="ct-ban" href="/money/tools/"><div><b>계산기</b><span>연봉 실수령액·4대보험·호봉을 계산합니다.</span></div></a>'
-            '<a class="ct-ban" href="/wiki/"><div><b>위키 · 생활 정보</b><span>세금·보험·지원금 용어와 제도를 문서로 정리했습니다.</span></div></a></div></section>')
     out += join + '</div>'
-    out += '<link rel="stylesheet" href="/assets/home/home2.css?v=11"><link rel="stylesheet" href="/assets/home/ct.css?v=8"><script defer src="/assets/home/ct-bg.js?v=4"></script><script defer src="/assets/home/ct-fx.js?v=9"></script><script defer src="/assets/home/home2.js?v=3"></script>'
+    out += '<link rel="stylesheet" href="/assets/home/home2.css?v=11"><link rel="stylesheet" href="/assets/home/ct.css?v=9"><script defer src="/assets/home/home2.js?v=3"></script>'
     return out

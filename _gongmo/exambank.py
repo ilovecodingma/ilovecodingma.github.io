@@ -51,12 +51,12 @@ var cfg={n:'all',m:'p',o:'seq',r:'all'},order=[],timed=false,tmr=null,tleft=0,ts
 var IMG='/assets/ruri/o_sn_smirk_s.webp',FB='/assets/ruri/o_present_s.webp';
 var WR=['아쉽게 틀렸어요. 해설을 읽고 다시 풀어 보세요.','헷갈리기 쉬운 문제예요. 해설의 핵심만 기억해 두세요.','이 문제는 시험에 자주 나옵니다. 한 번 더 풀어 보세요.','틀린 문제는 오답 노트에 저장됩니다.'];
 function nag(p,w){var tk;try{tk=localStorage.getItem('jupjup_tok')}catch(e){}
-if(tk)return '<p class="nt">틀린 문제 '+w+'개 기록했다. 상태창에 반영된다.</p>';
+if(tk)return '<p class="nt">틀린 문제 '+w+'개 를 저장했습니다.</p>';
 var L=p>=90?'좋은 점수예요. 가입하면 기록이 계속 남습니다.':'틀린 '+w+'개를 저장해 두고 다시 풀어 보세요.';
 return '<div class="nag"><b>'+L+'</b><p>가입하면 점수와 틀린 문제가 계정에 저장되고, 목표를 정하면 학습 계획과 오늘의 문제를 보내 드립니다. 모두 무료입니다.</p><div class="bar"><button id="b-join">무료로 가입하기</button></div></div>'+'<p class="nt">틀린 문제 '+w+'개는 이 브라우저에만 저장됩니다.</p>'}
 function pick(a){return a[Math.floor(Math.random()*a.length)]}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function ru(t){return '<div class="ru"><img src="'+IMG+'" width="56" height="78" alt="비웃는 루리" onerror="this.onerror=null;this.src=\''+FB+'\'"><p>'+esc(t)+'</p></div>'}
+function ru(t){return '<div class="ru"><p>'+esc(t)+'</p></div>'}
 function fmt(s){s=Math.max(0,s);var m=Math.floor(s/60),r=s%60;return m+':'+(r<10?'0':'')+r}
 function sv(w){try{localStorage.setItem(key,JSON.stringify(w))}catch(e){}}function ld(){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return[]}}
 function all(){return Q.map(function(_,i){return i})}
@@ -81,7 +81,7 @@ var prev=ld().filter(function(i){return order.indexOf(i)<0});sv(prev.concat(wron
 var p=Math.round(score*100/order.length),used=Math.round((Date.now()-tstart)/1000);
 res.innerHTML='<h3>결과: '+score+' / '+order.length+' ('+p+'점)'+' · 걸린 시간 '+fmt(used)+'</h3>'+ru(verdict(p,to))+nag(p,wrong.length)+(wrong.length?'<div class="bar"><button id="b-wr">틀린 문제만 다시</button></div>':'');
 var jn=document.getElementById('b-join');if(jn)jn.onclick=function(){if(window.JUP&&JUP.authModal)JUP.authModal(function(){location.reload()});else location.href='/me/'};var w=document.getElementById('b-wr');if(w)w.onclick=function(){render(wrong.slice(),false);window.scrollTo(0,res.offsetTop-70)};
-gb.hidden=true;rs.hidden=false;clock.hidden=true;window.scrollTo(0,res.offsetTop-70);if(score===order.length&&order.length>=3&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))shatter()}
+gb.hidden=true;rs.hidden=false;clock.hidden=true;window.scrollTo(0,res.offsetTop-70);if(score===order.length&&false&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))shatter()}
 function shatter(){var cs=[].slice.call(sheet.querySelectorAll('div.q')),list=order.slice(),fx=[];
 cs.forEach(function(c){var r=c.getBoundingClientRect();if(r.bottom<-40||r.top>innerHeight+40)return;var ys=[0,12,26,40,55,70,85,100],pts=ys.map(function(y){return [50+(Math.random()*12-6),y]});
 var L='polygon(0 0,'+pts.map(function(p){return p[0].toFixed(1)+'% '+p[1]+'%'}).join(',')+',0 100%)',R='polygon('+pts.map(function(p){return p[0].toFixed(1)+'% '+p[1]+'%'}).join(',')+',100% 100%,100% 0)';
@@ -97,8 +97,8 @@ a.onfinish=function(){say('이게 뭐야? 1이 붙어 있네?');setTimeout(funct
 one.style.position='relative';one.style.zIndex=5;var b=one.animate([{transform:'none',opacity:1},{transform:'translate(-18px,-70px) rotate(-20deg) scale(1.2)',opacity:1,offset:.35},{transform:'translate('+dx+'px,'+dy+'px) rotate(300deg) scale(.15)',opacity:.9}],{duration:900,easing:'ease-in',fill:'forwards'});
 b.onfinish=function(){one.style.visibility='hidden';rr.animate([{transform:'none'},{transform:'scale(1.06,.94)'},{transform:'none'}],{duration:260});zz.animate([{transform:'none'},{transform:'translateX(-8px)'},{transform:'none'}],{duration:300});
 setTimeout(function(){say('만점 축하해요!');setTimeout(function(){say('다음 문제도 도전해 보세요.')},1700)},900)}},1100)}}
-function gate(){var n=count(),list=pool();if(cfg.o==='shuf')list=shuffle(list);list=list.slice(0,n);if(!list.length){res.innerHTML='<p class="nt">풀 문제가 없어.</p>';return}
-setup.hidden=true;res.innerHTML='<div class="ai"><b>읽고 시작해</b><br>'+(D.method==='rework'?'AI 에이전트들이 실제 기출을 보고 새로 만들었고, 다른 AI 에이전트가 검수했어.':'AI 에이전트가 공식 자료를 보고 새로 만들었고, 다른 AI 에이전트가 검수했어.')+'</div><p class="nt">'+list.length+'문제 · '+(cfg.m==='t'?'시간제 '+Math.max(1,Math.round(list.length*SEC/60))+'분. 시간 끝나면 자동 채점':'시간 제한 없음. 다 풀고 채점')+'</p><div class="bar"><button id="b-go">시작</button><button class="g" id="b-no">설정으로</button></div>';
+function gate(){var n=count(),list=pool();if(cfg.o==='shuf')list=shuffle(list);list=list.slice(0,n);if(!list.length){res.innerHTML='<p class="nt">풀 문제가 없습니다.</p>';return}
+setup.hidden=true;res.innerHTML='<div class="ai"><b>시작하기 전에</b><br>'+(D.method==='rework'?'실제 기출의 유형을 참고해 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.':'공식 자료를 바탕으로 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.')+'</div><p class="nt">'+list.length+'문제 · '+(cfg.m==='t'?'시간제 '+Math.max(1,Math.round(list.length*SEC/60))+'분. 시간 끝나면 자동 채점':'시간 제한 없음. 다 풀고 채점')+'</p><div class="bar"><button id="b-go">시작</button><button class="g" id="b-no">설정으로</button></div>';
 document.getElementById('b-go').onclick=function(){render(list,cfg.m==='t');window.scrollTo(0,0)};document.getElementById('b-no').onclick=function(){res.innerHTML='';setup.hidden=false}}
 document.getElementById('bk-start').onclick=gate;
 gb.onclick=function(){grade(false)};
@@ -127,7 +127,7 @@ HUBJS = ("<script>(function(){var tk;try{tk=localStorage.getItem('jupjup_tok')}c
  "var root=document.querySelector('.bk');if(!root)return;var lis=root.querySelectorAll('li[data-b]'),all=false;"
  "function apply(){lis.forEach(function(li){li.hidden=!all&&banks.indexOf(li.getAttribute('data-b'))<0});"
  "root.querySelectorAll('h2').forEach(function(h){var u=h.nextElementSibling;if(u&&u.tagName==='UL'){var any=[].some.call(u.children,function(c){return !c.hidden});h.hidden=u.hidden=!any}});}"
- "var bar=document.createElement('p');bar.className='ai';bar.innerHTML='<b>내 목표: '+name.replace(/</g,'')+'</b> · 목표에 맞는 문제만 보여준다. <a href=\"#\" id=\"bk-all\">전체 보기</a>';"
+ "var bar=document.createElement('p');bar.className='ai';bar.innerHTML='<b>내 목표: '+name.replace(/</g,'')+'</b> · 목표에 맞는 문제만 보입니다. <a href=\"#\" id=\"bk-all\">전체 보기</a>';"
  "var h1=root.querySelector('h1');h1.parentNode.insertBefore(bar,h1.nextSibling.nextSibling||h1.nextSibling);"
  "bar.querySelector('#bk-all').onclick=function(e){e.preventDefault();all=!all;this.textContent=all?'내 목표만 보기':'전체 보기';apply()};apply();"
  "})}).catch(function(){})})();</script>")
@@ -196,9 +196,9 @@ def pages(page):
         src = d.get('source') or {}
         srct = (f'출처: <a href="{E(src["url"])}" target="_blank" rel="noopener nofollow">{E(src.get("name", "공식 자료"))}</a>' if src.get('url') else E(src.get('name', '')))
         lic = f' · 이용 조건: {E(src["license"])}' if src.get('license') else ''
-        note = (('AI 에이전트들이 실제 기출을 보고 새로 만들었고, 다른 AI 에이전트가 검수했어.'
-                 if d.get('method') == 'rework' else 'AI 에이전트가 공식 자료를 보고 새로 만들었고, 다른 AI 에이전트가 검수했어.')
-                if d.get('kind') != 'public' else '기관이 재사용을 허용한 기출문제야. 이용 조건을 지켜서 올렸어.')
+        note = (('실제 기출의 유형을 참고해 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.'
+                 if d.get('method') == 'rework' else '공식 자료를 바탕으로 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.')
+                if d.get('kind') != 'public' else '기관이 재사용을 허용한 기출문제를 이용 조건에 맞춰 실었습니다.')
         lst = ''
         for i, q in enumerate(d['questions'], 1):
             lst += (f'<div class="q"><p><b class="n">{i}.</b>{E(q["q"])}</p><ol class="c">' + ''.join(f'<li>{E(c)}</li>' for c in q['choices']) + '</ol>'
@@ -207,22 +207,22 @@ def pages(page):
         data = json.dumps({'id': d['id'], 'sec_per_q': _sec(d), 'method': d.get('method', ''), 'questions': [{'q': q['q'], 'choices': q['choices'], 'answer': q['answer'], 'explain': q.get('explain', ''), 'fig': q.get('fig', '')} for q in d['questions']]}, ensure_ascii=False).replace('</', '<' + chr(92) + '/')
         AINOTE = ''
         _n = len(d['questions'])
-        _setup = ('<div class="setup" id="bk-setup"><h2>시험 볼 거면 정해</h2>'
+        _setup = ('<div class="setup" id="bk-setup"><h2>풀이 방식 고르기</h2>'
                   f'<div class="row"><b>문제 수</b><span class="grp" data-k="n"><button data-n="10">10</button><button data-n="20">20</button><button data-n="all" class="on">전체 {_n}</button></span><input type="number" id="bk-n" min="1" max="{_n}" placeholder="직접 입력" aria-label="문제 수 직접 입력"></div>'
                   '<div class="row"><b>방식</b><span class="grp" data-k="m"><button data-m="p" class="on">풀고 채점</button><button data-m="t">시간제</button></span></div>'
                   '<div class="row"><b>순서</b><span class="grp" data-k="o"><button data-o="seq" class="on">순서대로</button><button data-o="shuf">섞기</button></span></div>'
                   '<div class="row"><b>범위</b><span class="grp" data-k="r"><button data-r="all" class="on">전체</button><button data-r="wrong" hidden>지난번 틀린 문제</button></span></div>'
-                  '<p class="nt" id="bk-info"></p><div class="bar"><button id="bk-start">시작해</button></div></div>')
+                  '<p class="nt" id="bk-info"></p><div class="bar"><button id="bk-start">시작</button></div></div>')
         _rl=[x for x in banks if x['id']!=d['id'] and x.get('category')==d.get('category')][:3]
         if len(_rl)<3: _rl+= [x for x in banks if x['id']!=d['id'] and x not in _rl][:3-len(_rl)]
-        _relh=('<div class="rel"><h2>이것도 풀어</h2><ul>'+''.join(f'<li><a href="/exam/bank/{E(x["id"])}/">{E(x["name"])} 문제은행</a> <small>문제 {len(x["questions"])}개</small></li>' for x in _rl)+'</ul><p><a href="/exam/bank/">문제은행 전체</a> · <a href="/wiki/">루리위키</a> · <a href="/exam/">시험 일정</a> · <a href="/me/">내 상태창</a></p></div>')
+        _relh=('<div class="rel"><h2>다른 연습문제</h2><ul>'+''.join(f'<li><a href="/exam/bank/{E(x["id"])}/">{E(x["name"])} 문제은행</a> <small>문제 {len(x["questions"])}개</small></li>' for x in _rl)+'</ul><p><a href="/exam/bank/">문제은행 전체</a> · <a href="/wiki/">박과장 위키</a> · <a href="/exam/">시험 일정</a> · <a href="/me/">내 학습 기록</a></p></div>')
         body = (f'<div class="bk"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험</a> › <a href="/exam/bank/">문제은행</a> › {E(d["name"])}</p><h1>{E(d["name"])} 문제은행 {_badge(d)}</h1>'
                 f'<p class="nt">{srct}{lic}</p>{AINOTE}<p>{E(note)}</p>' + _notes(d['id']) + (f'<p><a href="{eu}">이 시험의 일정·접수·발표일 보기 →</a></p>' if eu else '')
                 + '<div class="play" id="bk-play">' + _setup
                 + '<div id="bk-res"></div><p class="clk" id="bk-clock" hidden></p><form id="bk-sheet" onsubmit="return false" hidden></form>'
                 '<div class="bar" id="bk-gbar" hidden><button id="bk-grade">채점하기</button></div><div class="bar"><button class="g" id="bk-reset" hidden>설정으로 돌아가기</button></div></div>'
-                f'<section class="bk-all" id="bk-all"><h2>문제와 풀이 전체 보기 <small>{_n}문제</small></h2><p class="nt">위에서 시험처럼 풀어도 되고, 여기서 한 문제씩 읽으며 풀이를 펼쳐 봐도 돼.</p>{lst}</section><script type="application/json" id="bk-data">{data}</script>' + _relh + '</div>' + CSS + CSS2 + JS)
-        page(f'/exam/bank/{d["id"]}/', f'{d["name"]} 문제은행 — 무료 연습문제 {len(d["questions"])}개 — 가난한 박과장', f'{d["name"]} 연습문제 {len(d["questions"])}개를 한 문제씩 풀고 정답·해설과 근거를 확인해. 틀린 문제만 다시 풀 수 있어.', body,
+                f'<section class="bk-all" id="bk-all"><h2>문제와 풀이 전체 보기 <small>{_n}문제</small></h2><p class="nt">위에서 시험처럼 풀거나, 여기서 한 문제씩 풀이를 펼쳐 볼 수도 있습니다.</p>{lst}</section><script type="application/json" id="bk-data">{data}</script>' + _relh + '</div>' + CSS + CSS2 + JS)
+        page(f'/exam/bank/{d["id"]}/', f'{d["name"]} 문제은행 — 무료 연습문제 {len(d["questions"])}개 — 가난한 박과장', f'{d["name"]} 연습문제 {len(d["questions"])}개를 한 문제씩 풀고 정답·해설과 근거를 확인할 수 있습니다. 틀린 문제만 다시 풀 수도 있습니다.', body,
              [('홈', '/'), ('시험', '/exam/'), ('문제은행', '/exam/bank/'), (d['name'], f'/exam/bank/{d["id"]}/')])
         urls.append(f'/exam/bank/{d["id"]}/')
     def _li(L):
@@ -236,10 +236,10 @@ def pages(page):
         if _L:
             li += '<h2>' + _gn + ' <small>' + str(len(_L)) + '개</small></h2><ul>' + _li(_L) + '</ul>'
     hub = ('<div class="bk"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험</a> › 문제은행</p><h1>시험 문제은행</h1>'
-           '<div id="d3"></div><script defer src="/assets/daily/d3.js?v=1"></script>''<p><a href="/exam/cards/"><b>암기 카드집</b></a> — 같은 문항을 카드로 넘기며 외우기</p>'
-           '<p>시험별 연습문제. 풀고 풀이 봐. AI 에이전트가 만들고 다른 AI 에이전트가 검수했어.</p>'
+           '<div id="d3"></div><script defer src="/assets/daily/d3.js?v=2"></script>''<p><a href="/exam/cards/"><b>암기 카드집</b></a> — 같은 문항을 카드로 넘기며 외우기</p>'
+           '<p>시험별 연습문제와 풀이입니다. 공식 자료를 바탕으로 AI로 만들고 다른 AI로 한 번 더 대조했습니다.</p>'
            f'{li}</div>' + HUBJS + CSS + CSS2)
-    page('/exam/bank/', '시험 문제은행 — 자격증·공무원·수능 무료 연습문제 — 가난한 박과장', '자격증·공무원·수능 시험별 연습문제를 풀고 정답과 해설, 근거 링크를 확인해. 틀린 문제만 다시 풀 수 있어.', hub, [('홈', '/'), ('시험', '/exam/'), ('문제은행', '/exam/bank/')])
+    page('/exam/bank/', '시험 문제은행 — 자격증·공무원·수능 무료 연습문제 — 가난한 박과장', '자격증·공무원·수능 시험별 연습문제를 풀고 정답과 해설, 근거 링크를 확인할 수 있습니다. 틀린 문제만 다시 풀 수도 있습니다.', hub, [('홈', '/'), ('시험', '/exam/'), ('문제은행', '/exam/bank/')])
     urls.append('/exam/bank/')
     print('시험 문제은행', len(banks), '종')
     return urls

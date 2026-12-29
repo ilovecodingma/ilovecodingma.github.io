@@ -72,13 +72,13 @@ def _wiki_back(path):
 def tag(path):
     _m = re.match(r'^/exam/([a-z0-9][a-z0-9-]*)/$', path)
     if _m and _m.group(1) not in ('bank', 'articles'):
-        return '<div id="xgoal" data-id="' + _m.group(1) + '"></div><script defer src="/assets/goal/xgoal.js?v=1"></script>'
+        return '<div id="xgoal" data-id="' + _m.group(1) + '"></div><script defer src="/assets/goal/xgoal.js?v=2"></script>'
     if path.startswith('/wiki/') and path.count('/') != 3:
         return ''
     if not HOOK_RX.match(path):
         return ''
     _wb = _wiki_back(path) if path.startswith('/money/guide/') else ''
-    return _wb + '<div id="xhook" data-p="' + path + '"></div><script defer src="/assets/hook/hook.js?v=2"></script>'
+    return _wb + '<div id="xhook" data-p="' + path + '"></div><script defer src="/assets/hook/hook.js?v=3"></script>'
 
 
 def build_daily(banks):

@@ -33,7 +33,7 @@ ${a.url ? `<a class="btn" href="${esc(a.url)}" target="_blank" rel="noopener nof
       if (!v) return box(`<h2>「${esc(k)}」 키워드 기록이 없어요</h2><p>오래된 키워드는 정리돼 사라질 수 있어요. 아래 오늘의 인기 키워드를 확인해 주세요.</p>`);
       box(`<p class="note">지난 인기 키워드 · ${esc((v.days || []).slice(-3).join(', '))}${v.traffic ? ' · 검색량 ' + esc(v.traffic) : ''}</p><h2>🔎 ${esc(v.k)}</h2>
 ${(v.news || []).length ? `<h3>그때 나온 기사</h3><ul class="kw-l">${v.news.slice(0, 6).map(n => `<li><a href="${esc(n.u)}" target="_blank" rel="noopener nofollow"><em>${esc(n.o)}</em>${esc(n.t)}</a></li>`).join('')}</ul>` : '<p class="note">기록된 기사가 없어요.</p>'}
-<p class="note">기사 제목과 언론사는 각 보도 그대로예요. 루리의 줍줍이 사실을 판정한 게 아니에요.</p>`);
+<p class="note">기사 제목과 언론사는 각 보도 그대로예요. 가난한 박과장이 사실을 판정한 게 아니에요.</p>`);
     }).catch(() => box('<p>키워드 기록을 불러오지 못했어요.</p>'));
   }
 })();

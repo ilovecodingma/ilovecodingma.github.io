@@ -101,9 +101,9 @@ def hot(urls):
             if '<!--plh-->' in h:
                 open(p, 'w', encoding='utf-8', newline=chr(10)).write(HOTM.sub('', h))
             continue
-        blk = ('<div class="plh" style="margin:12px 0;padding:10px 14px;border:2px solid #dc2626;border-radius:10px"><b style="display:block;font-size:14px;margin-bottom:4px">🔥 지금 많이 보는 글</b>'
+        blk = ('<div class="plh" style="margin:12px 0;padding:10px 14px;border:1px solid #dce1e7;border-radius:4px"><b style="display:block;font-size:14px;margin-bottom:4px">지금 많이 보는 글</b>'
                + ''.join(f'<a href="{E(a)}" style="display:block;padding:5px 0;font-weight:700;line-height:1.4">{E(t)}</a>' for a, t in live) + '</div>') if len(live) > 1 else \
-              '<p class="plh" style="margin:12px 0;padding:12px 14px;border:2px solid #dc2626;border-radius:10px;font-weight:700">🔥 ' + ' · '.join(f'<a href="{E(a)}">{E(t)}</a>' for a, t in live) + '</p>'
+              '<p class="plh" style="margin:12px 0;padding:12px 14px;border:1px solid #dce1e7;border-radius:4px;font-weight:700">' + ' · '.join(f'<a href="{E(a)}">{E(t)}</a>' for a, t in live) + '</p>'
         n += _inject_hot(u, blk, u in HOT_TOP)
     return n
 

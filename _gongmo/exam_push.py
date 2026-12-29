@@ -140,9 +140,9 @@ def _goal(gid):
             return None
         u = f'/exam/bank/{f["banks"][0]}/' if f['banks'] else '/exam/bank/'
         return {'name': f['name'] + ' 시험', 'phases': [
-            {'name': '개념 잡기', 'share': .35, 'tasks': [{'t': '문제 5개 풀고 풀이를 읽어라', 'url': u}, {'t': '시험 일정부터 확인해라', 'url': '/exam/'}]},
-            {'name': '문제 풀이', 'share': .4, 'tasks': [{'t': '문제 15개 풀어라. 틀린 건 다시', 'url': u}]},
-            {'name': '실전 감각', 'share': .25, 'tasks': [{'t': '시간제로 문제 25개 풀어라', 'url': u}]}]}
+            {'name': '개념 잡기', 'share': .35, 'tasks': [{'t': '문제 5개 풀고 풀이 읽기', 'url': u}, {'t': '시험 일정 확인', 'url': '/exam/'}]},
+            {'name': '문제 풀이', 'share': .4, 'tasks': [{'t': '문제 15개 풀기', 'url': u}]},
+            {'name': '실전 감각', 'share': .25, 'tasks': [{'t': '시간을 재고 문제 25개 풀기', 'url': u}]}]}
     G = json.load(open(os.path.join(ROOT, 'assets', 'jam', 'goals.json'), encoding='utf-8'))
     return next((g for g in G['goals'] if g['id'] == gid), None)
 
@@ -166,8 +166,8 @@ def quest_msg(p, today):
             ph = x
             break
     tasks = ph['tasks'][:3]
-    body = '\n'.join('□ ' + t['t'] for t in tasks) + f'\n안 하면 생존 확률이 깎인다.'
-    return {'title': f'퀘스트 도착 · {g["name"]} D-{left}', 'body': body, 'url': (tasks[0].get('url') or '/me/') + '?src=push_quest', 'tag': 'jam-quest'}
+    body = '\n'.join('□ ' + t['t'] for t in tasks)
+    return {'title': f'오늘 할 일 · {g["name"]} D-{left}', 'body': body, 'url': (tasks[0].get('url') or '/me/') + '?src=push_quest', 'tag': 'jam-quest'}
 
 
 def health_pick(P, today, st):
@@ -180,7 +180,7 @@ def health_pick(P, today, st):
         if not pk:
             return None
         _, n, e, m, why, sl = pk
-        return {'title': f'오늘 {slot} 또 대충 때울래? 뭐 먹을지도 모르냐', 'body': f'{e} {n} · {m}분. 먹고 5분은 움직여라.', 'url': f'/fridge/r/{sl}/?src=push_nw', 'tag': 'jam-nw-health'}
+        return {'title': f'오늘 {slot} 메뉴 추천', 'body': f'{e} {n} · 조리 {m}분', 'url': f'/fridge/r/{sl}/?src=push_nw', 'tag': 'jam-nw-health'}
     except Exception as ex:
         print('식단 건너뜀', repr(ex)[:80])
         return None

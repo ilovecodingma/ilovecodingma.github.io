@@ -243,7 +243,7 @@ def widget_page(page, say, D):
 <li><b>워드프레스</b>: 블록 추가 → 「사용자 정의 HTML」 블록에 iframe 코드를 붙여요. 위젯 영역(외모 → 위젯)에도 같은 블록을 쓸 수 있어요.</li>
 <li><b>네이버 카페·디시</b>: iframe 이 막혀 있어서 이미지 + 링크 방식이 좋아요. 이미지 주소로 그림을 넣고 아래에 사이트 링크를 한 줄 적어 주세요.</li></ul>
 <p class="note">위젯 목록은 매시간 갱신돼요. 공모전 정보는 각 주최 기관 공고를 정리한 것이라, 응모 전 공식 공고를 꼭 확인하세요. 위젯을 붙인 뒤 문제가 있으면 <a href="/contact/">문의</a>로 알려 주세요.</p>
-<link rel="stylesheet" href="/assets/widget/widget.css?v=2"><script defer src="/assets/widget/widget.js?v=2"></script>'''
+<link rel="stylesheet" href="/assets/widget/widget.css?v=2"><script defer src="/assets/widget/widget.js?v=3"></script>'''
     page('/widget/', '공모전 위젯 무료 — 블로그에 이번 주 마감 공모전 자동 표시', '블로그·카페·홈페이지에 이번 주 마감 공모전 TOP5, 지원금·청약 마감, 오늘의 핫이슈, D-day 카운터를 무료로 붙이세요. 이미지·iframe·텍스트 3가지 방식, 매시간 자동 갱신.',
          body, [('루리 애널리스트', '/'), ('공모전', '/contest/'), ('위젯', '/widget/')])
 

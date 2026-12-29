@@ -39,11 +39,11 @@ def sections(exams, topics, weekly):
         if cnt[e['k']] <= 2:   # 분야마다 2건까지(한 종류가 메일을 덮지 않게)
             soon.append((f'{"오늘" if e["n"] == 0 else "D-" + str(e["n"])} {e["body"]} · {e["title"].split(".")[0]}', e['url']))
     if soon:
-        secs.append(('⏰ 놓치면 니 손해다', soon[:10]))
+        secs.append(('다가오는 일정', soon[:10]))
     z = I.pick_quiz(exams, TODAY, 'mail')
     if z:
         mk = '①②③④⑤'
-        secs.append(('🧠 오늘의 문제. 풀 수 있냐?', [(f'[{z["fam"]}] {I.short(z["q"].replace(chr(10), " "), 110)}  ' + ' '.join(f'{mk[i]} {I.short(c, 18)}' for i, c in enumerate(z['choices'][:5])), f'/exam/bank/{z["slug"]}/')]))
+        secs.append(('오늘의 문제', [(f'[{z["fam"]}] {I.short(z["q"].replace(chr(10), " "), 110)}  ' + ' '.join(f'{mk[i]} {I.short(c, 18)}' for i, c in enumerate(z['choices'][:5])), f'/exam/bank/{z["slug"]}/')]))
     news = []
     cut = (TODAY - datetime.timedelta(days=win)).isoformat()
     for a in I.rd(os.path.join(I.EXD, 'exam_articles.json')) or []:
@@ -59,13 +59,13 @@ def sections(exams, topics, weekly):
         if t == 'issue':
             z2 = I.issue_today()
             if z2:
-                news.append((f'오늘 이슈 {z2["n"]}건, 첫 번째: {I.short(z2["head"], 46)}. 뉴스도 안 보고 사냐', '/news/#brief'))
+                news.append((f'오늘 이슈 {z2["n"]}건, 첫 번째: {I.short(z2["head"], 46)}', '/news/#brief'))
         if t == 'health':
             pk = (I.rd('assets/fridge/today.json') or {}).get('picks') or []
             if pk:
-                news.append((f'오늘 뭐 먹냐: {", ".join(pk[:3])}. 또 대충 때우지 마라', '/fridge/'))
+                news.append((f'오늘의 메뉴: {", ".join(pk[:3])}', '/fridge/'))
     if news:
-        secs.append(('📰 모르고 있었지?', news[:10]))
+        secs.append(('새 소식', news[:10]))
     return secs
 
 
@@ -73,14 +73,14 @@ def build_mail(nick, exams, topics, weekly):
     secs = sections(exams, topics, weekly)
     if not secs:
         return None, None
-    parts = ''.join(f'<p style="font-size:15px;font-weight:800;color:#ff7a9d;margin:18px 0 4px">{t}</p><ul style="padding-left:18px;margin:0">'
-                    + ''.join(f'<li style="margin:6px 0"><a href="{link(u)}" style="color:#e8eaf2;font-weight:700;text-decoration:none">{x}</a></li>' for x, u in L) + '</ul>' for t, L in secs)
-    greet = '이번 주 니 꼴이다' if weekly else '오늘 니 꼴이다'
-    body = (f'<div style="font-family:sans-serif;max-width:560px;margin:auto;padding:20px;border-radius:16px;background:#11131c;color:#e8eaf2"><p style="font-size:18px;font-weight:800;color:#ff4d7d;margin:0 0 4px">{nick}, 잠이 오냐?</p>'
-            f'<p style="margin:0;font-size:13px;color:#9097ad">{TODAY.month}월 {TODAY.day}일 · {greet}</p>{parts}'
-            f'<p style="margin:20px 0 0"><a href="{SITE}/app/?{UTM}" style="background:#ff4d7d;color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700">관심 시험·분야 바꾸기 · 끄기</a></p>'
-            f'<p style="font-size:12px;color:#9097ad;margin-top:14px">가난한 박과장 · 고른 것만 보낸다. 귀찮으면 끄면 된다.</p></div>')
-    return f'[잠이 오냐] {TODAY.month}/{TODAY.day} {I.short(secs[0][1][0][0], 26)}', body
+    parts = ''.join(f'<p style="font-size:15px;font-weight:800;color:#1f4b7a;margin:18px 0 4px">{t}</p><ul style="padding-left:18px;margin:0">'
+                    + ''.join(f'<li style="margin:6px 0"><a href="{link(u)}" style="color:#1f4b7a;font-weight:700">{x}</a></li>' for x, u in L) + '</ul>' for t, L in secs)
+    greet = '이번 주 소식' if weekly else '오늘 소식'
+    body = (f'<div style="font-family:sans-serif;max-width:560px;margin:auto;padding:20px;border:1px solid #dce1e7;background:#ffffff;color:#1b2530"><p style="font-size:18px;font-weight:800;color:#16202b;margin:0 0 4px">{nick}님이 고른 시험·분야 소식</p>'
+            f'<p style="margin:0;font-size:13px;color:#56616e">{TODAY.month}월 {TODAY.day}일 · {greet}</p>{parts}'
+            f'<p style="margin:20px 0 0"><a href="{SITE}/app/?{UTM}" style="background:#1f4b7a;color:#fff;padding:10px 16px;border-radius:4px;text-decoration:none;font-weight:700">관심 시험·분야 바꾸기 · 끄기</a></p>'
+            f'<p style="font-size:12px;color:#56616e;margin-top:14px">가난한 박과장 · 고른 시험과 분야만 보냅니다. 언제든 해지할 수 있습니다.</p></div>')
+    return f'[가난한 박과장] {TODAY.month}/{TODAY.day} {I.short(secs[0][1][0][0], 26)}', body
 
 
 def main():
@@ -120,7 +120,17 @@ def main():
         subj, body = build_mail(u['nick'], ex, tp, weekly)
         if subj:
             mails.append((u, subj, body))
-    print('잠이 오냐 메일 대상', len(users), '보낼 메일', len(mails), '전체' if live else '시험 모드(대장 계정만)')
+    nw = 0
+    try:   # 2026-12-29 가이드 「확정되면 메일로 받기」(guide_watch.json 의 updates). 실패해도 기존 메일은 보낸다
+        import guide_watch as GW
+        W = q("SELECT u.id, u.email, u.nick, p.data FROM users u JOIN user_prefs p ON p.user_id = u.id WHERE p.data LIKE '%\"gw\":\"_%' AND u.banned = 0")
+        W = [u for u in W if not u['email'].endswith(('.login', '@example.com')) and (live or u['email'] == OWNER)]
+        add = [({**u, 'gwid': i}, s_, b_) for u, s_, b_, i in GW.mails(W, SITE, TODAY)]
+        nw = len(add); mails += add
+        print('확정 소식 신청 회원', len(W), '보낼 메일', nw)
+    except Exception as e:
+        print('확정 소식 준비 실패', repr(e)[:160])
+    print('관심 분야 메일 대상', len(users), '보낼 메일', len(mails) - nw, '전체' if live else '시험 모드(대장 계정만)')
     if dry or not mails:
         return
     user, pw = smtp_pw()
@@ -134,8 +144,11 @@ def main():
         msg['To'] = u['email']
         msg['List-Unsubscribe'] = f'<{SITE}/app/>'
         s.sendmail(msg['From'], [u['email']], msg.as_string())
-        with open(SENT, 'a', encoding='utf-8') as f:
-            f.write(json.dumps({'k': [u['id'], TODAY.isoformat(), 'x']}, ensure_ascii=False) + '\n')
+        if u.get('gwid'):
+            GW.mark(u['id'], u['gwid'])
+        else:
+            with open(SENT, 'a', encoding='utf-8') as f:
+                f.write(json.dumps({'k': [u['id'], TODAY.isoformat(), 'x']}, ensure_ascii=False) + '\n')
         print('보냄', u['id'])
     s.quit()
 

@@ -16,15 +16,15 @@
     var p = ex.date.split('-'), end = new Date(+p[0], +p[1] - 1, +p[2]);
     var left = Math.round((end - t0) / 86400000); if (left < 0) return;
     var css = document.createElement('style');
-    css.textContent = '#xgoal .xg{margin:22px 0;padding:18px;border:1px solid rgba(108,123,255,.5);border-radius:14px;background:linear-gradient(135deg,rgba(108,123,255,.14),rgba(255,92,154,.10));color:inherit}' +
-      '#xgoal h2{margin:0 0 4px;font-size:19px;border:0;padding:0}#xgoal .dd{display:inline-block;margin-left:8px;padding:2px 9px;border-radius:99px;background:#ff5c9a;color:#fff;font:800 13px/1.6 inherit}' +
+    css.textContent = '#xgoal .xg{margin:22px 0;padding:18px;border:1px solid #dce1e7;border-radius:4px;background:#fafbfc;color:inherit}' +
+      '#xgoal h2{margin:0 0 4px;font-size:19px;border:0;padding:0}#xgoal .dd{display:inline-block;margin-left:8px;padding:2px 9px;border-radius:99px;background:#eef2f6;color:#3b4754;font:700 13px/1.6 inherit}' +
       '#xgoal p{margin:6px 0}#xgoal ul{margin:8px 0 0;padding-left:18px;font-size:14px;opacity:.9}' +
-      '#xgoal .b{margin-top:10px;padding:11px 18px;border-radius:9px;border:0;background:linear-gradient(90deg,#6c7bff,#ff5c9a);color:#fff;font:800 15px/1 inherit;cursor:pointer}';
+      '#xgoal .b{margin-top:10px;padding:11px 18px;border-radius:9px;border:0;background:#1f4b7a;color:#fff;font:800 15px/1 inherit;cursor:pointer}';
     document.head.appendChild(css);
-    var title = (ex.name || '이 시험') + ', 이거 내 목표로 잡아';
-    var line = v === 'B' ? '접수일 놓치고 울지 말고, 목표로 저장해 둬.' : 'D-day랑 오늘 할 일을 정해 줄 테니까 일단 눌러.';
-    var btn = v === 'B' ? '가입하고 시작' : '이 시험 내 목표로';
-    var ul = tok ? '' : '<ul><li>가입하면 목표랑 D-day가 내 계정에 남아. 브라우저 바꿔도 안 날아가.</li><li>목표 잡으면 오늘 할 일 3개가 바로 나와.</li><li>가입 안 해도 문제 풀기랑 일정 보기는 그대로 돼.</li></ul>';
+    var title = (ex.name || '이 시험') + ' 일정 저장하기';
+    var line = '시험일까지 남은 날과 할 일을 저장해 둘 수 있습니다.';
+    var btn = '목표로 저장';
+    var ul = tok ? '' : '<p>저장하려면 가입이 필요합니다. 일정 보기와 문제 풀기는 가입하지 않아도 됩니다.</p>';
     box.innerHTML = '<div class="xg"><h2>' + esc(title) + '<span class="dd">D-' + left + '</span></h2><p>' + esc(line) + '</p><button type="button" class="b" id="xgb">' + esc(btn) + '</button>' + ul + '</div>';
     document.getElementById('xgb').onclick = function () {
       try { localStorage.setItem('jam_pend', JSON.stringify({ fam: fam.k, eid: id, gdate: ex.date, t: Date.now() })); } catch (e) {}
