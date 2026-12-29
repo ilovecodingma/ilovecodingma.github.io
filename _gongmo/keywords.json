@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-29 17:00",
+ "updated": "2026-12-29 18:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -13551,7 +13551,7 @@
    "expires": ""
   },
   {
-   "query": "2027 입영 일정",
+   "query": "2027 육군 일반병 모집일정",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -13560,7 +13560,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/military-enlistment-2027-date-selection-schedule/",
-   "registered": "2026-11-19",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -13807,19 +13807,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/police-recruitment-2027-quota-guide/",
-   "registered": "2026-12-03",
-   "expires": ""
-  },
-  {
-   "query": "입영 본인선택 3차 결과·4차",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/military-enlistment-2027-date-selection-schedule/",
    "registered": "2026-12-03",
    "expires": ""
   },
@@ -15524,6 +15511,19 @@
    "status": "작성",
    "page": "/money/guide/cheongtak-law-seollal-gift-limit-2027-guide/",
    "registered": "2026-12-09",
+   "expires": ""
+  },
+  {
+   "query": "연말 단체 선물 예산별",
+   "tier": "장기",
+   "signal": [
+    "지식iN",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/guide/year-end-group-gift-ideas-budget-2026/",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
@@ -17971,19 +17971,6 @@
    "expires": ""
   },
   {
-   "query": "공군 일반병 2027 입영월별 인원",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/air-force-technical-specialist-2027-march-recruit-schedule-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "설 상품권 2027 예산",
    "tier": "장기",
    "signal": [
@@ -19622,19 +19609,6 @@
    "expires": ""
   },
   {
-   "query": "병역판정검사 2027",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/military-physical-exam-2027-self-select-jan-7-schedule/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "상비예비군 지원",
    "tier": "장기",
    "signal": [
@@ -20402,7 +20376,7 @@
    "expires": ""
   },
   {
-   "query": "병역판정검사 2027 본인선택",
+   "query": "2027 병역판정검사 신청",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -20411,24 +20385,11 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/military-physical-exam-2027-self-select-jan-7-schedule/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
-   "query": "20세 검사 후 입영 신청",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/military-physical-exam-2027-self-select-jan-7-schedule/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "해군 병 모집 2027년 3월 입영",
+   "query": "공군·해군·해병대 모집 커트라인",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -20437,37 +20398,11 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/air-force-technical-specialist-2027-march-recruit-schedule-guide/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
-   "query": "해병대 병 모집 2027년 3월 입영",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/air-force-technical-specialist-2027-march-recruit-schedule-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "공군 전문기술병 모집 2027년 3월 입영",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/air-force-technical-specialist-2027-march-recruit-schedule-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "육군 기술행정병 2027년 3월 입영",
+   "query": "육군 기술행정병 커트라인",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -20476,20 +20411,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/army-technical-admin-2027-march-recruit-schedule-score-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "모집병 1차 합격 후 일정",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/army-technical-admin-2027-march-recruit-schedule-score-guide/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-29",
    "expires": ""
   },
   {
