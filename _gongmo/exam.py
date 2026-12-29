@@ -116,7 +116,7 @@ def _prep_html(eid, ename=''):
             if any(k and len(k) >= 3 and k in _nm for k in b['kw'].split('|')):
                 lk.append({'t': b['name'], 'u': u}); have.add(u)
         if '/wiki/' not in have:
-            lk.append({'t': '루리위키', 'u': '/wiki/'})
+            lk.append({'t': '위키', 'u': '/wiki/'})
     except Exception:
         pass
     if lk:

@@ -4205,6 +4205,7 @@ MOVED_1229 = {   # 2026-12-29 접수가 끝난 시험 달력 쪽과 가이드로
     **{f'/wiki/military-civilian-2027-exam-schedule/{t}': '/money/guide/military-civilian-2027-exam-schedule-guide/' for t in ('', 'talk/', 'history/', 'r1/')},
     **{f'/exam/mma-select-2027-{n}/': '/money/guide/military-enlistment-2027-date-selection-schedule/' for n in (1, 2, 3)},
     '/ai-trend/': '/news/',
+    '/guide/youth-contest-2026-schedule-guide/': '/guide/novel-contest-2026-winter-deadlines/',
     '/exam/mma-physical-2026/': '/money/guide/military-physical-exam-2027-self-select-jan-7-schedule/',
     '/exam/mma-recruit-army-tech-admin-2027-03/': '/money/guide/army-technical-admin-2027-march-recruit-schedule-score-guide/',
     '/exam/mma-recruit-army-together-2027-03/': '/money/guide/military-enlistment-2027-date-selection-schedule/',
@@ -5078,7 +5079,7 @@ def kin_answer_pages():
         rel = ' · '.join(f'<a href="{E(u)}">{E(t)}</a>' for u, t in a['related'])
         crumbs = CRUMB[a['topic']]
         body = (f'<p class="bc"><a href="/">홈</a> › ' + ' › '.join(f'<a href="{u}">{E(n)}</a>' for n, u in crumbs) + f' › 질문 답변</p><h1>{E(a["h1"])}</h1>'
-                f'<p class="kwn">작성 {a["date"]} · 확인한 내용으로 정리한 답변이야.</p>' + h
+                f'<p class="kwn">작성일 {a["date"]}</p>' + h
                 + (f'<p class="note">{_mdlink(a["note"])}</p>' if a.get('note') else '') + join_cta(a['topic']) + f'<p class="hm-links">{rel}</p>' + GAME_CSS)
         page(a['path'], a['h1'], re.sub(r'\s+', ' ', first)[:150], body, [('루리 줍줍', '/')] + [(n, u) for n, u in crumbs] + [(a['h1'][:40], a['path'])])
         urls.append(a['path'])
@@ -7541,7 +7542,7 @@ def fridge_page():
         chips = ''.join(f'<a href="/fridge/h/{g[0]}/">{g[1]} {E(g[2])}</a>' for g in gs)
         return ('<section class="hl-box"><h2>🌿 건강하게 먹는 포인트</h2>' + (f'<p class="hl-chips">{chips}</p>' if chips else '')
                 + ('<ul>' + ''.join(f'<li>{E(x)}</li>' for x in pts) + '</ul>' if pts else '')
-                + '<p class="hl-note">재료와 조리 과정으로 나눈 참고용 설명이야. 영양 수치는 공식 자료를 확인한 뒤에만 적을게. 질환·알레르기가 있거나 식사 조절이 필요하면 의사·영양사와 상담해.</p></section>')
+                + '<p class="hl-note">재료와 조리 과정으로 나눈 참고용 설명이야. 영양 수치는 공식 자료를 확인한 뒤에만 적을게. 질환·알레르기가 있거나 식사 조절이 필요하면 의사·영양사와 상담하세요.</p></section>')
     FR_EN = _rd('assets/fridge/en.json') or {}   # 영문 보조 표기(본문 한 줄)
     shutil.rmtree(os.path.join(ROOT, 'fridge', 'r'), ignore_errors=True)
     lic = lambda c: (E(c.get('by') or '작가 미상')
@@ -7688,7 +7689,7 @@ def fridge_page():
         quick = [x for x in L_ if x['m'] <= 15]
         oth = ' · '.join(f'<a href="/fridge/c/{s2}/">{i2} {n2}</a>' for s2, k2, i2, n2, _ in FR_CATS if s2 != sl_ and len([y for y in RS if FT.cat(y['n']) == k2]) >= 10)
         facts = (f'{nm_} 레시피 {len(L_)}가지를 조리 시간 짧은 순으로 모았어. 가장 빠른 건 {L_[0]["n"]}({L_[0]["m"]}분)이고 평균 {sum(x["m"] for x in L_) / len(L_):.0f}분 걸려. '
-                 f'이 분야에서 필수 재료로 가장 많이 쓰인 건 {", ".join(f"{g}({c}개)" for g, c in ing_)}야.')
+                 f'이 분야에서 필수 재료로 가장 많이 쓰인 것은 {", ".join(f"{g}({c}개)" for g, c in ing_)}입니다.')
         wk_ = 'cat-' + sl_
         bd = (f'<p class="bc"><a href="/">홈</a> › <a href="/fridge/">레시피</a> › {E(nm_)}</p><h1>{ic_} {E(nm_)} 레시피 모음 — {len(L_)}가지</h1><p class="cat-st">📌 {E(facts)}</p>'
               + f'<div data-rec="cat" data-cat="{E(key_)}" data-n="6">' + ssr(L_[:5]) + '</div>'
@@ -7715,23 +7716,23 @@ def fridge_page():
             continue
         ing_ = _co.Counter(g for x in L_ for g in x['need']).most_common(5)
         avg_ = sum(x['m'] for x in L_) / len(L_)
-        facts = (f'{gn} 기준에 맞는 레시피 {len(L_)}가지를 조리 시간이 짧은 순으로 모았어. 가장 빠른 건 {L_[0]["n"]}({L_[0]["m"]}분), 평균 {avg_:.0f}분이야. '
-                 f'이 목록에서 필수 재료로 많이 쓰인 건 {", ".join(f"{g}({c}개)" for g, c in ing_)}야.')
+        facts = (f'「{gn}」 레시피 {len(L_)}가지를 조리 시간이 짧은 순으로 모았습니다. 가장 빨리 만드는 메뉴는 {L_[0]["n"]}({L_[0]["m"]}분), 평균 {avg_:.0f}분입니다. '
+                 f'이 목록에서 필수 재료로 많이 쓰인 것은 {", ".join(f"{g}({c}개)" for g, c in ing_)}입니다.')
         oth = ' · '.join(f'<a href="/fridge/h/{k2}/">{i2} {n2}</a>' for k2, i2, n2, _, _ in FH.GOALS if k2 != gk and len(HG[k2]) >= 10)
         bd = (f'<p class="bc"><a href="/">홈</a> › <a href="/fridge/">건강 레시피</a> › {E(gn)}</p><h1>{gi} {E(gn)} 집밥 레시피 — {len(L_)}가지</h1>'
               f'<p class="cat-st">📌 {E(facts)}</p>'
-              f'<section class="hl-why"><h2>어떤 기준으로 골랐나?</h2><p>{E(gwhy)}</p><p>영양 성분표를 계산한 목록이 아니라 재료와 조리 과정만 보고 나눈 참고용 분류야. 같은 메뉴도 양념과 먹는 양에 따라 달라지니, 식사 조절이 필요하면 의사·영양사와 상담해.</p></section>'
-              f'<h2>먼저 해 먹어 볼 {E(gn)} 메뉴</h2>' + hl_cards(L_, 12)
-              + f'<h2>전체 {E(gn)} 레시피 (조리 시간순)</h2>' + li(L_).replace('<ul class="fr-rel">', '<ul class="fr-rel" data-fold="15" data-step="30">', 1) + FOLD_TAGS
+              f'<section class="hl-why"><h2>고른 기준</h2><p>{E(gwhy)}</p><p>영양 성분표를 계산한 목록이 아니라 재료와 조리 과정만 보고 나눈 참고용 분류입니다. 같은 메뉴도 양념과 먹는 양에 따라 달라지니, 식사 조절이 필요하면 의사·영양사와 상담하세요.</p></section>'
+              f'<h2>빨리 만들 수 있는 메뉴</h2>' + hl_cards(L_, 12)
+              + f'<h2>전체 레시피 (조리 시간순)</h2>' + li(L_).replace('<ul class="fr-rel">', '<ul class="fr-rel" data-fold="15" data-step="30">', 1) + FOLD_TAGS
               + f'<p class="hm-links">다른 건강 목적: {oth}</p>'
-              + '<a class="lab-cta" href="/fridge/"><b>🧊 냉장고 재료로도 찾을 수 있어</b><span>있는 재료를 고르면 지금 만들 수 있는 메뉴부터 →</span></a>'
+              + '<a class="lab-cta" href="/fridge/"><b>냉장고 재료로 찾기</b><span>있는 재료를 고르면 지금 만들 수 있는 메뉴부터 →</span></a>'
               + '<link rel="stylesheet" href="/assets/fridge/fridge.css?v=15"><link rel="stylesheet" href="/assets/fridge/health.css?v=2">')
         page(f'/fridge/h/{gk}/', f'{gn} 집밥 레시피 {len(L_)}가지 — {gline} ({YR})', f'{gn} 집밥 레시피 {len(L_)}가지. {gwhy}', bd,
              [('루리 줍줍', '/'), ('건강 레시피', '/fridge/'), (gn, f'/fridge/h/{gk}/')])
         urls.append(f'/fridge/h/{gk}/')
-    hl_grid = ('<section class="hl-grid" aria-label="건강 목적별 레시피"><h2>🌿 오늘은 어떻게 먹고 싶어?</h2><div>'
+    hl_grid = ('<section class="hl-grid" aria-label="건강 목적별 레시피"><h2>건강 목적별 레시피</h2><div>'
                + ''.join(f'<a href="/fridge/h/{k}/"><b>{i} {E(n)}</b><span>{E(l)}</span><small>{len(HG[k])}가지</small></a>' for k, i, n, l, _ in FH.GOALS if len(HG[k]) >= 10)
-               + '</div><p class="hl-note">재료와 조리 과정으로 나눈 참고용 분류야. 영양 수치는 공식 자료를 확인한 뒤에만 적어.</p></section>')
+               + '</div><p class="hl-note">재료와 조리 과정으로 나눈 참고용 분류입니다. 영양 수치는 공식 자료를 확인한 뒤에만 적어.</p></section>')
     page('/fridge/', f'건강 집밥 레시피 — 가볍게·단백질·채소 듬뿍 목적별로 고르기 (레시피 {NR}개)', f'가볍게, 단백질 챙기게, 채소 듬뿍, 기름 적게. 건강 목적별로 집밥 레시피 {NR}개를 고르고, 냉장고 재료로도 찾아.',
          f"""<p class="bc"><a href="/">홈</a> › 건강 레시피</p><h1>건강하게 먹는 집밥</h1>
 {hl_grid}<link rel="stylesheet" href="/assets/fridge/health.css?v=2">
@@ -7885,7 +7886,7 @@ def statics(nl, ne):
 <h3>제휴·광고 문의</h3><p>제휴·광고 문의는 <a href="mailto:{PARTNER}">{PARTNER}</a> 로 보내 주세요. 광고·제휴 여부와 관계없이 글의 사실 확인 기준은 같습니다. 협업 제안 형식은 <a href="/collab/">협업 제안하기</a>에 정리했습니다.</p>
 <h2>답할 수 없는 문의</h2><p>세금 신고 대행, 개별 사건의 법률 판단, 지원금 수급 여부 확정, 투자 상담은 하지 않습니다. 세금은 국세상담센터 126, 임금과 근로조건은 고용노동부 1350, 복지 급여는 보건복지상담센터 129, 어느 기관인지 모를 때는 정부민원안내콜센터 110에서 안내합니다.</p>
 <h2>처리 원칙</h2><p>법령, 고시, 공식 공고처럼 근거를 확인할 수 있는 내용만 고칩니다. 개인정보(주민번호·연락처·계좌 등)는 메일 본문에 적지 마세요. 이슈·가이드를 작성하는 방식과 운영자 정보는 <a href="/about/">소개 페이지</a>에서 볼 수 있고, 개인정보 처리 방식은 <a href="/privacy/">개인정보처리방침</a>에 있습니다.</p>
-<p class="note">공개 게시판(GitHub Issues 등)에 남겨도 되지만 개인정보는 올리지 마세요.</p>''', [('루리 줍줍', '/'), ('문의', '/contact/')])
+<h2>답장</h2><p>개인이 운영해 답장이 며칠 걸릴 수 있습니다. 오류 제보는 답장보다 글을 먼저 고칩니다.</p><p class="note">공개 게시판(GitHub Issues 등)에 남겨도 되지만 개인정보는 올리지 마세요.</p>''', [('루리 줍줍', '/'), ('문의', '/contact/')])
     _sub = urllib.parse.quote('[협업제안] 기관/회사명 - 제안 한 줄')
     _body = urllib.parse.quote('1. 누구인지(기관·회사·채널명과 링크):' + chr(10) + '2. 제안하는 협업 종류:' + chr(10) + '3. 하고 싶은 일(한두 문단):' + chr(10) + '4. 일정과 기간:' + chr(10) + '5. 공식 공고·자료 주소:' + chr(10) + '6. 회신받을 연락처:' + chr(10))
     page('/collab/', '협업 제안하기 — 공모전 주최·기관·크리에이터·제휴', '루리 줍줍에 협업을 제안하는 방법: 공모전 주최 기관의 공고 등록, 블로그·카페 위젯 연동, 정보 인용·공동 콘텐츠, 광고 제휴. 제안서에 적을 내용과 우리가 하지 않는 일을 정리했어요.',

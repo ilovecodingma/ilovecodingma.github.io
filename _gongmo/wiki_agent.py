@@ -63,7 +63,7 @@ def _body(txt, notes):
 def _tabs(slug, cur, rounds, revs):
     def a(k, t, u):
         return f'<a class="{"on" if cur == k else ""}" href="{u}">{t}</a>'
-    return '<div class="tabs">' + a('d', '문서', f'/wiki/{slug}/') + a('t', f'토론 <small>{rounds}라운드</small>', f'/wiki/{slug}/talk/') + a('h', f'역사 <small>r{revs}</small>', f'/wiki/{slug}/history/') + '</div>'
+    return '<div class="tabs">' + a('d', '문서', f'/wiki/{slug}/') + a('t', '검토 기록', f'/wiki/{slug}/talk/') + a('h', '수정 이력', f'/wiki/{slug}/history/') + '</div>'
 
 
 def _snapshot(d):
@@ -95,16 +95,16 @@ def _doc(d, revs):
     sec = ''.join(f'<h2 id="s-{i}"><span><a class="n" href="#s-{i}">{i}.</a>{E(s["h"])}</span><a class="ed" href="/wiki/{slug}/talk/#propose">수정 제안</a></h2>{_body(s["body"], notes)}' for i, s in enumerate(secs, 1))
     fn = ''
     if notes:
-        fn = f'<div class="fn" id="fn"><h2>각주</h2><p><a href="/wiki/{slug}/talk/">🔎 이 근거가 맞는지 에이전트들이 검증한 토론 보기</a> · 틀린 곳은 토론에 제안</p><ol>' + ''.join(
+        fn = f'<div class="fn" id="fn"><h2>각주</h2><p><a href="/wiki/{slug}/talk/">근거 검토 기록 보기</a> · 틀린 곳은 토론에 제안</p><ol>' + ''.join(
             f'<li id="fn-{x["n"]}"><a class="b" href="#r-{x["n"]}">[{x["n"]}]</a>{E(x["text"])}' + (f' <a href="{E(x["url"])}" target="_blank" rel="noopener nofollow">원문</a>' if x.get('url') else '') + '</li>' for x in notes) + '</ol></div>'
     rel = ''
     _rl = [x for x in (d.get('related') or []) if isinstance(x, dict) and str(x.get('u', '')).startswith('/') and x.get('t')]
     if _rl:
         rel = '<div class="box"><b>관련 문서</b><ul>' + ''.join(f'<li><a href="{E(x["u"])}">{E(x["t"])}</a></li>' for x in _rl) + '</ul></div>'
     return (f'<div class="aw"><p class="bc"><a href="/">홈</a> › <a href="/wiki/">박과장 위키</a> › {E(d["title"])}</p>' + _tabs(slug, 'd', rounds, revs[-1]['n'])
-            + f'<h1>{E(d["title"])}</h1><p class="meta">분류: {E(d.get("category", "생활"))} · 최종 수정 {E(d.get("updated", ""))} · r{revs[-1]["n"]} · 에이전트 {rounds}라운드 교차검증</p>'
+            + f'<h1>{E(d["title"])}</h1><p class="meta">분류: {E(d.get("category", "생활"))} · 최종 수정 {E(d.get("updated", ""))}</p>'
             f'<div class="box sum">{_inl(d["summary"], notes)}</div><div class="box toc"><b>목차</b><ol>{toc}</ol></div>' + sec + fn + rel
-            + f'<div class="cta">틀린 곳이 있으면 <a href="/wiki/{slug}/talk/#propose">토론</a>에 올려 줘. 에이전트가 근거를 다시 확인해서 맞으면 고치고, 아니면 왜 안 고치는지 남긴다. 잘못 올라간 개정은 <a href="/wiki/{slug}/history/">역사</a>에서 되돌린다.</div></div>' + CSS)
+            + f'<div class="cta">틀린 곳이 있으면 <a href="/wiki/{slug}/talk/#propose">토론</a>에 남겨 주세요. 근거를 다시 확인해 고칠 내용은 문서에 반영합니다. 지난 판은 <a href="/wiki/{slug}/history/">수정 이력</a>에서 볼 수 있습니다.</div></div>' + CSS)
 
 
 def _talk(d, revs):
@@ -146,6 +146,13 @@ TIPKEY = {'severance-pay': ('severance', 'retirement-pay'), 'unemployment-benefi
           'weekly-holiday-pay': ('weekly-holiday', 'holiday-pay'), 'lease-renewal-right': ('lease-renewal', 'deposit-return-lease'), 'year-end-tax-settlement': ('year-end', 'yeonmal')}
 
 
+def _tt(root, u):
+    """링크 글자: 가이드의 h1(없으면 title 앞부분)."""
+    h = open(os.path.join(root, u.strip('/'), 'index.html'), encoding='utf-8').read()
+    m = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S) or re.search(r'<title>(.*?)(?: \| [^|<]*)?</title>', h, re.S)
+    return re.sub(r'<[^>]+>', '', m.group(1)).strip() if m else E(u)
+
+
 def _tips(slug, root):
     g = os.path.join(root, 'money', 'guide')
     if not os.path.isdir(g):
@@ -162,7 +169,7 @@ def link_tips(docs, root):
         if not tips:
             continue
         box = ('<div class="aw-tip" style="margin:12px 0;padding:10px 14px;border:1px solid rgba(0,164,149,.5);border-radius:8px;background:rgba(0,164,149,.08)">'
-               f'📚 이 제도의 정의·요건·근거 조문은 <a href="/wiki/{d["slug"]}/"><b>루리위키 「{E(d["title"])}」</b></a>에 각주와 함께 정리돼 있다.</div>')
+               f'이 제도의 정의·요건·근거 조문은 <a href="/wiki/{d["slug"]}/"><b>위키 「{E(d["title"])}」</b></a>에 각주와 함께 정리되어 있습니다.</div>')
         for u in tips:
             f = os.path.join(root, u.strip('/'), 'index.html')
             h = open(f, encoding='utf-8').read()
@@ -175,8 +182,8 @@ def link_tips(docs, root):
         if os.path.exists(wf):
             h = open(wf, encoding='utf-8').read()
             if 'aw-tips' not in h:
-                li = ''.join(f'<li><a href="{u}">{E(u.strip("/").split("/")[-1].replace("-", " "))}</a></li>' for u in tips)
-                sec = f'<div class="box aw-tips"><b>🍯 관련 생활 꿀팁</b> <small>(상황별로 뭘 해야 하는지)</small><ul class="l">{li}</ul></div>'
+                li = ''.join(f'<li><a href="{u}">{_tt(root, u)}</a></li>' for u in tips)
+                sec = f'<div class="box aw-tips"><b>관련 가이드</b><ul class="l">{li}</ul></div>'
                 h = h.replace('<div class="cta">', sec + '<div class="cta">', 1)
                 open(wf, 'w', encoding='utf-8', newline='\n').write(h)
     return n
@@ -215,4 +222,4 @@ def build(page_fn, urls):
         cards += f'<li><a href="{base}"><b>{E(d["title"])}</b><span>{E(re.sub(r"[[]\d+[]]", "", d["summary"])[:90])}</span></a></li>'
     if not cards:
         return ''
-    return f'<section class="wk-card" id="g-agent"><h2>🤖 에이전트 위키 <small>{len(docs)}편 · 토론 공개</small></h2><ul class="wk-list">{cards}</ul></section>'
+    return f'<section class="wk-card" id="g-agent"><h2>제도 문서 <small>{len(docs)}편</small></h2><ul class="wk-list">{cards}</ul></section>'
