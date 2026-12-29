@@ -13,8 +13,8 @@ GROUPS = [
   ('year-end-simplified-data-dependent-consent', '부모님과 자녀 자료를 받는 동의 방법'), ('year-end-tax-2027-changes', '이번 정산에서 바뀐 공제'), ('year-end-tax-preview-service-hometax-guide', '환급액을 미리 보는 방법')]),
  ('공제 항목별로 확인하기', '금액이 큰 항목부터 요건을 맞춰 봅니다.', [
   ('year-end-dependents-deduction-criteria', '부양가족의 나이와 소득 기준'), ('additional-personal-deduction-senior-disabled-single-parent', '경로우대·장애인·한부모 추가공제'), ('child-tax-credit', '자녀 나이별 세액공제'),
-  ('credit-card-income-deduction-rate-limit-year-end-2026', '카드는 총급여 25%를 넘긴 금액부터'), ('medical-expense-tax-deduction-year-end', '의료비 공제'), ('medical-expense-couple-who-claims', '맞벌이 부부의 의료비는 누가 받나'),
-  ('wolse-tax-credit', '월세 세액공제'), ('pension-savings-credit', '연금저축과 IRP'), ('year-end-donation-deduction-guide', '기부금'), ('k-pass-refund-vs-year-end-transit-deduction-overlap-guide', 'K-패스 환급과 대중교통 공제')]),
+  ('credit-card-income-deduction-rate-limit-year-end-2026', '카드는 총급여 25%를 넘긴 금액부터'), ('medical-expense-tax-deduction-year-end', '총급여 3%를 넘긴 병원비부터'), ('medical-expense-couple-who-claims', '맞벌이 부부의 의료비는 누가 받나'),
+  ('wolse-tax-credit', '소득과 집 크기 조건, 돌려받는 비율'), ('pension-savings-credit', '연금저축과 IRP의 한도'), ('year-end-donation-deduction-guide', '기부금 종류별 비율과 한도'), ('k-pass-refund-vs-year-end-transit-deduction-overlap-guide', 'K-패스 환급과 대중교통 공제')]),
  ('돌려받거나 더 낼 때', '결과는 결정세액과 이미 뗀 세금의 차이입니다.', [
   ('year-end-tax-refund-check-payment-date', '환급금이 들어오는 날과 조회'), ('year-end-settlement-calculation-order-decision-tax-2026', '환급액이 정해지는 순서'), ('earned-income-deduction-table-2026-year-end-guide', '총급여별 근로소득공제 표'),
   ('year-end-additional-tax-installment-feb-april-2027', '추가로 낼 세금을 나눠 내는 조건'), ('salary-withholding-tax-rate-adjust-80-120-percent-2027', '매달 떼는 세금을 줄이거나 늘리기')]),
@@ -31,8 +31,8 @@ def body(names):
          + ''.join(f'<tr><td>{E(a)}</td><td>{E(c)}</td></tr>' for a, c in DATES) + '</tbody></table></div>'
          f'<p class="g-calc"><span>총급여와 쓴 돈을 넣으면 돌려받을지 미리 볼 수 있습니다.</span><a href="{CALC}">내 연말정산 계산하기</a></p>')
     for h, d, l in GROUPS:
-        li = ''.join(f'<li><a href="/money/guide/{s}/"><b>{E(names[s])}</b><span>{E(t)}</span></a></li>' for s, t in l if s in names)
-        if li: b += f'<h2>{E(h)}</h2><p>{E(d)}</p><ul class="hm-nl">{li}</ul>'
+        li = ''.join(f'<li><a href="/money/guide/{s}/"><b>{E(names[s])}</b></a><br>{E(t)}</li>' for s, t in l if s in names)
+        if li: b += f'<h2>{E(h)}</h2><p>{E(d)}</p><ul class="gm-l">{li}</ul>'
     return b, n
 if __name__ == '__main__':
     import json, os
