@@ -70,7 +70,7 @@ EV_KIND = {'event': '이벤트', 'sweepstakes': '추첨 경품', 'quiz': '퀴즈
            'sns_tag_required': '친구 태그', 'sns_story_required': '스토리 공유', 'sns_capture': '캡처 인증', 'sns_form_only': '폼 응모',
            'sns_comment+form': '댓글+폼', 'sns_purchase': '구매 인증', 'sns_region': '지역 한정', 'sns_other': 'SNS 이벤트'}
 
-COMM_TAGS_TPL = '<link rel="stylesheet" href="/assets/community/comm.css?v=18"><script defer src="/assets/community/comm.js?v=39"></script><script defer src="/assets/community/crew.js?v=2"></script>'
+COMM_TAGS_TPL = '<link rel="stylesheet" href="/assets/community/comm.css?v=18"><script defer src="/assets/community/comm.js?v=40"></script><script defer src="/assets/community/crew.js?v=2"></script>'
 GTAG = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4248498719773262" crossorigin="anonymous"></script>\n'
         '<script async src="https://www.googletagmanager.com/gtag/js?id=G-G9BPFF95GY"></script>\n'
         "<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(location.hostname!=='sungprofile.cloud')window['ga-disable-G-G9BPFF95GY']=true;gtag('config','G-G9BPFF95GY');</script>")
@@ -4326,6 +4326,11 @@ def kin_guides():
         _wc = watch_cta(g['slug']) or _exam_cta(g['slug'])
         if _wc:   # 첫 답 바로 뒤
             secs = secs.replace('</section>', '</section>' + _wc, 1)
+        try:   # 2026-12-29 직접 계산하기·문제 풀기 한 칸(calc_link.py) — 첫 답 바로 위
+            import calc_link as _CL
+            secs = _CL.box(g) + secs
+        except Exception as _e:
+            print('계산기 칸 실패(글은 계속)', g['slug'], repr(_e)[:80])
         if _unf_g:
             secs += ('<details class="gs-un" style="margin:20px 0 8px;border:1px solid var(--bd,#e2e8f0);border-radius:12px;padding:0 16px"><summary style="cursor:pointer;padding:12px 0;min-height:44px;font-weight:700">'
                      f'이 글에서 확인하지 못한 것</summary>{_unf_g}</details>')
@@ -4375,7 +4380,7 @@ def kin_guides():
                 + _g_appendix(g)
                 + selfdev_block(g['slug'], g.get('title',''))
                 + (f'<aside class="say"><img src="/assets/ruri/o_det_think_s.webp" width="56" height="77" alt="루리" loading="lazy"><div class="bub"><b>루리의 한마디</b><div>{E(g["lury_note"])}</div></div></aside>' if g.get('lury_note') else '')
-                + f'<p class="hm-links">{rel + " · " if rel else ""}<a href="/money/guide/">다른 생활 돈 가이드</a></p>' + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=11">' + (f'<script defer src="{E(g["script"])}"></script>' if g.get('script') else ''))
+                + f'<p class="hm-links">{rel + " · " if rel else ""}<a href="/money/guide/">다른 생활 돈 가이드</a></p>' + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=12">' + (f'<script defer src="{E(g["script"])}"></script>' if g.get('script') else ''))
         _og_g = og_art('guide', g['slug'], _dt_og(g['h1']), '생활 가이드 · ' + g['name'])
         _art_g = {'@context': 'https://schema.org', '@type': 'Article', 'headline': g['title'][:110], 'description': g['desc'], 'inLanguage': 'ko',
                   'mainEntityOfPage': SITE + f'/money/guide/{g["slug"]}/', 'image': SITE + _og_g,
@@ -4412,6 +4417,13 @@ def kin_guides():
     for _hk, _hn, _hi, _hp, _hd in GUIDE_HUBS:
         _hgl = [g_ for g_ in guides_shown(G) if re.search(_hp, g_['slug'])]
         if len(_hgl) < 3:
+            continue
+        if _hk == 'year-end':   # 2026-12-29 날짜 순서·상황별로 나눈 본문(hub_yearend.py)
+            import hub_yearend as _HY
+            _hyb, _hyn = _HY.body({x['slug']: x['name'] for x in G})
+            page('/money/guide/hub/year-end/', _HY.TITLE, _HY.DESC, _hyb + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=12">' + join_cta('apply'), [('홈', '/'), ('생활 가이드', '/money/guide/'), ('연말정산', '/money/guide/hub/year-end/')])
+            urls.append('/money/guide/hub/year-end/')
+            _hub_cards += f'<a class="mg-jc" href="/money/guide/hub/year-end/"><i>{_hi}</i><b>{_hn}</b><span>{_hyn}편 · {E(_hd[:40])}</span></a>'
             continue
         _hli = ''.join(f'<li><a href="/money/guide/{g_["slug"]}/"><b>{E(g_["h1"])}</b><span>{E(_sum3(g_["lead"]).replace("<li>", "").replace("</li>", " ")[:90] if False else re.sub(r"\s+", " ", g_["lead"])[:90])}…</span></a></li>' for g_ in _hgl[::-1])
         _hp_ = f'/money/guide/hub/{_hk}/'
@@ -7901,16 +7913,18 @@ def statics(nl, ne):
 <h2>5. 처리 위탁과 보관</h2><p>사이트는 GitHub Pages로 호스팅되며, 호스팅 제공자가 보안 목적으로 접속 로그(IP 주소 등)를 처리할 수 있습니다. 회원·알림·방문 집계 데이터는 Cloudflare(Workers, D1)에 저장합니다. 방문 집계는 통계 외의 목적으로 쓰지 않습니다.</p>
 <h2>6. 외부 링크와 제휴 링크</h2><p>공모전 공식 공고나 기사 원문 링크를 누르면 해당 사이트로 이동하며, 그 사이트의 개인정보처리방침이 적용됩니다. 일부 페이지의 쇼핑 링크는 쿠팡 파트너스 활동의 일환으로, 링크를 통해 구매가 이뤄지면 운영자가 수수료를 받을 수 있습니다(이용자 가격은 달라지지 않습니다). 쿠팡으로 이동하면 쿠팡의 쿠키·개인정보처리방침이 적용됩니다.</p>
 <h2>7. 문의</h2><p>개인정보 관련 문의·삭제 요청: <a href="mailto:{MAIL}">{MAIL}</a> (운영자 Seongsang Park). <a href="/contact/">문의</a> 페이지도 이용할 수 있습니다.</p><p class="note">시행일: 2026-10-16 · 개정: 2026-10-18 (광고 쿠키 해제 방법, 방문 집계·알림 구독 항목 추가)</p>''', [('루리 줍줍', '/'), ('개인정보처리방침', '/privacy/')])
-    page('/terms/', '이용약관', '루리 줍줍 이용약관: 서비스 범위, 자동 정리 정보의 정확성과 면책, 법률·세무·투자 조언이 아님, 저작권·인용, 이용 규칙, 광고·제휴 링크 안내.',
-         '''<h1>이용약관</h1><p>이 약관은 루리 줍줍(sungprofile.cloud)의 이용 조건과 운영자·이용자의 권리·책임을 정합니다. 사이트를 이용하면 약관에 동의한 것으로 봅니다.</p>
-<h2>1. 서비스 내용</h2><p>루리 줍줍은 공개된 공모전·지원사업·이벤트 공고와, 이슈·생활 가이드·계산기 같은 설명 글을 정리해 소개하는 무료 정보 서비스입니다. 공모전의 주최·심사·시상에는 관여하지 않습니다.</p>
-<h2>2. 정보의 정확성</h2><p>마감일·상금·응모 자격 등은 공고 원문에서 자동으로 정리한 값으로 오류가 있을 수 있습니다. 응모·신청 전 반드시 주최 측 공식 공고를 확인해야 하며, 사이트 정보만 믿고 응모해 생긴 불이익에 대해 운영자는 책임지지 않습니다. 오류를 알려 주시면 확인 후 고치고 <a href="/corrections/">정정 기록</a>에 남깁니다.</p>
-<h2>3. 전문 조언이 아닙니다</h2><p>이슈·가이드·계산기 결과는 공개된 자료를 정리한 일반 정보이며 법률·세무·의료·투자 자문이 아닙니다. 개인 상황에 따른 판단은 공식 기관이나 전문가에게 확인하세요. 뉴스·소문은 보도된 사실과 확인되지 않은 내용을 구분해 적지만, 이후 보도로 달라질 수 있습니다.</p>
-<h2>4. 저작권과 인용</h2><p>각 공모전 공고와 인용된 보도의 저작권은 원저작자에 있습니다. 루리 줍줍은 요약 정보와 출처 링크만 제공하고, 직접 작성한 글과 그림의 저작권은 운영자에게 있습니다. 출처를 밝힌 짧은 인용은 허용하지만 전문 복제와 상업적 재배포는 허용하지 않습니다. 게재를 원하지 않는 주최 측은 <a href="/contact/">문의</a>로 요청하시면 삭제합니다.</p>
-<h2>5. 이용 규칙</h2><p>이용자는 서비스를 자동화로 과도하게 수집하거나, 서비스 운영을 방해하거나, 타인의 정보를 도용·비방하는 데 쓰면 안 됩니다. 댓글·커뮤니티 기능에서 불법·광고성·개인정보 노출 게시물은 예고 없이 삭제할 수 있습니다.</p>
-<h2>6. 개인정보</h2><p>개인정보는 <a href="/privacy/">개인정보처리방침</a>에 따라 처리합니다.</p>
-<h2>7. 광고와 제휴 링크</h2><p>사이트 운영을 위해 Google AdSense 광고를 게재하고, 일부 링크는 쿠팡 파트너스 활동의 일환으로 수수료를 받을 수 있습니다. 광고와 제휴 여부는 글의 사실 확인 기준에 영향을 주지 않습니다.</p>
-<h2>8. 약관 변경</h2><p>약관을 바꾸면 이 페이지에 시행일과 함께 게시합니다.</p><p class="note">시행일: 2026-10-16 · 최종 개정: 2026-11-04</p>''', [('루리 줍줍', '/'), ('이용약관', '/terms/')])
+    page('/terms/', '이용약관', '가난한 박과장 이용약관입니다. 서비스 범위, 회원 가입과 탈퇴, 메일 알림 신청과 해지, 정보의 정확성, 저작권과 인용, 이용 규칙, 광고와 제휴 링크를 정했습니다.',
+         '''<h1>이용약관</h1><p>이 약관은 가난한 박과장(sungprofile.cloud)을 이용하는 조건과 운영자, 이용자의 권리와 책임을 정합니다. 사이트를 이용하면 약관에 동의한 것으로 봅니다.</p>
+<h2>1. 서비스 내용</h2><p>가난한 박과장은 급여, 4대보험, 세금, 복지 제도와 시험 일정을 법령과 공식 공고에서 찾아 정리하는 무료 정보 서비스입니다. 계산기와 문제은행, 공모전과 지원금 목록, 회원 메일 알림도 함께 제공합니다. 정부나 공공기관이 운영하는 사이트가 아니며, 신청을 대신 받거나 처리하지 않습니다.</p>
+<h2>2. 회원 가입과 탈퇴</h2><ul class="chk"><li>글, 계산기, 문제은행은 가입하지 않아도 이용할 수 있습니다.</li><li>메일 알림, 시험 목표 저장, 댓글처럼 기록이 남는 기능은 카카오나 구글 계정으로 가입한 뒤 이용합니다.</li><li>가입과 이용에는 돈이 들지 않습니다.</li><li>회원은 언제든 탈퇴할 수 있습니다. 로그인한 뒤 화면 오른쪽 위의 이름을 누르고 「회원 탈퇴」를 고르면 계정과 작성한 글, 저장한 정보가 삭제됩니다.</li></ul>
+<h2>3. 메일 알림</h2><p>회원이 직접 고른 주제만 메일로 보냅니다. 시험 접수일과 시험일, 확정된 금액과 일정, 신고 마감이 대상입니다. 받을 주소와 주제는 <a href="/me/">내 공간</a>에서 바꾸거나 해지할 수 있습니다. 메일이 늦거나 닿지 않을 수 있으므로 마감일은 공식 공고에서 함께 확인해야 합니다.</p>
+<h2>4. 정보의 정확성</h2><p>글에는 확인일과 공식 출처를 적습니다. 제도와 금액은 확인일 뒤에 바뀔 수 있고, 공모전과 지원금 목록은 공고를 프로그램으로 모은 것이라 오류가 있을 수 있습니다. 신청이나 납부 전에는 담당 기관의 안내를 확인해 주세요. 사이트의 정보만 보고 결정해 생긴 손해는 운영자가 책임지지 않습니다. 틀린 곳을 알려 주시면 근거를 확인해 고치고 <a href="/corrections/">정정 기록</a>에 남깁니다.</p>
+<h2>5. 전문 조언이 아닙니다</h2><p>글과 계산기 결과는 공개된 자료를 정리한 일반 정보이며 법률, 세무, 의료, 투자 자문이 아닙니다. 개인 사정에 따른 판단은 담당 기관이나 전문가에게 확인하세요.</p>
+<h2>6. 저작권과 인용</h2><p>공고와 보도의 저작권은 원저작자에게 있고, 사이트가 만든 글과 표, 그림의 저작권은 운영자에게 있습니다. 출처를 밝힌 짧은 인용은 허용하지만 전문 복제와 상업적 재배포는 허용하지 않습니다. 공고를 싣지 않기를 원하는 주최 측은 <a href="/contact/">문의</a>로 알려 주시면 삭제합니다.</p>
+<h2>7. 이용 규칙</h2><ul class="chk"><li>자동화 프로그램으로 과도하게 수집하거나 서비스 운영을 방해하지 않습니다.</li><li>다른 사람의 정보를 도용하거나 비방하지 않습니다.</li><li>불법 게시물, 광고 게시물, 개인정보가 드러난 댓글은 미리 알리지 않고 삭제할 수 있습니다.</li></ul>
+<h2>8. 개인정보</h2><p>개인정보는 <a href="/privacy/">개인정보처리방침</a>에 따라 처리합니다.</p>
+<h2>9. 광고와 제휴 링크</h2><p>운영비를 마련하려고 광고를 싣고, 일부 링크는 쿠팡 파트너스 활동의 일환으로 수수료를 받을 수 있습니다. 이용자가 내는 가격은 달라지지 않으며, 광고와 제휴는 글의 내용에 영향을 주지 않습니다.</p>
+<h2>10. 약관 변경</h2><p>약관을 바꾸면 이 페이지에 시행일과 함께 게시합니다.</p><p class="note">시행일: 2026-10-16 · 최종 개정: 2026-12-29 (회원, 메일 알림 항목 추가)</p>''', [('가난한 박과장', '/'), ('이용약관', '/terms/')])
 
 
 NEW_URLS = []
