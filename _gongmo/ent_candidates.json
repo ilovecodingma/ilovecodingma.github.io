@@ -1,50 +1,16 @@
 {
- "at": "2026-12-30 22:30",
- "nitems": 516,
+ "at": "2026-12-30 23:30",
+ "nitems": 517,
  "cands": [
   {
-   "kw": "연예대상",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 55,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
-     "link": "https://www.yna.co.kr/view/AKR20261227002000005"
-    },
-    {
-     "src": "한겨레",
-     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
-     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
-    },
-    {
-     "src": "한겨레",
-     "title": "연예대상은 시들한데…실내화 신고 수다 떤 ‘핑계고’ 시상식 돌풍 비결",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293979.html"
-    }
-   ]
-  },
-  {
    "kw": "대상",
-   "nsrc": 6,
+   "nsrc": 7,
    "srcs": [
     "뉴시스",
     "동아일보",
     "세계일보",
     "연합뉴스",
+    "조선일보",
     "한겨레",
     "한국경제"
    ],
@@ -73,17 +39,17 @@
    ]
   },
   {
-   "kw": "김연경",
+   "kw": "연예대상",
    "nsrc": 6,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "동아일보",
-    "세계일보",
     "연합뉴스",
+    "조선일보",
     "한겨레",
     "한국경제"
    ],
-   "n": 7,
+   "n": 59,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -91,9 +57,9 @@
      "link": "https://www.yna.co.kr/view/AKR20261230003800005"
     },
     {
-     "src": "동아일보",
-     "title": "[종합] 김연경 ‘MBC 방송연예대상’ 대상 영예, ‘배구 여제 예능도 접수’",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135288783/1"
+     "src": "연합뉴스",
+     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
+     "link": "https://www.yna.co.kr/view/AKR20261227002000005"
     },
     {
      "src": "한겨레",
@@ -101,9 +67,9 @@
      "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
     },
     {
-     "src": "한국경제",
-     "title": "[포토+] 코트를 뜨겁게 달군 '원더독스' 김연경 감독과 선수들 (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299552H"
+     "src": "한겨레",
+     "title": "연예대상은 시들한데…실내화 신고 수다 떤 ‘핑계고’ 시상식 돌풍 비결",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293979.html"
     }
    ]
   },
@@ -139,6 +105,41 @@
      "src": "SBS",
      "title": "13년 만에 역주행인데…베스티 '연애의 조건', 해외 음원 무단 유통 피해",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916333&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "김연경",
+   "nsrc": 6,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
+     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "[종합] 김연경 ‘MBC 방송연예대상’ 대상 영예, ‘배구 여제 예능도 접수’",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135288783/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
+     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 코트를 뜨겁게 달군 '원더독스' 김연경 감독과 선수들 (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299552H"
     }
    ]
   },
@@ -220,7 +221,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 8,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -279,36 +280,70 @@
    ]
   },
   {
-   "kw": "결국",
+   "kw": "올해의",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
-    "동아일보",
+    "연합뉴스",
     "조선일보",
-    "한국경제",
+    "한겨레",
     "헤럴드경제"
    ],
    "n": 8,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "“부모가 된 느낌” 이찬원, 2살 터울 친동생 공무원 합격에 결국 눈물",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135290041/1"
+     "src": "연합뉴스",
+     "title": "'호프' '가능한 사랑', 佛 르몽드 선정 올해의 영화",
+     "link": "https://www.yna.co.kr/view/AKR20261228002400085"
+    },
+    {
+     "src": "한겨레",
+     "title": "[2026 올해의 책②] AI 빛과 그림자 속에서도 반짝인 번역서 10권 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1293774.html"
+    },
+    {
+     "src": "한겨레",
+     "title": "[2026 올해의 책①] 사람과 사회에 주목한 국내서 10권 [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1293772.html"
+    },
+    {
+     "src": "한겨레",
+     "title": "아깝다, 올해의 이 책! [.txt]",
+     "link": "https://www.hani.co.kr/arti/culture/book/1293771.html"
+    }
+   ]
+  },
+  {
+   "kw": "아이유",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261230178100005"
     },
     {
      "src": "동아일보",
-     "title": "“그렇게 나쁜 짓 한 적 없다”던 하츠웨이브 하기와…결국 사실무근 판명",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135290271/1"
+     "title": "아이유, 직접 쓴 가사 어땠길래…컴백 5일 앞두고 KBS 부적격 판정",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135291492/1"
     },
     {
      "src": "동아일보",
-     "title": "결국 돌아선 엑소·첸백시…내년 1월 완전한 남남으로",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135290233/1"
+     "title": "지성vs공효진vs아이유 ‘MBC 연기대상’ 누굴까, 오늘 개최",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135289527/1"
     },
     {
-     "src": "동아일보",
-     "title": "“결국 지나가는 거였다” 강성연, ♥의사 남편에 기댄 채 환한 미소",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135288655/1"
+     "src": "헤럴드경제",
+     "title": "아이유, 6년 만에 지상파 음악방송 출연키로",
+     "link": "https://biz.heraldcorp.com/article/10984688"
     }
    ]
   },
@@ -381,70 +416,36 @@
    ]
   },
   {
-   "kw": "미소",
+   "kw": "결국",
    "nsrc": 5,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "세계일보",
     "조선일보",
-    "한국경제"
+    "한국경제",
+    "헤럴드경제"
    ],
    "n": 7,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "“결국 지나가는 거였다” 강성연, ♥의사 남편에 기댄 채 환한 미소",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135288655/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 허경환, '예비 신랑의 멋진 미소' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299566H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토] 폴킴, '부드러운 미소~' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612273359H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토] 장항준-윤종신-유재석, '기분 좋은 미소' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612263332H"
-    }
-   ]
-  },
-  {
-   "kw": "아이유",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261230178100005"
+     "title": "“부모가 된 느낌” 이찬원, 2살 터울 친동생 공무원 합격에 결국 눈물",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135290041/1"
     },
     {
      "src": "동아일보",
-     "title": "아이유, 직접 쓴 가사 어땠길래…컴백 5일 앞두고 KBS 부적격 판정",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135291492/1"
+     "title": "“그렇게 나쁜 짓 한 적 없다”던 하츠웨이브 하기와…결국 사실무근 판명",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135290271/1"
     },
     {
      "src": "동아일보",
-     "title": "지성vs공효진vs아이유 ‘MBC 연기대상’ 누굴까, 오늘 개최",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135289527/1"
+     "title": "결국 돌아선 엑소·첸백시…내년 1월 완전한 남남으로",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135290233/1"
     },
     {
-     "src": "헤럴드경제",
-     "title": "아이유, 6년 만에 지상파 음악방송 출연키로",
-     "link": "https://biz.heraldcorp.com/article/10984688"
+     "src": "한국경제",
+     "title": "첸백시, 결국 엑소서 OUT…\"내년 1월 8일부터 멤버 아냐\"",
+     "link": "https://www.hankyung.com/article/2026123005387"
     }
    ]
   },
@@ -558,8 +559,13 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토+] 차태현-전현무-주우재, '멋진 세 MC' (SBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612302218H"
+    },
     {
      "src": "한국경제",
      "title": "[포토+] 장도연-전현무-미나미, '저희가 오늘의 MC입니다' (MBC 방송연예대상)",
@@ -574,11 +580,6 @@
      "src": "헤럴드경제",
      "title": "“좋은 예능인 아니었다”…전현무, 소감 논란에 결국 ‘90도 사과’",
      "link": "https://biz.heraldcorp.com/article/10983487"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"사과 그만하고 싶다\" 고개 숙인 전현무…'아이파크삼성'은 78억 고가 행진",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928941"
     }
    ]
   },
@@ -616,68 +617,35 @@
    ]
   },
   {
-   "kw": "유재석",
+   "kw": "가인",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "[포토] 장항준-윤종신-유재석, '기분 좋은 미소' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612263332H"
-    },
-    {
-     "src": "SBS",
-     "title": "'동갑내기' 유재석·김원희 티키타카…'틈만나면', 2주 연속 시즌 최고 시청률",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915746&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "유재석, 김원희 21년 전 결혼식 떠올리며 \"아비규환이었다\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928749"
-    },
-    {
-     "src": "뉴시스",
-     "title": "유재석, 결국 AI 유료 구독…\"답답해서 안 되겠더라\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929003"
-    }
-   ]
-  },
-  {
-   "kw": "최초",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레"
+    "동아일보",
+    "세계일보",
+    "조선일보"
    ],
    "n": 7,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
+     "src": "동아일보",
+     "title": "가인, 활동 중단 후 호프집서 주 6일 근무…홀·배달 주문까지",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135294842/1"
     },
     {
-     "src": "한겨레",
-     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
-     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
-    },
-    {
-     "src": "SBS",
-     "title": "라이즈, K팝 최초 일본 윈터컵 결승전 무대 올랐다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915865&plink=RSSLINK&cooper=RSSREADER"
+     "src": "세계일보",
+     "title": "조권·가인, 17년 만에 ‘아담부부’ 재회…“살아있어 줘서 고마워요”",
+     "link": "https://www.segye.com/newsView/20261230507879"
     },
     {
      "src": "뉴시스",
-     "title": "라이즈, 日 '윈터컵 2026' 결승 하프타임 무대…K-팝 최초",
-     "link": "https://www.newsis.com/view/NISX20261230_0003930223"
+     "title": "\"내 대본엔 없었는데\"…서인영·가인, 10년 만에 밝힌 '라스' 갈등의 전말",
+     "link": "https://www.newsis.com/view/NISX20261230_0003930227"
+    },
+    {
+     "src": "뉴시스",
+     "title": "조권·가인 17년 만에 재혼 \"살아있어줘서 고마워요\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928965"
     }
    ]
   },
@@ -744,6 +712,39 @@
      "src": "SBS",
      "title": "SM, 첸백시 전속계약 종료 공식화…\"내년 1월 8일부터 엑소 멤버 아냐\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916008&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "최초",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
+     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
+    },
+    {
+     "src": "한겨레",
+     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
+     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
+    },
+    {
+     "src": "SBS",
+     "title": "라이즈, K팝 최초 일본 윈터컵 결승전 무대 올랐다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915865&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "라이즈, 日 '윈터컵 2026' 결승 하프타임 무대…K-팝 최초",
+     "link": "https://www.newsis.com/view/NISX20261230_0003930223"
     }
    ]
   },
@@ -913,6 +914,72 @@
    ]
   },
   {
+   "kw": "미모",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토+] 눈부신 미모 뽐내는 '골때녀' (SBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612302303H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 있지 류진 완벽한 미모'",
+     "link": "https://www.segye.com/newsView/20261230514820"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'방부제 미모' 64세 서정희, 한겨울에 수영 \"62세에 시작\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929535"
+    },
+    {
+     "src": "조선일보",
+     "title": "'미스코리아 진' 이하늬, 여전한 미모···송혜교·설현 母 역할 이해 가",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/30/MZSTOYLDGAZTQMDEGNRTEZBUGE/"
+    }
+   ]
+  },
+  {
+   "kw": "미소",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토+] 허경환, '예비 신랑의 멋진 미소' (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299566H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토] 폴킴, '부드러운 미소~' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612273359H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 있지 류진 '화사한 미소'",
+     "link": "https://www.segye.com/newsView/20261230514743"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'재혼' 강성연, 훌쩍 큰 두 아들 사이에서 밝은 미소",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929429"
+    }
+   ]
+  },
+  {
    "kw": "효연",
    "nsrc": 4,
    "srcs": [
@@ -979,7 +1046,7 @@
    ]
   },
   {
-   "kw": "이소라",
+   "kw": "정오의",
    "nsrc": 4,
    "srcs": [
     "세계일보",
@@ -1045,7 +1112,7 @@
    ]
   },
   {
-   "kw": "정오의",
+   "kw": "이소라",
    "nsrc": 4,
    "srcs": [
     "세계일보",
@@ -1243,98 +1310,35 @@
    ]
   },
   {
-   "kw": "방송연예",
-   "nsrc": 3,
+   "kw": "소감",
+   "nsrc": 4,
    "srcs": [
-    "동아일보",
-    "세계일보",
-    "한국경제"
-   ],
-   "n": 17,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[종합] 김연경 ‘MBC 방송연예대상’ 대상 영예, ‘배구 여제 예능도 접수’",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135288783/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 구자욱, '멋진 모습으로 시상식 나들이' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612309586H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 김간지-김민경-허키 시바세키, '시상하러 왔어요~' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612309576H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 베스티 강혜연-다혜, '눈부신 미모에 시선강탈' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612309572H"
-    }
-   ]
-  },
-  {
-   "kw": "드레스",
-   "nsrc": 3,
-   "srcs": [
+    "SBS",
     "뉴시스",
     "조선일보",
-    "한국경제"
+    "헤럴드경제"
    ],
-   "n": 9,
+   "n": 4,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "[포토] 박소현 아나운서, '우아한 드레스 자태 뽐내며' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612273361H"
+     "src": "헤럴드경제",
+     "title": "“좋은 예능인 아니었다”…전현무, 소감 논란에 결국 ‘90도 사과’",
+     "link": "https://biz.heraldcorp.com/article/10983487"
+    },
+    {
+     "src": "SBS",
+     "title": "트로피만 들고 말없이 퇴장…김민, 전현무도 당황한 초유의 '묵언 소감'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916116&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "최현석 딸 최연수, 출산 후 16㎏ 빼고 드레스 자태",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929119"
+     "title": "올해의예능인 하하, 아내 향한 애틋한 수상 소감 \"네가 날 만들어줬어\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928518"
     },
     {
      "src": "조선일보",
-     "title": "[사진]이현이, '명불허전 드레스'",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/30/G4YTSOLBHE3GKMBUHA3GGZJWGA/"
-    },
-    {
-     "src": "조선일보",
-     "title": "[사진]마시마 유, '시선 사로잡는 드레스 자태'",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/30/MUZGIOJSMRSGGNZXGA3GKNLFMQ/"
-    }
-   ]
-  },
-  {
-   "kw": "눈물",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "“부모가 된 느낌” 이찬원, 2살 터울 친동생 공무원 합격에 결국 눈물",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135290041/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "신동은 눈물, 승관은 “날 두고 가지 마요”…무슨 일? (대탈출)",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135289160/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "김용빈 끝내 눈물 쏟았다…박지현까지 울컥 (미스터트롯4)",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135288870/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘탑과 대마초’ 한서희, 출소 3년 만에 눈물 고백…“필로폰 투약 제일 후회”",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135288678/1"
+     "title": "오정세, PD들이 뽑은 ‘올해의 배우상’ 소감…“현장에선 예뻐해주시진 않는데” 폭소 [핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/30/MMYDOZBRGNTGKM3BMU4GCMLFMY/"
     }
    ]
   }
