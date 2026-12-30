@@ -1,15 +1,34 @@
 {
- "date": "2026-12-30",
- "updated": "2026-12-30 23:50",
+ "date": "2026-12-31",
+ "updated": "2026-12-31 01:50",
  "sites": 11,
- "npost": 2381,
+ "npost": 2404,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "인스티즈",
-   "np": 14,
-   "nc": 919,
+   "np": 13,
+   "nc": 1017,
    "topics": [
+    {
+     "t": "당황스러운 충남대 학생총회 자유발언........",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 189,
+     "issue_np": 3,
+     "issue_nc": 189,
+     "kw": [
+      "학생",
+      "총회",
+      "자유",
+      "충남대"
+     ],
+     "top_post": {
+      "t": "당황스러운 충남대 학생총회 자유발언........",
+      "u": "https://www.instiz.net/pt/7941777?green=1",
+      "nc": 189
+     }
+    },
     {
      "t": "ai로 전화예약하는게 왜 민폐인지",
      "nsite": 4,
@@ -30,25 +49,6 @@
      }
     },
     {
-     "t": "당황스러운 충남대 학생총회 자유발언........",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 122,
-     "issue_np": 3,
-     "issue_nc": 122,
-     "kw": [
-      "학생",
-      "총회",
-      "충남대",
-      "자유"
-     ],
-     "top_post": {
-      "t": "당황스러운 충남대 학생총회 자유발언........",
-      "u": "https://www.instiz.net/pt/7941777?green=1",
-      "nc": 122
-     }
-    },
-    {
      "t": "내년 공무원 보수 3.9% 인상…'9급 초임' 첫 월 300만원",
      "nsite": 2,
      "np_here": 1,
@@ -56,14 +56,31 @@
      "issue_np": 2,
      "issue_nc": 102,
      "kw": [
-      "초임",
       "내년",
-      "공무원"
+      "공무원",
+      "초임"
      ],
      "top_post": {
       "t": "내년 공무원 보수 3.9% 인상…'9급 초임' 첫 월 300만원",
       "u": "https://www.instiz.net/pt/7941245?green=1",
       "nc": 102
+     }
+    },
+    {
+     "t": "현재 대참사급이라는 메가커피 알바생들.",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 98,
+     "issue_np": 2,
+     "issue_nc": 98,
+     "kw": [
+      "참사",
+      "알바"
+     ],
+     "top_post": {
+      "t": "현재 대참사급이라는 메가커피 알바생들.",
+      "u": "https://www.instiz.net/pt/7941615?green=1",
+      "nc": 98
      }
     },
     {
@@ -85,402 +102,93 @@
      }
     },
     {
-     "t": "현재 대참사급이라는 메가커피 알바생들.",
+     "t": "자신의 롤 모델인 배우를 만난 알바생",
      "nsite": 2,
      "np_here": 1,
-     "nc_here": 92,
-     "issue_np": 3,
-     "issue_nc": 92,
+     "nc_here": 80,
+     "issue_np": 2,
+     "issue_nc": 80,
      "kw": [
-      "알바",
-      "참사",
-      "메가",
-      "커피"
+      "배우",
+      "모델"
      ],
      "top_post": {
-      "t": "현재 대참사급이라는 메가커피 알바생들.",
-      "u": "https://www.instiz.net/pt/7941615?green=1",
-      "nc": 92
+      "t": "배우 문상민 모델 시절 과거 사진",
+      "u": "https://www.instiz.net/pt/7941804?green=1",
+      "nc": 80
      }
     },
     {
-     "t": "공공기관 지방이전은 대국민 사기극이죠.",
+     "t": "공공기관 지방이전을 하면 생기는 일",
      "nsite": 4,
      "np_here": 1,
-     "nc_here": 68,
+     "nc_here": 76,
      "issue_np": 5,
-     "issue_nc": 135,
+     "issue_nc": 79,
      "kw": [
+      "이전",
       "기관",
       "공공",
-      "이전",
       "지방"
      ],
      "top_post": {
       "t": "공공기관 지방이전을 하면 생기는 일",
       "u": "https://www.instiz.net/pt/7941660?green=1",
-      "nc": 68
-     }
-    },
-    {
-     "t": "현재 부산에서 목격되고 있는 포스터.",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 68,
-     "issue_np": 2,
-     "issue_nc": 68,
-     "kw": [
-      "부산",
-      "목격",
-      "포스터"
-     ],
-     "top_post": {
-      "t": "현재 부산에서 목격되고 있는 포스터.",
-      "u": "https://www.instiz.net/pt/7941652?green=1",
-      "nc": 68
+      "nc": 76
      }
     },
     {
      "t": "인도네시아 남자에게 설레어하는 한국 여자들",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 62,
-     "issue_np": 8,
-     "issue_nc": 93,
+     "nc_here": 70,
+     "issue_np": 6,
+     "issue_nc": 101,
      "kw": [
       "여자",
       "남자",
-      "한국",
-      "외국"
+      "한국"
      ],
      "top_post": {
       "t": "인도네시아 남자에게 설레어하는 한국 여자들",
       "u": "https://www.instiz.net/pt/7941627?green=1",
-      "nc": 62
-     }
-    }
-   ]
-  },
-  {
-   "name": "클리앙",
-   "np": 19,
-   "nc": 509,
-   "topics": [
-    {
-     "t": "이재명은 윤석열보다도 실패한 대통령입니다.",
-     "nsite": 2,
-     "np_here": 2,
-     "nc_here": 143,
-     "issue_np": 3,
-     "issue_nc": 143,
-     "kw": [
-      "이재명",
-      "대통령"
-     ],
-     "top_post": {
-      "t": "이재명은 윤석열보다도 실패한 대통령입니다.",
-      "u": "https://www.clien.net/service/board/park/19317170?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 95
-     }
-    },
-    {
-     "t": "공공기관 지방이전은 대국민 사기극이죠.",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 64,
-     "issue_np": 5,
-     "issue_nc": 135,
-     "kw": [
-      "기관",
-      "공공",
-      "이전",
-      "지방"
-     ],
-     "top_post": {
-      "t": "공공기관 지방이전은 대국민 사기극이죠.",
-      "u": "https://www.clien.net/service/board/park/19316934?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 64
-     }
-    },
-    {
-     "t": "국민연금 고점대비 275조 줄었다…수익률 27%→ 8%",
-     "nsite": 2,
-     "np_here": 2,
-     "nc_here": 60,
-     "issue_np": 3,
-     "issue_nc": 95,
-     "kw": [
-      "대비",
-      "고점",
-      "수익",
-      "국민연금"
-     ],
-     "top_post": {
-      "t": "국민연금 고점대비 275조 줄었다…수익률 27%→ 8%",
-      "u": "https://www.clien.net/service/board/park/19317508?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 53
-     }
-    },
-    {
-     "t": "ㅎㅎㅎ 대법원장 탄핵한다고 발작",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 54,
-     "issue_np": 4,
-     "issue_nc": 54,
-     "kw": [
-      "탄핵",
-      "대법원장"
-     ],
-     "top_post": {
-      "t": "대법원장 격려금이 탄핵 사유가 되었다는거 자체가 웃기는 일입니다.",
-      "u": "https://www.clien.net/service/board/park/19317178?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 30
-     }
-    },
-    {
-     "t": "부동산 아님?? 우리나라는 수도권에 대부분 인프라가 모여있음 - 모두 서울에 살고 싶어함 ...",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 49,
-     "issue_np": 2,
-     "issue_nc": 74,
-     "kw": [
-      "서울",
-      "부동산"
-     ],
-     "top_post": {
-      "t": "향후 서울 부동산은 점점 떨어질 가능성이 큽니다.",
-      "u": "https://www.clien.net/service/board/park/19317546?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 49
-     }
-    },
-    {
-     "t": "인건비 5000억 더 쓴 건보공단 “내 건보료로 월급",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 32,
-     "issue_np": 4,
-     "issue_nc": 46,
-     "kw": [
-      "공단",
-      "건보",
-      "인건비",
-      "월급"
-     ],
-     "top_post": {
-      "t": "인건비 5000억 더 쓴 건보공단 “내 건보료로 월급",
-      "u": "https://www.clien.net/service/board/park/19317160?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 17
-     }
-    },
-    {
-     "t": "건보공단 급여 인상율 미치긴 했었네요..;;",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 27,
-     "issue_np": 3,
-     "issue_nc": 187,
-     "kw": [
-      "공단",
-      "건보"
-     ],
-     "top_post": {
-      "t": "와 밑에 건보공단 임금문제 생각보다 더 심각한거였네요...",
-      "u": "https://www.clien.net/service/board/park/19317048?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 27
-     }
-    },
-    {
-     "t": "검찰청 폐지 이후 미제사건 3배 증가",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 26,
-     "issue_np": 2,
-     "issue_nc": 86,
-     "kw": [
-      "미제",
-      "사건",
-      "증가"
-     ],
-     "top_post": {
-      "t": "미제사건 3배 증가",
-      "u": "https://www.clien.net/service/board/park/19317027?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 26
-     }
-    }
-   ]
-  },
-  {
-   "name": "개드립",
-   "np": 16,
-   "nc": 350,
-   "topics": [
-    {
-     "t": "키즈 카페 배너 문구가 눈에 거슬린다는 아줌마",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 47,
-     "issue_np": 8,
-     "issue_nc": 52,
-     "kw": [
-      "카페",
-      "키즈",
-      "배너",
-      "문구"
-     ],
-     "top_post": {
-      "t": "키즈 카페 배너 문구가 눈에 거슬린다는 아줌마",
-      "u": "https://www.dogdrip.net/dogdrip/742078302?sort_index=popular&page=1",
-      "nc": 34
-     }
-    },
-    {
-     "t": "전무후무 레전드급 수상소감 MBC 연예대상 신인상 김민...",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 44,
-     "issue_np": 4,
-     "issue_nc": 75,
-     "kw": [
-      "연예대상",
-      "MBC",
-      "대상",
-      "김연경"
-     ],
-     "top_post": {
-      "t": "전무후무 레전드급 수상소감 MBC 연예대상 신인상 김민...",
-      "u": "https://www.dogdrip.net/dogdrip/741998979?sort_index=popular&page=1",
-      "nc": 44
-     }
-    },
-    {
-     "t": "국민연금 고점대비 275조 줄었다…수익률 27%→ 8%",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 35,
-     "issue_np": 3,
-     "issue_nc": 95,
-     "kw": [
-      "대비",
-      "고점",
-      "수익",
-      "국민연금"
-     ],
-     "top_post": {
-      "t": "국민연금 279조 수익 증발",
-      "u": "https://www.dogdrip.net/dogdrip/742127227?sort_index=popular&page=1",
-      "nc": 35
-     }
-    },
-    {
-     "t": "건보공단 급여 인상율 미치긴 했었네요..;;",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 32,
-     "issue_np": 3,
-     "issue_nc": 187,
-     "kw": [
-      "공단",
-      "건보"
-     ],
-     "top_post": {
-      "t": "건보공단: 더 크게 짖어봐~",
-      "u": "https://www.dogdrip.net/dogdrip/742120953?sort_index=popular&page=1",
-      "nc": 32
-     }
-    },
-    {
-     "t": "인도네시아 남자에게 설레어하는 한국 여자들",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 31,
-     "issue_np": 8,
-     "issue_nc": 93,
-     "kw": [
-      "여자",
-      "남자",
-      "한국",
-      "외국"
-     ],
-     "top_post": {
-      "t": "ㅇㅎ) 자신이 만났던 여자들을 인스타에 올리는 일본 남자",
-      "u": "https://www.dogdrip.net/dogdrip/742032651?sort_index=popular&page=1",
-      "nc": 26
-     }
-    },
-    {
-     "t": "일본 가면 바뀐다는 여자 취향",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 29,
-     "issue_np": 4,
-     "issue_nc": 29,
-     "kw": [
-      "일본",
-      "여자",
-      "취향"
-     ],
-     "top_post": {
-      "t": "일본 가면 바뀐다는 여자 취향",
-      "u": "https://www.dogdrip.net/dogdrip/742070567?sort_index=popular&page=1",
-      "nc": 29
-     }
-    },
-    {
-     "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 28,
-     "issue_np": 4,
-     "issue_nc": 75,
-     "kw": [
-      "해외",
-      "한국",
-      "입양"
-     ],
-     "top_post": {
-      "t": "갑자기 해외에서 뜨거운 반응을 받고 있는 한국 인디게임",
-      "u": "https://www.dogdrip.net/dogdrip/742103324?sort_index=popular&page=1",
-      "nc": 28
-     }
-    },
-    {
-     "t": "ai로 전화예약하는게 왜 민폐인지",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 25,
-     "issue_np": 5,
-     "issue_nc": 172,
-     "kw": [
-      "전화",
-      "AI",
-      "예약",
-      "민폐"
-     ],
-     "top_post": {
-      "t": "식당에서 aI 비서 전화 받으면 끊어버리는 이유",
-      "u": "https://www.dogdrip.net/dogdrip/742110261?sort_index=popular&page=1",
-      "nc": 25
+      "nc": 70
      }
     }
    ]
   },
   {
    "name": "MLB파크",
-   "np": 7,
-   "nc": 325,
+   "np": 8,
+   "nc": 570,
    "topics": [
     {
+     "t": "강원도교육청 미성년자 사찰ㄷㄷㄷㄷㄷㄷㄷ",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 242,
+     "issue_np": 2,
+     "issue_nc": 267,
+     "kw": [
+      "사찰",
+      "강원도교육청"
+     ],
+     "top_post": {
+      "t": "강원도교육청 미성년자 사찰ㄷㄷㄷㄷㄷㄷㄷ",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612300120856889&m=view",
+      "nc": 242
+     }
+    },
+    {
      "t": "건보공단 급여 인상율 미치긴 했었네요..;;",
-     "nsite": 3,
+     "nsite": 4,
      "np_here": 1,
      "nc_here": 128,
-     "issue_np": 3,
+     "issue_np": 4,
      "issue_nc": 187,
      "kw": [
-      "공단",
-      "건보"
+      "건보",
+      "공단"
      ],
      "top_post": {
       "t": "건보공단 급여 인상율 미치긴 했었네요..;;",
@@ -496,8 +204,8 @@
      "issue_np": 3,
      "issue_nc": 78,
      "kw": [
-      "탄핵",
       "제주대",
+      "탄핵",
       "총학생회장"
      ],
      "top_post": {
@@ -525,11 +233,11 @@
     },
     {
      "t": "매달 남편과 소개팅하는 아내",
-     "nsite": 5,
+     "nsite": 6,
      "np_here": 1,
-     "nc_here": 36,
-     "issue_np": 8,
-     "issue_nc": 45,
+     "nc_here": 39,
+     "issue_np": 9,
+     "issue_nc": 55,
      "kw": [
       "남편",
       "아내",
@@ -539,7 +247,7 @@
      "top_post": {
       "t": "매달 남편과 소개팅하는 아내",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612300120861644&m=view",
-      "nc": 36
+      "nc": 39
      }
     },
     {
@@ -547,13 +255,13 @@
      "nsite": 4,
      "np_here": 1,
      "nc_here": 31,
-     "issue_np": 4,
+     "issue_np": 5,
      "issue_nc": 75,
      "kw": [
-      "연예대상",
-      "MBC",
       "대상",
-      "김연경"
+      "연예대상",
+      "수상",
+      "MBC"
      ],
      "top_post": {
       "t": "연예대상 줄사람이 없었나요 김연경 대상인거보면",
@@ -567,7 +275,7 @@
      "np_here": 1,
      "nc_here": 13,
      "issue_np": 4,
-     "issue_nc": 46,
+     "issue_nc": 48,
      "kw": [
       "공단",
       "건보",
@@ -601,17 +309,318 @@
    ]
   },
   {
-   "name": "네이트판",
-   "np": 3,
-   "nc": 36,
+   "name": "클리앙",
+   "np": 19,
+   "nc": 484,
    "topics": [
     {
-     "t": "부동산 아님?? 우리나라는 수도권에 대부분 인프라가 모여있음 - 모두 서울에 살고 싶어함 ...",
+     "t": "이재명은 윤석열보다도 실패한 대통령입니다.",
+     "nsite": 2,
+     "np_here": 2,
+     "nc_here": 145,
+     "issue_np": 3,
+     "issue_nc": 145,
+     "kw": [
+      "대통령",
+      "이재명"
+     ],
+     "top_post": {
+      "t": "이재명은 윤석열보다도 실패한 대통령입니다.",
+      "u": "https://www.clien.net/service/board/park/19317170?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 95
+     }
+    },
+    {
+     "t": "국민연금 고점대비 275조 줄었다…수익률 27%→ 8%",
+     "nsite": 2,
+     "np_here": 2,
+     "nc_here": 60,
+     "issue_np": 3,
+     "issue_nc": 73,
+     "kw": [
+      "대비",
+      "국민연금",
+      "수익",
+      "고점"
+     ],
+     "top_post": {
+      "t": "국민연금 고점대비 275조 줄었다…수익률 27%→ 8%",
+      "u": "https://www.clien.net/service/board/park/19317508?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 53
+     }
+    },
+    {
+     "t": "ㅎㅎㅎ 대법원장 탄핵한다고 발작",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 54,
+     "issue_np": 4,
+     "issue_nc": 54,
+     "kw": [
+      "탄핵",
+      "대법원장"
+     ],
+     "top_post": {
+      "t": "대법원장 격려금이 탄핵 사유가 되었다는거 자체가 웃기는 일입니다.",
+      "u": "https://www.clien.net/service/board/park/19317178?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 30
+     }
+    },
+    {
+     "t": "향후 서울 부동산은 점점 떨어질 가능성이 큽니다.",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 54,
+     "issue_np": 2,
+     "issue_nc": 79,
+     "kw": [
+      "서울",
+      "부동산"
+     ],
+     "top_post": {
+      "t": "향후 서울 부동산은 점점 떨어질 가능성이 큽니다.",
+      "u": "https://www.clien.net/service/board/park/19317546?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 54
+     }
+    },
+    {
+     "t": "인건비 5000억 더 쓴 건보공단 “내 건보료로 월급",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 32,
+     "issue_np": 4,
+     "issue_nc": 48,
+     "kw": [
+      "공단",
+      "건보",
+      "인건비",
+      "월급"
+     ],
+     "top_post": {
+      "t": "인건비 5000억 더 쓴 건보공단 “내 건보료로 월급",
+      "u": "https://www.clien.net/service/board/park/19317160?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 17
+     }
+    },
+    {
+     "t": "건보공단 급여 인상율 미치긴 했었네요..;;",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 27,
+     "issue_np": 4,
+     "issue_nc": 187,
+     "kw": [
+      "건보",
+      "공단"
+     ],
+     "top_post": {
+      "t": "와 밑에 건보공단 임금문제 생각보다 더 심각한거였네요...",
+      "u": "https://www.clien.net/service/board/park/19317048?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 27
+     }
+    },
+    {
+     "t": "검찰청 폐지 이후 미제사건 3배 증가",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 26,
+     "issue_np": 2,
+     "issue_nc": 86,
+     "kw": [
+      "증가",
+      "미제",
+      "사건"
+     ],
+     "top_post": {
+      "t": "미제사건 3배 증가",
+      "u": "https://www.clien.net/service/board/park/19317027?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 26
+     }
+    },
+    {
+     "t": "강원도교육청 미성년자 사찰ㄷㄷㄷㄷㄷㄷㄷ",
      "nsite": 2,
      "np_here": 1,
      "nc_here": 25,
      "issue_np": 2,
-     "issue_nc": 74,
+     "issue_nc": 267,
+     "kw": [
+      "사찰",
+      "강원도교육청"
+     ],
+     "top_post": {
+      "t": "강원도교육청 학생사찰 생각보다 심각한데요?",
+      "u": "https://www.clien.net/service/board/park/19317637?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 25
+     }
+    }
+   ]
+  },
+  {
+   "name": "개드립",
+   "np": 16,
+   "nc": 347,
+   "topics": [
+    {
+     "t": "키즈 카페 배너 문구가 눈에 거슬린다는 아줌마",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 47,
+     "issue_np": 8,
+     "issue_nc": 52,
+     "kw": [
+      "키즈",
+      "배너",
+      "카페",
+      "문구"
+     ],
+     "top_post": {
+      "t": "키즈 카페 배너 문구가 눈에 거슬린다는 아줌마",
+      "u": "https://www.dogdrip.net/dogdrip/742078302?sort_index=popular&page=1",
+      "nc": 34
+     }
+    },
+    {
+     "t": "전무후무 레전드급 수상소감 MBC 연예대상 신인상 김민...",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 44,
+     "issue_np": 5,
+     "issue_nc": 75,
+     "kw": [
+      "대상",
+      "연예대상",
+      "수상",
+      "MBC"
+     ],
+     "top_post": {
+      "t": "전무후무 레전드급 수상소감 MBC 연예대상 신인상 김민...",
+      "u": "https://www.dogdrip.net/dogdrip/741998979?sort_index=popular&page=1",
+      "nc": 44
+     }
+    },
+    {
+     "t": "건보공단 급여 인상율 미치긴 했었네요..;;",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 32,
+     "issue_np": 4,
+     "issue_nc": 187,
+     "kw": [
+      "건보",
+      "공단"
+     ],
+     "top_post": {
+      "t": "건보공단: 더 크게 짖어봐~",
+      "u": "https://www.dogdrip.net/dogdrip/742120953?sort_index=popular&page=1",
+      "nc": 32
+     }
+    },
+    {
+     "t": "인도네시아 남자에게 설레어하는 한국 여자들",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 31,
+     "issue_np": 6,
+     "issue_nc": 101,
+     "kw": [
+      "여자",
+      "남자",
+      "한국"
+     ],
+     "top_post": {
+      "t": "ㅇㅎ) 자신이 만났던 여자들을 인스타에 올리는 일본 남자",
+      "u": "https://www.dogdrip.net/dogdrip/742032651?sort_index=popular&page=1",
+      "nc": 26
+     }
+    },
+    {
+     "t": "일본 가면 바뀐다는 여자 취향",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 29,
+     "issue_np": 4,
+     "issue_nc": 29,
+     "kw": [
+      "일본",
+      "여자",
+      "취향"
+     ],
+     "top_post": {
+      "t": "일본 가면 바뀐다는 여자 취향",
+      "u": "https://www.dogdrip.net/dogdrip/742070567?sort_index=popular&page=1",
+      "nc": 29
+     }
+    },
+    {
+     "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 28,
+     "issue_np": 4,
+     "issue_nc": 75,
+     "kw": [
+      "한국",
+      "해외",
+      "입양"
+     ],
+     "top_post": {
+      "t": "갑자기 해외에서 뜨거운 반응을 받고 있는 한국 인디게임",
+      "u": "https://www.dogdrip.net/dogdrip/742103324?sort_index=popular&page=1",
+      "nc": 28
+     }
+    },
+    {
+     "t": "ai로 전화예약하는게 왜 민폐인지",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 25,
+     "issue_np": 5,
+     "issue_nc": 172,
+     "kw": [
+      "전화",
+      "AI",
+      "예약",
+      "민폐"
+     ],
+     "top_post": {
+      "t": "식당에서 aI 비서 전화 받으면 끊어버리는 이유",
+      "u": "https://www.dogdrip.net/dogdrip/742110261?sort_index=popular&page=1",
+      "nc": 25
+     }
+    },
+    {
+     "t": "주교 임명된 신부님 반응",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 24,
+     "issue_np": 3,
+     "issue_nc": 27,
+     "kw": [
+      "임명",
+      "신부",
+      "주교"
+     ],
+     "top_post": {
+      "t": "주교 임명된 신부님 반응",
+      "u": "https://www.dogdrip.net/dogdrip/741987801?sort_index=popular&page=1",
+      "nc": 24
+     }
+    }
+   ]
+  },
+  {
+   "name": "네이트판",
+   "np": 2,
+   "nc": 30,
+   "topics": [
+    {
+     "t": "향후 서울 부동산은 점점 떨어질 가능성이 큽니다.",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 25,
+     "issue_np": 2,
+     "issue_nc": 79,
      "kw": [
       "서울",
       "부동산"
@@ -623,30 +632,12 @@
      }
     },
     {
-     "t": "승헌쓰 인스타스토리.",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 6,
-     "issue_np": 3,
-     "issue_nc": 52,
-     "kw": [
-      "스토리",
-      "승헌쓰",
-      "인스타"
-     ],
-     "top_post": {
-      "t": "방금 올라온 승헌쓰 인스타 스토리",
-      "u": "https://pann.nate.com/talk/375801275",
-      "nc": 6
-     }
-    },
-    {
      "t": "매달 남편과 소개팅하는 아내",
-     "nsite": 5,
+     "nsite": 6,
      "np_here": 1,
      "nc_here": 5,
-     "issue_np": 8,
-     "issue_nc": 45,
+     "issue_np": 9,
+     "issue_nc": 55,
      "kw": [
       "남편",
       "아내",
@@ -663,8 +654,8 @@
   },
   {
    "name": "보배드림",
-   "np": 12,
-   "nc": 23,
+   "np": 13,
+   "nc": 22,
    "topics": [
     {
      "t": "키즈 카페 배너 문구가 눈에 거슬린다는 아줌마",
@@ -674,9 +665,9 @@
      "issue_np": 8,
      "issue_nc": 52,
      "kw": [
-      "카페",
       "키즈",
       "배너",
+      "카페",
       "문구"
      ],
      "top_post": {
@@ -687,11 +678,11 @@
     },
     {
      "t": "매달 남편과 소개팅하는 아내",
-     "nsite": 5,
+     "nsite": 6,
      "np_here": 1,
      "nc_here": 3,
-     "issue_np": 8,
-     "issue_nc": 45,
+     "issue_np": 9,
+     "issue_nc": 55,
      "kw": [
       "남편",
       "아내",
@@ -705,16 +696,16 @@
      }
     },
     {
-     "t": "공공기관 지방이전은 대국민 사기극이죠.",
+     "t": "공공기관 지방이전을 하면 생기는 일",
      "nsite": 4,
      "np_here": 2,
      "nc_here": 3,
      "issue_np": 5,
-     "issue_nc": 135,
+     "issue_nc": 79,
      "kw": [
+      "이전",
       "기관",
       "공공",
-      "이전",
       "지방"
      ],
      "top_post": {
@@ -724,20 +715,21 @@
      }
     },
     {
-     "t": "외벽이 휘어진 신축아파트",
+     "t": "인건비 5000억 더 쓴 건보공단 “내 건보료로 월급",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 3,
-     "issue_np": 3,
-     "issue_nc": 30,
+     "issue_np": 4,
+     "issue_nc": 48,
      "kw": [
-      "신축",
-      "아파트",
-      "외벽"
+      "공단",
+      "건보",
+      "인건비",
+      "월급"
      ],
      "top_post": {
-      "t": "외벽이 휘어진 신축아파트",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059106&vdate=",
+      "t": "월급 5192억 더 챙긴 건보공단, 올해 또 올림",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059355&vdate=",
       "nc": 3
      }
     },
@@ -746,12 +738,12 @@
      "nsite": 3,
      "np_here": 1,
      "nc_here": 3,
-     "issue_np": 4,
+     "issue_np": 3,
      "issue_nc": 27,
      "kw": [
       "임명",
-      "주교",
-      "신부"
+      "신부",
+      "주교"
      ],
      "top_post": {
       "t": "주교 임명된 신부님 반응",
@@ -778,16 +770,16 @@
      }
     },
     {
-     "t": "[수정] 건강보험공단 감사 결과...",
+     "t": "건강보험공단 8년 세금 5200억 도둑질 사태 요약",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 2,
      "issue_np": 3,
-     "issue_nc": 10,
+     "issue_nc": 24,
      "kw": [
-      "공단",
       "보험",
-      "건강"
+      "건강",
+      "공단"
      ],
      "top_post": {
       "t": "[수정] 건강보험공단 감사 결과...",
@@ -796,38 +788,36 @@
      }
     },
     {
-     "t": "인건비 5000억 더 쓴 건보공단 “내 건보료로 월급",
-     "nsite": 3,
+     "t": "건보공단 급여 인상율 미치긴 했었네요..;;",
+     "nsite": 4,
      "np_here": 1,
-     "nc_here": 1,
+     "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 46,
+     "issue_nc": 187,
      "kw": [
-      "공단",
       "건보",
-      "인건비",
-      "월급"
+      "공단"
      ],
      "top_post": {
-      "t": "월급 5192억 더 챙긴 건보공단, 올해 또 올림",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059355&vdate=",
-      "nc": 1
+      "t": "국민들 고혈 빨다 딱걸린 건보공단",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059370&vdate=",
+      "nc": 0
      }
     }
    ]
   },
   {
    "name": "루리웹",
-   "np": 25,
+   "np": 22,
    "nc": 0,
    "topics": [
     {
      "t": "매달 남편과 소개팅하는 아내",
-     "nsite": 5,
+     "nsite": 6,
      "np_here": 2,
      "nc_here": 0,
-     "issue_np": 8,
-     "issue_nc": 45,
+     "issue_np": 9,
+     "issue_nc": 55,
      "kw": [
       "남편",
       "아내",
@@ -860,16 +850,16 @@
      }
     },
     {
-     "t": "공공기관 지방이전은 대국민 사기극이죠.",
+     "t": "공공기관 지방이전을 하면 생기는 일",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 5,
-     "issue_nc": 135,
+     "issue_nc": 79,
      "kw": [
+      "이전",
       "기관",
       "공공",
-      "이전",
       "지방"
      ],
      "top_post": {
@@ -883,17 +873,36 @@
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 4,
+     "issue_np": 5,
      "issue_nc": 75,
      "kw": [
-      "연예대상",
-      "MBC",
       "대상",
-      "김연경"
+      "연예대상",
+      "수상",
+      "MBC"
      ],
      "top_post": {
       "t": "[2026 MBC 연예대상] 대상 - 김연경",
       "u": "https://bbs.ruliweb.com/best/board/300446/read/3843683?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "이순채 이삭토스트 유료광고의 정체",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 5,
+     "issue_nc": 14,
+     "kw": [
+      "이삭토스트",
+      "이순채",
+      "광고",
+      "유료"
+     ],
+     "top_post": {
+      "t": "이순채 이삭토스트 유료광고의 정체",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77913405?m=all&t=now",
       "nc": 0
      }
     },
@@ -920,13 +929,12 @@
      "nsite": 3,
      "np_here": 3,
      "nc_here": 0,
-     "issue_np": 8,
-     "issue_nc": 93,
+     "issue_np": 6,
+     "issue_nc": 101,
      "kw": [
       "여자",
       "남자",
-      "한국",
-      "외국"
+      "한국"
      ],
      "top_post": {
       "t": "여자들은 절대 못하는 남자다운 일",
@@ -942,9 +950,9 @@
      "issue_np": 8,
      "issue_nc": 52,
      "kw": [
-      "카페",
       "키즈",
       "배너",
+      "카페",
       "문구"
      ],
      "top_post": {
@@ -952,30 +960,12 @@
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77907232?m=all&t=now",
       "nc": 0
      }
-    },
-    {
-     "t": "일본 가면 바뀐다는 여자 취향",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 29,
-     "kw": [
-      "일본",
-      "여자",
-      "취향"
-     ],
-     "top_post": {
-      "t": "일본와서 사재기좀 그만하라는 일본여자 jpg.",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77904478?m=all&t=now",
-      "nc": 0
-     }
     }
    ]
   },
   {
    "name": "더쿠",
-   "np": 10,
+   "np": 11,
    "nc": 0,
    "topics": [
     {
@@ -998,21 +988,59 @@
      }
     },
     {
-     "t": "전무후무 레전드급 수상소감 MBC 연예대상 신인상 김민...",
+     "t": "공공기관 지방이전을 하면 생기는 일",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 4,
+     "issue_np": 5,
+     "issue_nc": 79,
+     "kw": [
+      "이전",
+      "기관",
+      "공공",
+      "지방"
+     ],
+     "top_post": {
+      "t": "지금이 2026년 맞냐는 소리 나오고있는 강제지방이전 문제......................txt",
+      "u": "https://theqoo.net/hot/4446927117",
+      "nc": 0
+     }
+    },
+    {
+     "t": "전무후무 레전드급 수상소감 MBC 연예대상 신인상 김민...",
+     "nsite": 4,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 5,
      "issue_nc": 75,
      "kw": [
-      "연예대상",
-      "MBC",
       "대상",
-      "김연경"
+      "연예대상",
+      "수상",
+      "MBC"
      ],
      "top_post": {
       "t": "[2026 MBC 연예대상] 대상 - 김연경 (w. 수상소감)",
       "u": "https://theqoo.net/hot/4446556119",
+      "nc": 0
+     }
+    },
+    {
+     "t": "이순채 이삭토스트 유료광고의 정체",
+     "nsite": 4,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 5,
+     "issue_nc": 14,
+     "kw": [
+      "이삭토스트",
+      "이순채",
+      "광고",
+      "유료"
+     ],
+     "top_post": {
+      "t": "이삭토스트 본사가 이순채 채널에 유료광고 넣고 한 것 = 감사편지 쓰기",
+      "u": "https://theqoo.net/hot/4446971274",
       "nc": 0
      }
     },
@@ -1022,52 +1050,16 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 122,
+     "issue_nc": 189,
      "kw": [
       "학생",
       "총회",
-      "충남대",
-      "자유"
+      "자유",
+      "충남대"
      ],
      "top_post": {
       "t": "당황스러운 충남대 학생총회 자유발언........",
       "u": "https://theqoo.net/hot/4446996477",
-      "nc": 0
-     }
-    },
-    {
-     "t": "승헌쓰 인스타스토리.",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 52,
-     "kw": [
-      "스토리",
-      "승헌쓰",
-      "인스타"
-     ],
-     "top_post": {
-      "t": "승헌쓰 인스타스토리",
-      "u": "https://theqoo.net/hot/4446248833",
-      "nc": 0
-     }
-    },
-    {
-     "t": "외벽이 휘어진 신축아파트",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 30,
-     "kw": [
-      "신축",
-      "아파트",
-      "외벽"
-     ],
-     "top_post": {
-      "t": "신축아파트에 있다는 음식물쓰레기 배출구",
-      "u": "https://theqoo.net/hot/4446454099",
       "nc": 0
      }
     },
@@ -1079,10 +1071,10 @@
      "issue_np": 3,
      "issue_nc": 14,
      "kw": [
-      "이수정",
-      "경기대",
+      "이재명",
       "교수",
-      "이재명"
+      "경기대",
+      "해임"
      ],
      "top_post": {
       "t": "'이재명 아들 군면제' 허위글 올린 이수정 경기대 교수 해임",
@@ -1098,10 +1090,10 @@
      "issue_np": 3,
      "issue_nc": 10,
      "kw": [
+      "날먹",
+      "논란",
       "플라이 투 더 스카이",
-      "CD",
-      "콘서트",
-      "논란"
+      "CD"
      ],
      "top_post": {
       "t": "\"돈 쉽게 버네\" 플라이투더스카이 '날먹' 논란, 14만 원 콘서트에서 CD 틀어",
@@ -1110,21 +1102,20 @@
      }
     },
     {
-     "t": "이순채 이삭토스트 유료광고의 정체",
-     "nsite": 3,
+     "t": "내년 공무원 보수 3.9% 인상…'9급 초임' 첫 월 300만원",
+     "nsite": 2,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 9,
+     "issue_np": 2,
+     "issue_nc": 102,
      "kw": [
-      "이삭토스트",
-      "유료",
-      "이순채",
-      "광고"
+      "내년",
+      "공무원",
+      "초임"
      ],
      "top_post": {
-      "t": "이삭토스트 본사가 이순채 채널에 유료광고 넣고 한 것 = 감사편지 쓰기",
-      "u": "https://theqoo.net/hot/4446971274",
+      "t": "“9급 초임 공무원 좋겠네”… 내년 월 300만원 받는다",
+      "u": "https://theqoo.net/hot/4446375004",
       "nc": 0
      }
     }
@@ -1132,7 +1123,7 @@
   },
   {
    "name": "오늘의유머",
-   "np": 2,
+   "np": 3,
    "nc": 0,
    "topics": [
     {
@@ -1160,14 +1151,31 @@
      "issue_np": 3,
      "issue_nc": 14,
      "kw": [
-      "이수정",
-      "경기대",
+      "이재명",
       "교수",
-      "이재명"
+      "경기대",
+      "해임"
      ],
      "top_post": {
       "t": "‘이재명 아들 비방 혐의’로 항소심 유죄, 이수정 경기대 교수 해임",
       "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484321&s_no=484321&page=1",
+      "nc": 0
+     }
+    },
+    {
+     "t": "자신의 롤 모델인 배우를 만난 알바생",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 2,
+     "issue_nc": 80,
+     "kw": [
+      "배우",
+      "모델"
+     ],
+     "top_post": {
+      "t": "자신의 롤 모델인 배우를 만난 알바생",
+      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484302&s_no=484302&page=1",
       "nc": 0
      }
     }
@@ -1196,16 +1204,16 @@
      }
     },
     {
-     "t": "[수정] 건강보험공단 감사 결과...",
+     "t": "건강보험공단 8년 세금 5200억 도둑질 사태 요약",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 10,
+     "issue_nc": 24,
      "kw": [
-      "공단",
       "보험",
-      "건강"
+      "건강",
+      "공단"
      ],
      "top_post": {
       "t": "건강보험공단 인건비 5000억 8년간 부정집행 ㄷ ㄷ",

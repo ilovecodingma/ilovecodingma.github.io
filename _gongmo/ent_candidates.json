@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31 00:30",
+ "at": "2026-12-31 01:30",
  "nitems": 517,
  "cands": [
   {
@@ -14,7 +14,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 25,
+   "n": 26,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -49,8 +49,13 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 56,
+   "n": 57,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231001400005"
+    },
     {
      "src": "연합뉴스",
      "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
@@ -65,11 +70,6 @@
      "src": "한겨레",
      "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
      "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
-    },
-    {
-     "src": "한겨레",
-     "title": "연예대상은 시들한데…실내화 신고 수다 떤 ‘핑계고’ 시상식 돌풍 비결",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293979.html"
     }
    ]
   },
@@ -118,7 +118,7 @@
     "연합뉴스",
     "한국경제"
    ],
-   "n": 23,
+   "n": 22,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -143,40 +143,6 @@
    ]
   },
   {
-   "kw": "기부",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 14,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "가수 김다현, 임실에 300만원 고향사랑기부…노래 '붕어섬' 인연",
-     "link": "https://www.yna.co.kr/view/AKR20261230077700055"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "배우 김민, 사랑의열매에 1천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261229143200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "배우 안보현, 소아암·희귀질환 환아에 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261229109300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "공유, 소아암 치료비 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261229020500005"
-    }
-   ]
-  },
-  {
    "kw": "수상",
    "nsrc": 5,
    "srcs": [
@@ -186,7 +152,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 13,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -207,6 +173,40 @@
      "src": "한겨레",
      "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
      "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
+    }
+   ]
+  },
+  {
+   "kw": "기부",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "헤럴드경제"
+   ],
+   "n": 13,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "가수 김다현, 임실에 300만원 고향사랑기부…노래 '붕어섬' 인연",
+     "link": "https://www.yna.co.kr/view/AKR20261230077700055"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "배우 김민, 사랑의열매에 1천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261229143200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "배우 안보현, 소아암·희귀질환 환아에 1억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261229109300005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "공유, 소아암 치료비 1억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261229020500005"
     }
    ]
   },
@@ -381,6 +381,40 @@
    ]
   },
   {
+   "kw": "김민",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "배우 김민, 사랑의열매에 1천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261229143200005"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "방송사고인 줄…‘신인상’ 받은 김민, 수상소감 한마디 없이 쿨하게 퇴장",
+     "link": "https://biz.heraldcorp.com/article/10983483"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "산불 막은 배우 김민, 예능 출연 수익 1000만원 전액 기부",
+     "link": "https://biz.heraldcorp.com/article/10983368"
+    },
+    {
+     "src": "SBS",
+     "title": "트로피만 들고 말없이 퇴장…김민, 전현무도 당황한 초유의 '묵언 소감'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916116&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "올해의",
    "nsrc": 5,
    "srcs": [
@@ -550,35 +584,68 @@
    ]
   },
   {
-   "kw": "전현무",
+   "kw": "눈물",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
+    "동아일보",
     "조선일보",
-    "한국경제",
     "헤럴드경제"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
-     "src": "한국경제",
-     "title": "[포토+] 차태현-전현무-주우재, '멋진 세 MC' (SBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612302218H"
+     "src": "동아일보",
+     "title": "“부모가 된 느낌” 이찬원, 2살 터울 친동생 공무원 합격에 결국 눈물",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135290041/1"
     },
     {
-     "src": "한국경제",
-     "title": "[포토+] 장도연-전현무-미나미, '저희가 오늘의 MC입니다' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299568H"
+     "src": "동아일보",
+     "title": "신동은 눈물, 승관은 “날 두고 가지 마요”…무슨 일? (대탈출)",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135289160/1"
     },
     {
-     "src": "한국경제",
-     "title": "[포토+] 김원훈-김민경-전현무, '전지적 집착 시점' 사랑해 주세요 (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299532H"
+     "src": "동아일보",
+     "title": "김용빈 끝내 눈물 쏟았다…박지현까지 울컥 (미스터트롯4)",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135288870/1"
     },
     {
-     "src": "헤럴드경제",
-     "title": "“좋은 예능인 아니었다”…전현무, 소감 논란에 결국 ‘90도 사과’",
-     "link": "https://biz.heraldcorp.com/article/10983487"
+     "src": "동아일보",
+     "title": "‘탑과 대마초’ 한서희, 출소 3년 만에 눈물 고백…“필로폰 투약 제일 후회”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135288678/1"
+    }
+   ]
+  },
+  {
+   "kw": "유재석",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231001400005"
+    },
+    {
+     "src": "SBS",
+     "title": "'동갑내기' 유재석·김원희 티키타카…'틈만나면', 2주 연속 시즌 최고 시청률",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915746&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "유재석 \"주말 예능 24년째, 익숙함에 따른 나태함 경계하겠다\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930334"
+    },
+    {
+     "src": "뉴시스",
+     "title": "유재석, 김원희 21년 전 결혼식 떠올리며 \"아비규환이었다\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928749"
     }
    ]
   },
@@ -645,6 +712,105 @@
      "src": "뉴시스",
      "title": "'7년 자숙 끝' 가인 \"공백기 동안 母 호프집서 일하며 일상 회복\"",
      "link": "https://www.newsis.com/view/NISX20261230_0003930257"
+    }
+   ]
+  },
+  {
+   "kw": "전현무",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토+] 차태현-전현무-주우재, '멋진 세 MC' (SBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612302218H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 장도연-전현무-미나미, '저희가 오늘의 MC입니다' (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299568H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 김원훈-김민경-전현무, '전지적 집착 시점' 사랑해 주세요 (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299532H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“좋은 예능인 아니었다”…전현무, 소감 논란에 결국 ‘90도 사과’",
+     "link": "https://biz.heraldcorp.com/article/10983487"
+    }
+   ]
+  },
+  {
+   "kw": "연기대상",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "지성, 11년 만에 MBC 연기대상…\"'판사 이한영' 모두에 주는 상\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231000900005"
+    },
+    {
+     "src": "동아일보",
+     "title": "지성vs공효진vs아이유 ‘MBC 연기대상’ 누굴까, 오늘 개최",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135289527/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "지성, MBC 연기대상 수상…'킬미힐미' 이후 11년 만에 두 번째(종합)",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930341"
+    },
+    {
+     "src": "뉴시스",
+     "title": "지성, MBC 연기대상 수상…'킬미힐미' 이후 11년 만에 두 번째",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930336"
+    }
+   ]
+  },
+  {
+   "kw": "지성",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "지성, 11년 만에 MBC 연기대상…\"'판사 이한영' 모두에 주는 상\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231000900005"
+    },
+    {
+     "src": "동아일보",
+     "title": "지성vs공효진vs아이유 ‘MBC 연기대상’ 누굴까, 오늘 개최",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135289527/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "지성, MBC 연기대상 수상…'킬미힐미' 이후 11년 만에 두 번째(종합)",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930341"
+    },
+    {
+     "src": "뉴시스",
+     "title": "지성, MBC 연기대상 수상…'킬미힐미' 이후 11년 만에 두 번째",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930336"
     }
    ]
   },
@@ -777,39 +943,6 @@
      "src": "뉴시스",
      "title": "'재혼' 강성연, 훌쩍 큰 두 아들 사이에서 밝은 미소",
      "link": "https://www.newsis.com/view/NISX20261230_0003929429"
-    }
-   ]
-  },
-  {
-   "kw": "김민",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "배우 김민, 사랑의열매에 1천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261229143200005"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "방송사고인 줄…‘신인상’ 받은 김민, 수상소감 한마디 없이 쿨하게 퇴장",
-     "link": "https://biz.heraldcorp.com/article/10983483"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "산불 막은 배우 김민, 예능 출연 수익 1000만원 전액 기부",
-     "link": "https://biz.heraldcorp.com/article/10983368"
-    },
-    {
-     "src": "SBS",
-     "title": "트로피만 들고 말없이 퇴장…김민, 전현무도 당황한 초유의 '묵언 소감'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916116&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -979,7 +1112,7 @@
    ]
   },
   {
-   "kw": "미소",
+   "kw": "효연",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -991,56 +1124,23 @@
    "headlines": [
     {
      "src": "한국경제",
-     "title": "[포토+] 허경환, '예비 신랑의 멋진 미소' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299566H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토] 폴킴, '부드러운 미소~' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612273359H"
+     "title": "[포토+] 효연, '순백의 드레스로 우아하게~' (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299512H"
     },
     {
      "src": "세계일보",
-     "title": "[포토] 있지 류진 '화사한 미소'",
-     "link": "https://www.segye.com/newsView/20261230514743"
+     "title": "효연, 외모 악플에 당당한 일침 \"너네 나보다 나은 삶 사냐\"",
+     "link": "https://www.segye.com/newsView/20261230512752"
     },
     {
      "src": "뉴시스",
-     "title": "'재혼' 강성연, 훌쩍 큰 두 아들 사이에서 밝은 미소",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929429"
-    }
-   ]
-  },
-  {
-   "kw": "소감",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "헤럴드경제",
-     "title": "“좋은 예능인 아니었다”…전현무, 소감 논란에 결국 ‘90도 사과’",
-     "link": "https://biz.heraldcorp.com/article/10983487"
-    },
-    {
-     "src": "SBS",
-     "title": "트로피만 들고 말없이 퇴장…김민, 전현무도 당황한 초유의 '묵언 소감'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916116&plink=RSSLINK&cooper=RSSREADER"
+     "title": "효연, 외모 악플 딛고 전한 소신 \"너네 나보다 나은 삶 사냐\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929466"
     },
     {
      "src": "뉴시스",
-     "title": "올해의예능인 하하, 아내 향한 애틋한 수상 소감 \"네가 날 만들어줬어\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928518"
-    },
-    {
-     "src": "조선일보",
-     "title": "\"안되겠다\" '울보' 허경환, 우수상에 결국 수상 소감 중단 [2026 SBS 연예대상]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MIYTKYRXMY4TKODCGMYTAYJXGM/"
+     "title": "효연, 19년 만에 첫 개인상… \"오늘은 저만 축하해 달라\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929328"
     }
    ]
   },
@@ -1074,6 +1174,39 @@
      "src": "뉴시스",
      "title": "YG, 내년 신인 보이·걸그룹 동시 출격…창사 이래 처음",
      "link": "https://www.newsis.com/view/NISX20261230_0003929513"
+    }
+   ]
+  },
+  {
+   "kw": "아냐",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "방미심위 \"174곳 중 유일하게 법률상 이전 대상 공공기관 아냐\"",
+     "link": "https://www.yna.co.kr/view/AKR20261229171000017"
+    },
+    {
+     "src": "한국경제",
+     "title": "첸백시, 결국 엑소서 OUT…\"내년 1월 8일부터 멤버 아냐\"",
+     "link": "https://www.hankyung.com/article/2026123005387"
+    },
+    {
+     "src": "SBS",
+     "title": "SM, 첸백시 전속계약 종료 공식화…\"내년 1월 8일부터 엑소 멤버 아냐\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916008&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "조선일보",
+     "title": "\"내 잘못 아냐\" 양세찬, 생방송 중 제작진 실수에 버럭 [순간포착]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GA3TSMBZGQYGKOBXGFRTIOLGMU/"
     }
    ]
   },
@@ -1206,138 +1339,6 @@
      "src": "세계일보",
      "title": "이소라, 17년 만에 라디오로 돌아왔다…MBC ‘정오의 희망곡’ 새 DJ",
      "link": "https://www.segye.com/newsView/20261230505212"
-    }
-   ]
-  },
-  {
-   "kw": "앞두고",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "크래비티, 7주년 앞두고 소속사와 전원 재계약…\"활동으로 보답\"",
-     "link": "https://www.yna.co.kr/view/AKR20261226031900005"
-    },
-    {
-     "src": "동아일보",
-     "title": "아이유, 직접 쓴 가사 어땠길래…컴백 5일 앞두고 KBS 부적격 판정",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135291492/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "엄태웅·윤혜진 딸 엄지온, 중2 앞두고 178㎝ 키 자랑",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929894"
-    },
-    {
-     "src": "조선일보",
-     "title": "백진희, ♥헨리와 1월 결혼 앞두고 여자조연상 수상에 '울컥'…\"빛이 닿지 않는 순간 많았는데\" [2026 MBC 연기대상]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/30/GY4DKY3GMRTGIZRRMZSDSNJVME/"
-    }
-   ]
-  },
-  {
-   "kw": "동시",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[공식] 양현석 칼 갈았다…YG, 창사 이래 첫 신인 남녀 그룹 동시 출격",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135288899/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "JYP·SM, 보이그룹 동시 출격…내년 1월 11일 '핫 데뷔' 예고",
-     "link": "https://www.hankyung.com/article/202612285622H"
-    },
-    {
-     "src": "SBS",
-     "title": "YG, 창사 이래 첫 승부수…내년 신인 보이·걸그룹 동시 출격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916434&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "YG, 내년 신인 보이·걸그룹 동시 출격…창사 이래 처음",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929513"
-    }
-   ]
-  },
-  {
-   "kw": "고백",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘탑과 대마초’ 한서희, 출소 3년 만에 눈물 고백…“필로폰 투약 제일 후회”",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135288678/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "재재 “과거 SBS 상근직 프리랜서로 일해”…지금의 사회성 만든 과거 경험 고백",
-     "link": "https://www.segye.com/newsView/20261230504734"
-    },
-    {
-     "src": "SBS",
-     "title": "\"내 AI는 아직 내가 유재석인 줄 몰라\"…'틈만나면,' 유재석의 웃픈 고백",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914372&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "조선일보",
-     "title": "한고은, 우수연기상 수상...‘7년 무직’ 남편♥ 향한 뭉클한 고백 [2026 MBC 연기대상]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/30/MJRDGMLEMI4TKMTDMI3TQMJSMI/"
-    }
-   ]
-  },
-  {
-   "kw": "미모",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "[포토+] 눈부신 미모 뽐내는 '골때녀' (SBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612302303H"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 있지 류진 완벽한 미모'",
-     "link": "https://www.segye.com/newsView/20261230514820"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'방부제 미모' 64세 서정희, 한겨울에 수영 \"62세에 시작\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929535"
-    },
-    {
-     "src": "조선일보",
-     "title": "'미스코리아 진' 이하늬, 여전한 미모···송혜교·설현 母 역할 이해 가",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/30/MZSTOYLDGAZTQMDEGNRTEZBUGE/"
     }
    ]
   }
