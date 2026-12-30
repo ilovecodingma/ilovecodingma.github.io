@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-30 15:00",
+ "updated": "2026-12-30 16:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -19569,6 +19569,19 @@
    "expires": ""
   },
   {
+   "query": "배당소득 분리과세 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/dividend/",
+   "registered": "2026-12-30",
+   "expires": ""
+  },
+  {
    "query": "사업주 4대보험 부담액 계산기",
    "tier": "장기",
    "signal": [
@@ -19604,6 +19617,19 @@
    "score": 0,
    "status": "작성",
    "page": "/money/tools/four-insurance-calculator/",
+   "registered": "2026-12-30",
+   "expires": ""
+  },
+  {
+   "query": "환전 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/fx/",
    "registered": "2026-12-30",
    "expires": ""
   },
@@ -19647,6 +19673,19 @@
    "expires": ""
   },
   {
+   "query": "대출 이자 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/loan/",
+   "registered": "2026-12-30",
+   "expires": ""
+  },
+  {
    "query": "기준 중위소득 계산기 2027",
    "tier": "장기",
    "signal": [
@@ -19670,6 +19709,19 @@
    "status": "작성",
    "page": "/money/tools/minimum-wage-calculator-2027/",
    "registered": "2026-11-13",
+   "expires": ""
+  },
+  {
+   "query": "연금저축·IRP 세액공제 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/pension/",
+   "registered": "2026-12-30",
    "expires": ""
   },
   {
@@ -19735,6 +19787,19 @@
    "status": "작성",
    "page": "/money/tools/severance/",
    "registered": "2026-12-28",
+   "expires": ""
+  },
+  {
+   "query": "증권거래세 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/stocktax/",
+   "registered": "2026-12-30",
    "expires": ""
   },
   {
