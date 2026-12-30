@@ -10,6 +10,10 @@ OUT = os.path.join(HERE, 'inflow_daily.json')
 
 
 def query(sql, params):
+    # 2026-12-30 사고: hits 를 자기 자신과 붙인 쿼리 4개가 1,000만 행을 읽어 하루 한도(500만, 오늘휴관과 공용)를 넘겼다. 붙이기 금지
+    import re
+    if re.search(r'\bjoin\b', sql, re.I) and re.search(r'\bhits\b', sql, re.I):
+        raise ValueError('hits 는 join 금지(D1 읽기 한도). 필요한 칸만 받아 파이썬에서 묶을 것')
     sys.path.insert(0, os.path.expanduser('~/remote_login'))
     import cf_token
     acc, tok = cf_token.get()
@@ -19,6 +23,9 @@ def query(sql, params):
     r = json.load(urllib.request.urlopen(req, timeout=60))
     if not r.get('success'):
         raise RuntimeError(r.get('errors'))
+    n = (r['result'][0].get('meta') or {}).get('rows_read', 0)
+    if n > 100000:
+        print(f'[D1] {n:,}행 읽음 — 하루 한도 500만', file=sys.stderr)
     return r['result'][0].get('results') or []
 
 

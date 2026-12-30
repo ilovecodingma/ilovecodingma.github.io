@@ -46,6 +46,26 @@ class E5:
         return [0] + out[::-1][:mx - 2] + [2]
 
     def emb(s, text, mx=512):
+        try:   # 있으면 torch 로 같은 계산을 한다(공고 수백 건일 때 훨씬 빠르다)
+            import torch
+            import torch.nn.functional as F
+        except ImportError:
+            return s.emb_np(text, mx)
+        if not hasattr(s, 't'):
+            s.t = {k: torch.from_numpy(np.array(v)) for k, v in s.w.items()}
+        w = s.t; ids = s.tok(text, mx); L = len(ids); H = s.c['heads']
+        with torch.no_grad():
+            ln = lambda x, p: F.layer_norm(x, x.shape[-1:], w[p + '.weight'], w[p + '.bias'], 1e-12)
+            fc = lambda x, p: F.linear(x, w[p + '.weight'], w[p + '.bias'])
+            x = ln(w['emb'][ids] + w['pos'][:L] + w['type'][0], 'eln')
+            for l in range(s.c['layers']):
+                q, k, v = (fc(x, f'{l}.{n}').view(L, H, -1).transpose(0, 1) for n in 'qkv')
+                a = torch.softmax(q @ k.transpose(1, 2) / (q.shape[-1] ** .5), -1)
+                x = ln(x + fc((a @ v).transpose(0, 1).reshape(L, -1), f'{l}.o'), f'{l}.ln1')
+                x = ln(x + fc(F.gelu(fc(x, f'{l}.i')), f'{l}.p'), f'{l}.ln2')
+            return F.normalize(x.mean(0), dim=0).numpy()
+
+    def emb_np(s, text, mx=512):
         w = s.w; ids = s.tok(text, mx); L = len(ids)
         def ln(x, p):
             m = x.mean(-1, keepdims=True); v = ((x - m) ** 2).mean(-1, keepdims=True)

@@ -13,7 +13,7 @@ SK = {
  '홍보·마케팅': ('마케팅|홍보|브랜딩|SNS운영|콘텐츠기획', 0), '사업관리': ('사업관리|프로젝트관리|PMP|과제관리', 0),
  '금융': ('금융|여신|수신|대출심사|투자자산|펀드|은행', 2), '보험': ('보험심사|손해사정|보험계리|보상업무', 2), '교육·강의': ('강의|강사|교사|교육과정|교육운영|평생교육사', 3),
  '법무': ('법무|변호사|소송|법학|로스쿨', 4), '보안·경비': ('경비원|경비지도사|시설경비|특수경비|청원경찰', 10), '소방': ('소방', 4),
- '간호사': ('간호사|간호학|병동', 5), '간호조무사': ('간호조무사', 5), '의사': ('전문의|전공의|의사면허|의학과', 5), '약사': ('약사|약학', 5), '임상병리사': ('임상병리', 5), '방사선사': ('방사선사|영상의학', 5), '물리치료사': ('물리치료', 5), '작업치료사': ('작업치료', 5), '치위생사': ('치위생|치과위생', 5), '보건의료정보': ('의무기록|보건의료정보|보험심사간호', 5), '영양사': ('영양사|위생사', 12), '조리': ('조리사|조리기능사|조리실|취사', 12),
+ '간호사': ('간호사|간호학|병동', 5), '간호조무사': ('간호조무사', 5), '의사': ('전문의|전공의|의사면허|의학과', 5), '약사': ('(?<![가-힣])약사(?![가-힣])|약사 ?면허|약학', 5), '임상병리사': ('임상병리', 5), '방사선사': ('방사선사|영상의학', 5), '물리치료사': ('물리치료', 5), '작업치료사': ('작업치료', 5), '치위생사': ('치위생|치과위생', 5), '보건의료정보': ('의무기록|보건의료정보|보험심사간호', 5), '영양사': ('영양사|위생사', 12), '조리': ('조리사|조리기능사|조리실|취사', 12),
  '사회복지사': ('사회복지사|사회복지|사례관리', 6), '요양·돌봄': ('요양보호사|돌봄|장애인활동', 6), '상담': ('상담심리|청소년상담|직업상담', 6), '보육': ('보육교사|어린이집|유치원', 6),
  '디자인': ('디자인|포토샵|Photoshop|일러스트|Figma|피그마|인디자인', 7), '영상편집': ('영상편집|프리미어|Premiere|촬영|애프터이펙트', 7), '전시·문화': ('학예|큐레이터|전시기획|문화예술|공연기획', 7),
  '운전': ('운전원|운전기사|1종 ?보통|1종 ?대형|대형면허|버스운전|화물운송', 8), '물류': ('물류|재고관리|지게차|입출고', 8), '영업·판매': ('영업|판매|매장관리|세일즈', 9), '청소·미화': ('미화|청소|환경미화', 10), '관광·호텔': ('관광|호텔|여행사|컨벤션', 11), '체육': ('체육|생활스포츠지도사|수영|안전요원|인명구조', 11),
@@ -42,12 +42,24 @@ def export(cache):
         edu = d.get('학력정보', '')
         lv = [b for a, b in ED if a in edu]
         nc = _ncs(d.get('표준직무(NCS)', ''))
-        items.append({'i': int(i), 'o': org, 't': ttl, 'n': nc, 'e': min(lv) if lv else 0, 'et': edu, 'c': d.get('채용구분', ''), 'w': d.get('고용형태', ''), 'r': d.get('근무지', ''), 'm': d.get('채용인원', ''), 'd': end, 's': sk[:12]})
-        txts.append('passage: ' + f"{ttl}. {org}. 직무 {d.get('표준직무(NCS)', '')}. {', '.join(sk)}. {d.get('_t', '')[:350]}")
+        ff = d.get('_t', ''); k_ = ff.find('우대내용'); q1, q2 = (ff[:k_], ff[k_ + 4:]) if k_ >= 0 else (ff, '')
+        q1 = q1.replace('응시자격', '', 1)
+        ag = [int(a) - (u == '미만') for a, u in re.findall(r'만?\s*(\d\d)\s*세\s*(이하|미만)', ff)]
+        ag = max(ag) if ag and max(ag) < 50 else 34 if '청년인턴' in d.get('고용형태', '') and '정규' not in d.get('고용형태', '') else 0
+        yy = [int(a or b) for a, b in re.findall(r'(\d{1,2})\s*년\s*이상[^.○①-⑳]{0,18}(?:경력|근무)|경력[^.○①-⑳]{0,10}?(\d{1,2})\s*년\s*이상', q1)]
+        items.append({'i': int(i), 'o': org, 't': ttl, 'n': nc, 'e': min(lv) if lv else 0, 'et': edu, 'c': d.get('채용구분', ''), 'w': d.get('고용형태', ''), 'r': d.get('근무지', ''), 'm': d.get('채용인원', ''), 'd': end, 's': sk[:12],
+                      'a': ag, 'y': min(yy) if yy else 0, 'q': [n for n, (rx, _) in SK.items() if re.search(rx, ff)][:12]})
+        # 공고는 담당 직무·자격요건·우대사항에 캡션을 붙여 따로 임베딩한다(이력서 구역과 짝지어 비교)
+        cl = lambda x: re.sub(r'\s+', ' ', ' '.join(z for z in re.split(r'(?=[○ㅇ●■▶※①-⑳]|\s\d{1,2}\. |\s- )', x) if not re.search(r'결격|정년|병역|국가공무원법|취업지원|국가유공자|보훈|장애인|비위|부패방지|자립준비|북한이탈|외국인|비자', z))).strip()
+        txts.append(f"passage: [담당 직무] {ttl}. {org}. {d.get('표준직무(NCS)', '')}. {d.get('근무분야', '')}. {', '.join(sk)}")
+        for cap, x in (('자격요건', cl(q1)), ('우대사항', cl(q2))):
+            txts.append(f'passage: [{cap}] {x[:420]}' if len(x) > 15 else '')
     VC = os.path.join(HERE, 'jobs_vec.json'); old = json.load(open(VC, encoding='utf-8')) if os.path.exists(VC) else {}
     import hashlib, jobs_embed
     M = None; new = {}
-    for it, t in zip(items, txts):
+    for t in txts:
+        if not t:
+            continue
         k = hashlib.md5(t.encode()).hexdigest()
         if k not in old:
             M = M or jobs_embed.E5()
@@ -56,7 +68,7 @@ def export(cache):
     json.dump(new, open(VC, 'w', encoding='utf-8'))
     os.makedirs(AD, exist_ok=True)
     now = datetime.datetime.now()
-    vb = b''.join(base64.b64decode(new[hashlib.md5(t.encode()).hexdigest()]) for t in txts)
+    vb = b''.join(base64.b64decode(new[hashlib.md5(t.encode()).hexdigest()]) if t else bytes(384) for t in txts)
     db = json.dumps({'at': now.strftime('%Y-%m-%d %H:%M'), 'v': hashlib.md5(vb).hexdigest()[:10], 'ncs': [n.replace('.', '·') for n in NCS], 'sk': {n: [rx, c] for n, (rx, c) in SK.items()}, 'jobs': items}, ensure_ascii=False, separators=(',', ':')).encode('utf-8')
     for fn, b in (('vec.bin', vb), ('data.json', db)):
         with open(os.path.join(AD, fn + '.new'), 'wb') as f:
@@ -67,7 +79,7 @@ def export(cache):
 
 FAQ = [('이력서 파일이 서버에 저장되나요?', '저장되지 않습니다. PDF를 읽고 비교하는 일은 모두 이 브라우저 안에서 하며, 창을 닫으면 읽은 내용도 사라집니다.'),
        ('어떤 회사가 나오나요?', '공공기관 채용정보 시스템 잡알리오에 올라온 진행 중 공고입니다. 공기업, 준정부기관, 국립대병원, 정부 출연 연구기관 등이 들어 있습니다. 민간 회사는 이력서에서 찾은 단어로 채용 사이트를 검색하는 단추를 함께 보여 줍니다.'),
-       ('PDF에서 글자를 찾지 못했다고 나옵니다.', '종이를 스캔했거나 사진으로 만든 PDF는 글자가 들어 있지 않습니다. 한글이나 워드에서 PDF로 다시 저장하거나, 아래 칸에 이력서 내용을 붙여 넣으면 됩니다.'),
+       ('스캔한 이력서도 되나요?', '됩니다. 글자가 들어 있지 않은 PDF나 사진은 브라우저 안에서 글자를 인식해 읽습니다. 흐린 사진은 잘못 읽을 수 있으니 한글이나 워드에서 저장한 PDF가 더 정확합니다.'),
        ('적합도가 높으면 합격할 가능성이 높은가요?', '합격 가능성이 아닙니다. 이력서와 공고의 내용이 얼마나 비슷한지, 직무·지역·경력 조건이 맞는지를 합친 순서입니다. 지원 자격은 공고 원문에서 확인합니다.'),
        ('처음 실행할 때 왜 오래 걸리나요?', '문장을 비교하는 모델을 처음 한 번 내려받기 때문입니다. 다음부터는 브라우저에 저장된 파일을 씁니다. 휴대전화에서는 와이파이 연결을 권합니다.')]
 
@@ -99,13 +111,13 @@ def render():
       '<p class="bc"><a href="/">홈</a> › <a href="/money/tools/">계산기</a> › 이력서로 회사 찾기</p><h1>이력서 PDF로 나에게 맞는 회사 찾기</h1>'
       f'<p>이력서 PDF를 넣으면 경력, 자격증, 지역을 읽어 지금 접수 중인 공공기관 공고 {len(J)}건과 비교하고, 맞는 회사부터 보여 줍니다. 파일은 이 브라우저 안에서만 읽으며 서버로 보내지 않습니다. 회원가입 없이 무료로 씁니다.</p>'
       '<div class="rj" id="rj" data-v="' + str(v) + '">'
-      '<label class="rj-drop" id="rj-drop"><input type="file" id="rj-file" accept="application/pdf,.pdf"><b>이력서 PDF 선택</b><span>끌어다 놓아도 됩니다 · 20MB까지</span></label>'
+      '<label class="rj-drop" id="rj-drop"><input type="file" id="rj-file" accept="application/pdf,.pdf,image/png,image/jpeg,image/webp"><b>이력서 PDF 선택</b><span>스캔한 PDF나 사진도 됩니다 · 20MB까지</span></label>'
       f'<p class="rj-note">처음 한 번 비교 모델 약 {mb}MB를 내려받습니다.</p>'
       '<details class="rj-paste"><summary>PDF가 없으면 내용 붙여 넣기</summary><textarea id="rj-text" rows="6" placeholder="학력, 경력, 자격증, 할 수 있는 일을 붙여 넣으세요. 이름과 연락처는 빼도 됩니다."></textarea><button type="button" id="rj-go">이 내용으로 찾기</button></details>'
       '<div id="rj-st" class="rj-st" role="status" aria-live="polite"></div><div id="rj-me"></div><div id="rj-out"></div></div>'
       '<h2>어떤 기준으로 골라 주나요?</h2>'
-      + tb(['기준', '비교하는 내용'], [['내용', '이력서 문장과 공고의 직무·응시자격이 비슷한 정도'], ['직무', '자격증과 기술, 표준직무 분류'], ['지역', '희망 지역과 근무지'], ['학력·경력', '공고가 요구하는 학력, 신입·경력 구분']])
-      + '<p>학력이나 경력 조건이 맞지 않는 공고는 처음에는 숨깁니다. 이력서에서 잘못 읽은 항목은 결과 위에서 바로 고칠 수 있고, 고치면 순서도 바뀝니다. 결과는 PDF로 저장할 수 있습니다.</p>'
+      + tb(['기준', '비교하는 내용'], [['지역·나이·학력·경력', '이력서 항목에서 읽은 값과 공고 요건'], ['직무', '희망 직무, 자격증, 표준직무 분류'], ['경력기술서·담당 업무', '공고의 담당 직무·자격요건과 비슷한 정도'], ['보유 기술·자격', '공고의 자격요건·우대사항과 비슷한 정도'], ['자기소개서', '공고의 담당 직무와 비슷한 정도']])
+      + '<p>학력이나 경력 조건이 맞지 않는 공고는 처음에는 숨깁니다. 이력서에서 잘못 읽은 항목은 결과 위에서 바로 고칠 수 있고, 고치면 순서도 바뀝니다. 먼저 낼 곳, 앞에 내세울 경력, 조건을 넓혔을 때 늘어나는 공고 수, 더 채울 자격을 지원 전략으로 정리하고 결과를 PDF로 저장할 수 있습니다.</p>'
       f'<h2>지금 접수 중인 공고가 많은 분야</h2><p>{E(day)}에 모은 공고 기준입니다. 한 공고가 여러 분야나 지역에 들어갈 수 있습니다.</p>'
       + tb(['분야', '공고 수'], [[E(D['ncs'][n]), f'{k}건'] for n, k in c.most_common(8)]) + (tb(['근무지', '공고 수'], [[E(n), f'{k}건'] for n, k in r.most_common(8)]) if r else '')
       + '<h2>마감이 가까운 공고</h2>' + tb(['기관', '공고', '마감'], [[E(j['o']), f'<a href="https://job.alio.go.kr/recruitview.do?idx={j["i"]}" target="_blank" rel="noopener nofollow">{E(j["t"])}</a>', E(j['d'][5:].replace('-', '월 ').lstrip('0') + '일')] for j in soon])
