@@ -14,6 +14,7 @@ if(f==='date'){var d=new Date(x*864e5);return d.getUTCFullYear()+'년 '+(d.getUT
 (function(){
 var root=document.getElementById('cc'),cf=document.getElementById('cc-cfg');if(!root||!cf)return;
 var C=JSON.parse(cf.textContent),$=function(i){return document.getElementById(i)},used=0;
+if(!$('ch-s')){var ps=document.createElement('span');ps.id='ch-s';ps.className='cc-hs';$('ch-v').after(ps)}
 function box(id){return root.querySelector('[data-i="'+id+'"]')}
 function esc(s){return String(s).replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
 function kr(n){n=Math.round(n);if(!(n>=10000))return '';var e=Math.floor(n/1e8),m=Math.floor(n%1e8/1e4),r=n%1e4,t='';if(e)t+=e.toLocaleString('ko-KR')+'억 ';if(m)t+=m.toLocaleString('ko-KR')+'만 ';if(r)t+=r.toLocaleString('ko-KR');return t.trim()+'원'}

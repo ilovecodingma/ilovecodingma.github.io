@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 JS = os.path.join(ROOT, 'assets', 'calc', 'calc.js')
 FUNCS = {'min', 'max', 'floor', 'ceil', 'round', 'abs', 'pow', 'dmon', 'mfull'}
 FMTS = {'won', 'num', 'hours', 'pct', 'days', 'year', 'years', 'months', 'date'}
-VER = '1'
+VER = '2'
 
 def core():
     s = open(JS, encoding='utf-8').read()
@@ -83,7 +83,7 @@ def body(C, secs):
     return (f'<link rel="stylesheet" href="/assets/calc/calc.css?v={VER}">'
             f'<p class="bc"><a href="/">홈</a> › <a href="/money/tools/">계산기</a> › {E(C["name"])}</p><h1>{E(C["h1"])}</h1>'
             f'<div class="cc2" id="cc"><div class="cc-in">{fields(C)}<div class="cc-b"><button type="button" class="cc-btn" id="cc-reset">처음 값으로</button><button type="button" class="cc-btn" id="cc-share">결과 주소 복사</button></div></div>'
-            '<aside class="cc-out" aria-live="polite"><div class="cc-hero"><span class="cc-hl" id="ch-l"></span><b class="cc-hv" id="ch-v"></b><p class="cc-hs" id="ch-s" hidden></p></div><dl class="cc-list" id="co"></dl>'
+            '<aside class="cc-out" aria-live="polite"><div class="cc-hero"><span class="cc-hl" id="ch-l"></span><b class="cc-hv" id="ch-v"></b><span class="cc-hs" id="ch-s" hidden>-</span></div><dl class="cc-list" id="co"></dl>'
             '<details><summary>계산 과정 보기</summary><ul id="cs"></ul></details></aside></div><div class="cc-bar" id="cbar"><span></span><b></b></div>'
             + live + f'<div class="cat-st"><b>요약</b><br>{E(C["lead"])}</div><p class="note">기준: {E(C.get("basis", ""))}</p>'
             + rel(C) + f'<div class="cc-sec">{secs}</div>'
