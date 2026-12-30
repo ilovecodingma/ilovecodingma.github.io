@@ -4321,6 +4321,8 @@ def kin_guides():
     _KD = json.load(open(KIN_F, encoding='utf-8'))
     G = _KD['guides']
     GN = {x['slug']: x for x in G}
+    _RA_F = os.path.join(HERE, 'related_auto.json')
+    RAUTO = json.load(open(_RA_F, encoding='utf-8')) if os.path.exists(_RA_F) else {}
     BACK = {}   # 2026-11-06 사용자 「방문자 1000명을 위해 계속 작업」: 어떤 글을 관련 글로 건 글(파생 글)을 그 글에서도 되돌려 잇는다. 유입이 많은 글에서 새 파생 글로 가는 길이 자동으로 생긴다
     for x in G:
         for _u, _t in x.get('related', []):
@@ -4412,6 +4414,10 @@ def kin_guides():
         faq, ld = _faq([(q, a) for q, a in g['faq']])
         src = ''.join(f'<li><a href="{E(u)}" target="_blank" rel="noopener nofollow">{E(n)}</a></li>' for n, u in g['sources'])
         _rl = list(g['related'])   # 2026-11-02 마케터 요청: 관련 글 3~5개 자동 보충(제목·이름 공통 단어 기준)
+        if g['slug'] in RAUTO:   # 2026-12-30 구글에 열어 둔 글끼리 이어 준다(tools/guide_merge/relauto.py). 열어 둔 글을 앞에 놓는다
+            _rl.sort(key=lambda z: 0 if z[0].startswith('/money/guide/') and z[0][13:].strip('/') in RAUTO else 1)
+            _h0 = {u for u, _t in _rl}
+            _rl += [(f'/money/guide/{x}/', GN[x]['name']) for x in RAUTO[g['slug']] if x in GN and f'/money/guide/{x}/' not in _h0]
         _hv = {u for u, _t in _rl}
         for _sl_ in [x for x in reversed(BACK.get(g['slug'], [])) if f'/money/guide/{x}/' not in _hv][:4]:   # 이 글을 관련 글로 건 글, 최근에 쓴 것부터 4건
             _rl.append((f'/money/guide/{_sl_}/', GN[_sl_]['name']))
@@ -8011,7 +8017,14 @@ def take_lock():
     """수집기 호출과 1시간 예약이 겹치지 않게: 20분 안의 잠금이 있으면 이번 실행은 건너뜀"""
     import time
     lk = os.path.join(HERE, '.lock')
-    if os.path.exists(lk) and time.time() - os.path.getmtime(lk) < 1200:
+    def _alive():   # 2026-12-30: 20분 넘게 도는 빌드 위에 다음 빌드가 겹쳐 같은 파일을 함께 쓰던 문제 → 앞 빌드가 살아 있으면 2시간까지 기다린다
+        try:
+            o = subprocess.run(['tasklist', '/FI', f'PID eq {int(open(lk).read().strip())}', '/NH', '/FO', 'CSV'], capture_output=True, text=True, errors='ignore', timeout=20, creationflags=0x08000000).stdout
+            return 'python' in o.lower()
+        except Exception:
+            return False
+    _age = time.time() - os.path.getmtime(lk) if os.path.exists(lk) else 1e9
+    if _age < 1200 or (_age < 7200 and _alive()):
         print('다른 생성이 진행 중이라 건너뜀')
         sys.exit(0)
     open(lk, 'w').write(str(os.getpid()))
