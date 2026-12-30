@@ -30,10 +30,9 @@
 "wolse-tax-credit": [
 "medical-expense-tax-deduction-year-end",
 "year-end-tax-2027-changes",
-"jeonse-vs-wolse",
-"year-end-withholding-receipt-issue-feb-28-2027",
 "child-tax-credit",
-"year-end-dependents-deduction-criteria"
+"year-end-dependents-deduction-criteria",
+"jeonse-vs-wolse"
 ],
 "child-tax-credit": [
 "wolse-tax-credit",
@@ -121,15 +120,17 @@
 "year-end-2026-2027-holiday-leave-calendar-guide"
 ],
 "health-insurance-premium-calc": [
-"jeonse-vs-wolse",
 "employee-side-income-health-insurance-income-monthly-premium-guide",
+"jeonse-vs-wolse",
 "youth-jeonse-wolse-combined-guarantee-2027"
 ],
 "fine-objection-procedure": [],
 "car-tax-calculation": [
 "january-2027-tax-deadline-calendar-business-car"
 ],
-"long-term-care-grade-apply": [],
+"long-term-care-grade-apply": [
+"disability-activity-support-2027-copay-hours"
+],
 "military-merit-family-benefits": [
 "just-dream-food-support-2027-300-sites"
 ],
@@ -202,8 +203,7 @@
 "year-end-dependents-deduction-criteria": [
 "year-end-tax-2027-changes",
 "medical-expense-tax-deduction-year-end",
-"eitc",
-"year-end-tax-simplified-data-supply-schedule"
+"eitc"
 ],
 "business-suspension-allowance-claim": [
 "severance-calculation-3-months-average-wage",
@@ -229,7 +229,6 @@
 "year-end-dependents-deduction-criteria",
 "year-end-tax-2026-company-submission-calendar",
 "retirement-pension",
-"year-end-withholding-receipt-issue-feb-28-2027",
 "child-tax-credit"
 ],
 "parttime-four-insurance": [
@@ -302,7 +301,8 @@
 "isolated-youth-support": [
 "community-integrated-care-2026-2027-expansion",
 "youth-monthly-rent-local-support-2026",
-"elementary-care-class-hours-morning-evening-vacation"
+"elementary-care-class-hours-morning-evening-vacation",
+"culture-nuri-card-online-merchants-use"
 ],
 "insurance-rates-2027-table": [
 "industrial-accident-insurance-rate-2027",
@@ -457,8 +457,8 @@
 ],
 "year-end-tax-2027-changes": [
 "medical-expense-tax-deduction-year-end",
-"wolse-tax-credit",
 "year-end-dependents-deduction-criteria",
+"wolse-tax-credit",
 "child-tax-credit"
 ],
 "industrial-accident-insurance-rate-2027": [
@@ -597,7 +597,7 @@
 "toeic-speaking-2027-january-february-schedule-guide",
 "bar-exam-2027-16th-schedule-guide",
 "nurse-national-exam-2027-schedule",
-"licensed-realtor-2027-exam-schedule"
+"toeic-2027-test-schedule"
 ],
 "doctor-pharmacist-national-exam-2027-schedule": [
 "electrical-engineer-2027-exam-schedule-guide",
@@ -630,7 +630,7 @@
 "year-end-tax-2026-company-submission-calendar": [
 "year-end-dependents-deduction-criteria",
 "simplified-payment-statement-wage-monthly-2027-01-guide",
-"year-end-withholding-receipt-issue-feb-28-2027"
+"medical-expense-tax-deduction-year-end"
 ],
 "jeongsi-2027-result-announcement-dates-by-university": [
 "susi-registration-giveup-method-2026-guide",
@@ -678,9 +678,7 @@
 "sogang-jeongsi-2027-schedule-formula-guide",
 "jasago-2027-competition-rate"
 ],
-"suneung-score-certificate-online-issue-guide": [
-"jlpt-2026-second-exam-score-release-passing-criteria-guide"
-],
+"suneung-score-certificate-online-issue-guide": [],
 "winter-vacation-2026-2027-start-date-guide": [],
 "jeongsi-2027-reflection-ratio-score-conversion-guide": [
 "korea-univ-jeongsi-2027-score-formula-guide",
@@ -810,14 +808,14 @@
 "exempt-business-status-report-feb-10": [
 "vat-filing-basics",
 "vat-filing-deadline-missed-penalty",
-"year-end-simplified-data-dependent-consent",
+"year-end-withholding-receipt-issue-feb-28-2027",
 "simplified-taxpayer-under-48m-vat-still-file-jan-25-2027-guide",
 "simplified-payment-statement-wage-monthly-2027-01-guide"
 ],
 "simplified-taxpayer-under-48m-vat-still-file-jan-25-2027-guide": [
 "exempt-business-status-report-feb-10",
-"vat-filing-deadline-missed-penalty",
 "registration-license-tax-2027-january",
+"vat-filing-deadline-missed-penalty",
 "industrial-accident-premium-per-employee-by-industry-2027"
 ],
 "nps-old-age-pension-claim-documents-guide": [
@@ -886,6 +884,7 @@
 "gtelp-2027-january-february-test-schedule-guide",
 "topik-exam-day-timetable-id-score-validity-guide",
 "cpa-2027-first-exam-application-jan-7-19-guide",
+"jlpt-2026-second-exam-score-release-passing-criteria-guide",
 "professional-engineer-2027-141st-exam-schedule-guide",
 "master-craftsman-2027-81st-exam-schedule-guide"
 ],
@@ -1033,7 +1032,8 @@
 "wage-total-report-2027-march-15-industrial-employment-insurance",
 "eitc-2027-apply-period-amount",
 "year-end-withholding-receipt-issue-feb-28-2027",
-"year-end-tax-2027-changes"
+"year-end-tax-2027-changes",
+"exempt-business-status-report-feb-10"
 ],
 "child-allowance-livelihood-benefit-payment-dates-2027-calendar": [
 "welfare-application-reform-six-laws-2027",
@@ -1062,8 +1062,6 @@
 ],
 "year-end-withholding-receipt-issue-feb-28-2027": [
 "simplified-payment-statement-wage-monthly-2027-01-guide",
-"wolse-tax-credit",
-"medical-expense-tax-deduction-year-end",
 "retirement-pension"
 ],
 "civil-servant-exam-certificate-bonus-points-2027-guide": [
@@ -1105,6 +1103,7 @@
 "hanyang-jeongsi-2027-schedule-english-score-guide": [
 "dongguk-jeongsi-2027-schedule-english-score-guide",
 "sogang-jeongsi-2027-schedule-formula-guide",
+"khu-jeongsi-2027-schedule-english-deduction-guide",
 "yonsei-jeongsi-2027-schedule-waitlist-guide",
 "hufs-jeongsi-2027-schedule-english-score-guide"
 ],
@@ -1126,7 +1125,6 @@
 "konkuk-jeongsi-2027-schedule-english-score-guide",
 "khu-jeongsi-2027-schedule-english-deduction-guide",
 "pusan-jeongsi-2027-schedule-english-score-guide",
-"hanyang-jeongsi-2027-schedule-english-score-guide",
 "sogang-jeongsi-2027-schedule-formula-guide",
 "dongguk-jeongsi-2027-schedule-english-score-guide"
 ],
@@ -1234,7 +1232,7 @@
 "snu-jeongsi-2027-schedule-score-formula-guide",
 "korea-univ-jeongsi-2027-score-formula-guide",
 "suneung-2027-test-takers-by-area-guide",
-"khu-jeongsi-2027-schedule-english-deduction-guide"
+"hanyang-jeongsi-2027-schedule-english-score-guide"
 ],
 "suneung-2027-tamgu-first-grade-cut-ranking-guide": [
 "snu-jeongsi-2027-schedule-score-formula-guide",
@@ -1400,8 +1398,7 @@
 "january-2027-tax-deadline-calendar-business-car"
 ],
 "minsaeng-support-fund-2027-latest-status": [
-"youth-culture-pass-2027",
-"culture-nuri-card-online-merchants-use"
+"youth-culture-pass-2027"
 ],
 "driving-civil-servant-2027-exam-subjects-schedule": [
 "nursing-civil-servant-2027-exam-schedule-quota-guide",
