@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-30 22:00",
+ "updated": "2026-12-30 23:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -12640,7 +12640,7 @@
    "expires": ""
   },
   {
-   "query": "2027 경찰 채용 일정",
+   "query": "2027 경찰 채용 일정·인원",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -12649,7 +12649,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/police-officer-2027-recruitment-exam-schedule/",
-   "registered": "2026-11-19",
+   "registered": "2026-12-30",
    "expires": ""
   },
   {
@@ -12988,19 +12988,6 @@
    "status": "작성",
    "page": "/money/guide/military-civilian-2027-exam-schedule-guide/",
    "registered": "2026-12-29",
-   "expires": ""
-  },
-  {
-   "query": "2027 경찰 채용 인원",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/police-officer-2027-recruitment-exam-schedule/",
-   "registered": "2026-12-03",
    "expires": ""
   },
   {
