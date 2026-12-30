@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-31 07:00",
+ "updated": "2026-12-31 08:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -11587,7 +11587,7 @@
    "expires": ""
   },
   {
-   "query": "2027학년도 수시 합격자 발표·등록·충원 일정",
+   "query": "2027 수시 종료와 정시 원서접수 일정",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -11596,7 +11596,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/susi-2027-result-registration-schedule/",
-   "registered": "2026-11-06",
+   "registered": "2026-12-31",
    "expires": ""
   },
   {
