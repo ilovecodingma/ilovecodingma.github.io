@@ -1,16 +1,50 @@
 {
- "at": "2026-12-30 19:30",
+ "at": "2026-12-30 20:30",
  "nitems": 515,
  "cands": [
   {
+   "kw": "연예대상",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 37,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
+     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
+     "link": "https://www.yna.co.kr/view/AKR20261227002000005"
+    },
+    {
+     "src": "한겨레",
+     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
+     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
+    },
+    {
+     "src": "한겨레",
+     "title": "연예대상은 시들한데…실내화 신고 수다 떤 ‘핑계고’ 시상식 돌풍 비결",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293979.html"
+    }
+   ]
+  },
+  {
    "kw": "대상",
-   "nsrc": 7,
+   "nsrc": 6,
    "srcs": [
     "뉴시스",
     "동아일보",
     "세계일보",
     "연합뉴스",
-    "조선일보",
     "한겨레",
     "한국경제"
    ],
@@ -35,41 +69,6 @@
      "src": "동아일보",
      "title": "[종합] 김연경 ‘MBC 방송연예대상’ 대상 영예, ‘배구 여제 예능도 접수’",
      "link": "https://sports.donga.com/ent/article/all/20261230/135288783/1"
-    }
-   ]
-  },
-  {
-   "kw": "기부",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 15,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "가수 김다현, 임실에 300만원 고향사랑기부…노래 '붕어섬' 인연",
-     "link": "https://www.yna.co.kr/view/AKR20261230077700055"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "배우 김민, 사랑의열매에 1천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261229143200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "배우 안보현, 소아암·희귀질환 환아에 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261229109300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "공유, 소아암 치료비 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261229020500005"
     }
    ]
   },
@@ -144,40 +143,6 @@
    ]
   },
   {
-   "kw": "연예대상",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 29,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
-     "link": "https://www.yna.co.kr/view/AKR20261227002000005"
-    },
-    {
-     "src": "한겨레",
-     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
-     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
-    },
-    {
-     "src": "한겨레",
-     "title": "연예대상은 시들한데…실내화 신고 수다 떤 ‘핑계고’ 시상식 돌풍 비결",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293979.html"
-    }
-   ]
-  },
-  {
    "kw": "내년",
    "nsrc": 5,
    "srcs": [
@@ -212,6 +177,40 @@
    ]
   },
   {
+   "kw": "기부",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "헤럴드경제"
+   ],
+   "n": 14,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "가수 김다현, 임실에 300만원 고향사랑기부…노래 '붕어섬' 인연",
+     "link": "https://www.yna.co.kr/view/AKR20261230077700055"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "배우 김민, 사랑의열매에 1천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261229143200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "배우 안보현, 소아암·희귀질환 환아에 1억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261229109300005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "공유, 소아암 치료비 1억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261229020500005"
+    }
+   ]
+  },
+  {
    "kw": "데뷔",
    "nsrc": 5,
    "srcs": [
@@ -221,7 +220,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 14,
+   "n": 12,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -255,7 +254,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 11,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -357,7 +356,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 8,
+   "n": 7,
    "headlines": [
     {
      "src": "동아일보",
@@ -484,73 +483,6 @@
    ]
   },
   {
-   "kw": "동시",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[공식] 양현석 칼 갈았다…YG, 창사 이래 첫 신인 남녀 그룹 동시 출격",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135288899/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "JYP·SM, 보이그룹 동시 출격…내년 1월 11일 '핫 데뷔' 예고",
-     "link": "https://www.hankyung.com/article/202612285622H"
-    },
-    {
-     "src": "SBS",
-     "title": "YG, 창사 이래 첫 승부수…내년 신인 보이·걸그룹 동시 출격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916434&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "YG, 내년 신인 보이·걸그룹 동시 출격…창사 이래 처음",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929513"
-    }
-   ]
-  },
-  {
-   "kw": "윤경호",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 16,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘고딩형사’ 윤경호 “마흔 일곱에 열아홉 연기, 어린 시절 노안 경험 대사 녹였다”",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135292116/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘고딩형사’ 윤경호 “47살 내가 19살 고등학생 연기, 모험이고 도전”",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135292106/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 윤경호-김혜윤 '고딩형사'",
-     "link": "https://www.segye.com/newsView/20261230514963"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 윤경호 '깜직하게'",
-     "link": "https://www.segye.com/newsView/20261230513924"
-    }
-   ]
-  },
-  {
    "kw": "음원",
    "nsrc": 4,
    "srcs": [
@@ -559,7 +491,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 9,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -580,6 +512,39 @@
      "src": "SBS",
      "title": "13년 만에 역주행인데…베스티 '연애의 조건', 해외 음원 무단 유통 피해",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916333&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "윤경호",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘고딩형사’ 윤경호 “마흔 일곱에 열아홉 연기, 어린 시절 노안 경험 대사 녹였다”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135292116/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘고딩형사’ 윤경호 “47살 내가 19살 고등학생 연기, 모험이고 도전”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135292106/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 윤경호-김혜윤 '고딩형사'",
+     "link": "https://www.segye.com/newsView/20261230514963"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 윤경호 '깜직하게'",
+     "link": "https://www.segye.com/newsView/20261230513924"
     }
    ]
   },
@@ -617,6 +582,39 @@
    ]
   },
   {
+   "kw": "유재석",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토] 장항준-윤종신-유재석, '기분 좋은 미소' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612263332H"
+    },
+    {
+     "src": "SBS",
+     "title": "'동갑내기' 유재석·김원희 티키타카…'틈만나면', 2주 연속 시즌 최고 시청률",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915746&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "유재석, 김원희 21년 전 결혼식 떠올리며 \"아비규환이었다\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928749"
+    },
+    {
+     "src": "뉴시스",
+     "title": "유재석, 결국 AI 유료 구독…\"답답해서 안 되겠더라\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929003"
+    }
+   ]
+  },
+  {
    "kw": "개월",
    "nsrc": 4,
    "srcs": [
@@ -650,39 +648,6 @@
    ]
   },
   {
-   "kw": "주년",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 세이수미, 산울림 50주년 기념 신곡 '선물' 발매",
-     "link": "https://www.yna.co.kr/view/AKR20261230127000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 작사가 박창학, 35주년 앨범…이효리·이상순 등 참여",
-     "link": "https://www.yna.co.kr/view/AKR20261229049300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "크래비티, 7주년 앞두고 소속사와 전원 재계약…\"활동으로 보답\"",
-     "link": "https://www.yna.co.kr/view/AKR20261226031900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "30주년 노브레인 \"무대 위 불타는 심장은 결코 꺼지지 않는다\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225041500005"
-    }
-   ]
-  },
-  {
    "kw": "최초",
    "nsrc": 4,
    "srcs": [
@@ -712,6 +677,39 @@
      "src": "뉴시스",
      "title": "라이즈, 日 '윈터컵 2026' 결승 하프타임 무대…K-팝 최초",
      "link": "https://www.newsis.com/view/NISX20261230_0003930223"
+    }
+   ]
+  },
+  {
+   "kw": "전현무",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토+] 장도연-전현무-미나미, '저희가 오늘의 MC입니다' (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299568H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 김원훈-김민경-전현무, '전지적 집착 시점' 사랑해 주세요 (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299532H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“좋은 예능인 아니었다”…전현무, 소감 논란에 결국 ‘90도 사과’",
+     "link": "https://biz.heraldcorp.com/article/10983487"
+    },
+    {
+     "src": "뉴시스",
+     "title": "\"사과 그만하고 싶다\" 고개 숙인 전현무…'아이파크삼성'은 78억 고가 행진",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928941"
     }
    ]
   },
@@ -914,39 +912,6 @@
    ]
   },
   {
-   "kw": "김영희",
-   "nsrc": 4,
-   "srcs": [
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'KBS대상' 김영희 \"내 아픔도 털어준 '말자 할매', 기적을 선물\"",
-     "link": "https://www.yna.co.kr/view/AKR20261228149900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
-     "link": "https://www.yna.co.kr/view/AKR20261227002000005"
-    },
-    {
-     "src": "한겨레",
-     "title": "“와…” ‘말자씨’ 트로피 들고 울었다…김영희, 첫 연예 대상",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293802.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "김영희, 'KBS 연예대상' 대상…\"경험만큼 두꺼운 책 없다\" [종합]",
-     "link": "https://www.hankyung.com/article/202612273372H"
-    }
-   ]
-  },
-  {
    "kw": "수상",
    "nsrc": 4,
    "srcs": [
@@ -976,39 +941,6 @@
      "src": "세계일보",
      "title": "김연경, MBC 방송연예대상 대상 수상…강호동 이후 18년 만 선수 출신",
      "link": "https://www.segye.com/newsView/20261230502607"
-    }
-   ]
-  },
-  {
-   "kw": "유재석",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "[포토] 장항준-윤종신-유재석, '기분 좋은 미소' (KBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612263332H"
-    },
-    {
-     "src": "SBS",
-     "title": "'동갑내기' 유재석·김원희 티키타카…'틈만나면', 2주 연속 시즌 최고 시청률",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915746&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "유재석, 김원희 21년 전 결혼식 떠올리며 \"아비규환이었다\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928749"
-    },
-    {
-     "src": "뉴시스",
-     "title": "유재석, 결국 AI 유료 구독…\"답답해서 안 되겠더라\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929003"
     }
    ]
   },
@@ -1046,39 +978,6 @@
    ]
   },
   {
-   "kw": "예능",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "부모 생업에 도전하는 전소미·김민경…tvN 예능 '열혈바지사장'",
-     "link": "https://www.yna.co.kr/view/AKR20261229061900005"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "산불 막은 배우 김민, 예능 출연 수익 1000만원 전액 기부",
-     "link": "https://biz.heraldcorp.com/article/10983368"
-    },
-    {
-     "src": "SBS",
-     "title": "올 연말에도 '성시경 매직' 통했다…2049 시청률 월요 예능 '전체 1위'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913965&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "조선일보",
-     "title": "'사망' 임옥서, 과거 예능 따돌림 의혹 재조명..출연자 SNS 댓글창 폐쇄 [Oh! 차이나]",
-     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/30/GRQTKYJUHA2DEMBYMFRTGMZQMY/"
-    }
-   ]
-  },
-  {
    "kw": "첸백시",
    "nsrc": 4,
    "srcs": [
@@ -1112,68 +1011,68 @@
    ]
   },
   {
-   "kw": "고백",
+   "kw": "효연",
    "nsrc": 4,
    "srcs": [
-    "SBS",
-    "동아일보",
+    "뉴시스",
     "세계일보",
-    "조선일보"
+    "조선일보",
+    "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "‘탑과 대마초’ 한서희, 출소 3년 만에 눈물 고백…“필로폰 투약 제일 후회”",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135288678/1"
+     "src": "한국경제",
+     "title": "[포토+] 효연, '순백의 드레스로 우아하게~' (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299512H"
     },
     {
      "src": "세계일보",
-     "title": "재재 “과거 SBS 상근직 프리랜서로 일해”…지금의 사회성 만든 과거 경험 고백",
-     "link": "https://www.segye.com/newsView/20261230504734"
+     "title": "효연, 외모 악플에 당당한 일침 \"너네 나보다 나은 삶 사냐\"",
+     "link": "https://www.segye.com/newsView/20261230512752"
     },
     {
-     "src": "SBS",
-     "title": "\"내 AI는 아직 내가 유재석인 줄 몰라\"…'틈만나면,' 유재석의 웃픈 고백",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914372&plink=RSSLINK&cooper=RSSREADER"
+     "src": "뉴시스",
+     "title": "효연, 외모 악플 딛고 전한 소신 \"너네 나보다 나은 삶 사냐\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929466"
     },
     {
-     "src": "조선일보",
-     "title": "‘이동국 부인’ 이수진, 결혼 21주년 심경 고백…“왜 이렇게 삶이 빡빡한지”",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/30/GMYGCOLCGE2GGZLDMY4DOODCGU/"
+     "src": "뉴시스",
+     "title": "효연, 19년 만에 첫 개인상… \"오늘은 저만 축하해 달라\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929328"
     }
    ]
   },
   {
-   "kw": "희망곡",
+   "kw": "예능",
    "nsrc": 4,
    "srcs": [
-    "세계일보",
+    "SBS",
     "연합뉴스",
-    "한겨레",
-    "한국경제"
+    "조선일보",
+    "헤럴드경제"
    ],
    "n": 4,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
-     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
+     "title": "부모 생업에 도전하는 전소미·김민경…tvN 예능 '열혈바지사장'",
+     "link": "https://www.yna.co.kr/view/AKR20261229061900005"
     },
     {
-     "src": "한겨레",
-     "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294122.html"
+     "src": "헤럴드경제",
+     "title": "산불 막은 배우 김민, 예능 출연 수익 1000만원 전액 기부",
+     "link": "https://biz.heraldcorp.com/article/10983368"
     },
     {
-     "src": "한국경제",
-     "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
-     "link": "https://www.hankyung.com/article/202612297476H"
+     "src": "SBS",
+     "title": "올 연말에도 '성시경 매직' 통했다…2049 시청률 월요 예능 '전체 1위'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913965&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "세계일보",
-     "title": "이소라, 17년 만에 라디오로 돌아왔다…MBC ‘정오의 희망곡’ 새 DJ",
-     "link": "https://www.segye.com/newsView/20261230505212"
+     "src": "조선일보",
+     "title": "'사망' 임옥서, 과거 예능 따돌림 의혹 재조명..출연자 SNS 댓글창 폐쇄 [Oh! 차이나]",
+     "link": "https://www.chosun.com/entertainments/enter_general/2026/12/30/GRQTKYJUHA2DEMBYMFRTGMZQMY/"
     }
    ]
   },
@@ -1244,6 +1143,39 @@
    ]
   },
   {
+   "kw": "희망곡",
+   "nsrc": 4,
+   "srcs": [
+    "세계일보",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
+     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
+    },
+    {
+     "src": "한겨레",
+     "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294122.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
+     "link": "https://www.hankyung.com/article/202612297476H"
+    },
+    {
+     "src": "세계일보",
+     "title": "이소라, 17년 만에 라디오로 돌아왔다…MBC ‘정오의 희망곡’ 새 DJ",
+     "link": "https://www.segye.com/newsView/20261230505212"
+    }
+   ]
+  },
+  {
    "kw": "출신",
    "nsrc": 4,
    "srcs": [
@@ -1277,35 +1209,67 @@
    ]
   },
   {
-   "kw": "소감",
+   "kw": "동시",
    "nsrc": 4,
    "srcs": [
     "SBS",
     "뉴시스",
-    "조선일보",
-    "헤럴드경제"
+    "동아일보",
+    "한국경제"
    ],
    "n": 4,
    "headlines": [
     {
-     "src": "헤럴드경제",
-     "title": "“좋은 예능인 아니었다”…전현무, 소감 논란에 결국 ‘90도 사과’",
-     "link": "https://biz.heraldcorp.com/article/10983487"
+     "src": "동아일보",
+     "title": "[공식] 양현석 칼 갈았다…YG, 창사 이래 첫 신인 남녀 그룹 동시 출격",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135288899/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "JYP·SM, 보이그룹 동시 출격…내년 1월 11일 '핫 데뷔' 예고",
+     "link": "https://www.hankyung.com/article/202612285622H"
     },
     {
      "src": "SBS",
-     "title": "트로피만 들고 말없이 퇴장…김민, 전현무도 당황한 초유의 '묵언 소감'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916116&plink=RSSLINK&cooper=RSSREADER"
+     "title": "YG, 창사 이래 첫 승부수…내년 신인 보이·걸그룹 동시 출격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916434&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "올해의예능인 하하, 아내 향한 애틋한 수상 소감 \"네가 날 만들어줬어\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928518"
+     "title": "YG, 내년 신인 보이·걸그룹 동시 출격…창사 이래 처음",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929513"
+    }
+   ]
+  },
+  {
+   "kw": "방송연예",
+   "nsrc": 3,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "한국경제"
+   ],
+   "n": 17,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[종합] 김연경 ‘MBC 방송연예대상’ 대상 영예, ‘배구 여제 예능도 접수’",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135288783/1"
     },
     {
-     "src": "조선일보",
-     "title": "[전문]송은이, MC상 받고 새벽까지 ‘전참시’ 회식…아침 회의 3개 끝에 남긴 소감",
-     "link": "https://www.chosun.com/entertainments/celebrity/2026/12/30/HFSGGMRSMZTDKYJUMRRDIMBRHA/"
+     "src": "한국경제",
+     "title": "[포토+] 구자욱, '멋진 모습으로 시상식 나들이' (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612309586H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 김간지-김민경-허키 시바세키, '시상하러 왔어요~' (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612309576H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 베스티 강혜연-다혜, '눈부신 미모에 시선강탈' (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612309572H"
     }
    ]
   },
@@ -1317,7 +1281,7 @@
     "세계일보",
     "조선일보"
    ],
-   "n": 22,
+   "n": 12,
    "headlines": [
     {
      "src": "동아일보",
@@ -1338,6 +1302,38 @@
      "src": "동아일보",
      "title": "‘고딩형사’ 윤경호 “47살 내가 19살 고등학생 연기, 모험이고 도전”",
      "link": "https://sports.donga.com/ent/article/all/20261230/135292106/1"
+    }
+   ]
+  },
+  {
+   "kw": "드레스",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토] 박소현 아나운서, '우아한 드레스 자태 뽐내며' (KBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612273361H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "최현석 딸 최연수, 출산 후 16㎏ 빼고 드레스 자태",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929119"
+    },
+    {
+     "src": "조선일보",
+     "title": "[사진]골 때리는 그녀들, '드레스 입고 멋지게'",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/30/GQYDAM3GMYZDAZDCMVRWMZDFGI/"
+    },
+    {
+     "src": "조선일보",
+     "title": "[사진]이지혜, '핑크 드레스 입고 연예대상에'",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/30/GEYTOMLFGQ4GGZRUMUYDAZBRGQ/"
     }
    ]
   }
