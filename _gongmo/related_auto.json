@@ -17,8 +17,8 @@
 "health-insurance-nps-premium-cap-floor-2027-table",
 "health-premium-arrears-installment-benefit-limit",
 "senior-implant-nhis-65-two-teeth-30-percent-guide",
-"resign-month-nps-health-insurance-last-deduction",
 "nps-health-insurance-rate-2027-table-guide",
+"resign-month-nps-health-insurance-last-deduction",
 "nursing-hospital-caregiver-cost-insurance-pilot-2027-guide"
 ],
 "transit-card-compare": [
@@ -132,7 +132,9 @@
 "minimum-wage-2027-take-home-pay",
 "severance-payment-deadline-delay-interest"
 ],
-"card-loss-theft-fraud-liability-60days": [],
+"card-loss-theft-fraud-liability-60days": [
+"bank-account-copy-online-vs-opening-certificate"
+],
 "nps-payment-exception-apply-consequence": [
 "overseas-stay-health-insurance-nps-premium-exemption",
 "nps-first-premium-support-age-18-2027",
@@ -165,7 +167,8 @@
 "industrial-accident-claim",
 "workplace-harassment-depression-industrial-accident-claim",
 "industrial-accident-survivor-benefit-calculation",
-"unemployment-reemployment-allowance"
+"unemployment-reemployment-allowance",
+"workplace-harassment-law"
 ],
 "youth-monthly-rent-local-support-2026": [
 "median-income-2027-table",
@@ -191,6 +194,7 @@
 "industrial-accident-survivor-benefit-calculation",
 "nps-old-age-pension-claim-documents-guide",
 "industrial-accident-disability-benefit-grades",
+"overseas-stay-health-insurance-nps-premium-exemption",
 "job-application-documents-return-request-14-days"
 ],
 "energy-voucher": [
@@ -241,9 +245,8 @@
 ],
 "insurance-rates-2027-table": [
 "employment-insurance-rate-2027-business-size-table",
-"2027-nps-premium-increase-rate-10-percent",
-"nps-first-premium-support-age-18-2027",
-"family-member-four-insurance-obligation"
+"industrial-accident-insurance-rate-2027",
+"nps-first-premium-support-age-18-2027"
 ],
 "median-income-2027-table": [
 "education-benefit-2027-activity-support",
@@ -264,6 +267,7 @@
 "military-officer-rank-pay-sowi-daeryeong-2026-table"
 ],
 "bank-account-copy-online-vs-opening-certificate": [
+"card-loss-theft-fraud-liability-60days",
 "salary-seizure-limit-2500000-2026"
 ],
 "parental-leave-pay-2027": [
@@ -277,9 +281,7 @@
 "unemployment-benefit-conditions",
 "maternity-spouse-leave-pay-cap-2027"
 ],
-"regional-premium-november-change": [
-"construction-industrial-insurance-estimated-premium-2027-march-31"
-],
+"regional-premium-november-change": [],
 "education-benefit-2027-activity-support": [
 "energy-voucher",
 "disability-activity-support-2027-copay-hours",
@@ -292,7 +294,7 @@
 "nps-pension-increase-2027": [
 "civil-servant-pay-2027-schedule",
 "nps-pension-amount-calc",
-"2027-nps-premium-increase-rate-10-percent"
+"nps-voluntary-enrollment-apply"
 ],
 "disability-pension-2027-amount": [
 "2027-welfare-changes-by-date-jan-apr-jul",
@@ -324,7 +326,8 @@
 "resignation-notice-one-month-civil-code-660"
 ],
 "industrial-accident-benefit-payment-certificate": [
-"nhis-eligibility-certificate-issue"
+"nhis-eligibility-certificate-issue",
+"industrial-insurance-prevention-rate-risk-assessment-discount"
 ],
 "nhis-dependent-registration-loss-report": [
 "employee-side-income-health-insurance-income-monthly-premium-guide",
@@ -371,9 +374,8 @@
 ],
 "car-insurance-driving-record-child-retroactive": [],
 "industrial-accident-insurance-rate-2027": [
-"industrial-accident-premium-per-employee-by-industry-2027",
-"industrial-insurance-prevention-rate-risk-assessment-discount",
-"wage-total-report-2027-march-15-industrial-employment-insurance"
+"construction-industrial-insurance-estimated-premium-2027-march-31",
+"employment-insurance-rate-2027-business-size-table"
 ],
 "severance-calculation-3-months-average-wage": [
 "ordinary-wage-hourly-calculation-2024-supreme-court",
@@ -402,7 +404,8 @@
 ],
 "veterans-benefit-increase-2027": [
 "civil-servant-annual-leave-compensation-pay-2027-guide",
-"disability-pension-2027-amount"
+"disability-pension-2027-amount",
+"civil-servant-pay-2027-schedule"
 ],
 "civil-servant-allowance-2027": [
 "civil-servant-overtime-pay-formula-2027-guide",
@@ -419,8 +422,8 @@
 "civil-servant-exam-2027-schedule"
 ],
 "civil-servant-exam-2027-schedule": [
-"civil-servant-exam-2027-substitute-score-cutoff-guide",
 "grade7-public-exam-2027-schedule-guide",
+"civil-servant-exam-2027-substitute-score-cutoff-guide",
 "nursing-civil-servant-2027-exam-schedule-quota-guide",
 "fire-officer-candidate-33rd-schedule-written-jan-16-final-mar-11-guide",
 "civil-servant-exam-certificate-bonus-points-2027-guide",
@@ -541,12 +544,6 @@
 "employee-side-income-health-insurance-income-monthly-premium-guide",
 "nps-premium-prepayment-discount-50-plus-5years"
 ],
-"industrial-accident-insurance-rate-table-guide": [
-"industrial-accident-premium-per-employee-by-industry-2027",
-"industrial-insurance-prevention-rate-risk-assessment-discount",
-"cold-wave-worker-health-protection-five-rules-2026-guide",
-"industrial-insurance-monthly-premium-due-10th-new-hire-calc"
-],
 "military-civilian-2027-exam-schedule-guide": [
 "air-force-technical-specialist-2027-march-recruit-schedule-guide",
 "army-technical-admin-2027-march-recruit-schedule-score-guide",
@@ -652,7 +649,8 @@
 ],
 "age-65-unemployment-benefit-exclusion-employment-insurance": [
 "employment-insurance-nonenrollment-report-retroactive",
-"daily-worker-unemployment-benefit-conditions-1-3-rule"
+"daily-worker-unemployment-benefit-conditions-1-3-rule",
+"industrial-insurance-monthly-premium-due-10th-new-hire-calc"
 ],
 "ordinary-wage-hourly-calculation-2024-supreme-court": [
 "minimum-wage-shortfall-contract-void-penalty"
@@ -688,7 +686,7 @@
 "health-insurance-nps-premium-cap-floor-2027-table",
 "nps-health-insurance-rate-2027-table-guide",
 "median-income-2027-150-percent-health-premium-table",
-"nhis-dependent-registration-loss-report"
+"regional-premium-november-change"
 ],
 "civil-servant-side-job-concurrent-permission-guide": [
 "civil-servant-discipline-pay-cut-salary-2027-guide"
@@ -698,8 +696,7 @@
 ],
 "nps-divorce-split-pension-claim-guide": [
 "nps-refund-lump-sum",
-"small-wage-substitute-payment-limit-apply",
-"overseas-stay-health-insurance-nps-premium-exemption"
+"small-wage-substitute-payment-limit-apply"
 ],
 "youth-job-leap-incentive-2026": [],
 "regional-private-univ-talent-scholarship-2027": [
@@ -856,7 +853,7 @@
 "resign-month-nps-health-insurance-last-deduction": [
 "logistics-daily-job-insurance-weekly-holiday-pay",
 "parttime-four-insurance",
-"four-insurance-loss-report-late-cancel"
+"family-member-four-insurance-obligation"
 ],
 "klac-litigation-support-eligibility-cost-guide": [
 "disabled-child-family-parenting-support-120-percent-2026",
@@ -947,7 +944,9 @@
 "just-dream-food-support-2027-300-sites",
 "klac-litigation-support-eligibility-cost-guide"
 ],
-"cold-wave-worker-health-protection-five-rules-2026-guide": [],
+"cold-wave-worker-health-protection-five-rules-2026-guide": [
+"industrial-accident-premium-per-employee-by-industry-2027"
+],
 "youth-jeonse-wolse-combined-guarantee-2027": [
 "jeonse-vs-wolse",
 "youth-opportunity-fund-job-prep-loan-2027",
@@ -1011,7 +1010,6 @@
 "yonsei-jeongsi-2027-schedule-waitlist-guide"
 ],
 "industrial-accident-premium-per-employee-by-industry-2027": [
-"industrial-accident-insurance-rate-2027",
 "industrial-insurance-monthly-premium-due-10th-new-hire-calc",
 "cold-wave-worker-health-protection-five-rules-2026-guide"
 ],
@@ -1066,8 +1064,7 @@
 "child-allowance-livelihood-benefit-payment-dates-2027-calendar",
 "welfare-application-reform-six-laws-2027",
 "basic-pension-2027-increase-announce",
-"2027-welfare-changes-by-date-jan-apr-jul",
-"disability-pension-2027-amount"
+"2027-welfare-changes-by-date-jan-apr-jul"
 ],
 "senior-implant-nhis-65-two-teeth-30-percent-guide": [
 "nursing-hospital-caregiver-cost-insurance-pilot-2027-guide"
@@ -1129,7 +1126,6 @@
 "minor-injury-future-treatment-cost-reform"
 ],
 "wage-total-report-2027-march-15-industrial-employment-insurance": [
-"industrial-accident-insurance-rate-2027",
 "industrial-insurance-monthly-premium-due-10th-new-hire-calc"
 ],
 "construction-industrial-insurance-estimated-premium-2027-march-31": [
@@ -1139,10 +1135,11 @@
 ],
 "industrial-insurance-monthly-premium-due-10th-new-hire-calc": [
 "industrial-accident-premium-per-employee-by-industry-2027",
-"industrial-accident-insurance-rate-table-guide"
+"age-65-unemployment-benefit-exclusion-employment-insurance"
 ],
 "industrial-insurance-prevention-rate-risk-assessment-discount": [
-"employment-insurance-rate-2027-business-size-table"
+"employment-insurance-rate-2027-business-size-table",
+"industrial-accident-benefit-payment-certificate"
 ],
 "police-firefighter-recruit-physical-standard-vision-blood-pressure-guide": [
 "police-fire-pay-2027-salary-table",
@@ -1198,8 +1195,8 @@
 ],
 "jeongsi-2027-competition-rate-how-to-check-guide": [
 "jasago-2027-competition-rate",
-"teacher-exam-2027-first-round-result-second-round-schedule",
 "jeongsi-2027-result-announcement-dates-by-university",
+"teacher-exam-2027-first-round-result-second-round-schedule",
 "jeongsi-2027-practical-exam-schedule-by-university-guide"
 ],
 "jeongsi-2027-practical-exam-schedule-by-university-guide": [
@@ -1222,8 +1219,8 @@
 "employment-insurance-rate-2027-business-size-table": [
 "employment-insurance-nonenrollment-report-retroactive",
 "industrial-insurance-prevention-rate-risk-assessment-discount",
-"industrial-accident-premium-per-employee-by-industry-2027",
 "nursing-hospital-caregiver-cost-insurance-pilot-2027-guide",
+"industrial-accident-premium-per-employee-by-industry-2027",
 "self-employed-freelancer-childcare-allowance-2027"
 ],
 "median-income-2027-150-percent-health-premium-table": [
