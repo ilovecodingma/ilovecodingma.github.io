@@ -8,28 +8,50 @@
  "basis": "지방세법·지방세법 시행령(2026-12-03 시행), 1년 365일 기준 · 확인일 2026-12-30",
  "inputs": [
   {
+   "id": "how",
+   "label": "계산 방법",
+   "type": "select",
+   "default": 1,
+   "options": [
+    [
+     "고지서의 연세액으로 계산",
+     1
+    ],
+    [
+     "배기량과 차령으로 계산",
+     0
+    ]
+   ]
+  },
+  {
    "id": "direct",
-   "label": "연세액(원, 고지서 기준. 0이면 아래 배기량·차령으로 계산)",
+   "label": "자동차세 연세액(고지서 금액, 원)",
    "type": "number",
    "default": 360000,
    "min": 0,
-   "step": 10000
+   "step": 10000,
+   "show": "how > 0"
   },
   {
    "id": "cc",
-   "label": "배기량(cc, 비영업용 승용차)",
+   "label": "배기량",
    "type": "number",
    "default": 2000,
    "min": 0,
-   "step": 100
+   "step": 100,
+   "unit": "cc",
+   "show": "how < 1"
   },
   {
    "id": "age",
-   "label": "차령(년, 2 이하면 경감 없음)",
+   "label": "차령",
    "type": "number",
    "default": 1,
    "min": 0,
-   "step": 1
+   "step": 1,
+   "unit": "년",
+   "hint": "3년째부터 해마다 5%씩, 최대 50% 줄어듭니다.",
+   "show": "how < 1"
   },
   {
    "id": "month",
@@ -56,16 +78,35 @@
    ]
   },
   {
+   "id": "sell",
+   "label": "차를 팔거나 폐차한 경우",
+   "type": "select",
+   "default": 0,
+   "options": [
+    [
+     "해당 없음",
+     0
+    ],
+    [
+     "환급액도 계산",
+     1
+    ]
+   ]
+  },
+  {
    "id": "own",
-   "label": "(환급용) 그해 소유한 일수(일)",
+   "label": "그해 소유한 일수",
    "type": "number",
    "default": 181,
    "min": 0,
-   "step": 1
+   "step": 1,
+   "unit": "일",
+   "max": 366,
+   "show": "sell > 0"
   },
   {
    "id": "yd",
-   "label": "(환급용) 그해 총 일수",
+   "label": "그해 총 일수",
    "type": "select",
    "default": 365,
    "options": [
@@ -77,7 +118,8 @@
      "366일(2028년)",
      366
     ]
-   ]
+   ],
+   "show": "sell > 0"
   }
  ],
  "steps": [
@@ -96,7 +138,7 @@
   {
    "id": "tax",
    "label": "적용 연세액(자동차세 본세)",
-   "expr": "direct > 0 ? direct : floor(cc * cr * (100 - 5 * r) / 100)",
+   "expr": "how > 0 ? direct : floor(cc * cr * (100 - 5 * r) / 100)",
    "fmt": "won"
   },
   {
@@ -107,7 +149,7 @@
   },
   {
    "id": "rt",
-   "label": "연세액 대비 공제율(%)",
+   "label": "연세액 대비 공제율",
    "expr": "tax > 0 ? disc / tax * 100 : 0",
    "fmt": "pct"
   },
@@ -132,37 +174,39 @@
  ],
  "outputs": [
   {
-   "label": "연납 공제액",
+   "label": "연납으로 줄어드는 금액",
    "expr": "disc",
    "fmt": "won"
   },
   {
-   "label": "적용 연세액",
-   "expr": "tax",
-   "fmt": "won"
-  },
-  {
-   "label": "연납 후 납부액",
+   "label": "연납하면 낼 금액",
    "expr": "pay",
    "fmt": "won"
   },
   {
-   "label": "연세액 대비 공제율",
+   "label": "연세액",
+   "expr": "tax",
+   "fmt": "won"
+  },
+  {
+   "label": "공제율",
    "expr": "rt",
    "fmt": "pct"
   },
   {
-   "label": "양도·폐차 시 소유기간분 세액",
+   "label": "소유한 기간의 세액",
    "expr": "mine",
-   "fmt": "won"
+   "fmt": "won",
+   "when": "sell > 0"
   },
   {
-   "label": "양도·폐차 시 소유하지 않은 기간분(환급 대상 추정)",
+   "label": "소유하지 않은 기간의 세액(환급 대상)",
    "expr": "back",
-   "fmt": "won"
+   "fmt": "won",
+   "when": "sell > 0"
   }
  ],
- "hero": "연납 공제액",
+ "hero": "연납으로 줄어드는 금액",
  "sections": [
   {
    "h": "신청 달별 공제 계산",
@@ -364,7 +408,9 @@
     "age": 1,
     "month": 1,
     "own": 181,
-    "yd": 365
+    "yd": 365,
+    "how": 1,
+    "sell": 1
    },
    "out": {
     "disc": 16471,
@@ -379,7 +425,9 @@
     "age": 1,
     "month": 3,
     "own": 181,
-    "yd": 365
+    "yd": 365,
+    "how": 1,
+    "sell": 1
    },
    "out": {
     "disc": 13562,
@@ -393,7 +441,9 @@
     "age": 1,
     "month": 6,
     "own": 181,
-    "yd": 365
+    "yd": 365,
+    "how": 1,
+    "sell": 1
    },
    "out": {
     "disc": 9000,
@@ -407,7 +457,9 @@
     "age": 1,
     "month": 9,
     "own": 181,
-    "yd": 365
+    "yd": 365,
+    "how": 1,
+    "sell": 1
    },
    "out": {
     "disc": 4500,
@@ -421,7 +473,9 @@
     "age": 1,
     "month": 1,
     "own": 181,
-    "yd": 365
+    "yd": 365,
+    "how": 1,
+    "sell": 1
    },
    "out": {
     "disc": 18301,
@@ -435,12 +489,60 @@
     "age": 5,
     "month": 1,
     "own": 181,
-    "yd": 365
+    "yd": 365,
+    "how": 0,
+    "sell": 1
    },
    "out": {
     "tax": 190400,
     "disc": 8711
    }
+  }
+ ],
+ "say": [
+  [
+   "1",
+   "한 번에 {pay}을 내면 됩니다. 지방교육세 30%는 따로 붙습니다."
+  ]
+ ],
+ "live": [
+  {
+   "h": "신청하는 달별 공제액",
+   "over": "month",
+   "values": [
+    [
+     "1월",
+     1
+    ],
+    [
+     "3월",
+     3
+    ],
+    [
+     "6월",
+     6
+    ],
+    [
+     "9월",
+     9
+    ]
+   ],
+   "head": "신청 달",
+   "cols": [
+    [
+     "줄어드는 금액",
+     "disc"
+    ],
+    [
+     "낼 금액",
+     "pay"
+    ],
+    [
+     "공제율",
+     "rt",
+     "pct"
+    ]
+   ]
   }
  ]
 }

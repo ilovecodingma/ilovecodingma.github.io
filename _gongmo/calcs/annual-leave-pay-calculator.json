@@ -8,122 +8,180 @@
  "basis": "근로기준법·근로기준법 시행령 · 확인일 2026-12-30",
  "inputs": [
   {
+   "id": "how",
+   "label": "연차 일수",
+   "type": "select",
+   "default": 0,
+   "options": [
+    [
+     "입사일로 계산",
+     0
+    ],
+    [
+     "생긴 일수를 직접 입력",
+     1
+    ]
+   ],
+   "group": "연차"
+  },
+  {
+   "id": "sd",
+   "label": "입사일",
+   "type": "date",
+   "default": "2025-01-01",
+   "group": "연차",
+   "show": "how < 1"
+  },
+  {
+   "id": "ed",
+   "label": "마지막 근무일(또는 기준일)",
+   "type": "date",
+   "default": "2026-12-31",
+   "group": "연차",
+   "show": "how < 1"
+  },
+  {
+   "id": "accrued",
+   "label": "생긴 연차",
+   "type": "number",
+   "default": 15,
+   "min": 0,
+   "max": 40,
+   "unit": "일",
+   "group": "연차",
+   "show": "how > 0"
+  },
+  {
+   "id": "used",
+   "label": "이미 쓴 연차",
+   "type": "number",
+   "default": 5,
+   "min": 0,
+   "unit": "일",
+   "hint": "반차는 0.5로 넣습니다.",
+   "group": "연차"
+  },
+  {
    "id": "mode",
-   "label": "입력 방식",
+   "label": "임금을 정한 방식",
    "type": "select",
    "default": 1,
    "options": [
     [
-     "월 통상임금(월급)",
+     "월급",
      1
     ],
     [
-     "통상시급",
+     "시급",
      0
     ]
-   ]
+   ],
+   "group": "임금"
   },
   {
    "id": "amount",
-   "label": "월 통상임금 또는 통상시급(원)",
+   "label": "월급(기본급과 매달 고정으로 받는 수당, 원)",
    "type": "number",
    "default": 2236300,
    "min": 0,
-   "step": 1000
+   "group": "임금",
+   "show": "mode > 0"
+  },
+  {
+   "id": "wage",
+   "label": "시급(원)",
+   "type": "number",
+   "default": 10700,
+   "min": 0,
+   "group": "임금",
+   "show": "mode < 1"
   },
   {
    "id": "mh",
-   "label": "월 소정근로시간(월급 입력 시, 시간)",
+   "label": "월 소정근로시간(주휴 포함)",
    "type": "number",
    "default": 209,
    "min": 1,
-   "step": 1
+   "unit": "시간",
+   "hint": "주 40시간 근무는 209시간입니다.",
+   "group": "임금",
+   "show": "mode > 0"
   },
   {
    "id": "dh",
-   "label": "하루 소정근로시간(시간)",
+   "label": "하루 근로시간",
    "type": "number",
    "default": 8,
    "min": 0,
-   "step": 0.5
-  },
-  {
-   "id": "years",
-   "label": "계속 근로 연수(만 년, 1년 미만은 0)",
-   "type": "number",
-   "default": 3,
-   "min": 0,
-   "step": 1
-  },
-  {
-   "id": "accrued",
-   "label": "발생한 연차 일수(일)",
-   "type": "number",
-   "default": 15,
-   "min": 0,
-   "step": 0.5
-  },
-  {
-   "id": "used",
-   "label": "이미 사용한 연차 일수(일)",
-   "type": "number",
-   "default": 5,
-   "min": 0,
-   "step": 0.5
+   "max": 8,
+   "unit": "시간",
+   "group": "임금"
   }
  ],
  "steps": [
   {
+   "id": "mf",
+   "label": "입사 후 채운 개월 수",
+   "expr": "mfull(sd, ed)",
+   "fmt": "months"
+  },
+  {
+   "id": "auto",
+   "label": "입사일로 계산한 연차",
+   "expr": "mf < 12 ? min(11, mf) : min(25, 15 + floor((floor(mf / 12) - 1) / 2))",
+   "fmt": "days"
+  },
+  {
+   "id": "got",
+   "label": "생긴 연차",
+   "expr": "how > 0 ? accrued : auto",
+   "fmt": "days"
+  },
+  {
    "id": "hourly",
    "label": "통상시급",
-   "expr": "mode < 1 ? amount : amount / max(mh, 1)",
+   "expr": "mode < 1 ? wage : amount / max(mh, 1)",
    "fmt": "won"
   },
   {
    "id": "daily",
-   "label": "통상임금 일급",
+   "label": "하루치 통상임금",
    "expr": "round(hourly * dh)",
    "fmt": "won"
   },
   {
    "id": "left",
-   "label": "남은 연차 일수",
-   "expr": "max(0, accrued - used)",
-   "fmt": "num"
-  },
-  {
-   "id": "legal",
-   "label": "계속 근로 연수 기준 연차 일수",
-   "expr": "years < 1 ? 0 : min(25, 15 + floor(max(years - 1, 0) / 2))",
-   "fmt": "num"
+   "label": "남은 연차",
+   "expr": "max(0, got - used)",
+   "fmt": "days"
   },
   {
    "id": "pay",
-   "label": "미사용 연차수당",
+   "label": "못 쓴 연차수당",
    "expr": "round(daily * left)",
    "fmt": "won"
   }
  ],
  "outputs": [
   {
-   "label": "통상임금 일급",
-   "expr": "daily",
-   "fmt": "won"
-  },
-  {
-   "label": "남은 연차 일수",
-   "expr": "left",
-   "fmt": "num"
-  },
-  {
-   "label": "미사용 연차수당",
+   "label": "못 쓴 연차수당",
    "expr": "pay",
    "fmt": "won"
   },
   {
-   "label": "참고 · 계속 근로 연수 기준 연차 일수(1년 미만은 0, 월 1일 발생)",
-   "expr": "legal",
-   "fmt": "num"
+   "label": "생긴 연차",
+   "expr": "got",
+   "fmt": "days"
+  },
+  {
+   "label": "남은 연차",
+   "expr": "left",
+   "fmt": "days"
+  },
+  {
+   "label": "하루치 통상임금",
+   "expr": "daily",
+   "fmt": "won"
   }
  ],
  "sections": [
@@ -177,7 +235,7 @@
     "퇴직하면 14일 안에 받아야 하고, 합의하면 날짜를 늦출 수 있습니다.",
     "직원 4명 이하 사업장은 연차를 줄 법의 의무가 없습니다. 근로계약이나 회사 규정에 있으면 그에 따릅니다.",
     "4주 평균 주 15시간 미만으로 일하면 연차가 없습니다.",
-    "연차 일수는 입사일 기준인지 회계연도 기준인지에 따라 다를 수 있어 발생 일수를 직접 넣습니다."
+    "연차 일수는 입사일 기준인지 회계연도 기준인지에 따라 다를 수 있습니다. 회계연도 기준이면 회사가 알려 준 일수를 직접 넣습니다."
    ]
   }
  ],
@@ -188,7 +246,7 @@
   ],
   [
    "입사 1년 미만인데 퇴사하면 연차는 며칠인가요?",
-   "한 달 개근할 때마다 1일입니다. 개근한 달 수를 발생 일수에 넣으면 됩니다."
+   "한 달 개근할 때마다 1일입니다. 입사일을 넣으면 채운 개월 수로 계산합니다."
   ],
   [
    "5인 미만 사업장도 연차수당을 받나요?",
@@ -235,85 +293,177 @@
  "verify": [
   {
    "in": {
+    "how": 1,
+    "sd": "2025-01-01",
+    "ed": "2026-12-31",
+    "accrued": 15,
+    "used": 5,
     "mode": 1,
     "amount": 2090000,
+    "wage": 0,
     "mh": 209,
-    "dh": 8,
-    "years": 3,
-    "accrued": 15,
-    "used": 5
+    "dh": 8
    },
    "out": {
     "daily": 80000,
     "left": 10,
-    "legal": 16,
     "pay": 800000
    }
   },
   {
    "in": {
-    "mode": 0,
-    "amount": 10320,
-    "mh": 209,
-    "dh": 8,
-    "years": 0,
+    "how": 1,
+    "sd": "2025-01-01",
+    "ed": "2026-12-31",
     "accrued": 11,
-    "used": 3
+    "used": 3,
+    "mode": 0,
+    "amount": 2090000,
+    "wage": 10320,
+    "mh": 209,
+    "dh": 8
    },
    "out": {
     "daily": 82560,
     "left": 8,
-    "legal": 0,
     "pay": 660480
    }
   },
   {
    "in": {
+    "how": 0,
+    "sd": "2025-01-01",
+    "ed": "2026-12-31",
+    "accrued": 15,
+    "used": 5,
     "mode": 1,
     "amount": 2090000,
+    "wage": 0,
     "mh": 209,
-    "dh": 8,
-    "years": 1,
-    "accrued": 5,
-    "used": 7
+    "dh": 8
+   },
+   "out": {
+    "auto": 15,
+    "pay": 800000
+   }
+  },
+  {
+   "in": {
+    "how": 0,
+    "sd": "2026-03-15",
+    "ed": "2026-12-31",
+    "accrued": 15,
+    "used": 0,
+    "mode": 1,
+    "amount": 2090000,
+    "wage": 0,
+    "mh": 209,
+    "dh": 8
+   },
+   "out": {
+    "auto": 9
+   }
+  },
+  {
+   "in": {
+    "how": 0,
+    "sd": "2026-01-01",
+    "ed": "2026-12-31",
+    "accrued": 15,
+    "used": 0,
+    "mode": 1,
+    "amount": 2090000,
+    "wage": 0,
+    "mh": 209,
+    "dh": 8
+   },
+   "out": {
+    "auto": 11
+   }
+  },
+  {
+   "in": {
+    "how": 0,
+    "sd": "2026-01-01",
+    "ed": "2027-01-01",
+    "accrued": 15,
+    "used": 0,
+    "mode": 1,
+    "amount": 2090000,
+    "wage": 0,
+    "mh": 209,
+    "dh": 8
+   },
+   "out": {
+    "auto": 15
+   }
+  },
+  {
+   "in": {
+    "how": 0,
+    "sd": "2024-01-01",
+    "ed": "2027-01-01",
+    "accrued": 15,
+    "used": 0,
+    "mode": 1,
+    "amount": 2090000,
+    "wage": 0,
+    "mh": 209,
+    "dh": 8
+   },
+   "out": {
+    "auto": 16
+   }
+  },
+  {
+   "in": {
+    "how": 0,
+    "sd": "2000-01-01",
+    "ed": "2027-01-01",
+    "accrued": 15,
+    "used": 0,
+    "mode": 1,
+    "amount": 2090000,
+    "wage": 0,
+    "mh": 209,
+    "dh": 8
+   },
+   "out": {
+    "auto": 25
+   }
+  },
+  {
+   "in": {
+    "how": 1,
+    "sd": "2025-01-01",
+    "ed": "2026-12-31",
+    "accrued": 15,
+    "used": 17,
+    "mode": 1,
+    "amount": 2090000,
+    "wage": 0,
+    "mh": 209,
+    "dh": 8
    },
    "out": {
     "left": 0,
-    "legal": 15,
     "pay": 0
    }
-  },
-  {
-   "in": {
-    "mode": 1,
-    "amount": 3135000,
-    "mh": 209,
-    "dh": 4,
-    "years": 21,
-    "accrued": 25,
-    "used": 22.5
-   },
-   "out": {
-    "daily": 60000,
-    "left": 2.5,
-    "legal": 25,
-    "pay": 150000
-   }
-  },
-  {
-   "in": {
-    "mode": 1,
-    "amount": 2090000,
-    "mh": 209,
-    "dh": 8,
-    "years": 8,
-    "accrued": 18,
-    "used": 0
-   },
-   "out": {
-    "legal": 18,
-    "pay": 1440000
-   }
   }
+ ],
+ "hero": "못 쓴 연차수당",
+ "say": [
+  [
+   "how > 0 ? 0 : (mf < 12 ? 1 : 0)",
+   "입사 1년 미만이라 개근한 달마다 1일씩 {auto|days}로 계산했습니다."
+  ],
+  [
+   "how < 1",
+   "최근 1년 단위로 새로 생긴 {auto|days} 기준입니다. 결근이 많았거나 회계연도 기준이면 직접 입력으로 바꿉니다."
+  ],
+  [
+   "1",
+   "남은 {left|days}에 하루치 {daily}을 곱했습니다."
+  ]
  ]
 }

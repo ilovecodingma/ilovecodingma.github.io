@@ -114,14 +114,15 @@ GN_HOME = {'park': '/park/', 'money': '/money/guide/', 'issue': '/issue/', 'exam
 GN_LABEL = {'park': '자기개발', 'exam': '시험 일정', 'issue': '시험 뉴스', 'contest': '공모전', 'diet': '식단', 'wiki': '위키', 'apply': '지원금<span class="x">·청약</span>', 'money': '제도 가이드'}
 
 
-def GN_HTML(TH):
+def GN_HTML(TH, path=''):
     """공통 헤더의 전역 탐색(2026-10-23 UI 개선 1번): 로고 / 주요 주제 / 전체 / 검색. 현재 주제는 밑줄과 aria-current 로만 표시한다."""
     by = {t[0]: t for t in THEMES}
-    cur = TH[0] if TH else ''
+    tl_ = path.startswith('/money/tools/')
+    cur = '' if tl_ else TH[0] if TH else ''
     items = ''.join(f'<a href="{GN_HOME.get(k, by[k][4])}"{" class=on aria-current=page" if k == cur else ""}>{GN_LABEL.get(k, by[k][1])}</a>' for k in GN_MAIN if k in by)
     if PLAT:
         items = f'<a href="/park/"{" class=on aria-current=page" if cur == "park" else ""}>수업</a><a href="/ruri/">루리 줍줍</a>' + items
-    return (f'<nav class="gn" aria-label="주요 주제">{items}<a href="/money/tools/">계산기</a><a href="/about/">소개</a>{(f'<span class="gn-cur" aria-current="page">{by[cur][2]} {by[cur][1]}</span>' if cur and cur not in GN_MAIN and cur in by and not (PLAT and cur == 'park') else '')}</nav>'
+    return (f'<nav class="gn" aria-label="주요 주제">{items}<a href="/money/tools/"{" class=on aria-current=page" if tl_ else ""}>계산기</a><a href="/about/">소개</a>{(f'<span class="gn-cur" aria-current="page">{by[cur][2]} {by[cur][1]}</span>' if cur and cur not in GN_MAIN and cur in by and not (PLAT and cur == 'park') else '')}</nav>'
             '<a class="hd-s" href="/#hq" aria-label="찾아봐"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span>검색</span></a>')
 
 
@@ -520,7 +521,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 {TH_CSS}
 {GTAG}
 </head><body data-th="{TH[0] if TH else 'hub'}"{(' data-api="' + COMM_API + '"') if COMM_API else ''}>
-<header class="hd"><div class="w hd-in"><a class="logo" href="/"><img class="logo-av" src="/assets/icons/icon-48.png?v=8" width="32" height="32" alt="가난한 박과장"><span>가난한 <b>박과장</b></span></a>{GN_HTML(TH)}</div>
+<header class="hd"><div class="w hd-in"><a class="logo" href="/"><img class="logo-av" src="/assets/icons/icon-48.png?v=8" width="32" height="32" alt="가난한 박과장"><span>가난한 <b>박과장</b></span></a>{GN_HTML(TH, path)}</div>
 {('<nav class="tb w" aria-label="' + TH[1] + ' 세부 메뉴">' + "".join(f'<a href="{u}"{" class=on aria-current=page" if (path == u or (u != TH[4] and path.startswith(u))) else ""}>{n}</a>' for u, n in (GUIDE_SUB if path.startswith(GUIDE_SUB_PX) else TH[5])) + '</nav>') if TH else ''}</header>
 <main class="w">
 {body}{PAGE_INTRO.get(path, '')}
@@ -5644,10 +5645,8 @@ def pick_pages():
 
 
 CALC_DIR = os.path.join(HERE, 'calcs')
-CALC_JS = ("var M={min:Math.min,max:Math.max,floor:Math.floor,ceil:Math.ceil,round:Math.round,abs:Math.abs};"
-           "function ev(e,v){var n=Object.keys(v),a=n.map(function(k){return v[k]});return Function.apply(null,n.concat(['min','max','floor','ceil','round','abs','return ('+e+');'])).apply(null,a.concat([M.min,M.max,M.floor,M.ceil,M.round,M.abs]))}"
-           "function run(C,vals){var v={};C.inputs.forEach(function(i){v[i.id]=Number(vals&&vals[i.id]!==undefined?vals[i.id]:i.default)});C.steps.forEach(function(s){v[s.id]=ev(s.expr,v)});return v}"
-           "function fm(x,f){if(!isFinite(x))return '-';if(f==='won')return Math.round(x).toLocaleString('ko-KR')+'원';if(f==='hours')return (Math.round(x*100)/100)+'시간';if(f==='pct')return (Math.round(x*100)/100)+'%';return String(Math.round(x*100)/100)}")
+import calc_ui as _CU   # 2026-12-30 계산기 고도화: 화면·동작은 calc_ui.py 와 assets/calc/
+CALC_JS = _CU.core()
 
 
 def _calc_expr_ok(expr, names):
@@ -5656,7 +5655,7 @@ def _calc_expr_ok(expr, names):
         return False
     if re.search(r'(?<![<>=!])=(?!=)', re.sub(r'==|<=|>=|!=', '  ', expr)):
         return False
-    ok = set(names) | {'min', 'max', 'floor', 'ceil', 'round', 'abs'}
+    ok = set(names) | _CU.FUNCS
     return all(t in ok for t in re.findall(r'[A-Za-z_][A-Za-z_0-9]*', expr))
 
 
@@ -5683,7 +5682,7 @@ def _calc_verify(C):
 
 def calc_pages():
     """/money/tools/<slug>/ 계산기 (2026-11-02 마케터 JSON 규격 _gongmo/calcs/<slug>.json). 수식·검산을 통과한 것만 올리고, /money/tools/ 허브도 만든다."""
-    urls, cards = [], ''
+    urls, names_ = [], {}
     if os.path.isdir(CALC_DIR):
         for fn_ in sorted(os.listdir(CALC_DIR)):
             if not fn_.endswith('.json'):
@@ -5701,6 +5700,7 @@ def calc_pages():
                 for o_ in C['outputs']:
                     if not _calc_expr_ok(o_['expr'], seen):
                         bad.append('output ' + o_['label'])
+                bad += _CU.extra_ok(C, _calc_expr_ok)
                 bad += _calc_verify(C) if not bad else []
             except Exception as e:
                 print('계산기 읽기 실패', fn_, repr(e)[:80])
@@ -5709,21 +5709,6 @@ def calc_pages():
                 print('계산기 건너뜀', sl, bad)
                 continue
             p_ = f'/money/tools/{sl}/'
-            fld = ''; g_ = None
-            for i in C['inputs']:
-                if i.get('group') and i['group'] != g_:
-                    fld += f'<h3 class="cc-g">{E(i["group"])}</h3>'; g_ = i['group']
-                money_ = i.get('type') != 'select' and ('원)' in i['label'] or '(원' in i['label'])
-                if i.get('type') == 'select':
-                    opts = ''.join(f'<option value="{E(str(v_))}"' + (' selected' if v_ == i.get('default') else '') + f'>{E(n_)}</option>' for n_, v_ in i['options'])
-                    fld += f'<label class="cc-f"><span class="cc-l">{E(i["label"])}</span><select data-i="{E(i["id"])}">{opts}</select></label>'
-                else:
-                    fld += (f'<label class="cc-f"><span class="cc-l">{E(i["label"])}</span><span class="cc-w"><input type="number" inputmode="decimal" data-i="{E(i["id"])}" value="{E(str(i.get("default", 0)))}"'
-                            f' min="{E(str(i.get("min", 0)))}" step="{E(str(i.get("step", 1)))}">' + ('<em>원</em>' if money_ else '') + '</span>'
-                            + (f'<i class="cc-kr" data-kr="{E(i["id"])}"></i>' if money_ else '') + '</label>')
-            cfg = {'inputs': [{'id': i['id'], 'default': i.get('default', 0)} for i in C['inputs']], 'steps': [{'id': s_['id'], 'label': s_['label'], 'expr': s_['expr'], 'fmt': s_.get('fmt', 'num')} for s_ in C['steps']],
-                   'outputs': [{'label': o_['label'], 'expr': o_['expr'], 'fmt': o_.get('fmt', 'num')} for o_ in C['outputs']],
-                   'hero': next((k_ for k_, o_ in enumerate(C['outputs']) if o_['label'] == C.get('hero')), 0)}
             secs = ''
             for sc in C.get('sections', []):
                 _tb = ('<div class="tblw"><table class="xt"><thead><tr>' + ''.join(f'<th>{E(x_)}</th>' for x_ in sc['table'][0]) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join(f'<td>{E(x_)}</td>' for x_ in r_) + '</tr>' for r_ in sc['table'][1:]) + '</tbody></table></div>') if sc.get('table') else ''   # 2026-11-12: 표(table) 구역이 그려지지 않던 것
@@ -5733,57 +5718,12 @@ def calc_pages():
                 secs += f'<h2>자주 묻는 질문</h2>{faq}'
             if C.get('sources'):
                 secs += '<h2>출처</h2><ul class="gm-l">' + ''.join(f'<li><a href="{E(u_)}" target="_blank" rel="noopener nofollow">{E(n_)}</a></li>' for n_, u_ in C['sources']) + '</ul>'
-            rel = ''.join(f'<a href="{E(u_)}">{E(n_)}</a>' for u_, n_ in C.get('related', []) if os.path.exists(os.path.join(ROOT, u_.strip('/'), 'index.html')))
-            js = ('<script>(function(){' + CALC_JS + 'var C=' + json.dumps(cfg, ensure_ascii=False).replace('</', '<\\/') + ';var root=document.getElementById("cc");'
-                  'function kr(n){n=Math.round(n);if(!(n>0))return "";var e=Math.floor(n/1e8),m=Math.floor(n%1e8/1e4),r=n%1e4,t="";if(e)t+=e.toLocaleString("ko-KR")+"억 ";if(m)t+=m.toLocaleString("ko-KR")+"만 ";if(r)t+=r.toLocaleString("ko-KR");return t.trim()+"원"}'
-                  'function go(){var vals={};root.querySelectorAll("[data-i]").forEach(function(e){vals[e.getAttribute("data-i")]=e.value});var v;try{v=run(C,vals)}catch(x){return}'
-                  'root.querySelectorAll("[data-kr]").forEach(function(k){var e=root.querySelector("[data-i=\\""+k.getAttribute("data-kr")+"\\"]");k.textContent=e?kr(Number(e.value)):""});'
-                  'var hv=ev(C.outputs[C.hero].expr,v),hf=fm(hv,C.outputs[C.hero].fmt);var hl=document.getElementById("ch-l"),hh=document.getElementById("ch-v"),bb=document.getElementById("cbar");'
-                  'hl.textContent=C.outputs[C.hero].label;hh.textContent=hf;hh.className="cc-hv"+(hv<0?" neg":"");if(bb){bb.querySelector("span").textContent=C.outputs[C.hero].label;bb.querySelector("b").textContent=hf}'
-                  'var h="";C.outputs.forEach(function(o,k){if(k===C.hero)return;h+="<div><dt>"+o.label+"</dt><dd>"+fm(ev(o.expr,v),o.fmt)+"</dd></div>"});document.getElementById("co").innerHTML=h;'
-                  'var d="";C.steps.forEach(function(s){d+="<li><span>"+s.label+"</span><b>"+fm(v[s.id],s.fmt)+"</b></li>"});document.getElementById("cs").innerHTML=d}'
-                  'root.addEventListener("input",go);root.addEventListener("change",go);'
-                  'var rs=document.getElementById("cc-reset");if(rs)rs.addEventListener("click",function(){C.inputs.forEach(function(i){var e=root.querySelector("[data-i=\\""+i.id+"\\"]");if(e)e.value=i.default});go()});go()})();</script>')
-            css = ('<style>.cc2{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(300px,1fr);gap:18px;margin:16px 0;align-items:start}'
-                   '.cc-in{background:var(--card,#fff);border:1px solid var(--bd,#e5e7eb);border-radius:16px;padding:6px 18px 18px;box-shadow:var(--sh,0 1px 2px rgba(0,0,0,.05))}'
-                   '.cc-g{margin:20px 0 4px;font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--pri,#6d28d9);display:flex;align-items:center;gap:8px;border:0;padding:0}'
-                   '.cc-g:before{content:"";width:4px;height:14px;border-radius:2px;background:var(--pri,#6d28d9)}'
-                   '.cc-f{display:block;margin:12px 0 0}.cc-l{display:block;font-size:13.5px;color:var(--mu,#64748b);margin-bottom:5px;line-height:1.4}'
-                   '.cc-w{display:flex;align-items:center;border:1px solid var(--bd,#d7d5ea);border-radius:10px;background:var(--bg,#fff);transition:border-color .15s,box-shadow .15s}'
-                   '.cc-w:focus-within,.cc-f select:focus{border-color:var(--pri,#6d28d9);box-shadow:0 0 0 3px color-mix(in srgb,var(--pri,#6d28d9) 22%,transparent);outline:0}'
-                   '.cc-w input{flex:1;min-width:0;width:auto;max-width:none;border:0;background:transparent;color:var(--tx,#1e1b4b);padding:11px 12px;font-size:16px;font-variant-numeric:tabular-nums;text-align:right;outline:0;margin:0;display:block}'
-                   '.cc-w em{font-style:normal;color:var(--mu,#64748b);padding-right:12px;font-size:14px}'
-                   '.cc-f select{width:100%;max-width:none;border:1px solid var(--bd,#d7d5ea);border-radius:10px;background:var(--bg,#fff);color:var(--tx,#1e1b4b);padding:11px 12px;font-size:15px;margin:0;display:block}'
-                   '.cc-kr{display:block;min-height:16px;margin-top:3px;font-style:normal;font-size:12.5px;color:var(--pri,#6d28d9);text-align:right}'
-                   '.cc-btn{margin-top:18px;padding:9px 14px;border:1px solid var(--bd,#d7d5ea);border-radius:999px;background:transparent;color:var(--mu,#64748b);font-size:13.5px;cursor:pointer}.cc-btn:hover{border-color:var(--pri,#6d28d9);color:var(--pri,#6d28d9)}'
-                   '.cc-out{position:sticky;top:76px;background:var(--card,#fff);border:1px solid var(--bd,#e5e7eb);border-radius:16px;overflow:hidden;box-shadow:var(--sh,0 1px 2px rgba(0,0,0,.05))}'
-                   '.cc-hero{padding:20px 20px 16px;background:linear-gradient(135deg,color-mix(in srgb,var(--pri,#6d28d9) 16%,var(--card,#fff)),var(--card,#fff))}'
-                   '.cc-hl{font-size:13.5px;color:var(--mu,#64748b);display:block}.cc-hv{display:block;margin-top:4px;font-size:30px;font-weight:800;line-height:1.15;color:var(--pri,#6d28d9);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.cc-hv.neg{color:var(--red,#e11d48)}'
-                   '.cc-list{margin:0;padding:6px 20px}.cc-list div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--bd,#e5e7eb);font-size:14.5px}.cc-list dt{color:var(--mu,#64748b)}.cc-list dd{margin:0;font-weight:700;color:var(--tx,#1e1b4b);font-variant-numeric:tabular-nums;text-align:right}'
-                   '.cc-out details{border-top:1px solid var(--bd,#e5e7eb);padding:10px 20px 14px;font-size:13.5px}.cc-out summary{cursor:pointer;color:var(--pri,#6d28d9);font-weight:600}.cc-out ul{list-style:none;margin:8px 0 0;padding:0}'
-                   '.cc-out li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;color:var(--mu,#64748b)}.cc-out li b{color:var(--tx,#1e1b4b);font-weight:600;white-space:nowrap}'
-                   '.cc-bar{display:none}'
-                   '.cc2>*{min-width:0}.cc-f select{min-width:0;text-overflow:ellipsis}'
-                   '@media(max-width:900px){.cc2{grid-template-columns:minmax(0,1fr)}.cc-out{position:static}'
-                   '.cc-bar{display:flex;position:fixed;left:10px;right:76px;bottom:10px;z-index:40;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:var(--pri,#6d28d9);color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.28);font-size:13px}'
-                   '.cc-bar b{font-size:16px;font-variant-numeric:tabular-nums}.cc-hv{font-size:26px}}'
-                   '.tblw{overflow-x:auto;margin:10px 0;border:1px solid var(--bd,#e5e7eb);border-radius:12px}'
-                   '.xt{border-collapse:separate;border-spacing:0;width:100%;font-size:14.5px;min-width:0}.xt th,.xt td{padding:10px 12px;text-align:left;border:0;border-top:1px solid var(--bd,#e5e7eb);color:var(--tx,#1e1b4b);vertical-align:top}'
-                   '.xt thead th{background:var(--pbg,#f1ecff);color:var(--pri,#6d28d9);font-weight:700;border-top:0;font-size:13.5px}.xt td{background:transparent}.xt tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--pbg,#f1ecff) 38%,transparent)}'
-                   '.cc-sec h2{display:flex;align-items:center;gap:10px}.cc-sec h2:before{content:"";width:5px;height:22px;border-radius:3px;background:var(--pri,#6d28d9);flex:none}</style>')
-            body = (f'<p class="bc"><a href="/">홈</a> › <a href="/money/tools/">계산기</a> › {E(C["name"])}</p><h1>🧮 {E(C["h1"])}</h1>'
-                    f'<div class="cat-st"><b>결론</b><br>{E(C["lead"])}</div><p class="note">기준: {E(C.get("basis", ""))}</p>'
-                    f'<div class="cc2" id="cc"><div class="cc-in">{fld}<button type="button" class="cc-btn" id="cc-reset">처음 값으로</button></div>'
-                    '<aside class="cc-out" aria-live="polite"><div class="cc-hero"><span class="cc-hl" id="ch-l"></span><b class="cc-hv" id="ch-v"></b></div><dl class="cc-list" id="co"></dl>'
-                    '<details><summary>계산 과정 보기</summary><ul id="cs"></ul></details></aside></div>'
-                    '<div class="cc-bar" id="cbar"><span></span><b></b></div>'
-                    '<p class="note">참고용 계산입니다. 실제 금액은 사업장 규정과 계약, 공식 안내에 따라 달라질 수 있습니다.</p>'
-                    + '<div class="cc-sec">' + secs + '</div>' + (f'<p class="hm-links">{rel}</p>' if rel else '') + css + js)
+            body = _CU.body(C, secs)
             ld_ = {'@context': 'https://schema.org', '@graph': [{'@type': 'WebApplication', 'name': C['name'], 'url': SITE + p_, 'applicationCategory': 'FinanceApplication', 'operatingSystem': 'Web', 'inLanguage': 'ko',
                                                                     'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'KRW'}}] + ([fld_] if fld_ else [])}
             page(p_, C['title'], C['desc'], body, [('루리 줍줍', '/'), ('계산기', '/money/tools/'), (C['name'], p_)], ld_)
             urls.append(p_)
-            cards += f'<li><a href="{p_}"><b>{E(C["name"])}</b> <span>{E(re.split(r"(?<=다)[.] ", C["desc"])[0].rstrip(".") + ".")}</span></a></li>'
+            names_[sl] = C['name']
     try:   # 이력서 PDF 로 회사 찾기(12/30 사용자 지시) — 자료는 jobs.py 가 따로 모은다. 실패해도 빌드는 간다.
         import jobs_page
         jobs_page.refresh()
@@ -5791,21 +5731,12 @@ def calc_pages():
         if jp_:
             page(jobs_page.PATH, jp_[0], jp_[1], jp_[2], [('루리 줍줍', '/'), ('계산기', '/money/tools/'), (jp_[4], jobs_page.PATH)], jp_[3])
             urls.append(jobs_page.PATH)
-            cards = f'<li><a href="{jobs_page.PATH}"><b>{E(jp_[4])}</b> <span>{E(jp_[5])}</span></a></li>' + cards
+            names_['resume-job-match'] = jp_[4]
     except Exception as e:
         print('이력서 회사 찾기 화면 실패(건너뜀)', repr(e)[:160])
-    # 허브: 기존 계산기(디스크에 있는 것)도 같이 나열
-    OLD_CALC_D = {'loan': '원금과 이자율, 기간을 넣으면 달마다 갚을 돈과 총이자를 상환 방식별로 보여 줍니다.', 'pension': '연금저축과 IRP 납입액을 넣으면 연말정산에서 돌려받는 세액공제 금액을 계산합니다.', 'dividend': '배당금에서 세금을 뺀 실제 입금액을 계산합니다.', 'stocktax': '주식을 팔 때 내는 세금을 계산합니다.', 'fx': '환율에 맞춰 원화와 외화 금액을 바꿔 계산합니다.'}
-    old = [('salary', '연봉 실수령액 계산기'), ('severance', '퇴직금 계산기'), ('unemployment', '실업급여 계산기'), ('loan', '대출 이자 계산기'), ('pension', '연금저축·IRP 세액공제 계산기'),
-           ('dividend', '배당 계산기'), ('stocktax', '주식 세금 계산기'), ('fx', '환율 계산기')]
-    for k_, n_ in old:
-        if os.path.exists(os.path.join(CALC_DIR, k_ + '.json')):   # 새 규격(calcs)으로 옮긴 계산기는 위에서 이미 나열
-            continue
-        if os.path.exists(os.path.join(ROOT, 'money', 'tools', k_, 'index.html')):
-            cards = f'<li><a href="/money/tools/{k_}/"><b>{E(n_)}</b> <span>{E(OLD_CALC_D.get(k_, n_))}</span></a></li>' + cards
-    if cards:
+    if names_:
         page('/money/tools/', '계산기 모음 — 2027년 연봉 실수령액·퇴직금·실업급여·4대보험·재산세', '연봉 실수령액, 퇴직금, 실업급여, 주휴수당 같은 돈 계산을 숫자만 넣어 바로 해 볼 수 있는 계산기 모음입니다. 기준일과 공식 근거도 적었습니다.',
-             f'<p class="bc"><a href="/">홈</a> › 계산기</p><h1>🧮 계산기 모음</h1><p>숫자만 넣으면 바로 계산합니다. 계산 방법과 공식 근거는 각 계산기 아래에 있습니다.</p><p>물건 값을 비교할 때는 <a href="/price/">최저가 찾기</a>에서 새 상품 판매처와 중고 장터를 한 번에 조회할 수 있습니다.</p><ul class="gm-g">{cards}</ul>',
+             _CU.hub(names_),
              [('루리 줍줍', '/'), ('계산기', '/money/tools/')])
         urls.append('/money/tools/')
     try:   # 최저가 찾기(11/10) — 화면만 여기서 만들고 조회는 따로 둔 Worker(worker_price)가 한다. 실패해도 빌드는 간다.

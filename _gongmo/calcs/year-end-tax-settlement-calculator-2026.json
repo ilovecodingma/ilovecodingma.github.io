@@ -18,66 +18,91 @@
   },
   {
    "id": "people",
-   "label": "기본공제 대상 인원(본인 포함, 명)",
+   "label": "기본공제 대상 인원(본인 포함)",
    "type": "number",
    "default": 1,
    "min": 1,
    "step": 1,
-   "group": "소득과 가족"
+   "group": "소득과 가족",
+   "unit": "명"
   },
   {
    "id": "kids",
-   "label": "기본공제 대상 자녀·손자녀 수(20세 이하, 카드 공제 한도용, 명)",
+   "label": "기본공제 대상 자녀·손자녀(20세 이하)",
    "type": "number",
    "default": 0,
    "min": 0,
    "step": 1,
-   "group": "소득과 가족"
+   "group": "소득과 가족",
+   "unit": "명",
+   "hint": "카드 공제 한도에 반영합니다."
   },
   {
    "id": "kidsc",
-   "label": "그중 자녀세액공제 대상(2016년 12월 31일 이전 출생, 명)",
+   "label": "그중 자녀세액공제 대상",
    "type": "number",
    "default": 0,
    "min": 0,
    "step": 1,
-   "group": "소득과 가족"
+   "group": "소득과 가족",
+   "unit": "명",
+   "hint": "2016년 12월 31일 이전에 태어난 자녀입니다."
   },
   {
    "id": "nps",
    "label": "국민연금 근로자 부담액(1년, 원)",
    "type": "number",
-   "default": 2375000,
+   "default": 0,
    "min": 0,
    "step": 10000,
-   "group": "4대보험"
+   "group": "4대보험",
+   "hint": "0으로 두면 총급여로 자동 계산합니다.",
+   "chips": [
+    100000,
+    1000000
+   ]
   },
   {
    "id": "health",
    "label": "건강·장기요양·고용보험료 근로자 부담 합계(1년, 원)",
    "type": "number",
-   "default": 2475000,
+   "default": 0,
    "min": 0,
    "step": 10000,
-   "group": "4대보험"
+   "group": "4대보험",
+   "hint": "0으로 두면 총급여의 4.95%로 자동 계산합니다.",
+   "chips": [
+    100000,
+    1000000
+   ]
   },
   {
    "id": "cc",
-   "label": "일반 신용카드 사용액(아래 대중교통·전통시장·문화체육 제외, 원)",
+   "label": "일반 신용카드(원)",
    "type": "number",
    "default": 15000000,
    "min": 0,
    "step": 10000,
-   "group": "카드·현금영수증 사용액"
+   "group": "카드·현금영수증 사용액",
+   "hint": "아래 대중교통·전통시장·문화체육 사용액은 뺍니다.",
+   "chips": [
+    100000,
+    1000000
+   ]
   },
   {
    "id": "dc",
-   "label": "일반 체크카드·현금영수증 사용액(아래 세 칸 제외, 원)",
+   "label": "체크카드·현금영수증(원)",
    "type": "number",
    "default": 5000000,
    "min": 0,
    "step": 10000,
-   "group": "카드·현금영수증 사용액"
+   "group": "카드·현금영수증 사용액",
+   "hint": "아래 세 칸은 뺍니다.",
+   "chips": [
+    100000,
+    1000000
+   ]
   },
   {
    "id": "bus",
@@ -86,7 +111,11 @@
    "default": 600000,
    "min": 0,
    "step": 10000,
-   "group": "카드·현금영수증 사용액"
+   "group": "카드·현금영수증 사용액",
+   "chips": [
+    100000,
+    1000000
+   ]
   },
   {
    "id": "market",
@@ -95,16 +124,25 @@
    "default": 0,
    "min": 0,
    "step": 10000,
-   "group": "카드·현금영수증 사용액"
+   "group": "카드·현금영수증 사용액",
+   "chips": [
+    100000,
+    1000000
+   ]
   },
   {
    "id": "culture",
-   "label": "도서·공연·박물관·영화관·체육시설 사용액(총급여 7천만원 이하만 적고, 초과면 0, 원)",
+   "label": "도서·공연·박물관·영화관·체육시설(원)",
    "type": "number",
    "default": 0,
    "min": 0,
    "step": 10000,
-   "group": "카드·현금영수증 사용액"
+   "group": "카드·현금영수증 사용액",
+   "hint": "총급여 7천만원 이하만 넣습니다.",
+   "chips": [
+    100000,
+    1000000
+   ]
   },
   {
    "id": "pension",
@@ -113,7 +151,11 @@
    "default": 0,
    "min": 0,
    "step": 10000,
-   "group": "연금·세액공제·기타"
+   "group": "연금·세액공제·기타",
+   "chips": [
+    100000,
+    1000000
+   ]
   },
   {
    "id": "irp",
@@ -122,16 +164,25 @@
    "default": 0,
    "min": 0,
    "step": 10000,
-   "group": "연금·세액공제·기타"
+   "group": "연금·세액공제·기타",
+   "chips": [
+    100000,
+    1000000
+   ]
   },
   {
    "id": "special",
-   "label": "보험료·의료비·교육비·기부금·월세 세액공제 합계(직접 계산한 공제세액, 없으면 0, 원)",
+   "label": "보험료·의료비·교육비·기부금·월세 세액공제 합계(원)",
    "type": "number",
    "default": 0,
    "min": 0,
    "step": 10000,
-   "group": "연금·세액공제·기타"
+   "group": "연금·세액공제·기타",
+   "hint": "돌려받을 세액으로 계산한 금액입니다. 없으면 0입니다.",
+   "chips": [
+    100000,
+    1000000
+   ]
   },
   {
    "id": "house",
@@ -140,28 +191,54 @@
    "default": 0,
    "min": 0,
    "step": 10000,
-   "group": "연금·세액공제·기타"
+   "group": "연금·세액공제·기타",
+   "chips": [
+    100000,
+    1000000
+   ]
   },
   {
    "id": "other",
-   "label": "그 밖의 소득공제(청약저축 등 종합한도 대상, 원)",
+   "label": "그 밖의 소득공제(원)",
    "type": "number",
    "default": 0,
    "min": 0,
    "step": 10000,
-   "group": "연금·세액공제·기타"
+   "group": "연금·세액공제·기타",
+   "hint": "주택청약종합저축처럼 종합한도에 드는 공제입니다.",
+   "chips": [
+    100000,
+    1000000
+   ]
   },
   {
    "id": "paid",
-   "label": "올해 기납부 소득세(급여명세서 소득세 합계, 지방소득세 제외, 원)",
+   "label": "1년 동안 낸 소득세(원)",
    "type": "number",
    "default": 2400000,
    "min": 0,
    "step": 10000,
-   "group": "기납부세액"
+   "group": "기납부세액",
+   "hint": "급여명세서의 소득세를 더한 금액이며 지방소득세는 뺍니다.",
+   "chips": [
+    100000,
+    1000000
+   ]
   }
  ],
  "steps": [
+  {
+   "id": "nps2",
+   "label": "국민연금 근로자 부담",
+   "expr": "nps > 0 ? nps : floor(min(pay, 77760000) * 475 / 10000)",
+   "fmt": "won"
+  },
+  {
+   "id": "hl2",
+   "label": "건강·장기요양·고용보험료",
+   "expr": "health > 0 ? health : floor(pay * 495 / 10000)",
+   "fmt": "won"
+  },
   {
    "id": "workded",
    "label": "근로소득공제",
@@ -232,49 +309,57 @@
    "id": "limA",
    "label": "종합한도 적용 후 공제(특별공제 방식)",
    "expr": "min(25000000, cardded + house + other)",
-   "fmt": "won"
+   "fmt": "won",
+   "hide": 1
   },
   {
    "id": "limB",
    "label": "종합한도 적용 후 공제(표준세액공제 방식)",
    "expr": "min(25000000, cardded + other)",
-   "fmt": "won"
+   "fmt": "won",
+   "hide": 1
   },
   {
    "id": "dedA",
    "label": "소득공제(특별공제 방식)",
-   "expr": "basic + nps + health + limA",
-   "fmt": "won"
+   "expr": "basic + nps2 + hl2 + limA",
+   "fmt": "won",
+   "hide": 1
   },
   {
    "id": "dedB",
    "label": "소득공제(표준세액공제 방식)",
-   "expr": "basic + nps + limB",
-   "fmt": "won"
+   "expr": "basic + nps2 + limB",
+   "fmt": "won",
+   "hide": 1
   },
   {
    "id": "baseA",
    "label": "과세표준(특별공제 방식)",
    "expr": "max(0, workinc - dedA)",
-   "fmt": "won"
+   "fmt": "won",
+   "hide": 1
   },
   {
    "id": "baseB",
    "label": "과세표준(표준세액공제 방식)",
    "expr": "max(0, workinc - dedB)",
-   "fmt": "won"
+   "fmt": "won",
+   "hide": 1
   },
   {
    "id": "taxA",
    "label": "산출세액(특별공제 방식)",
    "expr": "floor(baseA <= 14000000 ? baseA * 6 / 100 : (baseA <= 50000000 ? baseA * 15 / 100 - 1260000 : (baseA <= 88000000 ? baseA * 24 / 100 - 5760000 : (baseA <= 150000000 ? baseA * 35 / 100 - 15440000 : (baseA <= 300000000 ? baseA * 38 / 100 - 19940000 : (baseA <= 500000000 ? baseA * 40 / 100 - 25940000 : (baseA <= 1000000000 ? baseA * 42 / 100 - 35940000 : baseA * 45 / 100 - 65940000)))))))",
-   "fmt": "won"
+   "fmt": "won",
+   "hide": 1
   },
   {
    "id": "taxB",
    "label": "산출세액(표준세액공제 방식)",
    "expr": "floor(baseB <= 14000000 ? baseB * 6 / 100 : (baseB <= 50000000 ? baseB * 15 / 100 - 1260000 : (baseB <= 88000000 ? baseB * 24 / 100 - 5760000 : (baseB <= 150000000 ? baseB * 35 / 100 - 15440000 : (baseB <= 300000000 ? baseB * 38 / 100 - 19940000 : (baseB <= 500000000 ? baseB * 40 / 100 - 25940000 : (baseB <= 1000000000 ? baseB * 42 / 100 - 35940000 : baseB * 45 / 100 - 65940000)))))))",
-   "fmt": "won"
+   "fmt": "won",
+   "hide": 1
   },
   {
    "id": "wcap",
@@ -286,13 +371,15 @@
    "id": "wcredA",
    "label": "근로소득세액공제(특별공제 방식)",
    "expr": "floor(min((taxA <= 1300000 ? taxA * 55 / 100 : 715000 + (taxA - 1300000) * 30 / 100), wcap))",
-   "fmt": "won"
+   "fmt": "won",
+   "hide": 1
   },
   {
    "id": "wcredB",
    "label": "근로소득세액공제(표준세액공제 방식)",
    "expr": "floor(min((taxB <= 1300000 ? taxB * 55 / 100 : 715000 + (taxB - 1300000) * 30 / 100), wcap))",
-   "fmt": "won"
+   "fmt": "won",
+   "hide": 1
   },
   {
    "id": "kidcred",
@@ -316,13 +403,15 @@
    "id": "finalA",
    "label": "결정세액(특별공제 방식)",
    "expr": "max(0, taxA - (wcredA + kidcred + pencred + special))",
-   "fmt": "won"
+   "fmt": "won",
+   "hide": 1
   },
   {
    "id": "finalB",
    "label": "결정세액(표준세액공제 방식)",
    "expr": "max(0, taxB - (wcredB + kidcred + pencred + 130000))",
-   "fmt": "won"
+   "fmt": "won",
+   "hide": 1
   },
   {
    "id": "limited",
@@ -393,7 +482,7 @@
  ],
  "outputs": [
   {
-   "label": "예상 정산액 (환급은 +, 추가 납부는 -)",
+   "label": "예상 정산액",
    "expr": "diff",
    "fmt": "won"
   },
@@ -914,8 +1003,75 @@
     "refund": 1852000,
     "owe": 0
    }
+  },
+  {
+   "in": {
+    "pay": 50000000,
+    "people": 1,
+    "kids": 0,
+    "cc": 15000000,
+    "dc": 5000000,
+    "bus": 600000,
+    "market": 0,
+    "culture": 0,
+    "pension": 0,
+    "irp": 0,
+    "special": 0,
+    "other": 0,
+    "paid": 2400000,
+    "nps": 0,
+    "health": 0,
+    "house": 0,
+    "kidsc": 0
+   },
+   "out": {
+    "final": 2472750
+   }
   }
  ],
  "lury_note": "카드 사용액을 칸별로 넣으면 돌려받을지 더 낼지 바로 나옵니다.",
- "hero": "예상 정산액 (환급은 +, 추가 납부는 -)"
+ "hero": "예상 정산액",
+ "neg": [
+  "돌려받을 세금",
+  "더 낼 세금"
+ ],
+ "say": [
+  [
+   "paid <= 0",
+   "1년 동안 낸 소득세를 넣어야 환급 여부가 맞게 나옵니다."
+  ],
+  [
+   "diff < 0",
+   "결정세액 {final}이 이미 낸 세금보다 많습니다."
+  ],
+  [
+   "1",
+   "결정세액은 {final}입니다. 지방소득세 10%가 함께 정산됩니다."
+  ]
+ ],
+ "live": [
+  {
+   "h": "IRP 납입액별 결정세액",
+   "over": "irp",
+   "values": [
+    0,
+    1000000,
+    3000000,
+    6000000,
+    9000000
+   ],
+   "fmt": "won",
+   "head": "IRP 납입액",
+   "cols": [
+    [
+     "연금 세액공제",
+     "pencred"
+    ],
+    [
+     "결정세액",
+     "final"
+    ]
+   ]
+  }
+ ]
 }
