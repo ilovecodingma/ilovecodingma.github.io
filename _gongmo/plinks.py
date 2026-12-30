@@ -76,7 +76,9 @@ def _inject_hot(u, block, top):
         return False
     h = HOTM.sub('', open(p, encoding='utf-8').read())
     b = '<!--plh-->' + block + '<!--/plh-->'
-    if top and '</h1>' in h:
+    if u == '/' and '</form>' in h:   # 첫 화면은 검색창 아래 한 줄(2026-12-30)
+        h = h.replace('</form>', '</form>' + b, 1)
+    elif top and '</h1>' in h:
         h = h.replace('</h1>', '</h1>' + b, 1)
     else:
         for tag in ('</main>', '<footer', '</body>'):
@@ -104,6 +106,8 @@ def hot(urls):
         blk = ('<div class="plh" style="margin:12px 0;padding:10px 14px;border:1px solid #dce1e7;border-radius:4px"><b style="display:block;font-size:14px;margin-bottom:4px">지금 많이 보는 글</b>'
                + ''.join(f'<a href="{E(a)}" style="display:block;padding:5px 0;font-weight:700;line-height:1.4">{E(t)}</a>' for a, t in live) + '</div>') if len(live) > 1 else \
               '<p class="plh" style="margin:12px 0;padding:12px 14px;border:1px solid #dce1e7;border-radius:4px;font-weight:700">' + ' · '.join(f'<a href="{E(a)}">{E(t)}</a>' for a, t in live) + '</p>'
+        if u == '/':
+            blk = '<p class="plh ct-hot"><span>많이 보는 글</span>' + ''.join(f'<a href="{E(a)}">{E(t)}</a>' for a, t in live) + '</p>'
         n += _inject_hot(u, blk, u in HOT_TOP)
     return n
 
