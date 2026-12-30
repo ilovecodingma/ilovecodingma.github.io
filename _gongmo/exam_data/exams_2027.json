@@ -1540,22 +1540,22 @@
  },
  {
   "id": "police-2026-1",
-  "name": "2026년 경찰공무원 순경 공채 1차(상반기)",
+  "name": "2027년 경찰공무원 순경 공채(상반기)",
   "category": "공무원",
   "organizer": "경찰청",
   "official_url": "https://gosi.police.go.kr",
   "reg_start": null,
   "reg_end": null,
-  "reg_note": "2026년 2월경 경찰청 원서접수 사이트(gosi.police.go.kr)에서 접수(접수 기간 날짜는 가이드에 없음). 2027년 일정은 공고 전",
-  "exam_date": "2026-03-14",
-  "exam_note": "필기시험. 선발 3,202명(작년 기준)",
-  "result_date": "2026-06-19",
+  "reg_note": "2월 5일 시험 공고에서 접수 기간 안내. 2026년 상반기는 2월 6일~19일 접수",
+  "exam_date": "2027-03-20",
+  "exam_note": "필기시험. 선발 인원은 1월 중순 발표(2026년 상반기 3,202명)",
+  "result_date": "2027-06-25",
   "result_note": "최종 합격자 발표",
   "fee": null,
-  "status": "작년 시기",
-  "basis_year": 2026,
+  "status": "확정",
+  "basis_year": 2027,
   "guide_slug": "police-officer-2027-recruitment-exam-schedule",
-  "source_checked": "2026-11-19"
+  "source_checked": "2026-12-30"
  },
  {
   "id": "police-2026-2",
@@ -1563,18 +1563,18 @@
   "category": "공무원",
   "organizer": "경찰청",
   "official_url": "https://gosi.police.go.kr",
-  "reg_start": null,
-  "reg_end": null,
-  "reg_note": "접수 기간 날짜는 가이드에 없음. 2027년 일정은 공고 전",
+  "reg_start": "2026-07-10",
+  "reg_end": "2026-07-20",
+  "reg_note": "경찰청 원서접수 사이트(gosi.police.go.kr). 2027년 하반기 날짜는 상반기 시험 뒤 공고",
   "exam_date": "2026-08-22",
-  "exam_note": "필기시험. 선발 2,860명(작년 기준)",
+  "exam_note": "필기시험. 2026년 하반기 3,121명 선발",
   "result_date": "2026-12-11",
   "result_note": "최종 합격자 발표",
   "fee": null,
   "status": "작년 시기",
   "basis_year": 2026,
   "guide_slug": "police-officer-2027-recruitment-exam-schedule",
-  "source_checked": "2026-11-19"
+  "source_checked": "2026-12-30"
  },
  {
   "id": "fire-2026",
@@ -1592,7 +1592,7 @@
   "fee": null,
   "status": "작년 시기",
   "basis_year": 2026,
-  "guide_slug": "police-officer-2027-recruitment-exam-schedule",
+  "guide_slug": "firefighter-exam-2027-rules-and-staffing-guide",
   "source_checked": "2026-11-19"
  },
  {
