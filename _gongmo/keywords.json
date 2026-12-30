@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-31 06:00",
+ "updated": "2026-12-31 07:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -9468,19 +9468,6 @@
    "expires": ""
   },
   {
-   "query": "상가 계약갱신요구권과 차임 증액 한도",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/commercial-lease-renewal/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "연장·야간·휴일근로수당",
    "tier": "장기",
    "signal": [
@@ -9673,19 +9660,6 @@
    "status": "작성",
    "page": "/money/guide/certified-mail-content-proof/",
    "registered": "2026-12-29",
-   "expires": ""
-  },
-  {
-   "query": "상가 권리금 회수기회 보호",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/commercial-premium-recovery/",
-   "registered": "2026-11-03",
    "expires": ""
   },
   {
@@ -9988,7 +9962,7 @@
    "expires": ""
   },
   {
-   "query": "상가 환산보증금 기준",
+   "query": "상가 임대차보호법",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -9997,7 +9971,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/commercial-lease-protection-limit/",
-   "registered": "2026-12-29",
+   "registered": "2026-12-31",
    "expires": ""
   },
   {
