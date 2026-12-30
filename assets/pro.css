@@ -201,7 +201,7 @@ main .cs-g a{color:var(--tx)}
   table.rt{display:block;width:100%!important;min-width:0!important;border:0!important;overflow:visible!important;font-size:14.5px}
   table.rt>thead,table.rt>tr:first-child,table.rt>tbody:first-child>tr:first-child{display:none}
   table.rt>tbody{display:block}
-  table.rt tr{display:block;padding:12px 2px;border:0;border-bottom:1px solid var(--bd,#e2e8f0);background:none!important}
+  table.rt tr{display:block;padding:12px;border:0;border-bottom:1px solid var(--bd,#e2e8f0);background:none!important}
   table.rt td,table.rt tr>th{display:block;width:auto!important;min-width:0!important;max-width:none!important;border:0!important;padding:2px 0!important;text-align:left!important;white-space:normal!important;background:none!important;overflow-wrap:anywhere;line-height:1.6}
   table.rt td:first-child,table.rt tr>th:first-child{font-size:15.5px;font-weight:700;color:var(--tx,#0f172a);margin-bottom:3px}
   table.rt td[data-l]::before,table.rt th[data-l]::before{content:attr(data-l);margin-right:8px;font-size:12.5px;font-weight:700;color:#64748b}
@@ -234,3 +234,4 @@ main .cs-g a{color:var(--tx)}
   main table.rs th,main table.rs td{padding:8px 9px!important;white-space:nowrap;overflow-wrap:normal;min-width:0!important}
   main table.rs th:first-child,main table.rs td:first-child{position:sticky;left:0;z-index:1;background:var(--card,#fff)!important;white-space:normal;word-break:keep-all;min-width:64px!important;max-width:112px}
 }
+.ft .ft-c .cl-b,.ft .ft-c a{flex:none!important;min-height:44px;padding:0 4px!important;margin-right:10px;border:0!important;background:none!important;font-weight:500!important;color:var(--mu)!important}

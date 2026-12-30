@@ -516,13 +516,13 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 <meta name="theme-color" content="{TH[3] if TH else '#5b21b6'}"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="오늘 뭐하지">
 <link rel="icon" href="/favicon.ico?v=8" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/icon-48.png?v=8"><link rel="icon" type="image/png" sizes="96x96" href="/assets/icons/icon-96.png?v=8"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/icon-192.png?v=8"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=8"><link rel="manifest" href="/site.webmanifest"><link rel="alternate" type="application/rss+xml" title="가난한 박과장" href="/rss.xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="/assets/gm.css?v=29"><link rel="stylesheet" href="/assets/ds.css?v=15"><link rel="stylesheet" href="/assets/print.css?v=1"><link rel="stylesheet" href="/assets/pro.css?v=18"><link rel="stylesheet" href="/assets/exam-skin.css?v=1"><script defer src="/assets/print.js?v=1"></script><script src="/assets/img-fallback.js?v=1"></script>{('<link rel="stylesheet" href="/assets/chat/ruri-chat.css?v=9">') if not (TH and TH[0] == 'ai') else ''}{COMM_TAGS}{('<script type="module" src="/assets/chat/ruri-chat.js?v=17"></script>') if not (TH and TH[0] == 'ai') else ''}<link rel="stylesheet" href="/assets/app/shell.css?v=1"><script defer src="/assets/app/app.js?v=7"></script>
+<link rel="stylesheet" href="/assets/gm.css?v=29"><link rel="stylesheet" href="/assets/ds.css?v=15"><link rel="stylesheet" href="/assets/print.css?v=1"><link rel="stylesheet" href="/assets/pro.css?v=19"><link rel="stylesheet" href="/assets/exam-skin.css?v=1"><script defer src="/assets/print.js?v=1"></script><script src="/assets/img-fallback.js?v=1"></script>{('<link rel="stylesheet" href="/assets/chat/ruri-chat.css?v=9">') if not (TH and TH[0] == 'ai') else ''}{COMM_TAGS}{('<script type="module" src="/assets/chat/ruri-chat.js?v=17"></script>') if not (TH and TH[0] == 'ai') else ''}<link rel="stylesheet" href="/assets/app/shell.css?v=1"><script defer src="/assets/app/app.js?v=7"></script>
 {ldh}
 {TH_CSS}
 {GTAG}
 </head><body data-th="{TH[0] if TH else 'hub'}"{(' data-api="' + COMM_API + '"') if COMM_API else ''}>
 <header class="hd"><div class="w hd-in"><a class="logo" href="/"><img class="logo-av" src="/assets/icons/icon-48.png?v=8" width="32" height="32" alt="가난한 박과장"><span>가난한 <b>박과장</b></span></a>{GN_HTML(TH, path)}</div>
-{('<nav class="tb w" aria-label="' + TH[1] + ' 세부 메뉴">' + "".join(f'<a href="{u}"{" class=on aria-current=page" if (path == u or (u != TH[4] and path.startswith(u))) else ""}>{n}</a>' for u, n in (GUIDE_SUB if path.startswith(GUIDE_SUB_PX) else TH[5])) + '</nav>') if TH else ''}</header>
+{('<nav class="tb w" aria-label="' + TH[1] + ' 세부 메뉴">' + "".join(f'<a href="{u}"{" class=on aria-current=page" if (path == u or (u != TH[4] and path.startswith(u))) else ""}>{n}</a>' for u, n in TH[5]) + '</nav>') if TH and not path.startswith(GUIDE_SUB_PX + ('/guide/', '/wiki/')) else ''}</header>
 <main class="w">
 {body}{PAGE_INTRO.get(path, '')}
 </main>
@@ -3840,6 +3840,7 @@ def game_extra_pages():
 
 
 KIN_F = os.path.join(HERE, 'kin_guides.json')
+import gphoto as _GPH   # 2026-12-30 글 머리 사진
 
 
 def _cite_box(g, path):
@@ -4359,7 +4360,7 @@ def kin_guides():
             if sc.get('table'):
                 sc['table'] = _tbl_norm(sc['table']); head, rows = sc['table'][0], sc['table'][1:]
                 h += '<div class="tblw"><table class="xb"><thead><tr>' + ''.join(f'<th>{E(c)}</th>' for c in head) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join((f'<td class="hl"><b>{E(c[1:])}</b></td>' if isinstance(c, str) and c.startswith('*') else f'<td>{_hl(E(c))}</td>') for c in r) + '</tr>' for r in rows) + '</tbody></table></div>'
-                if not _timg_done and f'/money/guide/{g["slug"]}/' not in THIN_FORCE_NOINDEX:   # 2026-12-16 표 이미지(이미지 검색 유입 0 대응): 글마다 첫 표 하나만
+                if False and not _timg_done and f'/money/guide/{g["slug"]}/' not in THIN_FORCE_NOINDEX:   # 2026-12-16 표 이미지(이미지 검색 유입 0 대응): 글마다 첫 표 하나만
                     try:
                         _ti = TBLIMG.render(g['slug'], 1, _sh or g['h1'], head, rows, create=False)
                         if _ti:
@@ -4387,7 +4388,7 @@ def kin_guides():
         if isinstance(_nx, list) and len(_nx) == 2 and str(_nx[0]).startswith('/'):
             secs = secs.replace('</section>', '</section>' + f'<p class="g-next" style="margin:14px 0;padding:12px 14px;border:1px solid var(--bd,#e2e8f0);border-radius:10px;font-weight:600">다음 글 → <a href="{E(_nx[0])}">{E(_nx[1])}</a></p>', 1)
         _tm = _topic_more(g, GN, _TOP, hubs=_THUB)
-        if _tm:   # 첫 섹션 바로 뒤(읽다 나가기 전에 보이는 자리)
+        if False:   # 2026-12-30 요약 아래 「이어서 볼 글」과 끝 목록만 남김. 첫 섹션 바로 뒤(읽다 나가기 전에 보이는 자리)
             secs = secs.replace('</section>', '</section>' + _tm, 1)
         _wc = watch_cta(g['slug']) or _exam_cta(g['slug'])
         if _wc:   # 첫 답 바로 뒤
@@ -4428,7 +4429,7 @@ def kin_guides():
                 _rl.append(('/money/guide/hub/2027/', '2027 표·일정 모음'))
         except Exception:
             pass
-        _end = ''.join(f'<li><a href="{E(u)}">{E(t)}</a></li>' for u, t in _rl[:8])
+        _end = ''.join(f'<li><a href="{E(u)}">{E(t)}</a></li>' for u, t in _rl[3:9])
         rel = ''
         _xi = xlinks()['guide'].get(g['slug']) or []
         if _xi:   # 같은 주제의 최근 이슈
@@ -4436,17 +4437,16 @@ def kin_guides():
         if g['slug'] in DIET_GUIDES:   # 다이어트 가이드 하단 관련 링크에 허브·운동 앱을 함께 둔다
             rel = (rel + ' · ' if rel else '') + '<a href="/diet/">🥗 다이어트 도우미</a> · <a href="/diet/workout/">🏃 운동 사이클 뽑기</a>'
         body = (f'<p class="bc"><a href="/">홈</a> › <a href="/money/guide/">제도 가이드</a> › ' + ''.join(f'<a href="{u}">{E(n)}</a> › ' for n, u in _bc_topic(g, G)) + f'{E(g["name"])}</p>' + guide_cover(g) + f'<h1 class="g-h1">{E(g["h1"])}</h1>' + g_meta
-                + f'<div class="g-sum"><b>3줄 요약</b>{_sum3(g["lead"])}</div>' + _g_quick(_rl, g['slug'])
-                + f'<div class="kwn">기준: {E(g["basis"])}' + (f' · <details class="g-src-d"><summary>원문 바로가기 {min(4, len(g["sources"]))}곳</summary> ' + ' · '.join(f'<a href="{E(u)}" target="_blank" rel="noopener">{E(n)}</a>' for n, u in g['sources'][:4]) + '</details>') + '</div>' + g_toc + _jr_nav(g, JIDX, GN) + _alert(g) + _g_stats(g) + _g_flow(g) + secs + _g_chart(g) + _jr_box(g, JIDX, GN) + '<section class="gs gs-faq" id="faq"><h2><span class="gs-n">?</span>자주 묻는 질문</h2>' + faq + '</section>'
+                + f'<div class="g-sum"><b>3줄 요약</b>{_sum3(g["lead"])}</div>' + _g_quick(_rl, g['slug']) + _GPH.figure(g)
+                + _jr_nav(g, JIDX, GN) + _alert(g) + _g_stats(g) + _g_flow(g) + secs + _g_chart(g) + _jr_box(g, JIDX, GN) + '<section class="gs gs-faq" id="faq"><h2><span class="gs-n">?</span>자주 묻는 질문</h2>' + faq + '</section>'
                 + (f'<aside class="g-more g-end"><b>다음에 볼 글</b><ul>{_end}</ul></aside>' if _end else '')
                 + ('' if _wc else join_cta('apply'))
-                + _cite_box(g, f'/money/guide/{g["slug"]}/')
                 + f'<section class="g-src" id="src"><h2>📎 공식 출처</h2><ul class="gm-l">{src}</ul>'
-                + f'<p class="note">편집 방식: 위에 적은 출처를 바탕으로 AI 도구를 써서 정리했습니다. 확인일 이후 바뀐 값은 글을 갱신할 때 고칩니다. 기준 금액과 신청 기간은 해마다 바뀔 수 있으니 신청 전에 공식 출처를 확인하고, 개별 사정은 {E(g["contact"])}에 문의하세요. 틀린 곳을 <a href="/contact/">문의</a>로 알려 주시면 고치고 <a href="/corrections/">정정 기록</a>에 남깁니다.</p></section>'
+                + f'<p class="note">기준: {E(g["basis"])}. 출처를 바탕으로 AI 도구를 써서 정리했습니다. 개별 사정은 {E(g["contact"])}에 문의하세요. 틀린 곳은 <a href="/contact/">문의</a>로 알려 주시면 고치고 <a href="/corrections/">정정 기록</a>에 남깁니다.</p></section>'
                 + _g_appendix(g)
                 + selfdev_block(g['slug'], g.get('title',''))
                 + (f'<aside class="say"><img src="/assets/ruri/o_det_think_s.webp" width="56" height="77" alt="루리" loading="lazy"><div class="bub"><b>루리의 한마디</b><div>{E(g["lury_note"])}</div></div></aside>' if g.get('lury_note') else '')
-                + f'<p class="hm-links">{rel + " · " if rel else ""}<a href="/money/guide/">다른 제도 가이드</a></p>' + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=12">' + (f'<script defer src="{E(g["script"])}"></script>' if g.get('script') else ''))
+                + (f'<p class="hm-links">{rel}</p>' if rel else '') + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=13">' + (f'<script defer src="{E(g["script"])}"></script>' if g.get('script') else ''))
         _og_g = og_art('guide', g['slug'], _dt_og(g['h1']), '제도 가이드 · ' + g['name'])
         _art_g = {'@context': 'https://schema.org', '@type': 'Article', 'headline': g['title'][:110], 'description': g['desc'], 'inLanguage': 'ko',
                   'mainEntityOfPage': SITE + f'/money/guide/{g["slug"]}/', 'image': SITE + _og_g,

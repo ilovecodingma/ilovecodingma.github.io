@@ -167,8 +167,8 @@ def inject(arts, root, extra=None):
         lb, ic = label[a['g']]
         top = '' if '<p class="bc"' in m.group(1) else f'<div class="wk-top"><a href="/wiki/">위키</a><span>›</span><span>{ic} {E(lb)}</span></div>'
         # 본문을 HTML 맨 앞에 둔다(왼쪽 칸은 CSS grid-area 로 자리만 왼쪽)
-        shell = ('<main class="w wk"><div class="wk-grid"><article class="wk-art">' + top + m.group(1) + (extra(a['u'].strip('/').split('/')[-1], '') if extra else '') + _pn(arts, a) + '</article>' + _side(arts, a, near) + _toc(a) + '</div>'
-                 '<link rel="stylesheet" href="/assets/wiki/wiki.css?v=4"><script defer src="/assets/wiki/wiki.js?v=4"></script></main>')
+        shell = ('<main class="w wk"><div class="wk-grid"><article class="wk-art">' + top + m.group(1) + (extra(a['u'].strip('/').split('/')[-1], '') if extra else '') + '</article>' + _toc(a) + '</div>'
+                 '<link rel="stylesheet" href="/assets/wiki/wiki.css?v=5"><script defer src="/assets/wiki/wiki.js?v=4"></script></main>')
         doc = doc[:m.start()] + shell + doc[m.end():]
         open(f, 'w', encoding='utf-8', newline='\n').write(doc)
         n += 1
@@ -199,7 +199,7 @@ def hub(arts, page_fn, site, aw=''):
             '<input class="wk-hq" type="search" placeholder="예: 에너지바우처, 근로장려금, 퇴직금" aria-label="위키 검색" autocomplete="off"><div class="wk-sc" role="group" aria-label="검색 범위"><button type="button" class="on" data-s="">전체</button><button type="button" data-s="money">생활 돈</button><button type="button" data-s="guide">가이드</button><button type="button" data-s="dev">개발·기타</button></div><div class="wk-res" aria-live="polite"></div>'
             f'<div class="wk-chips">{chips}</div></header>'
             + (f'<section class="wk-start"><h2>최근 확인한 가이드 <small>확인일이 가장 최근인 5편</small></h2><div class="wk-sgrid">{st}</div></section>' if st else '')
-            + cards + '<link rel="stylesheet" href="/assets/wiki/wiki.css?v=4"><script defer src="/assets/wiki/wiki.js?v=4"></script>')
+            + cards + '<link rel="stylesheet" href="/assets/wiki/wiki.css?v=5"><script defer src="/assets/wiki/wiki.js?v=4"></script>')
     page_fn('/wiki/', '위키 — 급여·세금·복지·시험·신청 절차 주제별 찾기', f'공식 출처로 확인한 제도 가이드 {len(byg.get("money", []))}편과 신청 절차, 시험 글을 주제별로 정리했습니다. 제도 이름이나 상황을 적어 필요한 글을 찾을 수 있습니다.',
             body, [('가난한 박과장', '/'), ('위키', '/wiki/')])
 

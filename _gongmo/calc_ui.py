@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 JS = os.path.join(ROOT, 'assets', 'calc', 'calc.js')
 FUNCS = {'min', 'max', 'floor', 'ceil', 'round', 'abs', 'pow', 'dmon', 'mfull'}
 FMTS = {'won', 'num', 'hours', 'pct', 'days', 'year', 'years', 'months', 'date'}
-VER = '2'
+VER = '3'
 
 def core():
     s = open(JS, encoding='utf-8').read()

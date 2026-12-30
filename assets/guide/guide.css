@@ -133,3 +133,18 @@ body nav.g-toc a i{width:18px;height:18px;font-size:11px;margin-right:4px;vertic
 .g-calc a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--pri,#1f4b7a);border-radius:4px;background:#fff;color:var(--pri,#1f4b7a);font-weight:700;text-decoration:none;white-space:nowrap}
 @media (max-width:520px){.g-calc{flex-direction:column;align-items:stretch;gap:10px}.g-calc a{justify-content:center}}
 @media print{.g-calc{display:none}}
+
+/* 2026-12-30 덜어내기 */
+.g-quick{display:flex!important;flex-wrap:wrap;align-items:center;gap:2px 16px;margin:10px 0 18px;padding:0;border:0!important;background:none!important}
+.g-quick>b{margin:0;font-size:14px;font-weight:600}
+.g-quick a,.g-quick a+a{display:inline-flex;min-height:40px;padding:0;border:0;font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#b9c4d0}
+.g-quick a::after{content:none}
+.gph{margin:0 0 22px}.gph img{display:block;width:100%;height:auto;aspect-ratio:16/7;object-fit:cover;border-radius:6px;background:#eef2f6}
+.gph figcaption{margin-top:5px;font-size:12px;line-height:1.5;color:#6b7785}.gph figcaption a{color:inherit}
+.gs>h2 .gs-n{display:none}
+.gs .gs-steps li{border:0;border-bottom:1px solid #eceff3;border-radius:0;background:none;padding-left:44px;padding-right:0;margin:0}.gs .gs-steps li::before{left:0!important}
+.faq-i{border:0!important;border-bottom:1px solid #eceff3!important;border-radius:0!important;margin:0!important;background:none!important}
+.g-more.g-end,.g-src{border:0!important;background:none!important;padding:0!important}
+@media(max-width:640px){.gph img{aspect-ratio:16/8}}
+
+@media(max-width:640px){.gx-stats li:last-child:nth-child(odd){grid-column:1/-1}}

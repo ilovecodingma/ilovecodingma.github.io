@@ -16,7 +16,7 @@ PRIORITY = ['/guide/employment-support-target-veterans-apply/', '/guide/conditio
             '/money/guide/teacher-pay-2027-salary-table/', '/money/guide/industrial-accident-insurance-rate-2027/', '/contest/deadline-11/',
             '/money/guide/youth-monthly-rent-local-support-2026/', '/guide/daily-worker-short-job-wage-tax-insurance/', '/money/guide/civil-servant-pay-2027-schedule/',
             '/money/guide/national-technical-qualification-2027-exam-schedule/']
-HOSTS_A = ['/', '/money/guide/', '/guide/', '/issue/', '/contest/', '/money/guide/insurance-rates-2027-table/', '/money/guide/teacher-exam-2027-schedule/',
+HOSTS_A = ['/money/guide/', '/guide/', '/issue/', '/contest/', '/money/guide/insurance-rates-2027-table/', '/money/guide/teacher-exam-2027-schedule/',
            '/issue/suneung-day-checklist-1104/', '/issue/insurance-rates-2027-1104/']
 AREA_HUBS = {'/lab/': '/lab/', '/issue/': '/issue/', '/analyst/': '/analyst/', '/money/': '/money/guide/', '/hot/': '/hot/', '/pick/': '/pick/', '/fridge/': '/fridge/', '/ssul/': '/ssul/'}
 MARK = re.compile(r'<!--pl-->.*?<!--/pl-->', re.S)
