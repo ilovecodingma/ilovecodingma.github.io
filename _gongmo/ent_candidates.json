@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31 01:30",
+ "at": "2026-12-31 02:30",
  "nitems": 517,
  "cands": [
   {
@@ -14,7 +14,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 26,
+   "n": 27,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -84,7 +84,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -551,6 +551,39 @@
    ]
   },
   {
+   "kw": "유재석",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231001400005"
+    },
+    {
+     "src": "SBS",
+     "title": "'동갑내기' 유재석·김원희 티키타카…'틈만나면', 2주 연속 시즌 최고 시청률",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915746&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "유재석, 9번째 SBS 연예대상…\"사라질 때 감사히, 조용히 떠날 것\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930346"
+    },
+    {
+     "src": "뉴시스",
+     "title": "유재석 \"주말 예능 24년째, 익숙함에 따른 나태함 경계하겠다\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930334"
+    }
+   ]
+  },
+  {
    "kw": "데뷔",
    "nsrc": 4,
    "srcs": [
@@ -613,39 +646,6 @@
      "src": "동아일보",
      "title": "‘탑과 대마초’ 한서희, 출소 3년 만에 눈물 고백…“필로폰 투약 제일 후회”",
      "link": "https://sports.donga.com/ent/article/all/20261230/135288678/1"
-    }
-   ]
-  },
-  {
-   "kw": "유재석",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231001400005"
-    },
-    {
-     "src": "SBS",
-     "title": "'동갑내기' 유재석·김원희 티키타카…'틈만나면', 2주 연속 시즌 최고 시청률",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915746&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "유재석 \"주말 예능 24년째, 익숙함에 따른 나태함 경계하겠다\"",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930334"
-    },
-    {
-     "src": "뉴시스",
-     "title": "유재석, 김원희 21년 전 결혼식 떠올리며 \"아비규환이었다\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928749"
     }
    ]
   },
@@ -881,39 +881,6 @@
    ]
   },
   {
-   "kw": "공연",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
-     "link": "https://www.yna.co.kr/view/AKR20261229177200084"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "일본 재즈 피아니스트 히로미, 내년 5월 내한 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261229088300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "더보이즈, 24∼27일 KSPO돔 공연…새 소속사서 첫 콘서트",
-     "link": "https://www.yna.co.kr/view/AKR20261224108400005"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“콘서트에서 CD로 10곡 틀다니”…플라이투더스카이 공연 ‘날먹’ 논란",
-     "link": "https://biz.heraldcorp.com/article/10984072"
-    }
-   ]
-  },
-  {
    "kw": "아들",
    "nsrc": 4,
    "srcs": [
@@ -943,6 +910,39 @@
      "src": "뉴시스",
      "title": "'재혼' 강성연, 훌쩍 큰 두 아들 사이에서 밝은 미소",
      "link": "https://www.newsis.com/view/NISX20261230_0003929429"
+    }
+   ]
+  },
+  {
+   "kw": "공연",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
+     "link": "https://www.yna.co.kr/view/AKR20261229177200084"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "일본 재즈 피아니스트 히로미, 내년 5월 내한 공연",
+     "link": "https://www.yna.co.kr/view/AKR20261229088300005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "더보이즈, 24∼27일 KSPO돔 공연…새 소속사서 첫 콘서트",
+     "link": "https://www.yna.co.kr/view/AKR20261224108400005"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“콘서트에서 CD로 10곡 틀다니”…플라이투더스카이 공연 ‘날먹’ 논란",
+     "link": "https://biz.heraldcorp.com/article/10984072"
     }
    ]
   },
@@ -1244,39 +1244,6 @@
    ]
   },
   {
-   "kw": "희망곡",
-   "nsrc": 4,
-   "srcs": [
-    "세계일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
-     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
-    },
-    {
-     "src": "한겨레",
-     "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294122.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
-     "link": "https://www.hankyung.com/article/202612297476H"
-    },
-    {
-     "src": "세계일보",
-     "title": "이소라, 17년 만에 라디오로 돌아왔다…MBC ‘정오의 희망곡’ 새 DJ",
-     "link": "https://www.segye.com/newsView/20261230505212"
-    }
-   ]
-  },
-  {
    "kw": "정오의",
    "nsrc": 4,
    "srcs": [
@@ -1311,6 +1278,39 @@
   },
   {
    "kw": "이소라",
+   "nsrc": 4,
+   "srcs": [
+    "세계일보",
+    "연합뉴스",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
+     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
+    },
+    {
+     "src": "한겨레",
+     "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294122.html"
+    },
+    {
+     "src": "한국경제",
+     "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
+     "link": "https://www.hankyung.com/article/202612297476H"
+    },
+    {
+     "src": "세계일보",
+     "title": "이소라, 17년 만에 라디오로 돌아왔다…MBC ‘정오의 희망곡’ 새 DJ",
+     "link": "https://www.segye.com/newsView/20261230505212"
+    }
+   ]
+  },
+  {
+   "kw": "희망곡",
    "nsrc": 4,
    "srcs": [
     "세계일보",
