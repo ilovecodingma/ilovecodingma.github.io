@@ -5,6 +5,7 @@ from pytrends.request import TrendReq
 ANCHOR='동지 팥죽'; PER=3.0
 kws=[l.strip() for l in open(sys.argv[1],encoding='utf8') if l.strip()]
 start=sys.argv[2] if len(sys.argv)>2 else '2025-12-15'; end=sys.argv[3] if len(sys.argv)>3 else '2026-02-15'
+start=min(start,'2025-12-15')   # 기준어(동지 12/22)가 기간에 들어가야 환산이 맞음 (12/30)
 t=TrendReq(hl='ko-KR',tz=-540,timeout=(10,25))
 res={}; anchor_max=None
 for i in range(0,len(kws),4):

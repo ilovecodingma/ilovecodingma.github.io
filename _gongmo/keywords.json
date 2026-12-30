@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-30 08:00",
+ "updated": "2026-12-30 09:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -16254,7 +16254,7 @@
    "expires": ""
   },
   {
-   "query": "2027년 1월 세금·신청 달력",
+   "query": "2027년 1월 세금 달력",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -16263,7 +16263,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/january-2027-tax-deadline-calendar-business-car/",
-   "registered": "2026-12-10",
+   "registered": "2026-12-30",
    "expires": ""
   },
   {
@@ -17346,7 +17346,7 @@
    "expires": ""
   },
   {
-   "query": "공무원 월급날·일할계산",
+   "query": "2027 공무원 월급날",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -17355,7 +17355,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/civil-servant-pay-day-prorated-absence-deduction-2027-guide/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-30",
    "expires": ""
   },
   {
