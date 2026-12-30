@@ -1,14 +1,14 @@
 {
  "date": "2026-12-30",
- "updated": "2026-12-30 08:50",
+ "updated": "2026-12-30 09:50",
  "sites": 11,
- "npost": 2499,
+ "npost": 2481,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "MLB파크",
-   "np": 12,
-   "nc": 751,
+   "np": 11,
+   "nc": 734,
    "topics": [
     {
      "t": "결혼을 강력하게 추천하는 유부녀",
@@ -46,11 +46,28 @@
      }
     },
     {
-     "t": "40번이나 찍었다는 영화 장면",
+     "t": "중국의 산업발전은 테크트리가 똑같아요",
      "nsite": 2,
+     "np_here": 2,
+     "nc_here": 87,
+     "issue_np": 3,
+     "issue_nc": 87,
+     "kw": [
+      "중국",
+      "발전"
+     ],
+     "top_post": {
+      "t": "중국의 산업발전은 테크트리가 똑같아요",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612290120844985&m=view",
+      "nc": 67
+     }
+    },
+    {
+     "t": "40번이나 찍었다는 영화 장면",
+     "nsite": 3,
      "np_here": 1,
      "nc_here": 83,
-     "issue_np": 2,
+     "issue_np": 3,
      "issue_nc": 84,
      "kw": [
       "영화",
@@ -63,23 +80,6 @@
      }
     },
     {
-     "t": "중국의 산업발전은 테크트리가 똑같아요",
-     "nsite": 2,
-     "np_here": 2,
-     "nc_here": 81,
-     "issue_np": 3,
-     "issue_nc": 81,
-     "kw": [
-      "발전",
-      "중국"
-     ],
-     "top_post": {
-      "t": "중국의 산업발전은 테크트리가 똑같아요",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612290120844985&m=view",
-      "nc": 67
-     }
-    },
-    {
      "t": "어제자 fsd 사고영상",
      "nsite": 4,
      "np_here": 1,
@@ -87,8 +87,8 @@
      "issue_np": 4,
      "issue_nc": 70,
      "kw": [
-      "FSD",
       "사고",
+      "FSD",
       "어제"
      ],
      "top_post": {
@@ -123,8 +123,8 @@
      "issue_nc": 66,
      "kw": [
       "제주대",
-      "탄핵",
-      "총학생회장"
+      "총학생회장",
+      "탄핵"
      ],
      "top_post": {
       "t": "제주대 총학생회장 탄핵 가결 ㅋㅋㅋㅋ",
@@ -140,9 +140,9 @@
      "issue_np": 3,
      "issue_nc": 117,
      "kw": [
+      "기관",
       "이전",
-      "공공",
-      "기관"
+      "공공"
      ],
      "top_post": {
       "t": "공공기관 이전은 광역시 몇개로 몰빵하는게 맞는듯;;;;;;",
@@ -154,8 +154,8 @@
   },
   {
    "name": "인스티즈",
-   "np": 10,
-   "nc": 704,
+   "np": 11,
+   "nc": 730,
    "topics": [
     {
      "t": "현재 말 많은 승헌쓰 논란 및 1억 기부",
@@ -165,8 +165,8 @@
      "issue_np": 3,
      "issue_nc": 177,
      "kw": [
-      "승헌쓰",
-      "기부"
+      "기부",
+      "승헌쓰"
      ],
      "top_post": {
       "t": "현재 말 많은 승헌쓰 논란 및 1억 기부",
@@ -182,8 +182,8 @@
      "issue_np": 2,
      "issue_nc": 168,
      "kw": [
-      "승헌쓰",
-      "앙딱정"
+      "앙딱정",
+      "승헌쓰"
      ],
      "top_post": {
       "t": "현재 누리꾼과 설전한 승헌쓰 앙딱정.",
@@ -199,9 +199,9 @@
      "issue_np": 2,
      "issue_nc": 102,
      "kw": [
+      "공무원",
       "내년",
-      "초임",
-      "공무원"
+      "초임"
      ],
      "top_post": {
       "t": "내년 공무원 보수 3.9% 인상…'9급 초임' 첫 월 300만원",
@@ -217,8 +217,8 @@
      "issue_np": 6,
      "issue_nc": 124,
      "kw": [
-      "한국",
       "해외",
+      "한국",
       "브랜드"
      ],
      "top_post": {
@@ -236,8 +236,8 @@
      "issue_nc": 61,
      "kw": [
       "쪽지",
-      "교문",
       "초딩",
+      "교문",
       "어르신"
      ],
      "top_post": {
@@ -251,13 +251,12 @@
      "nsite": 3,
      "np_here": 1,
      "nc_here": 49,
-     "issue_np": 8,
+     "issue_np": 7,
      "issue_nc": 49,
      "kw": [
       "해리포터",
       "드라마",
-      "흥행",
-      "성적"
+      "흥행"
      ],
      "top_post": {
       "t": "해리포터 드라마가 얼마나 흥행했냐면",
@@ -269,57 +268,56 @@
      "t": "승헌쓰 인스타스토리.",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 45,
+     "nc_here": 46,
      "issue_np": 3,
-     "issue_nc": 47,
+     "issue_nc": 48,
      "kw": [
-      "승헌쓰",
       "스토리",
-      "인스타"
+      "인스타",
+      "승헌쓰"
      ],
      "top_post": {
       "t": "승헌쓰 인스타스토리.",
       "u": "https://www.instiz.net/pt/7941281?green=1",
-      "nc": 45
+      "nc": 46
      }
     },
     {
      "t": "검찰청 폐지 이후 미제사건 3배 증가",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 27,
+     "nc_here": 32,
      "issue_np": 3,
-     "issue_nc": 53,
+     "issue_nc": 58,
      "kw": [
+      "미제",
       "사건",
       "증가",
-      "미제",
       "폐지"
      ],
      "top_post": {
       "t": "검찰청 폐지 이후 미제사건 3배 증가",
       "u": "https://www.instiz.net/pt/7941380?green=1",
-      "nc": 27
+      "nc": 32
      }
     }
    ]
   },
   {
    "name": "클리앙",
-   "np": 13,
-   "nc": 355,
+   "np": 11,
+   "nc": 299,
    "topics": [
     {
      "t": "이재명은 윤석열보다도 실패한 대통령입니다.",
-     "nsite": 3,
+     "nsite": 2,
      "np_here": 1,
      "nc_here": 95,
-     "issue_np": 3,
-     "issue_nc": 102,
+     "issue_np": 2,
+     "issue_nc": 95,
      "kw": [
       "대통령",
-      "이재명",
-      "윤석열"
+      "이재명"
      ],
      "top_post": {
       "t": "이재명은 윤석열보다도 실패한 대통령입니다.",
@@ -335,33 +333,14 @@
      "issue_np": 3,
      "issue_nc": 117,
      "kw": [
+      "기관",
       "이전",
-      "공공",
-      "기관"
+      "공공"
      ],
      "top_post": {
       "t": "공공기관 지방이전은 대국민 사기극이죠.",
       "u": "https://www.clien.net/service/board/park/19316934?od=T33&po=0&category=0&groupCd=clien_all",
       "nc": 64
-     }
-    },
-    {
-     "t": "[속보] 헌재, 曺측에 '이재명 선거법 사건, 예외적으로 신속히 기일 지정한 이유 밝혀달",
-     "nsite": 2,
-     "np_here": 2,
-     "nc_here": 56,
-     "issue_np": 4,
-     "issue_nc": 61,
-     "kw": [
-      "예외",
-      "사건",
-      "헌재",
-      "선거법"
-     ],
-     "top_post": {
-      "t": "[속보] 헌재, 曺측에 '이재명 선거법 사건, 예외적으로 신속히 기일 지정한 이유 밝혀달",
-      "u": "https://www.clien.net/service/board/park/19317035?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 47
      }
     },
     {
@@ -387,11 +366,11 @@
      "np_here": 1,
      "nc_here": 26,
      "issue_np": 3,
-     "issue_nc": 53,
+     "issue_nc": 58,
      "kw": [
+      "미제",
       "사건",
       "증가",
-      "미제",
       "폐지"
      ],
      "top_post": {
@@ -411,12 +390,31 @@
       "선언",
       "시국",
       "대학",
-      "경북대"
+      "빨갱이"
      ],
      "top_post": {
       "t": "경북대 시국선언에 등장한 '빨갱이는 죽여도 돼'",
       "u": "https://www.clien.net/service/board/park/19316945?od=T33&po=0&category=0&groupCd=clien_all",
       "nc": 17
+     }
+    },
+    {
+     "t": "미국 쿠바 공습 시작",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 13,
+     "issue_np": 8,
+     "issue_nc": 64,
+     "kw": [
+      "쿠바",
+      "미국",
+      "공습",
+      "포착"
+     ],
+     "top_post": {
+      "t": "[.쿠바 공습] '더는 못 참겠다'.트럼프 탄핵론",
+      "u": "https://www.clien.net/service/board/park/19316828?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 13
      }
     },
     {
@@ -428,9 +426,9 @@
      "issue_nc": 45,
      "kw": [
       "참사",
-      "무안공항",
-      "제주",
-      "여객기"
+      "항공",
+      "여객기",
+      "제주"
      ],
      "top_post": {
       "t": "오늘은 무안공항 제주항공 여객기참사 2주기입니다.",
@@ -439,38 +437,57 @@
      }
     },
     {
-     "t": "쿠바 공습전 수상한 거래 포착",
-     "nsite": 3,
+     "t": "교문 앞 지킴이 어르신께 쪽지를 받아온 초딩 딸",
+     "nsite": 5,
      "np_here": 1,
-     "nc_here": 13,
-     "issue_np": 3,
-     "issue_nc": 45,
+     "nc_here": 8,
+     "issue_np": 6,
+     "issue_nc": 61,
      "kw": [
-      "공습",
-      "쿠바",
-      "포착",
-      "거래"
+      "쪽지",
+      "초딩",
+      "교문",
+      "어르신"
      ],
      "top_post": {
-      "t": "[.쿠바 공습] '더는 못 참겠다'.트럼프 탄핵론",
-      "u": "https://www.clien.net/service/board/park/19316828?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 13
+      "t": "교문 앞 지킴이 어르신께 쪽지를 받아온 초딩 딸",
+      "u": "https://www.clien.net/service/board/park/19316870?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 8
      }
     }
    ]
   },
   {
    "name": "개드립",
-   "np": 8,
-   "nc": 175,
+   "np": 9,
+   "nc": 201,
    "topics": [
+    {
+     "t": "미국 쿠바 공습 시작",
+     "nsite": 4,
+     "np_here": 2,
+     "nc_here": 51,
+     "issue_np": 8,
+     "issue_nc": 64,
+     "kw": [
+      "쿠바",
+      "미국",
+      "공습",
+      "포착"
+     ],
+     "top_post": {
+      "t": "쿠바 공습전 수상한 거래 포착",
+      "u": "https://www.dogdrip.net/dogdrip/741900369?sort_index=popular&page=1",
+      "nc": 32
+     }
+    },
     {
      "t": "일제시대때 써먹던 검증된 방법 다시 써먹는다는 일본 근황",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 45,
      "issue_np": 3,
-     "issue_nc": 47,
+     "issue_nc": 46,
      "kw": [
       "검증",
       "일본",
@@ -483,25 +500,6 @@
      }
     },
     {
-     "t": "쿠바 공습전 수상한 거래 포착",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 32,
-     "issue_np": 3,
-     "issue_nc": 45,
-     "kw": [
-      "공습",
-      "쿠바",
-      "포착",
-      "거래"
-     ],
-     "top_post": {
-      "t": "쿠바 공습전 수상한 거래 포착",
-      "u": "https://www.dogdrip.net/dogdrip/741900369?sort_index=popular&page=1",
-      "nc": 32
-     }
-    },
-    {
      "t": "오늘은 무안공항 제주항공 여객기참사 2주기입니다.",
      "nsite": 3,
      "np_here": 2,
@@ -510,14 +508,33 @@
      "issue_nc": 45,
      "kw": [
       "참사",
-      "무안공항",
-      "제주",
-      "여객기"
+      "항공",
+      "여객기",
+      "제주"
      ],
      "top_post": {
       "t": "12.29 제주항공 여객기 참사 2주기 추모",
       "u": "https://www.dogdrip.net/dogdrip/741888678?sort_index=popular&page=1",
       "nc": 23
+     }
+    },
+    {
+     "t": "[2026 MBC 연예대상] 대상 - 김연경 (w. 수상소감)",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 26,
+     "issue_np": 3,
+     "issue_nc": 26,
+     "kw": [
+      "MBC",
+      "연예대상",
+      "대상",
+      "수상"
+     ],
+     "top_post": {
+      "t": "전무후무 레전드급 수상소감 MBC 연예대상 신인상 김민...",
+      "u": "https://www.dogdrip.net/dogdrip/741998979?sort_index=popular&page=1",
+      "nc": 26
      }
     },
     {
@@ -539,39 +556,21 @@
      }
     },
     {
-     "t": "피부과 다녀온 아내보고 놀란 남편",
+     "t": "주교 임명된 신부님 반응",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 24,
      "issue_np": 4,
-     "issue_nc": 26,
+     "issue_nc": 25,
      "kw": [
-      "남편",
-      "아내",
-      "피부과"
+      "임명",
+      "주교",
+      "신부"
      ],
      "top_post": {
-      "t": "피부과 다녀온 아내보고 놀란 남편",
-      "u": "https://www.dogdrip.net/dogdrip/741829276?sort_index=popular&page=1",
+      "t": "주교 임명된 신부님 반응",
+      "u": "https://www.dogdrip.net/dogdrip/741987801?sort_index=popular&page=1",
       "nc": 24
-     }
-    },
-    {
-     "t": "미국이 쿠바 공격한 공식적인 이유 뜸",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 19,
-     "issue_np": 5,
-     "issue_nc": 42,
-     "kw": [
-      "미국",
-      "쿠바",
-      "공격"
-     ],
-     "top_post": {
-      "t": "미국에 맞서는 쿠바군 총참모부 회의 모습..",
-      "u": "https://www.dogdrip.net/dogdrip/741849713?sort_index=popular&page=1",
-      "nc": 19
      }
     },
     {
@@ -582,8 +581,8 @@
      "issue_np": 4,
      "issue_nc": 4,
      "kw": [
-      "일본",
       "한류",
+      "일본",
       "어둠"
      ],
      "top_post": {
@@ -595,89 +594,10 @@
    ]
   },
   {
-   "name": "네이트판",
-   "np": 3,
-   "nc": 34,
-   "topics": [
-    {
-     "t": "다음주에 일본여행가는데 온천에가거든요 근데 제가 그때쯤 ㅅㄹ터질것같은데 탐폰하고 가도 되...",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 25,
-     "issue_np": 3,
-     "issue_nc": 25,
-     "kw": [
-      "일본",
-      "여행"
-     ],
-     "top_post": {
-      "t": "다음주에 일본여행가는데 온천에가거든요 근데 제가 그때쯤 ㅅㄹ터질것같은데 탐폰하고 가도 되...",
-      "u": "https://pann.nate.com/talk/375800379",
-      "nc": 25
-     }
-    },
-    {
-     "t": "이재명은 윤석열보다도 실패한 대통령입니다.",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 7,
-     "issue_np": 3,
-     "issue_nc": 102,
-     "kw": [
-      "대통령",
-      "이재명",
-      "윤석열"
-     ],
-     "top_post": {
-      "t": "‪윤석열 대통령이 내다본 이재명과 민주당‬ ‪사법부 맘에안들면 탄핵한다는걸 알고계셨음‬ ‪htt...",
-      "u": "https://pann.nate.com/talk/375798441",
-      "nc": 7
-     }
-    },
-    {
-     "t": "승헌쓰 인스타스토리.",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 2,
-     "issue_np": 3,
-     "issue_nc": 47,
-     "kw": [
-      "승헌쓰",
-      "스토리",
-      "인스타"
-     ],
-     "top_post": {
-      "t": "방금 올라온 승헌쓰 인스타 스토리",
-      "u": "https://pann.nate.com/talk/375801275",
-      "nc": 2
-     }
-    }
-   ]
-  },
-  {
    "name": "보배드림",
-   "np": 17,
-   "nc": 32,
+   "np": 16,
+   "nc": 28,
    "topics": [
-    {
-     "t": "[속보] 헌재, 曺측에 '이재명 선거법 사건, 예외적으로 신속히 기일 지정한 이유 밝혀달",
-     "nsite": 2,
-     "np_here": 2,
-     "nc_here": 5,
-     "issue_np": 4,
-     "issue_nc": 61,
-     "kw": [
-      "예외",
-      "사건",
-      "헌재",
-      "선거법"
-     ],
-     "top_post": {
-      "t": "헌재, 조희대 측에 \"이재명 대통령 공직선거법 사건 예외적 ..",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059024&vdate=",
-      "nc": 3
-     }
-    },
     {
      "t": "한국의 유료주차장 근황 ㄷㄷ",
      "nsite": 4,
@@ -723,13 +643,31 @@
      "issue_nc": 45,
      "kw": [
       "참사",
-      "무안공항",
-      "제주",
-      "여객기"
+      "항공",
+      "여객기",
+      "제주"
      ],
      "top_post": {
       "t": "오늘은 12.29 무안공항 참사일입니다",
       "u": "https://www.bobaedream.co.kr/view?code=best&No=1059025&vdate=",
+      "nc": 3
+     }
+    },
+    {
+     "t": "신축아파트에 있다는 음식물쓰레기 배출구",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 3,
+     "issue_nc": 23,
+     "kw": [
+      "아파트",
+      "신축",
+      "외벽"
+     ],
+     "top_post": {
+      "t": "외벽이 휘어진 신축아파트",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059106&vdate=",
       "nc": 3
      }
     },
@@ -741,8 +679,8 @@
      "issue_np": 4,
      "issue_nc": 4,
      "kw": [
-      "일본",
       "한류",
+      "일본",
       "어둠"
      ],
      "top_post": {
@@ -759,8 +697,8 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "MZ",
-      "사회생활"
+      "사회생활",
+      "MZ"
      ],
      "top_post": {
       "t": "사회생활에 눈을 뜨기 시작한 MZ들",
@@ -793,8 +731,8 @@
      "issue_np": 4,
      "issue_nc": 70,
      "kw": [
-      "FSD",
       "사고",
+      "FSD",
       "어제"
      ],
      "top_post": {
@@ -806,8 +744,50 @@
    ]
   },
   {
+   "name": "네이트판",
+   "np": 2,
+   "nc": 27,
+   "topics": [
+    {
+     "t": "다음주에 일본여행가는데 온천에가거든요 근데 제가 그때쯤 ㅅㄹ터질것같은데 탐폰하고 가도 되...",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 25,
+     "issue_np": 3,
+     "issue_nc": 25,
+     "kw": [
+      "여행",
+      "일본"
+     ],
+     "top_post": {
+      "t": "다음주에 일본여행가는데 온천에가거든요 근데 제가 그때쯤 ㅅㄹ터질것같은데 탐폰하고 가도 되...",
+      "u": "https://pann.nate.com/talk/375800379",
+      "nc": 25
+     }
+    },
+    {
+     "t": "승헌쓰 인스타스토리.",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 2,
+     "issue_np": 3,
+     "issue_nc": 48,
+     "kw": [
+      "스토리",
+      "인스타",
+      "승헌쓰"
+     ],
+     "top_post": {
+      "t": "방금 올라온 승헌쓰 인스타 스토리",
+      "u": "https://pann.nate.com/talk/375801275",
+      "nc": 2
+     }
+    }
+   ]
+  },
+  {
    "name": "더쿠",
-   "np": 13,
+   "np": 15,
    "nc": 0,
    "topics": [
     {
@@ -818,8 +798,8 @@
      "issue_np": 6,
      "issue_nc": 124,
      "kw": [
-      "한국",
       "해외",
+      "한국",
       "브랜드"
      ],
      "top_post": {
@@ -837,8 +817,8 @@
      "issue_nc": 61,
      "kw": [
       "쪽지",
-      "교문",
       "초딩",
+      "교문",
       "어르신"
      ],
      "top_post": {
@@ -848,16 +828,17 @@
      }
     },
     {
-     "t": "미국이 쿠바 공격한 공식적인 이유 뜸",
-     "nsite": 5,
+     "t": "미국 쿠바 공습 시작",
+     "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 42,
+     "issue_np": 8,
+     "issue_nc": 64,
      "kw": [
-      "미국",
       "쿠바",
-      "공격"
+      "미국",
+      "공습",
+      "포착"
      ],
      "top_post": {
       "t": "미국 쿠바 공습 시작",
@@ -894,7 +875,7 @@
       "선언",
       "시국",
       "대학",
-      "경북대"
+      "빨갱이"
      ],
      "top_post": {
       "t": "경북대 시국선언에 등장한 \"빨갱이는 죽여도 돼\"",
@@ -908,11 +889,11 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 53,
+     "issue_nc": 58,
      "kw": [
+      "미제",
       "사건",
       "증가",
-      "미제",
       "폐지"
      ],
      "top_post": {
@@ -926,13 +907,12 @@
      "nsite": 3,
      "np_here": 2,
      "nc_here": 0,
-     "issue_np": 8,
+     "issue_np": 7,
      "issue_nc": 49,
      "kw": [
       "해리포터",
       "드라마",
-      "흥행",
-      "성적"
+      "흥행"
      ],
      "top_post": {
       "t": "진짜 초대박난 해리포터 드라마판 성적",
@@ -946,11 +926,11 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 47,
+     "issue_nc": 48,
      "kw": [
-      "승헌쓰",
       "스토리",
-      "인스타"
+      "인스타",
+      "승헌쓰"
      ],
      "top_post": {
       "t": "승헌쓰 인스타스토리",
@@ -962,7 +942,7 @@
   },
   {
    "name": "루리웹",
-   "np": 19,
+   "np": 21,
    "nc": 0,
    "topics": [
     {
@@ -974,31 +954,13 @@
      "issue_nc": 61,
      "kw": [
       "쪽지",
-      "교문",
       "초딩",
+      "교문",
       "어르신"
      ],
      "top_post": {
       "t": "교문 앞 지킴이 어르신께 쪽지를 받아온 초딩 딸",
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77904215?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "미국이 쿠바 공격한 공식적인 이유 뜸",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 42,
-     "kw": [
-      "미국",
-      "쿠바",
-      "공격"
-     ],
-     "top_post": {
-      "t": "쿠바 미국과 단교 선언",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77894715?m=all&t=now",
       "nc": 0
      }
     },
@@ -1010,13 +972,32 @@
      "issue_np": 4,
      "issue_nc": 70,
      "kw": [
-      "FSD",
       "사고",
+      "FSD",
       "어제"
      ],
      "top_post": {
       "t": "어제 올라온 FSD 사고 영상 ㄷㄷㄷ",
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77894685?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "미국 쿠바 공습 시작",
+     "nsite": 4,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 8,
+     "issue_nc": 64,
+     "kw": [
+      "쿠바",
+      "미국",
+      "공습",
+      "포착"
+     ],
+     "top_post": {
+      "t": "쿠바 공습전 수상한 거래 포착",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77895634?m=all&t=now",
       "nc": 0
      }
     },
@@ -1057,21 +1038,37 @@
      }
     },
     {
+     "t": "40번이나 찍었다는 영화 장면",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 84,
+     "kw": [
+      "영화",
+      "장면"
+     ],
+     "top_post": {
+      "t": "영화속 가장 무서웠던 장면",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77905073?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
      "t": "해리포터 드라마가 얼마나 흥행했냐면",
      "nsite": 3,
      "np_here": 3,
      "nc_here": 0,
-     "issue_np": 8,
+     "issue_np": 7,
      "issue_nc": 49,
      "kw": [
       "해리포터",
       "드라마",
-      "흥행",
-      "성적"
+      "흥행"
      ],
      "top_post": {
-      "t": "해리포터 드라마판 런칭 성적",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77894582?m=all&t=now",
+      "t": "해리포터 드라마판의 문제점",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77900433?m=all&t=now",
       "nc": 0
      }
     },
@@ -1081,7 +1078,7 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 47,
+     "issue_nc": 46,
      "kw": [
       "검증",
       "일본",
@@ -1092,51 +1089,14 @@
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77898048?m=all&t=now",
       "nc": 0
      }
-    },
-    {
-     "t": "쿠바 공습전 수상한 거래 포착",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 45,
-     "kw": [
-      "공습",
-      "쿠바",
-      "포착",
-      "거래"
-     ],
-     "top_post": {
-      "t": "쿠바 공습전 수상한 거래 포착",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77895634?m=all&t=now",
-      "nc": 0
-     }
     }
    ]
   },
   {
    "name": "SLR클럽",
-   "np": 7,
+   "np": 6,
    "nc": 0,
    "topics": [
-    {
-     "t": "미국이 쿠바 공격한 공식적인 이유 뜸",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 42,
-     "kw": [
-      "미국",
-      "쿠바",
-      "공격"
-     ],
-     "top_post": {
-      "t": "미국이 쿠바 공격한 공식적인 이유 뜸",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680736",
-      "nc": 0
-     }
-    },
     {
      "t": "어제자 fsd 사고영상",
      "nsite": 4,
@@ -1145,8 +1105,8 @@
      "issue_np": 4,
      "issue_nc": 70,
      "kw": [
-      "FSD",
       "사고",
+      "FSD",
       "어제"
      ],
      "top_post": {
@@ -1166,7 +1126,7 @@
       "선언",
       "시국",
       "대학",
-      "경북대"
+      "빨갱이"
      ],
      "top_post": {
       "t": "그런데 정말 시국선언이 옳고 그르고를 떠나서 민주당의 무능은",
@@ -1182,8 +1142,8 @@
      "issue_np": 3,
      "issue_nc": 25,
      "kw": [
-      "일본",
-      "여행"
+      "여행",
+      "일본"
      ],
      "top_post": {
       "t": "가성비 일본 여행의 현실",
@@ -1200,8 +1160,8 @@
      "issue_nc": 15,
      "kw": [
       "세계",
-      "TOP",
-      "얼굴"
+      "얼굴",
+      "TOP"
      ],
      "top_post": {
       "t": "2026 세계에서 가장 아름다운 얼굴 TOP 100",
@@ -1218,8 +1178,8 @@
      "issue_nc": 0,
      "kw": [
       "남자",
-      "여자",
-      "한국"
+      "한국",
+      "여자"
      ],
      "top_post": {
       "t": "돈 못버는 요즘 한국 남자들",
@@ -1245,7 +1205,7 @@
       "선언",
       "시국",
       "대학",
-      "경북대"
+      "빨갱이"
      ],
      "top_post": {
       "t": "대학생들 시국선언이 잘못된 이유",
@@ -1278,8 +1238,8 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "MZ",
-      "사회생활"
+      "사회생활",
+      "MZ"
      ],
      "top_post": {
       "t": "사회생활에 눈뜬 MZ세대 근황",
