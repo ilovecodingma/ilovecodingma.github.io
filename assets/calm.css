@@ -101,3 +101,4 @@ html[data-theme=light] .jm-btn{background:#1f4b7a;border-radius:4px}html[data-th
 html[data-theme=light] .jm-sw input{accent-color:#1f4b7a}html[data-theme=light] .jm-msg,html[data-theme=light] .jm-n{color:#1f4b7a}
 html[data-theme=light] .rec-go{background:#1f4b7a!important;color:#fff!important}
 html[data-plain] main span:empty:not([class*=bar]):not([class*=dot]):not([id]):not([style*=width]){display:none}
+html body a.btn,html body button.btn{background:#1f4b7a!important;color:#fff!important;box-shadow:none!important;border-radius:4px!important;font-weight:700}

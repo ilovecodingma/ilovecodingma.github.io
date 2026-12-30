@@ -6,7 +6,7 @@ import polite_tail as _P
 import wording as _W
 
 DARK_CSS = '<link rel="stylesheet" href="/assets/exam-skin.css?v=1">'
-CALM_CSS = '<link rel="stylesheet" href="/assets/calm.css?v=2">'
+CALM_CSS = '<link rel="stylesheet" href="/assets/calm.css?v=3">'
 HUD = '<script defer src="/assets/jam/hud.js?v=2"></script>'
 # 2026-12-29 저녁 사용자 「점잖게 다 바꿔보자 전체를」: 게임 쪽만 빼고 모든 쪽에서 그림글자·캐릭터·루리 이름을 뺀다
 GAMES = ('/games/', '/game/', '/play/')
