@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-30 21:01",
+ "updated": "2026-12-30 22:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -12315,7 +12315,7 @@
    "expires": ""
   },
   {
-   "query": "2027 산재보험료율",
+   "query": "2027년 산재보험 요율표",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -12324,7 +12324,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/industrial-accident-insurance-rate-2027/",
-   "registered": "2026-11-10",
+   "registered": "2026-12-30",
    "expires": ""
   },
   {
@@ -12975,19 +12975,6 @@
    "status": "작성",
    "page": "/money/guide/nps-health-insurance-rate-2027-table-guide/",
    "registered": "2026-12-25",
-   "expires": ""
-  },
-  {
-   "query": "산재보험료율표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/industrial-accident-insurance-rate-2027/",
-   "registered": "2026-12-03",
    "expires": ""
   },
   {
