@@ -122,7 +122,7 @@ def GN_HTML(TH, path=''):
     items = ''.join(f'<a href="{GN_HOME.get(k, by[k][4])}"{" class=on aria-current=page" if k == cur else ""}>{GN_LABEL.get(k, by[k][1])}</a>' for k in GN_MAIN if k in by)
     if PLAT:
         items = f'<a href="/park/"{" class=on aria-current=page" if cur == "park" else ""}>수업</a><a href="/ruri/">루리 줍줍</a>' + items
-    return (f'<nav class="gn" aria-label="주요 주제">{items}<a href="/money/tools/"{" class=on aria-current=page" if tl_ else ""}>계산기</a><a href="/about/">소개</a>{(f'<span class="gn-cur" aria-current="page">{by[cur][2]} {by[cur][1]}</span>' if cur and cur not in GN_MAIN and cur in by and not (PLAT and cur == 'park') else '')}</nav>'
+    return (f'<nav class="gn" aria-label="주요 주제">{items}<a href="/money/tools/"{" class=on aria-current=page" if tl_ else ""}>계산기</a><a href="/products/"{" class=on aria-current=page" if path == "/products/" else ""}>제품</a>{(f'<span class="gn-cur" aria-current="page">{by[cur][2]} {by[cur][1]}</span>' if cur and cur not in GN_MAIN and cur in by and not (PLAT and cur == 'park') else '')}</nav>'
             '<a class="hd-s" href="/#hq" aria-label="찾아봐"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span>검색</span></a>')
 
 
@@ -530,7 +530,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 <nav class="ft-g" aria-label="사이트 메뉴">{('<div><b>가난한 박과장</b><a href="/park/#start">하네스 시작</a><a href="/park/">사례 찾기</a><a href="/park/archive/">운영 기록</a><a href="/dev/">개발 지식</a></div>' if PLAT else '')}<div><b>생활 제도</b><a href="/money/guide/">제도 가이드</a><a href="/money/guide/2027-tables-hub/">2027 기준표</a><a href="/money/tools/">계산기</a></div>
 <div><b>시험</b><a href="/exam/">시험 일정</a><a href="/exam/bank/">문제은행</a><a href="/exam/articles/">시험 글</a></div>
 <div><b>더 보기</b><a href="/wiki/">박과장 위키</a><a href="/guide/">절차·응모 가이드</a><a href="/contest/">공모전</a></div>
-<div><b>운영 정보</b><a href="/about/">소개·만드는 방식</a><a href="/corrections/">정정 기록</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a></div></nav></div>
+<div><b>운영 정보</b><a href="/about/">소개·만드는 방식</a><a href="/corrections/">정정 기록</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a><a href="/collab/">광고·제휴</a></div></nav></div>
 {('<p class="ft-c"><span>외부 채널</span> ' + comm_btns() + '</p>') if COMM_LINKS else ''}
 <p class="ft-n">공고·보도·공개 자료를 AI로 모아 정리했습니다. 정확한 내용은 공식 공고에서 확인하세요. 일부 링크에는 쿠팡 파트너스 수수료가 붙습니다. © 2026 {'가난한 박과장'} · sungprofile.cloud</p></div></footer>{CL_CSS if COMM_LINKS else ''}
 <script defer src="/assets/dday.js?v=2"></script><script defer src="/assets/mydday/mydday.js?v=4"></script><script defer src="/assets/jam/track.js?v=5"></script><script defer src="/assets/jam/hud.js?v=2"></script></body></html>'''
@@ -3176,7 +3176,7 @@ def build():
     ref_pages()
     _ref_hub_urls = ref_hub()
     urls = ['/'] + (['/ruri/'] if PLAT else []) + ['/contest/', '/apply/', '/event/', '/guide/', '/ssul/', '/today/'] + lab_urls + [f'/ssul/{x["slug"]}/' for x in ss] + [f'/a/{a["id"]}/' for a in aps] + [f'/cat/{s}/' for s, _ in CATS] + [f'/guide/{g[0]}/' for g in GUIDES] + ['/qa/', '/prep/', '/fridge/', '/app/', '/news/'] + extra_urls + [f'/guide/{q["slug"]}/' for q in QA] + \
-           ['/about/', '/privacy/', '/terms/', '/contact/', '/collab/', '/play/', '/play/survivor/', '/play/parkgwajang/', '/play/ns3d/', '/play/cardbattle/', '/play/dice/', '/play/2048/', '/play/memory/', '/play/runner/', '/play/dodge/', '/play/clicker/', '/play/mole/', '/play/snake/'] + ref_urls() + _ref_hub_urls + [f'/c/{c["id"]}/' for c in contests]
+           ['/about/', '/privacy/', '/terms/', '/contact/', '/collab/', '/products/', '/play/', '/play/survivor/', '/play/parkgwajang/', '/play/ns3d/', '/play/cardbattle/', '/play/dice/', '/play/2048/', '/play/memory/', '/play/runner/', '/play/dodge/', '/play/clicker/', '/play/mole/', '/play/snake/'] + ref_urls() + _ref_hub_urls + [f'/c/{c["id"]}/' for c in contests]
     gone_pages()
     import finder   # 공모전 자동 자료 찾기 색인·질의 (2026-10-19)
     print('자료 색인', finder.build_index(urls, NOINDEX, {c['id'] for c in live}), '질의', len(finder.build_queries(live, notice_points)))
@@ -3840,7 +3840,8 @@ def game_extra_pages():
 
 
 KIN_F = os.path.join(HERE, 'kin_guides.json')
-import gphoto as _GPH   # 2026-12-30 글 머리 사진
+import gphoto as _GPH
+import products as _PD   # 2026-12-30 글 머리 사진
 
 
 def _cite_box(g, path):
@@ -4438,7 +4439,7 @@ def kin_guides():
             rel = (rel + ' · ' if rel else '') + '<a href="/diet/">🥗 다이어트 도우미</a> · <a href="/diet/workout/">🏃 운동 사이클 뽑기</a>'
         body = (f'<p class="bc"><a href="/">홈</a> › <a href="/money/guide/">제도 가이드</a> › ' + ''.join(f'<a href="{u}">{E(n)}</a> › ' for n, u in _bc_topic(g, G)) + f'{E(g["name"])}</p>' + guide_cover(g) + f'<h1 class="g-h1">{E(g["h1"])}</h1>' + g_meta
                 + f'<div class="g-sum"><b>3줄 요약</b>{_sum3(g["lead"])}</div>' + _g_quick(_rl, g['slug']) + _GPH.figure(g)
-                + _jr_nav(g, JIDX, GN) + _alert(g) + _g_stats(g) + _g_flow(g) + secs + _g_chart(g) + _jr_box(g, JIDX, GN) + '<section class="gs gs-faq" id="faq"><h2><span class="gs-n">?</span>자주 묻는 질문</h2>' + faq + '</section>'
+                + _jr_nav(g, JIDX, GN) + _alert(g) + _g_stats(g) + _g_flow(g) + secs + _g_chart(g) + _jr_box(g, JIDX, GN) + _PD.slot(g['slug']) + '<section class="gs gs-faq" id="faq"><h2><span class="gs-n">?</span>자주 묻는 질문</h2>' + faq + '</section>'
                 + (f'<aside class="g-more g-end"><b>다음에 볼 글</b><ul>{_end}</ul></aside>' if _end else '')
                 + ('' if _wc else join_cta('apply'))
                 + f'<section class="g-src" id="src"><h2>📎 공식 출처</h2><ul class="gm-l">{src}</ul>'
@@ -7893,11 +7894,14 @@ def statics(nl, ne):
 <h2>답장</h2><p>개인이 운영해 답장이 며칠 걸릴 수 있습니다. 오류 제보는 답장보다 글을 먼저 고칩니다.</p>''', [('루리 줍줍', '/'), ('문의', '/contact/')])
     _sub = urllib.parse.quote('[협업제안] 기관/회사명 - 제안 한 줄')
     _body = urllib.parse.quote('1. 누구인지(기관·회사·채널명과 링크):' + chr(10) + '2. 제안하는 협업 종류:' + chr(10) + '3. 하고 싶은 일(한두 문단):' + chr(10) + '4. 일정과 기간:' + chr(10) + '5. 공식 공고·자료 주소:' + chr(10) + '6. 회신받을 연락처:' + chr(10))
-    page('/collab/', '협업 제안하기 — 공모전 주최·기관·크리에이터·제휴', '루리 줍줍에 협업을 제안하는 방법: 공모전 주최 기관의 공고 등록, 블로그·카페 위젯 연동, 정보 인용·공동 콘텐츠, 광고 제휴. 제안서에 적을 내용과 우리가 하지 않는 일을 정리했어요.',
-         f'''<p class="bc"><a href="/">홈</a> › 협업 제안</p><h1>🤝 협업 제안하기</h1>
-<p>루리 줍줍은 공모전·지원금·생활 정보를 공식 출처 기준으로 정리하는 사이트예요. 같이 하고 싶은 일이 있으면 아래 형식으로 메일을 보내 주세요. 확인한 뒤 회신하고, 맞지 않는 제안은 이유를 적어 답해요.</p>
-<h2>이런 협업을 받아요</h2>
+    _PD.build(page, [], PARTNER)
+    page('/collab/', '광고·제휴 안내 — 제품 소개, 계산기 연동, 공동 콘텐츠', '가난한 박과장에 제품을 소개하거나 계산기·가이드를 함께 쓰는 방법입니다. 받는 협업의 종류, 광고 표시 원칙, 제안 메일에 적을 내용, 받지 않는 제안을 정리했습니다.',
+         f'''<p class="bc"><a href="/">홈</a> › 광고·제휴</p><h1>광고·제휴 안내</h1>
+<p>가난한 박과장은 급여·세금·복지 제도와 시험 일정을 공식 출처로 정리하는 사이트입니다. 아래 내용을 적어 메일을 보내 주시면 확인한 뒤 회신합니다.</p>
+<h2>받는 제안</h2>
 <ul class="chk">
+<li><b>제품 소개</b>: 글의 주제와 맞는 제품을 한 페이지에 한 칸만 싣고 「광고」라고 표시합니다.</li>
+<li><b>계산기·가이드 연동</b>: 급여·세금 계산기를 다른 사이트나 사내 안내에 쓰는 제안을 받습니다.</li>
 <li><b>공모전·행사 주최 기관</b>: 진행 중이거나 곧 열리는 공모전을 공식 공고 주소와 함께 보내 주시면 확인 후 <a href="/contest/">공모전 목록</a>에 정리해요. 공고 내용과 달라진 점이 있으면 알려 주세요. 목록에 올리는 것은 정보 정리이고, 별도 비용을 받지 않아요.</li>
 <li><b>블로그·카페·커뮤니티 운영자</b>: 이번 주 마감 공모전을 자동으로 보여 주는 <a href="/widget/">무료 위젯</a>을 붙일 수 있어요. 쓰시는 곳의 주소를 알려 주시면 표시 방식 맞춤을 같이 봐요.</li>
 <li><b>정보 인용·공동 콘텐츠</b>: <a href="/guide/">가이드</a>나 <a href="/lab/">수상작 분석</a>을 인용하거나 함께 만드는 제안입니다. 출처를 밝히고 원문 링크를 거는 조건이면 돼요.</li>
@@ -7908,7 +7912,7 @@ def statics(nl, ne):
 <p><a class="btn" href="mailto:{PARTNER}?subject={_sub}&amp;body={_body}">제안 메일 쓰기 ({PARTNER})</a></p>
 <h2>하지 않는 일</h2>
 <ul class="chk"><li>돈을 받고 정보의 내용·순위·평가를 바꾸는 일. 광고와 편집은 분리해요.</li><li>광고임을 숨긴 후기·추천 글</li><li>공식 출처로 확인되지 않는 내용을 사실처럼 싣는 일</li><li>개인정보를 공개 게시판이나 댓글로 받는 일. 연락처는 메일로만 주고받아요.</li></ul>
-<p class="note">정보 오류 제보·삭제 요청은 <a href="/contact/">문의</a> 페이지로 보내 주세요. 사이트 운영 방식과 AI 활용은 <a href="/about/">소개</a>에서 볼 수 있어요.</p>''', [('루리 줍줍', '/'), ('협업 제안', '/collab/')])
+<p class="note">정보 오류 제보·삭제 요청은 <a href="/contact/">문의</a> 페이지로 보내 주세요. 사이트 운영 방식과 AI 활용은 <a href="/about/">소개</a>에서 볼 수 있어요.</p>''', [('루리 줍줍', '/'), ('광고·제휴', '/collab/')])
     page('/privacy/', '개인정보처리방침', '루리 줍줍 개인정보처리방침 — 수집 항목, Google AdSense 광고 쿠키와 맞춤 광고 해제 방법, 방문 통계, 알림 구독 정보 안내.',
          f'''<h1>개인정보처리방침</h1>{PRIV_MEMBER}
 <h2>1. 광고와 쿠키 (Google AdSense)</h2><p>이 사이트는 Google AdSense 광고를 게재합니다. Google을 포함한 제3자 광고 사업자는 쿠키를 사용해 이용자가 이 사이트와 다른 사이트를 방문한 기록을 바탕으로 광고를 표시할 수 있습니다. Google은 광고 쿠키를 사용해 이용자에게 이 사이트 및 인터넷의 다른 사이트 방문 기록에 기반한 광고를 제공합니다.</p>
