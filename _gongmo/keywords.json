@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-30 17:00",
+ "updated": "2026-12-30 18:04",
  "items": [
   {
    "query": "내일 날씨",
@@ -11717,7 +11717,7 @@
    "expires": ""
   },
   {
-   "query": "김장쓰레기 배출",
+   "query": "음식물·일반쓰레기 구분",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -11726,7 +11726,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/kimjang-waste-disposal/",
-   "registered": "2026-11-06",
+   "registered": "2026-12-30",
    "expires": ""
   },
   {
@@ -19124,19 +19124,6 @@
    "status": "작성",
    "page": "/money/guide/kgm-kia-tasman-2027-price-trim/",
    "registered": "2026-12-18",
-   "expires": ""
-  },
-  {
-   "query": "연말연시 분리배출",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/christmas-tree-new-year-waste-sorting-guide-2026/",
-   "registered": "2026-12-29",
    "expires": ""
   },
   {
