@@ -404,6 +404,9 @@ _DEAD_RE = re.compile(r'<a\b[^>]*href="(%s)"[^>]*>(.*?)</a>' % '|'.join(re.escap
 _GB_F = os.path.join(HERE, 'googlebot_noindex_1221.txt')
 # 2026-12-21 사용자 승인(「구글에만 숨기기」): 구글이 사이트 전체를 낮게 평가(12/13~) → 30일 검색 방문 5명 미만 글은 구글에만 noindex(다음·네이버·빙은 그대로). 최근 14일 글·계절 글 제외. 되돌리려면 파일에서 줄을 지우면 됨
 GB_NOINDEX = ({l.strip() for l in open(_GB_F, encoding='utf-8') if l.strip()} if os.path.exists(_GB_F) else set()) | {'/money/guide/old/'}
+# 2026-12-30: 구글에는 공무원·시험·보험·노무·복지 글만 연다. 사이트 목록과 sitemap.xml(다음·네이버·빙)에는 그대로 둔다. 되돌리려면 파일을 비운다
+_GF_F = os.path.join(HERE, 'googlebot_focus_1230.txt')
+GB_FOCUS = {l.strip() for l in open(_GF_F, encoding='utf-8') if l.strip()} if os.path.exists(_GF_F) else set()
 
 
 HIDE_PX = ('/contest/', '/c/', '/cat/', '/apply/', '/a/', '/event/', '/fridge/', '/analyst/', '/price/', '/games/', '/game/', '/issue/', '/trend/', '/news/', '/hot/', '/talk/', '/kw/', '/review/', '/today/', '/mag/', '/satire/', '/lab/', '/prep/', '/widget/', '/qa/', '/class/', '/devtrend/', '/park/', '/evergreen/', '/dev/', '/devlog/', '/ailog/', '/diet/', '/more/', '/all/', '/pick/', '/map/', '/collab/')
@@ -507,7 +510,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
     doc = f'''<!doctype html>
 <html lang="{lang}" data-built="{TODAY.isoformat()}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(t)}</title>
-<meta name="description" content="{E(desc)}">{'<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="max-image-preview:large">'}{'<meta name="googlebot" content="noindex,follow">' if (not noindex and path in GB_NOINDEX) else ''}
+<meta name="description" content="{E(desc)}">{'<meta name="robots" content="noindex,follow">' if noindex else '<meta name="robots" content="max-image-preview:large">'}{'<meta name="googlebot" content="noindex,follow">' if (not noindex and (path in GB_NOINDEX or path in GB_FOCUS)) else ''}
 <link rel="canonical" href="{url}">{'<link rel="alternate" type="application/rss+xml" title="가난한 박과장 기술 블로그" href="/dev/rss.xml">' if path.startswith('/dev/') or path == '/ailog/' else ''}{hreflang_links(path, url, lang)}
 <meta property="og:type" content="website"><meta property="og:locale" content="{LANGS.get(lang, ('ko_KR',))[0]}"><meta property="og:site_name" content="{NAME}">
 <meta property="og:title" content="{E(t)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">
@@ -3284,7 +3287,7 @@ def build():
         idx.append((nm, max([LMS[u] for u in L if u in LMS] or [TODAY.isoformat()])))
     # 2026-12-30 구글 전문 분야 사이트맵: 공무원·노무·복지·세금·보험 글만 따로 묶어 서치콘솔에서 색인 상태를 따로 본다
     _tm = json.load(open(os.path.join(HERE, 'guide_topics.json'), encoding='utf-8'))['map']
-    L = [u for u in urls if u.startswith('/money/guide/') and u not in NOINDEX and u not in SMSKIP and u not in GB_NOINDEX
+    L = [u for u in urls if u.startswith('/money/guide/') and u not in NOINDEX and u not in SMSKIP and u not in GB_NOINDEX and u not in GB_FOCUS
          and (_tm.get(u[13:].strip('/')) in PRO_TOPICS or u in [f'/money/guide/t/{t}/' for t in PRO_TOPICS])] + [u for u in urls if u == '/money/tools/resume-job-match/']
     with open(os.path.join(ROOT, 'sitemap-pro.xml'), 'w', encoding='utf-8', newline='\n') as f2:
         f2.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{u}</loc>{_lmx(u)}</url>\n' for u in L) + '</urlset>\n')
