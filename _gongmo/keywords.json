@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-31 04:00",
+ "updated": "2026-12-31 05:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -16969,7 +16969,7 @@
    "expires": ""
   },
   {
-   "query": "신호위반 범칙금·과태료·벌점",
+   "query": "교통 범칙금·과태료·벌점표",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -16978,46 +16978,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/signal-violation-fine-penalty-points-car-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "운전 중 휴대전화 범칙금·벌점",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/driving-phone-use-fine-penalty-points-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "안전띠 미착용 범칙금·과태료",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/seatbelt-fine-passenger-under-13-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "횡단보도 보행자 일시정지 위반",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/crosswalk-pedestrian-yield-fine-points-guide/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-31",
    "expires": ""
   },
   {
