@@ -140,11 +140,14 @@ GUIDE_GROUPS = [   # 2026-12-23 사용자 승인(「ㄱ」): 첫 화면을 실�
     ('2027 기준표', ['insurance-rates-2027-table', 'civil-servant-pay-2027-salary-table-all-occupations', 'teacher-pay-2027-salary-table', 'minimum-wage-2027-monthly-salary-table', 'income-tax-rate-2027-table', 'corporate-tax-rate-2027-table', 'capital-gains-tax-rate-2027-table', 'median-income-2027-table']),
     ('4대보험·급여', ['employment-insurance-rate-2027-business-size-table', 'nps-health-insurance-rate-2027-table-guide', 'industrial-accident-insurance-rate-2027', 'health-insurance-premium-calc', 'salary-take-home-2027-table', 'unemployment-benefit-cap-floor-2027', 'nps-pension-increase-2027', 'basic-pension-2027-increase-announce']),
     ('사업장 노무·산재', ['industrial-accident-claim', 'commute-accident-industrial-insurance-criteria-2027', 'dismissal-written-notice-effect-article-27', 'work-rules-change-consent-article-94', 'ordinary-wage-hourly-calculation-2024-supreme-court', 'payslip-issuance-obligation-check', 'four-insurance-loss-report-late-cancel', 'risk-assessment-fine-50-workers-2027']),
-    ('공무원·군인 급여', ['grade9-8-7-step-annual-bonggeup-2026-table', 'civil-servant-allowance-2027', 'civil-servant-overtime-pay-formula-2027-guide', 'police-fire-pay-2027-salary-table', 'public-security-pay-2027-salary-table', 'military-officer-pay-2027-salary-table', 'military-nco-pay-ha-jung-sang-wonsa-2026-table', 'soldier-pay-2027']),
+    ('공무원·군인 급여', ['civil-servant-allowance-2027', 'civil-servant-overtime-pay-formula-2027-guide', 'civil-servant-pay-day-prorated-absence-deduction-2027-guide', 'police-fire-pay-2027-salary-table', 'public-security-pay-2027-salary-table', 'military-officer-pay-2027-salary-table', 'military-officer-rank-pay-sowi-daeryeong-2026-table', 'military-nco-pay-ha-jung-sang-wonsa-2026-table']),
     ('보훈·복지', ['veterans-benefit-increase-2027', 'veteran-honor-allowance-2027', 'long-term-care-grade-apply', 'long-term-care-grade-benefits-monthly-limit', 'emergency-welfare-udeurim-300k-2027', 'minsaeng-support-fund-2027-latest-status', 'welfare-application-reform-six-laws-2027', 'youth-monthly-rent-apply-period-2027']),
     ('연말정산', ['year-end-tax-simplified-data-supply-schedule', 'wolse-tax-credit', 'credit-card-income-deduction-rate-limit-year-end-2026', 'education-expense-tax-credit-year-end-2026', 'long-term-mortgage-interest-deduction-year-end', 'hometown-donation', 'year-end-tax-refund-check-payment-date', 'youth-future-savings-2027-contribution-15-percent']),
     ('다가오는 일정', ['year-end-tax-simplified-data-supply-schedule', 'jeongsi-2027-competition-rate-how-to-check-guide', 'sunrise-time-2027-new-year-by-region', 'bosingak-new-year-bell-2026-time-guide', 'korean-history-test-2027-schedule', 'car-tax-annual-prepay-january-2027-discount', 'civil-servant-exam-2027-schedule', '2027-system-changes-confirmed-so-far']),
 ]
+# 2026-12-30 구글: 첫 화면에서 분야 모음으로 바로 잇는다(구글이 분야 모음 다섯 곳을 아예 모르고 있었음)
+GROUP_HUB = {'2027 기준표': ('/money/guide/hub/2027/', '2027 표 전체'), '4대보험·급여': ('/money/guide/t/insurance/', '보험 글 전체'), '사업장 노무·산재': ('/money/guide/t/work/', '노무 글 전체'),
+             '공무원·군인 급여': ('/money/guide/t/public/', '공무원·군인 글 전체'), '보훈·복지': ('/money/guide/t/welfare/', '복지 글 전체'), '연말정산': ('/money/guide/t/tax/', '세금 글 전체')}
 PROC_PAGES = [('/guide/electricity-contract-change-name-move-settle/', '전기 명의변경·이사 정산'), ('/guide/bank-passbook-reissue-fee-period/', '통장 재발급 수수료·기간'), ('/money/guide/lease-contract-change-report-rent-renewal/', '임대차 변경신고'),
               ('/money/guide/car-registration-certificate-reissue-online-fee-guide/', '자동차등록증 재발급'), ('/money/guide/housing-bond-purchase-cost-registration/', '국민주택채권 매입 요율'), ('/guide/phone-device-change-condition-method/', '휴대폰 기기변경'),
               ('/money/guide/car-inspection/', '자동차 검사'), ('/money/guide/personal-customs-id-number-reissue-lookup/', '개인통관고유부호 재발급')]
@@ -160,7 +163,7 @@ def _guide_blocks():
     for nm, slugs in GUIDE_GROUPS:
         li = ''.join(f'<li><a href="/money/guide/{sl}/">{E(re.split(r" — | \(|\? ", G[sl]["title"])[0][:34])}</a></li>' for sl in slugs if sl in G and _exists(f'/money/guide/{sl}/'))
         if li:
-            cols.append('<div>' + _hd(nm, ('/money/guide/', '제도 가이드 전체')) + f'<ul class="ct-list">{li}</ul></div>')
+            cols.append('<div>' + _hd(nm, GROUP_HUB.get(nm, ('/money/guide/', '제도 가이드 전체'))) + f'<ul class="ct-list">{li}</ul></div>')
     li = ''.join(f'<li><a href="{u}">{E(t)}</a></li>' for u, t in PROC_PAGES if _exists(u))
     if li:
         cols.append('<div>' + _hd('신청·재발급 절차', ('/guide/', '절차 글 전체')) + f'<ul class="ct-list">{li}</ul></div>')

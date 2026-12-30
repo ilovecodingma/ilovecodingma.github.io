@@ -139,6 +139,7 @@ NAV = [('apply', '청약·신청'), ('ssul', '썰'), ('event', '경품·용돈')
        ('cat/video', '영상'), ('cat/it', 'IT'), ('cat/global', '해외'), ('guide', '가이드')]
 
 
+PRO_TOPICS = ('public', 'work', 'welfare', 'tax', 'insurance')   # 2026-12-30 구글 전문 분야
 PAGE_HASH, NOINDEX = {}, set()
 REVIEWS = []   # 평론 (review_pages 가 채움, rss_feed 가 읽음)
 
@@ -3242,12 +3243,33 @@ def build():
             h_ = PAGE_HASH.get(u)
             if u not in lm or (h_ and lm[u][0] != h_):
                 lm[u] = [h_, TODAY.isoformat()]
+        # 2026-12-30 구글: 사이트맵 lastmod 905개가 날마다 오늘로 찍혀(관련 글·배너가 바뀌면 해시가 바뀜) 무엇이 새로 고쳐졌는지 구글이 가릴 수 없었음
+        # → 글은 원고 자체(본문·표·물음)의 해시로 날짜를 매기고, 원고가 없는 쪽은 사이트맵에 lastmod 를 쓰지 않는다
+        LMS = {}
+        _S = os.path.join(HERE, 'lastmod_src.json')
+        _so = json.load(open(_S, encoding='utf-8')) if os.path.exists(_S) else {}
+        _src = [(f'/money/guide/{g["slug"]}/', {k: g.get(k) for k in ('title', 'lead', 'stats', 'sections', 'faq', 'basis')}, (re.findall(r'20\d\d-\d\d-\d\d', g.get('basis') or '') or [''])[-1]) for g in json.load(open(KIN_F, encoding='utf-8'))['guides']]
+        _src += [(f'/guide/{g["slug"]}/', {k: g.get(k) for k in ('title', 'body', 'faq')}, str(g.get('mod') or '')[:10]) if isinstance(g, dict) else (f'/guide/{g[0]}/', g[1:], '')
+                 for g in json.load(open(os.path.join(HERE, 'guides_extra.json'), encoding='utf-8')) if g]
+        for _u, _o, _d in _src:
+            _h = hashlib.md5(re.sub(r'<[^>]+>', '', json.dumps(_o, ensure_ascii=False, sort_keys=True)).encode()).hexdigest()
+            _p = _so.get(_u)
+            if not _p:
+                _so[_u] = [_h, _d if re.fullmatch(r'20\d\d-\d\d-\d\d', _d) and _d <= TODAY.isoformat() else TODAY.isoformat()]
+            elif _p[0] != _h:
+                _so[_u] = [_h, TODAY.isoformat()]
+            LMS[_u] = _so[_u][1]
+            if _u in lm:
+                lm[_u] = list(_so[_u])
+        jdump(_so, _S, ensure_ascii=False)
+        def _lmx(u):
+            return f'<lastmod>{LMS[u]}</lastmod>' if u in LMS else ''
         jdump(lm, LM, ensure_ascii=False)
         chg = [SITE + u for u in urls if u.startswith('/c/') and u not in NOINDEX and lm[u][1] == TODAY.isoformat() and SITE + u not in NEW_URLS and lm[u][0] != _lm_old.get(u)]
         NEW_URLS.extend(chg[:100])   # 2026-10-19: 바뀐 공모전 상세도 IndexNow 로
         _chg2 = [SITE + u for u in urls if u.startswith(('/money/guide/', '/guide/', '/exam/')) and u not in NOINDEX and u not in SMSKIP and lm[u][1] == TODAY.isoformat() and SITE + u not in NEW_URLS and lm[u][0] != _lm_old.get(u)]
         NEW_URLS.extend(_chg2[:300])   # 2026-12-16 구글 유입 급감 대응: 내용이 바뀐 가이드·시험 글도 네이버·빙에 바로 알린다
-        f.writelines(f'<url><loc>{SITE}{u}</loc><lastmod>{lm[u][1]}</lastmod>' + sm_alts(u) + '</url>\n' for u in urls if u not in NOINDEX and u not in SMSKIP and u not in GB_NOINDEX)   # 2026-12-23: 구글 전용 noindex 쪽은 사이트맵에서도 뺀다(사이트맵 56%가 noindex 라 구글이 사이트맵 전체를 낮게 보던 문제)
+        f.writelines(f'<url><loc>{SITE}{u}</loc>' + _lmx(u) + sm_alts(u) + '</url>\n' for u in urls if u not in NOINDEX and u not in SMSKIP and u not in GB_NOINDEX)   # 2026-12-23: 구글 전용 noindex 쪽은 사이트맵에서도 뺀다(사이트맵 56%가 noindex 라 구글이 사이트맵 전체를 낮게 보던 문제)
         f.write('</urlset>\n')
     SMT = [('contest', ('/c/', '/cat/', '/contest/', '/lab/', '/guide/', '/prep/', '/widget/', '/ssul/')), ('apply', ('/a/', '/apply/', '/event/', '/fridge/', '/qa/')),
            ('money', ('/analyst/', '/money/')), ('issue', ('/news/', '/talk/', '/mag/', '/kw/', '/hot/', '/satire/', '/review/', '/trend/'))]
@@ -3256,9 +3278,17 @@ def build():
         L = [u for u in urls if u not in NOINDEX and u not in SMSKIP and u not in GB_NOINDEX and ((pre and u.startswith(pre)) or (not pre and not any(u.startswith(x) for _, ps in SMT for x in ps)))]
         with open(os.path.join(ROOT, f'sitemap-{nm}.xml'), 'w', encoding='utf-8', newline='\n') as f2:
             f2.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n')
-            f2.writelines(f'<url><loc>{SITE}{u}</loc><lastmod>{lm[u][1]}</lastmod>' + sm_alts(u) + '</url>\n' for u in L)
+            f2.writelines(f'<url><loc>{SITE}{u}</loc>' + _lmx(u) + sm_alts(u) + '</url>\n' for u in L)
             f2.write('</urlset>\n')
-        idx.append((nm, max([lm[u][1] for u in L] or [TODAY.isoformat()])))
+        idx.append((nm, max([LMS[u] for u in L if u in LMS] or [TODAY.isoformat()])))
+    # 2026-12-30 구글 전문 분야 사이트맵: 공무원·노무·복지·세금·보험 글만 따로 묶어 서치콘솔에서 색인 상태를 따로 본다
+    _tm = json.load(open(os.path.join(HERE, 'guide_topics.json'), encoding='utf-8'))['map']
+    L = [u for u in urls if u.startswith('/money/guide/') and u not in NOINDEX and u not in SMSKIP and u not in GB_NOINDEX
+         and (_tm.get(u[13:].strip('/')) in PRO_TOPICS or u in [f'/money/guide/t/{t}/' for t in PRO_TOPICS])]
+    with open(os.path.join(ROOT, 'sitemap-pro.xml'), 'w', encoding='utf-8', newline='\n') as f2:
+        f2.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{u}</loc>{_lmx(u)}</url>\n' for u in L) + '</urlset>\n')
+    idx.append(('pro', max([LMS[u] for u in L if u in LMS] or [TODAY.isoformat()])))
+    print('전문 사이트맵', len(L), '수정일 분포', collections.Counter(LMS.values()).most_common(4))
     with open(os.path.join(ROOT, 'sitemap_index.xml'), 'w', encoding='utf-8', newline='\n') as f2:
         f2.write('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                  + ''.join(f'<sitemap><loc>{SITE}/sitemap-{nm}.xml</loc><lastmod>{d}</lastmod></sitemap>\n' for nm, d in idx) + '</sitemapindex>\n')
@@ -4138,6 +4168,18 @@ TH_CSS = ('<style>.th-h1{font-size:clamp(26px,5.4vw,36px);margin:4px 0 12px;lett
           '.th-c{display:flex;flex-wrap:wrap;gap:8px}main .th-c a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--tx);text-decoration:none;font-size:15px;font-weight:700}.th-c small{margin-left:6px;color:var(--mu);font-weight:600}</style>')
 
 
+_BCT = {}
+
+
+def _bc_topic(g, G):
+    """2026-12-30 구글: 글의 경로(빵부스러기)에 분야 모음을 넣어 구글이 분야 모음을 찾게 한다. 모음이 없으면 빈 목록."""
+    if not _BCT:
+        T, M = guide_topics()
+        _BCT.update(T=T, M=M, H=topic_hubs(G)[1])
+    k = _BCT['M'].get(g['slug'])
+    return [(_BCT['T'][k]['name'], _BCT['H'][k])] if k in _BCT['H'] else []
+
+
 def topic_hub_pages(G, GN, top):
     """주제 허브 화면을 만들고 주소 목록을 돌려준다. 하나가 실패해도 나머지와 빌드는 계속 간다."""
     urls = []
@@ -4392,7 +4434,7 @@ def kin_guides():
             rel = '관련 이슈: ' + ' · '.join(f'<a href="{E(u)}">{E(t)}</a>' for u, t in _xi) + (' · ' + rel if rel else '')
         if g['slug'] in DIET_GUIDES:   # 다이어트 가이드 하단 관련 링크에 허브·운동 앱을 함께 둔다
             rel = (rel + ' · ' if rel else '') + '<a href="/diet/">🥗 다이어트 도우미</a> · <a href="/diet/workout/">🏃 운동 사이클 뽑기</a>'
-        body = (f'<p class="bc"><a href="/">홈</a> › <a href="/money/guide/">제도 가이드</a> › {E(g["name"])}</p>' + guide_cover(g) + f'<h1 class="g-h1">{E(g["h1"])}</h1>' + g_meta
+        body = (f'<p class="bc"><a href="/">홈</a> › <a href="/money/guide/">제도 가이드</a> › ' + ''.join(f'<a href="{u}">{E(n)}</a> › ' for n, u in _bc_topic(g, G)) + f'{E(g["name"])}</p>' + guide_cover(g) + f'<h1 class="g-h1">{E(g["h1"])}</h1>' + g_meta
                 + f'<div class="g-sum"><b>3줄 요약</b>{_sum3(g["lead"])}</div>' + _g_quick(_rl, g['slug'])
                 + f'<div class="kwn">기준: {E(g["basis"])}' + (f' · <details class="g-src-d"><summary>원문 바로가기 {min(4, len(g["sources"]))}곳</summary> ' + ' · '.join(f'<a href="{E(u)}" target="_blank" rel="noopener">{E(n)}</a>' for n, u in g['sources'][:4]) + '</details>') + '</div>' + g_toc + _jr_nav(g, JIDX, GN) + _alert(g) + _g_stats(g) + _g_flow(g) + secs + _g_chart(g) + _jr_box(g, JIDX, GN) + '<section class="gs gs-faq" id="faq"><h2><span class="gs-n">?</span>자주 묻는 질문</h2>' + faq + '</section>'
                 + (f'<aside class="g-more g-end"><b>다음에 볼 글</b><ul>{_end}</ul></aside>' if _end else '')
@@ -4407,10 +4449,10 @@ def kin_guides():
         _og_g = og_art('guide', g['slug'], _dt_og(g['h1']), '제도 가이드 · ' + g['name'])
         _art_g = {'@context': 'https://schema.org', '@type': 'Article', 'headline': g['title'][:110], 'description': g['desc'], 'inLanguage': 'ko',
                   'mainEntityOfPage': SITE + f'/money/guide/{g["slug"]}/', 'image': SITE + _og_g,
-                  'author': {'@type': 'Organization', 'name': '루리 줍줍 편집', 'url': SITE + '/'}, 'publisher': {'@type': 'Organization', 'name': NAME, 'url': SITE + '/'}}
+                  'author': {'@type': 'Organization', 'name': '루리 줍줍 편집', 'url': SITE + '/about/'}, 'publisher': {'@type': 'Organization', 'name': NAME, 'url': SITE + '/'}}
         if _m:   # 2026-11-06 마케터 요청 「구조화 데이터 점검」: 가이드에는 FAQPage 만 있고 글 자체(Article)와 확인일이 빠져 있었다. 확인일을 수정일로 싣는다
             _art_g['datePublished'] = _art_g['dateModified'] = _m.group(1)
-        page(f'/money/guide/{g["slug"]}/', g['title'], g['desc'], body, [('루리 줍줍', '/'), ('머니', '/analyst/'), ('제도 가이드', '/money/guide/'), (g['name'], f'/money/guide/{g["slug"]}/')], ({'@context': 'https://schema.org', '@graph': [_art_g, ld]} if ld else _art_g), og=_og_g)
+        page(f'/money/guide/{g["slug"]}/', g['title'], g['desc'], body, [('루리 줍줍', '/'), ('제도 가이드', '/money/guide/')] + _bc_topic(g, G) + [(g['name'], f'/money/guide/{g["slug"]}/')], ({'@context': 'https://schema.org', '@graph': [_art_g, ld]} if ld else _art_g), og=_og_g)
         urls.append(f'/money/guide/{g["slug"]}/')
         cards += f'<li><a class="card" data-c="guide" href="/money/guide/{g["slug"]}/"><span class="ic">{g["icon"]}</span><div class="cb"><h3 class="t">{E(g["name"])}</h3><p class="o">{E(g["h1"])}</p></div></a></li>'
     jcards = ''
