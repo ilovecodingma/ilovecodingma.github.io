@@ -124,7 +124,8 @@ def hero(ic):   # 2026-12-29 사용자 「전반적 컨셉도 점잖게」: 흐�
             f'<div class="ct-chips"><small>자주 찾는 내용</small>{chips}</div></div></section>'
             '<nav class="ct-paths" aria-label="바로가기"><a href="/money/guide/"><b>제도 가이드</b><span>급여, 세금, 보험, 복지 신청</span></a>'
             '<a href="/exam/"><b>시험 일정</b><span>접수, 시험일, 합격 발표</span></a>'
-            '<a href="/money/tools/"><b>계산기</b><span>실수령액, 4대보험, 호봉</span></a></nav>')
+            '<a href="/money/tools/"><b>계산기</b><span>실수령액, 4대보험, 호봉</span></a>'
+            '<a href="/money/tools/resume-job-match/"><b>이력서로 회사 찾기</b><span>PDF로 맞는 공공기관 공고 비교</span></a></nav>')
 
 
 WEIRD = {}   # 2026-12-15 애드센스 품질: 조롱조 소제목(「니가 뭘 따야 하는지도 모르지?」 등) 제거
@@ -228,5 +229,5 @@ def sections(ctx, ic):
             + '<div class="ct-ban"><img src="/assets/ruri/o_sn_point.webp" alt="" width="84" height="116"><div><b>학생·취준생이 낼 수 있는 공모전'
             + (f' {n_c}건' if n_c else '') + '</b><span>마감이 가까운 순서로 정리했습니다.</span></div></div></section>')
     out += join + '</div>'
-    out += '<link rel="stylesheet" href="/assets/home/home2.css?v=11"><link rel="stylesheet" href="/assets/home/ct.css?v=9"><script defer src="/assets/home/home2.js?v=3"></script>'
+    out += '<link rel="stylesheet" href="/assets/home/home2.css?v=11"><link rel="stylesheet" href="/assets/home/ct.css?v=10"><script defer src="/assets/home/home2.js?v=3"></script>'
     return out

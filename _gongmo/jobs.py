@@ -6,7 +6,6 @@ import html, json, os, re, sys, time, datetime
 import urllib.request as U
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 CACHE = os.path.join(HERE, 'jobs_cache.json'); OUT = os.path.join(ROOT, 'assets', 'jobs', 'data.json')
-SKILLS = os.path.join(HERE, 'jobs_skills.json')
 BASE = 'https://job.alio.go.kr/'
 LAB = ['표준직무(NCS)', '학력정보', '근무분야', '채용구분', '고용형태', '대체인력여부', '근무지', '급여정보', '채용인원', '우대조건', '채용기간', '등록일']
 
@@ -67,6 +66,9 @@ def collect():
                 fail += 1
             time.sleep(.6)
     cache = {i: v for i, v in cache.items() if i in rows}
+    for i, v in cache.items():
+        r = rows[i]; k = next((n for n, x in enumerate(r) if re.match(r'\d{4}\.\d\d\.\d\d', x)), 6)   # 등록일 앞: 제목·기관·근무지·고용형태
+        v['ttl'], v['org'] = r[k - 4], r[k - 3]
     with open(CACHE + '.tmp', 'w', encoding='utf-8') as f:
         json.dump(cache, f, ensure_ascii=False)
     os.replace(CACHE + '.tmp', CACHE)
@@ -75,5 +77,4 @@ def collect():
 
 if __name__ == '__main__':
     c = collect()
-    if os.path.exists(SKILLS):
-        import jobs_page; jobs_page.export(c)
+    import jobs_page; jobs_page.export(c)

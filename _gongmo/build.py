@@ -3284,7 +3284,7 @@ def build():
     # 2026-12-30 구글 전문 분야 사이트맵: 공무원·노무·복지·세금·보험 글만 따로 묶어 서치콘솔에서 색인 상태를 따로 본다
     _tm = json.load(open(os.path.join(HERE, 'guide_topics.json'), encoding='utf-8'))['map']
     L = [u for u in urls if u.startswith('/money/guide/') and u not in NOINDEX and u not in SMSKIP and u not in GB_NOINDEX
-         and (_tm.get(u[13:].strip('/')) in PRO_TOPICS or u in [f'/money/guide/t/{t}/' for t in PRO_TOPICS])]
+         and (_tm.get(u[13:].strip('/')) in PRO_TOPICS or u in [f'/money/guide/t/{t}/' for t in PRO_TOPICS])] + [u for u in urls if u == '/money/tools/resume-job-match/']
     with open(os.path.join(ROOT, 'sitemap-pro.xml'), 'w', encoding='utf-8', newline='\n') as f2:
         f2.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{SITE}{u}</loc>{_lmx(u)}</url>\n' for u in L) + '</urlset>\n')
     idx.append(('pro', max([LMS[u] for u in L if u in LMS] or [TODAY.isoformat()])))
@@ -5784,6 +5784,16 @@ def calc_pages():
             page(p_, C['title'], C['desc'], body, [('루리 줍줍', '/'), ('계산기', '/money/tools/'), (C['name'], p_)], ld_)
             urls.append(p_)
             cards += f'<li><a href="{p_}"><b>{E(C["name"])}</b> <span>{E(re.split(r"(?<=다)[.] ", C["desc"])[0].rstrip(".") + ".")}</span></a></li>'
+    try:   # 이력서 PDF 로 회사 찾기(12/30 사용자 지시) — 자료는 jobs.py 가 따로 모은다. 실패해도 빌드는 간다.
+        import jobs_page
+        jobs_page.refresh()
+        jp_ = jobs_page.render()
+        if jp_:
+            page(jobs_page.PATH, jp_[0], jp_[1], jp_[2], [('루리 줍줍', '/'), ('계산기', '/money/tools/'), (jp_[4], jobs_page.PATH)], jp_[3])
+            urls.append(jobs_page.PATH)
+            cards = f'<li><a href="{jobs_page.PATH}"><b>{E(jp_[4])}</b> <span>{E(jp_[5])}</span></a></li>' + cards
+    except Exception as e:
+        print('이력서 회사 찾기 화면 실패(건너뜀)', repr(e)[:160])
     # 허브: 기존 계산기(디스크에 있는 것)도 같이 나열
     OLD_CALC_D = {'loan': '원금과 이자율, 기간을 넣으면 달마다 갚을 돈과 총이자를 상환 방식별로 보여 줍니다.', 'pension': '연금저축과 IRP 납입액을 넣으면 연말정산에서 돌려받는 세액공제 금액을 계산합니다.', 'dividend': '배당금에서 세금을 뺀 실제 입금액을 계산합니다.', 'stocktax': '주식을 팔 때 내는 세금을 계산합니다.', 'fx': '환율에 맞춰 원화와 외화 금액을 바꿔 계산합니다.'}
     old = [('salary', '연봉 실수령액 계산기'), ('severance', '퇴직금 계산기'), ('unemployment', '실업급여 계산기'), ('loan', '대출 이자 계산기'), ('pension', '연금저축·IRP 세액공제 계산기'),

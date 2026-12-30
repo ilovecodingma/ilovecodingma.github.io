@@ -12,7 +12,7 @@ main.w:has(.ct){max-width:1080px;padding:0 20px 56px}
 .ct-chips{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;margin:14px 0 0;font-size:15px}
 .ct-chips small{color:var(--mu);font-size:14px}
 main .ct .ct-chips a{display:inline-flex;align-items:center;min-height:36px;color:var(--ac);text-decoration:underline;text-underline-offset:4px;text-decoration-color:#b9c4d0}
-.ct-paths{display:grid;grid-template-columns:repeat(3,1fr);margin:34px 0 0;border-top:2px solid #16202b;border-bottom:1px solid var(--bd)}
+.ct-paths{display:grid;grid-template-columns:repeat(4,1fr);margin:34px 0 0;border-top:2px solid #16202b;border-bottom:1px solid var(--bd)}
 .ct-paths a{display:block;padding:18px 20px}.ct-paths a+a{border-left:1px solid var(--bd)}.ct-paths a:hover{background:#f7f9fb}
 .ct-paths b{display:block;font-size:18px;color:#16202b;margin-bottom:3px}.ct-paths span{font-size:14.5px;color:var(--mu)}
 .ct-sec{margin:46px 0 0}
