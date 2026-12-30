@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-30 10:00",
+ "updated": "2026-12-30 11:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -16800,7 +16800,7 @@
    "expires": ""
   },
   {
-   "query": "한파 노동자 건강보호 5대 수칙",
+   "query": "한파 때 사업주 의무",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -16809,7 +16809,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/cold-wave-worker-health-protection-five-rules-2026-guide/",
-   "registered": "2026-12-11",
+   "registered": "2026-12-30",
    "expires": ""
   },
   {
