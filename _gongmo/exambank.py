@@ -70,7 +70,7 @@ setup.querySelectorAll('.grp').forEach(function(g){var k=g.getAttribute('data-k'
 nin.oninput=function(){var v=parseInt(nin.value,10);if(v>0){cfg.n=String(v);mark(setup.querySelector('.grp[data-k=n]'),'-')}else{cfg.n='all'}refresh()};
 var w0=ld().filter(function(i){return Q[i]});var wb=setup.querySelector('[data-r=wrong]');if(wb){if(w0.length){wb.hidden=false;wb.textContent='지난번 틀린 문제 '+w0.length+'개'}}
 function render(list,t){order=list.slice();timed=!!t;graded=false;clearInterval(tmr);res.innerHTML='';rs.hidden=true;gb.hidden=false;bar.hidden=false;clock.hidden=true;setup.hidden=true;
-var h='';order.forEach(function(qi,n){var q=Q[qi];h+='<div class="q" id="q'+qi+'"><p class="qt"><b class="n">'+(n+1)+'</b>'+esc(q.q)+'</p>';q.choices.forEach(function(c,i){h+='<label class="o"><input type="radio" name="q'+qi+'" value="'+i+'"><span><em>'+(i+1)+'</em>'+esc(c)+'</span></label>'});h+='<div class="rv"></div></div>'});sheet.innerHTML=h;sheet.hidden=false;
+var h='';order.forEach(function(qi,n){var q=Q[qi];h+='<div class="q" id="q'+qi+'"><p class="qt"><b class="n">'+(n+1)+'</b>'+esc(q.q)+'</p>';q.choices.forEach(function(c,i){h+='<label class="o"><input type="radio" name="q'+qi+'" value="'+i+'"><span><em>'+(i+1)+'</em>'+esc(c)+'</span></label>'});h+='<div class="rv"></div></div>'});sheet.innerHTML=h;sheet.hidden=false;var ba=document.getElementById('bk-all');if(ba)ba.hidden=true;
 if(timed){tleft=Math.max(60,Math.round(order.length*SEC));tstart=Date.now();clock.hidden=false;clock.textContent='남은 시간 '+fmt(tleft);tmr=setInterval(function(){tleft--;clock.textContent='남은 시간 '+fmt(tleft);if(tleft<=0){clearInterval(tmr);grade(true)}},1000)}else{tstart=Date.now()}}
 function grade(to){if(graded)return;graded=true;clearInterval(tmr);var score=0,wrong=[];
 order.forEach(function(qi){var q=Q[qi],f=document.getElementById('q'+qi),sel=sheet.querySelector('input[name=q'+qi+']:checked'),v=sel?+sel.value:-1,ok=v===q.answer;
@@ -102,7 +102,7 @@ setup.hidden=true;res.innerHTML='<div class="ai"><b>시작하기 전에</b><br>'
 document.getElementById('b-go').onclick=function(){render(list,cfg.m==='t');window.scrollTo(0,0)};document.getElementById('b-no').onclick=function(){res.innerHTML='';setup.hidden=false}}
 document.getElementById('bk-start').onclick=gate;
 gb.onclick=function(){grade(false)};
-rs.onclick=function(){sheet.hidden=true;sheet.innerHTML='';res.innerHTML='';bar.hidden=true;setup.hidden=false;refresh();window.scrollTo(0,setup.offsetTop-70)};
+rs.onclick=function(){var ba=document.getElementById('bk-all');if(ba)ba.hidden=false;sheet.hidden=true;sheet.innerHTML='';res.innerHTML='';bar.hidden=true;setup.hidden=false;refresh();window.scrollTo(0,setup.offsetTop-70)};
 sheet.hidden=true;bar.hidden=true;refresh()})();</script>'''
 
 
@@ -179,6 +179,28 @@ def _badge(d):
     return ('<span class="bd pb">공식 기출</span>' if d.get('kind') == 'public' else ('<span class="bd">AI 제작</span>' if d.get('method') == 'rework' else '<span class="bd">AI 제작</span>'))
 
 
+TAPJS = r'''<style>.bk .tapbar{position:sticky;top:0;z-index:6;display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 6px;padding:10px 14px;border:1px solid var(--ln);border-radius:4px;background:var(--bg2);color:var(--tx);font-weight:700}.bk .tapbar button{border:0;background:none;color:var(--ac);font:inherit;text-decoration:underline;min-height:36px;cursor:pointer}
+.bk .bk-all.tap ol.c{list-style:none;counter-reset:o;padding:0;margin:10px 0 0}.bk .bk-all.tap ol.c li{counter-increment:o;position:relative;margin:8px 0;padding:11px 14px 11px 40px;border:1px solid var(--ln);border-radius:4px;background:var(--bg);line-height:1.55;cursor:pointer;min-height:24px}.bk .bk-all.tap ol.c li::before{content:counter(o);position:absolute;left:15px;color:var(--ac);font-weight:800}.bk .bk-all.tap ol.c li:hover{border-color:var(--ac)}.bk .bk-all.tap ol.c li:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.bk .bk-all.tap .done li{cursor:default}.bk .bk-all.tap ol.c li.ans{border-color:#16a34a;background:#e8f7ee;color:#14532d}.bk .bk-all.tap ol.c li.wr{border-color:#dc2626;background:#fdecec;color:#7f1d1d}.bk .bk-all.tap .vd{margin:10px 0 0;font-weight:800}.bk .bk-all.tap .q:not(.fin) summary{font-weight:400;font-size:14px;color:var(--mu)}
+.bk .tapend{background:var(--bg2);border:1px solid var(--ln);border-radius:4px}.bk .tapend .bar{background:none}.bk .tapend .bar button.w{background:var(--ac);border-color:var(--ac)}.bk .tapend .bar button.g{background:none}.bk details.exm{margin:12px 0 18px}.bk details.exm>summary{cursor:pointer;color:var(--ac);font-weight:700;min-height:36px}</style>
+<script>(function(){var el=document.getElementById('bk-data'),box=document.getElementById('bk-all');if(!el||!box)return;var D=JSON.parse(el.textContent),Q=D.questions,key='bk_wrong_'+D.id,qs=[].slice.call(box.querySelectorAll('div.q')),n=0,ok=0,wrong=[];
+if(qs.length!==Q.length)return;box.classList.add('tap');
+var bar=document.createElement('div');bar.className='tapbar';bar.innerHTML='<span></span><button type="button" hidden>처음부터 다시</button>';box.insertBefore(bar,qs[0]);
+function show(){bar.firstChild.textContent=n?n+' / '+total()+'문제 · 맞힘 '+ok:'보기를 누르면 바로 채점됩니다';bar.lastChild.hidden=!n}
+function ld(){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return[]}}
+function end(){try{localStorage.setItem(key,JSON.stringify(wrong))}catch(e){}try{window.jamQ&&jamQ(D.id,total(),ok)}catch(e){}
+var t;try{t=localStorage.getItem('jupjup_tok')}catch(e){}var r=document.createElement('div');r.className='nag tapend';r.innerHTML='<b>'+total()+'문제 가운데 '+ok+'개를 맞혔습니다</b><p>'+(wrong.length?'틀린 '+wrong.length+'개는 이 브라우저에 저장했습니다.':'모두 맞혔습니다.')+(t?'':' 가입하면 다른 기기에서도 이어서 볼 수 있습니다.')+'</p><div class="bar">'+(wrong.length?'<button type="button" class="w">틀린 문제만 다시</button>':'')+(t?'':'<button type="button" class="g j">무료로 가입하기</button>')+'</div>';
+box.appendChild(r);var w=r.querySelector('.w'),j=r.querySelector('.j');if(w)w.onclick=function(){var L=wrong.slice();reset(L);box.scrollIntoView()};if(j)j.onclick=function(){if(window.JUP&&JUP.authModal)JUP.authModal(function(){location.reload()});else location.href='/me/'}}
+var act=null;function total(){return act?act.length:Q.length}
+function done(i,v){var b=qs[i],q=Q[i];if(b.classList.contains('fin'))return;b.classList.add('fin');n++;var ol=b.querySelector('ol.c');ol.classList.add('done');var good=v===q.answer;if(good)ok++;else wrong.push(i);
+[].forEach.call(ol.children,function(l,k){l.removeAttribute('tabindex');if(k===q.answer)l.classList.add('ans');else if(k===v)l.classList.add('wr')});
+var p=document.createElement('p');p.className='vd';p.setAttribute('role','status');p.textContent=v<0?'정답은 '+(q.answer+1)+'번입니다':good?'정답입니다':'오답입니다. 정답은 '+(q.answer+1)+'번입니다';ol.parentNode.insertBefore(p,ol.nextSibling);
+var d=b.querySelector('details');d.open=true;d.querySelector('summary').textContent='풀이';show();if(n===total())end()}
+function reset(L){act=L||null;n=0;ok=0;wrong=[];var e=box.querySelector('.tapend');if(e)e.remove();qs.forEach(function(b,i){b.hidden=!!act&&act.indexOf(i)<0;b.classList.remove('fin');var ol=b.querySelector('ol.c');ol.classList.remove('done');[].forEach.call(ol.children,function(l){l.classList.remove('ans','wr');l.tabIndex=0});var v=b.querySelector('.vd');if(v)v.remove();var d=b.querySelector('details');d.open=false;d.querySelector('summary').textContent='모르겠으면 풀이 보기'});show()}
+qs.forEach(function(b,i){[].forEach.call(b.querySelector('ol.c').children,function(l,k){l.setAttribute('role','button');l.onclick=function(){done(i,k)};l.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();done(i,k)}}});b.querySelector('summary').addEventListener('click',function(e){if(!b.classList.contains('fin')){e.preventDefault();done(i,-1)}})});
+bar.lastChild.onclick=function(){reset();box.scrollIntoView()};reset()})();</script>'''
+
+
 def pages(page):
     banks = _load()
     if not banks:
@@ -218,11 +240,10 @@ def pages(page):
         if len(_rl)<3: _rl+= [x for x in banks if x['id']!=d['id'] and x not in _rl][:3-len(_rl)]
         _relh=('<div class="rel"><h2>다른 연습문제</h2><ul>'+''.join(f'<li><a href="/exam/bank/{E(x["id"])}/">{E(x["name"])} 문제은행</a> <small>문제 {len(x["questions"])}개</small></li>' for x in _rl)+'</ul><p><a href="/exam/bank/">문제은행 전체</a> · <a href="/wiki/">박과장 위키</a> · <a href="/exam/">시험 일정</a> · <a href="/me/">마이페이지</a></p></div>')
         body = (f'<div class="bk"><p class="bc"><a href="/">홈</a> › <a href="/exam/">시험 일정</a> › <a href="/exam/bank/">문제은행</a> › {E(d["name"])}</p><h1>{E(d["name"])} 문제은행 {_badge(d)}</h1>'
-                f'<p class="nt">{srct}{lic}</p>{AINOTE}<p>{E(note)}</p>' + _notes(d['id']) + (f'<p><a href="{eu}">이 시험의 일정·접수·발표일 보기 →</a></p>' if eu else '')
-                + '<div class="play" id="bk-play">' + _setup
+                + '<details class="exm"><summary>시간을 재거나 문제 수를 골라 시험처럼 풀기</summary><div class="play" id="bk-play">' + _setup
                 + '<div id="bk-res"></div><p class="clk" id="bk-clock" hidden></p><form id="bk-sheet" onsubmit="return false" hidden></form>'
-                '<div class="bar" id="bk-gbar" hidden><button id="bk-grade">채점하기</button></div><div class="bar"><button class="g" id="bk-reset" hidden>설정으로 돌아가기</button></div></div>'
-                f'<section class="bk-all" id="bk-all"><h2>문제와 풀이 전체 보기 <small>{_n}문제</small></h2><p class="nt">위에서 시험처럼 풀거나, 여기서 한 문제씩 풀이를 펼쳐 볼 수도 있습니다.</p>{lst}</section><script type="application/json" id="bk-data">{data}</script>' + _relh + '</div>' + CSS + CSS2 + JS)
+                '<div class="bar" id="bk-gbar" hidden><button id="bk-grade">채점하기</button></div><div class="bar"><button class="g" id="bk-reset" hidden>설정으로 돌아가기</button></div></div></details>'
+                f'<section class="bk-all" id="bk-all">{lst}</section>' + _notes(d['id']) + (f'<p><a href="{eu}">이 시험의 일정·접수·발표일 보기 →</a></p>' if eu else '') + f'<p class="nt">{E(note)} {srct}{lic}</p><script type="application/json" id="bk-data">{data}</script>' + _relh + '</div>' + CSS + CSS2 + JS + TAPJS)
         page(f'/exam/bank/{d["id"]}/', f'{d["name"]} 문제은행 — 무료 연습문제 {len(d["questions"])}개 — 가난한 박과장', f'{d["name"]} 연습문제 {len(d["questions"])}개를 한 문제씩 풀고 정답·해설과 근거를 확인할 수 있습니다. 틀린 문제만 다시 풀 수도 있습니다.', body,
              [('홈', '/'), ('시험 일정', '/exam/'), ('문제은행', '/exam/bank/'), (d['name'], f'/exam/bank/{d["id"]}/')])
         urls.append(f'/exam/bank/{d["id"]}/')

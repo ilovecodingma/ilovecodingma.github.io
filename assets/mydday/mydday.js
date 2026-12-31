@@ -27,6 +27,7 @@
   }
   function picker() {
     var anchor = document.querySelector('.ct-paths') || document.querySelector('aside.selfdev') || document.querySelector('main h1') ;
+    var bank = /^\/exam\/bank\//.test(path) && document.querySelector('.bk'); if (bank) anchor = bank.lastElementChild || anchor;   // 문제은행은 문제가 먼저, D-day 저장은 맨 아래(2026-12-31)
     var want = /^\/(study|exam)\//.test(path) || /^\/$/.test(path) || document.querySelector('aside.selfdev');
     if (!want || !anchor || document.getElementById('mydd-pick')) return;
     fetch('/assets/jam/exams.json').then(function (r) { return r.json(); }).then(function (X) {
