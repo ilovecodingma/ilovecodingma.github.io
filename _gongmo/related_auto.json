@@ -22,8 +22,8 @@
 "nps-health-insurance-rate-2027-table-guide"
 ],
 "work-scholarship": [
-"regional-private-univ-talent-scholarship-2027",
 "national-scholarship-income-bracket-lookup-payment-date",
+"regional-private-univ-talent-scholarship-2027",
 "national-scholarship-2027-esign-app-apply-steps",
 "national-scholarship-payment-date"
 ],
@@ -196,7 +196,6 @@
 "employment-insurance-nonenrollment-report-retroactive": [
 "four-insurance-loss-report-late-cancel",
 "employment-insurance-rate-2027-business-size-table",
-"construction-industrial-insurance-estimated-premium-2027-march-31",
 "age-65-unemployment-benefit-exclusion-employment-insurance",
 "unemployment-apply-online-steps"
 ],
@@ -229,8 +228,8 @@
 "medical-expense-tax-deduction-year-end": [
 "year-end-dependents-deduction-criteria",
 "year-end-tax-simplified-data-supply-schedule",
-"year-end-tax-2026-company-submission-calendar",
-"child-tax-credit"
+"child-tax-credit",
+"year-end-tax-2026-company-submission-calendar"
 ],
 "parttime-four-insurance": [
 "daily-worker-four-insurance-criteria-nps-8days-2200000",
@@ -367,15 +366,16 @@
 "welfare-application-reform-six-laws-2027"
 ],
 "culture-nuri-card-online-merchants-use": [
-"minsaeng-support-fund-2027-latest-status",
-"gyeonggi-youth-transport-support-2026-gbuspb"
+"gyeonggi-youth-transport-support-2026-gbuspb",
+"minsaeng-support-fund-2027-latest-status"
 ],
 "national-scholarship-payment-date": [
 "work-scholarship",
 "national-scholarship",
-"regional-private-univ-talent-scholarship-2027",
+"university-leave-of-absence-reasons-tuition-carryover",
 "eitc-2027-apply-period-amount",
-"university-leave-of-absence-reasons-tuition-carryover"
+"regional-private-univ-talent-scholarship-2027",
+"jeongsi-2027-registration-one-university-rule-guide"
 ],
 "civil-servant-employment-physical-exam": [
 "military-physical-exam-2027-self-select-jan-7-schedule"
@@ -430,12 +430,13 @@
 "national-scholarship-income-bracket-lookup-payment-date": [
 "regional-private-univ-talent-scholarship-2027",
 "work-scholarship",
-"national-scholarship-2027-esign-app-apply-steps"
+"national-scholarship-2027-esign-app-apply-steps",
+"university-leave-of-absence-reasons-tuition-carryover"
 ],
 "disability-pension-grade3-supplement-2027": [
 "2027-welfare-changes-by-date-jan-apr-jul",
-"basic-pension-2027-selection-criteria-guide",
-"welfare-application-reform-six-laws-2027"
+"welfare-application-reform-six-laws-2027",
+"basic-pension-2027-selection-criteria-guide"
 ],
 "car-insurance-driving-career-recognition-apply": [],
 "four-insurance-loss-report-late-cancel": [
@@ -464,8 +465,7 @@
 ],
 "industrial-accident-insurance-rate-2027": [
 "employment-insurance-rate-2027-business-size-table",
-"construction-industrial-insurance-estimated-premium-2027-march-31",
-"registration-license-tax-2027-january"
+"construction-industrial-insurance-estimated-premium-2027-march-31"
 ],
 "severance-calculation-3-months-average-wage": [
 "ordinary-wage-hourly-calculation-2024-supreme-court",
@@ -522,6 +522,8 @@
 ],
 "computer-skills-license-2027-schedule": [
 "licensed-realtor-2027-exam-schedule",
+"jpt-2027-test-schedule-guide",
+"social-worker-1st-grade-2027-exam-schedule",
 "gtelp-2027-january-february-test-schedule-guide"
 ],
 "korean-history-test-2027-schedule": [
@@ -538,7 +540,6 @@
 ],
 "police-officer-2027-recruitment-exam-schedule": [
 "grade7-public-exam-2027-schedule-guide",
-"grade5-public-exam-2027-schedule-guide",
 "fire-officer-candidate-33rd-schedule-written-jan-16-final-mar-11-guide"
 ],
 "seollal-2027-train-ticket-booking-date": [],
@@ -546,8 +547,8 @@
 "computer-skills-license-2027-schedule",
 "jpt-2027-test-schedule-guide",
 "gtelp-2027-january-february-test-schedule-guide",
-"social-worker-1st-grade-2027-exam-schedule",
-"licensed-realtor-2027-exam-schedule"
+"licensed-realtor-2027-exam-schedule",
+"social-worker-1st-grade-2027-exam-schedule"
 ],
 "lunar-calendar-2027-table": [
 "seollal-2027-train-ticket-booking-date",
@@ -584,9 +585,9 @@
 ],
 "social-worker-1st-grade-2027-exam-schedule": [
 "topik-exam-day-timetable-id-score-validity-guide",
-"toeic-2027-test-schedule",
+"gtelp-2027-january-february-test-schedule-guide",
 "licensed-realtor-2027-exam-schedule",
-"gtelp-2027-january-february-test-schedule-guide"
+"toeic-2027-test-schedule"
 ],
 "nurse-national-exam-2027-schedule": [
 "doctor-pharmacist-national-exam-2027-schedule",
@@ -611,7 +612,7 @@
 "jlpt-2026-second-exam-score-release-passing-criteria-guide",
 "cpa-2027-first-exam-application-jan-7-19-guide",
 "labor-attorney-administrative-agent-2027-exam-schedule-guide",
-"info-processing-engineer-2027-schedule-guide"
+"professional-engineer-2027-141st-exam-schedule-guide"
 ],
 "health-insurance-nps-premium-cap-floor-2027-table": [
 "employee-side-income-health-insurance-income-monthly-premium-guide",
@@ -703,14 +704,17 @@
 "nps-premium-prepayment-discount-50-plus-5years",
 "nps-payment-exception-apply-consequence"
 ],
-"livelihood-benefit-separate-payment-young-20s": [],
+"livelihood-benefit-separate-payment-young-20s": [
+"2027-welfare-changes-by-date-jan-apr-jul"
+],
 "youth-opportunity-fund-job-prep-loan-2027": [
 "youth-jeonse-wolse-combined-guarantee-2027",
 "youth-job-leap-incentive-2026"
 ],
 "grade5-public-exam-2027-schedule-guide": [
 "grade7-public-exam-2027-schedule-guide",
-"police-officer-2027-recruitment-exam-schedule"
+"khu-jeongsi-2027-schedule-english-deduction-guide",
+"firefighter-exam-2027-rules-and-staffing-guide"
 ],
 "grade7-public-exam-2027-schedule-guide": [
 "foreign-service-candidate-exam-2027-schedule-guide",
@@ -723,8 +727,8 @@
 "licensed-realtor-2027-exam-schedule"
 ],
 "civil-servant-exam-2027-substitute-score-cutoff-guide": [
-"toeic-2027-test-schedule",
-"police-officer-2027-recruitment-exam-schedule"
+"police-officer-2027-recruitment-exam-schedule",
+"toeic-2027-test-schedule"
 ],
 "firefighter-exam-2027-rules-and-staffing-guide": [
 "fire-officer-candidate-33rd-schedule-written-jan-16-final-mar-11-guide",
@@ -798,16 +802,15 @@
 ],
 "regional-private-univ-talent-scholarship-2027": [
 "national-scholarship-income-bracket-lookup-payment-date",
-"work-scholarship",
 "national-scholarship-2027-esign-app-apply-steps",
+"work-scholarship",
 "national-scholarship-payment-date"
 ],
 "exempt-business-status-report-feb-10": [
 "vat-filing-deadline-missed-penalty",
-"vat-filing-basics",
-"year-end-withholding-receipt-issue-feb-28-2027",
-"simplified-taxpayer-under-48m-vat-still-file-jan-25-2027-guide",
-"simplified-payment-statement-wage-monthly-2027-01-guide"
+"simplified-payment-statement-wage-monthly-2027-01-guide",
+"registration-license-tax-2027-january",
+"year-end-withholding-receipt-issue-feb-28-2027"
 ],
 "simplified-taxpayer-under-48m-vat-still-file-jan-25-2027-guide": [
 "exempt-business-status-report-feb-10",
@@ -869,7 +872,7 @@
 "toeic-speaking-2027-january-february-schedule-guide",
 "professional-engineer-2027-141st-exam-schedule-guide",
 "suneung-score-certificate-online-issue-guide",
-"licensed-realtor-2027-exam-schedule"
+"master-craftsman-2027-81st-exam-schedule-guide"
 ],
 "jpt-2027-test-schedule-guide": [
 "topik-exam-day-timetable-id-score-validity-guide",
@@ -915,7 +918,9 @@
 "professional-engineer-2027-141st-exam-schedule-guide",
 "gtelp-2027-january-february-test-schedule-guide"
 ],
-"university-leave-of-absence-reasons-tuition-carryover": [],
+"university-leave-of-absence-reasons-tuition-carryover": [
+"national-scholarship-income-bracket-lookup-payment-date"
+],
 "pet-behavior-instructor-exam-schedule-2027": [
 "info-processing-engineer-2027-schedule-guide",
 "pet-law-changes-2027-calendar-feb-7-oct-28",
@@ -971,7 +976,7 @@
 "resign-month-nps-health-insurance-last-deduction": [
 "logistics-daily-job-insurance-weekly-holiday-pay",
 "parttime-four-insurance",
-"four-insurance-loss-report-late-cancel"
+"family-member-four-insurance-obligation"
 ],
 "klac-litigation-support-eligibility-cost-guide": [
 "disabled-child-family-parenting-support-120-percent-2026",
@@ -1028,28 +1033,26 @@
 ],
 "simplified-payment-statement-wage-monthly-2027-01-guide": [
 "year-end-tax-2026-company-submission-calendar",
-"vat-filing-deadline-missed-penalty",
+"exempt-business-status-report-feb-10",
 "eitc-2027-apply-period-amount",
 "year-end-withholding-receipt-issue-feb-28-2027",
-"exempt-business-status-report-feb-10"
+"vat-filing-deadline-missed-penalty"
 ],
 "child-allowance-livelihood-benefit-payment-dates-2027-calendar": [
 "welfare-application-reform-six-laws-2027",
 "basic-pension-1962-born-apply-2027-month-table",
-"gyeonggi-youth-transport-support-2026-gbuspb",
 "livelihood-benefit-separate-payment-young-20s",
+"gyeonggi-youth-transport-support-2026-gbuspb",
 "2027-welfare-changes-by-date-jan-apr-jul"
 ],
 "national-tax-filing-payment-calendar-2027-by-month": [
+"exempt-business-status-report-feb-10",
 "simplified-taxpayer-under-48m-vat-still-file-jan-25-2027-guide",
-"income-tax-rate-2027-table",
 "wage-total-report-2027-march-15-industrial-employment-insurance",
 "car-tax-calculation",
-"vat-filing-deadline-missed-penalty"
+"income-tax-rate-2027-table"
 ],
-"suneung-2027-test-takers-by-area-guide": [
-"daeip-2028-recruitment-quota-348789-table-guide"
-],
+"suneung-2027-test-takers-by-area-guide": [],
 "snu-jeongsi-2027-schedule-score-formula-guide": [
 "korea-univ-jeongsi-2027-score-formula-guide",
 "pusan-jeongsi-2027-schedule-english-score-guide",
@@ -1110,7 +1113,8 @@
 ],
 "khu-jeongsi-2027-schedule-english-deduction-guide": [
 "konkuk-jeongsi-2027-schedule-english-score-guide",
-"hufs-jeongsi-2027-schedule-english-score-guide"
+"hufs-jeongsi-2027-schedule-english-score-guide",
+"grade5-public-exam-2027-schedule-guide"
 ],
 "pusan-jeongsi-2027-schedule-english-score-guide": [
 "korea-univ-jeongsi-2027-score-formula-guide",
@@ -1140,7 +1144,6 @@
 "dongguk-jeongsi-2027-schedule-english-score-guide": [
 "konkuk-jeongsi-2027-schedule-english-score-guide",
 "hanyang-jeongsi-2027-schedule-english-score-guide",
-"khu-jeongsi-2027-schedule-english-deduction-guide",
 "yonsei-jeongsi-2027-schedule-waitlist-guide",
 "hufs-jeongsi-2027-schedule-english-score-guide"
 ],
@@ -1148,7 +1151,8 @@
 "industrial-insurance-monthly-premium-due-10th-new-hire-calc",
 "registration-license-tax-2027-january",
 "cold-wave-worker-health-protection-five-rules-2026-guide",
-"simplified-taxpayer-under-48m-vat-still-file-jan-25-2027-guide"
+"simplified-taxpayer-under-48m-vat-still-file-jan-25-2027-guide",
+"construction-industrial-insurance-estimated-premium-2027-march-31"
 ],
 "civil-servant-overtime-pay-formula-2027-guide": [
 "civil-servant-field-worker-night-holiday-pay-2027-guide",
@@ -1193,8 +1197,9 @@
 ],
 "national-scholarship-2027-esign-app-apply-steps": [
 "national-scholarship-income-bracket-lookup-payment-date",
+"regional-private-univ-talent-scholarship-2027",
 "national-scholarship-payment-date",
-"regional-private-univ-talent-scholarship-2027"
+"university-leave-of-absence-reasons-tuition-carryover"
 ],
 "basic-pension-asset-basic-property-financial-2027-guide": [
 "severe-disability-dependent-rule-abolished-2027",
@@ -1346,8 +1351,8 @@
 ],
 "susi-registration-giveup-method-2026-guide": [
 "jeongsi-2027-registration-one-university-rule-guide",
-"jeongsi-2027-result-announcement-dates-by-university",
 "jeongsi-2027-waitlist-rank-call-notice-guide",
+"jeongsi-2027-result-announcement-dates-by-university",
 "jeongsi-2027-recruitment-quota-guide"
 ],
 "gyeonggi-youth-transport-support-2026-gbuspb": [

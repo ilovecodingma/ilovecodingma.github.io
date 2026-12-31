@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-31 11:00",
+ "updated": "2026-12-31 12:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -10911,7 +10911,7 @@
    "expires": ""
   },
   {
-   "query": "의료비·월세·기부금 공제",
+   "query": "의료비 세액공제",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -10920,7 +10920,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/medical-expense-tax-deduction-year-end/",
-   "registered": "2026-12-29",
+   "registered": "2026-12-31",
    "expires": ""
   },
   {
