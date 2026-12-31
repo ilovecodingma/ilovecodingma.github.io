@@ -248,7 +248,7 @@ export default {
         const okc = row.pw.startsWith('oauth$') ? String(body.confirm || '') === '탈퇴' : await checkPw(String(body.password || ''), row.pw);
         if (!okc) return err(req, row.pw.startsWith('oauth$') ? '확인 칸에 「탈퇴」라고 입력해 주세요.' : '비밀번호가 맞지 않아요.', 403);
         const id = u0.id, st = [];
-        for (const t of ['sessions', 'posts', 'comments', 'reports', 'team_members', 'invite_codes', 'invited', 'user_prefs', 'team_images', 'oauth_links', 'user_items', 'prep', 'post_likes', 'seekers', 'crew_invites', 'kakao_alert', 'kakao_alert_nonce', 'page_comments', 'page_likes', 'page_ratings'])
+        for (const t of ['sessions', 'posts', 'comments', 'reports', 'team_members', 'invite_codes', 'invited', 'user_prefs', 'user_wrong', 'team_images', 'oauth_links', 'user_items', 'prep', 'post_likes', 'seekers', 'crew_invites', 'kakao_alert', 'kakao_alert_nonce', 'page_comments', 'page_likes', 'page_ratings'])
           st.push(env.DB.prepare('DELETE FROM ' + t + ' WHERE user_id = ?').bind(id));
         st.push(env.DB.prepare('DELETE FROM push_subs WHERE uid = ?').bind(id), env.DB.prepare('DELETE FROM jam_log WHERE uid = ?').bind(id), env.DB.prepare('DELETE FROM goal_req WHERE uid = ?').bind(id), env.DB.prepare('UPDATE hits SET uid = 0 WHERE uid = ?').bind(id), env.DB.prepare('DELETE FROM users WHERE id = ?').bind(id));
         await env.DB.batch(st);
@@ -284,7 +284,7 @@ export default {
       if (p === '/api/withdraw' && req.method === 'POST') {  // 회원 탈퇴: 계정·세션 삭제, 글은 '탈퇴한 회원'으로 숨김
         const u = await me(req, env); if (!u) return err(req, '로그인이 필요해요.', 401);
         await env.DB.batch([env.DB.prepare('UPDATE posts SET hidden = 1 WHERE user_id = ?').bind(u.id), env.DB.prepare('UPDATE comments SET hidden = 1 WHERE user_id = ?').bind(u.id), env.DB.prepare('UPDATE page_comments SET hidden = 1 WHERE user_id = ?').bind(u.id), env.DB.prepare('DELETE FROM page_likes WHERE user_id = ?').bind(u.id), env.DB.prepare('DELETE FROM page_ratings WHERE user_id = ?').bind(u.id),
-          env.DB.prepare('DELETE FROM sessions WHERE user_id = ?').bind(u.id), env.DB.prepare('DELETE FROM invite_codes WHERE user_id = ?').bind(u.id), env.DB.prepare('DELETE FROM user_prefs WHERE user_id = ?').bind(u.id), env.DB.prepare('DELETE FROM jam_log WHERE uid = ?').bind(u.id), env.DB.prepare('DELETE FROM goal_req WHERE uid = ?').bind(u.id), env.DB.prepare('DELETE FROM oauth_links WHERE user_id = ?').bind(u.id), env.DB.prepare('DELETE FROM user_items WHERE user_id = ?').bind(u.id), env.DB.prepare('DELETE FROM kakao_alert WHERE user_id = ?').bind(u.id), env.DB.prepare('DELETE FROM users WHERE id = ?').bind(u.id)]);
+          env.DB.prepare('DELETE FROM sessions WHERE user_id = ?').bind(u.id), env.DB.prepare('DELETE FROM invite_codes WHERE user_id = ?').bind(u.id), env.DB.prepare('DELETE FROM user_prefs WHERE user_id = ?').bind(u.id), env.DB.prepare('DELETE FROM user_wrong WHERE user_id = ?').bind(u.id), env.DB.prepare('DELETE FROM jam_log WHERE uid = ?').bind(u.id), env.DB.prepare('DELETE FROM goal_req WHERE uid = ?').bind(u.id), env.DB.prepare('DELETE FROM oauth_links WHERE user_id = ?').bind(u.id), env.DB.prepare('DELETE FROM user_items WHERE user_id = ?').bind(u.id), env.DB.prepare('DELETE FROM kakao_alert WHERE user_id = ?').bind(u.id), env.DB.prepare('DELETE FROM users WHERE id = ?').bind(u.id)]);
         return json(req, { ok: true });
       }
       // ---- 글 ----
@@ -361,6 +361,34 @@ export default {
         }
       }
       // ---- 준비실: 공모전별 준비 보드 (2026-10-18 사용자: 공모전 준비할 사람들이 편하게 준비할 공간) ----
+      if (p === '/api/wrong') {   // 오답 노트: 회원·문제은행마다 한 줄. data = {문항열쇠:{m 틀린 횟수,s 이어 맞힌 횟수,t 마지막 푼 때,d 다시 볼 때}}
+        const u = await me(req, env); if (!u) return err(req, '로그인이 필요합니다.', 401);
+        const okB = b => /^[a-z0-9-]{2,60}$/.test(b);
+        if (req.method === 'GET') {
+          const b = url.searchParams.get('bank') || '';
+          if (b) {
+            if (!okB(b)) return err(req, '문제은행 이름이 맞지 않습니다.');
+            const r = await env.DB.prepare('SELECT data FROM user_wrong WHERE user_id = ? AND bank = ?').bind(u.id, b).first('data');
+            return json(req, { data: r ? JSON.parse(r) : {} });
+          }
+          const L = (await env.DB.prepare('SELECT bank, n, open, ts FROM user_wrong WHERE user_id = ? ORDER BY ts DESC LIMIT 200').bind(u.id).all()).results || [];
+          return json(req, { banks: L });
+        }
+        if (req.method === 'POST') {
+          const b = String(body.bank || ''); if (!okB(b)) return err(req, '문제은행 이름이 맞지 않습니다.');
+          const old = await env.DB.prepare('SELECT data FROM user_wrong WHERE user_id = ? AND bank = ?').bind(u.id, b).first('data');
+          const M = old ? JSON.parse(old) : {}, lim = now() + 300, int = (v, hi) => Math.max(0, Math.min(hi, Math.floor(Number(v)) || 0));
+          for (const [k, v] of Object.entries(body.data && typeof body.data === 'object' ? body.data : {}).slice(0, 1000)) {
+            if (!/^[0-9a-z]{4,14}(_\d{1,2})?$/.test(k) || !v || typeof v !== 'object') continue;
+            const x = { m: int(v.m, 9999), s: int(v.s, 9999), t: int(v.t, lim), d: int(v.d, lim + 31 * 86400) };
+            if (!M[k] || x.t > M[k].t) M[k] = x;
+          }
+          const A = Object.entries(M).sort((a, c) => c[1].t - a[1].t).slice(0, 1000);
+          if (!A.length) return json(req, { ok: true, n: 0 });
+          await env.DB.prepare('INSERT OR REPLACE INTO user_wrong (user_id, bank, data, n, open, ts) VALUES (?, ?, ?, ?, ?, ?)').bind(u.id, b, JSON.stringify(Object.fromEntries(A)), A.length, A.filter(a => a[1].s < 3).length, now()).run();
+          return json(req, { ok: true, n: A.length });
+        }
+      }
       if (p === '/api/mem' && req.method === 'GET') {   // 2026-12-31 회원 전용 분석 자료(member.py 가 올린 표)
         const u = await me(req, env); if (!u) return err(req, '로그인하면 볼 수 있습니다.', 401);
         const k = url.searchParams.get('k') || ''; if (!/^[a-z0-9-]{3,120}:[0-9a-f]{8}$/.test(k)) return err(req, '주소가 맞지 않습니다.');

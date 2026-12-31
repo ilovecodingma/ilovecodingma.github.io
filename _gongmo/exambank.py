@@ -3,13 +3,14 @@
  {"id","name","exam_id"(선택, /exam/<id>/ 연결),"category","kind":"original|public","source":{"name","url","license"},"updated","questions":[{"q","choices":[..],"answer":0부터 번호,"explain","ref_url"}]}
  kind=original: 공식 자료(법령·공고)를 근거로 새로 쓴 연습문제(기출 원문 아님). kind=public: 기관이 재사용을 허용한 기출(공공누리 등)이며 source.license 를 반드시 적는다.
  화면: 한 문제씩 풀기(JS) + 자바스크립트가 없어도 읽을 수 있는 전체 목록(정답·해설 접힘). 정답은 HTML 에 있다(채점은 브라우저에서 한다).
- 틀린 문제는 브라우저에 저장해 「틀린 문제만 다시」 풀 수 있게 한다(서버로 보내지 않음)."""
+ 틀린 문제는 wrongnote.js 가 맡는다: 브라우저에 저장하고, 로그인하면 계정(/api/wrong)에도 저장해 끝없이 다시 풀 수 있게 한다."""
 import glob
 import html
 import json
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+WNJS = '<script>' + open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wrongnote.js'), encoding='utf-8').read() + '</script><style>#bk-note{margin:14px 0 18px;padding:14px 18px;border:1px solid var(--ln);border-radius:4px;background:var(--bg2);color:var(--tx)}.bk #bk-note h2{margin:0 0 6px;font-size:18px;color:var(--tx)}#bk-note .exp{white-space:pre-line}</style>'
 E = html.escape
 CSS = ('<style>.bk{max-width:820px;margin:0 auto;line-height:1.75}.bk h2{margin:26px 0 8px}.bk .q{border:1px solid #e2e8f0;border-radius:12px;padding:14px 16px;margin:12px 0}.bk .q b.n{color:#2563eb;margin-right:6px}'
        '.bk ol.c{margin:8px 0 0;padding-left:22px}.bk ol.c li{margin:4px 0}.bk details{margin-top:8px}.bk summary{cursor:pointer;font-weight:700;color:#2563eb}'
@@ -45,20 +46,20 @@ CSS2 = ('<style>'
  '.bk .clk{background:var(--bg2);border:1px solid var(--ln);color:var(--ac2)}.bk #bk-start,.bk #bk-grade{background:linear-gradient(90deg,var(--ac),#8b5cf6);border:0;border-radius:12px;box-shadow:0 6px 18px rgba(108,123,255,.35)}'
  '.bk .bar button.g{background:transparent;color:var(--ac);border-color:var(--ac)}.bk .nt{color:var(--mu)}.bk .nt a{color:var(--ac)}.bk .nag{margin:14px 0;padding:16px 18px;border:1px solid var(--ac2);border-radius:14px;background:linear-gradient(160deg,rgba(255,92,154,.12),rgba(108,123,255,.1))}.bk .nag>b{font-size:18px;display:block;margin-bottom:6px;color:var(--ac2)}.bk .nag p{margin:6px 0}'
  '</style>')
-JS = r'''<script>(function(){var el=document.getElementById('bk-data');if(!el)return;var D=JSON.parse(el.textContent),Q=D.questions,key='bk_wrong_'+D.id;
+JS = r'''<script>(function(){var el=document.getElementById('bk-data');if(!el)return;var D=JSON.parse(el.textContent),Q=D.questions;
 var sheet=document.getElementById('bk-sheet'),res=document.getElementById('bk-res'),clock=document.getElementById('bk-clock'),gb=document.getElementById('bk-grade'),rs=document.getElementById('bk-reset'),setup=document.getElementById('bk-setup'),info=document.getElementById('bk-info'),nin=document.getElementById('bk-n'),bar=document.getElementById('bk-gbar');
 var cfg={n:'all',m:'p',o:'seq',r:'all'},order=[],timed=false,tmr=null,tleft=0,tstart=0,graded=false,SEC=D.sec_per_q||60;
 var IMG='/assets/ruri/o_sn_smirk_s.webp',FB='/assets/ruri/o_present_s.webp';
 var WR=['아쉽게 틀렸어요. 해설을 읽고 다시 풀어 보세요.','헷갈리기 쉬운 문제예요. 해설의 핵심만 기억해 두세요.','이 문제는 시험에 자주 나옵니다. 한 번 더 풀어 보세요.','틀린 문제는 오답 노트에 저장됩니다.'];
 function nag(p,w){var tk;try{tk=localStorage.getItem('jupjup_tok')}catch(e){}
-if(tk)return '<p class="nt">틀린 문제 '+w+'개 를 저장했습니다.</p>';
+if(tk)return '<p class="nt">틀린 문제 '+w+'개를 오답 노트에 저장했습니다.</p>';
 var L=p>=90?'좋은 점수예요. 가입하면 기록이 계속 남습니다.':'틀린 '+w+'개를 저장해 두고 다시 풀어 보세요.';
 return '<div class="nag"><b>'+L+'</b><p>가입하면 점수와 틀린 문제가 계정에 저장되고, 목표를 정하면 학습 계획과 오늘의 문제를 보내 드립니다. 모두 무료입니다.</p><div class="bar"><button id="b-join">무료로 가입하기</button></div></div>'+'<p class="nt">틀린 문제 '+w+'개는 이 브라우저에만 저장됩니다.</p>'}
 function pick(a){return a[Math.floor(Math.random()*a.length)]}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function ru(t){return '<div class="ru"><p>'+esc(t)+'</p></div>'}
 function fmt(s){s=Math.max(0,s);var m=Math.floor(s/60),r=s%60;return m+':'+(r<10?'0':'')+r}
-function sv(w){try{localStorage.setItem(key,JSON.stringify(w))}catch(e){}}function ld(){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return[]}}
+function ld(){return window.WN?WN.list():[]}
 function all(){return Q.map(function(_,i){return i})}
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
 function verdict(p,to){if(to)return '시간이 끝났어요. 실제 시험 시간에 맞춰 연습해 보세요.';if(p>=90)return '아주 잘했어요. 이 실력이면 합격권입니다.';if(p>=70)return '좋아요. 틀린 문제만 다시 보면 됩니다.';if(p>=40)return '절반 정도 맞혔어요. 해설을 읽고 다시 풀어 보세요.';return '기초부터 차근차근 다시 풀어 보세요.'}
@@ -76,8 +77,8 @@ function grade(to){if(graded)return;graded=true;clearInterval(tmr);var score=0,w
 order.forEach(function(qi){var q=Q[qi],f=document.getElementById('q'+qi),sel=sheet.querySelector('input[name=q'+qi+']:checked'),v=sel?+sel.value:-1,ok=v===q.answer;
 f.className='q '+(ok?'ok':'no');f.querySelectorAll('label.o').forEach(function(l,i){l.querySelector('input').disabled=true;if(i===q.answer)l.className='o ans';else if(i===v)l.className='o wr'});
 f.querySelector('.rv').innerHTML='<b>'+(ok?'정답':(v<0?'미응답':'오답')+' · 정답 '+(q.answer+1)+'번')+'</b> '+'<span class="ex">'+esc(q.explain||'')+'</span>'+(q.fig?'<div class="fig">'+q.fig+'</div>':'')+(ok?'':ru(pick(WR)));
-if(ok)score++;else wrong.push(qi)});
-var prev=ld().filter(function(i){return order.indexOf(i)<0});sv(prev.concat(wrong));try{window.jamQ&&jamQ(D.id,order.length,score)}catch(e){}
+if(ok)score++;else wrong.push(qi);if(window.WN)WN.note(qi,ok)});
+try{window.jamQ&&jamQ(D.id,order.length,score)}catch(e){}
 var p=Math.round(score*100/order.length),used=Math.round((Date.now()-tstart)/1000);
 res.innerHTML='<h3>결과: '+score+' / '+order.length+' ('+p+'점)'+' · 걸린 시간 '+fmt(used)+'</h3>'+ru(verdict(p,to))+nag(p,wrong.length)+(wrong.length?'<div class="bar"><button id="b-wr">틀린 문제만 다시</button></div>':'');
 var jn=document.getElementById('b-join');if(jn)jn.onclick=function(){if(window.JUP&&JUP.authModal)JUP.authModal(function(){location.reload()});else location.href='/me/'};var w=document.getElementById('b-wr');if(w)w.onclick=function(){render(wrong.slice(),false);window.scrollTo(0,res.offsetTop-70)};
@@ -183,16 +184,15 @@ TAPJS = r'''<style>.bk .tapbar{position:sticky;top:0;z-index:6;display:flex;just
 .bk .bk-all.tap ol.c{list-style:none;counter-reset:o;padding:0;margin:10px 0 0}.bk .bk-all.tap ol.c li{counter-increment:o;position:relative;margin:8px 0;padding:11px 14px 11px 40px;border:1px solid var(--ln);border-radius:4px;background:var(--bg);line-height:1.55;cursor:pointer;min-height:24px}.bk .bk-all.tap ol.c li::before{content:counter(o);position:absolute;left:15px;color:var(--ac);font-weight:800}.bk .bk-all.tap ol.c li:hover{border-color:var(--ac)}.bk .bk-all.tap ol.c li:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 .bk .bk-all.tap .done li{cursor:default}.bk .bk-all.tap ol.c li.ans{border-color:#16a34a;background:#e8f7ee;color:#14532d}.bk .bk-all.tap ol.c li.wr{border-color:#dc2626;background:#fdecec;color:#7f1d1d}.bk .bk-all.tap .vd{margin:10px 0 0;font-weight:800}.bk .bk-all.tap .q:not(.fin) summary{font-weight:400;font-size:14px;color:var(--mu)}
 .bk .tapend{background:var(--bg2);border:1px solid var(--ln);border-radius:4px}.bk .tapend .bar{background:none}.bk .tapend .bar button.w{background:var(--ac);border-color:var(--ac)}.bk .tapend .bar button.g{background:none}.bk details.exm{margin:12px 0 18px}.bk details.exm>summary{cursor:pointer;color:var(--ac);font-weight:700;min-height:36px}</style>
-<script>(function(){var el=document.getElementById('bk-data'),box=document.getElementById('bk-all');if(!el||!box)return;var D=JSON.parse(el.textContent),Q=D.questions,key='bk_wrong_'+D.id,qs=[].slice.call(box.querySelectorAll('div.q')),n=0,ok=0,wrong=[];
+<script>(function(){var el=document.getElementById('bk-data'),box=document.getElementById('bk-all');if(!el||!box)return;var D=JSON.parse(el.textContent),Q=D.questions,qs=[].slice.call(box.querySelectorAll('div.q')),n=0,ok=0,wrong=[];
 if(qs.length!==Q.length)return;box.classList.add('tap');
 var bar=document.createElement('div');bar.className='tapbar';bar.innerHTML='<span></span><button type="button" hidden>처음부터 다시</button>';box.insertBefore(bar,qs[0]);
 function show(){bar.firstChild.textContent=n?n+' / '+total()+'문제 · 맞힘 '+ok:'보기를 누르면 바로 채점됩니다';bar.lastChild.hidden=!n}
-function ld(){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch(e){return[]}}
-function end(){try{localStorage.setItem(key,JSON.stringify(wrong))}catch(e){}try{window.jamQ&&jamQ(D.id,total(),ok)}catch(e){}
-var t;try{t=localStorage.getItem('jupjup_tok')}catch(e){}var r=document.createElement('div');r.className='nag tapend';r.innerHTML='<b>'+total()+'문제 가운데 '+ok+'개를 맞혔습니다</b><p>'+(wrong.length?'틀린 '+wrong.length+'개는 이 브라우저에 저장했습니다.':'모두 맞혔습니다.')+(t?'':' 가입하면 다른 기기에서도 이어서 볼 수 있습니다.')+'</p><div class="bar">'+(wrong.length?'<button type="button" class="w">틀린 문제만 다시</button>':'')+(t?'':'<button type="button" class="g j">무료로 가입하기</button>')+'</div>';
+function end(){try{window.jamQ&&jamQ(D.id,total(),ok)}catch(e){}
+var t;try{t=localStorage.getItem('jupjup_tok')}catch(e){}var r=document.createElement('div');r.className='nag tapend';r.innerHTML='<b>'+total()+'문제 가운데 '+ok+'개를 맞혔습니다</b><p>'+(wrong.length?'틀린 '+wrong.length+(t?'개는 오답 노트에 저장했습니다.':'개는 이 브라우저에 저장했습니다.'):'모두 맞혔습니다.')+(t?'':' 가입하면 다른 기기에서도 이어서 볼 수 있습니다.')+'</p><div class="bar">'+(wrong.length?'<button type="button" class="w">틀린 문제만 다시</button>':'')+(t?'':'<button type="button" class="g j">무료로 가입하기</button>')+'</div>';
 box.appendChild(r);var w=r.querySelector('.w'),j=r.querySelector('.j');if(w)w.onclick=function(){var L=wrong.slice();reset(L);box.scrollIntoView()};if(j)j.onclick=function(){if(window.JUP&&JUP.authModal)JUP.authModal(function(){location.reload()});else location.href='/me/'}}
 var act=null;function total(){return act?act.length:Q.length}
-function done(i,v){var b=qs[i],q=Q[i];if(b.classList.contains('fin'))return;b.classList.add('fin');n++;var ol=b.querySelector('ol.c');ol.classList.add('done');var good=v===q.answer;if(good)ok++;else wrong.push(i);
+function done(i,v){var b=qs[i],q=Q[i];if(b.classList.contains('fin'))return;b.classList.add('fin');n++;var ol=b.querySelector('ol.c');ol.classList.add('done');var good=v===q.answer;if(good)ok++;else wrong.push(i);if(window.WN)WN.note(i,good);
 [].forEach.call(ol.children,function(l,k){l.removeAttribute('tabindex');if(k===q.answer)l.classList.add('ans');else if(k===v)l.classList.add('wr')});
 var p=document.createElement('p');p.className='vd';p.setAttribute('role','status');p.textContent=v<0?'정답은 '+(q.answer+1)+'번입니다':good?'정답입니다':'오답입니다. 정답은 '+(q.answer+1)+'번입니다';ol.parentNode.insertBefore(p,ol.nextSibling);
 var d=b.querySelector('details');d.open=true;d.querySelector('summary').textContent='풀이';show();if(n===total())end()}
@@ -253,7 +253,7 @@ def pages(page):
                 + '<details class="exm"><summary>시간을 재거나 문제 수를 골라 시험처럼 풀기</summary><div class="play" id="bk-play">' + _setup
                 + '<div id="bk-res"></div><p class="clk" id="bk-clock" hidden></p><form id="bk-sheet" onsubmit="return false" hidden></form>'
                 '<div class="bar" id="bk-gbar" hidden><button id="bk-grade">채점하기</button></div><div class="bar"><button class="g" id="bk-reset" hidden>설정으로 돌아가기</button></div></div></details>'
-                f'<section class="bk-all" id="bk-all">{lst}</section>' + _notes(d['id']) + (f'<p><a href="{eu}">이 시험의 일정·접수·발표일 보기 →</a></p>' if eu else '') + f'<p class="nt">{E(note)} {srct}{lic}</p><script type="application/json" id="bk-data">{data}</script>' + _relh + '</div>' + CSS + CSS2 + JS + TAPJS)
+                f'<section class="bk-all" id="bk-all">{lst}</section>' + _notes(d['id']) + (f'<p><a href="{eu}">이 시험의 일정·접수·발표일 보기 →</a></p>' if eu else '') + f'<p class="nt">{E(note)} {srct}{lic}</p><script type="application/json" id="bk-data">{data}</script>' + _relh + '</div>' + CSS + CSS2 + WNJS + JS + TAPJS)
         page(f'/exam/bank/{d["id"]}/', f'{d["name"]} 문제은행 — 무료 연습문제 {len(d["questions"])}개 — 가난한 박과장', f'{d["name"]} 연습문제 {len(d["questions"])}개를 한 문제씩 풀고 정답·해설과 근거를 확인할 수 있습니다. 틀린 문제만 다시 풀 수도 있습니다.', body,
              [('홈', '/'), ('시험 일정', '/exam/'), ('문제은행', '/exam/bank/'), (d['name'], f'/exam/bank/{d["id"]}/')])
         urls.append(f'/exam/bank/{d["id"]}/')

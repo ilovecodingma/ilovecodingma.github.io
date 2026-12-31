@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31 15:30",
+ "at": "2026-12-31 16:30",
  "nitems": 519,
  "cands": [
   {
@@ -15,7 +15,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 32,
+   "n": 31,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -51,7 +51,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 19,
+   "n": 18,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -158,7 +158,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 36,
+   "n": 34,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -183,41 +183,6 @@
    ]
   },
   {
-   "kw": "수상",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 16,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 전도연, 카프리영화제 최우수 여배우상 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261230182300109"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 조지아영화비평가協에서도 국제영화상 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261229005500075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 수상 행진…카프리영화제서 최우수 국제영화상",
-     "link": "https://www.yna.co.kr/view/AKR20261229002000109"
-    },
-    {
-     "src": "동아일보",
-     "title": "유재석, ‘2026 SBS 연예대상’ 대상 수상…“모든 순간이 감사”",
-     "link": "https://sports.donga.com/ent/article/all/20261231/135296274/1"
-    }
-   ]
-  },
-  {
    "kw": "유재석",
    "nsrc": 6,
    "srcs": [
@@ -228,7 +193,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 14,
+   "n": 12,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -253,7 +218,7 @@
    ]
   },
   {
-   "kw": "이혜영",
+   "kw": "이상민",
    "nsrc": 6,
    "srcs": [
     "SBS",
@@ -288,7 +253,7 @@
    ]
   },
   {
-   "kw": "이상민",
+   "kw": "이혜영",
    "nsrc": 6,
    "srcs": [
     "SBS",
@@ -367,8 +332,18 @@
     "연합뉴스",
     "한국경제"
    ],
-   "n": 17,
+   "n": 18,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "\"제천국제음악영화제 장항준 집행위원장 내년 영화제도 지휘\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231119900064"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] NCT 재현, 내년 3월 KSPO돔서 솔로 콘서트",
+     "link": "https://www.yna.co.kr/view/AKR20261231124300005"
+    },
     {
      "src": "연합뉴스",
      "title": "YG, 내년 신인 보이·걸그룹 선보인다…\"양현석 총괄 제작\"",
@@ -378,16 +353,40 @@
      "src": "연합뉴스",
      "title": "배우 박병은, 교제하던 연인과 내년 3월 결혼",
      "link": "https://www.yna.co.kr/view/AKR20261230032700005"
+    }
+   ]
+  },
+  {
+   "kw": "수상",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 15,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 전도연, 카프리영화제 최우수 여배우상 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261230182300109"
     },
     {
      "src": "연합뉴스",
-     "title": "일본 재즈 피아니스트 히로미, 내년 5월 내한 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261229088300005"
+     "title": "'가능한 사랑' 조지아영화비평가協에서도 국제영화상 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261229005500075"
     },
     {
      "src": "연합뉴스",
-     "title": "KBS, 내년 설 특집공연 핑클 컴백쇼 개최…'나우핑클'",
-     "link": "https://www.yna.co.kr/view/AKR20261228107000005"
+     "title": "'가능한 사랑' 수상 행진…카프리영화제서 최우수 국제영화상",
+     "link": "https://www.yna.co.kr/view/AKR20261229002000109"
+    },
+    {
+     "src": "동아일보",
+     "title": "유재석, ‘2026 SBS 연예대상’ 대상 수상…“모든 순간이 감사”",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135296274/1"
     }
    ]
   },
@@ -401,7 +400,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 13,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -426,40 +425,6 @@
    ]
   },
   {
-   "kw": "연기대상",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "지성, 11년 만에 MBC 연기대상…\"'판사 이한영' 모두에 주는 상\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231000900005"
-    },
-    {
-     "src": "동아일보",
-     "title": "지성vs공효진vs아이유 ‘MBC 연기대상’ 누굴까, 오늘 개최",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135289527/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "지성, MBC 연기대상 대상 수상…“자랑스러운 남편·아빠 된 것 같다”",
-     "link": "https://www.segye.com/newsView/20261231502222"
-    },
-    {
-     "src": "뉴시스",
-     "title": "함은정, MBC연기대상 최우수상 \"꿈이었는데 정말 감사\"",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930585"
-    }
-   ]
-  },
-  {
    "kw": "연말",
    "nsrc": 5,
    "srcs": [
@@ -469,7 +434,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -528,6 +493,74 @@
    ]
   },
   {
+   "kw": "연기대상",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "지성, 11년 만에 MBC 연기대상…\"'판사 이한영' 모두에 주는 상\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231000900005"
+    },
+    {
+     "src": "동아일보",
+     "title": "지성vs공효진vs아이유 ‘MBC 연기대상’ 누굴까, 오늘 개최",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135289527/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "지성, MBC 연기대상 대상 수상…“자랑스러운 남편·아빠 된 것 같다”",
+     "link": "https://www.segye.com/newsView/20261231502222"
+    },
+    {
+     "src": "뉴시스",
+     "title": "함은정, MBC연기대상 최우수상 \"꿈이었는데 정말 감사\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930585"
+    }
+   ]
+  },
+  {
+   "kw": "홍진경",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "홍진경, 주식 -97% 손실에 “이혼 기사만큼 많이 나와”…전 재산 탕진설 해명",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135294911/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "홍진경, 이혼 후 연애 생각 밝혔다…“딸에게 굳이 알리고 싶지 않아”",
+     "link": "https://www.segye.com/newsView/20261231502180"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "홍진경 “주식 97% 손실…이혼만큼 기사 나”",
+     "link": "https://biz.heraldcorp.com/article/10984968"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'주식 -97%' 홍진경 \"내 입장에서 큰 돈 아냐…이혼만큼 기사 나\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930568"
+    }
+   ]
+  },
+  {
    "kw": "예능",
    "nsrc": 5,
    "srcs": [
@@ -562,6 +595,40 @@
    ]
   },
   {
+   "kw": "결국",
+   "nsrc": 5,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "배우 외모 혹평한 美 유명 소설가, '엄마의 반격'에 결국 사과",
+     "link": "https://www.yna.co.kr/view/AKR20261231052100009"
+    },
+    {
+     "src": "동아일보",
+     "title": "“부모가 된 느낌” 이찬원, 2살 터울 친동생 공무원 합격에 결국 눈물",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135290041/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "“그렇게 나쁜 짓 한 적 없다”던 하츠웨이브 하기와…결국 사실무근 판명",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135290271/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "결국 돌아선 엑소·첸백시…내년 1월 완전한 남남으로",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135290233/1"
+    }
+   ]
+  },
+  {
    "kw": "새해",
    "nsrc": 5,
    "srcs": [
@@ -592,108 +659,6 @@
      "src": "연합뉴스",
      "title": "스키즈·한로로부터 마룬5까지…새해 벽두부터 풍성한 콘서트",
      "link": "https://www.yna.co.kr/view/AKR20261226050800005"
-    }
-   ]
-  },
-  {
-   "kw": "홍진경",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "홍진경, 주식 -97% 손실에 “이혼 기사만큼 많이 나와”…전 재산 탕진설 해명",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135294911/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "홍진경, 이혼 후 연애 생각 밝혔다…“딸에게 굳이 알리고 싶지 않아”",
-     "link": "https://www.segye.com/newsView/20261231502180"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "홍진경 “주식 97% 손실…이혼만큼 기사 나”",
-     "link": "https://biz.heraldcorp.com/article/10984968"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'주식 -97%' 홍진경 \"내 입장에서 큰 돈 아냐…이혼만큼 기사 나\"",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930568"
-    }
-   ]
-  },
-  {
-   "kw": "결국",
-   "nsrc": 5,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "배우 외모 혹평한 美 유명 소설가, '엄마의 반격'에 결국 사과",
-     "link": "https://www.yna.co.kr/view/AKR20261231052100009"
-    },
-    {
-     "src": "동아일보",
-     "title": "“부모가 된 느낌” 이찬원, 2살 터울 친동생 공무원 합격에 결국 눈물",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135290041/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "“그렇게 나쁜 짓 한 적 없다”던 하츠웨이브 하기와…결국 사실무근 판명",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135290271/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "결국 돌아선 엑소·첸백시…내년 1월 완전한 남남으로",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135290233/1"
-    }
-   ]
-  },
-  {
-   "kw": "지성",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "지성, 11년 만에 MBC 연기대상…\"'판사 이한영' 모두에 주는 상\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231000900005"
-    },
-    {
-     "src": "동아일보",
-     "title": "지성vs공효진vs아이유 ‘MBC 연기대상’ 누굴까, 오늘 개최",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135289527/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "지성, MBC 연기대상 대상 수상…“자랑스러운 남편·아빠 된 것 같다”",
-     "link": "https://www.segye.com/newsView/20261231502222"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 유재석·지성 대상 싹쓸이…연말의 주인공들",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930989"
     }
    ]
   },
@@ -766,36 +731,70 @@
    ]
   },
   {
-   "kw": "출격",
+   "kw": "복귀",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
     "연합뉴스",
     "조선일보",
+    "한겨레",
     "한국경제"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[2027 가요계] SM·YG·JYP 신인 출격…뉴진스 3년 만에 컴백",
-     "link": "https://www.yna.co.kr/view/AKR20261222082000005"
+     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
+     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
+    },
+    {
+     "src": "한겨레",
+     "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294122.html"
     },
     {
      "src": "한국경제",
-     "title": "JYP·SM, 보이그룹 동시 출격…내년 1월 11일 '핫 데뷔' 예고",
-     "link": "https://www.hankyung.com/article/202612285622H"
+     "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
+     "link": "https://www.hankyung.com/article/202612297476H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'복귀 시동' 가인 \"브아걸 유튜브 내가 하자고 해\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931185"
+    }
+   ]
+  },
+  {
+   "kw": "대응",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "에이티즈 소속사, 멤버 열애설에 \"허위 사실 유포 법적 대응\"",
+     "link": "https://www.yna.co.kr/view/AKR20261228080400005"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘나는 솔로’ 31기 옥순·영호 폭로전…일반인 여친 A씨, 신상 유포 법적 대응 예고",
+     "link": "https://www.segye.com/newsView/20261231508597"
     },
     {
      "src": "SBS",
-     "title": "YG, 창사 이래 첫 승부수…내년 신인 보이·걸그룹 동시 출격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916434&plink=RSSLINK&cooper=RSSREADER"
+     "title": "콘셉트 왜곡·허위사실 유포…아일릿, 강경 대응 예고",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915402&plink=RSSLINK&cooper=RSSREADER"
     },
     {
-     "src": "SBS",
-     "title": "스트레이 키즈 리노, '인소 남주' 콘셉트 솔로 출격…'궁' 박소희 작가와 협업",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915843&plink=RSSLINK&cooper=RSSREADER"
+     "src": "뉴시스",
+     "title": "송강, 악성 댓글에 법적 대응 \"선처·합의 없다\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931175"
     }
    ]
   },
@@ -834,41 +833,7 @@
    ]
   },
   {
-   "kw": "복귀",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
-     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
-    },
-    {
-     "src": "한겨레",
-     "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294122.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
-     "link": "https://www.hankyung.com/article/202612297476H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'복귀 시동' 가인 \"브아걸 유튜브 내가 하자고 해\"",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931185"
-    }
-   ]
-  },
-  {
-   "kw": "정오의",
+   "kw": "희망곡",
    "nsrc": 5,
    "srcs": [
     "세계일보",
@@ -902,7 +867,7 @@
    ]
   },
   {
-   "kw": "희망곡",
+   "kw": "정오의",
    "nsrc": 5,
    "srcs": [
     "세계일보",
@@ -970,105 +935,6 @@
    ]
   },
   {
-   "kw": "공연",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 올해 월드투어 483만명 동원…77회 공연 전석 매진(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261231071500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
-     "link": "https://www.yna.co.kr/view/AKR20261229177200084"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "일본 재즈 피아니스트 히로미, 내년 5월 내한 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261229088300005"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“돈 쉽게 버네” 플라이투더스카이 ‘날먹 공연’ 논란에…“사전 공지된 프로그램” 해명",
-     "link": "https://biz.heraldcorp.com/article/10985231"
-    }
-   ]
-  },
-  {
-   "kw": "데뷔",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 라잇썸, 데뷔 첫 일본 쇼케이스…\"팬 없었다면 불가능\"",
-     "link": "https://www.yna.co.kr/view/AKR20261229130000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "걸스데이·'미스트롯' 출신…여성 밴드 한강시스터즈 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261228083700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "SM 신인 보이그룹 익스틴스, 내년 1월 11일 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261228038800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261225026251005"
-    }
-   ]
-  },
-  {
-   "kw": "윤경호",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "윤경호, 10대 시절 사진 공개…이 정도면 실화 고증 (고딩형사)",
-     "link": "https://sports.donga.com/ent/article/all/20261231/135296253/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘고딩형사’ 윤경호 “마흔 일곱에 열아홉 연기, 어린 시절 노안 경험 대사 녹였다”",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135292116/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘고딩형사’ 윤경호 “47살 내가 19살 고등학생 연기, 모험이고 도전”",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135292106/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 윤경호-김혜윤 '고딩형사'",
-     "link": "https://www.segye.com/newsView/20261230514963"
-    }
-   ]
-  },
-  {
    "kw": "가인",
    "nsrc": 4,
    "srcs": [
@@ -1102,7 +968,40 @@
    ]
   },
   {
-   "kw": "이혼",
+   "kw": "데뷔",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 라잇썸, 데뷔 첫 일본 쇼케이스…\"팬 없었다면 불가능\"",
+     "link": "https://www.yna.co.kr/view/AKR20261229130000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "걸스데이·'미스트롯' 출신…여성 밴드 한강시스터즈 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261228083700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "SM 신인 보이그룹 익스틴스, 내년 1월 11일 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261228038800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "강하늘, 데뷔 첫 메디컬 도전…정신과 의사 변신 (마인드 닥터)",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135296348/1"
+    }
+   ]
+  },
+  {
+   "kw": "윤경호",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1111,6 +1010,72 @@
     "조선일보"
    ],
    "n": 9,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "윤경호, 10대 시절 사진 공개…이 정도면 실화 고증 (고딩형사)",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135296253/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘고딩형사’ 윤경호 “마흔 일곱에 열아홉 연기, 어린 시절 노안 경험 대사 녹였다”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135292116/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘고딩형사’ 윤경호 “47살 내가 19살 고등학생 연기, 모험이고 도전”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135292106/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 윤경호-김혜윤 '고딩형사'",
+     "link": "https://www.segye.com/newsView/20261230514963"
+    }
+   ]
+  },
+  {
+   "kw": "공연",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 올해 월드투어 483만명 동원…77회 공연 전석 매진(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261231071500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
+     "link": "https://www.yna.co.kr/view/AKR20261229177200084"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "일본 재즈 피아니스트 히로미, 내년 5월 내한 공연",
+     "link": "https://www.yna.co.kr/view/AKR20261229088300005"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“돈 쉽게 버네” 플라이투더스카이 ‘날먹 공연’ 논란에…“사전 공지된 프로그램” 해명",
+     "link": "https://biz.heraldcorp.com/article/10985231"
+    }
+   ]
+  },
+  {
+   "kw": "이혼",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 8,
    "headlines": [
     {
      "src": "동아일보",
@@ -1131,6 +1096,39 @@
      "src": "뉴시스",
      "title": "이혼 앞둔 두 엄마 두 딸의 여행…'이상 가족' 1월20일에 본다",
      "link": "https://www.newsis.com/view/NISX20261230_0003930147"
+    }
+   ]
+  },
+  {
+   "kw": "연속",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "CJ 이미경·하이브 이재상, 2년 연속 '영향력 있는 경영진' 선정(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261231116700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "이미경 CJ부회장, 2년 연속 버라이어티 '엔터산업 영향력 있는 경영진'",
+     "link": "https://www.yna.co.kr/view/AKR20261231081900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "유료방송 가입률 4년 연속 하락…1인 가구는 80.3%로 4%p↓",
+     "link": "https://www.yna.co.kr/view/AKR20261230088300017"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'놀면 뭐하니?', 8년 연속 기부…올해 수익금 3억8천만원 전달",
+     "link": "https://www.yna.co.kr/view/AKR20261225038300005"
     }
    ]
   },
@@ -1168,68 +1166,35 @@
    ]
   },
   {
-   "kw": "연속",
+   "kw": "지성",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이미경 CJ부회장, 2년 연속 버라이어티 '엔터산업 영향력 있는 경영진'",
-     "link": "https://www.yna.co.kr/view/AKR20261231081900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "유료방송 가입률 4년 연속 하락…1인 가구는 80.3%로 4%p↓",
-     "link": "https://www.yna.co.kr/view/AKR20261230088300017"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'놀면 뭐하니?', 8년 연속 기부…올해 수익금 3억8천만원 전달",
-     "link": "https://www.yna.co.kr/view/AKR20261225038300005"
-    },
-    {
-     "src": "SBS",
-     "title": "'동갑내기' 유재석·김원희 티키타카…'틈만나면', 2주 연속 시즌 최고 시청률",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915746&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "돌파",
-   "nsrc": 4,
-   "srcs": [
     "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
+    "세계일보",
+    "연합뉴스"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "아이브 '애프터 라이크', 스포티파이 5억 스트리밍 돌파",
-     "link": "https://www.yna.co.kr/view/AKR20261230148900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 400만명 돌파…'듄: 파트 3'은 100만 넘어",
-     "link": "https://www.yna.co.kr/view/AKR20261226017800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
-     "link": "https://www.yna.co.kr/view/AKR20261225026200005"
+     "title": "지성, 11년 만에 MBC 연기대상…\"'판사 이한영' 모두에 주는 상\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231000900005"
     },
     {
      "src": "동아일보",
-     "title": "‘어벤져스’ 끌고 ‘토이 스토리’ 밀고…디즈니, 올해 첫 글로벌 극장 매출 60억 달러 돌파",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135286420/1"
+     "title": "지성vs공효진vs아이유 ‘MBC 연기대상’ 누굴까, 오늘 개최",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135289527/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "지성, MBC 연기대상 대상 수상…“자랑스러운 남편·아빠 된 것 같다”",
+     "link": "https://www.segye.com/newsView/20261231502222"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스] 유재석·지성 대상 싹쓸이…연말의 주인공들",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930989"
     }
    ]
   },
@@ -1362,6 +1327,39 @@
      "src": "헤럴드경제",
      "title": "산불 막은 배우 김민, 예능 출연 수익 1000만원 전액 기부",
      "link": "https://biz.heraldcorp.com/article/10983368"
+    }
+   ]
+  },
+  {
+   "kw": "돌파",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "아이브 '애프터 라이크', 스포티파이 5억 스트리밍 돌파",
+     "link": "https://www.yna.co.kr/view/AKR20261230148900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 400만명 돌파…'듄: 파트 3'은 100만 넘어",
+     "link": "https://www.yna.co.kr/view/AKR20261226017800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘어벤져스’ 끌고 ‘토이 스토리’ 밀고…디즈니, 올해 첫 글로벌 극장 매출 60억 달러 돌파",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135286420/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "안성기·최불암 큰 별 지고…‘왕사남’ 천만 돌파 속 흥행 양극화",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293978.html"
     }
    ]
   }

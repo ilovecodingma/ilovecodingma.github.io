@@ -252,3 +252,15 @@ CREATE TABLE IF NOT EXISTS events (id INTEGER PRIMARY KEY, day TEXT NOT NULL, ts
 CREATE INDEX IF NOT EXISTS events_day ON events(day, name);
 -- 2026-12-31 비용: 홍보 링크(src:) 방문만 담는 작은 색인. 홍보 화면이 hits 전체를 읽지 않게 한다
 CREATE INDEX IF NOT EXISTS hits_src ON hits(ref, day, vid) WHERE ref >= 'src:' AND ref < 'src;';
+-- 2026-12-31 회원 전용 분석 자료(member.py)
+CREATE TABLE IF NOT EXISTS member_data (k TEXT PRIMARY KEY, body TEXT NOT NULL);
+-- 2026-12-31 문제은행 오답 노트
+CREATE TABLE IF NOT EXISTS user_wrong (  -- 오답 노트(문제은행 다시 풀기). 회원·문제은행마다 한 줄
+  user_id INTEGER NOT NULL,
+  bank TEXT NOT NULL,
+  data TEXT NOT NULL DEFAULT '{}',
+  n INTEGER NOT NULL DEFAULT 0,      -- 틀린 적 있는 문항 수
+  open INTEGER NOT NULL DEFAULT 0,   -- 아직 세 번 이어 맞히지 못한 문항 수
+  ts INTEGER NOT NULL,
+  PRIMARY KEY (user_id, bank)
+) WITHOUT ROWID;
