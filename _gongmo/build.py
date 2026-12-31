@@ -4342,6 +4342,7 @@ def guide_merged_pages():
     return n
 
 
+import member as _MEM   # 2026-12-31 회원 전용 분석 자료
 import tblimg as TBLIMG   # 2026-12-16 표 이미지
 
 
@@ -4394,6 +4395,7 @@ def kin_guides():
                 h = ''
             if sc.get('a'):   # 2026-12-10 구글 추천 스니펫: 질문형 소제목 바로 아래 40~80자 한 문장 답
                 h += f'<p class="gs-a"><b>{E(sc["a"])}</b></p>'
+            _hd, h = h, ''   # 2026-12-31 회원 전용 분석 자료(member.py): 소제목·한 문장 답은 공개, 아래 표·설명만 가린다
             if sc.get('table'):
                 sc['table'] = _tbl_norm(sc['table']); head, rows = sc['table'][0], sc['table'][1:]
                 h += '<div class="tblw"><table class="xb"><thead><tr>' + ''.join(f'<th>{E(c)}</th>' for c in head) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join((f'<td class="hl"><b>{E(c[1:])}</b></td>' if isinstance(c, str) and c.startswith('*') else f'<td>{_hl(E(c))}</td>') for c in r) + '</tr>' for r in rows) + '</tbody></table></div>'
@@ -4413,6 +4415,7 @@ def kin_guides():
                 h += ''.join('<p>' + re.sub(r'\((/[a-z][a-z0-9/-]*/)\)', r'(<a href="\1">바로 가기</a>)', x_) + '</p>' for x_ in _psplit(sc["p"] if isinstance(sc["p"], str) else " ".join(map(str, sc["p"]))))
             if sc.get('html'):
                 h += sc['html']
+            h = _hd + _MEM.gate(g['slug'], sc, h)
             if not _sh:
                 if secs.endswith('</section>'):
                     secs = secs[:-len('</section>')] + h + '</section>'
@@ -4487,7 +4490,7 @@ def kin_guides():
                 + _g_appendix(g)
                 + selfdev_block(g['slug'], g.get('title',''))
                 + (f'<aside class="say"><img src="/assets/ruri/o_det_think_s.webp" width="56" height="77" alt="루리" loading="lazy"><div class="bub"><b>루리의 한마디</b><div>{E(g["lury_note"])}</div></div></aside>' if g.get('lury_note') else '')
-                + (f'<p class="hm-links">{rel}</p>' if rel else '') + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=14">' + (f'<script defer src="{E(g["script"])}"></script>' if g.get('script') else ''))
+                + (f'<p class="hm-links">{rel}</p>' if rel else '') + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=14">' + _MEM.assets(g['slug']) + (f'<script defer src="{E(g["script"])}"></script>' if g.get('script') else ''))
         _og_g = og_art('guide', g['slug'], _dt_og(g['h1']), '제도 가이드 · ' + g['name'])
         _art_g = {'@context': 'https://schema.org', '@type': 'Article', 'headline': g['title'][:110], 'description': g['desc'], 'inLanguage': 'ko',
                   'mainEntityOfPage': SITE + f'/money/guide/{g["slug"]}/', 'image': SITE + _og_g,
@@ -6991,6 +6994,8 @@ def cp_auto(path, title, body):
     t = title or ''
     if path.startswith('/contest/') or (path.startswith('/guide/') and CONTEST_T.search(t)):
         key, ttl = '공모전 대학생', '공모전 준비할 때 많이 찾는 물건:'
+    elif re.match(r'^/(money/guide|guide)/', path) and not re.search(r'팥죽|떡국|김장|차례상|제사상|오곡밥|송편|부럼', t):
+        return ''   # 2026-12-31 사용자 「광고 이런식 말고 정보성으로」: 제도·시험 글에는 상품 링크를 붙이지 않는다
     elif path.startswith('/exam/') or re.search(r'시험|수시|수능|임용|자격증|합격|면접|공무원|정시|한능검|장학금|등록금', t):
         key, ttl = '수험 공부', '공부할 때 많이 찾는 물건:'
     elif re.search(r'이사|전입|월세|전세|임대|계약|자취|주거|청약', t):

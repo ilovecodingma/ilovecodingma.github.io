@@ -1,0 +1,6 @@
+.mem{margin:12px 0;padding:18px 16px;border:1px solid #d5dbe5;border-radius:4px;background:#f7f9fc;line-height:1.7}
+.mem p{margin:0 0 6px}.mem .mem-t{color:#1b365d}
+.mem .mem-b{min-height:44px;margin:8px 0 6px;padding:0 20px;border:0;border-radius:4px;background:#1b365d;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.mem .mem-b:disabled{opacity:.6;cursor:default}
+.mem .mem-s{margin:0;font-size:14px;color:#5b6675}
+.mem.open{padding:0;border:0;background:none}
