@@ -1,6 +1,6 @@
 {
  "id": "fire-science-basic",
- "name": "소방학개론 기본",
+ "name": "소방공무원 시험 소방학개론 연습문제",
  "exam_id": "fire-2026",
  "category": "공무원",
  "kind": "original",
@@ -11,7 +11,7 @@
   "url": "https://0gichul.com/y2025/130898292",
   "license": "기출을 분석해 문항을 새로 개편, 사실 확인은 공식 자료 참고"
  },
- "updated": "2026-11-25",
+ "updated": "2026-12-31",
  "questions": [
   {
    "q": "도시가스 배관에서 불이 났을 때 가스 밸브를 잠가 불을 끄는 소화 방법은?",
@@ -48,8 +48,8 @@
     "자기연소"
    ],
    "answer": 3,
-   "explain": "정답은 4번이다. 분자 안에 가연 성분과 산소를 함께 가져 외부 산소 없이 연소·폭발하는 형태가 자기연소이다.\n위험물안전관리법 시행령 별표 1은 제5류 위험물을 자기반응성물질로 분류하며 유기과산화물, 질산에스터류, 나이트로화합물 등이 속한다. 이들이 자기연소의 대표 물질이다.\n1번: 확산연소는 가연성 가스와 공기가 확산·혼합되며 타는 연소이며 외부 산소가 필요하다.\n2번: 표면연소는 고체 표면에서 외부 산소와 반응하는 연소이다.\n3번: 증발연소는 증발한 증기가 외부 산소와 만나 타는 연소이다.\n함정: 공기 중 산소를 쓰는 연소(1~3번)와 분자 내 산소를 쓰는 연소를 구분해야 한다.",
-   "ref_url": "https://www.law.go.kr/법령/위험물안전관리법"
+   "explain": "정답은 4번이다. 분자 안에 가연 성분과 산소를 함께 가져 외부 산소 없이 연소·폭발하는 형태가 자기연소이다.\n위험물안전관리법 시행령 별표 1은 제5류 위험물을 자기반응성물질로 분류하며 유기과산화물, 질산에스터류, 나이트로화합물 등이 속한다. 이들이 자기연소의 대표 물질이다.\n1번: 확산연소는 가연성 가스와 공기가 확산·혼합되며 타는 연소이며 외부 산소가 필요하다.\n2번: 표면연소는 고체 표면에서 외부 산소와 반응하는 연소이다.\n3번: 증발연소는 증발한 증기가 외부 산소와 만나 타는 연소이다.\n함정: 공기 중 산소를 쓰는 연소와 분자 내 산소를 쓰는 연소를 구분해야 한다.",
+   "ref_url": "https://www.law.go.kr/법령/위험물안전관리법시행령"
   },
   {
    "q": "같은 가연성 액체에서 인화점, 연소점, 발화점을 낮은 온도부터 순서대로 나열한 것은?",
@@ -67,8 +67,8 @@
   {
    "q": "폭굉과 폭연의 비교로 옳은 것은?",
    "choices": [
-    "폭굉은 화염 전파 속도가 음속보다 빠르고 충격파를 동반하며, 폭연은 음속보다 느리다.",
-    "폭굉은 음속보다 느리고 충격파가 없다.",
+    "폭굉은 화염 전파 속도가 음속보다 빠르다.",
+    "폭굉은 음속보다 느리고 충격파를 동반하지 않는다.",
     "폭연은 항상 폭굉보다 압력이 높다.",
     "폭굉과 폭연은 전파 속도로 구별하지 않는다."
    ],
@@ -97,7 +97,7 @@
     "16배"
    ],
    "answer": 1,
-   "explain": "정답은 2번이다. 열 전달률은 단면적에 비례하고 두께에 반비례하므로 단면적 2배, 두께 절반이면 4배가 된다.\n푸리에 법칙 q = k·A·ΔT/L에서 A가 2배, L이 1/2배가 되면 q는 2 ÷ (1/2) = 4배이다(파이썬 검증).\n1번: 2배는 단면적만 2배로 하고 두께 변화를 반영하지 않은 값이다.\n3번: 8배는 계산 결과와 맞지 않는다.\n4번: 16배는 계산 결과와 맞지 않는다.\n함정: 두께가 절반이 되면 열 전달률이 2배가 되는 반비례 관계를 놓치면 2배를 고르게 된다.",
+   "explain": "정답은 2번이다. 열 전달률은 단면적에 비례하고 두께에 반비례하므로 단면적 2배, 두께 절반이면 4배가 된다.\n푸리에 법칙 q = k·A·ΔT/L에서 A가 2배, L이 1/2배가 되면 q는 2 ÷ (1/2) = 4배이다.\n1번: 2배는 단면적만 2배로 하고 두께 변화를 반영하지 않은 값이다.\n3번: 8배는 단면적의 배수를 제곱(4배)하고 두께의 2배를 곱한 값이다.\n4번: 16배는 단면적과 두께의 배수를 모두 제곱하여 곱한 값이다.\n함정: 두께가 절반이 되면 열 전달률이 2배가 되는 반비례 관계를 놓치면 2배를 고르게 된다.",
    "ref_url": "https://www.nfa.go.kr",
    "fig": "<svg viewBox=\"0 0 544 140\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" font-family=\"sans-serif\"><rect x=\"2\" y=\"2\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"137.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">조건 변화</text><text x=\"407.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">열 전달률</text><rect x=\"2\" y=\"36\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"137.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">단면적 2배</text><text x=\"407.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">2배</text><rect x=\"2\" y=\"70\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"137.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">두께 1/2</text><text x=\"407.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">2배</text><rect x=\"2\" y=\"104\" width=\"540\" height=\"34\" fill=\"#ff4d7d\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"137.0\" y=\"126.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">두 조건 함께</text><text x=\"407.0\" y=\"126.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">2×2 = 4배</text></svg>"
   },
@@ -110,7 +110,7 @@
     "32배"
    ],
    "answer": 2,
-   "explain": "정답은 3번이다. 복사열은 절대온도의 4제곱에 비례하므로 절대온도가 2배가 되면 2⁴ = 16배가 된다.\n스테판-볼츠만 법칙 E = σT⁴에서 T를 2배로 하면 E는 2⁴배가 된다(파이썬 검증). 다른 조건이 같으므로 σ와 면적은 약분되고 비율 (2T/T)⁴ = 16만 남는다. 온도는 반드시 절대온도(K)로 대입해야 한다.\n1번: 4배는 제곱(2²)으로 계산한 값이다.\n2번: 8배는 세제곱(2³)으로 계산한 값이다.\n4번: 32배는 5제곱(2⁵)으로 계산한 값이다.\n함정: 섭씨가 아니라 절대온도(K) 기준이며 지수가 4라는 점이다.",
+   "explain": "정답은 3번이다. 복사열은 절대온도의 4제곱에 비례하므로 절대온도가 2배가 되면 2⁴ = 16배가 된다.\n스테판-볼츠만 법칙 E = σT⁴에서 T를 2배로 하면 E는 2⁴배가 된다. 다른 조건이 같으므로 σ와 면적은 약분되고 비율 (2T/T)⁴ = 16만 남는다. 온도는 반드시 절대온도(K)로 대입해야 한다.\n1번: 4배는 제곱(2²)으로 계산한 값이다.\n2번: 8배는 세제곱(2³)으로 계산한 값이다.\n4번: 32배는 5제곱(2⁵)으로 계산한 값이다.\n함정: 섭씨가 아니라 절대온도(K) 기준이며 지수가 4라는 점이다.",
    "ref_url": "https://www.nfa.go.kr",
    "fig": "<svg viewBox=\"0 0 560 146\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" font-family=\"sans-serif\"><text x=\"222\" y=\"20.0\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\">2제곱이면 (2²)</text><rect x=\"230\" y=\"2\" width=\"30.0\" height=\"26\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"268.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">4배</text><text x=\"222\" y=\"56.0\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\">3제곱이면 (2³)</text><rect x=\"230\" y=\"38\" width=\"60.0\" height=\"26\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"298.0\" y=\"56.0\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">8배</text><text x=\"222\" y=\"92.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#ff4d7d\" font-weight=\"700\">4제곱이면 (2⁴)</text><rect x=\"230\" y=\"74\" width=\"120.0\" height=\"26\" rx=\"4\" fill=\"#ff4d7d\" fill-opacity=\"0.55\" stroke=\"#ff4d7d\" stroke-width=\"1.2\"/><text x=\"358.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#ff4d7d\" font-weight=\"700\">16배</text><text x=\"222\" y=\"128.0\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\">5제곱이면 (2⁵)</text><rect x=\"230\" y=\"110\" width=\"240.0\" height=\"26\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"478.0\" y=\"128.0\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">32배</text></svg>"
   },
@@ -123,7 +123,7 @@
     "5.0%"
    ],
    "answer": 1,
-   "explain": "정답은 2번이다. 르 샤틀리에 식으로 구한 혼합가스의 연소하한계는 약 3.2%이다.\n식 L = 100 ÷ (V1/L1 + V2/L2)에 메탄 60%·하한 5.0%, 프로판 40%·하한 2.1%를 넣으면 100 ÷ (60/5.0 + 40/2.1) = 100 ÷ (12 + 19.05) = 100 ÷ 31.05 ≈ 3.22%이다(파이썬 검증).\n1번: 2.1%는 프로판 단독의 하한계이며 혼합 비율을 반영하지 않았다.\n3번: 3.8%는 부피비로 단순 가중평균(0.6×5.0+0.4×2.1 = 3.84)한 값이다.\n4번: 5.0%는 메탄 단독의 하한계이다.\n함정: 혼합가스의 하한계는 가중평균이 아니라 역수의 가중합으로 구한다.",
+   "explain": "정답은 2번이다. 르 샤틀리에 식으로 구한 혼합가스의 연소하한계는 약 3.2%이다.\n식 L = 100 ÷ (V1/L1 + V2/L2)에 메탄 60%·하한 5.0%, 프로판 40%·하한 2.1%를 넣으면 100 ÷ (60/5.0 + 40/2.1) = 100 ÷ (12 + 19.05) = 100 ÷ 31.05 ≈ 3.22%이다.\n1번: 2.1%는 프로판 단독의 하한계이며 혼합 비율을 반영하지 않았다.\n3번: 3.8%는 부피비로 단순 가중평균(0.6×5.0+0.4×2.1 = 3.84)한 값이다.\n4번: 5.0%는 메탄 단독의 하한계이다.\n함정: 혼합가스의 하한계는 가중평균이 아니라 역수의 가중합으로 구한다.",
    "ref_url": "https://www.nfa.go.kr",
    "fig": "<svg viewBox=\"0 0 560 156\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" font-family=\"sans-serif\"><rect x=\"2\" y=\"2\" width=\"556\" height=\"36\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"280.0\" y=\"25.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">L = 100 ÷ (V1/L1 + V2/L2)</text><path d=\"M280.0 40 L280.0 57 M275.0 51 L280.0 57 L285.0 51\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><rect x=\"2\" y=\"60\" width=\"556\" height=\"36\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"280.0\" y=\"83.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">100 ÷ (60/5.0 + 40/2.1) = 100 ÷ 31.05</text><path d=\"M280.0 98 L280.0 115 M275.0 109 L280.0 115 L285.0 109\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><rect x=\"2\" y=\"118\" width=\"556\" height=\"36\" rx=\"6\" fill=\"#ff4d7d\" fill-opacity=\"0.14\" stroke=\"#ff4d7d\" stroke-width=\"2\"/><text x=\"280.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">연소하한계 약 3.2%</text></svg>"
   },
@@ -136,7 +136,7 @@
     "프로판"
    ],
    "answer": 0,
-   "explain": "정답은 1번이다. 위험도 H = (U−L)/L이 가장 큰 가스는 아세틸렌이다.\n파이썬으로 계산하면 아세틸렌 (81−2.5)/2.5 = 31.4, 수소 (75−4)/4 = 17.75, 프로판 (9.5−2.1)/2.1 ≈ 3.52, 메탄 (15−5)/5 = 2.0이다. 하한계가 낮고 연소범위가 넓을수록 위험도가 커진다.\n2번: 수소는 17.75로 아세틸렌보다 작다.\n3번: 메탄은 2.0으로 네 가스 중 가장 작다.\n4번: 프로판은 약 3.52로 아세틸렌보다 작다.\n함정: 하한계로 나누는 계산이 핵심이다. 연소범위 숫자만 훑지 말고 (U−L)/L을 직접 계산한다.",
+   "explain": "정답은 1번이다. 위험도 H = (U−L)/L이 가장 큰 가스는 아세틸렌이다.\n계산하면 아세틸렌 (81−2.5)/2.5 = 31.4, 수소 (75−4)/4 = 17.75, 프로판 (9.5−2.1)/2.1 ≈ 3.52, 메탄 (15−5)/5 = 2.0이다. 하한계가 낮고 연소범위가 넓을수록 위험도가 커진다.\n2번: 수소는 17.75로 아세틸렌보다 작다.\n3번: 메탄은 2.0으로 네 가스 중 가장 작다.\n4번: 프로판은 약 3.52로 아세틸렌보다 작다.\n함정: 하한계로 나누는 계산이 핵심이다. 연소범위 숫자만 훑지 말고 (U−L)/L을 직접 계산한다.",
    "ref_url": "https://www.nfa.go.kr",
    "fig": "<svg viewBox=\"0 0 560 146\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" font-family=\"sans-serif\"><text x=\"222\" y=\"20.0\" font-size=\"14\" text-anchor=\"end\" fill=\"#ff4d7d\" font-weight=\"700\">아세틸렌</text><rect x=\"230\" y=\"2\" width=\"240.0\" height=\"26\" rx=\"4\" fill=\"#ff4d7d\" fill-opacity=\"0.55\" stroke=\"#ff4d7d\" stroke-width=\"1.2\"/><text x=\"478.0\" y=\"20.0\" font-size=\"14\" text-anchor=\"start\" fill=\"#ff4d7d\" font-weight=\"700\">31.4</text><text x=\"222\" y=\"56.0\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\">수소</text><rect x=\"230\" y=\"38\" width=\"135.7\" height=\"26\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"373.6687898089172\" y=\"56.0\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">17.75</text><text x=\"222\" y=\"92.0\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\">프로판</text><rect x=\"230\" y=\"74\" width=\"26.9\" height=\"26\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"264.90445859872614\" y=\"92.0\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">3.52</text><text x=\"222\" y=\"128.0\" font-size=\"14\" text-anchor=\"end\" fill=\"currentColor\">메탄</text><rect x=\"230\" y=\"110\" width=\"15.3\" height=\"26\" rx=\"4\" fill=\"currentColor\" fill-opacity=\"0.22\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"253.28662420382165\" y=\"128.0\" font-size=\"14\" text-anchor=\"start\" fill=\"currentColor\">2</text></svg>"
   },
@@ -149,7 +149,7 @@
     "95.2m³"
    ],
    "answer": 2,
-   "explain": "정답은 3번이다. 프로판 2m³의 완전연소에 필요한 이론 공기량은 약 47.6m³이다.\n반응식 C3H8 + 5O2 → 3CO2 + 4H2O에서 프로판 1m³에 산소 5m³가 필요하므로 2m³에는 산소 10m³가 필요하다. 공기 중 산소가 21%이므로 공기량은 10 ÷ 0.21 ≈ 47.62m³이다(파이썬 검증).\n1번: 10.0m³는 산소량이며 공기량이 아니다.\n2번: 23.8m³는 프로판 1m³에 필요한 공기량(5 ÷ 0.21)이다.\n4번: 95.2m³는 프로판 4m³에 필요한 공기량이다.\n함정: 산소량과 공기량을 구분하고 프로판 부피를 곱하는 순서를 지켜야 한다.",
+   "explain": "정답은 3번이다. 프로판 2m³의 완전연소에 필요한 이론 공기량은 약 47.6m³이다.\n반응식 C3H8 + 5O2 → 3CO2 + 4H2O에서 프로판 1m³에 산소 5m³가 필요하므로 2m³에는 산소 10m³가 필요하다. 공기 중 산소가 21%이므로 공기량은 10 ÷ 0.21 ≈ 47.62m³이다.\n1번: 10.0m³는 산소량이며 공기량이 아니다.\n2번: 23.8m³는 프로판 1m³에 필요한 공기량(5 ÷ 0.21)이다.\n4번: 95.2m³는 프로판 4m³에 필요한 공기량이다.\n함정: 산소량과 공기량을 구분하고 프로판 부피를 곱하는 순서를 지켜야 한다.",
    "ref_url": "https://www.nfa.go.kr",
    "fig": "<svg viewBox=\"0 0 560 156\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" font-family=\"sans-serif\"><rect x=\"2\" y=\"2\" width=\"556\" height=\"36\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"280.0\" y=\"25.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">C3H8 + 5O2 → 3CO2 + 4H2O</text><path d=\"M280.0 40 L280.0 57 M275.0 51 L280.0 57 L285.0 51\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><rect x=\"2\" y=\"60\" width=\"556\" height=\"36\" rx=\"6\" fill=\"currentColor\" fill-opacity=\"0.05\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"280.0\" y=\"83.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">프로판 2m³에 산소 2×5 = 10m³</text><path d=\"M280.0 98 L280.0 115 M275.0 109 L280.0 115 L285.0 109\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/><rect x=\"2\" y=\"118\" width=\"556\" height=\"36\" rx=\"6\" fill=\"#ff4d7d\" fill-opacity=\"0.14\" stroke=\"#ff4d7d\" stroke-width=\"2\"/><text x=\"280.0\" y=\"141.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">공기량 10 ÷ 0.21 ≈ 47.6m³</text></svg>"
   },
@@ -171,10 +171,10 @@
     "672 kJ",
     "4,520 kJ",
     "5,192 kJ",
-    "6,000 kJ"
+    "5,360 kJ"
    ],
    "answer": 2,
-   "explain": "정답은 3번이다. 현열 672kJ과 증발잠열 4,520kJ을 더한 5,192kJ이다.\n물 2kg을 20℃에서 100℃로 올리는 현열은 2×4.2×80 = 672kJ, 100℃의 물 2kg을 수증기로 바꾸는 잠열은 2×2,260 = 4,520kJ이며 합은 5,192kJ이다(파이썬 검증).\n1번: 672kJ은 현열만 계산한 값이다.\n2번: 4,520kJ은 잠열만 계산한 값이다.\n4번: 6,000kJ은 계산 결과와 맞지 않는다.\n함정: 100℃까지 가열하는 현열과 상변화에 드는 잠열을 모두 더해야 한다.",
+   "explain": "정답은 3번이다. 현열 672kJ과 증발잠열 4,520kJ을 더한 5,192kJ이다.\n물 2kg을 20℃에서 100℃로 올리는 현열은 2×4.2×80 = 672kJ, 100℃의 물 2kg을 수증기로 바꾸는 잠열은 2×2,260 = 4,520kJ이며 합은 5,192kJ이다.\n1번: 672kJ은 현열만 계산한 값이다.\n2번: 4,520kJ은 잠열만 계산한 값이다.\n4번: 5,360kJ은 온도 차를 80℃가 아니라 100℃로 계산한 값이다.\n함정: 100℃까지 가열하는 현열과 상변화에 드는 잠열을 모두 더해야 한다.",
    "ref_url": "https://www.nfa.go.kr",
    "fig": "<svg viewBox=\"0 0 544 140\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" font-family=\"sans-serif\"><rect x=\"2\" y=\"2\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"102.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">단계</text><text x=\"297.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">계산</text><text x=\"467.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">열량</text><rect x=\"2\" y=\"36\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"102.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">현열(20→100℃)</text><text x=\"297.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">2×4.2×80</text><text x=\"467.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">672 kJ</text><rect x=\"2\" y=\"70\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"102.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">증발잠열</text><text x=\"297.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">2×2,260</text><text x=\"467.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">4,520 kJ</text><rect x=\"2\" y=\"104\" width=\"540\" height=\"34\" fill=\"#ff4d7d\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"102.0\" y=\"126.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">합계</text><text x=\"297.0\" y=\"126.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\"></text><text x=\"467.0\" y=\"126.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">5,192 kJ</text></svg>"
   },
@@ -183,12 +183,12 @@
    "choices": [
     "3",
     "4",
-    "5",
-    "6"
+    "8",
+    "1.6"
    ],
    "answer": 1,
-   "explain": "정답은 2번이다. 지정수량 배수의 합은 4이다.\n위험물안전관리법 시행령 별표 1은 제4류 위험물의 지정수량을 제1석유류 비수용성 200리터, 제2석유류 비수용성 1,000리터 등으로 정한다. 휘발유는 제1석유류, 경유는 제2석유류이다. 휘발유 600÷200 = 3, 경유 1,000÷1,000 = 1이므로 합은 4이다(파이썬 검증).\n1번: 3은 휘발유의 배수만 구한 값이다.\n3번: 5는 계산 결과와 맞지 않는다.\n4번: 6은 계산 결과와 맞지 않는다.\n함정: 품목별 지정수량이 다르므로 리터를 합산(1,600L)해 나누지 말고 배수를 각각 구해 더한다.",
-   "ref_url": "https://www.law.go.kr/법령/위험물안전관리법",
+   "explain": "정답은 2번이다. 지정수량 배수의 합은 4이다.\n위험물안전관리법 시행령 별표 1은 제4류 위험물의 지정수량을 제1석유류 비수용성 200리터, 제2석유류 비수용성 1,000리터 등으로 정한다. 휘발유는 제1석유류, 경유는 제2석유류이다. 휘발유 600÷200 = 3, 경유 1,000÷1,000 = 1이므로 합은 4이다.\n1번: 3은 휘발유의 배수만 구한 값이다.\n3번: 8은 수량의 합 1,600L를 200L로 나눈 값이다.\n4번: 1.6은 수량의 합 1,600L를 1,000L로 나눈 값이다.\n함정: 품목별 지정수량이 다르므로 리터를 합산(1,600L)해 나누지 말고 배수를 각각 구해 더한다.",
+   "ref_url": "https://www.law.go.kr/법령/위험물안전관리법시행령",
    "fig": "<svg viewBox=\"0 0 544 140\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" font-family=\"sans-serif\"><rect x=\"2\" y=\"2\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"77.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">품목</text><text x=\"217.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">저장량</text><text x=\"357.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">지정수량</text><text x=\"487.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">배수</text><rect x=\"2\" y=\"36\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"77.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">휘발유</text><text x=\"217.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">600L</text><text x=\"357.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">200L</text><text x=\"487.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">3</text><rect x=\"2\" y=\"70\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"77.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">경유</text><text x=\"217.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">1,000L</text><text x=\"357.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">1,000L</text><text x=\"487.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">1</text><rect x=\"2\" y=\"104\" width=\"540\" height=\"34\" fill=\"#ff4d7d\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"77.0\" y=\"126.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">합계</text><text x=\"217.0\" y=\"126.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\"></text><text x=\"357.0\" y=\"126.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\"></text><text x=\"487.0\" y=\"126.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">4</text></svg>"
   },
   {
@@ -201,7 +201,7 @@
    ],
    "answer": 0,
    "explain": "정답은 1번이다. 인화점 21℃ 이상 70℃ 미만인 인화성 액체는 제2석유류이므로 45℃는 제2석유류이다.\n위험물안전관리법 시행령 별표 1 비고는 제1석유류를 인화점 섭씨 21도 미만, 제2석유류를 21도 이상 70도 미만, 제3석유류를 70도 이상 200도 미만, 제4석유류를 200도 이상 250도 미만으로 정한다.\n2번: 제1석유류는 인화점이 21℃ 미만이다. 45℃는 이 범위를 넘는다.\n3번: 제3석유류는 인화점이 70℃ 이상이다. 45℃는 이에 못 미친다.\n4번: 제4석유류는 인화점이 200℃ 이상이다.\n함정: 수용성·비수용성 구분은 지정수량을 가르는 기준이고 석유류 분류는 인화점으로 한다.",
-   "ref_url": "https://www.law.go.kr/법령/위험물안전관리법",
+   "ref_url": "https://www.law.go.kr/법령/위험물안전관리법시행령",
    "fig": "<svg viewBox=\"0 0 544 174\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" font-family=\"sans-serif\"><rect x=\"2\" y=\"2\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"102.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">분류</text><text x=\"372.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">인화점</text><rect x=\"2\" y=\"36\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"102.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">제1석유류</text><text x=\"372.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">21℃ 미만</text><rect x=\"2\" y=\"70\" width=\"540\" height=\"34\" fill=\"#ff4d7d\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"102.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">제2석유류</text><text x=\"372.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">21℃ 이상 70℃ 미만</text><rect x=\"2\" y=\"104\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"102.0\" y=\"126.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">제3석유류</text><text x=\"372.0\" y=\"126.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">70℃ 이상 200℃ 미만</text><rect x=\"2\" y=\"138\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"102.0\" y=\"160.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">제4석유류</text><text x=\"372.0\" y=\"160.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">200℃ 이상 250℃ 미만</text></svg>"
   },
   {
@@ -209,12 +209,12 @@
    "choices": [
     "제2류 - 산화성 고체",
     "제5류 - 인화성 액체",
-    "제3류 - 자연발화성 물질 및 금수성 물질",
+    "제3류 - 금수성물질",
     "제1류 - 가연성 고체"
    ],
    "answer": 2,
    "explain": "정답은 3번이다. 제3류 위험물은 자연발화성물질 및 금수성물질이다.\n위험물안전관리법 시행령 별표 1은 제1류 산화성 고체, 제2류 가연성 고체, 제3류 자연발화성물질 및 금수성물질, 제4류 인화성 액체, 제5류 자기반응성물질, 제6류 산화성 액체로 구분한다.\n1번: 제2류는 가연성 고체이다. 산화성 고체는 제1류이다.\n2번: 제5류는 자기반응성물질이다. 인화성 액체는 제4류이다.\n4번: 제1류는 산화성 고체이다. 가연성 고체는 제2류이다.\n함정: 제1류와 제2류, 제4류와 제5류의 성질을 서로 바꿔 놓은 보기이다.",
-   "ref_url": "https://www.law.go.kr/법령/위험물안전관리법",
+   "ref_url": "https://www.law.go.kr/법령/위험물안전관리법시행령",
    "fig": "<svg viewBox=\"0 0 544 242\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" font-family=\"sans-serif\"><rect x=\"2\" y=\"2\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"62.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">유별</text><text x=\"332.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">성질</text><rect x=\"2\" y=\"36\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"62.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">제1류</text><text x=\"332.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">산화성 고체</text><rect x=\"2\" y=\"70\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"62.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">제2류</text><text x=\"332.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">가연성 고체</text><rect x=\"2\" y=\"104\" width=\"540\" height=\"34\" fill=\"#ff4d7d\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"62.0\" y=\"126.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">제3류</text><text x=\"332.0\" y=\"126.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">자연발화성물질 및 금수성물질</text><rect x=\"2\" y=\"138\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"62.0\" y=\"160.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">제4류</text><text x=\"332.0\" y=\"160.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">인화성 액체</text><rect x=\"2\" y=\"172\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"62.0\" y=\"194.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">제5류</text><text x=\"332.0\" y=\"194.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">자기반응성물질</text><rect x=\"2\" y=\"206\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"62.0\" y=\"228.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">제6류</text><text x=\"332.0\" y=\"228.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">산화성 액체</text></svg>"
   },
   {
@@ -253,7 +253,7 @@
    ],
    "answer": 0,
    "explain": "정답은 1번이다. 제연설비는 소화활동설비에 속한다.\n소방시설 설치 및 관리에 관한 법률 제2조 제1항 제1호는 소방시설을 소화설비, 경보설비, 피난구조설비, 소화용수설비, 그 밖에 소화활동설비로 구분한다. 같은 법 시행령 별표 1은 소화활동설비를 제연설비, 연결송수관설비, 연결살수설비, 비상콘센트설비, 무선통신보조설비, 연소방지설비로 정한다.\n2번: 소화설비는 물 또는 소화약제로 소화하는 설비(소화기구, 옥내소화전설비 등)이다.\n3번: 경보설비는 화재 발생 사실을 통보하는 설비이다.\n4번: 피난구조설비는 피난하기 위하여 사용하는 기구·설비이다.\n함정: 제연설비는 소화설비로 오인하기 쉽지만 화재 진압이나 인명구조 활동을 돕는 소화활동설비이다.",
-   "ref_url": "https://www.law.go.kr/법령/소방시설설치및관리에관한법률",
+   "ref_url": "https://www.law.go.kr/행정규칙/제연설비의화재안전성능기준(NFPC501)/제1조",
    "fig": "<svg viewBox=\"0 0 544 208\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" font-family=\"sans-serif\"><rect x=\"2\" y=\"2\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"87.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">소방시설 분류</text><text x=\"357.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">예</text><rect x=\"2\" y=\"36\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"87.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">소화설비</text><text x=\"357.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">소화기구·옥내소화전·스프링클러</text><rect x=\"2\" y=\"70\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"87.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">경보설비</text><text x=\"357.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">자동화재탐지설비·비상벨</text><rect x=\"2\" y=\"104\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"87.0\" y=\"126.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">피난구조설비</text><text x=\"357.0\" y=\"126.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">피난사다리·완강기·유도등</text><rect x=\"2\" y=\"138\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"87.0\" y=\"160.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">소화용수설비</text><text x=\"357.0\" y=\"160.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">상수도소화용수설비·소화수조</text><rect x=\"2\" y=\"172\" width=\"540\" height=\"34\" fill=\"#ff4d7d\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"87.0\" y=\"194.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">소화활동설비</text><text x=\"357.0\" y=\"194.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">제연설비·연결송수관설비</text></svg>"
   },
   {
@@ -293,6 +293,367 @@
    "answer": 2,
    "explain": "정답은 3번이다. 물이 100℃, 1기압에서 수증기로 변하면 부피가 약 1,700배로 팽창한다.\n증기표 값(100℃ 포화수 밀도 약 958.4kg/m³, 포화증기 밀도 약 0.598kg/m³)으로 계산하면 958.4 ÷ 0.598 ≈ 1,603배이며 보기 중 가장 가까운 값이 1,700배이다. 이 팽창으로 수증기가 주변 산소를 밀어내는 것이 질식 효과의 바탕이 된다.\n1번: 170배는 한 자릿수가 작다.\n2번: 540배는 물의 증발잠열 약 540cal/g의 숫자와 혼동한 값이다.\n4번: 17,000배는 한 자릿수가 크다.\n함정: 540은 잠열(cal/g), 1,700은 부피 팽창 배율이라는 서로 다른 수치이다.",
    "ref_url": "https://www.nfa.go.kr"
+  },
+  {
+   "q": "「재난 및 안전관리 기본법」상 사회재난에 해당하는 것은?",
+   "choices": [
+    "황사로 인하여 발생하는 재해",
+    "조류 대발생으로 인하여 발생하는 재해",
+    "일정 규모 이상의 다중운집인파사고 피해",
+    "자연우주물체의 추락으로 인하여 발생하는 재해"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번이다. 같은 법 제3조제1호나목은 화재·붕괴·폭발·교통사고·환경오염사고·다중운집인파사고 등으로 생긴 일정 규모 이상의 피해를 사회재난으로 정한다.\n1번: 황사는 제3조제1호가목의 자연재난이다.\n2번: 조류 대발생은 자연재난에 들어 있다.\n4번: 자연우주물체의 추락·충돌은 자연재난이고, 인공우주물체의 추락·충돌이 사회재난이다.\n함정: 우주물체는 자연이면 자연재난, 인공이면 사회재난으로 갈린다. 미세먼지는 사회재난, 황사는 자연재난이다.",
+   "ref_url": "https://www.law.go.kr/법령/재난및안전관리기본법/제3조"
+  },
+  {
+   "q": "해양에서 발생한 재난의 긴급구조기관에 해당하는 것은?",
+   "choices": [
+    "해양수산부",
+    "해양경찰서",
+    "관할 소방서",
+    "해군본부"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번이다. 「재난 및 안전관리 기본법」 제3조제7호는 긴급구조기관을 소방청·소방본부·소방서로 정하되, 해양에서 발생한 재난은 해양경찰청·지방해양경찰청·해양경찰서로 정한다.\n1번: 같은 호의 긴급구조기관에 들어 있지 않다.\n3번: 소방서는 해양 외에서 발생한 재난의 긴급구조기관이다.\n4번: 같은 호의 긴급구조기관에 들어 있지 않다.\n함정: 긴급구조기관과 긴급구조지원기관을 구분한다. 지원기관은 대통령령으로 따로 정한다.",
+   "ref_url": "https://www.law.go.kr/법령/재난및안전관리기본법/제3조"
+  },
+  {
+   "q": "중앙안전관리위원회에 관한 설명으로 옳은 것은?",
+   "choices": [
+    "재난사태의 선포에 관한 사항을 심의한다.",
+    "행정안전부장관 소속으로 두며 위원장은 소방청장이 된다.",
+    "위원회의 간사는 소방청장이 된다.",
+    "특별재난지역의 선포에 관한 사항은 심의 대상에서 제외된다."
+   ],
+   "answer": 0,
+   "explain": "정답은 1번이다. 「재난 및 안전관리 기본법」 제9조제1항제4호는 재난사태의 선포에 관한 사항을 중앙위원회의 심의 사항으로 정한다.\n2번: 국무총리 소속으로 두고 위원장은 국무총리가 된다.\n3번: 간사는 행정안전부장관이 된다.\n4번: 같은 항 제5호가 특별재난지역의 선포에 관한 사항도 심의 사항으로 정한다.\n함정: 위원장은 국무총리, 간사는 행정안전부장관이다. 중앙재난안전대책본부의 본부장이 행정안전부장관인 점과 섞지 않는다.",
+   "ref_url": "https://www.law.go.kr/법령/재난및안전관리기본법/제9조"
+  },
+  {
+   "q": "시·군·구긴급구조통제단의 단장은?",
+   "choices": [
+    "시장·군수·구청장",
+    "소방본부장",
+    "경찰서장",
+    "소방서장"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번이다. 「재난 및 안전관리 기본법」 제50조제2항은 시·도긴급구조통제단의 단장은 소방본부장이, 시·군·구긴급구조통제단의 단장은 소방서장이 된다고 정한다.\n1번: 시·군·구재난안전대책본부의 본부장이다(제16조제2항).\n2번: 시·도긴급구조통제단의 단장이다.\n3번: 현장의 치안활동에 관하여 협의하는 상대이지 단장이 아니다(제52조제1항).\n함정: 대책본부장은 지방자치단체의 장, 통제단장은 소방기관의 장이다.",
+   "ref_url": "https://www.law.go.kr/법령/재난및안전관리기본법/제50조"
+  },
+  {
+   "q": "행정안전부장관의 재난사태 선포에 관한 설명으로 옳은 것은?",
+   "choices": [
+    "심의 없이 선포한 뒤 승인을 받지 못하더라도 재난사태는 30일 동안 효력을 유지한다.",
+    "긴급하면 중앙위원회의 심의를 거치지 않고 먼저 선포할 수 있다.",
+    "재난사태는 행정안전부장관만 선포할 수 있고 시·도지사는 어떠한 경우에도 선포할 수 없다.",
+    "재난이 실제로 발생한 뒤에만 선포할 수 있다."
+   ],
+   "answer": 1,
+   "explain": "정답은 2번이다. 「재난 및 안전관리 기본법」 제36조제1항 단서는 심의를 거칠 시간적 여유가 없다고 인정하는 경우 심의 없이 선포할 수 있게 하고, 제2항은 지체 없이 중앙위원회의 승인을 받도록 정한다.\n1번: 승인을 받지 못하면 선포된 재난사태를 즉시 해제하여야 한다(제36조제2항).\n3번: 시·도지사도 시·도위원회의 심의를 거쳐 관할 구역에 재난사태를 선포할 수 있다(제36조제3항).\n4번: 재난이 발생할 우려가 있는 경우에도 선포할 수 있다.\n함정: 재난사태는 행정안전부장관 또는 시·도지사가, 특별재난지역은 대통령이 선포한다.",
+   "ref_url": "https://www.law.go.kr/법령/재난및안전관리기본법/제36조"
+  },
+  {
+   "q": "특별재난지역의 선포에 관한 설명으로 옳은 것은?",
+   "choices": [
+    "중앙안전관리위원회의 위원장이 심의 결과에 따라 직접 선포한다.",
+    "지역대책본부장은 대통령에게 직접 선포를 건의하여야 한다.",
+    "건의를 받은 대통령이 선포할 수 있다.",
+    "어떠한 경우에도 중앙위원회의 심의를 거치지 않고는 선포를 건의할 수 없다."
+   ],
+   "answer": 2,
+   "explain": "정답은 3번이다. 「재난 및 안전관리 기본법」 제60조제4항은 중앙대책본부장의 건의를 받은 대통령이 해당 지역을 특별재난지역으로 선포할 수 있다고 정한다.\n1번: 선포는 대통령이 한다. 위원회는 건의에 앞서 심의한다.\n2번: 지역대책본부장은 중앙대책본부장에게 선포 건의를 요청할 수 있다(제60조제5항).\n4번: 대규모 인명피해 등 시급한 경우에는 심의를 거치지 않고 건의할 수 있다(제60조제2항).\n함정: 요청은 지역대책본부장, 건의는 중앙대책본부장, 선포는 대통령이다.",
+   "ref_url": "https://www.law.go.kr/법령/재난및안전관리기본법/제60조"
+  },
+  {
+   "q": "재난 위기경보를 낮은 단계부터 바르게 나열한 것은?",
+   "choices": [
+    "관심 → 주의 → 경계 → 심각",
+    "주의 → 관심 → 경계 → 심각",
+    "관심 → 경계 → 주의 → 심각",
+    "관심 → 주의 → 심각 → 경계"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번이다. 「재난 및 안전관리 기본법」 제38조제2항은 위기경보를 관심·주의·경계·심각으로 구분할 수 있다고 정한다.\n2번: 관심이 주의보다 낮은 단계이다.\n3번: 주의가 경계보다 낮은 단계이다.\n4번: 심각이 가장 높은 단계이다.\n함정: 심각 경보를 발령하거나 해제할 때에는 재난관리주관기관의 장이 행정안전부장관과 사전에 협의하는 것이 원칙이다.",
+   "ref_url": "https://www.law.go.kr/법령/재난및안전관리기본법/제38조"
+  },
+  {
+   "q": "국가적 차원에서 관리가 필요한 재난에 대하여 재난관리 체계와 관계 기관의 임무·역할을 규정한 문서는?",
+   "choices": [
+    "위기대응 실무매뉴얼",
+    "현장조치 행동매뉴얼",
+    "시·군·구안전관리계획",
+    "위기관리 표준매뉴얼"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번이다. 「재난 및 안전관리 기본법」 제34조의5제1항제1호의 정의이며, 재난관리주관기관의 장이 작성한다.\n1번: 실제 재난대응에 필요한 조치사항과 절차를 규정한 문서이다(제2호).\n2번: 현장에서 임무를 직접 수행하는 기관의 행동조치 절차를 수록한 문서이다(제3호).\n3번: 시·군·구 단위의 안전관리계획이며 위기관리 매뉴얼의 종류가 아니다.\n함정: 표준(체계와 역할) → 실무(조치사항과 절차) → 현장조치(행동 절차) 순으로 구체화된다.",
+   "ref_url": "https://www.law.go.kr/법령/재난및안전관리기본법/제34조의5"
+  },
+  {
+   "q": "재난이 발생하였을 때 지역통제단장이 하여야 하는 응급조치에 해당하는 것은?",
+   "choices": [
+    "피해시설의 응급복구 및 방역",
+    "경보의 발령 또는 피난의 권고",
+    "현장지휘통신체계의 확보",
+    "급수 수단과 긴급피난처의 확보"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번이다. 「재난 및 안전관리 기본법」 제37조제1항 단서는 지역통제단장이 진화에 관한 응급조치, 긴급수송 및 구조 수단의 확보, 현장지휘통신체계의 확보만 하도록 정한다.\n1번: 제3호의 조치로서 시장·군수·구청장이 한다.\n2번: 제1호의 조치로서 시장·군수·구청장이 한다.\n4번: 제5호의 조치로서 시장·군수·구청장이 한다.\n함정: 지역통제단장의 응급조치는 진화, 수송·구조 수단, 현장지휘통신 세 가지로 좁혀져 있다.",
+   "ref_url": "https://www.law.go.kr/법령/재난및안전관리기본법/제37조"
+  },
+  {
+   "q": "「소방기본법」상 생활안전활동에 해당하는 것은?",
+   "choices": [
+    "산불에 대한 예방·진압 등 지원활동",
+    "단전사고 시 비상전원 또는 조명의 공급",
+    "자연재해에 따른 급수·배수 및 제설 등 지원활동",
+    "공연 등 각종 행사 시 사고에 대비한 근접대기"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번이다. 「소방기본법」 제16조의3제1항제4호의 생활안전활동이다.\n1번: 제16조의2의 소방지원활동이다.\n3번: 제16조의2의 소방지원활동이다.\n4번: 제16조의2의 소방지원활동이다.\n함정: 소방지원활동은 「하게 할 수 있다」, 생활안전활동은 「하게 하여야 한다」로 규정되어 있다.",
+   "ref_url": "https://www.law.go.kr/법령/소방기본법/제16조의3"
+  },
+  {
+   "q": "「소방기본법」상 소방대상물에 해당하지 않는 것은?",
+   "choices": [
+    "산림",
+    "차량",
+    "선박 건조 구조물",
+    "항해 중인 선박"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번이다. 「소방기본법」 제2조제1호는 선박 가운데 항구에 매어둔 선박만 소방대상물로 정한다.\n1번: 제2조제1호에 들어 있다.\n2번: 제2조제1호에 들어 있다.\n3번: 제2조제1호에 들어 있다.\n함정: 선박은 항구에 매어 두었는지에 따라 달라지고, 선박 건조 구조물은 그대로 포함된다.",
+   "ref_url": "https://www.law.go.kr/법령/소방기본법/제2조"
+  },
+  {
+   "q": "화재와 관계되는 물건의 성분·성질 등에 대하여 과학적 방법으로 필요한 실험을 하고 그 결과를 근거로 화재원인을 밝히는 자료를 얻는 것은?",
+   "choices": [
+    "감정",
+    "감식",
+    "초진",
+    "재발화감시"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번이다. 「화재조사 및 보고규정」 제2조제1항제2호의 정의이다.\n2번: 전문 지식과 경험을 활용하여 주로 시각에 의한 종합적인 판단으로 사실관계를 규명하는 것이다.\n3번: 소화활동으로 화재확대의 위험이 현저하게 줄어들거나 없어진 상태이다.\n4번: 진화 후 화재가 재발되지 않도록 일정 시간 감시하는 것이다.\n함정: 감식은 주로 눈으로 하는 종합 판단, 감정은 실험이다.",
+   "ref_url": "https://www.law.go.kr/행정규칙/화재조사및보고규정/제2조"
+  },
+  {
+   "q": "화재현장에서 부상을 당한 사람이 60시간 뒤에 사망하였다. 화재조사에서의 처리로 옳은 것은?",
+   "choices": [
+    "24시간이 지났으므로 부상자 가운데 중상으로 분류한다.",
+    "당해 화재로 인한 사망으로 본다.",
+    "48시간이 지났으므로 사상자에서 제외한다.",
+    "현장에서 사망하지 않았으므로 부상자로만 분류한다."
+   ],
+   "answer": 1,
+   "explain": "정답은 2번이다. 「화재조사 및 보고규정」 제13조는 화재현장에서 부상을 당한 후 72시간 이내에 사망한 경우 당해 화재로 인한 사망으로 본다고 정한다.\n1번: 기준은 24시간이 아니라 72시간이다.\n3번: 기준은 48시간이 아니라 72시간이며, 부상자도 사상자에 들어간다.\n4번: 72시간 이내에 사망하면 현장에서 사망하지 않았더라도 사망으로 본다.\n함정: 60시간과 72시간을 견주면 된다. 중상은 3주 이상의 입원치료를 필요로 하는 부상이다.",
+   "ref_url": "https://www.law.go.kr/행정규칙/화재조사및보고규정/제13조"
+  },
+  {
+   "q": "건물 입체면적의 65%가 소실되었고, 남은 부분은 보수하여도 재사용할 수 없다. 소실정도는?",
+   "choices": [
+    "반소",
+    "부분소",
+    "전소",
+    "즉소"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번이다. 「화재조사 및 보고규정」 제16조제1항제1호는 70% 미만이라도 잔존부분을 보수하여도 재사용이 불가능한 것을 전소로 정한다.\n1번: 30% 이상 70% 미만이 소실된 경우이지만, 남은 부분을 재사용할 수 없으면 전소이다.\n2번: 전소와 반소에 해당하지 않는 경우이다.\n4번: 같은 조가 정한 소실정도의 구분에 없다.\n함정: 비율만 보고 반소로 고르기 쉽다. 재사용할 수 있는지까지 확인한다.",
+   "ref_url": "https://www.law.go.kr/행정규칙/화재조사및보고규정/제16조"
+  },
+  {
+   "q": "발화지점이 한 곳인 화재가 두 소방서의 관할구역에 걸쳐 번졌고, 발화지점은 A소방서 관할로 확인되었다. 화재건수의 산정으로 옳은 것은?",
+   "choices": [
+    "두 소방서가 각각 1건씩 모두 2건으로 산정한다.",
+    "A소방서의 1건으로 산정한다.",
+    "화재피해금액이 큰 관할구역 소방서의 1건으로 산정한다.",
+    "먼저 도착한 소방대가 속한 소방서의 1건으로 산정한다."
+   ],
+   "answer": 1,
+   "explain": "정답은 2번이다. 「화재조사 및 보고규정」 제10조제3호는 발화지점이 속한 소방서에서 1건의 화재로 산정한다고 정한다.\n1번: 발화지점이 한 곳이면 1건의 화재이다.\n3번: 발화지점을 확인하기 어려운 경우의 기준이다.\n4번: 도착 순서는 산정 기준이 아니다.\n함정: 발화지점이 확인되면 그 관할, 확인이 어려우면 피해금액이 큰 관할이다.",
+   "ref_url": "https://www.law.go.kr/행정규칙/화재조사및보고규정/제10조"
+  },
+  {
+   "q": "방화 혐의로 수사의 대상이 된 화재현장에 통제구역을 설정하는 사람은?",
+   "choices": [
+    "관할 경찰서장",
+    "관할 소방서장",
+    "시장·군수·구청장",
+    "화재합동조사단장"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번이다. 「소방의 화재조사에 관한 법률」 제8조제1항 단서는 방화 또는 실화의 혐의로 수사의 대상이 된 경우 관할 경찰서장 또는 해양경찰서장이 통제구역을 설정한다고 정한다.\n2번: 수사의 대상이 아닌 화재현장에서 통제구역을 설정할 수 있는 사람이다.\n3번: 같은 조의 설정권자가 아니다.\n4번: 같은 조의 설정권자가 아니다.\n함정: 원칙은 소방관서장, 방화·실화 혐의로 수사 대상이 되면 경찰서장이다.",
+   "ref_url": "https://www.law.go.kr/법령/소방의화재조사에관한법률/제8조"
+  },
+  {
+   "q": "유수검지장치 2차 측 배관에 압축공기나 질소를 채우고 폐쇄형헤드를 부착한 스프링클러설비는?",
+   "choices": [
+    "습식스프링클러설비",
+    "일제살수식스프링클러설비",
+    "준비작동식스프링클러설비",
+    "건식스프링클러설비"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번이다. 「스프링클러설비의 화재안전성능기준(NFPC 103)」 제3조의 정의이다. 헤드가 개방되어 압축공기 등이 방출되면 1차 측의 수압으로 유수검지장치가 작동한다.\n1번: 폐쇄형헤드까지 배관 안에 항상 물이 가압되어 있다.\n2번: 개방형헤드를 쓰고 2차 측은 대기압으로 둔다.\n3번: 2차 측은 대기압 또는 저압이고 감지기의 작동으로 밸브가 개방된다.\n함정: 2차 측에 무엇이 차 있는지와 헤드가 폐쇄형인지 개방형인지를 함께 본다.",
+   "ref_url": "https://www.law.go.kr/행정규칙/스프링클러설비의화재안전성능기준(NFPC103)/제3조"
+  },
+  {
+   "q": "펌프와 발포기의 중간에 설치된 벤추리관의 벤추리작용만으로 포 소화약제를 흡입·혼합하는 방식은?",
+   "choices": [
+    "펌프 프로포셔너방식",
+    "프레셔 프로포셔너방식",
+    "라인 프로포셔너방식",
+    "프레셔사이드 프로포셔너방식"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번이다. 「포소화설비의 화재안전성능기준(NFPC 105)」 제3조의 정의이다.\n1번: 펌프의 토출관과 흡입관 사이에 설치한 흡입기로 물의 일부를 보내 혼합한다.\n2번: 벤추리작용에 더하여 펌프 가압수가 약제 저장탱크에 주는 압력도 이용한다.\n4번: 압입용펌프로 포 소화약제를 압입시켜 혼합한다.\n함정: 벤추리만이면 라인, 벤추리와 탱크 압력이면 프레셔, 압입용펌프가 따로 있으면 프레셔사이드이다.",
+   "ref_url": "https://www.law.go.kr/행정규칙/포소화설비의화재안전성능기준(NFPC105)/제3조"
+  },
+  {
+   "q": "불활성기체소화약제의 기본성분이 되는 원소에 해당하지 않는 것은?",
+   "choices": [
+    "브롬",
+    "헬륨",
+    "아르곤",
+    "질소"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번이다. 「할로겐화합물 및 불활성기체소화설비의 화재안전성능기준(NFPC 107A)」 제3조는 브롬을 할로겐화합물소화약제의 원소로 정한다.\n2번: 불활성기체소화약제의 기본성분이다.\n3번: 불활성기체소화약제의 기본성분이다.\n4번: 질소가스는 불활성기체소화약제의 기본성분이다.\n함정: 헬륨·네온·아르곤·질소는 불활성기체, 불소·염소·브롬·요오드는 할로겐화합물이다.",
+   "ref_url": "https://www.law.go.kr/행정규칙/할로겐화합물및불활성기체소화설비의화재안전성능기준(NFPC107A)/제3조"
+  },
+  {
+   "q": "이산화탄소소화설비 기준에서 심부화재에 해당하는 것은?",
+   "choices": [
+    "휘발유의 표면에서 연소하는 화재",
+    "종이 더미 내부에서 연소하는 화재",
+    "프로판가스가 누출되어 연소하는 화재",
+    "바닥에 흘러나온 등유가 연소하는 화재"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번이다. 「이산화탄소소화설비의 화재안전성능기준(NFPC 106)」 제3조는 종이·목재·석탄·섬유류 등 고체가연물의 내부에서 연소하는 화재를 심부화재로 정한다.\n1번: 가연성액체의 표면에서 연소하는 표면화재이다.\n3번: 가연성가스의 표면화재이다.\n4번: 가연성액체의 표면화재이다.\n함정: 고체의 내부에서 타면 심부화재, 액체·기체의 표면에서 타면 표면화재이다.",
+   "ref_url": "https://www.law.go.kr/행정규칙/이산화탄소소화설비의화재안전성능기준(NFPC106)/제3조"
+  },
+  {
+   "q": "지정수량 이상의 위험물을 저장소가 아닌 장소에서 임시로 저장할 수 있는 경우는?(시·도의 조례에 따름)",
+   "choices": [
+    "시·도지사에게 신고하고 180일 이내의 기간 동안 저장하는 경우",
+    "소방청장의 허가를 받아 1년 이내의 기간 동안 저장하는 경우",
+    "관할소방서장의 승인으로 90일 이내 저장하는 경우",
+    "안전관리자를 선임하고 기간의 제한 없이 저장하는 경우"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번이다. 「위험물안전관리법」 제5조제2항제1호가 정한 예외이다.\n1번: 신고가 아니라 관할소방서장의 승인이 필요하고 기간은 90일 이내이다.\n2번: 승인하는 사람은 관할소방서장이고 기간은 90일 이내이다.\n4번: 안전관리자의 선임만으로 예외가 되지 않는다.\n함정: 군부대가 군사목적으로 임시 저장하는 경우는 별도의 예외이다(제2호).",
+   "ref_url": "https://www.law.go.kr/법령/위험물안전관리법/제5조"
+  },
+  {
+   "q": "지정수량 미만인 위험물의 저장 또는 취급에 관한 기술상의 기준을 정하는 것은?",
+   "choices": [
+    "시·도의 조례",
+    "대통령령",
+    "행정안전부령",
+    "소방청 고시"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번이다. 「위험물안전관리법」 제4조가 정한 내용이다.\n2번: 위험물의 종류와 지정수량을 정한다(제2조).\n3번: 제조소등의 위치·구조·설비의 기술기준을 정한다(제5조제4항).\n4번: 제4조는 고시가 아니라 조례로 정하도록 한다.\n함정: 지정수량 미만과 임시 저장의 기준은 시·도의 조례로 정한다.",
+   "ref_url": "https://www.law.go.kr/법령/위험물안전관리법/제4조"
+  },
+  {
+   "q": "지정수량이 200L인 위험물 100L와 지정수량이 1,000L인 위험물 600L를 같은 장소에 저장할 때의 설명으로 옳은 것은?",
+   "choices": [
+    "각각 지정수량에 미치지 못하므로 지정수량 미만의 위험물로 본다.",
+    "배수의 합이 0.7이므로 지정수량 미만의 위험물로 본다.",
+    "배수의 합이 3.5이므로 지정수량 이상의 위험물로 본다.",
+    "배수의 합이 1.1이므로 지정수량 이상의 위험물로 본다."
+   ],
+   "answer": 3,
+   "explain": "정답은 4번이다. 「위험물안전관리법」 제5조제5항은 각 수량을 지정수량으로 나누어 얻은 수의 합계가 1 이상이면 지정수량 이상의 위험물로 본다고 정한다. 100÷200 = 0.5, 600÷1,000 = 0.6이고 합은 1.1이다.\n1번: 따로 보지 않고 배수를 더하여 판단한다.\n2번: 수량의 합 700L를 1,000L로 나눈 값이다.\n3번: 수량의 합 700L를 200L로 나눈 값이다.\n함정: 수량을 먼저 더하지 말고 각각의 배수를 구한 뒤 더한다.",
+   "ref_url": "https://www.law.go.kr/법령/위험물안전관리법/제5조"
+  },
+  {
+   "q": "내부 용적이 68L인 이산화탄소 저장용기를 충전비 1.7로 충전할 때 소화약제의 중량은?",
+   "choices": [
+    "115.6kg",
+    "40kg",
+    "45.3kg",
+    "35.8kg"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번이다. 「이산화탄소소화설비의 화재안전성능기준(NFPC 106)」 제3조는 충전비를 용적/중량으로 정한다. 중량은 68 ÷ 1.7 = 40kg이다.\n1번: 68에 1.7을 곱한 값이다.\n3번: 충전비를 1.5로 놓고 계산한 값이다.\n4번: 충전비를 1.9로 놓고 계산한 값이다.\n함정: 충전비는 용적÷중량, 할로겐화합물 등에 쓰는 충전밀도는 중량÷용적이다.",
+   "ref_url": "https://www.law.go.kr/행정규칙/이산화탄소소화설비의화재안전성능기준(NFPC106)/제3조"
+  },
+  {
+   "q": "포 수용액 5L로 포 100L를 만들었다. 팽창비는?",
+   "choices": [
+    "0.05",
+    "95",
+    "20",
+    "500"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번이다. 「포소화설비의 화재안전성능기준(NFPC 105)」 제3조는 팽창비를 최종 발생한 포 체적을 포 발생 전 포 수용액의 체적으로 나눈 값으로 정한다. 100 ÷ 5 = 20이다.\n1번: 수용액의 체적을 포의 체적으로 나눈 값이다.\n2번: 두 체적의 차이다.\n4번: 두 체적을 곱한 값이다.\n함정: 분자는 발생한 포의 체적, 분모는 발생 전 수용액의 체적이다.",
+   "ref_url": "https://www.law.go.kr/행정규칙/포소화설비의화재안전성능기준(NFPC105)/제3조"
+  },
+  {
+   "q": "제1종 분말 소화약제 50kg을 저장하는 용기의 내용적은 분말소화설비 기준에 따라 몇 L인가?",
+   "choices": [
+    "40L",
+    "50L",
+    "62.5L",
+    "100L"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번이다. 「분말소화설비의 화재안전성능기준(NFPC 108)」 제4조제2항제1호는 제1종 분말의 내용적을 1kg당 0.8L로 정한다. 50 × 0.8 = 40L이다.\n2번: 1kg당 1L로 계산한 값이며 제2종·제3종 분말의 기준이다.\n3번: 1kg당 1.25L로 계산한 값이며 제4종 분말의 기준이다.\n4번: 1kg당 2L로 계산한 값이며 기준에 없다.\n함정: 제1종 0.8L, 제2종·제3종 1L, 제4종 1.25L이다.",
+   "ref_url": "https://www.law.go.kr/행정규칙/분말소화설비의화재안전성능기준(NFPC108)/제4조"
+  },
+  {
+   "q": "바닥면적 600㎡인 의료시설에 필요한 소화기구의 능력단위는 최소 몇 단위인가?(면적 기준의 완화와 추가 설치는 고려하지 않음)",
+   "choices": [
+    "3단위",
+    "6단위",
+    "20단위",
+    "12단위"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번이다. 「소화기구 및 자동소화장치의 화재안전성능기준(NFPC 101)」 제4조제1항제2호나목은 의료시설을 바닥면적 50㎡마다 1단위 이상으로 정한다. 600 ÷ 50 = 12이다.\n1번: 200㎡마다 1단위로 계산한 값이다.\n2번: 100㎡마다 1단위로 계산한 값이며 업무시설·판매시설 등의 기준이다.\n3번: 30㎡마다 1단위로 계산한 값이며 위락시설의 기준이다.\n함정: 위락시설 30㎡, 의료시설·장례식장 등 50㎡, 업무시설·공장 등 100㎡, 그 밖은 200㎡이다.",
+   "ref_url": "https://www.law.go.kr/행정규칙/소화기구및자동소화장치의화재안전성능기준(NFPC101)/제4조"
+  },
+  {
+   "q": "표면화재 방호대상물에 전역방출방식 이산화탄소소화설비를 설치한다. 체적과 설계농도로 산출한 양이 200kg이고 자동폐쇄장치가 없는 개구부가 4㎡이면 필요한 저장량은?(개구부 면적은 허용 범위 안임)",
+   "choices": [
+    "200kg",
+    "220kg",
+    "204kg",
+    "240kg"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번이다. 「이산화탄소소화설비의 화재안전성능기준(NFPC 106)」 제5조제1호다목은 표면화재에서 개구부 면적 1㎡당 5kg을 가산하도록 정한다. 200 + 4 × 5 = 220kg이다.\n1번: 개구부에 대한 가산량을 빠뜨린 값이다.\n3번: 1㎡당 1kg을 가산한 값이다.\n4번: 1㎡당 10kg을 가산한 값이며 심부화재의 기준이다.\n함정: 개구부 가산량은 표면화재 5kg, 심부화재 10kg이다.",
+   "ref_url": "https://www.law.go.kr/행정규칙/이산화탄소소화설비의화재안전성능기준(NFPC106)/제5조"
+  },
+  {
+   "q": "이산화탄소를 방출하여 공기 중 산소 농도를 21%에서 14%로 낮추었다. 이때 이산화탄소의 이론 농도는 약 몇 %인가?",
+   "choices": [
+    "7.0%",
+    "50.0%",
+    "33.3%",
+    "66.7%"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번이다. 이산화탄소의 이론 농도는 (21 − 산소 농도) ÷ 21 × 100으로 구한다. (21 − 14) ÷ 21 × 100 ≈ 33.3%이다.\n1번: 산소 농도의 차이(21 − 14)만 구한 값이다.\n2번: 차이 7을 21이 아니라 14로 나눈 값이다.\n4번: 남은 산소의 비율(14 ÷ 21)이다.\n함정: 분모는 처음 산소 농도 21이다.",
+   "ref_url": "https://www.nfa.go.kr"
+  },
+  {
+   "q": "메탄(CH4) 3m³를 완전연소시키는 데 필요한 이론 공기량은 약 몇 m³인가?(공기 중 산소 부피비 21%)",
+   "choices": [
+    "6.0m³",
+    "9.5m³",
+    "14.3m³",
+    "28.6m³"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번이다. CH4 + 2O2 → CO2 + 2H2O에서 메탄 1m³에 산소 2m³가 필요하다. 산소는 3 × 2 = 6m³, 공기는 6 ÷ 0.21 ≈ 28.6m³이다.\n1번: 공기량이 아니라 산소량이다.\n2번: 메탄 1m³에 필요한 공기량(2 ÷ 0.21)이다.\n3번: 산소의 계수 2를 곱하지 않은 값(3 ÷ 0.21)이다.\n함정: 반응식의 산소 계수를 먼저 확인하고 산소량을 0.21로 나눈다.",
+   "ref_url": "https://www.nfa.go.kr"
   }
- ]
+ ],
+ "verified": "2026-12-31 새 문항은 현행 법령·소방청 고시 대조, 계산은 스크립트 검산"
 }

@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-31 14:00",
+ "updated": "2026-12-31 15:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -18096,32 +18096,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/teacher-vs-grade9-grade7-step-pay-gap-2026/",
-   "registered": "2026-12-29",
-   "expires": ""
-  },
-  {
-   "query": "9급·8급·7급 호봉표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/grade9-8-7-step-annual-bonggeup-2026-table/",
-   "registered": "2026-12-29",
-   "expires": ""
-  },
-  {
-   "query": "6급·5급·4급 호봉표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/grade6-5-4-step-bonggeup-2026-table/",
    "registered": "2026-12-29",
    "expires": ""
   },
