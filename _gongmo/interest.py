@@ -19,7 +19,7 @@ FAMILIES = {
     'korhist': ('한국사능력검정', ['korean-history-'], ['korean-history-basic', 'korean-history-advanced']),
     'csat': ('수능', ['csat-'], ['csat-math-1', 'csat-math-2', 'csat-english-vocab']),
     'jeongsi': ('정시·수시 입시', ['jeongsi-', 'susi-'], []),
-    'civil': ('공무원 5·7·9급·PSAT', ['civil-', 'psat-', 'diplomat-'], ['civil-servant-law-basic', 'gov9-public-admin-law-basic', 'admin-law-basic', 'constitution-basic', 'criminal-law-basic']),
+    'civil': ('공무원 5·7·9급·PSAT', ['civil-', 'psat-', 'diplomat-'], ['gov9-korean-basic', 'civil-servant-law-basic', 'gov9-public-admin-law-basic', 'admin-law-basic', 'public-administration-basic', 'constitution-basic', 'criminal-law-basic']),
     'fire': ('소방공무원', ['fire-'], ['fire-science-basic', 'fire-law-basic']),
     'police': ('경찰공무원', ['police-'], ['police-science-basic', 'police-criminal-procedure-basic', 'constitution-basic']),
     'teacher': ('교원임용', ['teacher-'], []),

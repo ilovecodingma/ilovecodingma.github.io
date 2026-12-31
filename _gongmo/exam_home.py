@@ -177,7 +177,7 @@ GOV_EV = [   # (시험, 글 주소, [(날짜, 하는 일)]) 지난 날짜는 자
     ('초등·유치원 임용', 'teacher-exam-2027-elementary-second-round-date-by-region', [('2027-01-06', '2차 시험 시작'), ('2027-01-27', '최종 발표')]),
     ('중등 임용', 'teacher-exam-2027-secondary-second-round-date-by-region', [('2027-01-14', '2차 시험 시작'), ('2027-02-05', '최종 발표')]),
 ]
-GOV_BANK = [('admin-law-basic', '행정법'), ('civil-servant-law-basic', '국가공무원법'), ('gov9-public-admin-law-basic', '공무원법·청렴'), ('criminal-law-basic', '형법'), ('constitution-basic', '헌법'), ('korean-history-advanced', '한국사'), ('police-science-basic', '경찰학'), ('police-criminal-procedure-basic', '형사소송법'),
+GOV_BANK = [('gov9-korean-basic', '국어'), ('admin-law-basic', '행정법'), ('public-administration-basic', '행정학 법령'), ('civil-servant-law-basic', '국가공무원법'), ('gov9-public-admin-law-basic', '공무원법·청렴'), ('criminal-law-basic', '형법'), ('constitution-basic', '헌법'), ('korean-history-advanced', '한국사'), ('police-science-basic', '경찰학'), ('police-criminal-procedure-basic', '형사소송법'),
             ('fire-law-basic', '소방관계법규'), ('fire-science-basic', '소방학'), ('military-civilian-basic', '군무원인사법')]
 GOV_FAM = [('civil', '국가직', ('국가직 9급', '국가직 7급', '국가직 5급')), ('police', '경찰', ('경찰 순경',)), ('fire', '소방', ('소방공무원', '소방간부후보생')), ('milciv', '군무원', ()), ('teacher', '교원 임용', ('초등·유치원 임용', '중등 임용'))]
 GOV_TP = [('일반직', 'sejong', 'civil-servant-pay-2027-salary-table-all-occupations', [('civil-servant-pay-2027-salary-table-all-occupations', '봉급표 1~9급'), ('civil-servant-allowance-2027', '수당 인상'), ('civil-servant-annual-pay-composition-grade9-grade7-2026-calc', '9급·7급 연봉'), ('civil-servant-initial-step-career-recognition-2027-guide', '초임호봉 계산')]),

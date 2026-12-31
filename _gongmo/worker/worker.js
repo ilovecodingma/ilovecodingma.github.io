@@ -361,6 +361,12 @@ export default {
         }
       }
       // ---- 준비실: 공모전별 준비 보드 (2026-10-18 사용자: 공모전 준비할 사람들이 편하게 준비할 공간) ----
+      if (p === '/api/mem' && req.method === 'GET') {   // 2026-12-31 회원 전용 분석 자료(member.py 가 올린 표)
+        const u = await me(req, env); if (!u) return err(req, '로그인하면 볼 수 있습니다.', 401);
+        const k = url.searchParams.get('k') || ''; if (!/^[a-z0-9-]{3,120}:[0-9a-f]{8}$/.test(k)) return err(req, '주소가 맞지 않습니다.');
+        const b = await env.DB.prepare('SELECT body FROM member_data WHERE k = ?').bind(k).first('body');
+        return b ? json(req, { body: b }) : err(req, '자료를 찾지 못했습니다.', 404);
+      }
       if (p === '/api/prep' && req.method === 'GET') {
         const u = await me(req, env); if (!u) return err(req, '로그인이 필요해요.', 401);
         const rows = (await env.DB.prepare('SELECT item_id id, data, updated FROM prep WHERE user_id = ? ORDER BY updated DESC LIMIT 100').bind(u.id).all()).results;

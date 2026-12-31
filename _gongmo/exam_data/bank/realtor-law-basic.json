@@ -8,7 +8,7 @@
   "url": "https://www.law.go.kr",
   "license": "법령은 저작권 보호 대상이 아님(저작권법 제7조), 문항은 직접 작성"
  },
- "updated": "2026-11-20",
+ "updated": "2026-12-31",
  "questions": [
   {
    "q": "공인중개사법령상 용어의 정의에 관한 설명으로 옳지 않은 것은?",
@@ -269,7 +269,7 @@
     "허가구역이 둘 이상의 시·도에 걸쳐 있는 경우에도 시·도지사가 지정한다."
    ],
    "answer": 0,
-   "explain": "정답은 1번이다. 허가구역이 동일한 시·도 안의 일부 지역이면 원칙적으로 시·도지사가 지정한다.\n부동산 거래신고 등에 관한 법률 제10조 제1항 제2호가 이를 정하고(국가가 시행하는 개발사업 등 대통령령으로 정하는 경우에는 국토교통부장관이 지정할 수 있다), 제1호는 둘 이상의 시·도에 걸치면 국토교통부장관이 지정한다고 정한다. 지정기간은 5년 이내(제1항), 지정 시 도시계획위원회의 심의를 거치며(제2항), 효력은 공고한 날부터 5일 후에 발생한다(제5항).\n2번: 지정기간은 10년이 아니라 5년 이내이다.\n3번: 허가구역 지정에는 도시계획위원회의 심의를 거친다.\n4번: 공고한 때 즉시가 아니라 공고한 날부터 5일 후에 효력이 발생한다.\n5번: 둘 이상의 시·도에 걸치면 시·도지사가 아니라 국토교통부장관이 지정한다.\n함정: 5년, 5일, 심의, 지정권자라는 네 요소를 바꿔 놓은 보기이다.",
+   "explain": "정답은 1번이다. 허가구역이 동일한 시·도 안의 일부 지역이면 원칙적으로 시·도지사가 지정한다.\n부동산 거래신고 등에 관한 법률 제10조 제1항 제2호가 이를 정하고(국가가 시행하는 개발사업 등 대통령령으로 정하는 경우와 지가변동률·거래량 등이 대통령령으로 정하는 기준을 충족하는 경우에는 국토교통부장관이 지정할 수 있다), 제1호는 둘 이상의 시·도에 걸치면 국토교통부장관이 지정한다고 정한다. 지정기간은 5년 이내(제1항), 지정 시 도시계획위원회의 심의를 거치며(제2항), 효력은 공고한 날부터 5일 후에 발생한다(제5항).\n2번: 지정기간은 10년이 아니라 5년 이내이다.\n3번: 허가구역 지정에는 도시계획위원회의 심의를 거친다.\n4번: 공고한 때 즉시가 아니라 공고한 날부터 5일 후에 효력이 발생한다.\n5번: 둘 이상의 시·도에 걸치면 시·도지사가 아니라 국토교통부장관이 지정한다.\n함정: 5년, 5일, 심의, 지정권자라는 네 요소를 바꿔 놓은 보기이다.",
    "ref_url": "https://www.law.go.kr/법령/부동산거래신고등에관한법률/제10조",
    "fig": "<svg viewBox=\"0 0 544 106\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" font-family=\"sans-serif\"><rect x=\"2\" y=\"2\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0.2\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"152.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">허가구역의 범위</text><text x=\"422.0\" y=\"24.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" font-weight=\"700\">지정권자</text><rect x=\"2\" y=\"36\" width=\"540\" height=\"34\" fill=\"currentColor\" fill-opacity=\"0\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"152.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">둘 이상의 시·도에 걸침</text><text x=\"422.0\" y=\"58.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\">국토교통부장관</text><rect x=\"2\" y=\"70\" width=\"540\" height=\"34\" fill=\"#ff4d7d\" fill-opacity=\"0.12\" stroke=\"currentColor\" stroke-opacity=\"0.5\" stroke-width=\"1\"/><text x=\"152.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">동일 시·도 안의 일부 지역</text><text x=\"422.0\" y=\"92.0\" font-size=\"14\" text-anchor=\"middle\" fill=\"#ff4d7d\" font-weight=\"700\">시·도지사(원칙)</text></svg>"
   },

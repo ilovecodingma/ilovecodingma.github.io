@@ -24,7 +24,7 @@ CSS = ('<style>.bk{max-width:820px;margin:0 auto;line-height:1.75}.bk h2{margin:
        '.bk #bk-start,.bk #bk-grade,.bk #b-go,.bk #b-wr{background:#4f5bd5;color:#fff;border-color:#4f5bd5}.bk #bk-start:hover,.bk #bk-grade:hover{background:#3f4ab8}'
        '.bk-big{position:relative;min-height:230px;margin:10px 0 18px;overflow:visible}.bk-sc{font-size:72px;font-weight:900;line-height:1;color:#ff4d7d;text-shadow:0 0 24px rgba(255,77,125,.7);transform:rotate(-3deg)}.bk-one{display:inline-block}.bk-rr{position:absolute;right:0;top:-10px;height:230px;width:auto;filter:drop-shadow(0 0 14px rgba(255,60,120,.6))}.bk-bub{position:absolute;right:150px;top:6px;max-width:210px;background:#ff4d7d;color:#fff;font:800 15px/1.3 system-ui,sans-serif;padding:9px 12px;border-radius:8px;font-style:normal;opacity:0;transition:opacity .15s;transform:rotate(-2deg)}'
        '.nts{margin:16px 0;padding:14px 16px;border:1px solid #2a2f4a;border-radius:10px;background:#0f1220}.nts h2{margin:0 0 8px;font-size:20px}.nts-i{margin:0 0 10px}.nts-s{margin:8px 0;border-top:1px solid #23284a;padding-top:8px}.nts-s summary{cursor:pointer;font-weight:800}.nts-b{white-space:pre-line;line-height:1.75}.nts-k{margin:6px 0;padding-left:18px}.nts-k li{margin:3px 0}.nts-r{margin-top:12px;padding:10px 12px;background:#1a1030;border-left:3px solid #ff4d7d}.nts-r ul{margin:6px 0 0;padding-left:18px}'
-       '.bk .rv .ex,.bk details p{white-space:pre-line;display:block;margin:6px 0}.bk .fig{margin:10px 0;padding:10px;background:#0f1220;border:1px solid #2a2f4a;border-radius:8px;overflow-x:auto}.bk .fig svg{max-width:100%;height:auto;color:#e8e8f0}'
+       '.bk .q .qt,.bk .q>p{white-space:pre-line}.bk .rv .ex,.bk details p{white-space:pre-line;display:block;margin:6px 0}.bk .fig{margin:10px 0;padding:10px;background:#0f1220;border:1px solid #2a2f4a;border-radius:8px;overflow-x:auto}.bk .fig svg{max-width:100%;height:auto;color:#e8e8f0}'
        '@keyframes bkTear{0%{transform:none;opacity:1}18%{transform:translate(calc(var(--dx)*.18),-14px) rotate(calc(var(--r)*.3))}100%{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}}@keyframes bkHand{from{transform:translate(110%,-30px) rotate(9deg);opacity:0}to{transform:none;opacity:1}}.bk-half{background:#fff!important;box-shadow:0 4px 14px rgba(0,0,0,.5)}.bk-tearmsg{position:fixed;left:50%;top:40%;z-index:99999;transform:translate(-50%,-50%) rotate(-3deg);padding:12px 20px;background:#ff4d7d;color:#fff;font-size:22px;font-weight:800;border-radius:6px;white-space:nowrap;pointer-events:none;animation:bkMsg 1.5s ease-out forwards}@keyframes bkMsg{0%{opacity:0;transform:translate(-50%,-50%) rotate(-3deg) scale(.7)}12%{opacity:1;transform:translate(-50%,-50%) rotate(-3deg) scale(1.05)}85%{opacity:1}100%{opacity:0}}.bk div.q:nth-child(3n+1){transform:rotate(-.5deg)}.bk div.q:nth-child(3n+2){transform:rotate(.45deg) translateX(3px)}.bk div.q:nth-child(3n){transform:rotate(-.25deg) translateX(-3px)}@media (prefers-reduced-motion:reduce){.bk div.q{transform:none!important}}'
        '@media (prefers-color-scheme:dark){.bk div.q{background:#1a2340;color:#e5e9f5;border-color:#2a3558}.bk div.q .rv{color:#e5e9f5}.bk label.o{background:#131a2e;border-color:#2a3558;color:#e5e9f5}.bk label.o:has(input:checked){background:#26336a}.bk .setup .grp button{background:#1a2340;color:#e5e9f5;border-color:#2a3558}.bk label.ans{background:#0f3d24!important;color:#e5e9f5}.bk label.wr{background:#4a1620!important;color:#e5e9f5}.bk .q,.bk .play button{border-color:#334155;background:transparent;color:inherit}.bk .play .ex{background:#1e293b}}</style>')
 
@@ -201,6 +201,14 @@ qs.forEach(function(b,i){[].forEach.call(b.querySelector('ol.c').children,functi
 bar.lastChild.onclick=function(){reset();box.scrollIntoView()};reset()})();</script>'''
 
 
+def _ref(d, q):
+    u = q.get('ref_url') or ''
+    if d.get('updated', '') < '2026-12-31' or not u.startswith('https://') or len(u.split('/', 3)) < 4 or not u.split('/', 3)[3]:
+        return ''
+    n = next((v for k, v in (('law.go.kr/판례', '판례 원문'), ('law.go.kr', '법 조문'), ('history.go.kr', '국사편찬위원회 자료'), ('encykorea', '한국민족문화대백과사전')) if k in u), '참고 자료')
+    return f'<p class="rf"><a href="{html.escape(u, quote=True)}" target="_blank" rel="nofollow noopener">{n} 보기</a></p>'
+
+
 def pages(page):
     banks = _load()
     if not banks:
@@ -222,10 +230,12 @@ def pages(page):
         note = (('실제 기출의 유형을 참고해 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.'
                  if d.get('method') == 'rework' else '공식 자료를 바탕으로 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.')
                 if d.get('kind') != 'public' else '기관이 재사용을 허용한 기출문제를 이용 조건에 맞춰 실었습니다.')
+        if d.get('intro'):
+            note = E(d['intro']) + ' ' + note
         lst = ''
         for i, q in enumerate(d['questions'], 1):
             lst += (f'<div class="q"><p><b class="n">{i}.</b>{E(q["q"])}</p><ol class="c">' + ''.join(f'<li>{E(c)}</li>' for c in q['choices']) + '</ol>'
-                    f'<details><summary>풀이 보기</summary><p>정답 {q["answer"] + 1}번. {E(q.get("explain", ""))}' + '</p>' + (f'<div class="fig">{q["fig"]}</div>' if q.get('fig') else '') + '</details></div>')
+                    f'<details><summary>풀이 보기</summary><p>{"" if q.get("explain", "").startswith("정답은") else "정답 %d번. " % (q["answer"] + 1)}{E(q.get("explain", ""))}' + '</p>' + _ref(d, q) + (f'<div class="fig">{q["fig"]}</div>' if q.get('fig') else '') + '</details></div>')
         eu = f'/exam/{d["exam_id"]}/' if d.get('exam_id') and os.path.exists(os.path.join(os.path.dirname(HERE), 'exam', d['exam_id'], 'index.html')) else ''
         data = json.dumps({'id': d['id'], 'sec_per_q': _sec(d), 'method': d.get('method', ''), 'questions': [{'q': q['q'], 'choices': q['choices'], 'answer': q['answer'], 'explain': q.get('explain', ''), 'fig': q.get('fig', '')} for q in d['questions']]}, ensure_ascii=False).replace('</', '<' + chr(92) + '/')
         AINOTE = ''
