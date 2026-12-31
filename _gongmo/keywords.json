@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-31 12:00",
+ "updated": "2026-12-31 13:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -18945,7 +18945,7 @@
    "expires": ""
   },
   {
-   "query": "우리은행·SC제일은행 해킹 대응",
+   "query": "은행 개인정보 유출 대처",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -18954,7 +18954,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/woori-bank-hacking-data-leak-check-response/",
-   "registered": "2026-12-17",
+   "registered": "2026-12-31",
    "expires": ""
   },
   {

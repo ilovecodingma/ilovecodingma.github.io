@@ -210,6 +210,7 @@ main .cs-g a{color:var(--tx)}
   .tblw:has(>table.rt),.g-tw:has(>table.rt),div:has(>table.rt){overflow-x:visible;min-width:0}
   /* 2열 표(머리글 없음·정보 표)는 그대로 두되 긴 주소·영문이 칸을 뚫지 않게 */
   main table td,main table th{overflow-wrap:anywhere}
+  main table:not(.rs) td,main table:not(.rs) th{word-break:keep-all;overflow-wrap:break-word!important}
   /* 작은 글씨 바닥: 목록 카드의 항목 이름·사진 설명 */
   main dt{font-size:12.5px!important}
   main figcaption{font-size:12.5px!important}
