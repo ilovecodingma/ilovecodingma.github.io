@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-31 20:00",
+ "updated": "2026-12-31 21:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -11288,7 +11288,7 @@
    "expires": ""
   },
   {
-   "query": "한파특보 기준과 쉼터",
+   "query": "한파특보 기준과 한파쉼터",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -11297,7 +11297,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/cold-wave-warning-criteria-shelter/",
-   "registered": "2026-11-05",
+   "registered": "2026-12-31",
    "expires": ""
   },
   {
