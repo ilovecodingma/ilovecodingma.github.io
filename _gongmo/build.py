@@ -107,11 +107,25 @@ _DEAD_MENU = {'/trend/', '/hot/', '/talk/', '/kw/', '/satire/', '/mag/', '/plaza
 THEMES = [(k_, '고민 해결' if k_ == 'plaza' else n_, i_, c_, '/qa/' if h_ == '/plaza/' else h_, [x_ for x_ in sub_ if x_[0] not in _DEAD_MENU], pre_) for k_, n_, i_, c_, h_, sub_, pre_ in THEMES]
 GUIDE_SUB = [('/money/guide/', '제도 가이드'), ('/guide/', '절차·응모 가이드'), ('/money/tools/', '계산기'), ('/wiki/', '위키')]
 GUIDE_SUB_PX = ('/money/guide/', '/money/tools/', '/qa/')
-GN_MAIN = ('money', 'exam', 'wiki')   # 2026-12-23 애드센스 고도화: 방문의 대부분인 생활 가이드를 맨 앞으로, 주제를 5개로 줄이고 이름을 뜻이 바로 보이게(자기개발·식단·게임은 「전체」에서)
+GN_MAIN = ('exam', 'money')   # 2026-12-23 애드센스 고도화: 방문의 대부분인 생활 가이드를 맨 앞으로, 주제를 5개로 줄이고 이름을 뜻이 바로 보이게(자기개발·식단·게임은 「전체」에서)
 GN_MAIN_1125 = ('park', 'exam', 'issue', 'contest', 'diet', 'wiki')   # 2026-11-25 수험 개편: 시험·이슈·스펙·식단·위키(생활 가이드·보험·세금 등은 위키로)
 GN_MAIN_OLD = ('money', 'issue', 'contest', 'apply')   # 헤더에 항상 보이는 주요 주제(나머지는 「전체」). 2026-11-10 방문 기록 순: 생활 가이드(들어오는 글의 44%) → 이슈 → 공모전 → 지원금. 위키(11월 방문자 5명)는 「전체」로
 GN_HOME = {'park': '/park/', 'money': '/money/guide/', 'issue': '/issue/', 'exam': '/exam/'}
 GN_LABEL = {'park': '자기개발', 'exam': '시험 일정', 'issue': '시험 뉴스', 'contest': '공모전', 'diet': '식단', 'wiki': '위키', 'apply': '지원금<span class="x">·청약</span>', 'money': '제도 가이드'}
+
+
+_PUB = None
+
+
+def _is_public(path):
+    global _PUB
+    if _PUB is None:
+        try:
+            _PUB = {s for s, v in json.load(open(os.path.join(HERE, 'guide_topics.json'), encoding='utf-8'))['map'].items() if v == 'public'}
+        except Exception:
+            _PUB = set()
+    m = re.match(r'/money/guide/([^/]+)/$', path)
+    return path == '/money/guide/t/public/' or bool(m and m[1] in _PUB)
 
 
 def GN_HTML(TH, path=''):
@@ -119,10 +133,14 @@ def GN_HTML(TH, path=''):
     by = {t[0]: t for t in THEMES}
     tl_ = path.startswith('/money/tools/')
     cur = '' if tl_ else TH[0] if TH else ''
-    items = ''.join(f'<a href="{GN_HOME.get(k, by[k][4])}"{" class=on aria-current=page" if k == cur else ""}>{GN_LABEL.get(k, by[k][1])}</a>' for k in GN_MAIN if k in by)
+    # 2026-12-31 사용자 「ㄱ」: 공무원·시험 중심 메뉴
+    pub_ = _is_public(path)
+    bk_ = path.startswith(('/exam/bank/', '/exam/cards/'))
+    now_ = 'pub' if pub_ else 'bank' if bk_ else 'tool' if tl_ else cur
+    items = ''.join(f'<a href="{u_}"{" class=on aria-current=page" if k_ == now_ else ""}>{n_}</a>' for k_, u_, n_ in (('pub', '/money/guide/t/public/', '공무원'), ('exam', '/exam/', '시험 일정'), ('bank', '/exam/bank/', '문제은행'), ('tool', '/money/tools/', '계산기'), ('money', '/money/guide/', '생활 제도')))
     if PLAT:
         items = f'<a href="/park/"{" class=on aria-current=page" if cur == "park" else ""}>수업</a><a href="/ruri/">루리 줍줍</a>' + items
-    return (f'<nav class="gn" aria-label="주요 주제">{items}<a href="/money/tools/"{" class=on aria-current=page" if tl_ else ""}>계산기</a><a href="/products/"{" class=on aria-current=page" if path == "/products/" else ""}>제품</a>{(f'<span class="gn-cur" aria-current="page">{by[cur][2]} {by[cur][1]}</span>' if cur and cur not in GN_MAIN and cur in by and not (PLAT and cur == 'park') else '')}</nav>'
+    return (f'<nav class="gn" aria-label="주요 주제">{items}{(f'<span class="gn-cur" aria-current="page">{by[cur][2]} {by[cur][1]}</span>' if cur and cur not in GN_MAIN and cur in by and not (PLAT and cur == 'park') else '')}</nav>'
             '<a class="hd-s" href="/#hq" aria-label="찾아봐"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg><span>검색</span></a>')
 
 
@@ -529,10 +547,10 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
 <main class="w">
 {body}{PAGE_INTRO.get(path, '')}
 </main>
-<footer class="ft"><div class="w ft-in"><div class="ft-top"><div class="ft-b">{('<b>가난한 박과장</b><p>퇴근 후 AI로 서비스를 만드는 사이트입니다. 문서 모음은 「박과장 위키」입니다.</p>' if PLAT else '<b>가난한 박과장</b><p>시험 일정·자격증·생활 돈 정보를 공식 출처 기준으로 정리합니다. 문서 모음은 「박과장 위키」입니다.</p>')}<p class="ft-m">문의 <a href="mailto:{MAIL}">{MAIL}</a>{"" if PARTNER == MAIL else f' · 제휴 <a href="mailto:{PARTNER}">{PARTNER}</a>'}</p></div>
-<nav class="ft-g" aria-label="사이트 메뉴">{('<div><b>가난한 박과장</b><a href="/park/#start">하네스 시작</a><a href="/park/">사례 찾기</a><a href="/park/archive/">운영 기록</a><a href="/dev/">개발 지식</a></div>' if PLAT else '')}<div><b>생활 제도</b><a href="/money/guide/">제도 가이드</a><a href="/money/guide/2027-tables-hub/">2027 기준표</a><a href="/money/tools/">계산기</a></div>
-<div><b>시험</b><a href="/exam/">시험 일정</a><a href="/exam/bank/">문제은행</a><a href="/exam/articles/">시험 글</a></div>
-<div><b>더 보기</b><a href="/wiki/">박과장 위키</a><a href="/guide/">절차·응모 가이드</a><a href="/contest/">공모전</a></div>
+<footer class="ft"><div class="w ft-in"><div class="ft-top"><div class="ft-b">{('<b>가난한 박과장</b><p>퇴근 후 AI로 서비스를 만드는 사이트입니다. 문서 모음은 「박과장 위키」입니다.</p>' if PLAT else '<b>가난한 박과장</b><p>공무원 봉급·채용과 시험 일정, 생활 제도를 공식 출처를 바탕으로 정리합니다.</p>')}<p class="ft-m">문의 <a href="mailto:{MAIL}">{MAIL}</a>{"" if PARTNER == MAIL else f' · 제휴 <a href="mailto:{PARTNER}">{PARTNER}</a>'}</p></div>
+<nav class="ft-g" aria-label="사이트 메뉴">{('<div><b>가난한 박과장</b><a href="/park/#start">하네스 시작</a><a href="/park/">사례 찾기</a><a href="/park/archive/">운영 기록</a><a href="/dev/">개발 지식</a></div>' if PLAT else '')}<div><b>공무원·시험</b><a href="/money/guide/t/public/">공무원 봉급·채용</a><a href="/exam/">시험 일정</a><a href="/exam/bank/">문제은행</a><a href="/exam/articles/">시험 글</a></div>
+<div><b>생활 제도</b><a href="/money/guide/">제도 가이드</a><a href="/money/guide/2027-tables-hub/">2027 기준표</a><a href="/money/tools/">계산기</a></div>
+<div><b>더 보기</b><a href="/wiki/">박과장 위키</a><a href="/guide/">절차·응모 가이드</a><a href="/contest/">공모전</a><a href="/products/">제품</a></div>
 <div><b>운영 정보</b><a href="/about/">소개·만드는 방식</a><a href="/corrections/">정정 기록</a><a href="/privacy/">개인정보처리방침</a><a href="/terms/">이용약관</a><a href="/contact/">문의</a><a href="/collab/">광고·제휴</a></div></nav></div>
 {('<p class="ft-c"><span>외부 채널</span> ' + comm_btns() + '</p>') if COMM_LINKS else ''}
 <p class="ft-n">공고·보도·공개 자료를 AI로 모아 정리했습니다. 정확한 내용은 공식 공고에서 확인하세요. 일부 링크에는 쿠팡 파트너스 수수료가 붙습니다. © 2026 {'가난한 박과장'} · sungprofile.cloud</p></div></footer>{CL_CSS if COMM_LINKS else ''}
@@ -3120,8 +3138,8 @@ def build():
         page('/ruri/', '루리 줍줍 — 사람들이 궁금해하는 것을 분석한다', '가난한 박과장이 만든 정보성 사이트. 이슈, 지원금·세금·청약 같은 돈 정보, 공모전, 집밥 레시피를 근거와 함께 정리하고 매시간 갱신한다.', SC.home_html(sc_ctx), crumbs=[('가난한 박과장', '/'), ('루리 줍줍', '/ruri/')], full_title=True)
         page('/', '가난한 박과장 — 퇴근 후 AI 에이전트와 내 서비스를 만드는 곳', '퇴근 후 2~3시간, 하네스로 AI 에이전트와 내가 원하는 서비스를 만들어 보는 수업 사이트. 정해진 진도 없이 시작 안내, 저자의 실제 개발 사례, 이야기방을 제공한다.', _HP.home_html([(p['title'], dev_url(p), p['date']) for p in _dv]), full_title=True, ld={'@context': 'https://schema.org', '@graph': [{'@type': 'WebSite', '@id': SITE + '/#website', 'name': '가난한 박과장', 'alternateName': ['루리 줍줍'], 'url': SITE + '/', 'publisher': {'@id': SITE + '/#org'}}, {'@type': 'Organization', '@id': SITE + '/#org', 'name': '가난한 박과장', 'url': SITE + '/', 'logo': {'@type': 'ImageObject', 'url': SITE + '/assets/icons/icon-512.png', 'width': 512, 'height': 512}}]})
     if not PLAT:
-      page('/', '가난한 박과장 — 2027 기준표·생활 제도 가이드와 시험 일정',
-         f'세금·4대보험·봉급표 같은 2027년 기준표와 생활 신청 절차를 공식 출처와 확인일을 달아 정리하고, 자격증·시험 일정과 공모전 마감을 함께 안내합니다.',
+      page('/', '가난한 박과장 — 2027 공무원 봉급표, 채용시험 일정, 문제은행',
+         f'일반직·교사·경찰·소방·군인 2027년 봉급을 직급과 호봉으로 조회하고, 공무원 채용시험 접수일과 필기 날짜, 과목별 연습문제를 볼 수 있습니다. 4대보험·세금 같은 생활 제도도 함께 정리했습니다.',
          SC.home_html(sc_ctx), full_title=True, ld={'@context': 'https://schema.org', '@graph': [  # 2026-10-19 구글 검색 결과 사이트 이름·로고
              {'@type': 'WebSite', '@id': SITE + '/#website', 'name': NAME, 'url': SITE + '/', 'publisher': {'@id': SITE + '/#org'}},
              {'@type': 'Organization', '@id': SITE + '/#org', 'name': NAME, 'url': SITE + '/', 'logo': {'@type': 'ImageObject', 'url': SITE + '/assets/icons/icon-512.png', 'width': 512, 'height': 512}}]})

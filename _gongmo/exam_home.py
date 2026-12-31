@@ -112,9 +112,9 @@ def _stats():
 
 def hero(ic):   # 2026-12-29 사용자 「전반적 컨셉도 점잖게」: 흐르는 띠·3D 배경·「헬조선 살아남기」 제거
     return ('<div class="ct"><section class="ct-hero" aria-labelledby="h2-t"><div>'
-            '<h1 id="h2-t">급여·세금·복지 제도와 시험 일정</h1>'
+            '<h1 id="h2-t">공무원 봉급표와 시험 일정, 문제은행</h1>'
             '<form class="h2-s" role="search" action="/wiki/"><div class="row"><label class="sr" for="hs">검색 범위</label><select id="hs"><option value="">전체</option><option value="w">제도 가이드</option><option value="a">지원금</option><option value="c">공모전</option></select>'
-            '<label class="sr" for="hq">검색어</label><input id="hq" type="search" placeholder="4대보험, 봉급표, 연말정산" autocomplete="off" enterkeyhint="search"><button type="submit" class="go">검색</button></div>'
+            '<label class="sr" for="hq">검색어</label><input id="hq" type="search" placeholder="9급 봉급표, 경찰 채용, 연말정산" autocomplete="off" enterkeyhint="search"><button type="submit" class="go">검색</button></div>'
             '<div class="res" id="hr" aria-live="polite"></div></form></div></section>')
 
 
@@ -166,16 +166,96 @@ def _guide_blocks():
     return f'<div class="ct-tps">{out}</div>' + GPH.credit(HOME_PH.values()) if out else ''
 
 
+# 2026-12-31 사용자 「ㄱ」: 사이트 중심을 공무원·시험으로 좁힌다. 첫 화면 = 봉급 조회 → 시험 일정 → 문제 풀기 → 직군별 글 → 생활 제도(글자 링크만)
+GOV_EV = [   # (시험, 글 주소, [(날짜, 하는 일)]) 지난 날짜는 자동으로 다음 일정으로 넘어간다
+    ('국가직 9급', 'civil-servant-exam-2027-schedule', [('2027-01-25', '원서접수 1월 25~29일'), ('2027-03-27', '필기시험'), ('2027-06-16', '최종 발표')]),
+    ('국가직 7급', 'grade7-public-exam-2027-schedule-guide', [('2027-05-17', 'PSAT 접수 5월 17~21일'), ('2027-07-10', 'PSAT 시험'), ('2027-07-12', '원서접수 7월 12~16일')]),
+    ('국가직 5급', 'grade5-public-exam-2027-schedule-guide', [('2027-01-18', 'PSAT 접수 1월 18~22일'), ('2027-02-27', 'PSAT 시험'), ('2027-03-04', '원서접수 3월 4~8일')]),
+    ('경찰 순경', 'police-officer-2027-recruitment-exam-schedule', [('2027-02-05', '시험 공고'), ('2027-03-20', '필기시험'), ('2027-06-25', '최종 발표')]),
+    ('소방공무원', 'firefighter-exam-2027-rules-and-staffing-guide', [('2027-02-01', '원서접수 2월 1~5일(안)')]),
+    ('소방간부후보생', 'fire-officer-candidate-33rd-schedule-written-jan-16-final-mar-11-guide', [('2027-01-16', '필기시험'), ('2027-02-05', '필기 발표')]),
+    ('초등·유치원 임용', 'teacher-exam-2027-elementary-second-round-date-by-region', [('2027-01-06', '2차 시험 시작'), ('2027-01-27', '최종 발표')]),
+    ('중등 임용', 'teacher-exam-2027-secondary-second-round-date-by-region', [('2027-01-14', '2차 시험 시작'), ('2027-02-05', '최종 발표')]),
+]
+GOV_BANK = [('gov9-public-admin-law-basic', '9급 행정법'), ('civil-servant-law-basic', '공무원법'), ('constitution-basic', '헌법'), ('korean-history-advanced', '한국사'), ('police-science-basic', '경찰학'),
+            ('police-criminal-procedure-basic', '형사소송법'), ('fire-law-basic', '소방관계법규'), ('fire-science-basic', '소방학'), ('military-civilian-basic', '군무원')]
+GOV_TP = [('일반직', 'sejong', 'civil-servant-pay-2027-salary-table-all-occupations', [('civil-servant-pay-2027-salary-table-all-occupations', '봉급표 1~9급'), ('civil-servant-allowance-2027', '수당 인상'), ('civil-servant-annual-pay-composition-grade9-grade7-2026-calc', '9급·7급 연봉'), ('civil-servant-initial-step-career-recognition-2027-guide', '초임호봉 계산')]),
+          ('교사', 'school', 'teacher-pay-2027-salary-table', [('teacher-pay-2027-salary-table', '교사 호봉표'), ('teacher-salary-step-calculation-guide', '호봉 계산'), ('teacher-exam-2027-secondary-first-round-result-dec-29-guide', '중등 임용 1차 합격선'), ('teacher-exam-2027-schedule', '임용 최종 발표')]),
+          ('경찰', 'police', 'police-officer-2027-recruitment-exam-schedule', [('police-officer-2027-recruitment-exam-schedule', '채용 일정과 인원'), ('police-fire-pay-2027-salary-table', '경찰 봉급표'), ('police-fire-rank-promotion-bonggeup-gap-2026', '승진하면 오르는 금액'), ('police-firefighter-recruit-physical-standard-vision-blood-pressure-guide', '신체검사 기준')]),
+          ('소방', 'firestation', 'firefighter-exam-2027-rules-and-staffing-guide', [('firefighter-exam-2027-rules-and-staffing-guide', '채용 일정과 시험과목'), ('police-fire-pay-2027-salary-table', '소방 봉급표'), ('fire-officer-candidate-33rd-schedule-written-jan-16-final-mar-11-guide', '소방간부후보생')]),
+          ('군인·군무원', 'recruit', 'military-officer-pay-2027-salary-table', [('military-officer-pay-2027-salary-table', '군인 봉급표'), ('military-nco-pay-ha-jung-sang-wonsa-2026-table', '부사관 실수령액'), ('military-civilian-pay-2027-salary-table', '군무원 봉급표'), ('military-civilian-2027-exam-schedule-guide', '군무원 시험일정')]),
+          ('교정·보호·법원', 'cityhall', 'public-security-pay-2027-salary-table', [('public-security-pay-2027-salary-table', '공안직 봉급표'), ('civil-servant-field-worker-night-holiday-pay-2027-guide', '야간·휴일수당'), ('civil-servant-overtime-pay-formula-2027-guide', '시간외수당 단가')])]
+
+
+def _pay_box():
+    """첫 화면 봉급 조회: 계산기 파일의 값을 그대로 쓴다(표가 바뀌면 같이 바뀜). 2027년 금액이 없는 호봉은 뺀다."""
+    D = {}
+    for nm, f in (('일반직', 'civil-servant-pay-step-calculator'), ('교사', 'teacher-pay-step-calculator'), ('경찰·소방', 'police-fire-pay-step-calculator'), ('공안직', 'public-security-pay-step-calculator')):
+        try:
+            C = json.load(open(os.path.join(HERE, 'calcs', f + '.json'), encoding='utf-8'))
+        except Exception:
+            continue
+        i = next((x for x in C['inputs'] if x['id'] in ('code', 'pay')), None)
+        g = {}
+        for t, v in (i or {}).get('options', []):
+            if '공포 전' in t:
+                continue
+            m = re.match(r'(.*?)\s*(\d+)호봉', t)
+            v = int(v)
+            pay = v % 10 ** 8 if f.startswith('civil') else (v // 10 ** 7 if v > 10 ** 9 else v)
+            if m and 10 ** 6 < pay < 10 ** 7:
+                g.setdefault(m[1] or '호봉', []).append([int(m[2]), pay])
+        if g:
+            D[nm] = {'u': f'/money/tools/{f}/', 'g': g}
+    if not D:
+        return ''
+    js = json.dumps(D, ensure_ascii=False, separators=(',', ':')).replace('</', '<' + chr(92) + '/')
+    return ('<section class="gv-pay" aria-labelledby="gv-t"><h2 id="gv-t">2027년 내 봉급</h2><div class="r"><label><span>직군</span><select id="gv-a"></select></label><label id="gv-bl"><span>직급·계급</span><select id="gv-b"></select></label><label><span>호봉</span><select id="gv-c"></select></label></div>'
+            '<p class="o" aria-live="polite"><span>월 봉급</span><b id="gv-o">2,258,800원</b><small>수당과 공제 전 금액</small></p><a class="m" id="gv-m" href="/money/tools/civil-servant-pay-step-calculator/">수당 더한 금액 보기</a>'
+            '<script type="application/json" id="gv-d">' + js + '</script><script>(function(){var D=JSON.parse(document.getElementById("gv-d").textContent),$=function(i){return document.getElementById(i)},a=$("gv-a"),b=$("gv-b"),c=$("gv-c");'
+            'function fill(s,L){s.innerHTML="";L.forEach(function(x){s.add(new Option(x[0],x[1]))})}'
+            'function B(){var k=Object.keys(D[a.value].g);fill(b,k.map(function(x){return[x,x]}));$("gv-bl").hidden=k.length<2;$("gv-m").href=D[a.value].u;C()}'
+            'function C(){var o=c.selectedOptions[0]&&c.selectedOptions[0].text;fill(c,D[a.value].g[b.value].map(function(x){return[x[0]+"호봉",x[1]]}));[].forEach.call(c.options,function(p){if(p.text===o)p.selected=true});O()}'
+            'function O(){$("gv-o").textContent=(+c.value).toLocaleString()+"원"}'
+            'fill(a,Object.keys(D).map(function(x){return[x,x]}));a.onchange=B;b.onchange=C;c.onchange=O;B()})()</script></section>')
+
+
+def _gov_sections():
+    today = datetime.date.today()
+    ev = []
+    for nm, sl, L in GOV_EV:
+        u = f'/money/guide/{sl}/'
+        n = next(((datetime.date.fromisoformat(d), t) for d, t in L if datetime.date.fromisoformat(d) >= today), None)
+        if n and _exists(u):
+            ev.append(((n[0] - today).days, nm, n[1], n[0], u))
+    ev.sort()
+    out = ''
+    if ev:
+        li = ''.join(f'<li><a class="ct-card" href="{u}"><span class="d">{"오늘" if not k else f"D-{k}"}</span><h3>{E(nm)}</h3><p>{E(t)}{"" if "월" in t else f" {d.month}월 {d.day}일"}</p></a></li>' for k, nm, t, d, u in ev[:8])
+        out += '<section class="ct-sec">' + _hd('공무원 시험 일정', ('/exam/', '시험 일정 전체')) + f'<ul class="ct-grid">{li}</ul></section>'
+    bk = ''.join(f'<li><a href="/exam/bank/{b}/">{E(t)}</a></li>' for b, t in GOV_BANK if os.path.exists(os.path.join(ROOT, 'exam', 'bank', b, 'index.html')))
+    out += '<section class="ct-sec">' + _hd('문제 풀기', ('/exam/bank/', '문제은행 전체')) + f'<ul class="gv-bk">{bk}</ul><div id="d3"></div><script defer src="/assets/daily/d3.js?v=2"></script></section>'
+    tp, ph = '', []
+    for nm, p, hub, L in GOV_TP:
+        li = ''.join(f'<li><a href="/money/guide/{s}/">{E(t)}</a></li>' for s, t in L if _exists(f'/money/guide/{s}/'))
+        if li:
+            ph.append(p)
+            tp += f'<section class="ct-tp"><a class="im" href="/money/guide/{hub}/">{GPH.thumb(p)}<h2>{E(nm)}</h2></a><ul class="ct-list">{li}</ul></section>'
+    out += '<section class="ct-sec">' + _hd('봉급과 채용', ('/money/guide/t/public/', '공무원 글 전체')) + f'<div class="ct-tps">{tp}</div>{GPH.credit(ph)}</section>'
+    out += ('<section class="ct-sec">' + _hd('생활 제도', ('/money/guide/', '제도 가이드 전체'))
+            + '<ul class="gv-bk">' + ''.join(f'<li><a href="{u}">{E(n)}</a></li>' for n, (u, _) in GROUP_HUB.items() if n != '공무원·군인 급여') + '</ul></section>')
+    return out
+
+
 def sections(ctx, ic):
     ex = _exams()
     cnt = {}
     for x in ex:
         cnt[x.get('category')] = cnt.get(x.get('category'), 0) + 1
     out = hero(ic)
-    out += _guide_blocks()
+    out += _pay_box() + _gov_sections()
     join = ('<section class="ct-sec" id="join"><div class="ct-hd"><h2>회원 기능</h2></div><p class="ct-note">무료로 가입하면 시험 일정과 푼 문제를 저장해 어디서나 이어 볼 수 있습니다.</p>'
             '<p style="margin:14px 0"><button type="button" class="ct-join" onclick="if(window.JUP&&JUP.authModal){JUP.authModal(function(){location.href=&#39;/me/&#39;})}else{location.href=&#39;/me/&#39;}">가입하기</button></p></section><script>try{if(localStorage.getItem("jupjup_tok"))document.getElementById("join").hidden=true}catch(e){}</script>')
-    out += '<section class="ct-sec"><div id="d3"></div><script defer src="/assets/daily/d3.js?v=2"></script></section>'
     # 2026-11-27 사용자 「이거 메인에서 없애」: 자기개발(AI 에이전트 서비스·개발 지식·기술 블로그) 블록 제거 — 주소는 그대로
     tiles = ''
     for nm, sub, keys in CATS12:
@@ -188,6 +268,7 @@ def sections(ctx, ic):
         tiles += (f'<a class="ct-cat{"" if n else " off"}" href="{href}"><b>{E(nm)}</b><span>{E(sub)}</span>'
                   f'<em>{("AI·코딩·습관" if nm == "자기개발" else f"{n}개 시험 일정") if n else "준비 중"}</em></a>')
     up = _upcoming(ex, 6)
+    up = [t for t in up if t[1].get('category') != '공무원']
     if up:
         li = ''
         for dday, x in up:
@@ -195,7 +276,7 @@ def sections(ctx, ic):
             far = '' if dday <= 30 else ' far'
             li += (f'<li><a class="ct-card" href="/exam/{E(x["id"])}/"><span class="d{far}">{tag}</span>'
                    f'<h3>{E(x["name"])}</h3><p>{E(x.get("exam_date") or "")} · {E(x.get("category") or "")}' + (' · 접수 확인' if dday <= 14 else '') + '</p></a></li>')
-        out += '<section class="ct-sec">' + _hd('다가오는 시험', ('/exam/', '시험 일정 전체')) + f'<ul class="ct-grid">{li}</ul></section>'
+        out += '<section class="ct-sec">' + _hd('자격증·어학 시험', ('/exam/', '시험 일정 전체')) + f'<ul class="ct-grid">{li}</ul></section>'
     bk = _banks()
     ar = _articles()
     n_c = ctx.get('n_contest')
@@ -204,5 +285,5 @@ def sections(ctx, ic):
             + '<div class="ct-ban"><img src="/assets/ruri/o_sn_point.webp" alt="" width="84" height="116"><div><b>학생·취준생이 낼 수 있는 공모전'
             + (f' {n_c}건' if n_c else '') + '</b><span>마감이 가까운 순서로 정리했습니다.</span></div></div></section>')
     out += join + '</div>'
-    out += '<link rel="stylesheet" href="/assets/home/home2.css?v=11"><link rel="stylesheet" href="/assets/home/ct.css?v=13"><script defer src="/assets/home/home2.js?v=3"></script>'
+    out += '<link rel="stylesheet" href="/assets/home/home2.css?v=11"><link rel="stylesheet" href="/assets/home/ct.css?v=14"><script defer src="/assets/home/home2.js?v=3"></script>'
     return out
