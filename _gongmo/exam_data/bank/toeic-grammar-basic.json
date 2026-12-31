@@ -10,7 +10,7 @@
     "url": "https://www.mx.ets.org/content/dam/ets-org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
     "license": "기출 열람 불가로 공식 샘플 유형만 참고해 자체 창작"
   },
-  "updated": "2026-11-25",
+  "updated": "2026-12-31",
   "questions": [
     {
       "q": "The new software will ------- employees to access company files from home.",
@@ -307,6 +307,318 @@
       "answer": 3,
       "explain": "정답은 4번 'present'이다.\n조동사 will 뒤는 동사원형이다. present는 '발표하다, 제시하다'라는 동사로 present the results to the board(이사회에 결과를 발표하다)가 된다.\n오답: 1번 presence는 명사('존재')다. 2번 presently는 부사('현재, 곧')라 본동사 자리를 채우지 못한다. 3번 presentable은 '남에게 보일 만한'이라는 형용사다.\n함정: present는 명사('선물')와 형용사('현재의')로도 쓰이므로 품사를 구분해야 한다. 여기서는 동사다.",
       "ref_url": "https://dictionary.cambridge.org/grammar/british-grammar/"
+    },
+    {
+      "q": "The manager asked ------- a copy of the signed agreement by email.",
+      "choices": [
+        "to",
+        "for",
+        "at",
+        "with"
+      ],
+      "answer": 1,
+      "explain": "정답은 2번이다. ask for는 「~을 요청하다」라는 뜻이다. 뒤에 요청하는 물건 a copy가 온다.\n해석: 관리자는 서명된 계약서 사본을 이메일로 보내 달라고 요청했다.\n1번: ask to 뒤에는 동사원형이 와야 하는데 빈칸 뒤는 명사구이다.\n3번: ask at은 요청하는 물건을 이어 주지 못한다.\n4번: ask with는 요청하는 물건을 이어 주지 못한다.\n함정: ask 뒤에 사람이 오면 전치사 없이 쓰고, 요청하는 물건이 오면 for를 쓴다.",
+      "ref_url": ""
+    },
+    {
+      "q": "The quarterly report must be ------- before the board meeting.",
+      "choices": [
+        "completes",
+        "completing",
+        "completion",
+        "completed"
+      ],
+      "answer": 3,
+      "explain": "정답은 4번이다. be동사 뒤에서 수동태를 이루는 과거분사 자리이다. 보고서는 완성되는 대상이므로 수동태가 맞다.\n해석: 분기 보고서는 이사회 회의 전에 완성되어야 한다.\n1번: 3인칭 단수 현재형 동사라서 must be 뒤에 올 수 없다.\n2번: 능동의 뜻이 되어 뒤에 목적어가 있어야 한다.\n3번: 명사라서 보고서가 「완성」이라는 뜻이 되어 맞지 않는다.\n함정: 주어가 하는 쪽인지 되는 쪽인지 먼저 따진다.",
+      "ref_url": ""
+    },
+    {
+      "q": "Ms. Rivera ------- the client's office twice since Monday.",
+      "choices": [
+        "has visited",
+        "visits",
+        "will visit",
+        "is visiting"
+      ],
+      "answer": 0,
+      "explain": "정답은 1번이다. since Monday는 월요일부터 지금까지를 뜻하므로 현재완료와 함께 쓴다.\n해석: Rivera 씨는 월요일 이후 고객의 사무실을 두 번 방문했다.\n2번: 현재형은 월요일부터 지금까지 이어진 횟수를 나타내지 못한다.\n3번: 미래형은 since Monday와 맞지 않는다.\n4번: 지금 진행 중인 일을 나타내므로 twice since Monday와 맞지 않는다.\n함정: since 뒤에 시작한 때가 나오면 have 또는 has와 과거분사를 먼저 찾는다.",
+      "ref_url": ""
+    },
+    {
+      "q": "The invoice was sent to the wrong address, ------- the payment was delayed.",
+      "choices": [
+        "or",
+        "due to",
+        "so",
+        "therefore"
+      ],
+      "answer": 2,
+      "explain": "정답은 3번이다. 앞의 절이 원인이고 뒤의 절이 결과이므로 「그래서」를 뜻하는 접속사 so가 맞다.\n해석: 청구서가 잘못된 주소로 보내져서 지급이 늦어졌다.\n1번: 「또는」이라는 뜻이어서 원인과 결과를 잇지 못한다.\n2번: 전치사구라서 뒤에 주어와 동사가 있는 절이 올 수 없다.\n4번: 부사라서 쉼표만으로 두 절을 이어 주지 못한다.\n함정: therefore는 뜻이 맞아 보여도 접속사가 아니다. 절과 절을 잇는 자리에는 접속사가 필요하다.",
+      "ref_url": ""
+    },
+    {
+      "q": "Mr. Tanaka will introduce ------- to the new team at the morning meeting.",
+      "choices": [
+        "he",
+        "himself",
+        "his own",
+        "itself"
+      ],
+      "answer": 1,
+      "explain": "정답은 2번이다. 주어 Mr. Tanaka와 목적어가 같은 사람이므로 재귀대명사를 쓴다.\n해석: Tanaka 씨는 아침 회의에서 새 팀에 자신을 소개할 것이다.\n1번: 주격이라 동사의 목적어 자리에 올 수 없다.\n3번: 소유를 나타내는 말이어서 자신을 소개한다는 뜻이 되지 않는다.\n4번: 사물이나 동물을 가리키는 말이라 사람인 주어와 맞지 않는다.\n함정: 목적어 자리에서 주어와 같은 사람을 가리키면 -self가 붙은 말을 고른다.",
+      "ref_url": ""
+    },
+    {
+      "q": "All visitors are required ------- in at the front desk.",
+      "choices": [
+        "signing",
+        "signed",
+        "sign",
+        "to sign"
+      ],
+      "answer": 3,
+      "explain": "정답은 4번이다. be required 뒤에는 to와 동사원형이 와서 「~하여야 한다」는 뜻이 된다.\n해석: 모든 방문객은 안내 데스크에서 이름을 적어야 한다.\n1번: be required 뒤에는 동명사가 아니라 to와 동사원형이 온다.\n2번: 과거분사는 이 자리에서 해야 할 일을 나타내지 못한다.\n3번: are required 뒤에 동사원형이 바로 올 수 없다.\n함정: be asked, be expected, be allowed도 뒤에 to와 동사원형이 온다.",
+      "ref_url": ""
+    },
+    {
+      "q": "The shipment will arrive ------- three business days.",
+      "choices": [
+        "within",
+        "until",
+        "by",
+        "since"
+      ],
+      "answer": 0,
+      "explain": "정답은 1번이다. within은 「~ 이내에」라는 뜻으로 뒤에 기간이 온다.\n해석: 배송품은 영업일 기준 3일 이내에 도착할 것이다.\n2번: 어느 때까지 계속되는 일에 쓰며 뒤에 끝나는 때가 온다.\n3번: 뒤에 기간이 아니라 정해진 때가 와야 한다.\n4번: 시작한 때를 나타내며 미래의 일과 맞지 않는다.\n함정: by Friday처럼 때가 오면 by, three days처럼 기간이 오면 within이다.",
+      "ref_url": ""
+    },
+    {
+      "q": "The hotel offers ------- breakfast to all registered guests.",
+      "choices": [
+        "compliment",
+        "complimented",
+        "complimentary",
+        "compliments"
+      ],
+      "answer": 2,
+      "explain": "정답은 3번이다. 명사 breakfast를 꾸미는 형용사 자리이고, 「무료의」라는 뜻이 문맥에 맞다.\n해석: 그 호텔은 등록된 모든 투숙객에게 무료 아침 식사를 제공한다.\n1번: 「칭찬」이라는 명사이거나 「칭찬하다」라는 동사여서 breakfast를 꾸미지 못한다.\n2번: 「칭찬받은」이라는 뜻이 되어 아침 식사와 어울리지 않는다.\n4번: 복수 명사이거나 동사여서 breakfast를 꾸미지 못한다.\n함정: complimentary는 「칭찬하는」 말고 「무료의」라는 뜻으로도 쓴다.",
+      "ref_url": ""
+    },
+    {
+      "q": "The marketing team worked ------- to finish the campaign on time.",
+      "choices": [
+        "diligent",
+        "diligently",
+        "diligence",
+        "more diligent"
+      ],
+      "answer": 1,
+      "explain": "정답은 2번이다. 동사 worked를 꾸미는 부사 자리이다.\n해석: 마케팅팀은 캠페인을 제때 끝내려고 부지런히 일했다.\n1번: 형용사라서 동사 worked를 꾸미지 못한다.\n3번: 명사라서 이 자리에 오면 문장이 이어지지 않는다.\n4번: 비교급이어도 형용사라서 동사를 꾸미지 못한다.\n함정: 동사 뒤에 목적어가 없고 문장이 이미 갖추어져 있으면 부사를 찾는다.",
+      "ref_url": ""
+    },
+    {
+      "q": "Employees may park in Lot B ------- Lot A is being repaired.",
+      "choices": [
+        "during",
+        "despite",
+        "meanwhile",
+        "while"
+      ],
+      "answer": 3,
+      "explain": "정답은 4번이다. 빈칸 뒤에 주어 Lot A와 동사 is가 있으므로 접속사가 필요하고, 「~하는 동안」이라는 뜻이 맞다.\n해석: A 주차장을 고치는 동안 직원들은 B 주차장에 차를 세워도 된다.\n1번: 뜻은 비슷하지만 전치사라서 뒤에 절이 올 수 없다.\n2번: 전치사라서 뒤에 절이 올 수 없다.\n3번: 부사라서 두 절을 이어 주지 못한다.\n함정: while과 during은 뜻이 아니라 뒤에 절이 오는지 명사가 오는지로 구분한다.",
+      "ref_url": ""
+    },
+    {
+      "q": "The number of online orders ------- steadily over the past year.",
+      "choices": [
+        "have increased",
+        "increasing",
+        "has increased",
+        "to increase"
+      ],
+      "answer": 2,
+      "explain": "정답은 3번이다. The number of가 이끄는 주어는 단수로 본다. over the past year는 현재완료와 어울린다.\n해석: 지난 한 해 동안 온라인 주문의 수가 꾸준히 늘었다.\n1번: 주어의 중심은 orders가 아니라 number이므로 복수 동사를 쓰지 않는다.\n2번: 동사 자리에 -ing형만 올 수 없다.\n4번: 문장의 동사 자리에 to와 동사원형이 올 수 없다.\n함정: the number of는 단수, a number of는 복수로 본다.",
+      "ref_url": ""
+    },
+    {
+      "q": "Please contact Ms. Ito, ------- is in charge of travel arrangements.",
+      "choices": [
+        "who",
+        "whom",
+        "that",
+        "whose"
+      ],
+      "answer": 0,
+      "explain": "정답은 1번이다. 앞의 사람 Ms. Ito를 설명하고 뒤에서 주어 노릇을 하므로 주격 관계대명사 who가 맞다.\n해석: 출장 준비를 맡고 있는 Ito 씨에게 연락해 주십시오.\n2번: 목적격이라서 동사 is의 주어가 될 수 없다.\n3번: 쉼표 뒤에서 앞말을 덧붙여 설명할 때에는 쓰지 않는다.\n4번: 소유격이라서 뒤에 명사가 와야 한다.\n함정: 쉼표가 있으면 that을 먼저 지운다.",
+      "ref_url": ""
+    },
+    {
+      "q": "The new model is more ------- than the previous one.",
+      "choices": [
+        "reliably",
+        "reliable",
+        "rely",
+        "reliability"
+      ],
+      "answer": 1,
+      "explain": "정답은 2번이다. be동사 뒤에서 주어를 설명하는 형용사 자리이고, 앞의 more와 함께 비교급이 된다.\n해석: 새 모델은 이전 모델보다 더 믿을 만하다.\n1번: 부사라서 be동사 뒤에서 주어의 성질을 설명하지 못한다.\n3번: 동사라서 is more 뒤에 올 수 없다.\n4번: 명사라서 more ~ than과 함께 모델의 성질을 비교하지 못한다.\n함정: more가 있다고 부사를 고르지 않는다. more를 빼고 is 뒤에 올 말을 생각한다.",
+      "ref_url": ""
+    },
+    {
+      "q": "The store will remain open ------- 10 p.m. during the holiday season.",
+      "choices": [
+        "by",
+        "within",
+        "for",
+        "until"
+      ],
+      "answer": 3,
+      "explain": "정답은 4번이다. 문을 연 상태가 10시까지 계속되므로 「~까지 계속」을 뜻하는 until이 맞다.\n해석: 그 가게는 연휴 기간에 밤 10시까지 문을 열 것이다.\n1번: 어느 때까지 끝나는 일에 쓰며 계속되는 상태와는 맞지 않는다.\n2번: 뒤에 기간이 와야 하는데 10 p.m.은 정해진 때이다.\n3번: 뒤에 기간이 와야 하는데 10 p.m.은 정해진 때이다.\n함정: remain, stay, wait처럼 계속되는 뜻의 동사가 있으면 until을 먼저 생각한다.",
+      "ref_url": ""
+    },
+    {
+      "q": "Ms. Owens suggested ------- the meeting to next Thursday.",
+      "choices": [
+        "to postpone",
+        "postponed",
+        "postponing",
+        "postponement"
+      ],
+      "answer": 2,
+      "explain": "정답은 3번이다. suggest는 목적어로 동명사를 쓴다.\n해석: Owens 씨는 회의를 다음 주 목요일로 미루자고 제안했다.\n1번: suggest 뒤에는 to와 동사원형을 쓰지 않는다.\n2번: 과거분사는 목적어 the meeting을 이끄는 자리에 맞지 않는다.\n4번: 명사라서 뒤에 목적어 the meeting이 바로 올 수 없다.\n함정: suggest, consider, avoid, finish 뒤에는 동명사가 온다.",
+      "ref_url": ""
+    },
+    {
+      "q": "If I ------- the schedule earlier, I would have booked a different flight.",
+      "choices": [
+        "had seen",
+        "see",
+        "would see",
+        "have seen"
+      ],
+      "answer": 0,
+      "explain": "정답은 1번이다. 뒤의 절이 would have와 과거분사이므로 과거 사실과 반대되는 가정이다. if절에는 had와 과거분사를 쓴다.\n해석: 일정을 더 일찍 봤더라면 다른 항공편을 예약했을 것이다.\n2번: 현재형은 would have booked와 짝이 되지 않는다.\n3번: if절에는 이런 뜻으로 would를 쓰지 않는다.\n4번: 현재완료는 과거 사실과 반대되는 가정에 쓰지 않는다.\n함정: 뒤의 절에서 would have를 보면 if절에서 had와 과거분사를 찾는다.",
+      "ref_url": ""
+    },
+    {
+      "q": "The training session is open to ------- who wishes to attend.",
+      "choices": [
+        "those",
+        "anyone",
+        "they",
+        "whoever"
+      ],
+      "answer": 1,
+      "explain": "정답은 2번이다. 뒤의 동사 wishes가 단수이고 사람을 가리키므로 anyone이 맞다.\n해석: 그 교육은 참석하고 싶은 사람이면 누구에게나 열려 있다.\n1번: 복수를 가리키므로 동사가 wish가 되어야 한다.\n3번: 주격이라 전치사 to 뒤에 올 수 없다.\n4번: 그 안에 who의 뜻이 들어 있어서 뒤에 who가 다시 올 수 없다.\n함정: those who 뒤에는 복수 동사, anyone who 뒤에는 단수 동사가 온다.",
+      "ref_url": ""
+    },
+    {
+      "q": "The museum attracts visitors from ------- the world.",
+      "choices": [
+        "between",
+        "along",
+        "toward",
+        "around"
+      ],
+      "answer": 3,
+      "explain": "정답은 4번이다. around the world는 「전 세계」라는 뜻으로 from 뒤에 쓸 수 있다.\n해석: 그 박물관은 전 세계에서 방문객을 끌어들인다.\n1번: 두 대상 사이를 나타내는 말이라 the world 하나와 맞지 않는다.\n2번: 길이나 강처럼 긴 것을 따라갈 때 쓴다.\n3번: 어느 쪽을 향하는 방향을 나타내므로 from과 함께 이 뜻이 되지 않는다.\n함정: from 뒤에 전치사가 또 올 수 있다. around the world를 한 덩어리로 본다.",
+      "ref_url": ""
+    },
+    {
+      "q": "The contract will be renewed ------- both parties agree to the new terms.",
+      "choices": [
+        "in spite of",
+        "according to",
+        "provided that",
+        "as well as"
+      ],
+      "answer": 2,
+      "explain": "정답은 3번이다. 「~한다는 조건으로」라는 뜻의 접속사이다. 뒤에 주어 both parties와 동사 agree가 온다.\n해석: 양쪽이 새 조건에 동의하면 계약이 갱신될 것이다.\n1번: 전치사구라서 뒤에 절이 올 수 없다.\n2번: 전치사구라서 뒤에 절이 올 수 없다.\n4번: 덧붙이는 말이라 조건을 나타내지 못한다.\n함정: provided that은 if와 비슷한 뜻이다. 모양이 동사처럼 보여도 접속사로 쓴다.",
+      "ref_url": ""
+    },
+    {
+      "q": "The company has made a significant ------- in renewable energy.",
+      "choices": [
+        "investment",
+        "invest",
+        "invested",
+        "investments"
+      ],
+      "answer": 0,
+      "explain": "정답은 1번이다. 관사 a와 형용사 significant 뒤에 오는 단수 명사 자리이다.\n해석: 그 회사는 재생 에너지에 상당한 투자를 했다.\n2번: 동사라서 형용사의 꾸밈을 받을 수 없다.\n3번: 과거형이나 과거분사라서 명사 자리에 올 수 없다.\n4번: 복수 명사라서 앞의 관사 a와 맞지 않는다.\n함정: 명사 자리임을 찾은 뒤에는 관사를 보고 단수인지 복수인지까지 확인한다.",
+      "ref_url": ""
+    },
+    {
+      "q": "------- employees have completed the survey, so we need more responses.",
+      "choices": [
+        "Little",
+        "Few",
+        "Much",
+        "Every"
+      ],
+      "answer": 1,
+      "explain": "정답은 2번이다. 셀 수 있는 명사의 복수형 employees를 꾸미고, 「거의 없는」이라는 뜻이 뒤의 내용과 맞다.\n해석: 설문을 마친 직원이 거의 없어서 응답이 더 필요하다.\n1번: 셀 수 없는 명사를 꾸미므로 employees와 맞지 않는다.\n3번: 셀 수 없는 명사를 꾸미므로 employees와 맞지 않는다.\n4번: 뒤에 단수 명사가 와야 한다.\n함정: few와 little은 뒤의 명사를 셀 수 있는지로 구분한다.",
+      "ref_url": ""
+    },
+    {
+      "q": "The printer on the third floor is out of order and needs -------.",
+      "choices": [
+        "to repair",
+        "repaired",
+        "being repaired",
+        "to be repaired"
+      ],
+      "answer": 3,
+      "explain": "정답은 4번이다. 프린터는 고쳐지는 대상이므로 need 뒤에 to be와 과거분사를 쓴다.\n해석: 3층 프린터는 고장 나서 수리가 필요하다.\n1번: 프린터가 직접 고친다는 뜻이 되고 뒤에 목적어도 없다.\n2번: needs 뒤에 과거분사만 바로 쓰지 않는다.\n3번: need 뒤에 이 모양을 쓰지 않는다.\n함정: needs repairing도 같은 뜻으로 쓸 수 있다. 보기에 있는 모양을 잘 살핀다.",
+      "ref_url": ""
+    },
+    {
+      "q": "The updated guidelines will take effect ------- on March 1.",
+      "choices": [
+        "automatic",
+        "automate",
+        "automatically",
+        "automation"
+      ],
+      "answer": 2,
+      "explain": "정답은 3번이다. 동사구 take effect를 꾸미는 부사 자리이다.\n해석: 바뀐 지침은 3월 1일에 자동으로 시행될 것이다.\n1번: 형용사라서 동사구를 꾸미지 못한다.\n2번: 동사라서 이미 동사가 있는 이 문장에 들어갈 수 없다.\n4번: 명사라서 동사구를 꾸미지 못한다.\n함정: take effect는 「시행되다」라는 한 덩어리의 말이다. 그 뒤에는 꾸미는 말만 올 수 있다.",
+      "ref_url": ""
+    },
+    {
+      "q": "Not only the staff but also the director ------- to attend the workshop.",
+      "choices": [
+        "plans",
+        "plan",
+        "planning",
+        "have planned"
+      ],
+      "answer": 0,
+      "explain": "정답은 1번이다. not only A but also B가 주어이면 동사는 B에 맞춘다. B인 the director가 단수이므로 plans가 맞다.\n해석: 직원들뿐 아니라 이사도 그 연수에 참석할 계획이다.\n2번: 복수 동사라서 단수인 the director와 맞지 않는다.\n3번: 동사 자리에 -ing형만 올 수 없다.\n4번: 복수 주어에 쓰는 have라서 the director와 맞지 않는다.\n함정: 동사에 가까운 쪽 주어를 본다. either A or B, neither A nor B도 같다.",
+      "ref_url": ""
+    },
+    {
+      "q": "This is the building ------- our first office was located.",
+      "choices": [
+        "which",
+        "where",
+        "what",
+        "whose"
+      ],
+      "answer": 1,
+      "explain": "정답은 2번이다. 장소 the building을 꾸미고 뒤의 절이 주어와 동사를 모두 갖추고 있으므로 관계부사 where가 맞다.\n해석: 이곳은 우리의 첫 사무실이 있던 건물이다.\n1번: 뒤의 절에 빠진 주어나 목적어가 있어야 한다. in which라면 쓸 수 있다.\n3번: 앞에 꾸밈을 받는 명사 the building이 있으므로 쓸 수 없다.\n4번: 소유를 나타내는 말이라 뒤의 our와 함께 쓸 수 없다.\n함정: 앞말이 장소라고 언제나 where인 것은 아니다. 뒤의 절에 빠진 성분이 있는지 확인한다.",
+      "ref_url": ""
+    },
+    {
+      "q": "The two departments share the same budget, but ------- goals are quite different.",
+      "choices": [
+        "its",
+        "them",
+        "their",
+        "they're"
+      ],
+      "answer": 2,
+      "explain": "정답은 3번이다. 명사 goals 앞에서 「그들의」라는 뜻을 나타내는 소유격 자리이다. 앞의 the two departments를 가리킨다.\n해석: 두 부서는 같은 예산을 함께 쓰지만 목표는 꽤 다르다.\n1번: 단수를 가리키므로 두 부서와 맞지 않는다.\n2번: 목적격이라 명사 앞에서 꾸미지 못한다.\n4번: they are를 줄인 말이라 뒤에 are가 또 오면 맞지 않는다.\n함정: their와 they're는 소리가 같다. 뒤에 명사가 오면 their이다.",
+      "ref_url": ""
     }
   ]
 }

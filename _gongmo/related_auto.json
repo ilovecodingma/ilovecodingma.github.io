@@ -5,6 +5,7 @@
 "jeonse-loan-basics"
 ],
 "nps-pension-age": [
+"nps-pension-increase-2027",
 "youth-monthly-rent-local-support-2026",
 "retirement-age-extension-status-pension-wage-guide"
 ],
@@ -213,7 +214,8 @@
 ],
 "youth-monthly-rent-local-support-2026": [
 "median-income-2027-table",
-"isolated-youth-support"
+"isolated-youth-support",
+"transit-card-compare"
 ],
 "nps-voluntary-enrollment-apply": [
 "2027-nps-premium-increase-rate-10-percent",
@@ -261,7 +263,9 @@
 "business-suspension-allowance-claim",
 "workplace-harassment-depression-industrial-accident-claim"
 ],
-"eitc": [],
+"eitc": [
+"year-end-dependents-deduction-criteria"
+],
 "health-insurance-after-quit": [
 "senior-implant-nhis-65-two-teeth-30-percent-guide"
 ],
@@ -314,7 +318,6 @@
 ],
 "median-income-2027-table": [
 "education-benefit-2027-activity-support",
-"klac-litigation-support-eligibility-cost-guide",
 "youth-monthly-rent-local-support-2026"
 ],
 "civil-servant-pay-2027-schedule": [
@@ -401,7 +404,8 @@
 ],
 "recommended-resignation-employer-disadvantage": [
 "unemployment-benefit-conditions",
-"work-rules-change-consent-article-94"
+"work-rules-change-consent-article-94",
+"resignation-notice-one-month-civil-code-660"
 ],
 "industrial-accident-benefit-payment-certificate": [
 "nhis-eligibility-certificate-issue",
@@ -487,7 +491,7 @@
 "civil-servant-pay-2027-salary-table-all-occupations",
 "veteran-honor-allowance-2027",
 "police-firefighter-recruit-physical-standard-vision-blood-pressure-guide",
-"teacher-pay-2027-salary-table"
+"military-civilian-pay-2027-salary-table"
 ],
 "military-officer-pay-2027-salary-table": [
 "civil-servant-pay-2027-salary-table-all-occupations",
@@ -516,7 +520,8 @@
 ],
 "teacher-exam-2027-schedule": [
 "teacher-exam-2027-to-quota-by-region",
-"firefighter-exam-2027-rules-and-staffing-guide"
+"firefighter-exam-2027-rules-and-staffing-guide",
+"civil-servant-exam-2027-schedule"
 ],
 "civil-servant-exam-2027-schedule": [
 "grade7-public-exam-2027-schedule-guide",
@@ -526,8 +531,8 @@
 "civil-servant-exam-certificate-bonus-points-2027-guide"
 ],
 "computer-skills-license-2027-schedule": [
-"licensed-realtor-2027-exam-schedule",
 "jpt-2027-test-schedule-guide",
+"licensed-realtor-2027-exam-schedule",
 "social-worker-1st-grade-2027-exam-schedule",
 "gtelp-2027-january-february-test-schedule-guide"
 ],
@@ -568,12 +573,12 @@
 ],
 "teacher-exam-2027-to-quota-by-region": [
 "teacher-exam-2027-secondary-first-round-result-dec-29-guide",
-"teacher-exam-2027-elementary-second-round-date-by-region",
+"jeongsi-2027-competition-rate-how-to-check-guide",
 "suneung-2027-test-takers-by-area-guide"
 ],
 "teacher-exam-2027-first-round-result-second-round-schedule": [
-"teacher-exam-2027-elementary-second-round-date-by-region",
-"teacher-exam-2027-schedule"
+"licensed-realtor-2027-exam-schedule",
+"grade5-public-exam-2027-schedule-guide"
 ],
 "stock-market-2026-closing-day-2027-holidays": [
 "lunar-calendar-2027-table"
@@ -613,11 +618,10 @@
 "licensed-realtor-2027-exam-schedule": [
 "electrical-engineer-2027-exam-schedule-guide",
 "gtelp-2027-january-february-test-schedule-guide",
-"computer-skills-license-2027-schedule",
 "jlpt-2026-second-exam-score-release-passing-criteria-guide",
 "cpa-2027-first-exam-application-jan-7-19-guide",
 "labor-attorney-administrative-agent-2027-exam-schedule-guide",
-"info-processing-engineer-2027-schedule-guide"
+"professional-engineer-2027-141st-exam-schedule-guide"
 ],
 "health-insurance-nps-premium-cap-floor-2027-table": [
 "employee-side-income-health-insurance-income-monthly-premium-guide",
@@ -681,7 +685,8 @@
 "suneung-2027-grade-cut-check-guide": [
 "snu-jeongsi-2027-schedule-score-formula-guide",
 "sogang-jeongsi-2027-schedule-formula-guide",
-"jasago-2027-competition-rate"
+"jasago-2027-competition-rate",
+"teacher-exam-2027-secondary-first-round-result-dec-29-guide"
 ],
 "suneung-score-certificate-online-issue-guide": [
 "jlpt-2026-second-exam-score-release-passing-criteria-guide"
@@ -720,7 +725,7 @@
 "grade5-public-exam-2027-schedule-guide": [
 "grade7-public-exam-2027-schedule-guide",
 "khu-jeongsi-2027-schedule-english-deduction-guide",
-"police-officer-2027-recruitment-exam-schedule"
+"teacher-exam-2027-first-round-result-second-round-schedule"
 ],
 "grade7-public-exam-2027-schedule-guide": [
 "foreign-service-candidate-exam-2027-schedule-guide",
@@ -885,6 +890,7 @@
 "jpt-2027-test-schedule-guide": [
 "topik-exam-day-timetable-id-score-validity-guide",
 "licensed-realtor-2027-exam-schedule",
+"computer-skills-license-2027-schedule",
 "gtelp-2027-january-february-test-schedule-guide",
 "toeic-speaking-2027-january-february-schedule-guide"
 ],
@@ -892,14 +898,15 @@
 "gtelp-2027-january-february-test-schedule-guide",
 "topik-exam-day-timetable-id-score-validity-guide",
 "cpa-2027-first-exam-application-jan-7-19-guide",
+"jlpt-2026-second-exam-score-release-passing-criteria-guide",
 "professional-engineer-2027-141st-exam-schedule-guide",
-"master-craftsman-2027-81st-exam-schedule-guide"
+"care-worker-2027-exam-schedule"
 ],
 "electrical-engineer-2027-exam-schedule-guide": [
 "licensed-realtor-2027-exam-schedule",
 "national-technical-qualification-2027-exam-schedule",
-"doctor-pharmacist-national-exam-2027-schedule",
 "pet-behavior-instructor-exam-schedule-2027",
+"doctor-pharmacist-national-exam-2027-schedule",
 "driving-civil-servant-2027-exam-subjects-schedule",
 "master-craftsman-2027-81st-exam-schedule-guide",
 "professional-engineer-2027-141st-exam-schedule-guide"
@@ -931,6 +938,7 @@
 "pet-behavior-instructor-exam-schedule-2027": [
 "info-processing-engineer-2027-schedule-guide",
 "pet-law-changes-2027-calendar-feb-7-oct-28",
+"social-worker-1st-qualification-2nd-grade-experience-2080-hours-guide",
 "nursing-civil-servant-2027-exam-schedule-quota-guide",
 "industrial-safety-engineer-2027-exam-schedule-guide"
 ],
@@ -956,7 +964,6 @@
 "severe-disability-dependent-rule-abolished-2027"
 ],
 "youth-tomorrow-savings-2027-35000-recruit": [
-"nps-voluntary-enrollment-apply",
 "isolated-youth-support"
 ],
 "disability-activity-support-2027-copay-hours": [
@@ -1058,7 +1065,9 @@
 "car-tax-calculation",
 "income-tax-rate-2027-table"
 ],
-"suneung-2027-test-takers-by-area-guide": [],
+"suneung-2027-test-takers-by-area-guide": [
+"daeip-2028-recruitment-quota-348789-table-guide"
+],
 "snu-jeongsi-2027-schedule-score-formula-guide": [
 "korea-univ-jeongsi-2027-score-formula-guide",
 "pusan-jeongsi-2027-schedule-english-score-guide",
@@ -1119,8 +1128,7 @@
 ],
 "khu-jeongsi-2027-schedule-english-deduction-guide": [
 "konkuk-jeongsi-2027-schedule-english-score-guide",
-"hufs-jeongsi-2027-schedule-english-score-guide",
-"grade5-public-exam-2027-schedule-guide"
+"hufs-jeongsi-2027-schedule-english-score-guide"
 ],
 "pusan-jeongsi-2027-schedule-english-score-guide": [
 "korea-univ-jeongsi-2027-score-formula-guide",
@@ -1251,18 +1259,8 @@
 "snu-jeongsi-2027-schedule-score-formula-guide",
 "pusan-jeongsi-2027-schedule-english-score-guide"
 ],
-"teacher-exam-2027-elementary-second-round-date-by-region": [
-"teacher-exam-2027-secondary-second-round-date-by-region",
-"teacher-exam-2027-secondary-first-round-result-dec-29-guide"
-],
-"teacher-exam-2027-secondary-second-round-date-by-region": [
-"teacher-exam-2027-elementary-second-round-date-by-region",
-"youth-monthly-rent-local-support-2026",
-"jlpt-2026-second-exam-score-release-passing-criteria-guide"
-],
 "teacher-exam-2027-secondary-first-round-result-dec-29-guide": [
-"teacher-exam-2027-first-round-result-second-round-schedule",
-"teacher-exam-2027-elementary-second-round-date-by-region"
+"suneung-2027-grade-cut-check-guide"
 ],
 "military-physical-exam-2027-self-select-jan-7-schedule": [
 "civil-servant-employment-physical-exam"
@@ -1380,7 +1378,8 @@
 "transit-card-compare",
 "minsaeng-support-fund-2027-latest-status",
 "youth-tomorrow-savings-2027-35000-recruit",
-"livelihood-benefit-separate-payment-young-20s"
+"livelihood-benefit-separate-payment-young-20s",
+"youth-monthly-rent-local-support-2026"
 ],
 "jeongsi-2027-baechipyo-how-to-read": [
 "snu-jeongsi-2027-schedule-score-formula-guide",
@@ -1412,7 +1411,6 @@
 ],
 "nursing-civil-servant-2027-exam-schedule-quota-guide": [
 "driving-civil-servant-2027-exam-subjects-schedule",
-"nurse-national-exam-2027-schedule",
 "pet-behavior-instructor-exam-schedule-2027"
 ],
 "military-civilian-pay-2027-salary-table": [

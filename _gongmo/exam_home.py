@@ -174,8 +174,8 @@ GOV_EV = [   # (시험, 글 주소, [(날짜, 하는 일)]) 지난 날짜는 자
     ('경찰 순경', 'police-officer-2027-recruitment-exam-schedule', [('2027-02-05', '시험 공고'), ('2027-03-20', '필기시험'), ('2027-06-25', '최종 발표')]),
     ('소방공무원', 'firefighter-exam-2027-rules-and-staffing-guide', [('2027-02-01', '원서접수 2월 1~5일(안)')]),
     ('소방간부후보생', 'fire-officer-candidate-33rd-schedule-written-jan-16-final-mar-11-guide', [('2027-01-16', '필기시험'), ('2027-02-05', '필기 발표')]),
-    ('초등·유치원 임용', 'teacher-exam-2027-elementary-second-round-date-by-region', [('2027-01-06', '2차 시험 시작'), ('2027-01-27', '최종 발표')]),
-    ('중등 임용', 'teacher-exam-2027-secondary-second-round-date-by-region', [('2027-01-14', '2차 시험 시작'), ('2027-02-05', '최종 발표')]),
+    ('초등·유치원 임용', 'teacher-exam-2027-first-round-result-second-round-schedule', [('2027-01-06', '2차 시험 시작'), ('2027-01-27', '최종 발표')]),
+    ('중등 임용', 'teacher-exam-2027-first-round-result-second-round-schedule', [('2027-01-14', '2차 시험 시작'), ('2027-02-05', '최종 발표')]),
 ]
 GOV_BANK = [('gov9-korean-basic', '국어'), ('admin-law-basic', '행정법'), ('public-administration-basic', '행정학 법령'), ('civil-servant-law-basic', '국가공무원법'), ('gov9-public-admin-law-basic', '공무원법·청렴'), ('criminal-law-basic', '형법'), ('constitution-basic', '헌법'), ('korean-history-advanced', '한국사'), ('police-science-basic', '경찰학'), ('police-criminal-procedure-basic', '형사소송법'),
             ('fire-law-basic', '소방관계법규'), ('fire-science-basic', '소방학'), ('military-civilian-basic', '군무원인사법')]
