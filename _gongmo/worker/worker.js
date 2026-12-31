@@ -605,7 +605,7 @@ export default {
       }
       if (p === '/api/hit' && req.method === 'POST') {
         const ua = req.headers.get('User-Agent') || '';
-        if (/bot|crawl|spider|slurp|headless|lighthouse|preview|facebookexternalhit|daum|yeti|google|inspection|python|curl|wget|go-http|axios|node-fetch|scrapy/i.test(ua)) return json(req, { ok: 1 });
+        if (/bot|crawl|spider|slurp|headless|lighthouse|preview|facebookexternalhit|daum(?!apps|device)|yeti|google|inspection|python|curl|wget|go-http|axios|node-fetch|scrapy/i.test(ua)) return json(req, { ok: 1 });
         const ip = req.headers.get('CF-Connecting-IP') || '', d = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
         // 2026-10-20 재방문율: 브라우저가 보낸 익명 번호(v)가 있으면 그걸로 vid(날짜 안 섞음), 없으면 예전처럼 하루 단위(IP+UA+날짜)
         const rv = /^[0-9a-f]{16}$/.test(body.v || '') ? body.v : '';
