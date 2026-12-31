@@ -177,8 +177,9 @@ GOV_EV = [   # (시험, 글 주소, [(날짜, 하는 일)]) 지난 날짜는 자
     ('초등·유치원 임용', 'teacher-exam-2027-elementary-second-round-date-by-region', [('2027-01-06', '2차 시험 시작'), ('2027-01-27', '최종 발표')]),
     ('중등 임용', 'teacher-exam-2027-secondary-second-round-date-by-region', [('2027-01-14', '2차 시험 시작'), ('2027-02-05', '최종 발표')]),
 ]
-GOV_BANK = [('gov9-public-admin-law-basic', '9급 행정법'), ('civil-servant-law-basic', '공무원법'), ('constitution-basic', '헌법'), ('korean-history-advanced', '한국사'), ('police-science-basic', '경찰학'),
-            ('police-criminal-procedure-basic', '형사소송법'), ('fire-law-basic', '소방관계법규'), ('fire-science-basic', '소방학'), ('military-civilian-basic', '군무원')]
+GOV_BANK = [('admin-law-basic', '행정법'), ('civil-servant-law-basic', '국가공무원법'), ('gov9-public-admin-law-basic', '공무원법·청렴'), ('criminal-law-basic', '형법'), ('constitution-basic', '헌법'), ('korean-history-advanced', '한국사'), ('police-science-basic', '경찰학'),
+            ('fire-law-basic', '소방관계법규'), ('fire-science-basic', '소방학'), ('military-civilian-basic', '군무원인사법')]
+GOV_FAM = [('civil', '국가직', ('국가직 9급', '국가직 7급', '국가직 5급')), ('police', '경찰', ('경찰 순경',)), ('fire', '소방', ('소방공무원', '소방간부후보생')), ('milciv', '군무원', ()), ('teacher', '교원 임용', ('초등·유치원 임용', '중등 임용'))]
 GOV_TP = [('일반직', 'sejong', 'civil-servant-pay-2027-salary-table-all-occupations', [('civil-servant-pay-2027-salary-table-all-occupations', '봉급표 1~9급'), ('civil-servant-allowance-2027', '수당 인상'), ('civil-servant-annual-pay-composition-grade9-grade7-2026-calc', '9급·7급 연봉'), ('civil-servant-initial-step-career-recognition-2027-guide', '초임호봉 계산')]),
           ('교사', 'school', 'teacher-pay-2027-salary-table', [('teacher-pay-2027-salary-table', '교사 호봉표'), ('teacher-salary-step-calculation-guide', '호봉 계산'), ('teacher-exam-2027-secondary-first-round-result-dec-29-guide', '중등 임용 1차 합격선'), ('teacher-exam-2027-schedule', '임용 최종 발표')]),
           ('경찰', 'police', 'police-officer-2027-recruitment-exam-schedule', [('police-officer-2027-recruitment-exam-schedule', '채용 일정과 인원'), ('police-fire-pay-2027-salary-table', '경찰 봉급표'), ('police-fire-rank-promotion-bonggeup-gap-2026', '승진하면 오르는 금액'), ('police-firefighter-recruit-physical-standard-vision-blood-pressure-guide', '신체검사 기준')]),
@@ -234,7 +235,24 @@ def _gov_sections():
         li = ''.join(f'<li><a class="ct-card" href="{u}"><span class="d">{"오늘" if not k else f"D-{k}"}</span><h3>{E(nm)}</h3><p>{E(t)}{"" if "월" in t else f" {d.month}월 {d.day}일"}</p></a></li>' for k, nm, t, d, u in ev[:8])
         out += '<section class="ct-sec">' + _hd('공무원 시험 일정', ('/exam/', '시험 일정 전체')) + f'<ul class="ct-grid">{li}</ul></section>'
     bk = ''.join(f'<li><a href="/exam/bank/{b}/">{E(t)}</a></li>' for b, t in GOV_BANK if os.path.exists(os.path.join(ROOT, 'exam', 'bank', b, 'index.html')))
-    out += '<section class="ct-sec">' + _hd('문제 풀기', ('/exam/bank/', '문제은행 전체')) + f'<ul class="gv-bk">{bk}</ul><div id="d3"></div><script defer src="/assets/daily/d3.js?v=2"></script></section>'
+    # 내 시험: 고른 시험을 이 브라우저에 기억하고, 다음 일정·하루 3문제·메일 신청을 그 시험으로 바꾼다
+    import interest as IT
+    now, cards, seen = {}, '', False
+    for k, nm, evn in GOV_FAM:
+        now[k] = [[f'{n} {t}' + ('' if '월' in t else f' {d.month}월 {d.day}일'), '오늘' if not dd else f'D-{dd}', u] for dd, n, t, d, u in ev if n in evn]
+        c = IT.exam_card(k)
+        if c:
+            cards += c.replace('<aside class="jn"', '<aside hidden class="jn"').replace(IT.JOIN_ASSET, '')
+            seen = True
+    now['milciv'] = [['군무원 시험 일정과 최근 경쟁률', '', '/money/guide/military-civilian-2027-exam-schedule-guide/']]
+    my = ('<section class="ct-sec" id="myex"><div class="ct-hd"><h2>내 시험</h2><a href="/exam/bank/">문제은행 전체 →</a></div><p class="ct-note">시험을 고르면 다음 일정과 그 과목 문제가 매일 여기에 나옵니다.</p>'
+          '<div class="gv-ch" role="group" aria-label="시험 고르기">' + ''.join(f'<button type="button" data-f="{k}" aria-pressed="false">{E(nm)}</button>' for k, nm, _ in GOV_FAM) + '</div><ul class="ct-list gv-nx" hidden></ul><div id="d3" data-wait></div>'
+          + cards + (IT.JOIN_ASSET if seen else '') + '<script defer src="/assets/daily/d3.js?v=3"></script><script type="application/json" id="myex-d">' + json.dumps(now, ensure_ascii=False, separators=(',', ':')) + '</script>'
+          '<script>document.addEventListener("DOMContentLoaded",function(){var S=document.getElementById("myex"),N=JSON.parse(document.getElementById("myex-d").textContent),K="gv_exam",nx=S.querySelector(".gv-nx"),q=document.getElementById("d3");'
+          'function set(f){S.querySelectorAll(".gv-ch button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.f===f)});S.querySelectorAll(".jn").forEach(function(c){c.hidden=c.dataset.e!==f});nx.innerHTML="";(N[f]||[]).forEach(function(x){var l=document.createElement("li"),a=document.createElement("a"),d=document.createElement("b");a.href=x[2];d.textContent=x[1];if(x[1])a.appendChild(d);a.appendChild(document.createTextNode(x[0]));l.appendChild(a);nx.appendChild(l)});nx.hidden=!nx.children.length;q.hidden=f==="teacher";if(window.D3load&&f!=="teacher")D3load(f)}'
+          'S.querySelectorAll(".gv-ch button").forEach(function(b){b.onclick=function(){try{localStorage.setItem(K,b.dataset.f)}catch(e){}set(b.dataset.f)}});var f="";try{f=localStorage.getItem(K)||""}catch(e){}if(N[f])set(f);else if(window.D3load)D3load("civil")})</script></section>')
+    out = my + out
+    out += '<section class="ct-sec">' + _hd('과목별 문제', ('/exam/bank/', '문제은행 전체')) + f'<ul class="gv-bk">{bk}</ul></section>'
     tp, ph = '', []
     for nm, p, hub, L in GOV_TP:
         li = ''.join(f'<li><a href="/money/guide/{s}/">{E(t)}</a></li>' for s, t in L if _exists(f'/money/guide/{s}/'))
@@ -285,5 +303,5 @@ def sections(ctx, ic):
             + '<div class="ct-ban"><img src="/assets/ruri/o_sn_point.webp" alt="" width="84" height="116"><div><b>학생·취준생이 낼 수 있는 공모전'
             + (f' {n_c}건' if n_c else '') + '</b><span>마감이 가까운 순서로 정리했습니다.</span></div></div></section>')
     out += join + '</div>'
-    out += '<link rel="stylesheet" href="/assets/home/home2.css?v=11"><link rel="stylesheet" href="/assets/home/ct.css?v=14"><script defer src="/assets/home/home2.js?v=3"></script>'
+    out += '<link rel="stylesheet" href="/assets/home/home2.css?v=11"><link rel="stylesheet" href="/assets/home/ct.css?v=15"><script defer src="/assets/home/home2.js?v=3"></script>'
     return out

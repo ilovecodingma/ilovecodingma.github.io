@@ -95,4 +95,14 @@ def build_daily(banks):
         qs.append({'b': d['id'], 'bn': d['name'], 'q': q['q'], 'c': q['choices'], 'a': q['answer'], 'e': q.get('explain', '')})
     od = os.path.join(ROOT, 'assets', 'daily'); os.makedirs(od, exist_ok=True)
     json.dump({'day': today, 'qs': qs}, open(os.path.join(od, 'today.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, separators=(',', ':'))
+    # 2026-12-31 첫 화면 「내 시험」: 시험마다 자기 과목에서 하루 3문제 → assets/daily/f-<계열>.json
+    import interest
+    by = {d['id']: d for d in banks}
+    for k in ('civil', 'police', 'fire', 'milciv'):
+        P = [(by[b], q) for b in interest.FAMILIES[k][2] if b in by for q in by[b]['questions'] if not q.get('fig')]
+        random.Random('fam|' + k).shuffle(P)   # 순서를 정해 두고 하루 3개씩 넘긴다(한 바퀴 돌 때까지 겹치지 않음)
+        n = datetime.date.fromisoformat(today).toordinal() * 3
+        L = [P[(n + j) % len(P)] for j in range(3)] if len(P) >= 3 else []
+        json.dump({'day': today, 'qs': [{'b': d['id'], 'bn': d['name'], 'q': q['q'], 'c': q['choices'], 'a': q['answer'], 'e': q.get('explain', '')} for d, q in L]},
+                  open(os.path.join(od, f'f-{k}.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, separators=(',', ':'))
     print('오늘의 3문제', today, [x['b'] for x in qs])

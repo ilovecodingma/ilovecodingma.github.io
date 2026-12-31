@@ -21,15 +21,18 @@
     '#d3 p{margin:6px 0}#d3 .q{margin:14px 0;padding-top:10px;border-top:1px dashed rgba(255,255,255,.18)}#d3 .bn{font-size:12.5px;opacity:.7}' +
     '#d3 .o{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:9px;border:1px solid rgba(255,255,255,.22);background:rgba(0,0,0,.18);color:inherit;font:inherit;cursor:pointer}' +
     '#d3 .o:hover{border-color:#ff5c9a}#d3 .o.ok{border-color:#3ecf8e;background:rgba(62,207,142,.18)}#d3 .o.no{border-color:#ff4d6d;background:rgba(255,77,109,.18)}' +
-    '#d3 .e{font-size:14px;opacity:.9;margin-top:6px}#d3 .b{display:inline-block;margin:8px 8px 0 0;padding:10px 16px;border-radius:9px;border:0;background:linear-gradient(90deg,#6c7bff,#ff5c9a);color:#fff;font:800 15px/1 inherit;cursor:pointer;text-decoration:none}' +
+    '#d3 .e{white-space:pre-line;font-size:14px;opacity:.9;margin-top:6px}#d3 .b{display:inline-block;margin:8px 8px 0 0;padding:10px 16px;border-radius:9px;border:0;background:linear-gradient(90deg,#6c7bff,#ff5c9a);color:#fff;font:800 15px/1 inherit;cursor:pointer;text-decoration:none}' +
     '#d3 .b.g{background:transparent;border:1px solid rgba(255,255,255,.3)}';
   document.head.appendChild(css);
-  fetch('/assets/daily/today.json?d=' + ds(new Date())).then(function (r) { return r.json(); }).then(function (D) {
+  var fam = '', seq = 0;
+  window.D3load = function (f) { fam = f || ''; run(); };   // 첫 화면 「내 시험」이 시험을 고르면 그 과목 문제로 바꾼다
+  function run() { var my = ++seq; fetch('/assets/daily/' + (fam ? 'f-' + fam : 'today') + '.json?d=' + ds(new Date())).then(function (r) { return r.json(); }).then(function (D) {
+    if (my !== seq) return;
     var o = ld(); o.days = o.days || {};
     var qs = D.qs || []; if (!qs.length) return;
     var day = ds(new Date()), st = streak(o, day);
     function head() { return '<h2>오늘의 3문제' + (st ? '<span class="st">' + st + '일 연속</span>' : '') + '</h2>'; }
-    if (o.days[day] != null) { done(o.days[day], true); return; }
+    if (o.days[day] != null && (o.df || '') === fam) { done(o.days[day], true); return; }
     box.innerHTML = '<div class="d3">' + head() + '<p>' + (st ? '어제까지 ' + st + '일 연속으로 풀었습니다.' : '가입하지 않아도 하루에 세 문제를 풀 수 있습니다.') + '</p><button class="b" type="button" id="d3s">오늘 문제 풀기</button> <a class="b g" href="/exam/bank/">문제은행 전체</a></div>';
     document.getElementById('d3s').onclick = start;
     function start() {
@@ -47,9 +50,9 @@
             b.classList.add(right ? 'ok' : 'no'); if (!right) el.querySelectorAll('.o')[q.a].classList.add('ok');
             var e = el.querySelector('.e'); e.hidden = false; e.textContent = (right ? '정답입니다. ' : '오답입니다. 정답은 ' + (q.a + 1) + '번. ') + (q.e || '');
             if (++cnt === qs.length) {
-              o.days[day] = ok; sv(o);
+              o.days[day] = ok; o.df = fam; sv(o);
               try { if (window.jamQ) window.jamQ('daily3', qs.length, Math.round(ok / qs.length * 100)); } catch (x) {}
-              setTimeout(function () { st = streak(o, day); done(ok, false); }, 900);
+              setTimeout(function () { st = streak(o, day); done(ok, false); }, 300);
             }
           };
         });
@@ -61,8 +64,9 @@
       if (st >= 2) r += '<p>' + st + '일 연속으로 풀었습니다.</p>';
       if (!tok) r += '<p>기록은 이 브라우저에만 남습니다. 가입하면 계정에 저장됩니다.</p><button class="b" type="button" id="d3j">가입하기</button>';
       r += '<a class="b g" href="/exam/bank/">더 풀기 · 문제은행</a></div>';
-      box.innerHTML = r;
+      if (again) box.innerHTML = r; else box.insertAdjacentHTML('beforeend', r.replace(head(), '<h2>결과</h2>'));   // 풀이가 사라지지 않게 문제 아래에 붙인다
       var j = document.getElementById('d3j'); if (j) j.onclick = join;
     }
-  }).catch(function () {});
+  }).catch(function () {}); }
+  if (!box.hasAttribute('data-wait')) run();
 })();

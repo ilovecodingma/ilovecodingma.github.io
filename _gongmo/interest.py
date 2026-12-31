@@ -19,10 +19,11 @@ FAMILIES = {
     'korhist': ('한국사능력검정', ['korean-history-'], ['korean-history-basic', 'korean-history-advanced']),
     'csat': ('수능', ['csat-'], ['csat-math-1', 'csat-math-2', 'csat-english-vocab']),
     'jeongsi': ('정시·수시 입시', ['jeongsi-', 'susi-'], []),
-    'civil': ('공무원 5·7·9급·PSAT', ['civil-', 'psat-', 'diplomat-'], ['civil-servant-law-basic']),
-    'fire': ('소방공무원', ['fire-'], ['fire-science-basic']),
-    'police': ('경찰공무원', ['police-'], []),
+    'civil': ('공무원 5·7·9급·PSAT', ['civil-', 'psat-', 'diplomat-'], ['civil-servant-law-basic', 'gov9-public-admin-law-basic', 'admin-law-basic', 'constitution-basic', 'criminal-law-basic']),
+    'fire': ('소방공무원', ['fire-'], ['fire-science-basic', 'fire-law-basic']),
+    'police': ('경찰공무원', ['police-'], ['police-science-basic', 'constitution-basic']),
     'teacher': ('교원임용', ['teacher-'], []),
+    'milciv': ('군무원', ['military-civilian-'], ['military-civilian-basic']),
     'mma': ('병무청·군 채용', ['mma-', 'military-'], []),
     'gisa': ('기사(Q-net)', ['qnet-gisa-', 'engineer-'], ['engineer-info-processing-basic']),
     'gineungsa': ('기능사(Q-net)', ['qnet-gineungsa-', 'qnet-gineungjang-'], ['electric-basic', 'heavy-equipment-safety-basic']),
@@ -305,7 +306,7 @@ JOIN_ASSET = '<link rel="stylesheet" href="/assets/join/join.css?v=3"><script de
 EXAM_RX = [('toeic', r'toeic'), ('korhist', r'korean-history'), ('teacher', r'teacher-exam'), ('realtor', r'licensed-realtor'), ('socialw', r'social-worker-1'),
            ('carework', r'care-worker'), ('kuksiwon', r'kuksiwon|nurse-(licensing|national)|national-exam-2027'), ('gumjeong', r'gumjeong'),
            ('gisa', r'engineer-2027|info-processing-engineer|national-technical-qualification'), ('fire', r'fire.*(exam|recruit)|firefighter'), ('police', r'police-officer.*exam'),
-           ('mma', r'^mma-|military-civilian|army-|navy-|air-force|marine-'), ('civil', r'civil-servant.*exam|civil-9|psat|driving-civil|nursing-civil'), ('csat', r'suneung|mock-exam')]
+           ('milciv', r'military-civilian'), ('mma', r'^mma-|army-|navy-|air-force|marine-'), ('civil', r'civil-servant.*exam|civil-9|psat|driving-civil|nursing-civil'), ('csat', r'suneung|mock-exam')]
 
 
 def exam_soon(fam, day=None):
