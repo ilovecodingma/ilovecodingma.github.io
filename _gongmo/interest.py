@@ -21,7 +21,7 @@ FAMILIES = {
     'jeongsi': ('정시·수시 입시', ['jeongsi-', 'susi-'], []),
     'civil': ('공무원 5·7·9급·PSAT', ['civil-', 'psat-', 'diplomat-'], ['gov9-korean-basic', 'civil-servant-law-basic', 'gov9-public-admin-law-basic', 'admin-law-basic', 'public-administration-basic', 'constitution-basic', 'criminal-law-basic']),
     'fire': ('소방공무원', ['fire-'], ['fire-science-basic', 'fire-law-basic']),
-    'police': ('경찰공무원', ['police-'], ['police-science-basic', 'police-criminal-procedure-basic', 'constitution-basic']),
+    'police': ('경찰공무원', ['police-'], ['police-science-basic', 'police-criminal-procedure-basic', 'police-criminal-law-basic', 'constitution-basic']),
     'teacher': ('교원임용', ['teacher-'], []),
     'milciv': ('군무원', ['military-civilian-'], ['military-civilian-basic']),
     'mma': ('병무청·군 채용', ['mma-', 'military-'], []),

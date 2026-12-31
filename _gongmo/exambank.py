@@ -205,7 +205,7 @@ def _ref(d, q):
     u = q.get('ref_url') or ''
     if d.get('updated', '') < '2026-12-31' or not u.startswith('https://') or len(u.split('/', 3)) < 4 or not u.split('/', 3)[3]:
         return ''
-    n = next((v for k, v in (('law.go.kr/판례', '판례 원문'), ('law.go.kr', '법 조문'), ('history.go.kr', '국사편찬위원회 자료'), ('encykorea', '한국민족문화대백과사전')) if k in u), '참고 자료')
+    n = next((v for k, v in (('law.go.kr/판례', '판례 원문'), ('law.go.kr/헌재결정례', '헌재 결정 원문'), ('law.go.kr', '법 조문'), ('history.go.kr', '국사편찬위원회 자료'), ('encykorea', '한국민족문화대백과사전')) if k in u), '참고 자료')
     return f'<p class="rf"><a href="{html.escape(u, quote=True)}" target="_blank" rel="nofollow noopener">{n} 보기</a></p>'
 
 

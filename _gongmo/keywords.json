@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-31 19:00",
+ "updated": "2026-12-31 20:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -13420,7 +13420,7 @@
    "expires": ""
   },
   {
-   "query": "희귀·중증난치 본인부담 7%",
+   "query": "산정특례 본인부담률과 등록",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -13429,7 +13429,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/rare-severe-intractable-copay-7-percent-2026-12/",
-   "registered": "2026-12-09",
+   "registered": "2026-12-31",
    "expires": ""
   },
   {
@@ -14824,7 +14824,7 @@
    "expires": ""
   },
   {
-   "query": "외래진료 연 300회 초과 본인부담 90%",
+   "query": "외래 300회 초과 본인부담 90%",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -14833,7 +14833,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/outpatient-300-visits-copay-90-percent-2027/",
-   "registered": "2026-12-10",
+   "registered": "2026-12-31",
    "expires": ""
   },
   {
