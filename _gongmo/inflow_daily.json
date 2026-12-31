@@ -1,30 +1,236 @@
 {
- "at": "2026-12-31 01:07",
+ "at": "2027-01-01 00:05",
  "note": "그날 처음 들어온 방문자 기준(관리자·자동 점검 제외). 채널 → 첫 페이지별 방문자 수.",
  "days": [
   {
-   "day": "2026-12-30",
-   "visitors": 545,
+   "day": "2026-12-31",
+   "visitors": 939,
    "channels": [
     [
      "🔍 다음·빙 검색",
-     364
+     707
     ],
     [
      "🔍 네이버 검색",
-     81
+     125
     ],
     [
      "🔗 직접 접속(주소 입력·즐겨찾기·앱 안 링크)",
-     77
-    ],
-    [
-     "🏷️ 기타 홍보 링크(chatgptcom)",
-     11
+     81
     ],
     [
      "🏷️ 기타 홍보 링크(youtube)",
-     8
+     20
+    ],
+    [
+     "🏷️ 기타 홍보 링크(chatgptcom)",
+     5
+    ],
+    [
+     "🏷️ 기타 홍보 링크(pwa)",
+     1
+    ]
+   ],
+   "landing": [
+    [
+     "/money/guide/veterans-benefit-increase-2027/",
+     53
+    ],
+    [
+     "/money/guide/teacher-pay-2027-salary-table/",
+     40
+    ],
+    [
+     "/money/guide/civil-servant-overtime-pay-formula-2027-guide/",
+     31
+    ],
+    [
+     "/money/guide/sinjeong-highway-toll-2027-new-year-free-or-not/",
+     30
+    ],
+    [
+     "/money/guide/zodiac-2027-year-of-sheep-samjae/",
+     27
+    ],
+    [
+     "/money/guide/employment-insurance-rate-2027-business-size-table/",
+     26
+    ],
+    [
+     "/money/guide/year-2027-zodiac-guide/",
+     23
+    ],
+    [
+     "/money/guide/busan-jeyaui-jong-2026-yongdusan-citizen-bell/",
+     18
+    ],
+    [
+     "/money/guide/industrial-accident-insurance-rate-2027/",
+     16
+    ],
+    [
+     "/money/guide/civil-servant-pay-2027-salary-table-all-occupations/",
+     15
+    ],
+    [
+     "/money/guide/simplified-payment-statement-wage-monthly-2027-01-guide/",
+     14
+    ],
+    [
+     "/money/guide/civil-servant-exam-2027-schedule/",
+     14
+    ],
+    [
+     "/money/guide/civil-servant-pension-increase-2027/",
+     13
+    ],
+    [
+     "/money/guide/mock-exam-june-2028-date-guide/",
+     13
+    ],
+    [
+     "/money/guide/police-fire-pay-2027-salary-table/",
+     13
+    ]
+   ],
+   "by_channel": {
+    "🔍 다음·빙 검색": [
+     [
+      "/money/guide/teacher-pay-2027-salary-table/",
+      38
+     ],
+     [
+      "/money/guide/sinjeong-highway-toll-2027-new-year-free-or-not/",
+      30
+     ],
+     [
+      "/money/guide/civil-servant-overtime-pay-formula-2027-guide/",
+      30
+     ],
+     [
+      "/money/guide/zodiac-2027-year-of-sheep-samjae/",
+      26
+     ],
+     [
+      "/money/guide/employment-insurance-rate-2027-business-size-table/",
+      26
+     ]
+    ],
+    "🔍 네이버 검색": [
+     [
+      "/money/guide/veterans-benefit-increase-2027/",
+      29
+     ],
+     [
+      "/money/guide/mock-exam-june-2028-date-guide/",
+      12
+     ],
+     [
+      "/money/guide/eitc/",
+      8
+     ],
+     [
+      "/guide/pre-placement-health-exam-private-apply-cost/",
+      6
+     ],
+     [
+      "/money/guide/nps-payment-exception-apply-consequence/",
+      4
+     ]
+    ],
+    "🔗 직접 접속(주소 입력·즐겨찾기·앱 안 링크)": [
+     [
+      "/money/guide/minor-injury-future-treatment-cost-reform/",
+      3
+     ],
+     [
+      "/money/guide/military-civilian-2027-exam-schedule-guide/",
+      3
+     ],
+     [
+      "/money/guide/civil-servant-exam-2027-schedule/",
+      3
+     ],
+     [
+      "/money/guide/busan-jeyaui-jong-2026-yongdusan-citizen-bell/",
+      3
+     ],
+     [
+      "/money/guide/year-2027-zodiac-guide/",
+      2
+     ]
+    ],
+    "🏷️ 기타 홍보 링크(youtube)": [
+     [
+      "/money/guide/year-end-tax-2026-company-submission-calendar/",
+      2
+     ],
+     [
+      "/money/guide/standing-reserve-2027-apply-pay-guide/",
+      2
+     ],
+     [
+      "/money/guide/standard-tax-credit-13man-won-year-end/",
+      2
+     ],
+     [
+      "/money/guide/insurance-rates-2027-table/",
+      2
+     ],
+     [
+      "/money/guide/gift-tax-exemption/",
+      2
+     ]
+    ],
+    "🏷️ 기타 홍보 링크(chatgptcom)": [
+     [
+      "/money/guide/fortune-2027-free-sites-guide/",
+      2
+     ],
+     [
+      "/money/guide/civil-servant-pay-2027-salary-table-all-occupations/",
+      2
+     ],
+     [
+      "/money/guide/military-officer-pay-2027-salary-table/",
+      1
+     ]
+    ],
+    "🏷️ 기타 홍보 링크(pwa)": [
+     [
+      "/app/",
+      1
+     ]
+    ]
+   }
+  },
+  {
+   "day": "2026-12-30",
+   "visitors": 674,
+   "channels": [
+    [
+     "🔍 다음·빙 검색",
+     446
+    ],
+    [
+     "🔍 네이버 검색",
+     107
+    ],
+    [
+     "🔗 직접 접속(주소 입력·즐겨찾기·앱 안 링크)",
+     94
+    ],
+    [
+     "🏷️ 기타 홍보 링크(chatgptcom)",
+     12
+    ],
+    [
+     "🏷️ 기타 홍보 링크(youtube)",
+     10
+    ],
+    [
+     "🌐 기타 사이트(search.yahoo.com)",
+     2
     ],
     [
      "🗨️ 디시인사이드",
@@ -37,123 +243,119 @@
     [
      "🏷️ 기타 홍보 링크(naver_kin)",
      1
-    ],
-    [
-     "🌐 기타 사이트(search.yahoo.com)",
-     1
     ]
    ],
    "landing": [
     [
      "/money/guide/police-fire-pay-2027-salary-table/",
-     44
+     51
     ],
     [
      "/money/guide/civil-servant-pay-2027-salary-table-all-occupations/",
-     26
+     33
     ],
     [
      "/money/guide/employment-insurance-rate-2027-business-size-table/",
-     22
-    ],
-    [
-     "/money/guide/veterans-benefit-increase-2027/",
-     20
+     26
     ],
     [
      "/money/guide/teacher-pay-2027-salary-table/",
-     19
+     23
+    ],
+    [
+     "/money/guide/veterans-benefit-increase-2027/",
+     22
     ],
     [
      "/money/guide/public-security-pay-2027-salary-table/",
-     18
+     20
     ],
     [
      "/money/guide/zodiac-2027-year-of-sheep-samjae/",
-     14
+     16
+    ],
+    [
+     "/money/guide/teacher-exam-2027-secondary-first-round-result-dec-29-guide/",
+     13
+    ],
+    [
+     "/money/guide/insurance-rates-2027-table/",
+     13
+    ],
+    [
+     "/money/guide/simplified-payment-statement-wage-monthly-2027-01-guide/",
+     12
     ],
     [
      "/money/guide/civil-servant-pension-increase-2027/",
      12
     ],
     [
-     "/money/guide/teacher-exam-2027-secondary-first-round-result-dec-29-guide/",
-     12
-    ],
-    [
-     "/money/guide/insurance-rates-2027-table/",
+     "/money/guide/civil-servant-allowance-2027/",
      11
     ],
     [
-     "/money/guide/simplified-payment-statement-wage-monthly-2027-01-guide/",
+     "/money/guide/industrial-accident-insurance-rate-2027/",
+     11
+    ],
+    [
+     "/money/guide/military-officer-pay-2027-salary-table/",
      10
     ],
     [
      "/money/guide/minsaeng-support-fund-2027-latest-status/",
      9
-    ],
-    [
-     "/money/guide/industrial-accident-insurance-rate-2027/",
-     9
-    ],
-    [
-     "/money/guide/civil-servant-allowance-2027/",
-     8
-    ],
-    [
-     "/money/guide/civil-servant-pay-2027-schedule/",
-     7
     ]
    ],
    "by_channel": {
     "🔍 다음·빙 검색": [
      [
       "/money/guide/police-fire-pay-2027-salary-table/",
-      44
+      50
      ],
      [
       "/money/guide/employment-insurance-rate-2027-business-size-table/",
-      22
+      26
      ],
      [
       "/money/guide/teacher-pay-2027-salary-table/",
+      23
+     ],
+     [
+      "/money/guide/civil-servant-pay-2027-salary-table-all-occupations/",
       19
      ],
      [
       "/money/guide/public-security-pay-2027-salary-table/",
-      16
-     ],
-     [
-      "/money/guide/zodiac-2027-year-of-sheep-samjae/",
-      14
+      18
      ]
     ],
     "🔍 네이버 검색": [
      [
       "/money/guide/veterans-benefit-increase-2027/",
-      15
+      17
      ],
      [
       "/money/guide/mock-exam-june-2028-date-guide/",
+      8
+     ],
+     [
+      "/money/guide/housing-bond-purchase-cost-registration/",
       4
      ],
      [
-      "/guide/minor-child-account-gift-reporting-10year/",
+      "/money/guide/car-inspection/",
       4
      ],
      [
-      "/guide/bank-passbook-reissue-fee-period/",
+      "/guide/pre-placement-health-exam-private-apply-cost/",
       4
-     ],
-     [
-      "/money/guide/lease-contract-change-report-rent-renewal/",
-      3
      ]
     ],
     "🔗 직접 접속(주소 입력·즐겨찾기·앱 안 링크)": [
      [
       "/money/guide/civil-servant-pay-2027-salary-table-all-occupations/",
-      6
+      7
      ],
      [
       "/money/guide/military-civilian-pay-2027-salary-table/",
@@ -168,14 +370,14 @@
       3
      ],
      [
-      "/event/",
+      "/money/guide/susi-chunwon-additional-admission-schedule-guide/",
       3
      ]
     ],
     "🏷️ 기타 홍보 링크(chatgptcom)": [
      [
       "/money/guide/civil-servant-pay-2027-salary-table-all-occupations/",
-      5
+      6
      ],
      [
       "/money/guide/yonsei-jeongsi-2027-schedule-waitlist-guide/",
@@ -195,6 +397,10 @@
      ]
     ],
     "🏷️ 기타 홍보 링크(youtube)": [
+     [
+      "/money/guide/unemployment-job-search/",
+      2
+     ],
      [
       "/money/guide/national-technical-qualification-2027-exam-schedule/",
       2
@@ -233,6 +439,10 @@
     "🌐 기타 사이트(search.yahoo.com)": [
      [
       "/money/guide/industrial-accident-insurance-rate-2027/",
+      1
+     ],
+     [
+      "/money/guide/corporate-tax-rate-2027-table/",
       1
      ]
     ]
@@ -471,236 +681,6 @@
      ],
      [
       "/apply/",
-      1
-     ]
-    ]
-   }
-  },
-  {
-   "day": "2026-12-28",
-   "visitors": 845,
-   "channels": [
-    [
-     "🔍 다음·빙 검색",
-     537
-    ],
-    [
-     "🔍 네이버 검색",
-     143
-    ],
-    [
-     "🏷️ 기타 홍보 링크(youtube)",
-     77
-    ],
-    [
-     "🔗 직접 접속(주소 입력·즐겨찾기·앱 안 링크)",
-     75
-    ],
-    [
-     "🏷️ 기타 홍보 링크(chatgptcom)",
-     10
-    ],
-    [
-     "📝 블로그",
-     1
-    ],
-    [
-     "🏷️ 기타 홍보 링크(ph)",
-     1
-    ],
-    [
-     "🌐 기타 사이트(l.meta.ai)",
-     1
-    ]
-   ],
-   "landing": [
-    [
-     "/money/guide/teacher-exam-2027-secondary-first-round-result-dec-29-guide/",
-     79
-    ],
-    [
-     "/money/guide/police-fire-pay-2027-salary-table/",
-     31
-    ],
-    [
-     "/money/guide/veterans-benefit-increase-2027/",
-     25
-    ],
-    [
-     "/money/guide/zodiac-2027-year-of-sheep-samjae/",
-     24
-    ],
-    [
-     "/money/guide/minsaeng-support-fund-2027-latest-status/",
-     22
-    ],
-    [
-     "/money/guide/teacher-pay-2027-salary-table/",
-     20
-    ],
-    [
-     "/money/guide/simplified-payment-statement-wage-monthly-2027-01-guide/",
-     17
-    ],
-    [
-     "/money/guide/insurance-rates-2027-table/",
-     17
-    ],
-    [
-     "/money/guide/employment-insurance-rate-2027-business-size-table/",
-     15
-    ],
-    [
-     "/money/guide/corporate-tax-rate-2027-table/",
-     15
-    ],
-    [
-     "/money/guide/civil-servant-exam-2027-schedule/",
-     13
-    ],
-    [
-     "/money/guide/teacher-exam-2027-schedule/",
-     13
-    ],
-    [
-     "/money/guide/susi-2027-result-registration-schedule/",
-     12
-    ],
-    [
-     "/guide/electricity-contract-change-name-move-settle/",
-     12
-    ],
-    [
-     "/money/guide/stock-market-2026-closing-day-2027-holidays/",
-     12
-    ]
-   ],
-   "by_channel": {
-    "🔍 다음·빙 검색": [
-     [
-      "/money/guide/teacher-exam-2027-secondary-first-round-result-dec-29-guide/",
-      66
-     ],
-     [
-      "/money/guide/police-fire-pay-2027-salary-table/",
-      25
-     ],
-     [
-      "/money/guide/zodiac-2027-year-of-sheep-samjae/",
-      21
-     ],
-     [
-      "/money/guide/minsaeng-support-fund-2027-latest-status/",
-      19
-     ],
-     [
-      "/money/guide/teacher-pay-2027-salary-table/",
-      18
-     ]
-    ],
-    "🔗 직접 접속(주소 입력·즐겨찾기·앱 안 링크)": [
-     [
-      "/money/guide/teacher-exam-2027-secondary-first-round-result-dec-29-guide/",
-      13
-     ],
-     [
-      "/money/guide/zodiac-2027-year-of-sheep-samjae/",
-      3
-     ],
-     [
-      "/money/guide/police-fire-pay-2027-salary-table/",
-      3
-     ],
-     [
-      "/money/guide/minsaeng-support-fund-2027-latest-status/",
-      3
-     ],
-     [
-      "/event/",
-      3
-     ]
-    ],
-    "🔍 네이버 검색": [
-     [
-      "/money/guide/veterans-benefit-increase-2027/",
-      13
-     ],
-     [
-      "/guide/electricity-contract-change-name-move-settle/",
-      12
-     ],
-     [
-      "/money/guide/housing-bond-purchase-cost-registration/",
-      9
-     ],
-     [
-      "/guide/bank-passbook-reissue-fee-period/",
-      8
-     ],
-     [
-      "/money/guide/national-scholarship/",
-      7
-     ]
-    ],
-    "🏷️ 기타 홍보 링크(youtube)": [
-     [
-      "/money/guide/child-tax-credit/",
-      3
-     ],
-     [
-      "/money/guide/year-end-tax-simplified-data-supply-schedule/",
-      2
-     ],
-     [
-      "/money/guide/year-end-tax-settlement-2026-prep-changes-guide/",
-      2
-     ],
-     [
-      "/money/guide/year-end-simplified-data-dependent-consent/",
-      2
-     ],
-     [
-      "/money/guide/year-end-dependents-deduction-criteria/",
-      2
-     ]
-    ],
-    "🏷️ 기타 홍보 링크(chatgptcom)": [
-     [
-      "/money/guide/police-fire-pay-2027-salary-table/",
-      3
-     ],
-     [
-      "/money/guide/civil-servant-allowance-2027/",
-      2
-     ],
-     [
-      "/money/guide/soldier-pay-2027/",
-      1
-     ],
-     [
-      "/money/guide/pension-irp-tax-credit-limit-dec31-deposit-deadline-guide/",
-      1
-     ],
-     [
-      "/money/guide/military-officer-pay-2027-salary-table/",
-      1
-     ]
-    ],
-    "📝 블로그": [
-     [
-      "/money/policy/",
-      1
-     ]
-    ],
-    "🏷️ 기타 홍보 링크(ph)": [
-     [
-      "/",
-      1
-     ]
-    ],
-    "🌐 기타 사이트(l.meta.ai)": [
-     [
-      "/money/guide/youth-future-savings-2027-contribution-15-percent/",
       1
      ]
     ]
