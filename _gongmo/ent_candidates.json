@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31 09:30",
+ "at": "2026-12-31 10:30",
  "nitems": 517,
  "cands": [
   {
@@ -51,7 +51,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 53,
+   "n": 48,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -86,7 +86,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 20,
+   "n": 18,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -121,7 +121,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 16,
+   "n": 17,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -146,6 +146,41 @@
    ]
   },
   {
+   "kw": "결국",
+   "nsrc": 6,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "배우 외모 혹평한 美 유명 소설가, '엄마의 반격'에 결국 사과",
+     "link": "https://www.yna.co.kr/view/AKR20261231052100009"
+    },
+    {
+     "src": "동아일보",
+     "title": "“부모가 된 느낌” 이찬원, 2살 터울 친동생 공무원 합격에 결국 눈물",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135290041/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "“그렇게 나쁜 짓 한 적 없다”던 하츠웨이브 하기와…결국 사실무근 판명",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135290271/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "결국 돌아선 엑소·첸백시…내년 1월 완전한 남남으로",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135290233/1"
+    }
+   ]
+  },
+  {
    "kw": "베스티",
    "nsrc": 6,
    "srcs": [
@@ -156,7 +191,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 7,
+   "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -190,7 +225,7 @@
     "연합뉴스",
     "한국경제"
    ],
-   "n": 21,
+   "n": 19,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -249,6 +284,74 @@
    ]
   },
   {
+   "kw": "기부",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "헤럴드경제"
+   ],
+   "n": 13,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "개그맨 임우일, 결식아동 위해 지파운데이션에 1천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261231056600371"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "가수 김다현, 임실에 300만원 고향사랑기부…노래 '붕어섬' 인연",
+     "link": "https://www.yna.co.kr/view/AKR20261230077700055"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "배우 김민, 사랑의열매에 1천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261229143200005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "배우 안보현, 소아암·희귀질환 환아에 1억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261229109300005"
+    }
+   ]
+  },
+  {
+   "kw": "번째",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 13,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231001400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] JTBC '히든싱어', 아홉 번째 시즌 제작",
+     "link": "https://www.yna.co.kr/view/AKR20261224152900005"
+    },
+    {
+     "src": "세계일보",
+     "title": "유재석, 통산 22번째 대상 쾌거…SBS에서만 9번째 트로피",
+     "link": "https://www.segye.com/newsView/20261231502102"
+    },
+    {
+     "src": "SBS",
+     "title": "'런닝맨·틈만 나면' 유재석 대상…SBS에서만 아홉 번째",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917316&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "데뷔",
    "nsrc": 5,
    "srcs": [
@@ -283,108 +386,6 @@
    ]
   },
   {
-   "kw": "번째",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231001400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] JTBC '히든싱어', 아홉 번째 시즌 제작",
-     "link": "https://www.yna.co.kr/view/AKR20261224152900005"
-    },
-    {
-     "src": "세계일보",
-     "title": "유재석, 통산 22번째 대상 쾌거…SBS에서만 9번째 트로피",
-     "link": "https://www.segye.com/newsView/20261231502102"
-    },
-    {
-     "src": "SBS",
-     "title": "'런닝맨·틈만 나면' 유재석 대상…SBS에서만 아홉 번째",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917316&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "기부",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "가수 김다현, 임실에 300만원 고향사랑기부…노래 '붕어섬' 인연",
-     "link": "https://www.yna.co.kr/view/AKR20261230077700055"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "배우 김민, 사랑의열매에 1천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261229143200005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "배우 안보현, 소아암·희귀질환 환아에 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261229109300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "공유, 소아암 치료비 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261229020500005"
-    }
-   ]
-  },
-  {
-   "kw": "결국",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "“부모가 된 느낌” 이찬원, 2살 터울 친동생 공무원 합격에 결국 눈물",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135290041/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "“그렇게 나쁜 짓 한 적 없다”던 하츠웨이브 하기와…결국 사실무근 판명",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135290271/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "결국 돌아선 엑소·첸백시…내년 1월 완전한 남남으로",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135290233/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "첸백시, 결국 엑소서 OUT…\"내년 1월 8일부터 멤버 아냐\"",
-     "link": "https://www.hankyung.com/article/2026123005387"
-    }
-   ]
-  },
-  {
    "kw": "올해의",
    "nsrc": 5,
    "srcs": [
@@ -394,7 +395,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 9,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -428,7 +429,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -449,6 +450,40 @@
      "src": "뉴시스",
      "title": "지성, MBC 연기대상 수상…'킬미힐미' 이후 11년 만에 두 번째(종합)",
      "link": "https://www.newsis.com/view/NISX20261231_0003930341"
+    }
+   ]
+  },
+  {
+   "kw": "홍진경",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "홍진경, 주식 -97% 손실에 “이혼 기사만큼 많이 나와”…전 재산 탕진설 해명",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135294911/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "홍진경, 이혼 후 연애 생각 밝혔다…“딸에게 굳이 알리고 싶지 않아”",
+     "link": "https://www.segye.com/newsView/20261231502180"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "홍진경 “주식 97% 손실…이혼만큼 기사 나”",
+     "link": "https://biz.heraldcorp.com/article/10984968"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'주식 -97%' 홍진경 \"내 입장에서 큰 돈 아냐…이혼만큼 기사 나\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930568"
     }
    ]
   },
@@ -483,6 +518,40 @@
      "src": "SBS",
      "title": "라이즈, K팝 최초 일본 윈터컵 결승전 무대 올랐다",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915865&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "아냐",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "방미심위 \"174곳 중 유일하게 법률상 이전 대상 공공기관 아냐\"",
+     "link": "https://www.yna.co.kr/view/AKR20261229171000017"
+    },
+    {
+     "src": "한국경제",
+     "title": "첸백시, 결국 엑소서 OUT…\"내년 1월 8일부터 멤버 아냐\"",
+     "link": "https://www.hankyung.com/article/2026123005387"
+    },
+    {
+     "src": "SBS",
+     "title": "SM, 첸백시 전속계약 종료 공식화…\"내년 1월 8일부터 엑소 멤버 아냐\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916008&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'주식 -97%' 홍진경 \"내 입장에서 큰 돈 아냐…이혼만큼 기사 나\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930568"
     }
    ]
   },
@@ -555,40 +624,6 @@
    ]
   },
   {
-   "kw": "아냐",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "방미심위 \"174곳 중 유일하게 법률상 이전 대상 공공기관 아냐\"",
-     "link": "https://www.yna.co.kr/view/AKR20261229171000017"
-    },
-    {
-     "src": "한국경제",
-     "title": "첸백시, 결국 엑소서 OUT…\"내년 1월 8일부터 멤버 아냐\"",
-     "link": "https://www.hankyung.com/article/2026123005387"
-    },
-    {
-     "src": "SBS",
-     "title": "SM, 첸백시 전속계약 종료 공식화…\"내년 1월 8일부터 엑소 멤버 아냐\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916008&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "홍진경 \"연애해도 딸에겐 비밀…기분 좋을 얘기 아냐\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003930285"
-    }
-   ]
-  },
-  {
    "kw": "수지",
    "nsrc": 5,
    "srcs": [
@@ -623,39 +658,6 @@
    ]
   },
   {
-   "kw": "가인",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "가인, 조권이 준 16년 전 커플링 간직…“40살에 결혼하자고 했다”",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135294866/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "가인, 활동 중단 후 호프집서 주 6일 근무…홀·배달 주문까지",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135294842/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "‘프로포폴 자숙’ 가인, 7년 공백기…“母 호프집서 주 6일 근무”",
-     "link": "https://www.segye.com/newsView/20261231502044"
-    },
-    {
-     "src": "세계일보",
-     "title": "조권·가인, 17년 만에 ‘아담부부’ 재회…“살아있어 줘서 고마워요”",
-     "link": "https://www.segye.com/newsView/20261230507879"
-    }
-   ]
-  },
-  {
    "kw": "윤경호",
    "nsrc": 4,
    "srcs": [
@@ -664,7 +666,7 @@
     "세계일보",
     "조선일보"
    ],
-   "n": 10,
+   "n": 12,
    "headlines": [
     {
      "src": "동아일보",
@@ -697,7 +699,7 @@
     "조선일보",
     "헤럴드경제"
    ],
-   "n": 8,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -722,35 +724,68 @@
    ]
   },
   {
-   "kw": "새해",
+   "kw": "가인",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "연합뉴스",
-    "한겨레"
+    "세계일보",
+    "조선일보"
    ],
-   "n": 7,
+   "n": 9,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261230178100005"
+     "src": "동아일보",
+     "title": "가인, 조권이 준 16년 전 커플링 간직…“40살에 결혼하자고 했다”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135294866/1"
     },
     {
-     "src": "연합뉴스",
-     "title": "새해 한 달간 명동·광화문에 '해치×쥬만지' 협업 영상 상영",
-     "link": "https://www.yna.co.kr/view/AKR20261230049700004"
+     "src": "동아일보",
+     "title": "가인, 활동 중단 후 호프집서 주 6일 근무…홀·배달 주문까지",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135294842/1"
     },
     {
-     "src": "연합뉴스",
-     "title": "KBS, 새해 뉴스 전면 개편…'뉴스9' 평일 이소정·김승휘 진행",
-     "link": "https://www.yna.co.kr/view/AKR20261228082100005"
+     "src": "세계일보",
+     "title": "‘프로포폴 자숙’ 가인, 7년 공백기…“母 호프집서 주 6일 근무”",
+     "link": "https://www.segye.com/newsView/20261231502044"
     },
     {
-     "src": "연합뉴스",
-     "title": "스키즈·한로로부터 마룬5까지…새해 벽두부터 풍성한 콘서트",
-     "link": "https://www.yna.co.kr/view/AKR20261226050800005"
+     "src": "뉴시스",
+     "title": "\"살아 있어 줘서 고마워\"…가인, 조권의 따뜻한 위로에 눈물",
+     "link": "https://www.newsis.com/view/NISX20261230_0003930274"
+    }
+   ]
+  },
+  {
+   "kw": "눈물",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "“부모가 된 느낌” 이찬원, 2살 터울 친동생 공무원 합격에 결국 눈물",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135290041/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "“집 망했는데 부모 속이고 美유학” 눈물 쏟은 셰프 샘킴, ‘50억 건물주’ 됐다…마포 합정동에 4층 건물 매입",
+     "link": "https://biz.heraldcorp.com/article/10983936"
+    },
+    {
+     "src": "뉴시스",
+     "title": "\"살아 있어 줘서 고마워\"…가인, 조권의 따뜻한 위로에 눈물",
+     "link": "https://www.newsis.com/view/NISX20261230_0003930274"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스] 한서희는 눈물, 우영은 분노…연예계 무슨 일?",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929999"
     }
    ]
   },
@@ -788,167 +823,68 @@
    ]
   },
   {
-   "kw": "엑소",
+   "kw": "새해",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
-    "연합뉴스"
+    "연합뉴스",
+    "한겨레"
    ],
    "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "첸·백현·시우민 엑소 탈퇴…SM \"더 이상 멤버 아니다\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230067000005"
+     "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261230178100005"
     },
     {
-     "src": "동아일보",
-     "title": "결국 돌아선 엑소·첸백시…내년 1월 완전한 남남으로",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135290233/1"
+     "src": "연합뉴스",
+     "title": "새해 한 달간 명동·광화문에 '해치×쥬만지' 협업 영상 상영",
+     "link": "https://www.yna.co.kr/view/AKR20261230049700004"
     },
     {
-     "src": "동아일보",
-     "title": "[공식] SM “백현·첸·시우민, 1월 8일부터 엑소 멤버 아님”",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135289221/1"
+     "src": "연합뉴스",
+     "title": "KBS, 새해 뉴스 전면 개편…'뉴스9' 평일 이소정·김승휘 진행",
+     "link": "https://www.yna.co.kr/view/AKR20261228082100005"
     },
     {
-     "src": "SBS",
-     "title": "전속계약 분쟁 '첸백시'…엑소 탈퇴 \"계약 종료\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917318&plink=RSSLINK&cooper=RSSREADER"
+     "src": "연합뉴스",
+     "title": "스키즈·한로로부터 마룬5까지…새해 벽두부터 풍성한 콘서트",
+     "link": "https://www.yna.co.kr/view/AKR20261226050800005"
     }
    ]
   },
   {
-   "kw": "결혼",
+   "kw": "연기",
    "nsrc": 4,
    "srcs": [
-    "SBS",
-    "연합뉴스",
+    "뉴시스",
+    "동아일보",
     "조선일보",
     "한국경제"
    ],
    "n": 7,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "배우 박병은, 교제하던 연인과 내년 3월 결혼",
-     "link": "https://www.yna.co.kr/view/AKR20261230032700005"
+     "src": "동아일보",
+     "title": "‘고딩형사’ 윤경호 “마흔 일곱에 열아홉 연기, 어린 시절 노안 경험 대사 녹였다”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135292116/1"
     },
-    {
-     "src": "연합뉴스",
-     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
-     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
-    },
-    {
-     "src": "한국경제",
-     "title": "박병은, 50세에 장가간다…내년 3월 결혼",
-     "link": "https://www.hankyung.com/article/2026123001087"
-    },
-    {
-     "src": "SBS",
-     "title": "배우 박병은, 내년 3월 결혼…\"예비 신부는 비연예인\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915806&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "이혼",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
     {
      "src": "동아일보",
-     "title": "홍진경, 주식 -97% 손실에 “이혼 기사만큼 많이 나와”…전 재산 탕진설 해명",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135294911/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "홍진경, 이혼 후 연애 생각 밝혔다…“딸에게 굳이 알리고 싶지 않아”",
-     "link": "https://www.segye.com/newsView/20261231502180"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이혼 앞둔 두 엄마 두 딸의 여행…'이상 가족' 1월20일에 본다",
-     "link": "https://www.newsis.com/view/NISX20261230_0003930147"
-    },
-    {
-     "src": "뉴시스",
-     "title": "에일리와 이혼 최시훈, 일주일만에 머리가 \"빡빡이\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928863"
-    }
-   ]
-  },
-  {
-   "kw": "눈물",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "“부모가 된 느낌” 이찬원, 2살 터울 친동생 공무원 합격에 결국 눈물",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135290041/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“집 망했는데 부모 속이고 美유학” 눈물 쏟은 셰프 샘킴, ‘50억 건물주’ 됐다…마포 합정동에 4층 건물 매입",
-     "link": "https://biz.heraldcorp.com/article/10983936"
-    },
-    {
-     "src": "뉴시스",
-     "title": "\"살아 있어 줘서 고마워\"…가인, 조권의 따뜻한 위로에 눈물",
-     "link": "https://www.newsis.com/view/NISX20261230_0003930274"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[엔터, 지금 뉴시스] 한서희는 눈물, 우영은 분노…연예계 무슨 일?",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929999"
-    }
-   ]
-  },
-  {
-   "kw": "전현무",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "한국경제",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "[포토+] 차태현-전현무-주우재, '멋진 세 MC' (SBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612302218H"
+     "title": "‘고딩형사’ 윤경호 “47살 내가 19살 고등학생 연기, 모험이고 도전”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135292106/1"
     },
     {
      "src": "한국경제",
-     "title": "[포토+] 장도연-전현무-미나미, '저희가 오늘의 MC입니다' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299568H"
+     "title": "\"소고기 회식 금지\"…연기 천재 송아지와 함께 '정가네' 온다 [종합]",
+     "link": "https://www.hankyung.com/article/202612286610H"
     },
     {
      "src": "한국경제",
-     "title": "[포토+] 김원훈-김민경-전현무, '전지적 집착 시점' 사랑해 주세요 (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299532H"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“좋은 예능인 아니었다”…전현무, 소감 논란에 결국 ‘90도 사과’",
-     "link": "https://biz.heraldcorp.com/article/10983487"
+     "title": "'정가네' 류승룡 \"송아지와 연기 몽환적…박해준보다 나을 때도\"",
+     "link": "https://www.hankyung.com/article/202612286206H"
     }
    ]
   },
@@ -986,6 +922,105 @@
    ]
   },
   {
+   "kw": "돌파",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "아이브 '애프터 라이크', 스포티파이 5억 스트리밍 돌파",
+     "link": "https://www.yna.co.kr/view/AKR20261230148900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 400만명 돌파…'듄: 파트 3'은 100만 넘어",
+     "link": "https://www.yna.co.kr/view/AKR20261226017800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파",
+     "link": "https://www.yna.co.kr/view/AKR20261225026200005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘어벤져스’ 끌고 ‘토이 스토리’ 밀고…디즈니, 올해 첫 글로벌 극장 매출 60억 달러 돌파",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135286420/1"
+    }
+   ]
+  },
+  {
+   "kw": "엑소",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "첸·백현·시우민 엑소 탈퇴…SM \"더 이상 멤버 아니다\"",
+     "link": "https://www.yna.co.kr/view/AKR20261230067000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "결국 돌아선 엑소·첸백시…내년 1월 완전한 남남으로",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135290233/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] SM “백현·첸·시우민, 1월 8일부터 엑소 멤버 아님”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135289221/1"
+    },
+    {
+     "src": "SBS",
+     "title": "전속계약 분쟁 '첸백시'…엑소 탈퇴 \"계약 종료\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917318&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "결혼",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "배우 박병은, 교제하던 연인과 내년 3월 결혼",
+     "link": "https://www.yna.co.kr/view/AKR20261230032700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
+     "link": "https://www.yna.co.kr/view/AKR20261224161700005"
+    },
+    {
+     "src": "한국경제",
+     "title": "박병은, 50세에 장가간다…내년 3월 결혼",
+     "link": "https://www.hankyung.com/article/2026123001087"
+    },
+    {
+     "src": "SBS",
+     "title": "배우 박병은, 내년 3월 결혼…\"예비 신부는 비연예인\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915806&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "최고",
    "nsrc": 4,
    "srcs": [
@@ -1019,68 +1054,35 @@
    ]
   },
   {
-   "kw": "연기",
+   "kw": "이혼",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
-    "조선일보",
-    "한국경제"
+    "세계일보",
+    "조선일보"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "동아일보",
-     "title": "‘고딩형사’ 윤경호 “마흔 일곱에 열아홉 연기, 어린 시절 노안 경험 대사 녹였다”",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135292116/1"
+     "title": "홍진경, 주식 -97% 손실에 “이혼 기사만큼 많이 나와”…전 재산 탕진설 해명",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135294911/1"
     },
     {
-     "src": "동아일보",
-     "title": "‘고딩형사’ 윤경호 “47살 내가 19살 고등학생 연기, 모험이고 도전”",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135292106/1"
+     "src": "세계일보",
+     "title": "홍진경, 이혼 후 연애 생각 밝혔다…“딸에게 굳이 알리고 싶지 않아”",
+     "link": "https://www.segye.com/newsView/20261231502180"
     },
     {
-     "src": "한국경제",
-     "title": "\"소고기 회식 금지\"…연기 천재 송아지와 함께 '정가네' 온다 [종합]",
-     "link": "https://www.hankyung.com/article/202612286610H"
+     "src": "뉴시스",
+     "title": "이혼 앞둔 두 엄마 두 딸의 여행…'이상 가족' 1월20일에 본다",
+     "link": "https://www.newsis.com/view/NISX20261230_0003930147"
     },
     {
-     "src": "한국경제",
-     "title": "'정가네' 류승룡 \"송아지와 연기 몽환적…박해준보다 나을 때도\"",
-     "link": "https://www.hankyung.com/article/202612286206H"
-    }
-   ]
-  },
-  {
-   "kw": "첸백시",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "결국 돌아선 엑소·첸백시…내년 1월 완전한 남남으로",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135290233/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "첸백시, 결국 엑소서 OUT…\"내년 1월 8일부터 멤버 아냐\"",
-     "link": "https://www.hankyung.com/article/2026123005387"
-    },
-    {
-     "src": "SBS",
-     "title": "전속계약 분쟁 '첸백시'…엑소 탈퇴 \"계약 종료\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917318&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "SM, 첸백시 전속계약 종료 공식화…\"내년 1월 8일부터 엑소 멤버 아냐\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916008&plink=RSSLINK&cooper=RSSREADER"
+     "src": "조선일보",
+     "title": "'이혼' 홍진경 \"딸, 父와 해외생활..잔정 없어, 가슴아파\" 후회(비보티비)",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GJRDQM3DGAZGGOBQMIYDKMZUME/"
     }
    ]
   },
@@ -1217,6 +1219,39 @@
    ]
   },
   {
+   "kw": "첸백시",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "결국 돌아선 엑소·첸백시…내년 1월 완전한 남남으로",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135290233/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "첸백시, 결국 엑소서 OUT…\"내년 1월 8일부터 멤버 아냐\"",
+     "link": "https://www.hankyung.com/article/2026123005387"
+    },
+    {
+     "src": "SBS",
+     "title": "전속계약 분쟁 '첸백시'…엑소 탈퇴 \"계약 종료\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917318&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "SM, 첸백시 전속계약 종료 공식화…\"내년 1월 8일부터 엑소 멤버 아냐\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916008&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "이유",
    "nsrc": 4,
    "srcs": [
@@ -1312,39 +1347,6 @@
      "src": "조선일보",
      "title": "‘자녀 특혜논란’ 이지혜, 결국 웃었다…딸과 리센느 합동무대 취소에도 ‘환한 미소’[Oh!쎈 이슈]",
      "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GEZTKZBUGEZDCMDEGNSDSYJZMY/"
-    }
-   ]
-  },
-  {
-   "kw": "효연",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "[포토+] 효연, '순백의 드레스로 우아하게~' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299512H"
-    },
-    {
-     "src": "세계일보",
-     "title": "효연, 외모 악플에 당당한 일침 \"너네 나보다 나은 삶 사냐\"",
-     "link": "https://www.segye.com/newsView/20261230512752"
-    },
-    {
-     "src": "뉴시스",
-     "title": "효연, 외모 악플 딛고 전한 소신 \"너네 나보다 나은 삶 사냐\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929466"
-    },
-    {
-     "src": "뉴시스",
-     "title": "효연, 19년 만에 첫 개인상… \"오늘은 저만 축하해 달라\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929328"
     }
    ]
   }
