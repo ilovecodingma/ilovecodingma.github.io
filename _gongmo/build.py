@@ -4232,12 +4232,25 @@ def topic_hub_pages(G, GN, top):
     return urls
 
 
-def _g_quick(rl, slug, n=3):
+def _g_quick(rl, slug, n=3, g=None, GN=None):
     """2026-12-29 PV: 휴대폰에서 다음 글이 화면 7개 아래에 있어 92%가 한 쪽만 보고 나갔다 → 3줄 요약 바로 아래에 짧은 이름으로 이어 볼 글 3개."""
     L = [(u, t) for u, t in rl if u.startswith(('/money/guide/', '/money/tools/', '/guide/')) and not u.startswith('/money/guide/hub/') and u != f'/money/guide/{slug}/'][:n]
     if len(L) < 2:
         return ''
-    return '<nav class="g-quick" aria-label="이어서 볼 글"><b>이어서 볼 글</b>' + ''.join(f'<a href="{E(u)}">{E(t)}</a>' for u, t in L) + '</nav>'
+    cal = ''
+    try:   # 2026-12-31 PV: 실제로 많이 이어 본 글(next_click.py, 14일)을 앞에 세우고, 그 글의 계산기·문제를 첫 화면에도 둔다(스크롤 중앙값이 10%라 아래 칸을 못 본다)
+        if not hasattr(_g_quick, 'nc'):
+            _g_quick.nc = json.load(open(os.path.join(HERE, 'next_click.json'), encoding='utf-8'))
+        nm = lambda u: (GN or {}).get(u.split('/')[3], {}).get('name')
+        F = [(u, nm(u)) for u, _n in _g_quick.nc.get(f'/money/guide/{slug}/', []) if u.startswith('/money/guide/') and nm(u) and '-2026-1' not in u]
+        L = (F + [x for x in L if x[0] not in {u for u, _t in F}])[:n]
+        import calc_link as _CL
+        p = _CL.pick(g) if g else None
+        if p:
+            cal = f'<a class="g-qc" href="{p[0]}" data-calc="1">{E(p[2])}</a>'
+    except Exception as e:
+        print('이어 볼 글 순서 건너뜀', slug, repr(e)[:80])
+    return '<nav class="g-quick" aria-label="이어서 볼 글"><b>이어서 볼 글</b>' + cal + ''.join(f'<a href="{E(u)}">{E(t)}</a>' for u, t in L) + '</nav>'
 
 
 def _topic_more(g, GN, top, n=3, hubs=None):
@@ -4447,7 +4460,7 @@ def kin_guides():
         if g['slug'] in DIET_GUIDES:   # 다이어트 가이드 하단 관련 링크에 허브·운동 앱을 함께 둔다
             rel = (rel + ' · ' if rel else '') + '<a href="/diet/">🥗 다이어트 도우미</a> · <a href="/diet/workout/">🏃 운동 사이클 뽑기</a>'
         body = (f'<p class="bc"><a href="/">홈</a> › <a href="/money/guide/">제도 가이드</a> › ' + ''.join(f'<a href="{u}">{E(n)}</a> › ' for n, u in _bc_topic(g, G)) + f'{E(g["name"])}</p>' + guide_cover(g) + f'<h1 class="g-h1">{E(g["h1"])}</h1>' + g_meta
-                + f'<div class="g-sum"><b>3줄 요약</b>{_sum3(g["lead"])}</div>' + _g_quick(_rl, g['slug']) + _GPH.figure(g)
+                + f'<div class="g-sum"><b>3줄 요약</b>{_sum3(g["lead"])}</div>' + _g_quick(_rl, g['slug'], g=g, GN=GN) + _GPH.figure(g)
                 + _jr_nav(g, JIDX, GN) + _alert(g) + _g_stats(g) + _g_flow(g) + secs + _g_chart(g) + _jr_box(g, JIDX, GN) + _PD.slot(g['slug']) + '<section class="gs gs-faq" id="faq"><h2><span class="gs-n">?</span>자주 묻는 질문</h2>' + faq + '</section>'
                 + (f'<aside class="g-more g-end"><b>다음에 볼 글</b><ul>{_end}</ul></aside>' if _end else '')
                 + ('' if _wc else join_cta('apply'))
@@ -4456,7 +4469,7 @@ def kin_guides():
                 + _g_appendix(g)
                 + selfdev_block(g['slug'], g.get('title',''))
                 + (f'<aside class="say"><img src="/assets/ruri/o_det_think_s.webp" width="56" height="77" alt="루리" loading="lazy"><div class="bub"><b>루리의 한마디</b><div>{E(g["lury_note"])}</div></div></aside>' if g.get('lury_note') else '')
-                + (f'<p class="hm-links">{rel}</p>' if rel else '') + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=13">' + (f'<script defer src="{E(g["script"])}"></script>' if g.get('script') else ''))
+                + (f'<p class="hm-links">{rel}</p>' if rel else '') + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=14">' + (f'<script defer src="{E(g["script"])}"></script>' if g.get('script') else ''))
         _og_g = og_art('guide', g['slug'], _dt_og(g['h1']), '제도 가이드 · ' + g['name'])
         _art_g = {'@context': 'https://schema.org', '@type': 'Article', 'headline': g['title'][:110], 'description': g['desc'], 'inLanguage': 'ko',
                   'mainEntityOfPage': SITE + f'/money/guide/{g["slug"]}/', 'image': SITE + _og_g,
@@ -4497,7 +4510,7 @@ def kin_guides():
         if _hk == 'year-end':   # 2026-12-29 날짜 순서·상황별로 나눈 본문(hub_yearend.py)
             import hub_yearend as _HY
             _hyb, _hyn = _HY.body({x['slug']: x['name'] for x in G})
-            page('/money/guide/hub/year-end/', _HY.TITLE, _HY.DESC, _hyb + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=12">' + join_cta('apply'), [('홈', '/'), ('제도 가이드', '/money/guide/'), ('연말정산', '/money/guide/hub/year-end/')])
+            page('/money/guide/hub/year-end/', _HY.TITLE, _HY.DESC, _hyb + GAME_CSS + '<link rel="stylesheet" href="/assets/guide/guide.css?v=14">' + join_cta('apply'), [('홈', '/'), ('제도 가이드', '/money/guide/'), ('연말정산', '/money/guide/hub/year-end/')])
             urls.append('/money/guide/hub/year-end/')
             _hub_cards += f'<a class="mg-jc" href="/money/guide/hub/year-end/"><i>{_hi}</i><b>{_hn}</b><span>{_hyn}편 · {E(_hd[:40])}</span></a>'
             continue

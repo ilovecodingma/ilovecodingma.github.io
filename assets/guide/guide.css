@@ -148,3 +148,4 @@ body nav.g-toc a i{width:18px;height:18px;font-size:11px;margin-right:4px;vertic
 @media(max-width:640px){.gph img{aspect-ratio:16/8}}
 
 @media(max-width:640px){.gx-stats li:last-child:nth-child(odd){grid-column:1/-1}}
+.g-quick a.g-qc{padding:0 14px;border:1px solid var(--pri,#1f4b7a);border-radius:4px;background:var(--pri,#1f4b7a);color:#fff!important;text-decoration:none;font-weight:700}
