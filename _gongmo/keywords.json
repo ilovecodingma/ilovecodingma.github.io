@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-31 17:00",
+ "updated": "2026-12-31 18:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -12731,7 +12731,7 @@
    "expires": ""
   },
   {
-   "query": "2027 임용 1차 합격자 발표",
+   "query": "2027 임용 2차 시험",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -12740,7 +12740,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/teacher-exam-2027-first-round-result-second-round-schedule/",
-   "registered": "2026-11-19",
+   "registered": "2026-12-31",
    "expires": ""
   },
   {
@@ -17798,32 +17798,6 @@
    "status": "작성",
    "page": "/money/guide/suneung-2027-tamgu-first-grade-cut-ranking-guide/",
    "registered": "2026-12-24",
-   "expires": ""
-  },
-  {
-   "query": "2027 초등 임용 2차 지역별 일정",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/teacher-exam-2027-first-round-result-second-round-schedule/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 중등 임용 2차 지역별 일정",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/teacher-exam-2027-first-round-result-second-round-schedule/",
-   "registered": "2026-12-11",
    "expires": ""
   },
   {

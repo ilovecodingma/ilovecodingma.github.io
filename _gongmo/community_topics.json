@@ -1,14 +1,14 @@
 {
  "date": "2026-12-31",
- "updated": "2026-12-31 16:51",
+ "updated": "2026-12-31 17:51",
  "sites": 11,
- "npost": 2369,
+ "npost": 2357,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "인스티즈",
-   "np": 10,
-   "nc": 641,
+   "np": 9,
+   "nc": 579,
    "topics": [
     {
      "t": "공공기관 지방이전을 하면 생기는 일",
@@ -16,12 +16,12 @@
      "np_here": 1,
      "nc_here": 127,
      "issue_np": 6,
-     "issue_nc": 151,
+     "issue_nc": 154,
      "kw": [
       "지방",
       "이전",
-      "기관",
-      "공공"
+      "공공",
+      "기관"
      ],
      "top_post": {
       "t": "공공기관 지방이전을 하면 생기는 일",
@@ -37,8 +37,8 @@
      "issue_np": 2,
      "issue_nc": 104,
      "kw": [
-      "라멘",
-      "일본"
+      "일본",
+      "라멘"
      ],
      "top_post": {
       "t": "어느 일본라멘집에서 한국어로 주문했더니 돌아오는 말",
@@ -73,31 +73,14 @@
      "issue_nc": 78,
      "kw": [
       "부산",
-      "속보",
       "포스터",
-      "목격"
+      "목격",
+      "속보"
      ],
      "top_post": {
       "t": "현재 부산에서 목격되고 있는 포스터.",
       "u": "https://www.instiz.net/pt/7941652?green=1",
       "nc": 78
-     }
-    },
-    {
-     "t": "선임과 기싸움 하려는 미친 MZ 신입",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 68,
-     "issue_np": 2,
-     "issue_nc": 68,
-     "kw": [
-      "MZ",
-      "신입"
-     ],
-     "top_post": {
-      "t": "선임과 기싸움 하려는 미친 MZ 신입",
-      "u": "https://www.instiz.net/pt/7941680?green=1",
-      "nc": 68
      }
     },
     {
@@ -108,8 +91,8 @@
      "issue_np": 4,
      "issue_nc": 53,
      "kw": [
-      "해리포터",
       "스네이프",
+      "해리포터",
       "드라마"
      ],
      "top_post": {
@@ -126,9 +109,9 @@
      "issue_np": 3,
      "issue_nc": 42,
      "kw": [
+      "민폐",
       "AI",
       "전화",
-      "민폐",
       "예약"
      ],
      "top_post": {
@@ -138,12 +121,12 @@
      }
     },
     {
-     "t": "AI때문에 나락간 7개 기업",
+     "t": "AI로 나락간 7개 기업",
      "nsite": 4,
      "np_here": 1,
-     "nc_here": 35,
+     "nc_here": 39,
      "issue_np": 4,
-     "issue_nc": 84,
+     "issue_nc": 88,
      "kw": [
       "AI",
       "기업",
@@ -152,16 +135,52 @@
      "top_post": {
       "t": "AI로 나락간 7개 기업",
       "u": "https://www.instiz.net/pt/7941948?green=1",
-      "nc": 35
+      "nc": 39
+     }
+    },
+    {
+     "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 28,
+     "issue_np": 5,
+     "issue_nc": 83,
+     "kw": [
+      "해외",
+      "한국"
+     ],
+     "top_post": {
+      "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
+      "u": "https://www.instiz.net/pt/7941081?green=1",
+      "nc": 28
      }
     }
    ]
   },
   {
    "name": "개드립",
-   "np": 15,
-   "nc": 365,
+   "np": 16,
+   "nc": 420,
    "topics": [
+    {
+     "t": "어떤 일본작가의 한국음식후기.manhwa",
+     "nsite": 2,
+     "np_here": 2,
+     "nc_here": 74,
+     "issue_np": 3,
+     "issue_nc": 74,
+     "kw": [
+      "일본",
+      "한국",
+      "작가",
+      "manhwa"
+     ],
+     "top_post": {
+      "t": "어떤 일본작가의 한국음식후기.manhwa",
+      "u": "https://www.dogdrip.net/dogdrip/742157820?sort_index=popular&page=1",
+      "nc": 43
+     }
+    },
     {
      "t": "이순채 이삭토스트 유료광고의 정체",
      "nsite": 4,
@@ -182,50 +201,12 @@
      }
     },
     {
-     "t": "키즈 카페 배너 문구가 눈에 거슬린다는 아줌마",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 47,
-     "issue_np": 6,
-     "issue_nc": 52,
-     "kw": [
-      "배너",
-      "카페",
-      "키즈",
-      "문구"
-     ],
-     "top_post": {
-      "t": "키즈 카페 배너 문구가 눈에 거슬린다는 아줌마",
-      "u": "https://www.dogdrip.net/dogdrip/742078302?sort_index=popular&page=1",
-      "nc": 34
-     }
-    },
-    {
-     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 47,
-     "issue_np": 4,
-     "issue_nc": 47,
-     "kw": [
-      "유출",
-      "제주도",
-      "민심",
-      "기름"
-     ],
-     "top_post": {
-      "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
-      "u": "https://www.dogdrip.net/dogdrip/742248691?sort_index=popular&page=1",
-      "nc": 47
-     }
-    },
-    {
-     "t": "AI때문에 나락간 7개 기업",
+     "t": "AI로 나락간 7개 기업",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 46,
      "issue_np": 4,
-     "issue_nc": 84,
+     "issue_nc": 88,
      "kw": [
       "AI",
       "기업",
@@ -235,6 +216,25 @@
       "t": "AI때문에 나락간 7개 기업",
       "u": "https://www.dogdrip.net/dogdrip/742189117?sort_index=popular&page=1",
       "nc": 46
+     }
+    },
+    {
+     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 45,
+     "issue_np": 4,
+     "issue_nc": 46,
+     "kw": [
+      "제주도",
+      "기름",
+      "유출",
+      "민심"
+     ],
+     "top_post": {
+      "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
+      "u": "https://www.dogdrip.net/dogdrip/742248691?sort_index=popular&page=1",
+      "nc": 45
      }
     },
     {
@@ -256,14 +256,14 @@
     },
     {
      "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
-     "nsite": 4,
+     "nsite": 5,
      "np_here": 1,
      "nc_here": 28,
-     "issue_np": 4,
+     "issue_np": 5,
      "issue_nc": 83,
      "kw": [
-      "한국",
-      "해외"
+      "해외",
+      "한국"
      ],
      "top_post": {
       "t": "갑자기 해외에서 뜨거운 반응을 받고 있는 한국 인디게임",
@@ -275,195 +275,44 @@
      "t": "공공기관 지방이전을 하면 생기는 일",
      "nsite": 4,
      "np_here": 1,
-     "nc_here": 24,
+     "nc_here": 27,
      "issue_np": 6,
-     "issue_nc": 151,
+     "issue_nc": 154,
      "kw": [
       "지방",
       "이전",
-      "기관",
-      "공공"
+      "공공",
+      "기관"
      ],
      "top_post": {
       "t": "뿌슝빠슝 공공기관 지방이전으로 취업문이 열렸다는 개붕이들!",
       "u": "https://www.dogdrip.net/dogdrip/742224380?sort_index=popular&page=1",
-      "nc": 24
+      "nc": 27
      }
     },
     {
-     "t": "회귀해서 학창시절 마누라 꼬시기",
+     "t": "쿠바 공습 국제법 요약",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 23,
+     "nc_here": 27,
      "issue_np": 3,
-     "issue_nc": 51,
+     "issue_nc": 36,
      "kw": [
-      "학창",
-      "시절"
+      "쿠바",
+      "공습"
      ],
      "top_post": {
-      "t": "학창시절에 별명 없었으면 찐따 아니냐?",
-      "u": "https://www.dogdrip.net/dogdrip/742226344?sort_index=popular&page=1",
-      "nc": 23
-     }
-    }
-   ]
-  },
-  {
-   "name": "클리앙",
-   "np": 14,
-   "nc": 349,
-   "topics": [
-    {
-     "t": "이재명 대통령이 왜이리 욕먹는지",
-     "nsite": 2,
-     "np_here": 4,
-     "nc_here": 110,
-     "issue_np": 5,
-     "issue_nc": 111,
-     "kw": [
-      "대통령",
-      "이재명"
-     ],
-     "top_post": {
-      "t": "이재명 대통령이 왜이리 욕먹는지",
-      "u": "https://www.clien.net/service/board/park/19317567?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 52
-     }
-    },
-    {
-     "t": "딴건 모르겠는데 삼권분립은 긁히네",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 65,
-     "issue_np": 2,
-     "issue_nc": 65,
-     "kw": [
-      "분립",
-      "삼권"
-     ],
-     "top_post": {
-      "t": "삼권 분립이라면서요.",
-      "u": "https://www.clien.net/service/board/park/19317718?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 65
-     }
-    },
-    {
-     "t": "국민연금 고점대비 275조 줄었다…수익률 27%→ 8%",
-     "nsite": 2,
-     "np_here": 2,
-     "nc_here": 61,
-     "issue_np": 3,
-     "issue_nc": 74,
-     "kw": [
-      "국민연금",
-      "수익",
-      "대비",
-      "고점"
-     ],
-     "top_post": {
-      "t": "국민연금 고점대비 275조 줄었다…수익률 27%→ 8%",
-      "u": "https://www.clien.net/service/board/park/19317508?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 54
-     }
-    },
-    {
-     "t": "향후 서울 부동산은 점점 떨어질 가능성이 큽니다.",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 54,
-     "issue_np": 2,
-     "issue_nc": 79,
-     "kw": [
-      "서울",
-      "부동산"
-     ],
-     "top_post": {
-      "t": "향후 서울 부동산은 점점 떨어질 가능성이 큽니다.",
-      "u": "https://www.clien.net/service/board/park/19317546?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 54
-     }
-    },
-    {
-     "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 16,
-     "issue_np": 4,
-     "issue_nc": 83,
-     "kw": [
-      "한국",
-      "해외"
-     ],
-     "top_post": {
-      "t": "한국, 70년 만에 처음으로 해외입양 ‘0명’",
-      "u": "https://www.clien.net/service/board/park/19317584?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 16
-     }
-    },
-    {
-     "t": "민원이 X 같았던 키즈카페의 경고문",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 13,
-     "issue_np": 4,
-     "issue_nc": 16,
-     "kw": [
-      "카페",
-      "키즈",
-      "경고문",
-      "민원"
-     ],
-     "top_post": {
-      "t": "키즈카페 문구가 거슬렸던 한 엄마",
-      "u": "https://www.clien.net/service/board/park/19317641?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 13
-     }
-    },
-    {
-     "t": "매달 남편과 소개팅하는 아내",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 12,
-     "issue_np": 8,
-     "issue_nc": 58,
-     "kw": [
-      "남편",
-      "아내",
-      "소개팅",
-      "유부녀"
-     ],
-     "top_post": {
-      "t": "매달 남편과 소개팅 하는 아내",
-      "u": "https://www.clien.net/service/board/park/19317651?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 12
-     }
-    },
-    {
-     "t": "건강보험공단 사태 심각하네요 다들 관심가집시다",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 11,
-     "issue_np": 3,
-     "issue_nc": 115,
-     "kw": [
-      "건강",
-      "보험",
-      "공단",
-      "사태"
-     ],
-     "top_post": {
-      "t": "건강보험공단 8년 세금 5200억 도둑질 사태 요약",
-      "u": "https://www.clien.net/service/board/park/19317870?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 11
+      "t": "미국의 쿠바 공습을 본 김정은",
+      "u": "https://www.dogdrip.net/dogdrip/742067973?sort_index=popular&page=1",
+      "nc": 27
      }
     }
    ]
   },
   {
    "name": "MLB파크",
-   "np": 7,
-   "nc": 229,
+   "np": 8,
+   "nc": 302,
    "topics": [
     {
      "t": "건강보험공단 사태 심각하네요 다들 관심가집시다",
@@ -473,8 +322,8 @@
      "issue_np": 3,
      "issue_nc": 115,
      "kw": [
-      "건강",
       "보험",
+      "건강",
       "공단",
       "사태"
      ],
@@ -482,6 +331,25 @@
       "t": "건강보험공단 사태 심각하네요 다들 관심가집시다",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612310120868799&m=view",
       "nc": 103
+     }
+    },
+    {
+     "t": "기초생활수급자 시세2억집있어도 월83만원받네요",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 73,
+     "issue_np": 3,
+     "issue_nc": 73,
+     "kw": [
+      "기초",
+      "수급자",
+      "생활",
+      "지역"
+     ],
+     "top_post": {
+      "t": "기초생활수급자 시세2억집있어도 월83만원받네요",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612300120863681&m=view",
+      "nc": 73
      }
     },
     {
@@ -522,14 +390,14 @@
     },
     {
      "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
-     "nsite": 4,
+     "nsite": 5,
      "np_here": 1,
      "nc_here": 11,
-     "issue_np": 4,
+     "issue_np": 5,
      "issue_nc": 83,
      "kw": [
-      "한국",
-      "해외"
+      "해외",
+      "한국"
      ],
      "top_post": {
       "t": "요새 한국남자 해외가면 인기폭발이라는데 사실입니까",
@@ -594,6 +462,157 @@
    ]
   },
   {
+   "name": "클리앙",
+   "np": 13,
+   "nc": 288,
+   "topics": [
+    {
+     "t": "이재명 대통령이 왜이리 욕먹는지",
+     "nsite": 2,
+     "np_here": 4,
+     "nc_here": 110,
+     "issue_np": 5,
+     "issue_nc": 111,
+     "kw": [
+      "대통령",
+      "이재명"
+     ],
+     "top_post": {
+      "t": "이재명 대통령이 왜이리 욕먹는지",
+      "u": "https://www.clien.net/service/board/park/19317567?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 52
+     }
+    },
+    {
+     "t": "국민연금 고점대비 275조 줄었다…수익률 27%→ 8%",
+     "nsite": 2,
+     "np_here": 2,
+     "nc_here": 61,
+     "issue_np": 3,
+     "issue_nc": 74,
+     "kw": [
+      "대비",
+      "수익",
+      "국민연금",
+      "고점"
+     ],
+     "top_post": {
+      "t": "국민연금 고점대비 275조 줄었다…수익률 27%→ 8%",
+      "u": "https://www.clien.net/service/board/park/19317508?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 54
+     }
+    },
+    {
+     "t": "향후 서울 부동산은 점점 떨어질 가능성이 큽니다.",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 54,
+     "issue_np": 2,
+     "issue_nc": 79,
+     "kw": [
+      "부동산",
+      "서울"
+     ],
+     "top_post": {
+      "t": "향후 서울 부동산은 점점 떨어질 가능성이 큽니다.",
+      "u": "https://www.clien.net/service/board/park/19317546?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 54
+     }
+    },
+    {
+     "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 16,
+     "issue_np": 5,
+     "issue_nc": 83,
+     "kw": [
+      "해외",
+      "한국"
+     ],
+     "top_post": {
+      "t": "한국, 70년 만에 처음으로 해외입양 ‘0명’",
+      "u": "https://www.clien.net/service/board/park/19317584?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 16
+     }
+    },
+    {
+     "t": "민원이 X 같았던 키즈카페의 경고문",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 13,
+     "issue_np": 4,
+     "issue_nc": 16,
+     "kw": [
+      "카페",
+      "키즈",
+      "경고문",
+      "민원"
+     ],
+     "top_post": {
+      "t": "키즈카페 문구가 거슬렸던 한 엄마",
+      "u": "https://www.clien.net/service/board/park/19317641?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 13
+     }
+    },
+    {
+     "t": "매달 남편과 소개팅하는 아내",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 12,
+     "issue_np": 8,
+     "issue_nc": 58,
+     "kw": [
+      "남편",
+      "아내",
+      "소개팅",
+      "유부녀"
+     ],
+     "top_post": {
+      "t": "매달 남편과 소개팅 하는 아내",
+      "u": "https://www.clien.net/service/board/park/19317651?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 12
+     }
+    },
+    {
+     "t": "건강보험공단 사태 심각하네요 다들 관심가집시다",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 11,
+     "issue_np": 3,
+     "issue_nc": 115,
+     "kw": [
+      "보험",
+      "건강",
+      "공단",
+      "사태"
+     ],
+     "top_post": {
+      "t": "건강보험공단 8년 세금 5200억 도둑질 사태 요약",
+      "u": "https://www.clien.net/service/board/park/19317870?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 11
+     }
+    },
+    {
+     "t": "새해맞이 아이유 3억 기부 인증",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 10,
+     "issue_np": 3,
+     "issue_nc": 10,
+     "kw": [
+      "기부",
+      "아이유"
+     ],
+     "top_post": {
+      "t": "아이유 3억 기부 .twt",
+      "u": "https://www.clien.net/service/board/park/19317984?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 10
+     }
+    }
+   ]
+  },
+  {
    "name": "네이트판",
    "np": 3,
    "nc": 38,
@@ -606,8 +625,8 @@
      "issue_np": 2,
      "issue_nc": 79,
      "kw": [
-      "서울",
-      "부동산"
+      "부동산",
+      "서울"
      ],
      "top_post": {
       "t": "부동산 아님?? 우리나라는 수도권에 대부분 인프라가 모여있음 - 모두 서울에 살고 싶어함 ...",
@@ -640,8 +659,8 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "충격",
       "케이크",
+      "충격",
       "조각"
      ],
      "top_post": {
@@ -653,36 +672,58 @@
    ]
   },
   {
-   "name": "보배드림",
-   "np": 14,
-   "nc": 27,
+   "name": "아카라이브",
+   "np": 2,
+   "nc": 24,
    "topics": [
     {
-     "t": "키즈 카페 배너 문구가 눈에 거슬린다는 아줌마",
+     "t": "회귀해서 학창시절 마누라 꼬시기",
      "nsite": 3,
-     "np_here": 2,
-     "nc_here": 5,
-     "issue_np": 6,
-     "issue_nc": 52,
+     "np_here": 1,
+     "nc_here": 15,
+     "issue_np": 3,
+     "issue_nc": 51,
      "kw": [
-      "배너",
-      "카페",
-      "키즈",
-      "문구"
+      "학창",
+      "시절"
      ],
      "top_post": {
-      "t": "키즈카페 배너 문구가 불편한 사람",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059274&vdate=",
-      "nc": 3
+      "t": "회귀해서 학창시절 마누라 꼬시기",
+      "u": "https://arca.live/b/live/193683814?p=1",
+      "nc": 15
      }
     },
     {
-     "t": "AI때문에 나락간 7개 기업",
+     "t": "쿠바 공습 국제법 요약",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 9,
+     "issue_np": 3,
+     "issue_nc": 36,
+     "kw": [
+      "쿠바",
+      "공습"
+     ],
+     "top_post": {
+      "t": "쿠바 공습 국제법 요약",
+      "u": "https://arca.live/b/live/193696301?p=1",
+      "nc": 9
+     }
+    }
+   ]
+  },
+  {
+   "name": "보배드림",
+   "np": 13,
+   "nc": 23,
+   "topics": [
+    {
+     "t": "AI로 나락간 7개 기업",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 3,
      "issue_np": 4,
-     "issue_nc": 84,
+     "issue_nc": 88,
      "kw": [
       "AI",
       "기업",
@@ -757,8 +798,8 @@
      "issue_np": 4,
      "issue_nc": 8,
      "kw": [
-      "한국",
       "외국",
+      "한국",
       "여자"
      ],
      "top_post": {
@@ -775,8 +816,8 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "충격",
       "케이크",
+      "충격",
       "조각"
      ],
      "top_post": {
@@ -803,136 +844,50 @@
       "u": "https://www.bobaedream.co.kr/view?code=best&No=1059411&vdate=",
       "nc": 2
      }
-    }
-   ]
-  },
-  {
-   "name": "아카라이브",
-   "np": 1,
-   "nc": 15,
-   "topics": [
-    {
-     "t": "회귀해서 학창시절 마누라 꼬시기",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 15,
-     "issue_np": 3,
-     "issue_nc": 51,
-     "kw": [
-      "학창",
-      "시절"
-     ],
-     "top_post": {
-      "t": "회귀해서 학창시절 마누라 꼬시기",
-      "u": "https://arca.live/b/live/193683814?p=1",
-      "nc": 15
-     }
-    }
-   ]
-  },
-  {
-   "name": "오늘의유머",
-   "np": 5,
-   "nc": 0,
-   "topics": [
-    {
-     "t": "매달 남편과 소개팅하는 아내",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 8,
-     "issue_nc": 58,
-     "kw": [
-      "남편",
-      "아내",
-      "소개팅",
-      "유부녀"
-     ],
-     "top_post": {
-      "t": "매달 남편과 소개팅하는 아내",
-      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484322&s_no=484322&page=1",
-      "nc": 0
-     }
     },
     {
-     "t": "민원이 X 같았던 키즈카페의 경고문",
-     "nsite": 4,
+     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
+     "nsite": 3,
      "np_here": 1,
-     "nc_here": 0,
+     "nc_here": 1,
      "issue_np": 4,
-     "issue_nc": 16,
+     "issue_nc": 46,
      "kw": [
-      "카페",
-      "키즈",
-      "경고문",
-      "민원"
+      "제주도",
+      "기름",
+      "유출",
+      "민심"
      ],
      "top_post": {
-      "t": "민원이 ㄱ ㅐ X 같았던 키즈카페의 경고문",
-      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484323&s_no=484323&page=1",
-      "nc": 0
-     }
-    },
-    {
-     "t": "자신의 롤 모델인 배우를 만난 알바생",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 24,
-     "kw": [
-      "배우",
-      "모델",
-      "시절",
-      "과거"
-     ],
-     "top_post": {
-      "t": "자신의 롤 모델인 배우를 만난 알바생",
-      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484302&s_no=484302&page=1",
-      "nc": 0
-     }
-    },
-    {
-     "t": "일론머스크가 틀렸다고 지적한 직원",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 0,
-     "kw": [
-      "머스크",
-      "일론"
-     ],
-     "top_post": {
-      "t": "일론머스크가 틀렸다고 지적한 직원",
-      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484305&s_no=484305&page=1",
-      "nc": 0
-     }
-    },
-    {
-     "t": "딴건 모르겠는데 삼권분립은 긁히네",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 2,
-     "issue_nc": 65,
-     "kw": [
-      "분립",
-      "삼권"
-     ],
-     "top_post": {
-      "t": "딴건 모르겠는데 삼권분립은 긁히네",
-      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484307&s_no=484307&page=1",
-      "nc": 0
+      "t": "심각하다는 제주도 기름 유출 민심 근황",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059492&vdate=",
+      "nc": 1
      }
     }
    ]
   },
   {
    "name": "루리웹",
-   "np": 25,
+   "np": 26,
    "nc": 0,
    "topics": [
+    {
+     "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 5,
+     "issue_nc": 83,
+     "kw": [
+      "해외",
+      "한국"
+     ],
+     "top_post": {
+      "t": "Poe2)해외에서 반응 좋은 한국산 빌드",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77920817?m=all&t=now",
+      "nc": 0
+     }
+    },
     {
      "t": "매달 남편과 소개팅하는 아내",
      "nsite": 5,
@@ -958,12 +913,12 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 6,
-     "issue_nc": 151,
+     "issue_nc": 154,
      "kw": [
       "지방",
       "이전",
-      "기관",
-      "공공"
+      "공공",
+      "기관"
      ],
      "top_post": {
       "t": "[단독] \"지방 간다고요?\" 공공기관 신입들 줄줄이 입사 포기",
@@ -972,12 +927,12 @@
      }
     },
     {
-     "t": "AI때문에 나락간 7개 기업",
+     "t": "AI로 나락간 7개 기업",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 84,
+     "issue_nc": 88,
      "kw": [
       "AI",
       "기업",
@@ -1062,23 +1017,85 @@
       "u": "https://bbs.ruliweb.com/best/board/300446/read/3844137?m=all&t=now",
       "nc": 0
      }
+    }
+   ]
+  },
+  {
+   "name": "오늘의유머",
+   "np": 4,
+   "nc": 0,
+   "topics": [
+    {
+     "t": "매달 남편과 소개팅하는 아내",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 8,
+     "issue_nc": 58,
+     "kw": [
+      "남편",
+      "아내",
+      "소개팅",
+      "유부녀"
+     ],
+     "top_post": {
+      "t": "매달 남편과 소개팅하는 아내",
+      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484322&s_no=484322&page=1",
+      "nc": 0
+     }
     },
     {
-     "t": "현재 부산에서 목격되고 있는 포스터.",
+     "t": "민원이 X 같았던 키즈카페의 경고문",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 16,
+     "kw": [
+      "카페",
+      "키즈",
+      "경고문",
+      "민원"
+     ],
+     "top_post": {
+      "t": "민원이 ㄱ ㅐ X 같았던 키즈카페의 경고문",
+      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484323&s_no=484323&page=1",
+      "nc": 0
+     }
+    },
+    {
+     "t": "자신의 롤 모델인 배우를 만난 알바생",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 78,
+     "issue_nc": 26,
      "kw": [
-      "부산",
-      "속보",
-      "포스터",
-      "목격"
+      "모델",
+      "배우",
+      "문상민",
+      "과거"
      ],
      "top_post": {
-      "t": "부산 북항 돔구장 확정",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77916402?m=all&t=now",
+      "t": "자신의 롤 모델인 배우를 만난 알바생",
+      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484302&s_no=484302&page=1",
+      "nc": 0
+     }
+    },
+    {
+     "t": "일론머스크가 틀렸다고 지적한 직원",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 0,
+     "kw": [
+      "머스크",
+      "일론"
+     ],
+     "top_post": {
+      "t": "일론머스크가 틀렸다고 지적한 직원",
+      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484305&s_no=484305&page=1",
       "nc": 0
      }
     }
@@ -1095,12 +1112,12 @@
      "np_here": 3,
      "nc_here": 0,
      "issue_np": 6,
-     "issue_nc": 151,
+     "issue_nc": 154,
      "kw": [
       "지방",
       "이전",
-      "기관",
-      "공공"
+      "공공",
+      "기관"
      ],
      "top_post": {
       "t": "지금이 2026년 맞냐는 소리 나오고있는 강제지방이전 문제......................txt",
@@ -1155,9 +1172,9 @@
      "issue_nc": 78,
      "kw": [
       "부산",
-      "속보",
       "포스터",
-      "목격"
+      "목격",
+      "속보"
      ],
      "top_post": {
       "t": "지금 부산에서 목격되고 있다는 포스터",
@@ -1173,8 +1190,8 @@
      "issue_np": 4,
      "issue_nc": 53,
      "kw": [
-      "해리포터",
       "스네이프",
+      "해리포터",
       "드라마"
      ],
      "top_post": {
@@ -1191,9 +1208,9 @@
      "issue_np": 3,
      "issue_nc": 42,
      "kw": [
+      "민폐",
       "AI",
       "전화",
-      "민폐",
       "예약"
      ],
      "top_post": {
@@ -1208,11 +1225,11 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 24,
+     "issue_nc": 26,
      "kw": [
-      "배우",
       "모델",
-      "시절",
+      "배우",
+      "문상민",
       "과거"
      ],
      "top_post": {
@@ -1227,10 +1244,10 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 6,
+     "issue_nc": 10,
      "kw": [
-      "아이유",
-      "기부"
+      "기부",
+      "아이유"
      ],
      "top_post": {
       "t": "새해맞이 아이유 3억 기부 인증",
@@ -1263,6 +1280,25 @@
      }
     },
     {
+     "t": "기초생활수급자 시세2억집있어도 월83만원받네요",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 73,
+     "kw": [
+      "기초",
+      "수급자",
+      "생활",
+      "지역"
+     ],
+     "top_post": {
+      "t": "기초수급자 많은 지역",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680969",
+      "nc": 0
+     }
+    },
+    {
      "t": "일론머스크가 틀렸다고 지적한 직원",
      "nsite": 3,
      "np_here": 1,
@@ -1276,23 +1312,6 @@
      "top_post": {
       "t": "일론 머스크의 미친 실행력.",
       "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680914",
-      "nc": 0
-     }
-    },
-    {
-     "t": "선임과 기싸움 하려는 미친 MZ 신입",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 2,
-     "issue_nc": 68,
-     "kw": [
-      "MZ",
-      "신입"
-     ],
-     "top_post": {
-      "t": "진짜 줘패고싶은 MZ 신입 사원",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680903",
       "nc": 0
      }
     }
