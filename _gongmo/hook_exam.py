@@ -30,6 +30,7 @@ KW = {
  'csat-english-vocab': '수능|영어|단어',
  'csat-math-1': '수능|수학',
  'csat-math-2': '수능|수학',
+ 'psat-basic': 'PSAT|5급|7급|외교관|공무원',
  'gsat-style-reasoning': '취업|인적성|GSAT|NCS|추리',
  'ncs-communication': 'NCS|취업|의사소통|공기업',
  'ncs-numerical': 'NCS|취업|수리|공기업',

@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-31 22:00",
+ "updated": "2026-12-31 23:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -14135,7 +14135,7 @@
    "expires": ""
   },
   {
-   "query": "부의금 증여세",
+   "query": "축의금·세뱃돈·용돈 증여세",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -14144,7 +14144,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/condolence-money-gift-tax-inheritance-property-guide/",
-   "registered": "2026-12-30",
+   "registered": "2026-12-31",
    "expires": ""
   },
   {
@@ -17645,19 +17645,6 @@
    "expires": ""
   },
   {
-   "query": "2027 설 세뱃돈 증여세",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/seollal-2027-saebaetdon-gift-tax-guide/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "2027 ISA 개편안 표",
    "tier": "장기",
    "signal": [
@@ -19124,19 +19111,6 @@
    "status": "작성",
    "page": "/money/guide/driving-civil-servant-2027-exam-subjects-schedule/",
    "registered": "2026-12-29",
-   "expires": ""
-  },
-  {
-   "query": "손주 용돈·학비 증여세",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/grandchild-allowance-gift-tax-limit-2027/",
-   "registered": "2026-12-30",
    "expires": ""
   },
   {

@@ -18,7 +18,9 @@
      "gov9-public-admin-law-basic",
      "public-administration-basic",
      "gov9-korean-basic",
-     "gov9-english-basic"
+     "gov9-english-basic",
+     "gov9-tax-law-basic",
+     "gov9-accounting-basic"
     ]
    },
    {
@@ -33,8 +35,10 @@
      "psat-basic-2027"
     ],
     "bank_ids": [
+     "psat-basic",
      "constitution-basic",
-     "gsat-style-reasoning"
+     "public-administration-basic",
+     "admin-law-basic"
     ]
    },
    {
@@ -410,7 +414,8 @@
     "exam_ids": [],
     "bank_ids": [
      "ncs-communication",
-     "ncs-numerical"
+     "ncs-numerical",
+     "gsat-style-reasoning"
     ]
    },
    {
