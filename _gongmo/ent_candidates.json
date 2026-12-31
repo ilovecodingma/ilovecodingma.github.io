@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01 01:30",
+ "at": "2027-01-01 02:30",
  "nitems": 518,
  "cands": [
   {
@@ -49,8 +49,13 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 53,
+   "n": 57,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "소지섭, '김부장'으로 첫 SBS 연기대상…\"배우 인생의 정점\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101003400005"
+    },
     {
      "src": "연합뉴스",
      "title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
@@ -65,11 +70,6 @@
      "src": "동아일보",
      "title": "지성vs공효진vs아이유 ‘MBC 연기대상’ 누굴까, 오늘 개최",
      "link": "https://sports.donga.com/ent/article/all/20261230/135289527/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 이성욱-김영민-권승우, '신스틸러 등장' (SBS 연기대상)",
-     "link": "https://www.hankyung.com/article/202701014474H"
     }
    ]
   },
@@ -143,6 +143,74 @@
    ]
   },
   {
+   "kw": "소지섭",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 20,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "소지섭, '김부장'으로 첫 SBS 연기대상…\"배우 인생의 정점\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101003400005"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 최대훈-소지섭-윤경호, '새해 복 많이 받으세양' (SBS 연기대상)",
+     "link": "https://www.hankyung.com/article/202612314372H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 소지섭 '김부장의 볼하트'",
+     "link": "https://www.segye.com/newsView/20261231514905"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 최대훈-소지섭-윤경호 '완벽한 호흡'",
+     "link": "https://www.segye.com/newsView/20261231514895"
+    }
+   ]
+  },
+  {
+   "kw": "수상",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 18,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 전도연, 카프리영화제 최우수 여배우상 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261230182300109"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 조지아영화비평가協에서도 국제영화상 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261229005500075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 수상 행진…카프리영화제서 최우수 국제영화상",
+     "link": "https://www.yna.co.kr/view/AKR20261229002000109"
+    },
+    {
+     "src": "동아일보",
+     "title": "유재석, ‘2026 SBS 연예대상’ 대상 수상…“모든 순간이 감사”",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135296274/1"
+    }
+   ]
+  },
+  {
    "kw": "내년",
    "nsrc": 5,
    "srcs": [
@@ -207,40 +275,6 @@
      "src": "연합뉴스",
      "title": "배우 김민, 사랑의열매에 1천만원 기부",
      "link": "https://www.yna.co.kr/view/AKR20261229143200005"
-    }
-   ]
-  },
-  {
-   "kw": "수상",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 15,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 전도연, 카프리영화제 최우수 여배우상 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261230182300109"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 조지아영화비평가協에서도 국제영화상 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261229005500075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 수상 행진…카프리영화제서 최우수 국제영화상",
-     "link": "https://www.yna.co.kr/view/AKR20261229002000109"
-    },
-    {
-     "src": "동아일보",
-     "title": "유재석, ‘2026 SBS 연예대상’ 대상 수상…“모든 순간이 감사”",
-     "link": "https://sports.donga.com/ent/article/all/20261231/135296274/1"
     }
    ]
   },
@@ -445,39 +479,6 @@
      "src": "SBS",
      "title": "SM, 첸백시 전속계약 종료 공식화…\"내년 1월 8일부터 엑소 멤버 아냐\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916008&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "소지섭",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 17,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "[포토+] 최대훈-소지섭-윤경호, '새해 복 많이 받으세양' (SBS 연기대상)",
-     "link": "https://www.hankyung.com/article/202612314372H"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 소지섭 '김부장의 볼하트'",
-     "link": "https://www.segye.com/newsView/20261231514905"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 최대훈-소지섭-윤경호 '완벽한 호흡'",
-     "link": "https://www.segye.com/newsView/20261231514895"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 최대훈-소지섭-윤경호 '신나는 레드카펫'",
-     "link": "https://www.segye.com/newsView/20261231514421"
     }
    ]
   },
@@ -1266,8 +1267,8 @@
     },
     {
      "src": "조선일보",
-     "title": "[사진]김지원,'화이트 여신'",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/31/MFRTIMBSMY4GMZRXMIZWIMZRG4/"
+     "title": "[사진]김지원,'레드카펫 사로잡은 여신'",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/31/GUZDCNTDGYZGGODCGM3TOMTCMY/"
     }
    ]
   },
