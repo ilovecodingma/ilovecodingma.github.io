@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-31 18:00",
+ "updated": "2026-12-31 19:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -16735,7 +16735,7 @@
    "expires": ""
   },
   {
-   "query": "한파 때 사업주 의무",
+   "query": "한파작업 사업주 의무",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -16744,20 +16744,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/cold-wave-worker-health-protection-five-rules-2026-guide/",
-   "registered": "2026-12-30",
-   "expires": ""
-  },
-  {
-   "query": "한파 건설현장 공기 연장·안전관리비",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/construction-site-cold-wave-period-extension-safety-cost-guide/",
-   "registered": "2026-12-29",
+   "registered": "2026-12-31",
    "expires": ""
   },
   {
