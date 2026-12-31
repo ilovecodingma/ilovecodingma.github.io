@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01 00:30",
+ "at": "2027-01-01 01:30",
  "nitems": 518,
  "cands": [
   {
@@ -14,7 +14,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 15,
+   "n": 17,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -49,7 +49,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 51,
+   "n": 53,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -220,7 +220,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 14,
+   "n": 15,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -381,6 +381,40 @@
    ]
   },
   {
+   "kw": "최초",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
+     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "리센느, MBC 연예대상 2관왕 ‘대세 입증’…비하인드 최초 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135296293/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
+     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
+    },
+    {
+     "src": "SBS",
+     "title": "라이즈, K팝 최초 일본 윈터컵 결승전 무대 올랐다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915865&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "아냐",
    "nsrc": 5,
    "srcs": [
@@ -415,40 +449,6 @@
    ]
   },
   {
-   "kw": "최초",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "리센느, MBC 연예대상 2관왕 ‘대세 입증’…비하인드 최초 공개",
-     "link": "https://sports.donga.com/ent/article/all/20261231/135296293/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
-     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
-    },
-    {
-     "src": "SBS",
-     "title": "라이즈, K팝 최초 일본 윈터컵 결승전 무대 올랐다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915865&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "소지섭",
    "nsrc": 4,
    "srcs": [
@@ -457,7 +457,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 16,
+   "n": 17,
    "headlines": [
     {
      "src": "한국경제",
@@ -523,7 +523,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 9,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -542,8 +542,8 @@
     },
     {
      "src": "조선일보",
-     "title": "손현주, 대상 후보인 장나라·소지섭·임지연 언급하며…\"SBS, 상 다 주세요\" [2026 SBS 연기대상]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GNSDAMRZMYZTCOJXGMYTINTCME/"
+     "title": "장나라, 최우수 연기상 받고 '국민 불륜남' 지승현 콕 집어 언급…\"정말 큰 희생 감수했다\" [순간포착]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MRQWCZRTGRRTMNRTMVRDIYTGGQ/"
     }
    ]
   },
@@ -647,39 +647,6 @@
    ]
   },
   {
-   "kw": "홍진경",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "홍진경, 주식 -97% 손실에 “이혼 기사만큼 많이 나와”…전 재산 탕진설 해명",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135294911/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "홍진경 “주식 97% 손실…이혼만큼 기사 나”",
-     "link": "https://biz.heraldcorp.com/article/10984968"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'주식 -97%' 홍진경 \"내 입장에서 큰 돈 아냐…이혼만큼 기사 나\"",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930568"
-    },
-    {
-     "src": "뉴시스",
-     "title": "홍진경, 워킹맘 고충 토로 \"딸과 잔정 없어…커버린 모습 보니 슬퍼\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003930286"
-    }
-   ]
-  },
-  {
    "kw": "최고",
    "nsrc": 4,
    "srcs": [
@@ -742,6 +709,39 @@
      "src": "뉴시스",
      "title": "이상민·이혜영 '채무 대납' 공방 일단락…법조계가 짚은 법적 쟁점 3가지",
      "link": "https://www.newsis.com/view/NISX20261231_0003931393"
+    }
+   ]
+  },
+  {
+   "kw": "홍진경",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "홍진경, 주식 -97% 손실에 “이혼 기사만큼 많이 나와”…전 재산 탕진설 해명",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135294911/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "홍진경 “주식 97% 손실…이혼만큼 기사 나”",
+     "link": "https://biz.heraldcorp.com/article/10984968"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'주식 -97%' 홍진경 \"내 입장에서 큰 돈 아냐…이혼만큼 기사 나\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930568"
+    },
+    {
+     "src": "뉴시스",
+     "title": "홍진경, 워킹맘 고충 토로 \"딸과 잔정 없어…커버린 모습 보니 슬퍼\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003930286"
     }
    ]
   },
@@ -878,6 +878,39 @@
    ]
   },
   {
+   "kw": "국민",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘실조찬’ 수지 “‘국민 첫사랑’ 노리는 후배들? 위기감 없어” [DA인터뷰③]",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135277766/2"
+    },
+    {
+     "src": "한겨레",
+     "title": "‘국민 첫사랑’ 수지의 변신…“‘이별의 아이콘’ 돼도 좋을 것 같아요”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294342.html"
+    },
+    {
+     "src": "한겨레",
+     "title": "국민 58% 북한에 비우호적…역대 최고",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294238.html"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'국민 여동생' 문근영, 연기 이어 22년 만 예능 신인상",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930500"
+    }
+   ]
+  },
+  {
    "kw": "눈물",
    "nsrc": 4,
    "srcs": [
@@ -907,6 +940,39 @@
      "src": "뉴시스",
      "title": "\"살아 있어 줘서 고마워\"…가인, 조권의 따뜻한 위로에 눈물",
      "link": "https://www.newsis.com/view/NISX20261230_0003930274"
+    }
+   ]
+  },
+  {
+   "kw": "지상파",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261230178100005"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "아이유, 6년 만에 지상파 음악방송 출연키로",
+     "link": "https://biz.heraldcorp.com/article/10984688"
+    },
+    {
+     "src": "뉴시스",
+     "title": "남궁민, 장혁과 KBS 연기대상 공동 수상…지상파 3사 그랜드슬램",
+     "link": "https://www.newsis.com/view/NISX20261231_0003932021"
+    },
+    {
+     "src": "조선일보",
+     "title": "남궁민, 한석규·이병헌 제쳤다···최초 남배우 지상파 3사 대상[핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2027/01/01/GYYGMNBYMNSTIYJWMRRTSZTCMQ/"
     }
    ]
   },
@@ -1200,8 +1266,8 @@
     },
     {
      "src": "조선일보",
-     "title": "[사진]김지원,'아름다워'",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/31/MRRGMYTCGVSDCYJVMUZGCZBRMQ/"
+     "title": "[사진]김지원,'화이트 여신'",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/31/MFRTIMBSMY4GMZRXMIZWIMZRG4/"
     }
    ]
   },
@@ -1266,70 +1332,6 @@
      "src": "뉴시스",
      "title": "\"꿈에서 임영웅이 행운 빌어주더니\"…5억원 1등 당첨, 올해 두 번째",
      "link": "https://www.newsis.com/view/NISX20261231_0003932009"
-    }
-   ]
-  },
-  {
-   "kw": "가인",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "가인, 조권이 준 16년 전 커플링 간직…“40살에 결혼하자고 했다”",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135294866/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "가인, 활동 중단 후 호프집서 주 6일 근무…홀·배달 주문까지",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135294842/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘7년 자숙’ 브아걸 가인, 母 호프집서 주 6일 홀·배달 일…“소소한 행복 느껴”",
-     "link": "https://biz.heraldcorp.com/article/10985817"
-    },
-    {
-     "src": "뉴시스",
-     "title": "가인, '라스' 논란 후 10년 만에 서인영에 전한 말",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931196"
-    }
-   ]
-  },
-  {
-   "kw": "서수민",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "[포토+] 서수민, '깨물어주고 싶은 깜찍함' (SBS 연기대상)",
-     "link": "https://www.hankyung.com/article/202612314439H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "서수민, 신인상 수상에 눈물 \"소지섭 아빠 감사\"",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931980"
-    },
-    {
-     "src": "조선일보",
-     "title": "소지섭, 숨은 미담 공개됐다…‘김부장’ 딸 서수민 위해 데이식스 사인 CD 선물 [순간포착]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MJSGIMLGMJRDKOLDGFSWIMDEHA/"
-    },
-    {
-     "src": "조선일보",
-     "title": "서수민, 200대 1 경쟁률 뚫고 '신인상'까지…\"우리 아빠 소지섭 선배님 감사해\" [2026 SBS 연기대상]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GNRTKNLCMU2GKYJSGE3TKZJZGM/"
     }
    ]
   }
