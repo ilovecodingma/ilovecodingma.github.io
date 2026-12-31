@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-31 08:00",
+ "updated": "2026-12-31 09:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -8675,19 +8675,6 @@
    "expires": ""
   },
   {
-   "query": "사업자 신고·세금 달력",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/business-tax-calendar/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "전세 월세 비교",
    "tier": "장기",
    "signal": [
@@ -14902,7 +14889,7 @@
    "expires": ""
   },
   {
-   "query": "소비자물가 2026·2025년 기준 개편",
+   "query": "2026년 연간 소비자물가",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -14911,7 +14898,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/cpi-rebase-2025-base-year-december-18-guide/",
-   "registered": "2026-12-29",
+   "registered": "2026-12-31",
    "expires": ""
   },
   {
@@ -16488,7 +16475,7 @@
    "expires": ""
   },
   {
-   "query": "2027년 세금 납부 달력",
+   "query": "2027 세금 일정표",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -16497,7 +16484,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/national-tax-filing-payment-calendar-2027-by-month/",
-   "registered": "2026-12-29",
+   "registered": "2026-12-31",
    "expires": ""
   },
   {
