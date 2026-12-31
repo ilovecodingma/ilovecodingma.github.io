@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-01 00:00",
+ "updated": "2027-01-01 01:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -17190,7 +17190,7 @@
    "expires": ""
   },
   {
-   "query": "휴직·직위해제 봉급 감액",
+   "query": "공무원 휴직 월급·호봉·승진",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -17199,7 +17199,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/civil-servant-leave-suspension-pay-70-50-2027-guide/",
-   "registered": "2026-12-11",
+   "registered": "2027-01-01",
    "expires": ""
   },
   {
@@ -17239,19 +17239,6 @@
    "status": "작성",
    "page": "/money/guide/civil-servant-pay-day-prorated-absence-deduction-2027-guide/",
    "registered": "2026-12-30",
-   "expires": ""
-  },
-  {
-   "query": "공무원 육아휴직 호봉 산입",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/civil-servant-parental-leave-step-credit-2027-guide/",
-   "registered": "2026-12-11",
    "expires": ""
   },
   {

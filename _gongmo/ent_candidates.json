@@ -1,6 +1,6 @@
 {
- "at": "2026-12-31 23:30",
- "nitems": 517,
+ "at": "2027-01-01 00:30",
+ "nitems": 518,
  "cands": [
   {
    "kw": "대상",
@@ -14,7 +14,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 27,
+   "n": 15,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -49,8 +49,13 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 36,
+   "n": 51,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231169000005"
+    },
     {
      "src": "연합뉴스",
      "title": "지성, 11년 만에 MBC 연기대상…\"'판사 이한영' 모두에 주는 상\"",
@@ -63,48 +68,8 @@
     },
     {
      "src": "한국경제",
-     "title": "[포토+] 주상욱, '카리스마 넘치는 눈빛' (SBS 연기대상)",
-     "link": "https://www.hankyung.com/article/202612314414H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 허준석, '멋진 슈트핏 뽐내며' (SBS 연기대상)",
-     "link": "https://www.hankyung.com/article/202612314412H"
-    }
-   ]
-  },
-  {
-   "kw": "새해",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261230178100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "새해 한 달간 명동·광화문에 '해치×쥬만지' 협업 영상 상영",
-     "link": "https://www.yna.co.kr/view/AKR20261230049700004"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "KBS, 새해 뉴스 전면 개편…'뉴스9' 평일 이소정·김승휘 진행",
-     "link": "https://www.yna.co.kr/view/AKR20261228082100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "스키즈·한로로부터 마룬5까지…새해 벽두부터 풍성한 콘서트",
-     "link": "https://www.yna.co.kr/view/AKR20261226050800005"
+     "title": "[포토+] 이성욱-김영민-권승우, '신스틸러 등장' (SBS 연기대상)",
+     "link": "https://www.hankyung.com/article/202701014474H"
     }
    ]
   },
@@ -119,7 +84,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -221,7 +186,7 @@
     "연합뉴스",
     "한겨레"
    ],
-   "n": 17,
+   "n": 16,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -255,7 +220,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 16,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -280,6 +245,40 @@
    ]
   },
   {
+   "kw": "새해",
+   "nsrc": 5,
+   "srcs": [
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261230178100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "새해 한 달간 명동·광화문에 '해치×쥬만지' 협업 영상 상영",
+     "link": "https://www.yna.co.kr/view/AKR20261230049700004"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "KBS, 새해 뉴스 전면 개편…'뉴스9' 평일 이소정·김승휘 진행",
+     "link": "https://www.yna.co.kr/view/AKR20261228082100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "스키즈·한로로부터 마룬5까지…새해 벽두부터 풍성한 콘서트",
+     "link": "https://www.yna.co.kr/view/AKR20261226050800005"
+    }
+   ]
+  },
+  {
    "kw": "결혼",
    "nsrc": 5,
    "srcs": [
@@ -289,7 +288,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 7,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -314,6 +313,40 @@
    ]
   },
   {
+   "kw": "연기",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231169000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘고딩형사’ 윤경호 “마흔 일곱에 열아홉 연기, 어린 시절 노안 경험 대사 녹였다”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135292116/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘고딩형사’ 윤경호 “47살 내가 19살 고등학생 연기, 모험이고 도전”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135292106/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'차티시에'부터 '석길여'까지…연기·예능·광고 꽉 잡은 차승원, 2027년도 쉼 없다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917868&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "베스티",
    "nsrc": 5,
    "srcs": [
@@ -323,7 +356,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -416,40 +449,6 @@
    ]
   },
   {
-   "kw": "재산",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "홍진경, 주식 -97% 손실에 “이혼 기사만큼 많이 나와”…전 재산 탕진설 해명",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135294911/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "이혜영 ‘이상민 빚 대위변제 주장’ 이런 속사정 있었다…“내 재산, 이상민 빚 갚는 데 실제 사용돼”",
-     "link": "https://biz.heraldcorp.com/article/10985364"
-    },
-    {
-     "src": "SBS",
-     "title": "이혜영, '40억 빚 대납' 표현 사과…BUT \"내 재산, 이상민 빚 갚는 데 쓰여\" 주장[전문]",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918353&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이혜영 \"'빚 대신 갚았다' 표현 부정확\" 사과…'이상민 빚에 내 재산 쓰여'",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931259"
-    }
-   ]
-  },
-  {
    "kw": "소지섭",
    "nsrc": 4,
    "srcs": [
@@ -458,7 +457,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 15,
+   "n": 16,
    "headlines": [
     {
      "src": "한국경제",
@@ -582,39 +581,6 @@
    ]
   },
   {
-   "kw": "홍진경",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "홍진경, 주식 -97% 손실에 “이혼 기사만큼 많이 나와”…전 재산 탕진설 해명",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135294911/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "홍진경 “주식 97% 손실…이혼만큼 기사 나”",
-     "link": "https://biz.heraldcorp.com/article/10984968"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'주식 -97%' 홍진경 \"내 입장에서 큰 돈 아냐…이혼만큼 기사 나\"",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930568"
-    },
-    {
-     "src": "뉴시스",
-     "title": "홍진경, 워킹맘 고충 토로 \"딸과 잔정 없어…커버린 모습 보니 슬퍼\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003930286"
-    }
-   ]
-  },
-  {
    "kw": "공연",
    "nsrc": 4,
    "srcs": [
@@ -644,6 +610,72 @@
      "src": "세계일보",
      "title": "플라이투더스카이, 창원 공연 논란에 기획사 해명…“콘셉트 사전 공지”",
      "link": "https://www.segye.com/newsView/20261231512461"
+    }
+   ]
+  },
+  {
+   "kw": "이상민",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "[전문] 이혜영, 이상민 ‘40억 빚 대납’ 발언 사과…“거짓말 취급에 상처”",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135297576/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "이혜영 ‘이상민 빚 대위변제 주장’ 이런 속사정 있었다…“내 재산, 이상민 빚 갚는 데 실제 사용돼”",
+     "link": "https://biz.heraldcorp.com/article/10985364"
+    },
+    {
+     "src": "SBS",
+     "title": "이혜영, '40억 빚 대납' 표현 사과…BUT \"내 재산, 이상민 빚 갚는 데 쓰여\" 주장[전문]",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918353&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이상민·이혜영 '채무 대납' 공방 일단락…법조계가 짚은 법적 쟁점 3가지",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931393"
+    }
+   ]
+  },
+  {
+   "kw": "홍진경",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "홍진경, 주식 -97% 손실에 “이혼 기사만큼 많이 나와”…전 재산 탕진설 해명",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135294911/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "홍진경 “주식 97% 손실…이혼만큼 기사 나”",
+     "link": "https://biz.heraldcorp.com/article/10984968"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'주식 -97%' 홍진경 \"내 입장에서 큰 돈 아냐…이혼만큼 기사 나\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930568"
+    },
+    {
+     "src": "뉴시스",
+     "title": "홍진경, 워킹맘 고충 토로 \"딸과 잔정 없어…커버린 모습 보니 슬퍼\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003930286"
     }
    ]
   },
@@ -681,7 +713,7 @@
    ]
   },
   {
-   "kw": "이상민",
+   "kw": "이혜영",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -708,41 +740,8 @@
     },
     {
      "src": "뉴시스",
-     "title": "이혜영 \"'빚 대신 갚았다' 표현 부정확\" 사과…'수입·자금, 이상민 빚 갚는 데 들어가'(종합)",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930747"
-    }
-   ]
-  },
-  {
-   "kw": "연기",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "‘고딩형사’ 윤경호 “마흔 일곱에 열아홉 연기, 어린 시절 노안 경험 대사 녹였다”",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135292116/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘고딩형사’ 윤경호 “47살 내가 19살 고등학생 연기, 모험이고 도전”",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135292106/1"
-    },
-    {
-     "src": "SBS",
-     "title": "'차티시에'부터 '석길여'까지…연기·예능·광고 꽉 잡은 차승원, 2027년도 쉼 없다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917868&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'국민 여동생' 문근영, 연기 이어 22년 만 예능 신인상",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930500"
+     "title": "이상민·이혜영 '채무 대납' 공방 일단락…법조계가 짚은 법적 쟁점 3가지",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931393"
     }
    ]
   },
@@ -879,39 +878,6 @@
    ]
   },
   {
-   "kw": "이혜영",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "[전문] 이혜영, 이상민 ‘40억 빚 대납’ 발언 사과…“거짓말 취급에 상처”",
-     "link": "https://sports.donga.com/ent/article/all/20261231/135297576/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "이혜영 ‘이상민 빚 대위변제 주장’ 이런 속사정 있었다…“내 재산, 이상민 빚 갚는 데 실제 사용돼”",
-     "link": "https://biz.heraldcorp.com/article/10985364"
-    },
-    {
-     "src": "SBS",
-     "title": "이혜영, '40억 빚 대납' 표현 사과…BUT \"내 재산, 이상민 빚 갚는 데 쓰여\" 주장[전문]",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918353&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이혜영 \"'빚 대신 갚았다' 표현 부정확\" 사과…'수입·자금, 이상민 빚 갚는 데 들어가'(종합)",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930747"
-    }
-   ]
-  },
-  {
    "kw": "눈물",
    "nsrc": 4,
    "srcs": [
@@ -941,6 +907,39 @@
      "src": "뉴시스",
      "title": "\"살아 있어 줘서 고마워\"…가인, 조권의 따뜻한 위로에 눈물",
      "link": "https://www.newsis.com/view/NISX20261230_0003930274"
+    }
+   ]
+  },
+  {
+   "kw": "안보현",
+   "nsrc": 4,
+   "srcs": [
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "배우 안보현, 소아암·희귀질환 환아에 1억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261229109300005"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 안보현, '감탄을 부르는 멋짐' (SBS 연기대상)",
+     "link": "https://www.hankyung.com/article/202612314382H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 안보현 '멋짐 폭발'",
+     "link": "https://www.segye.com/newsView/20261231514313"
+    },
+    {
+     "src": "조선일보",
+     "title": "안보현·정은채, '재벌X형사2' 통했다…나란히 최우수 연기상 거머쥐며 ‘겹경사’ [2026 SBS 연기대상]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2027/01/01/GQ2TQYLBGI2DSNTCMQ4GENDEGU/"
     }
    ]
   },
@@ -1044,45 +1043,12 @@
    ]
   },
   {
-   "kw": "해명",
+   "kw": "재산",
    "nsrc": 4,
    "srcs": [
-    "동아일보",
-    "세계일보",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "홍진경, 주식 -97% 손실에 “이혼 기사만큼 많이 나와”…전 재산 탕진설 해명",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135294911/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "플라이투더스카이, 창원 공연 논란에 기획사 해명…“콘셉트 사전 공지”",
-     "link": "https://www.segye.com/newsView/20261231512461"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“돈 쉽게 버네” 플라이투더스카이 ‘날먹 공연’ 논란에…“사전 공지된 프로그램” 해명",
-     "link": "https://biz.heraldcorp.com/article/10985231"
-    },
-    {
-     "src": "조선일보",
-     "title": "홍진경, ‘주식 -97%’ 손실 내막 밝혔다..“전 재산 잃은 줄” 해명",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GM3GEOJRGYZTCYJWGQZWINRSMU/"
-    }
-   ]
-  },
-  {
-   "kw": "주식",
-   "nsrc": 4,
-   "srcs": [
+    "SBS",
     "뉴시스",
     "동아일보",
-    "조선일보",
     "헤럴드경제"
    ],
    "n": 4,
@@ -1094,18 +1060,18 @@
     },
     {
      "src": "헤럴드경제",
-     "title": "홍진경 “주식 97% 손실…이혼만큼 기사 나”",
-     "link": "https://biz.heraldcorp.com/article/10984968"
+     "title": "이혜영 ‘이상민 빚 대위변제 주장’ 이런 속사정 있었다…“내 재산, 이상민 빚 갚는 데 실제 사용돼”",
+     "link": "https://biz.heraldcorp.com/article/10985364"
+    },
+    {
+     "src": "SBS",
+     "title": "이혜영, '40억 빚 대납' 표현 사과…BUT \"내 재산, 이상민 빚 갚는 데 쓰여\" 주장[전문]",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918353&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "'주식 -97%' 홍진경 \"내 입장에서 큰 돈 아냐…이혼만큼 기사 나\"",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930568"
-    },
-    {
-     "src": "조선일보",
-     "title": "홍진경, ‘주식 -97%’ 손실 내막 밝혔다..“전 재산 잃은 줄” 해명",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GM3GEOJRGYZTCYJWGQZWINRSMU/"
+     "title": "이혜영 \"'빚 대신 갚았다' 표현 부정확\" 사과…'이상민 빚에 내 재산 쓰여'",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931259"
     }
    ]
   },
@@ -1183,8 +1149,13 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 17,
+   "n": 16,
    "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토+] 채서안, '상큼함 가득한 미소' (SBS 연기대상)",
+     "link": "https://www.hankyung.com/article/202612314443H"
+    },
     {
      "src": "한국경제",
      "title": "[포토+] 손나은, '예쁨 가득한 미소' (SBS 연기대상)",
@@ -1199,11 +1170,6 @@
      "src": "한국경제",
      "title": "[포토+] 정은채, '아이처럼 해맑은 미소' (SBS 연기대상)",
      "link": "https://www.hankyung.com/article/202612314384H"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 허경환, '예비 신랑의 멋진 미소' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299566H"
     }
    ]
   },
@@ -1234,8 +1200,8 @@
     },
     {
      "src": "조선일보",
-     "title": "[사진]김지원,'레드카펫 사로잡은 여신'",
-     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/31/GUZDCNTDGYZGGODCGM3TOMTCMY/"
+     "title": "[사진]김지원,'아름다워'",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2026/12/31/MRRGMYTCGVSDCYJVMUZGCZBRMQ/"
     }
    ]
   },
@@ -1304,34 +1270,66 @@
    ]
   },
   {
-   "kw": "연속",
+   "kw": "가인",
    "nsrc": 3,
    "srcs": [
-    "SBS",
     "뉴시스",
-    "연합뉴스"
+    "동아일보",
+    "헤럴드경제"
    ],
-   "n": 6,
+   "n": 8,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "CJ 이미경·하이브 이재상, 2년 연속 '영향력 있는 경영진' 선정(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261231116700005"
+     "src": "동아일보",
+     "title": "가인, 조권이 준 16년 전 커플링 간직…“40살에 결혼하자고 했다”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135294866/1"
     },
     {
-     "src": "연합뉴스",
-     "title": "이미경 CJ부회장, 2년 연속 버라이어티 '엔터산업 영향력 있는 경영진'",
-     "link": "https://www.yna.co.kr/view/AKR20261231081900005"
+     "src": "동아일보",
+     "title": "가인, 활동 중단 후 호프집서 주 6일 근무…홀·배달 주문까지",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135294842/1"
     },
     {
-     "src": "연합뉴스",
-     "title": "유료방송 가입률 4년 연속 하락…1인 가구는 80.3%로 4%p↓",
-     "link": "https://www.yna.co.kr/view/AKR20261230088300017"
+     "src": "헤럴드경제",
+     "title": "‘7년 자숙’ 브아걸 가인, 母 호프집서 주 6일 홀·배달 일…“소소한 행복 느껴”",
+     "link": "https://biz.heraldcorp.com/article/10985817"
     },
     {
-     "src": "연합뉴스",
-     "title": "'놀면 뭐하니?', 8년 연속 기부…올해 수익금 3억8천만원 전달",
-     "link": "https://www.yna.co.kr/view/AKR20261225038300005"
+     "src": "뉴시스",
+     "title": "가인, '라스' 논란 후 10년 만에 서인영에 전한 말",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931196"
+    }
+   ]
+  },
+  {
+   "kw": "서수민",
+   "nsrc": 3,
+   "srcs": [
+    "뉴시스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토+] 서수민, '깨물어주고 싶은 깜찍함' (SBS 연기대상)",
+     "link": "https://www.hankyung.com/article/202612314439H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "서수민, 신인상 수상에 눈물 \"소지섭 아빠 감사\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931980"
+    },
+    {
+     "src": "조선일보",
+     "title": "소지섭, 숨은 미담 공개됐다…‘김부장’ 딸 서수민 위해 데이식스 사인 CD 선물 [순간포착]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MJSGIMLGMJRDKOLDGFSWIMDEHA/"
+    },
+    {
+     "src": "조선일보",
+     "title": "서수민, 200대 1 경쟁률 뚫고 '신인상'까지…\"우리 아빠 소지섭 선배님 감사해\" [2026 SBS 연기대상]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GNRTKNLCMU2GKYJSGE3TKZJZGM/"
     }
    ]
   }
