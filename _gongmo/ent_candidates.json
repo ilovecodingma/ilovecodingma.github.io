@@ -1,20 +1,21 @@
 {
- "at": "2026-12-31 08:30",
- "nitems": 518,
+ "at": "2026-12-31 09:30",
+ "nitems": 517,
  "cands": [
   {
    "kw": "대상",
-   "nsrc": 7,
+   "nsrc": 8,
    "srcs": [
     "SBS",
     "뉴시스",
+    "동아일보",
     "세계일보",
     "연합뉴스",
     "조선일보",
     "한겨레",
     "한국경제"
    ],
-   "n": 30,
+   "n": 32,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -32,18 +33,19 @@
      "link": "https://www.yna.co.kr/view/AKR20261228149900005"
     },
     {
-     "src": "한겨레",
-     "title": "“와…” ‘말자씨’ 트로피 들고 울었다…김영희, 첫 연예 대상",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1293802.html"
+     "src": "동아일보",
+     "title": "유재석, ‘2026 SBS 연예대상’ 대상 수상…“모든 순간이 감사”",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135296274/1"
     }
    ]
   },
   {
    "kw": "연예대상",
-   "nsrc": 6,
+   "nsrc": 7,
    "srcs": [
     "SBS",
     "뉴시스",
+    "동아일보",
     "연합뉴스",
     "조선일보",
     "한겨레",
@@ -67,9 +69,79 @@
      "link": "https://www.yna.co.kr/view/AKR20261227002000005"
     },
     {
-     "src": "한겨레",
-     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
-     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
+     "src": "동아일보",
+     "title": "리센느, MBC 연예대상 2관왕 ‘대세 입증’…비하인드 최초 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135296293/1"
+    }
+   ]
+  },
+  {
+   "kw": "수상",
+   "nsrc": 6,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 20,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 전도연, 카프리영화제 최우수 여배우상 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261230182300109"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 조지아영화비평가協에서도 국제영화상 수상",
+     "link": "https://www.yna.co.kr/view/AKR20261229005500075"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'가능한 사랑' 수상 행진…카프리영화제서 최우수 국제영화상",
+     "link": "https://www.yna.co.kr/view/AKR20261229002000109"
+    },
+    {
+     "src": "동아일보",
+     "title": "유재석, ‘2026 SBS 연예대상’ 대상 수상…“모든 순간이 감사”",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135296274/1"
+    }
+   ]
+  },
+  {
+   "kw": "유재석",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 16,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231001400005"
+    },
+    {
+     "src": "동아일보",
+     "title": "유재석, ‘2026 SBS 연예대상’ 대상 수상…“모든 순간이 감사”",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135296274/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "유재석, 통산 22번째 대상 쾌거…SBS에서만 9번째 트로피",
+     "link": "https://www.segye.com/newsView/20261231502102"
+    },
+    {
+     "src": "SBS",
+     "title": "'런닝맨·틈만 나면' 유재석 대상…SBS에서만 아홉 번째",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917316&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -143,74 +215,6 @@
    ]
   },
   {
-   "kw": "수상",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 18,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 전도연, 카프리영화제 최우수 여배우상 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261230182300109"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 조지아영화비평가協에서도 국제영화상 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261229005500075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 수상 행진…카프리영화제서 최우수 국제영화상",
-     "link": "https://www.yna.co.kr/view/AKR20261229002000109"
-    },
-    {
-     "src": "한겨레",
-     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
-     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
-    }
-   ]
-  },
-  {
-   "kw": "유재석",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 14,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231001400005"
-    },
-    {
-     "src": "세계일보",
-     "title": "유재석, 통산 22번째 대상 쾌거…SBS에서만 9번째 트로피",
-     "link": "https://www.segye.com/newsView/20261231502102"
-    },
-    {
-     "src": "SBS",
-     "title": "'런닝맨·틈만 나면' 유재석 대상…SBS에서만 아홉 번째",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917316&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "'동갑내기' 유재석·김원희 티키타카…'틈만나면', 2주 연속 시즌 최고 시청률",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915746&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "연기대상",
    "nsrc": 5,
    "srcs": [
@@ -220,7 +224,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 12,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -239,8 +243,76 @@
     },
     {
      "src": "뉴시스",
-     "title": "지성, MBC 연기대상 수상…'킬미힐미' 이후 11년 만에 두 번째(종합)",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930341"
+     "title": "함은정, MBC연기대상 최우수상 \"꿈이었는데 정말 감사\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930585"
+    }
+   ]
+  },
+  {
+   "kw": "데뷔",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 13,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 라잇썸, 데뷔 첫 일본 쇼케이스…\"팬 없었다면 불가능\"",
+     "link": "https://www.yna.co.kr/view/AKR20261229130000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "걸스데이·'미스트롯' 출신…여성 밴드 한강시스터즈 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261228083700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "SM 신인 보이그룹 익스틴스, 내년 1월 11일 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261228038800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261225026251005"
+    }
+   ]
+  },
+  {
+   "kw": "번째",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 12,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231001400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[방송소식] JTBC '히든싱어', 아홉 번째 시즌 제작",
+     "link": "https://www.yna.co.kr/view/AKR20261224152900005"
+    },
+    {
+     "src": "세계일보",
+     "title": "유재석, 통산 22번째 대상 쾌거…SBS에서만 9번째 트로피",
+     "link": "https://www.segye.com/newsView/20261231502102"
+    },
+    {
+     "src": "SBS",
+     "title": "'런닝맨·틈만 나면' 유재석 대상…SBS에서만 아홉 번째",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917316&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -275,74 +347,6 @@
      "src": "연합뉴스",
      "title": "공유, 소아암 치료비 1억원 기부",
      "link": "https://www.yna.co.kr/view/AKR20261229020500005"
-    }
-   ]
-  },
-  {
-   "kw": "데뷔",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 라잇썸, 데뷔 첫 일본 쇼케이스…\"팬 없었다면 불가능\"",
-     "link": "https://www.yna.co.kr/view/AKR20261229130000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "걸스데이·'미스트롯' 출신…여성 밴드 한강시스터즈 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261228083700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "SM 신인 보이그룹 익스틴스, 내년 1월 11일 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261228038800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261225026251005"
-    }
-   ]
-  },
-  {
-   "kw": "번째",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231001400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] JTBC '히든싱어', 아홉 번째 시즌 제작",
-     "link": "https://www.yna.co.kr/view/AKR20261224152900005"
-    },
-    {
-     "src": "세계일보",
-     "title": "유재석, 통산 22번째 대상 쾌거…SBS에서만 9번째 트로피",
-     "link": "https://www.segye.com/newsView/20261231502102"
-    },
-    {
-     "src": "SBS",
-     "title": "'런닝맨·틈만 나면' 유재석 대상…SBS에서만 아홉 번째",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917316&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -449,6 +453,40 @@
    ]
   },
   {
+   "kw": "최초",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
+     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "리센느, MBC 연예대상 2관왕 ‘대세 입증’…비하인드 최초 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135296293/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
+     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
+    },
+    {
+     "src": "SBS",
+     "title": "라이즈, K팝 최초 일본 윈터컵 결승전 무대 올랐다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915865&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "김민",
    "nsrc": 5,
    "srcs": [
@@ -479,6 +517,40 @@
      "src": "SBS",
      "title": "트로피만 들고 말없이 퇴장…김민, 전현무도 당황한 초유의 '묵언 소감'",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916116&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "출격",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[2027 가요계] SM·YG·JYP 신인 출격…뉴진스 3년 만에 컴백",
+     "link": "https://www.yna.co.kr/view/AKR20261222082000005"
+    },
+    {
+     "src": "한국경제",
+     "title": "JYP·SM, 보이그룹 동시 출격…내년 1월 11일 '핫 데뷔' 예고",
+     "link": "https://www.hankyung.com/article/202612285622H"
+    },
+    {
+     "src": "SBS",
+     "title": "YG, 창사 이래 첫 승부수…내년 신인 보이·걸그룹 동시 출격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916434&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "스트레이 키즈 리노, '인소 남주' 콘셉트 솔로 출격…'궁' 박소희 작가와 협업",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915843&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -584,35 +656,101 @@
    ]
   },
   {
-   "kw": "눈물",
+   "kw": "윤경호",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "윤경호, 10대 시절 사진 공개…이 정도면 실화 고증 (고딩형사)",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135296253/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘고딩형사’ 윤경호 “마흔 일곱에 열아홉 연기, 어린 시절 노안 경험 대사 녹였다”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135292116/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘고딩형사’ 윤경호 “47살 내가 19살 고등학생 연기, 모험이고 도전”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135292106/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 윤경호-김혜윤 '고딩형사'",
+     "link": "https://www.segye.com/newsView/20261230514963"
+    }
+   ]
+  },
+  {
+   "kw": "공연",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
     "조선일보",
     "헤럴드경제"
    ],
    "n": 8,
    "headlines": [
     {
-     "src": "동아일보",
-     "title": "“부모가 된 느낌” 이찬원, 2살 터울 친동생 공무원 합격에 결국 눈물",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135290041/1"
+     "src": "연합뉴스",
+     "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
+     "link": "https://www.yna.co.kr/view/AKR20261229177200084"
     },
     {
-     "src": "동아일보",
-     "title": "신동은 눈물, 승관은 “날 두고 가지 마요”…무슨 일? (대탈출)",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135289160/1"
+     "src": "연합뉴스",
+     "title": "일본 재즈 피아니스트 히로미, 내년 5월 내한 공연",
+     "link": "https://www.yna.co.kr/view/AKR20261229088300005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "더보이즈, 24∼27일 KSPO돔 공연…새 소속사서 첫 콘서트",
+     "link": "https://www.yna.co.kr/view/AKR20261224108400005"
     },
     {
      "src": "헤럴드경제",
-     "title": "“집 망했는데 부모 속이고 美유학” 눈물 쏟은 셰프 샘킴, ‘50억 건물주’ 됐다…마포 합정동에 4층 건물 매입",
-     "link": "https://biz.heraldcorp.com/article/10983936"
+     "title": "“콘서트에서 CD로 10곡 틀다니”…플라이투더스카이 공연 ‘날먹’ 논란",
+     "link": "https://biz.heraldcorp.com/article/10984072"
+    }
+   ]
+  },
+  {
+   "kw": "새해",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "한겨레"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261230178100005"
     },
     {
-     "src": "뉴시스",
-     "title": "\"살아 있어 줘서 고마워\"…가인, 조권의 따뜻한 위로에 눈물",
-     "link": "https://www.newsis.com/view/NISX20261230_0003930274"
+     "src": "연합뉴스",
+     "title": "새해 한 달간 명동·광화문에 '해치×쥬만지' 협업 영상 상영",
+     "link": "https://www.yna.co.kr/view/AKR20261230049700004"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "KBS, 새해 뉴스 전면 개편…'뉴스9' 평일 이소정·김승휘 진행",
+     "link": "https://www.yna.co.kr/view/AKR20261228082100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "스키즈·한로로부터 마룬5까지…새해 벽두부터 풍성한 콘서트",
+     "link": "https://www.yna.co.kr/view/AKR20261226050800005"
     }
    ]
   },
@@ -716,35 +854,68 @@
    ]
   },
   {
-   "kw": "공연",
+   "kw": "이혼",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
-    "연합뉴스",
+    "동아일보",
+    "세계일보",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "홍진경, 주식 -97% 손실에 “이혼 기사만큼 많이 나와”…전 재산 탕진설 해명",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135294911/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "홍진경, 이혼 후 연애 생각 밝혔다…“딸에게 굳이 알리고 싶지 않아”",
+     "link": "https://www.segye.com/newsView/20261231502180"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이혼 앞둔 두 엄마 두 딸의 여행…'이상 가족' 1월20일에 본다",
+     "link": "https://www.newsis.com/view/NISX20261230_0003930147"
+    },
+    {
+     "src": "뉴시스",
+     "title": "에일리와 이혼 최시훈, 일주일만에 머리가 \"빡빡이\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928863"
+    }
+   ]
+  },
+  {
+   "kw": "눈물",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
     "조선일보",
     "헤럴드경제"
    ],
    "n": 7,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
-     "link": "https://www.yna.co.kr/view/AKR20261229177200084"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "일본 재즈 피아니스트 히로미, 내년 5월 내한 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261229088300005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "더보이즈, 24∼27일 KSPO돔 공연…새 소속사서 첫 콘서트",
-     "link": "https://www.yna.co.kr/view/AKR20261224108400005"
+     "src": "동아일보",
+     "title": "“부모가 된 느낌” 이찬원, 2살 터울 친동생 공무원 합격에 결국 눈물",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135290041/1"
     },
     {
      "src": "헤럴드경제",
-     "title": "“콘서트에서 CD로 10곡 틀다니”…플라이투더스카이 공연 ‘날먹’ 논란",
-     "link": "https://biz.heraldcorp.com/article/10984072"
+     "title": "“집 망했는데 부모 속이고 美유학” 눈물 쏟은 셰프 샘킴, ‘50억 건물주’ 됐다…마포 합정동에 4층 건물 매입",
+     "link": "https://biz.heraldcorp.com/article/10983936"
+    },
+    {
+     "src": "뉴시스",
+     "title": "\"살아 있어 줘서 고마워\"…가인, 조권의 따뜻한 위로에 눈물",
+     "link": "https://www.newsis.com/view/NISX20261230_0003930274"
+    },
+    {
+     "src": "뉴시스",
+     "title": "[엔터, 지금 뉴시스] 한서희는 눈물, 우영은 분노…연예계 무슨 일?",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929999"
     }
    ]
   },
@@ -848,6 +1019,39 @@
    ]
   },
   {
+   "kw": "연기",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "‘고딩형사’ 윤경호 “마흔 일곱에 열아홉 연기, 어린 시절 노안 경험 대사 녹였다”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135292116/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘고딩형사’ 윤경호 “47살 내가 19살 고등학생 연기, 모험이고 도전”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135292106/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "\"소고기 회식 금지\"…연기 천재 송아지와 함께 '정가네' 온다 [종합]",
+     "link": "https://www.hankyung.com/article/202612286610H"
+    },
+    {
+     "src": "한국경제",
+     "title": "'정가네' 류승룡 \"송아지와 연기 몽환적…박해준보다 나을 때도\"",
+     "link": "https://www.hankyung.com/article/202612286206H"
+    }
+   ]
+  },
+  {
    "kw": "첸백시",
    "nsrc": 4,
    "srcs": [
@@ -877,39 +1081,6 @@
      "src": "SBS",
      "title": "SM, 첸백시 전속계약 종료 공식화…\"내년 1월 8일부터 엑소 멤버 아냐\"",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916008&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "미소",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "한국경제",
-     "title": "[포토+] 허경환, '예비 신랑의 멋진 미소' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612299566H"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 있지 류진 '화사한 미소'",
-     "link": "https://www.segye.com/newsView/20261230514743"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'재혼' 강성연, 훌쩍 큰 두 아들 사이에서 밝은 미소",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929429"
-    },
-    {
-     "src": "조선일보",
-     "title": "‘자녀 특혜논란’ 이지혜, 결국 웃었다…딸과 리센느 합동무대 취소에도 ‘환한 미소’[Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GEZTKZBUGEZDCMDEGNSDSYJZMY/"
     }
    ]
   },
@@ -980,39 +1151,6 @@
    ]
   },
   {
-   "kw": "최초",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
-    },
-    {
-     "src": "한겨레",
-     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
-     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
-    },
-    {
-     "src": "SBS",
-     "title": "라이즈, K팝 최초 일본 윈터컵 결승전 무대 올랐다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915865&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "라이즈, 日 '윈터컵 2026' 결승 하프타임 무대…K-팝 최초",
-     "link": "https://www.newsis.com/view/NISX20261230_0003930223"
-    }
-   ]
-  },
-  {
    "kw": "복귀",
    "nsrc": 4,
    "srcs": [
@@ -1046,40 +1184,40 @@
    ]
   },
   {
-   "kw": "출격",
+   "kw": "내가",
    "nsrc": 4,
    "srcs": [
     "SBS",
     "뉴시스",
-    "연합뉴스",
-    "한국경제"
+    "동아일보",
+    "조선일보"
    ],
    "n": 5,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "[2027 가요계] SM·YG·JYP 신인 출격…뉴진스 3년 만에 컴백",
-     "link": "https://www.yna.co.kr/view/AKR20261222082000005"
+     "src": "동아일보",
+     "title": "황정음 “내가 제일 예쁜 줄 알았는데”…실 리프팅 후 달라진 얼굴에 아쉬움",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135295017/1"
     },
     {
-     "src": "한국경제",
-     "title": "JYP·SM, 보이그룹 동시 출격…내년 1월 11일 '핫 데뷔' 예고",
-     "link": "https://www.hankyung.com/article/202612285622H"
-    },
-    {
-     "src": "SBS",
-     "title": "YG, 창사 이래 첫 승부수…내년 신인 보이·걸그룹 동시 출격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916434&plink=RSSLINK&cooper=RSSREADER"
+     "src": "동아일보",
+     "title": "‘고딩형사’ 윤경호 “47살 내가 19살 고등학생 연기, 모험이고 도전”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135292106/1"
     },
     {
      "src": "SBS",
-     "title": "스트레이 키즈 리노, '인소 남주' 콘셉트 솔로 출격…'궁' 박소희 작가와 협업",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915843&plink=RSSLINK&cooper=RSSREADER"
+     "title": "\"내 AI는 아직 내가 유재석인 줄 몰라\"…'틈만나면,' 유재석의 웃픈 고백",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914372&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "김태균, SBS연예대상서 아들 향해 \"내가 살아가는 이유\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930626"
     }
    ]
   },
   {
-   "kw": "이혼",
+   "kw": "이유",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1091,23 +1229,89 @@
    "headlines": [
     {
      "src": "동아일보",
-     "title": "홍진경, 주식 -97% 손실에 “이혼 기사만큼 많이 나와”…전 재산 탕진설 해명",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135294911/1"
+     "title": "‘육사 수석·서울대’ 서경석, 14세 딸 공부 안 시키는 이유…“알아서 하게 둬”",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135289226/1"
     },
     {
      "src": "세계일보",
-     "title": "홍진경, 이혼 후 연애 생각 밝혔다…“딸에게 굳이 알리고 싶지 않아”",
-     "link": "https://www.segye.com/newsView/20261231502180"
+     "title": "“져주는 것도 사랑이다”…김우빈, 신민아와 10년 열애 끝 결혼한 이유 있었네",
+     "link": "https://www.segye.com/newsView/20261230504267"
+    },
+    {
+     "src": "세계일보",
+     "title": "서경석, 14세 딸 공부 강요 않는 이유…“자신의 절실함 없으면 안 돼”",
+     "link": "https://www.segye.com/newsView/20261230504145"
     },
     {
      "src": "뉴시스",
-     "title": "이혼 앞둔 두 엄마 두 딸의 여행…'이상 가족' 1월20일에 본다",
-     "link": "https://www.newsis.com/view/NISX20261230_0003930147"
+     "title": "김태균, SBS연예대상서 아들 향해 \"내가 살아가는 이유\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930626"
+    }
+   ]
+  },
+  {
+   "kw": "미모",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토+] 눈부신 미모 뽐내는 '골때녀' (SBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612302303H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 있지 류진 완벽한 미모'",
+     "link": "https://www.segye.com/newsView/20261230514820"
     },
     {
      "src": "뉴시스",
-     "title": "에일리와 이혼 최시훈, 일주일만에 머리가 \"빡빡이\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928863"
+     "title": "'방부제 미모' 64세 서정희, 한겨울에 수영 \"62세에 시작\"",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929535"
+    },
+    {
+     "src": "조선일보",
+     "title": "‘김종현♥’ 이현주, 공개 열애 16일 만에 또…연말 밤거리서 뽐낸 청순 미모 [핫피플]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GEZWGZBWHA3TQYRVME4TAYTDGQ/"
+    }
+   ]
+  },
+  {
+   "kw": "미소",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한국경제",
+     "title": "[포토+] 허경환, '예비 신랑의 멋진 미소' (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612299566H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 있지 류진 '화사한 미소'",
+     "link": "https://www.segye.com/newsView/20261230514743"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'재혼' 강성연, 훌쩍 큰 두 아들 사이에서 밝은 미소",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929429"
+    },
+    {
+     "src": "조선일보",
+     "title": "‘자녀 특혜논란’ 이지혜, 결국 웃었다…딸과 리센느 합동무대 취소에도 ‘환한 미소’[Oh!쎈 이슈]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GEZTKZBUGEZDCMDEGNSDSYJZMY/"
     }
    ]
   },
@@ -1141,204 +1345,6 @@
      "src": "뉴시스",
      "title": "효연, 19년 만에 첫 개인상… \"오늘은 저만 축하해 달라\"",
      "link": "https://www.newsis.com/view/NISX20261230_0003929328"
-    }
-   ]
-  },
-  {
-   "kw": "정황",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "베스티 측 \"'연애의 조건' 음원 해외 무단유통 정황…법적대응\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230093800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] 베스티 측 “‘연애의 조건’ 무단 유통 정황…법적대응”",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135289242/1"
-    },
-    {
-     "src": "SBS",
-     "title": "'연애의 조건' 해외 무단 유통 정황…\"모든 법적 조치 취할 것\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917319&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "베스티, 해외 음원 무단 유통 정황…\"차단 요청·법적 대응\"",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929197"
-    }
-   ]
-  },
-  {
-   "kw": "걸그룹",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "YG, 내년 신인 보이·걸그룹 선보인다…\"양현석 총괄 제작\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230090300005"
-    },
-    {
-     "src": "한국경제",
-     "title": "'ATRP 첫 걸그룹' 핍, 베일 벗었다…싱그러운 '5인 비주얼'",
-     "link": "https://www.hankyung.com/article/202612297671H"
-    },
-    {
-     "src": "SBS",
-     "title": "YG, 창사 이래 첫 승부수…내년 신인 보이·걸그룹 동시 출격",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916434&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "YG, 내년 신인 보이·걸그룹 동시 출격…창사 이래 처음",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929513"
-    }
-   ]
-  },
-  {
-   "kw": "박병은",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "배우 박병은, 교제하던 연인과 내년 3월 결혼",
-     "link": "https://www.yna.co.kr/view/AKR20261230032700005"
-    },
-    {
-     "src": "한국경제",
-     "title": "박병은, 50세에 장가간다…내년 3월 결혼",
-     "link": "https://www.hankyung.com/article/2026123001087"
-    },
-    {
-     "src": "세계일보",
-     "title": "박병은, 50세에 품절남 된다…“상대는 연하의 비연예인”",
-     "link": "https://www.segye.com/newsView/20261230504390"
-    },
-    {
-     "src": "SBS",
-     "title": "배우 박병은, 내년 3월 결혼…\"예비 신부는 비연예인\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915806&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "정오의",
-   "nsrc": 4,
-   "srcs": [
-    "세계일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
-     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
-    },
-    {
-     "src": "한겨레",
-     "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294122.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
-     "link": "https://www.hankyung.com/article/202612297476H"
-    },
-    {
-     "src": "세계일보",
-     "title": "이소라, 17년 만에 라디오로 돌아왔다…MBC ‘정오의 희망곡’ 새 DJ",
-     "link": "https://www.segye.com/newsView/20261230505212"
-    }
-   ]
-  },
-  {
-   "kw": "이소라",
-   "nsrc": 4,
-   "srcs": [
-    "세계일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
-     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
-    },
-    {
-     "src": "한겨레",
-     "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294122.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
-     "link": "https://www.hankyung.com/article/202612297476H"
-    },
-    {
-     "src": "세계일보",
-     "title": "이소라, 17년 만에 라디오로 돌아왔다…MBC ‘정오의 희망곡’ 새 DJ",
-     "link": "https://www.segye.com/newsView/20261230505212"
-    }
-   ]
-  },
-  {
-   "kw": "희망곡",
-   "nsrc": 4,
-   "srcs": [
-    "세계일보",
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
-     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
-    },
-    {
-     "src": "한겨레",
-     "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294122.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "이소라, '정오의 희망곡' 이끈다…17년 만 MBC 라디오 복귀",
-     "link": "https://www.hankyung.com/article/202612297476H"
-    },
-    {
-     "src": "세계일보",
-     "title": "이소라, 17년 만에 라디오로 돌아왔다…MBC ‘정오의 희망곡’ 새 DJ",
-     "link": "https://www.segye.com/newsView/20261230505212"
     }
    ]
   }
