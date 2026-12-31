@@ -14,10 +14,12 @@
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const ago = t => { const d = Date.now() / 1000 - t; return d < 60 ? '방금' : d < 3600 ? Math.floor(d / 60) + '분 전' : d < 86400 ? Math.floor(d / 3600) + '시간 전' : new Date(t * 1000).toLocaleDateString('ko-KR'); };
   const KIND = { review: '후기', qna: '질문', tip: '팁', free: '자유', recipe: '레시피', story: '썰' };
+  // 2026-12-31 검색 로봇이 화면을 그려 보면서 하루 6만 번 넘게 불러 워커 하루 한도(10만)를 넘겼다. 로봇에게는 방문 기록·댓글·별점을 부르지 않는다
+  const BOT = navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|preview|facebookexternalhit|daum(?!apps|device)|yeti|google-|inspection/i.test(navigator.userAgent);
   // 방문 기록(관리자 화면용, 운영 도메인만)
-  if (location.hostname === 'sungprofile.cloud' && !(() => { try { const nq = new URLSearchParams(location.search).get('nohit'); if (nq === '1') localStorage.setItem('jupjup_nohit', '1'); if (nq === '0') localStorage.removeItem('jupjup_nohit'); return localStorage.getItem('jupjup_nohit') === '1'; } catch { return false; } })()) setTimeout(() => { try { fetch(API + '/api/hit', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json', ...(st.t ? { Authorization: 'Bearer ' + st.t } : {}) }, body: JSON.stringify({ p: location.pathname, r: document.referrer , s: (new URLSearchParams(location.search).get('src') || (new URLSearchParams(location.search).get('utm_source') || '').replace(/[^a-z0-9_-]/gi, '')).slice(0, 16), c: (new URLSearchParams(location.search).get('utm_campaign') || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 40), v: (() => { try { let v = localStorage.getItem('jupjup_vid'); if (!/^[0-9a-f]{16}$/.test(v || '')) { v = [...crypto.getRandomValues(new Uint8Array(8))].map(b => b.toString(16).padStart(2, '0')).join(''); localStorage.setItem('jupjup_vid', v); } return v; } catch { return ''; } })()}) }).then(r => r.json()).then(j => { try { if (!j || !j.id) return; const t0 = Date.now(); let mx = 0, sent = 0; const sc = () => { const h = document.documentElement, den = h.scrollHeight - innerHeight; mx = Math.max(mx, den > 0 ? Math.round(Math.min(100, (scrollY / den) * 100)) : 100); }; sc(); addEventListener('scroll', sc, { passive: true }); const send = () => { if (sent) return; sent = 1; sc(); fetch(API + '/api/read', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: j.id, v: localStorage.getItem('jupjup_vid') || '', d: Math.round((Date.now() - t0) / 1000), s: mx }) }).catch(() => {}); }; addEventListener('pagehide', send); document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') send(); }); } catch {} }).catch(() => {}); } catch {} }, 400);   // 2026-10-20 재방문율: 익명 방문 번호(브라우저 저장, 개인정보 아님)
+  if (!BOT && location.hostname === 'sungprofile.cloud' && !(() => { try { const nq = new URLSearchParams(location.search).get('nohit'); if (nq === '1') localStorage.setItem('jupjup_nohit', '1'); if (nq === '0') localStorage.removeItem('jupjup_nohit'); return localStorage.getItem('jupjup_nohit') === '1'; } catch { return false; } })()) setTimeout(() => { try { fetch(API + '/api/hit', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json', ...(st.t ? { Authorization: 'Bearer ' + st.t } : {}) }, body: JSON.stringify({ p: location.pathname, r: document.referrer , s: (new URLSearchParams(location.search).get('src') || (new URLSearchParams(location.search).get('utm_source') || '').replace(/[^a-z0-9_-]/gi, '')).slice(0, 16), c: (new URLSearchParams(location.search).get('utm_campaign') || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 40), v: (() => { try { let v = localStorage.getItem('jupjup_vid'); if (!/^[0-9a-f]{16}$/.test(v || '')) { v = [...crypto.getRandomValues(new Uint8Array(8))].map(b => b.toString(16).padStart(2, '0')).join(''); localStorage.setItem('jupjup_vid', v); } return v; } catch { return ''; } })()}) }).then(r => r.json()).then(j => { try { if (!j || !j.id) return; const t0 = Date.now(); let mx = 0, sent = 0; const sc = () => { const h = document.documentElement, den = h.scrollHeight - innerHeight; mx = Math.max(mx, den > 0 ? Math.round(Math.min(100, (scrollY / den) * 100)) : 100); }; sc(); addEventListener('scroll', sc, { passive: true }); const send = () => { if (sent) return; sent = 1; sc(); fetch(API + '/api/read', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: j.id, v: localStorage.getItem('jupjup_vid') || '', d: Math.round((Date.now() - t0) / 1000), s: mx }) }).catch(() => {}); }; addEventListener('pagehide', send); document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') send(); }); } catch {} }).catch(() => {}); } catch {} }, 400);   // 2026-10-20 재방문율: 익명 방문 번호(브라우저 저장, 개인정보 아님)
   async function api(path, opt = {}) {
-    const r = await fetch(API + path, { ...opt, headers: { 'Content-Type': 'application/json', ...(st.t ? { Authorization: 'Bearer ' + st.t } : {}) }, body: opt.body ? JSON.stringify(opt.body) : undefined });
+    const r = await fetch(API + path, { ...opt, headers: { ...(opt.body ? { 'Content-Type': 'application/json' } : {}), ...(st.t ? { Authorization: 'Bearer ' + st.t } : {}) }, body: opt.body ? JSON.stringify(opt.body) : undefined });
     const j = await r.json().catch(() => ({}));
     if (r.status === 401 && st.t && path !== '/api/login') st.set('');
     if (!r.ok) throw new Error(j.error || '문제가 생겼습니다.');
@@ -407,6 +409,7 @@ ${album}<div class="cm-acts"><button class="tm-share">링크 복사</button>${st
   const pcTitle = () => document.title.replace(/\s*\|\s*(?:루리의 줍줍|가난한 박과장)\s*$/, '').slice(0, 90);
 
   async function pcLoad(sec) {
+    if (BOT) { sec.remove(); return; }
     const path = pcPath(), title = pcTitle();
     let d = null;
     try { d = await api('/api/p?page=' + encodeURIComponent(path)); } catch { d = null; }
@@ -469,14 +472,13 @@ ${st.t ? `<div class="pc-w"><textarea class="pc-tx" rows="2" maxlength="1000" pl
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); go(); } }, { rootMargin: '600px' });
       io.observe(sec);
-      setTimeout(go, 6000);
     } else go();
   }
 
   // 목록 화면 카드에 수치 달기: <a data-pcs="/fridge/r/김치찌개/"> 안에 👁·❤·💬 를 채운다
   async function pcScan(root) {
     const els = [...(root || document).querySelectorAll('[data-pcs]')].filter(e => !e.dataset.pcsDone);
-    if (!els.length) return;
+    if (BOT || !els.length) return;
     els.forEach(e => e.dataset.pcsDone = '1');
     for (let i = 0; i < els.length; i += 180) {
       const part = els.slice(i, i + 180);
@@ -493,6 +495,7 @@ ${st.t ? `<div class="pc-w"><textarea class="pc-tx" rows="2" maxlength="1000" pl
 
   // 인기 묶음: <div data-pctop="/fridge/r/" data-by="likes" data-n="8" data-head="지금 인기 있는 메뉴">
   async function pcTop(el) {
+    if (BOT) { el.remove(); return; }
     try {
       const { top } = await api('/api/p/top?prefix=' + encodeURIComponent(el.dataset.pctop) + '&by=' + (el.dataset.by || 'views') + '&n=' + (+el.dataset.n || 8));
       if (!top.length) { el.remove(); return; }
@@ -502,6 +505,7 @@ ${st.t ? `<div class="pc-w"><textarea class="pc-tx" rows="2" maxlength="1000" pl
 
   // 최근 댓글: <div data-pcrecent="8">
   async function pcRecent(el) {
+    if (BOT) { el.remove(); return; }
     try {
       const { comments } = await api('/api/p/recent?n=' + (+el.dataset.pcrecent || 8));
       if (!comments.length) { el.remove(); return; }

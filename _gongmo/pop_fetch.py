@@ -18,7 +18,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, 'pop.json')
 DAYS = 7
-MAX_AGE = 6 * 3600
+MAX_AGE = 12 * 3600
 ADMINS = {16}
 
 
@@ -36,6 +36,8 @@ def fetch():
     def req(u, body=None):
         r = urllib.request.Request(u, data=json.dumps(body).encode() if body else None, headers=hd)
         return json.load(urllib.request.urlopen(r, timeout=40))
+    sql = 'SELECT vid, uid, path, ref, country, dc FROM hits WHERE day = ?'
+    sys.path.insert(0, r'C:\Users\k\tools\cost_guard'); import guard; guard.check(sql)   # 2026-12-31 무료 한도 지킴이
     base = f'https://api.cloudflare.com/client/v4/accounts/{acc}/d1/database'
     db = [d for d in req(base)['result'] if d['name'] == 'jupjup'][0]['uuid']
     today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).date()

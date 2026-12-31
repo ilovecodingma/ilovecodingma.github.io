@@ -63,7 +63,7 @@ def ours():
     """우리 D1: 공모전별 상세 조회 방문자(누적)·찜·준비하기."""
     sys.path.insert(0, HERE)
     import push
-    v = {r['p'][3:-1]: r['v'] for r in push.q("SELECT path p, COUNT(DISTINCT vid) v FROM hits WHERE path LIKE '/c/%' GROUP BY path")}
+    v = {r['p'][3:-1]: r['v'] for r in push.q("SELECT page p, views v FROM page_stats WHERE page >= '/c/' AND page < '/c0'")}   # 2026-12-31 방문 기록 전체를 읽던 것을 누적 조회수 요약표로 바꿈
     fav = {r['i'][2:]: r['n'] for r in push.q("SELECT item_id i, COUNT(*) n FROM user_items WHERE item_id LIKE 'c:%' AND fav = 1 GROUP BY item_id")}
     prep = {r['i'][2:]: r['n'] for r in push.q("SELECT item_id i, COUNT(*) n FROM prep WHERE item_id LIKE 'c:%' GROUP BY item_id")}
     return v, fav, prep

@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2026-12-31 10:00",
+ "updated": "2026-12-31 11:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -10326,7 +10326,7 @@
    "expires": ""
   },
   {
-   "query": "국가장학금 구간과 금액",
+   "query": "국가장학금 2027 1차·2차와 구간 금액",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -17736,7 +17736,7 @@
    "expires": ""
   },
   {
-   "query": "식대 비과세 4대보험",
+   "query": "식대 비과세 25만원",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -17745,7 +17745,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/nontaxable-meal-allowance-four-insurance-base-200000/",
-   "registered": "2026-12-29",
+   "registered": "2026-12-31",
    "expires": ""
   },
   {

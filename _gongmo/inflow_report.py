@@ -14,6 +14,7 @@ def query(sql, params):
     import re
     if re.search(r'\bjoin\b', sql, re.I) and re.search(r'\bhits\b', sql, re.I):
         raise ValueError('hits 는 join 금지(D1 읽기 한도). 필요한 칸만 받아 파이썬에서 묶을 것')
+    sys.path.insert(0, r'C:\Users\k\tools\cost_guard'); import guard; guard.check(sql)   # 2026-12-31 무료 한도 지킴이
     sys.path.insert(0, os.path.expanduser('~/remote_login'))
     import cf_token
     acc, tok = cf_token.get()

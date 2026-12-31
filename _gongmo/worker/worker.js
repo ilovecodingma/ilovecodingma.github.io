@@ -182,9 +182,9 @@ async function oauth(req, env, url, prov, act) {
   return new Response(null, { status: 302, headers: { Location: SITE + back.split('#')[0] + '#jt=' + token + '&jn=' + encodeURIComponent(u.nick), 'Set-Cookie': 'jo=; Path=/api/oauth; Max-Age=0' } });
 }
 
-async function fillInflow(env) {   // 매시: 오늘·어제 hits 만 읽어 (채널 × 첫 페이지)별 방문자 수를 hit_daily 에 덮어쓴다
+async function fillInflow(env) {   // 매시: hits 를 읽어 (채널 × 첫 페이지)별 방문자 수를 hit_daily 에 맞춘다. 2026-12-31 비용: 어제 치는 0·1시(한국)에만 다시 세고, 값이 달라진 줄만 쓴다
   const kd = m => new Date(Date.now() + 9 * 3600e3 - m * 86400e3).toISOString().slice(0, 10);
-  const d0 = kd(1);
+  const kh = new Date(Date.now() + 9 * 3600e3).getUTCHours(), d0 = kd(kh < 2 ? 1 : 0);
   const rows = (await env.DB.prepare('SELECT day, ts, vid, uid, path, ref, country FROM hits WHERE day >= ?').bind(d0).all()).results || [];
   const mxr = new Map();   // 해외에서 링크 없이만 온 방문(자동 점검 프로그램)은 제외 — 방문 통계와 같은 판정
   for (const h of rows) { const c = h.country || ''; if (c === 'KR' || c === '') continue; const r0 = h.ref || '', p0 = mxr.get(h.vid); if (p0 === undefined || r0 > p0) mxr.set(h.vid, r0); }
@@ -199,11 +199,14 @@ async function fillInflow(env) {   // 매시: 오늘·어제 hits 만 읽어 (�
   const perDay = new Map();
   for (const [k, v] of agg) { const [day, ch, path] = k.split('\u0001'); if (!perDay.has(day)) perDay.set(day, []); perDay.get(day).push({ day, ch, path, v }); }
   const q = [];
+  const old = new Map(((await env.DB.prepare('SELECT day, ch, path, v FROM hit_daily WHERE day >= ?').bind(d0).all()).results || []).map(x => [x.day + '\u0001' + x.ch + '\u0001' + x.path, x.v]));
   for (const [day, L] of perDay) {
-    q.push(env.DB.prepare('DELETE FROM hit_daily WHERE day = ?').bind(day));
-    for (const x of L.sort((a, b) => b.v - a.v).slice(0, 300)) q.push(env.DB.prepare('INSERT INTO hit_daily (day, ch, path, v) VALUES (?, ?, ?, ?)').bind(x.day, x.ch, x.path.slice(0, 120), x.v));
+    const want = new Map();
+    for (const x of L.sort((a, b) => b.v - a.v).slice(0, 300)) { const k = day + '\u0001' + x.ch + '\u0001' + x.path.slice(0, 120); want.set(k, (want.get(k) || 0) + x.v); }
+    for (const [k, v] of want) if (old.get(k) !== v) { const [d, ch, path] = k.split('\u0001'); q.push(env.DB.prepare('INSERT INTO hit_daily (day, ch, path, v) VALUES (?, ?, ?, ?) ON CONFLICT(day, ch, path) DO UPDATE SET v = excluded.v').bind(d, ch, path, v)); }
+    for (const k of old.keys()) if (k.startsWith(day + '\u0001') && !want.has(k)) { const [d, ch, path] = k.split('\u0001'); q.push(env.DB.prepare('DELETE FROM hit_daily WHERE day = ? AND ch = ? AND path = ?').bind(d, ch, path)); }
   }
-  if (q.length) await env.DB.batch(q);
+  for (let i = 0; i < q.length; i += 200) await env.DB.batch(q.slice(i, i + 200));
 }
 
 export default {
@@ -679,9 +682,9 @@ export default {
       if (p === '/api/admin/visits') {
         const u = await me(req, env); if (!u || !ADMINS.includes(u.id)) return err(req, '권한이 없어요.', 403);
         const mine = url.searchParams.get('mine') === '1', ck = 'visits:' + (mine ? '1' : '0');
-        if (url.searchParams.get('fresh') !== '1') {
-          const c = await env.DB.prepare('SELECT v FROM kvcache WHERE k = ? AND exp > ?').bind(ck, now()).first();
-          if (c) return json(req, JSON.parse(c.v));
+        {   // 2026-12-31 비용: 캐시 길이는 지난번에 읽은 줄 수에 맞춘다(하루 최대 약 100만 행). 새로고침(fresh)도 그 절반은 지나야 다시 센다
+          const c = await env.DB.prepare('SELECT v, exp FROM kvcache WHERE k = ?').bind(ck).first();
+          if (c) { const o = JSON.parse(c.v), ttl = c.exp - (o.cached || 0); if (c.exp > now() && (url.searchParams.get('fresh') !== '1' || now() - (o.cached || 0) < ttl / 2)) return json(req, o); }
         }
         const kd = m => new Date(Date.now() + 9 * 3600e3 - m * 86400e3).toISOString().slice(0, 10);
         const d = kd(0), wk = kd(6), d14 = kd(13);
@@ -747,8 +750,8 @@ export default {
           widgetClicks: rank(W7.filter(x => (x.ref || '').slice(0, 6) === 'src:w_'), x => x.ref.slice(6), 50).map(x => ({ k: x.k, v: x.v })),
           recent: H.slice().sort((p1, q1) => q1.ts - p1.ts).slice(0, 30).map(h => ({ ts: h.ts, path: h.path, ref: h.ref, city: h.city, mobile: h.mobile, uid: h.uid })),
           cached: now(), scanned: (hr.results || []).length };
-        const put = [env.DB.prepare('INSERT INTO kvcache (k, v, exp) VALUES (?, ?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v, exp = excluded.exp').bind(ck, JSON.stringify(out), now() + 180)];
-        if (!mine) for (const [dy, o] of byDayM) put.push(env.DB.prepare('INSERT INTO hit_rollup (day, v, pv) VALUES (?, ?, ?) ON CONFLICT(day) DO UPDATE SET v = excluded.v, pv = excluded.pv').bind(dy, o.vs.size, o.pv));
+        const put = [env.DB.prepare('INSERT INTO kvcache (k, v, exp) VALUES (?, ?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v, exp = excluded.exp').bind(ck, JSON.stringify(out), now() + Math.max(180, Math.ceil(out.scanned * 86400 / 1e6)))];
+        if (!mine) for (const [dy, o] of byDayM) { const z = (rr.results || []).find(x => x.day === dy); if (!z || z.v !== o.vs.size || z.pv !== o.pv) put.push(env.DB.prepare('INSERT INTO hit_rollup (day, v, pv) VALUES (?, ?, ?) ON CONFLICT(day) DO UPDATE SET v = excluded.v, pv = excluded.pv').bind(dy, o.vs.size, o.pv)); }
         await env.DB.batch(put);
         return json(req, out);
       }
@@ -771,11 +774,11 @@ export default {
           if (pc) return json(req, JSON.parse(pc.v));
           const rows = (await env.DB.prepare(`SELECT * FROM promo WHERE (? = '' OR status = ?) AND (? = '' OR channel = ?) ORDER BY id DESC LIMIT 200`).bind(st, st, ch, ch).all()).results;
           const toks = rows.map(r => 'src:' + r.tok);
-          const clicks = toks.length ? (await env.DB.prepare(`SELECT substr(ref, 5) t, COUNT(DISTINCT vid) v, COUNT(*) n FROM hits WHERE ref IN (${toks.map(() => '?').join(',')}) GROUP BY ref`).bind(...toks).all()).results : [];
-          const byCh = (await env.DB.prepare(`SELECT p.channel ch, COUNT(DISTINCT h.vid) v FROM hits h JOIN promo p ON h.ref = 'src:' || p.tok WHERE h.day >= ? GROUP BY p.channel`).bind(new Date(Date.now() + 9 * 3600e3 - 30 * 864e5).toISOString().slice(0, 10)).all()).results;
+          const clicks = toks.length ? (await env.DB.prepare(`SELECT substr(ref, 5) t, COUNT(DISTINCT vid) v, COUNT(*) n FROM hits WHERE ref >= 'src:' AND ref < 'src;' AND ref IN (${toks.map(() => '?').join(',')}) GROUP BY ref`).bind(...toks).all()).results : [];
+          const byCh = (await env.DB.prepare(`SELECT p.channel ch, COUNT(DISTINCT h.vid) v FROM hits h INDEXED BY hits_src JOIN promo p ON p.tok = substr(h.ref, 5) WHERE h.ref >= 'src:' AND h.ref < 'src;' AND h.day >= ? GROUP BY p.channel`).bind(new Date(Date.now() + 9 * 3600e3 - 30 * 864e5).toISOString().slice(0, 10)).all()).results;
           const cnt = (await env.DB.prepare('SELECT status, COUNT(*) n FROM promo GROUP BY status').all()).results;
           const po = { rows, clicks, byCh, cnt };
-          await env.DB.prepare('INSERT INTO kvcache (k, v, exp) VALUES (?, ?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v, exp = excluded.exp').bind(pk, JSON.stringify(po), now() + 60).run();
+          await env.DB.prepare('INSERT INTO kvcache (k, v, exp) VALUES (?, ?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v, exp = excluded.exp').bind(pk, JSON.stringify(po), now() + 1800).run();
           return json(req, po);
         }
         const id = +body.id, act = String(body.act || ''); const r = await env.DB.prepare('SELECT * FROM promo WHERE id = ?').bind(id).first();

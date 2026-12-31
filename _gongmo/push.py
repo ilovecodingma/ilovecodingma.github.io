@@ -24,6 +24,7 @@ ADMIN_UID = 16
 
 
 def q(sql, params=None):
+    sys.path.insert(0, r'C:\Users\k\tools\cost_guard'); import guard; guard.check(sql)   # 2026-12-31 무료 한도 지킴이
     a, t = cf_token.get()
     r = urllib.request.Request(f'https://api.cloudflare.com/client/v4/accounts/{a}/d1/database/{DB}/query', method='POST',
         data=json.dumps({'sql': sql, **({'params': params} if params else {})}).encode(), headers={'Authorization': 'Bearer ' + t, 'Content-Type': 'application/json', 'User-Agent': 'wrangler/4.40.0'})

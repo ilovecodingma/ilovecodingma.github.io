@@ -250,3 +250,5 @@ CREATE TABLE IF NOT EXISTS jam_log (uid INTEGER PRIMARY KEY, data TEXT, updated 
 -- 2026-11-30 퍼널 이벤트(기획_자기개발관리 P0): 문제 채점·가입 버튼·가입 완료·목표 설정·푸시 허용. 처음 들어온 채널(fs)·캠페인(fc)을 같이 저장
 CREATE TABLE IF NOT EXISTS events (id INTEGER PRIMARY KEY, day TEXT NOT NULL, ts INTEGER NOT NULL, vid TEXT NOT NULL, uid INTEGER NOT NULL DEFAULT 0, name TEXT NOT NULL, meta TEXT DEFAULT '', fs TEXT DEFAULT '', fc TEXT DEFAULT '');
 CREATE INDEX IF NOT EXISTS events_day ON events(day, name);
+-- 2026-12-31 비용: 홍보 링크(src:) 방문만 담는 작은 색인. 홍보 화면이 hits 전체를 읽지 않게 한다
+CREATE INDEX IF NOT EXISTS hits_src ON hits(ref, day, vid) WHERE ref >= 'src:' AND ref < 'src;';
