@@ -570,8 +570,7 @@ def page(path, title, desc, body, crumbs=None, ld=None, full_title=False, noinde
         doc = re.sub(r'(href=")/guide/([a-z0-9-]+)/(")', lambda m_: m_.group(1) + GUIDE_MOVED.get(m_.group(2), f'/guide/{m_.group(2)}/') + m_.group(3), doc)
     d = os.path.join(ROOT, path.strip('/'))
     os.makedirs(d, exist_ok=True)
-    with open(os.path.join(d, 'index.html'), 'w', encoding='utf-8', newline='\n') as f:
-        f.write(doc)
+    _RC.write(os.path.join(d, 'index.html'), doc)
 
 
 CAT_OUTFIT = {'요리·레시피': 'o_cook', '문학': 'o_cardigan', '아이디어·정책': 'o_present', '디자인': 'o_gray', '영상': 'o_anchor', '논문': 'o_vest', 'IT·과학': 'o_desk', '해외': 'o_trench', '기타': 'o_suit'}
@@ -1071,11 +1070,11 @@ def collapse_thin(urls):
         for f in fn:
             if f.endswith('.html'):
                 fp = os.path.join(dp, f)
-                t = open(fp, encoding='utf-8').read()
+                t = _RC.read(fp)
                 t2 = LINK.sub(lambda m: f'href="{COLL.get(m.group(1), m.group(1))}"', t)
                 t2 = DEADC.sub(lambda m: m.group(0) if m.group(1) in _alive else m.group(2), t2) if '/c/Q' in t2 else t2
                 if t2 != t:
-                    open(fp, 'w', encoding='utf-8', newline='\n').write(t2); n += 1
+                    _RC.write(fp, t2); n += 1
     urls[:] = [u for u in urls if u not in COLL]
     # /apply/ 를 60건만 그리게 바꿔서(2026-10-19) 링크가 끊긴 색인 대상 /a/ 상세는 /apply/ 맨 아래 짧은 목록으로 이어 준다
     ap_f = os.path.join(ROOT, 'apply', 'index.html')
@@ -1188,13 +1187,13 @@ def strip_ads_noindex():
         if 'index.html' in fs:
             f = os.path.join(r, 'index.html')
             try:
-                doc = open(f, encoding='utf-8').read()
+                doc = _RC.read(f)
             except Exception:
                 continue
             _m = re.search(r'/c/(Q\d+)/$', '/' + os.path.relpath(r, ROOT).replace(os.sep, '/') + '/')
             _incomplete = bool(_m) and _m.group(1) not in VER and RICH_BY_ID.get(_m.group(1), 0) < 6   # 공식 대조도 없고 핵심 정보도 모자란 공고 상세
             if ('name="robots" content="noindex' in doc or _incomplete) and 'adsbygoogle.js' in doc:
-                open(f, 'w', encoding='utf-8', newline='\n').write(ADS_TAG.sub('', doc, count=1)); n += 1
+                _RC.write(f, ADS_TAG.sub('', doc, count=1)); n += 1
     return n
 
 
@@ -1219,7 +1218,7 @@ def numcheck_report():
             continue
         f = os.path.join(r, 'index.html')
         try:
-            t = html.unescape(re.sub(r'<[^>]+>', ' ', open(f, encoding='utf-8').read()))
+            t = html.unescape(re.sub(r'<[^>]+>', ' ', _RC.read(f)))
         except Exception:
             continue
         for name, rx, ok in NUM_RULES:
@@ -1373,7 +1372,7 @@ def auto_thin(urls):
         f = os.path.join(ROOT, u.strip('/'), 'index.html')
         if not os.path.exists(f):
             continue
-        doc = open(f, encoding='utf-8').read()
+        doc = _RC.read(f)
         lines = A.parts(doc)[0]
         freq.update({re.sub(r'[\d,.]+', '#', l) for l in lines})
         got[u] = (f, doc, lines)
@@ -4342,6 +4341,7 @@ def guide_merged_pages():
     return n
 
 
+import rdcache as _RC
 import member as _MEM   # 2026-12-31 회원 전용 분석 자료
 import tblimg as TBLIMG   # 2026-12-16 표 이미지
 
@@ -6983,6 +6983,7 @@ def cp_box(text, title='함께 보면 좋은 물건:', n=2, fill='', body='', wa
 
 _CPW_F = os.path.join(HERE, 'cp_widget_cache.json')
 _CPW = {}
+_PIMG = {}
 
 
 def cp_auto(path, title, body):
@@ -7616,6 +7617,9 @@ def fridge_page():
                       + '<div class="rp-sb"><button type="button" class="rp-saybtn rp-needtts">🔊 이 단계 듣기</button></div></li>')
         ingl = lambda L, need=False: ''.join(f'<li data-i="{E(i)}"{" data-need=1" if need else ""}><label><input type="checkbox" data-i="{E(i)}">{(f"<img src={chr(34)}{E(PI[i][chr(102)])}{chr(34)} width=28 height=28 alt=>" if i in PI else "")}<span>{E(i)}</span></label></li>' for i in L)
         def pimg(n_):
+            if n_ not in _PIMG: _PIMG[n_] = _pimg(n_)   # 2026-12-31 빌드 속도: 같은 사진을 디스크에서 되풀이해 찾지 않는다
+            return _PIMG[n_]
+        def _pimg(n_):
             sl_ = fr_slug(n_); t_ = os.path.join(ROOT, 'assets', 'fridge', 'ph', 't', sl_ + '.webp')
             if os.path.exists(t_): return f'/assets/fridge/ph/t/{sl_}.webp'
             m_ = ((PR.get(n_) or {}).get('main') or {}).get('f')

@@ -55,17 +55,26 @@ def build(banks):
 HOOK_RX = re.compile(r'^/(money/guide|guide|wiki|money/tools|apply|mag|review)/[^/]+/$')
 
 
+_WB = None   # 2026-12-31 빌드 속도: 위키 자료는 한 번만 읽는다(가이드 쪽마다 전부 다시 읽어 40초 넘게 걸렸다)
+
+
 def _wiki_back(path):
     """위키 related 에 걸린 가이드·문서 끝에 「이 주제 위키」 링크를 거꾸로 붙인다."""
     import glob
-    out = []
-    for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "wiki_data", "*.json")):
-        try:
-            d = json.load(open(f, encoding="utf-8"))
-        except Exception:
-            continue
-        if any(isinstance(x, dict) and x.get("u") == path for x in (d.get("related") or [])) and d.get("slug") and d.get("title"):
-            out.append('<li><a href="/wiki/%s/">%s — 박과장 위키</a></li>' % (d["slug"], d["title"].replace("<", "").replace(">", "")))
+    global _WB
+    if _WB is None:
+        _WB = {}
+        for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "wiki_data", "*.json")):
+            try:
+                d = json.load(open(f, encoding="utf-8"))
+            except Exception:
+                continue
+            if not (d.get("slug") and d.get("title")):
+                continue
+            li = '<li><a href="/wiki/%s/">%s — 박과장 위키</a></li>' % (d["slug"], d["title"].replace("<", "").replace(">", ""))
+            for u in dict.fromkeys(x.get("u") for x in (d.get("related") or []) if isinstance(x, dict) and x.get("u")):
+                _WB.setdefault(u, []).append(li)
+    out = _WB.get(path) or []
     return ('<div class="xwiki"><b>이 주제 위키</b><ul>' + "".join(out) + "</ul></div>") if out else ""
 
 

@@ -3,6 +3,7 @@
 빌드 끝에서 ① 사이트 안 문서 색인 /assets/finder/index.json (수상작·가이드·준비실·핫이슈·키워드·공모전·평론 페이지의 제목·설명 + 최근 기사 제목)
 ② 공모전마다 자동 질의 /assets/finder/q.json (제목·공고 원문 주제·제출물·분야에서 명사만, 불용어 제외) 를 만든다.
 검색(BM25)은 브라우저(assets/finder/finder.js)에서 돌린다 — 서버 비용 0원."""
+import rdcache as _RC
 import collections, html, json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -28,7 +29,7 @@ def build_index(urls, noindex, live_ids):
         f = os.path.join(ROOT, u.strip('/'), 'index.html')
         if not os.path.exists(f):
             continue
-        doc = open(f, encoding='utf-8', errors='ignore').read()
+        doc = _RC.read(f, 'ignore')
         t = re.sub(r'\s*\|\s*루리 애널리스트\s*$', '', html.unescape((re.search(r'<title>([^<]*)', doc) or [None, ''])[1])).strip()
         if not t:
             continue

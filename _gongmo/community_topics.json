@@ -1,25 +1,25 @@
 {
  "date": "2026-12-31",
- "updated": "2026-12-31 15:53",
+ "updated": "2026-12-31 16:51",
  "sites": 11,
- "npost": 2370,
+ "npost": 2369,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "인스티즈",
-   "np": 11,
-   "nc": 681,
+   "np": 10,
+   "nc": 641,
    "topics": [
     {
      "t": "공공기관 지방이전을 하면 생기는 일",
-     "nsite": 5,
+     "nsite": 4,
      "np_here": 1,
      "nc_here": 127,
-     "issue_np": 7,
-     "issue_nc": 150,
+     "issue_np": 6,
+     "issue_nc": 151,
      "kw": [
-      "이전",
       "지방",
+      "이전",
       "기관",
       "공공"
      ],
@@ -37,8 +37,8 @@
      "issue_np": 2,
      "issue_nc": 104,
      "kw": [
-      "일본",
-      "라멘"
+      "라멘",
+      "일본"
      ],
      "top_post": {
       "t": "어느 일본라멘집에서 한국어로 주문했더니 돌아오는 말",
@@ -91,8 +91,8 @@
      "issue_np": 2,
      "issue_nc": 68,
      "kw": [
-      "신입",
-      "MZ"
+      "MZ",
+      "신입"
      ],
      "top_post": {
       "t": "선임과 기싸움 하려는 미친 MZ 신입",
@@ -108,33 +108,14 @@
      "issue_np": 4,
      "issue_nc": 53,
      "kw": [
-      "스네이프",
       "해리포터",
+      "스네이프",
       "드라마"
      ],
      "top_post": {
       "t": "현재 드라마 해리포터 스네이프 밈 현황 ㅋㅋㅋㅋ",
       "u": "https://www.instiz.net/pt/7941651?green=1",
       "nc": 53
-     }
-    },
-    {
-     "t": "유연석도 은근 여배우들 한테 인기많은게",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 44,
-     "issue_np": 2,
-     "issue_nc": 64,
-     "kw": [
-      "유연석",
-      "은근",
-      "여배우",
-      "인기"
-     ],
-     "top_post": {
-      "t": "유연석도 은근 여배우들 한테 인기많은게",
-      "u": "https://www.instiz.net/pt/7941917?green=1",
-      "nc": 44
      }
     },
     {
@@ -146,8 +127,8 @@
      "issue_nc": 42,
      "kw": [
       "AI",
-      "민폐",
       "전화",
+      "민폐",
       "예약"
      ],
      "top_post": {
@@ -155,13 +136,31 @@
       "u": "https://www.instiz.net/pt/7941649?green=1",
       "nc": 41
      }
+    },
+    {
+     "t": "AI때문에 나락간 7개 기업",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 35,
+     "issue_np": 4,
+     "issue_nc": 84,
+     "kw": [
+      "AI",
+      "기업",
+      "나락"
+     ],
+     "top_post": {
+      "t": "AI로 나락간 7개 기업",
+      "u": "https://www.instiz.net/pt/7941948?green=1",
+      "nc": 35
+     }
     }
    ]
   },
   {
    "name": "개드립",
-   "np": 16,
-   "nc": 352,
+   "np": 15,
+   "nc": 365,
    "topics": [
     {
      "t": "이순채 이삭토스트 유료광고의 정체",
@@ -187,12 +186,12 @@
      "nsite": 3,
      "np_here": 2,
      "nc_here": 47,
-     "issue_np": 7,
+     "issue_np": 6,
      "issue_nc": 52,
      "kw": [
+      "배너",
       "카페",
       "키즈",
-      "배너",
       "문구"
      ],
      "top_post": {
@@ -202,16 +201,35 @@
      }
     },
     {
+     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 47,
+     "issue_np": 4,
+     "issue_nc": 47,
+     "kw": [
+      "유출",
+      "제주도",
+      "민심",
+      "기름"
+     ],
+     "top_post": {
+      "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
+      "u": "https://www.dogdrip.net/dogdrip/742248691?sort_index=popular&page=1",
+      "nc": 47
+     }
+    },
+    {
      "t": "AI때문에 나락간 7개 기업",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 46,
      "issue_np": 4,
-     "issue_nc": 82,
+     "issue_nc": 84,
      "kw": [
       "AI",
-      "나락",
-      "기업"
+      "기업",
+      "나락"
      ],
      "top_post": {
       "t": "AI때문에 나락간 7개 기업",
@@ -237,24 +255,6 @@
      }
     },
     {
-     "t": "일본 가면 바뀐다는 여자 취향",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 29,
-     "issue_np": 3,
-     "issue_nc": 29,
-     "kw": [
-      "여자",
-      "일본",
-      "취향"
-     ],
-     "top_post": {
-      "t": "일본 가면 바뀐다는 여자 취향",
-      "u": "https://www.dogdrip.net/dogdrip/742070567?sort_index=popular&page=1",
-      "nc": 29
-     }
-    },
-    {
      "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
      "nsite": 4,
      "np_here": 1,
@@ -272,57 +272,58 @@
      }
     },
     {
-     "t": "롯데 몽쉘 논란",
-     "nsite": 3,
+     "t": "공공기관 지방이전을 하면 생기는 일",
+     "nsite": 4,
      "np_here": 1,
-     "nc_here": 22,
-     "issue_np": 3,
-     "issue_nc": 25,
+     "nc_here": 24,
+     "issue_np": 6,
+     "issue_nc": 151,
      "kw": [
-      "몽쉘",
-      "논란",
-      "롯데"
+      "지방",
+      "이전",
+      "기관",
+      "공공"
      ],
      "top_post": {
-      "t": "롯데 몽쉘 논란",
-      "u": "https://www.dogdrip.net/dogdrip/742153038?sort_index=popular&page=1",
-      "nc": 22
+      "t": "뿌슝빠슝 공공기관 지방이전으로 취업문이 열렸다는 개붕이들!",
+      "u": "https://www.dogdrip.net/dogdrip/742224380?sort_index=popular&page=1",
+      "nc": 24
      }
     },
     {
-     "t": "짬뽕밥 논란",
-     "nsite": 2,
+     "t": "회귀해서 학창시절 마누라 꼬시기",
+     "nsite": 3,
      "np_here": 1,
-     "nc_here": 22,
-     "issue_np": 2,
-     "issue_nc": 79,
+     "nc_here": 23,
+     "issue_np": 3,
+     "issue_nc": 51,
      "kw": [
-      "논란",
-      "짬뽕밥"
+      "학창",
+      "시절"
      ],
      "top_post": {
-      "t": "짬뽕밥 논란",
-      "u": "https://www.dogdrip.net/dogdrip/742117650?sort_index=popular&page=1",
-      "nc": 22
+      "t": "학창시절에 별명 없었으면 찐따 아니냐?",
+      "u": "https://www.dogdrip.net/dogdrip/742226344?sort_index=popular&page=1",
+      "nc": 23
      }
     }
    ]
   },
   {
    "name": "클리앙",
-   "np": 12,
-   "nc": 322,
+   "np": 14,
+   "nc": 349,
    "topics": [
     {
      "t": "이재명 대통령이 왜이리 욕먹는지",
      "nsite": 2,
-     "np_here": 3,
-     "nc_here": 89,
-     "issue_np": 4,
-     "issue_nc": 90,
+     "np_here": 4,
+     "nc_here": 110,
+     "issue_np": 5,
+     "issue_nc": 111,
      "kw": [
-      "이재명",
-      "대통령"
+      "대통령",
+      "이재명"
      ],
      "top_post": {
       "t": "이재명 대통령이 왜이리 욕먹는지",
@@ -355,10 +356,10 @@
      "issue_np": 3,
      "issue_nc": 74,
      "kw": [
-      "수익",
       "국민연금",
-      "고점",
-      "대비"
+      "수익",
+      "대비",
+      "고점"
      ],
      "top_post": {
       "t": "국민연금 고점대비 275조 줄었다…수익률 27%→ 8%",
@@ -424,12 +425,12 @@
      "nsite": 5,
      "np_here": 1,
      "nc_here": 12,
-     "issue_np": 9,
-     "issue_nc": 61,
+     "issue_np": 8,
+     "issue_nc": 58,
      "kw": [
       "남편",
-      "소개팅",
       "아내",
+      "소개팅",
       "유부녀"
      ],
      "top_post": {
@@ -446,10 +447,10 @@
      "issue_np": 3,
      "issue_nc": 115,
      "kw": [
+      "건강",
       "보험",
       "공단",
-      "사태",
-      "건강"
+      "사태"
      ],
      "top_post": {
       "t": "건강보험공단 8년 세금 5200억 도둑질 사태 요약",
@@ -461,8 +462,8 @@
   },
   {
    "name": "MLB파크",
-   "np": 9,
-   "nc": 249,
+   "np": 7,
+   "nc": 229,
    "topics": [
     {
      "t": "건강보험공단 사태 심각하네요 다들 관심가집시다",
@@ -472,10 +473,10 @@
      "issue_np": 3,
      "issue_nc": 115,
      "kw": [
+      "건강",
       "보험",
       "공단",
-      "사태",
-      "건강"
+      "사태"
      ],
      "top_post": {
       "t": "건강보험공단 사태 심각하네요 다들 관심가집시다",
@@ -491,8 +492,8 @@
      "issue_np": 2,
      "issue_nc": 79,
      "kw": [
-      "논란",
-      "짬뽕밥"
+      "짬뽕밥",
+      "논란"
      ],
      "top_post": {
       "t": "짬뽕밥 논란",
@@ -505,37 +506,18 @@
      "nsite": 5,
      "np_here": 1,
      "nc_here": 44,
-     "issue_np": 9,
-     "issue_nc": 61,
+     "issue_np": 8,
+     "issue_nc": 58,
      "kw": [
       "남편",
-      "소개팅",
       "아내",
+      "소개팅",
       "유부녀"
      ],
      "top_post": {
       "t": "매달 남편과 소개팅하는 아내",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612300120861644&m=view",
       "nc": 44
-     }
-    },
-    {
-     "t": "유연석도 은근 여배우들 한테 인기많은게",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 20,
-     "issue_np": 2,
-     "issue_nc": 64,
-     "kw": [
-      "유연석",
-      "은근",
-      "여배우",
-      "인기"
-     ],
-     "top_post": {
-      "t": "유연석도 은근 여배우들 한테 인기많은게",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612310120868115&m=view",
-      "nc": 20
      }
     },
     {
@@ -564,8 +546,8 @@
      "issue_nc": 10,
      "kw": [
       "재석",
-      "대상",
       "SBS 연예대상",
+      "대상",
       "수상"
      ],
      "top_post": {
@@ -582,8 +564,8 @@
      "issue_np": 3,
      "issue_nc": 5,
      "kw": [
-      "대상",
       "유재석",
+      "대상",
       "SBS 연예대상"
      ],
      "top_post": {
@@ -593,20 +575,19 @@
      }
     },
     {
-     "t": "일본 가면 바뀐다는 여자 취향",
+     "t": "여자친구가 국정원 직원인거 같음",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 29,
+     "issue_nc": 19,
      "kw": [
       "여자",
-      "일본",
-      "취향"
+      "친구"
      ],
      "top_post": {
-      "t": "일본 여자 정치인 근황",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612300120857777&m=view",
+      "t": "여자친구 비상사태",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612300120863129&m=view",
       "nc": 0
      }
     }
@@ -614,7 +595,7 @@
   },
   {
    "name": "네이트판",
-   "np": 2,
+   "np": 3,
    "nc": 38,
    "topics": [
     {
@@ -640,7 +621,7 @@
      "np_here": 1,
      "nc_here": 13,
      "issue_np": 3,
-     "issue_nc": 38,
+     "issue_nc": 51,
      "kw": [
       "학창",
       "시절"
@@ -650,44 +631,43 @@
       "u": "https://pann.nate.com/talk/375801620",
       "nc": 13
      }
+    },
+    {
+     "t": "충격적이라는 조각 케이크 가격",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 3,
+     "kw": [
+      "충격",
+      "케이크",
+      "조각"
+     ],
+     "top_post": {
+      "t": "충격적인 조각케이크 가격",
+      "u": "https://pann.nate.com/talk/375803961",
+      "nc": 0
+     }
     }
    ]
   },
   {
    "name": "보배드림",
-   "np": 15,
-   "nc": 33,
+   "np": 14,
+   "nc": 27,
    "topics": [
-    {
-     "t": "매달 남편과 소개팅하는 아내",
-     "nsite": 5,
-     "np_here": 2,
-     "nc_here": 5,
-     "issue_np": 9,
-     "issue_nc": 61,
-     "kw": [
-      "남편",
-      "소개팅",
-      "아내",
-      "유부녀"
-     ],
-     "top_post": {
-      "t": "매달 남편과 소개팅하는 유부녀",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059265&vdate=",
-      "nc": 3
-     }
-    },
     {
      "t": "키즈 카페 배너 문구가 눈에 거슬린다는 아줌마",
      "nsite": 3,
      "np_here": 2,
      "nc_here": 5,
-     "issue_np": 7,
+     "issue_np": 6,
      "issue_nc": 52,
      "kw": [
+      "배너",
       "카페",
       "키즈",
-      "배너",
       "문구"
      ],
      "top_post": {
@@ -697,35 +677,16 @@
      }
     },
     {
-     "t": "공공기관 지방이전을 하면 생기는 일",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 7,
-     "issue_nc": 150,
-     "kw": [
-      "이전",
-      "지방",
-      "기관",
-      "공공"
-     ],
-     "top_post": {
-      "t": "공공기관 이전 하면 서울 도심 텅텅?",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059250&vdate=",
-      "nc": 3
-     }
-    },
-    {
      "t": "AI때문에 나락간 7개 기업",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 3,
      "issue_np": 4,
-     "issue_nc": 82,
+     "issue_nc": 84,
      "kw": [
       "AI",
-      "나락",
-      "기업"
+      "기업",
+      "나락"
      ],
      "top_post": {
       "t": "AI때문에 나락간 7개 기업",
@@ -789,21 +750,58 @@
      }
     },
     {
-     "t": "롯데 몽쉘 논란",
+     "t": "한국에 사는 외국녀들의 고민",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 3,
+     "issue_np": 4,
+     "issue_nc": 8,
+     "kw": [
+      "한국",
+      "외국",
+      "여자"
+     ],
+     "top_post": {
+      "t": "한국에 사는 외국녀들의 고민",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059361&vdate=",
+      "nc": 2
+     }
+    },
+    {
+     "t": "충격적이라는 조각 케이크 가격",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 3,
      "issue_np": 3,
-     "issue_nc": 25,
+     "issue_nc": 3,
      "kw": [
-      "몽쉘",
-      "논란",
-      "롯데"
+      "충격",
+      "케이크",
+      "조각"
      ],
      "top_post": {
-      "t": "롯데 몽쉘 논란",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059421&vdate=",
+      "t": "충격적이라는 조각 케이크 가격",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059441&vdate=",
       "nc": 3
+     }
+    },
+    {
+     "t": "매달 남편과 소개팅하는 아내",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 2,
+     "issue_np": 8,
+     "issue_nc": 58,
+     "kw": [
+      "남편",
+      "아내",
+      "소개팅",
+      "유부녀"
+     ],
+     "top_post": {
+      "t": "물이 목까지 차올라…아내의 마지막 신고, 남편은 12억 수령",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059411&vdate=",
+      "nc": 2
      }
     }
    ]
@@ -819,7 +817,7 @@
      "np_here": 1,
      "nc_here": 15,
      "issue_np": 3,
-     "issue_nc": 38,
+     "issue_nc": 51,
      "kw": [
       "학창",
       "시절"
@@ -833,120 +831,45 @@
    ]
   },
   {
-   "name": "더쿠",
-   "np": 10,
+   "name": "오늘의유머",
+   "np": 5,
    "nc": 0,
    "topics": [
     {
-     "t": "공공기관 지방이전을 하면 생기는 일",
+     "t": "매달 남편과 소개팅하는 아내",
      "nsite": 5,
-     "np_here": 2,
+     "np_here": 1,
      "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 150,
+     "issue_np": 8,
+     "issue_nc": 58,
      "kw": [
-      "이전",
-      "지방",
-      "기관",
-      "공공"
+      "남편",
+      "아내",
+      "소개팅",
+      "유부녀"
      ],
      "top_post": {
-      "t": "지금이 2026년 맞냐는 소리 나오고있는 강제지방이전 문제......................txt",
-      "u": "https://theqoo.net/hot/4446927117",
+      "t": "매달 남편과 소개팅하는 아내",
+      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484322&s_no=484322&page=1",
       "nc": 0
      }
     },
     {
-     "t": "이순채 이삭토스트 유료광고의 정체",
-     "nsite": 4,
-     "np_here": 2,
-     "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 61,
-     "kw": [
-      "이순채",
-      "이삭토스트",
-      "광고",
-      "유료"
-     ],
-     "top_post": {
-      "t": "이삭토스트 본사가 이순채 채널에 유료광고 넣고 한 것 = 감사편지 쓰기",
-      "u": "https://theqoo.net/hot/4446971274",
-      "nc": 0
-     }
-    },
-    {
-     "t": "[2026 SBS 연예대상] 대상 - 유재석 (w. 수상소감)",
+     "t": "민원이 X 같았던 키즈카페의 경고문",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 10,
+     "issue_nc": 16,
      "kw": [
-      "재석",
-      "대상",
-      "SBS 연예대상",
-      "수상"
+      "카페",
+      "키즈",
+      "경고문",
+      "민원"
      ],
      "top_post": {
-      "t": "[2026 SBS 연예대상] 대상 - 유재석 (w. 수상소감)",
-      "u": "https://theqoo.net/hot/4447111004",
-      "nc": 0
-     }
-    },
-    {
-     "t": "현재 부산에서 목격되고 있는 포스터.",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 78,
-     "kw": [
-      "부산",
-      "속보",
-      "포스터",
-      "목격"
-     ],
-     "top_post": {
-      "t": "지금 부산에서 목격되고 있다는 포스터",
-      "u": "https://theqoo.net/hot/4446797795",
-      "nc": 0
-     }
-    },
-    {
-     "t": "현재 드라마 해리포터 스네이프 밈 현황 ㅋㅋㅋㅋ",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 53,
-     "kw": [
-      "스네이프",
-      "해리포터",
-      "드라마"
-     ],
-     "top_post": {
-      "t": "\"스네이프 때문에 껐다\"...'해리포터' 드라마, '미스 캐스팅' 논란→팬들 '갑론을박' [MHN:글로벌]",
-      "u": "https://theqoo.net/hot/4447178159",
-      "nc": 0
-     }
-    },
-    {
-     "t": "젠지 대유행중인 AI 전화예약 민폐논란.",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 42,
-     "kw": [
-      "AI",
-      "민폐",
-      "전화",
-      "예약"
-     ],
-     "top_post": {
-      "t": "ai로 전화예약하는게 왜 민폐인지 단번에 이해가능한 짤",
-      "u": "https://theqoo.net/hot/4446703337",
+      "t": "민원이 ㄱ ㅐ X 같았던 키즈카페의 경고문",
+      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484323&s_no=484323&page=1",
       "nc": 0
      }
     },
@@ -956,34 +879,50 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 22,
+     "issue_nc": 24,
      "kw": [
-      "모델",
       "배우",
-      "문상민",
-      "시절"
+      "모델",
+      "시절",
+      "과거"
      ],
      "top_post": {
-      "t": "배우 문상민 모델 시절 과거 사진",
-      "u": "https://theqoo.net/hot/4447345204",
+      "t": "자신의 롤 모델인 배우를 만난 알바생",
+      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484302&s_no=484302&page=1",
       "nc": 0
      }
     },
     {
-     "t": "[SBS연예대상] 유재석, 통산 22번째 대상",
+     "t": "일론머스크가 틀렸다고 지적한 직원",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 5,
+     "issue_nc": 0,
      "kw": [
-      "대상",
-      "유재석",
-      "SBS 연예대상"
+      "머스크",
+      "일론"
      ],
      "top_post": {
-      "t": "[SBS연예대상] 유재석, 통산 22번째 대상",
-      "u": "https://theqoo.net/hot/4447113346",
+      "t": "일론머스크가 틀렸다고 지적한 직원",
+      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484305&s_no=484305&page=1",
+      "nc": 0
+     }
+    },
+    {
+     "t": "딴건 모르겠는데 삼권분립은 긁히네",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 2,
+     "issue_nc": 65,
+     "kw": [
+      "분립",
+      "삼권"
+     ],
+     "top_post": {
+      "t": "딴건 모르겠는데 삼권분립은 긁히네",
+      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484307&s_no=484307&page=1",
       "nc": 0
      }
     }
@@ -991,19 +930,38 @@
   },
   {
    "name": "루리웹",
-   "np": 23,
+   "np": 25,
    "nc": 0,
    "topics": [
     {
-     "t": "공공기관 지방이전을 하면 생기는 일",
+     "t": "매달 남편과 소개팅하는 아내",
      "nsite": 5,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 8,
+     "issue_nc": 58,
+     "kw": [
+      "남편",
+      "아내",
+      "소개팅",
+      "유부녀"
+     ],
+     "top_post": {
+      "t": "아내와 친구가 사이 좋은게 질투나는 남편",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77910454?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "공공기관 지방이전을 하면 생기는 일",
+     "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 150,
+     "issue_np": 6,
+     "issue_nc": 151,
      "kw": [
-      "이전",
       "지방",
+      "이전",
       "기관",
       "공공"
      ],
@@ -1014,35 +972,16 @@
      }
     },
     {
-     "t": "매달 남편과 소개팅하는 아내",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 9,
-     "issue_nc": 61,
-     "kw": [
-      "남편",
-      "소개팅",
-      "아내",
-      "유부녀"
-     ],
-     "top_post": {
-      "t": "아내와 친구가 사이 좋은게 질투나는 남편",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77910454?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
      "t": "AI때문에 나락간 7개 기업",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 82,
+     "issue_nc": 84,
      "kw": [
       "AI",
-      "나락",
-      "기업"
+      "기업",
+      "나락"
      ],
      "top_post": {
       "t": "AI때문에 나락간 7개 기업",
@@ -1114,8 +1053,8 @@
      "issue_nc": 10,
      "kw": [
       "재석",
-      "대상",
       "SBS 연예대상",
+      "대상",
       "수상"
      ],
      "top_post": {
@@ -1146,45 +1085,120 @@
    ]
   },
   {
-   "name": "오늘의유머",
-   "np": 5,
+   "name": "더쿠",
+   "np": 13,
    "nc": 0,
    "topics": [
     {
-     "t": "매달 남편과 소개팅하는 아내",
-     "nsite": 5,
-     "np_here": 1,
+     "t": "공공기관 지방이전을 하면 생기는 일",
+     "nsite": 4,
+     "np_here": 3,
      "nc_here": 0,
-     "issue_np": 9,
-     "issue_nc": 61,
+     "issue_np": 6,
+     "issue_nc": 151,
      "kw": [
-      "남편",
-      "소개팅",
-      "아내",
-      "유부녀"
+      "지방",
+      "이전",
+      "기관",
+      "공공"
      ],
      "top_post": {
-      "t": "매달 남편과 소개팅하는 아내",
-      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484322&s_no=484322&page=1",
+      "t": "지금이 2026년 맞냐는 소리 나오고있는 강제지방이전 문제......................txt",
+      "u": "https://theqoo.net/hot/4446927117",
       "nc": 0
      }
     },
     {
-     "t": "민원이 X 같았던 키즈카페의 경고문",
+     "t": "이순채 이삭토스트 유료광고의 정체",
+     "nsite": 4,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 7,
+     "issue_nc": 61,
+     "kw": [
+      "이순채",
+      "이삭토스트",
+      "광고",
+      "유료"
+     ],
+     "top_post": {
+      "t": "이삭토스트 본사가 이순채 채널에 유료광고 넣고 한 것 = 감사편지 쓰기",
+      "u": "https://theqoo.net/hot/4446971274",
+      "nc": 0
+     }
+    },
+    {
+     "t": "[2026 SBS 연예대상] 대상 - 유재석 (w. 수상소감)",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 16,
+     "issue_nc": 10,
      "kw": [
-      "카페",
-      "키즈",
-      "경고문",
-      "민원"
+      "재석",
+      "SBS 연예대상",
+      "대상",
+      "수상"
      ],
      "top_post": {
-      "t": "민원이 ㄱ ㅐ X 같았던 키즈카페의 경고문",
-      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484323&s_no=484323&page=1",
+      "t": "[2026 SBS 연예대상] 대상 - 유재석 (w. 수상소감)",
+      "u": "https://theqoo.net/hot/4447111004",
+      "nc": 0
+     }
+    },
+    {
+     "t": "현재 부산에서 목격되고 있는 포스터.",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 78,
+     "kw": [
+      "부산",
+      "속보",
+      "포스터",
+      "목격"
+     ],
+     "top_post": {
+      "t": "지금 부산에서 목격되고 있다는 포스터",
+      "u": "https://theqoo.net/hot/4446797795",
+      "nc": 0
+     }
+    },
+    {
+     "t": "현재 드라마 해리포터 스네이프 밈 현황 ㅋㅋㅋㅋ",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 53,
+     "kw": [
+      "해리포터",
+      "스네이프",
+      "드라마"
+     ],
+     "top_post": {
+      "t": "\"스네이프 때문에 껐다\"...'해리포터' 드라마, '미스 캐스팅' 논란→팬들 '갑론을박' [MHN:글로벌]",
+      "u": "https://theqoo.net/hot/4447178159",
+      "nc": 0
+     }
+    },
+    {
+     "t": "젠지 대유행중인 AI 전화예약 민폐논란.",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 42,
+     "kw": [
+      "AI",
+      "전화",
+      "민폐",
+      "예약"
+     ],
+     "top_post": {
+      "t": "ai로 전화예약하는게 왜 민폐인지 단번에 이해가능한 짤",
+      "u": "https://theqoo.net/hot/4446703337",
       "nc": 0
      }
     },
@@ -1194,50 +1208,33 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 22,
+     "issue_nc": 24,
      "kw": [
-      "모델",
       "배우",
-      "문상민",
-      "시절"
+      "모델",
+      "시절",
+      "과거"
      ],
      "top_post": {
-      "t": "자신의 롤 모델인 배우를 만난 알바생",
-      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484302&s_no=484302&page=1",
+      "t": "배우 문상민 모델 시절 과거 사진",
+      "u": "https://theqoo.net/hot/4447345204",
       "nc": 0
      }
     },
     {
-     "t": "일론머스크가 틀렸다고 지적한 직원",
+     "t": "새해맞이 아이유 3억 기부 인증",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 0,
+     "issue_nc": 6,
      "kw": [
-      "머스크",
-      "일론"
+      "아이유",
+      "기부"
      ],
      "top_post": {
-      "t": "일론머스크가 틀렸다고 지적한 직원",
-      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484305&s_no=484305&page=1",
-      "nc": 0
-     }
-    },
-    {
-     "t": "딴건 모르겠는데 삼권분립은 긁히네",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 2,
-     "issue_nc": 65,
-     "kw": [
-      "분립",
-      "삼권"
-     ],
-     "top_post": {
-      "t": "딴건 모르겠는데 삼권분립은 긁히네",
-      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484307&s_no=484307&page=1",
+      "t": "새해맞이 아이유 3억 기부 인증",
+      "u": "https://theqoo.net/hot/4447272214",
       "nc": 0
      }
     }
@@ -1290,8 +1287,8 @@
      "issue_np": 2,
      "issue_nc": 68,
      "kw": [
-      "신입",
-      "MZ"
+      "MZ",
+      "신입"
      ],
      "top_post": {
       "t": "진짜 줘패고싶은 MZ 신입 사원",
