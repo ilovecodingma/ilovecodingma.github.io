@@ -94,7 +94,7 @@ HUB = [('월급·근로', [('salary', '세금과 4대보험을 뺀 한 달 실�
        ('퇴사·구직', [('severance', '입사일과 퇴사일로 세전·세후 퇴직금 계산'), ('unemployment', '하루 금액, 받는 날수, 총액'), ('resume-job-match', '이력서 PDF를 공공기관 공고와 비교')]),
        ('공무원 봉급', [('civil-servant-pay-step-calculator', '9급~4급 봉급과 수당을 더한 연봉'), ('civil-servant-overtime-pay-calculator-2027', '야근 일수와 시간으로 한 달 수당'), ('teacher-pay-step-calculator', '1~40호봉 월 봉급'), ('police-fire-pay-step-calculator', '계급·호봉별 봉급과 위험근무수당'), ('public-security-pay-step-calculator', '교정·보호·검찰 등 공안직 봉급')]),
        ('세금', [('year-end-tax-settlement-calculator-2026', '돌려받을 세금과 더 낼 세금'), ('income-tax-bracket-calculator', '과세표준별 세율과 세액'), ('capital-gains-tax-calculator-2027', '집·분양권·땅을 팔 때 세금'), ('gift-tax-calculator-2026', '관계별 공제와 증여세'), ('property-tax-calculator-2027', '공시가격으로 7월·9월 납부액 계산'),
-               ('car-tax-prepay-discount-calculator', '연납으로 줄어드는 자동차세'), ('hometown-donation-tax-credit-calculator', '세액공제액과 답례품 한도'), ('pension', '연금저축과 IRP로 돌려받는 세금'), ('dividend', '고배당 기업 배당의 분리과세 세금'), ('stocktax', '주식을 팔 때 내는 거래세')]),
+               ('car-tax-prepay-discount-calculator', '연납으로 줄어드는 자동차세'), ('hometown-donation-tax-credit-calculator', '세액공제액과 답례품 한도'), ('pension', '연금저축과 IRP로 돌려받는 세금'), ('dividend', '고배당 기업 배당의 분리과세 세금'), ('stocktax', '주식을 팔 때 내는 거래세'), ('overseas-stock-tax-calculator', '해외주식 이익과 손실을 합쳐 5월에 낼 세금')]),
        ('대출·환전', [('loan', '상환 방식과 금리별 월 상환액·총이자'), ('fx', '환율 우대를 반영해 받는 외화')]),
        ('복지·생활', [('pension-increase-calculator-2027', '국민·공무원·군인연금의 2027년 월액과 피부양자 기준'), ('median-income-2027-calculator', '가구원 수별 복지 급여 기준'), ('veterans-benefit-calculator-2027', '상이등급과 가족으로 한 달 보훈급여 합계'), ('zodiac-samjae-2027-calculator', '출생연도로 띠와 2027년 삼재 확인')])]
 

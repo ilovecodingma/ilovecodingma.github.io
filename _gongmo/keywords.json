@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-02 02:00",
+ "updated": "2027-01-02 03:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -14629,7 +14629,7 @@
    "expires": ""
   },
   {
-   "query": "해외주식 양도세 연말 정리",
+   "query": "해외주식 양도세 신고",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -14638,7 +14638,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/overseas-stock-year-end-loss-offset-250man/",
-   "registered": "2026-12-10",
+   "registered": "2027-01-02",
    "expires": ""
   },
   {
@@ -15626,19 +15626,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/retail-treasury-bond-separate-taxation-14-percent/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "배우자 주식 증여 후 1년 내 매도 규칙",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/spouse-gift-overseas-stock-one-year-carryover-rule/",
    "registered": "2026-12-10",
    "expires": ""
   },
@@ -19371,6 +19358,19 @@
    "status": "작성",
    "page": "/money/tools/minimum-wage-calculator-2027/",
    "registered": "2026-11-13",
+   "expires": ""
+  },
+  {
+   "query": "해외주식 양도세 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2027-01-02",
    "expires": ""
   },
   {
