@@ -1,14 +1,14 @@
 {
  "date": "2027-01-01",
- "updated": "2027-01-01 08:50",
+ "updated": "2027-01-01 09:50",
  "sites": 11,
- "npost": 2338,
+ "npost": 2334,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "인스티즈",
    "np": 12,
-   "nc": 810,
+   "nc": 741,
    "topics": [
     {
      "t": "한국은행 이전이 성사되면 얻게 되는 세계적인 기록",
@@ -18,8 +18,8 @@
      "issue_np": 2,
      "issue_nc": 224,
      "kw": [
-      "이전",
-      "한국은행"
+      "한국은행",
+      "이전"
      ],
      "top_post": {
       "t": "한국은행 이전이 성사되면 얻게 되는 세계적인 기록",
@@ -54,31 +54,14 @@
      "issue_np": 2,
      "issue_nc": 87,
      "kw": [
+      "이혜영",
       "대납",
-      "이상민",
-      "이혜영"
+      "이상민"
      ],
      "top_post": {
       "t": "이혜영 이상민 빚 대납 논란에 대한 최종 입장",
       "u": "https://www.instiz.net/pt/7941981?green=1",
       "nc": 87
-     }
-    },
-    {
-     "t": "현재 부산에서 목격되고 있는 포스터.",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 78,
-     "issue_np": 2,
-     "issue_nc": 78,
-     "kw": [
-      "속보",
-      "부산"
-     ],
-     "top_post": {
-      "t": "현재 부산에서 목격되고 있는 포스터.",
-      "u": "https://www.instiz.net/pt/7941652?green=1",
-      "nc": 78
      }
     },
     {
@@ -89,9 +72,9 @@
      "issue_np": 6,
      "issue_nc": 120,
      "kw": [
+      "AI",
       "기업",
-      "나락",
-      "AI"
+      "나락"
      ],
      "top_post": {
       "t": "AI로 나락간 7개 기업",
@@ -100,52 +83,53 @@
      }
     },
     {
-     "t": "현재 드라마 해리포터 스네이프 밈 현황 ㅋㅋㅋㅋ",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 53,
-     "issue_np": 5,
-     "issue_nc": 53,
+     "t": "반응 좋은 sbs 연기대상 레드카펫 임지연 사진",
+     "nsite": 2,
+     "np_here": 2,
+     "nc_here": 58,
+     "issue_np": 4,
+     "issue_nc": 58,
      "kw": [
-      "해리포터",
-      "드라마",
-      "스네이프"
+      "SBS",
+      "대상",
+      "연기",
+      "임지연"
      ],
      "top_post": {
-      "t": "현재 드라마 해리포터 스네이프 밈 현황 ㅋㅋㅋㅋ",
-      "u": "https://www.instiz.net/pt/7941651?green=1",
-      "nc": 53
+      "t": "반응 좋은 sbs 연기대상 레드카펫 임지연 사진",
+      "u": "https://www.instiz.net/pt/7942097?green=1",
+      "nc": 39
      }
     },
     {
      "t": "연기대상 최초 국가와 베스트커플상 받음",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 46,
+     "nc_here": 49,
      "issue_np": 3,
-     "issue_nc": 46,
+     "issue_nc": 49,
      "kw": [
       "커플",
       "대상",
       "연기",
-      "국가"
+      "최초"
      ],
      "top_post": {
       "t": "연기대상 최초 국가와 베스트커플상 받음",
       "u": "https://www.instiz.net/pt/7942096?green=1",
-      "nc": 46
+      "nc": 49
      }
     },
     {
      "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
-     "nsite": 4,
+     "nsite": 5,
      "np_here": 1,
      "nc_here": 39,
-     "issue_np": 5,
+     "issue_np": 6,
      "issue_nc": 83,
      "kw": [
-      "연말",
       "결산",
+      "연말",
       "경악"
      ],
      "top_post": {
@@ -153,13 +137,30 @@
       "u": "https://www.instiz.net/pt/7941359?green=1",
       "nc": 39
      }
+    },
+    {
+     "t": "사무직하다 노가다 하니 알게 된 깨달음",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 34,
+     "issue_np": 2,
+     "issue_nc": 84,
+     "kw": [
+      "사무직",
+      "깨달음"
+     ],
+     "top_post": {
+      "t": "사무직하다 노가다 하니 알게 된 깨달음",
+      "u": "https://www.instiz.net/pt/7942038?green=1",
+      "nc": 34
+     }
     }
    ]
   },
   {
    "name": "MLB파크",
-   "np": 14,
-   "nc": 804,
+   "np": 13,
+   "nc": 722,
    "topics": [
     {
      "t": "이번에 여군 최초로 사단장 되신 분 경력",
@@ -169,9 +170,9 @@
      "issue_np": 2,
      "issue_nc": 185,
      "kw": [
-      "사단장",
       "여군",
-      "최초"
+      "최초",
+      "사단장"
      ],
      "top_post": {
       "t": "이번에 여군 최초로 사단장 되신 분 경력",
@@ -205,9 +206,9 @@
      "issue_np": 2,
      "issue_nc": 120,
      "kw": [
-      "전국",
       "발견",
-      "낙서"
+      "낙서",
+      "전국"
      ],
      "top_post": {
       "t": "전국 산들에서 발견되고 있다는 낙서",
@@ -223,9 +224,9 @@
      "issue_np": 4,
      "issue_nc": 106,
      "kw": [
-      "기부",
-      "연말",
       "올해",
+      "연말",
+      "기부",
       "아이유"
      ],
      "top_post": {
@@ -243,9 +244,9 @@
      "issue_nc": 115,
      "kw": [
       "보험",
-      "공단",
       "사태",
-      "건강"
+      "건강",
+      "공단"
      ],
      "top_post": {
       "t": "건강보험공단 사태 심각하네요 다들 관심가집시다",
@@ -254,34 +255,15 @@
      }
     },
     {
-     "t": "기초생활수급자 시세2억집있어도 월83만원받네요",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 73,
-     "issue_np": 3,
-     "issue_nc": 76,
-     "kw": [
-      "기초",
-      "수급자",
-      "생활",
-      "지역"
-     ],
-     "top_post": {
-      "t": "기초생활수급자 시세2억집있어도 월83만원받네요",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612300120863681&m=view",
-      "nc": 73
-     }
-    },
-    {
      "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
-     "nsite": 4,
+     "nsite": 5,
      "np_here": 2,
      "nc_here": 44,
-     "issue_np": 5,
+     "issue_np": 6,
      "issue_nc": 83,
      "kw": [
-      "연말",
       "결산",
+      "연말",
       "경악"
      ],
      "top_post": {
@@ -298,21 +280,40 @@
      "issue_np": 3,
      "issue_nc": 23,
      "kw": [
-      "주정차",
-      "불법"
+      "불법",
+      "주정차"
      ],
      "top_post": {
       "t": "생각지도 못한 불법 주정차 정체",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612310120875030&m=view",
       "nc": 23
      }
+    },
+    {
+     "t": "아이유 3억 기부 .twt",
+     "nsite": 5,
+     "np_here": 2,
+     "nc_here": 20,
+     "issue_np": 6,
+     "issue_nc": 70,
+     "kw": [
+      "아이유",
+      "기부",
+      "연말",
+      "연시"
+     ],
+     "top_post": {
+      "t": "악플러들이 아무리 악 써도 아이유, 연말연시 맞아 또 3억원 기부 “복 많이 받으세요”",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612310120872735&m=view",
+      "nc": 13
+     }
     }
    ]
   },
   {
    "name": "개드립",
-   "np": 12,
-   "nc": 380,
+   "np": 11,
+   "nc": 346,
    "topics": [
     {
      "t": "한국 웹툰을 트레이싱한 일본작가",
@@ -324,13 +325,30 @@
      "kw": [
       "한국",
       "웹툰",
-      "일본",
-      "작가"
+      "작가",
+      "일본"
      ],
      "top_post": {
       "t": "어떤 일본작가의 한국음식후기.manhwa",
       "u": "https://www.dogdrip.net/dogdrip/742157820?sort_index=popular&page=1",
       "nc": 43
+     }
+    },
+    {
+     "t": "사무직하다 노가다 하니 알게 된 깨달음",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 50,
+     "issue_np": 2,
+     "issue_nc": 84,
+     "kw": [
+      "사무직",
+      "깨달음"
+     ],
+     "top_post": {
+      "t": "사무직하다 노가다 하니 알게 된 깨달음",
+      "u": "https://www.dogdrip.net/dogdrip/742311261?sort_index=popular&page=1",
+      "nc": 50
      }
     },
     {
@@ -341,48 +359,14 @@
      "issue_np": 6,
      "issue_nc": 120,
      "kw": [
+      "AI",
       "기업",
-      "나락",
-      "AI"
+      "나락"
      ],
      "top_post": {
       "t": "AI때문에 나락간 7개 기업",
       "u": "https://www.dogdrip.net/dogdrip/742189117?sort_index=popular&page=1",
       "nc": 46
-     }
-    },
-    {
-     "t": "사무직하다 노가다 하니 알게 된 깨달음",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 46,
-     "issue_np": 2,
-     "issue_nc": 79,
-     "kw": [
-      "사무직",
-      "깨달음"
-     ],
-     "top_post": {
-      "t": "사무직하다 노가다 하니 알게 된 깨달음",
-      "u": "https://www.dogdrip.net/dogdrip/742311261?sort_index=popular&page=1",
-      "nc": 46
-     }
-    },
-    {
-     "t": "지금 미국주식(스페이스X) 폭락하는 이유",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 42,
-     "issue_np": 3,
-     "issue_nc": 53,
-     "kw": [
-      "미국",
-      "주식"
-     ],
-     "top_post": {
-      "t": "지금 미국주식(스페이스X) 폭락하는 이유",
-      "u": "https://www.dogdrip.net/dogdrip/742172928?sort_index=popular&page=1",
-      "nc": 42
      }
     },
     {
@@ -413,8 +397,8 @@
      "issue_nc": 45,
      "kw": [
       "카페",
-      "취미",
-      "부자"
+      "부자",
+      "취미"
      ],
      "top_post": {
       "t": "부자들이 취미로 하는 카페 가면 안 되는 이유 ㄷㄷㄷ;;",
@@ -430,10 +414,10 @@
      "issue_np": 4,
      "issue_nc": 34,
      "kw": [
-      "제주도",
       "민심",
-      "유출",
-      "기름"
+      "기름",
+      "제주도",
+      "유출"
      ],
      "top_post": {
       "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
@@ -447,24 +431,43 @@
      "np_here": 1,
      "nc_here": 28,
      "issue_np": 3,
-     "issue_nc": 32,
+     "issue_nc": 34,
      "kw": [
       "신고",
-      "동물",
-      "학대"
+      "학대",
+      "동물"
      ],
      "top_post": {
       "t": "눈내리는 날 개를 밖에 뒀다고 동물학대로 신고당함",
       "u": "https://www.dogdrip.net/dogdrip/742309563?sort_index=popular&page=1",
       "nc": 28
      }
+    },
+    {
+     "t": "공공기관 지방이전을 하면 생기는 일",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 27,
+     "issue_np": 5,
+     "issue_nc": 228,
+     "kw": [
+      "기관",
+      "이전",
+      "공공",
+      "지방"
+     ],
+     "top_post": {
+      "t": "뿌슝빠슝 공공기관 지방이전으로 취업문이 열렸다는 개붕이들!",
+      "u": "https://www.dogdrip.net/dogdrip/742224380?sort_index=popular&page=1",
+      "nc": 27
+     }
     }
    ]
   },
   {
    "name": "클리앙",
-   "np": 10,
-   "nc": 134,
+   "np": 11,
+   "nc": 201,
    "topics": [
     {
      "t": "공공기관 지방이전을 하면 생기는 일",
@@ -483,6 +486,23 @@
       "t": "공공기관 이전 첫 빠따(?)였던 회사에서 장기 근무 중입니다.",
       "u": "https://www.clien.net/service/board/park/19318126?od=T33&po=0&category=0&groupCd=clien_all",
       "nc": 38
+     }
+    },
+    {
+     "t": "딴건 모르겠는데 삼권분립은 긁히네",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 65,
+     "issue_np": 2,
+     "issue_nc": 65,
+     "kw": [
+      "분립",
+      "삼권"
+     ],
+     "top_post": {
+      "t": "삼권 분립이라면서요.",
+      "u": "https://www.clien.net/service/board/park/19317718?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 65
      }
     },
     {
@@ -550,9 +570,9 @@
      "issue_nc": 115,
      "kw": [
       "보험",
-      "공단",
       "사태",
-      "건강"
+      "건강",
+      "공단"
      ],
      "top_post": {
       "t": "건강보험공단 8년 세금 5200억 도둑질 사태 요약",
@@ -561,12 +581,30 @@
      }
     },
     {
+     "t": "눈내리는 날 개를 밖에 뒀다고 동물학대로 신고당함",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 6,
+     "issue_np": 3,
+     "issue_nc": 34,
+     "kw": [
+      "신고",
+      "학대",
+      "동물"
+     ],
+     "top_post": {
+      "t": "눈내리는 날 개를 밖에 뒀다고 동물학대로 신고당함",
+      "u": "https://www.clien.net/service/board/park/19318266?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 6
+     }
+    },
+    {
      "t": "건보공단 인건비 사태, 이대로 묻혀서는 안 된다고 생각합니다.",
-     "nsite": 4,
+     "nsite": 3,
      "np_here": 1,
      "nc_here": 5,
-     "issue_np": 5,
-     "issue_nc": 8,
+     "issue_np": 3,
+     "issue_nc": 5,
      "kw": [
       "공단",
       "건보"
@@ -576,48 +614,13 @@
       "u": "https://www.clien.net/service/board/park/19318033?od=T33&po=0&category=0&groupCd=clien_all",
       "nc": 5
      }
-    },
-    {
-     "t": "눈내리는 날 개를 밖에 뒀다고 동물학대로 신고당함",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 4,
-     "issue_np": 3,
-     "issue_nc": 32,
-     "kw": [
-      "신고",
-      "동물",
-      "학대"
-     ],
-     "top_post": {
-      "t": "눈내리는 날 개를 밖에 뒀다고 동물학대로 신고당함",
-      "u": "https://www.clien.net/service/board/park/19318266?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 4
-     }
-    },
-    {
-     "t": "한국은행 이전이 성사되면 얻게 되는 세계적인 기록",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 2,
-     "issue_nc": 224,
-     "kw": [
-      "이전",
-      "한국은행"
-     ],
-     "top_post": {
-      "t": "한국은행 이전에 관한 썰 (수사 중)",
-      "u": "https://www.clien.net/service/board/park/19318165?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 3
-     }
     }
    ]
   },
   {
    "name": "보배드림",
-   "np": 10,
-   "nc": 29,
+   "np": 9,
+   "nc": 23,
    "topics": [
     {
      "t": "AI로 나락간 7개 기업",
@@ -627,9 +630,9 @@
      "issue_np": 6,
      "issue_nc": 120,
      "kw": [
+      "AI",
       "기업",
-      "나락",
-      "AI"
+      "나락"
      ],
      "top_post": {
       "t": "AI때문에 나락간 7개 기업",
@@ -657,42 +660,6 @@
      }
     },
     {
-     "t": "건보공단 인건비 사태, 이대로 묻혀서는 안 된다고 생각합니다.",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 5,
-     "issue_nc": 8,
-     "kw": [
-      "공단",
-      "건보"
-     ],
-     "top_post": {
-      "t": "월급 5192억 더 챙긴 건보공단, 올해 또 올림",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059355&vdate=",
-      "nc": 3
-     }
-    },
-    {
-     "t": "기초생활수급자 시세2억집있어도 월83만원받네요",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 3,
-     "issue_nc": 76,
-     "kw": [
-      "기초",
-      "수급자",
-      "생활",
-      "지역"
-     ],
-     "top_post": {
-      "t": "기초생활수급자 많은 지역 순위",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059526&vdate=",
-      "nc": 3
-     }
-    },
-    {
      "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
      "nsite": 3,
      "np_here": 1,
@@ -700,10 +667,10 @@
      "issue_np": 4,
      "issue_nc": 34,
      "kw": [
-      "제주도",
       "민심",
-      "유출",
-      "기름"
+      "기름",
+      "제주도",
+      "유출"
      ],
      "top_post": {
       "t": "심각하다는 제주도 기름 유출 민심 근황",
@@ -717,10 +684,10 @@
      "np_here": 1,
      "nc_here": 3,
      "issue_np": 3,
-     "issue_nc": 18,
+     "issue_nc": 22,
      "kw": [
-      "결혼",
-      "남자"
+      "남자",
+      "결혼"
      ],
      "top_post": {
       "t": "재미없는 남자랑 결혼한 이유",
@@ -736,9 +703,9 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "충격",
+      "조각",
       "케이크",
-      "조각"
+      "충격"
      ],
      "top_post": {
       "t": "충격적이라는 조각 케이크 가격",
@@ -755,14 +722,50 @@
      "issue_nc": 3,
      "kw": [
       "민원",
-      "폐원",
       "소아과",
+      "폐원",
       "동네"
      ],
      "top_post": {
       "t": "동네 1개 뿐인 소아과를 민원으로 \"폐원\" 시킨 엄마",
       "u": "https://www.bobaedream.co.kr/view?code=best&No=1059563&vdate=",
       "nc": 3
+     }
+    },
+    {
+     "t": "여자승무원이 까인 이유",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 2,
+     "issue_nc": 117,
+     "kw": [
+      "까인",
+      "승무원",
+      "여자"
+     ],
+     "top_post": {
+      "t": "여자 승무원이 애프터 까인 이유?",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059542&vdate=",
+      "nc": 3
+     }
+    },
+    {
+     "t": "매달 남편과 소개팅하는 아내",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 2,
+     "issue_np": 6,
+     "issue_nc": 14,
+     "kw": [
+      "남편",
+      "아내",
+      "소개팅"
+     ],
+     "top_post": {
+      "t": "물이 목까지 차올라…아내의 마지막 신고, 남편은 12억 수령",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059411&vdate=",
+      "nc": 2
      }
     }
    ]
@@ -778,10 +781,10 @@
      "np_here": 1,
      "nc_here": 6,
      "issue_np": 3,
-     "issue_nc": 18,
+     "issue_nc": 22,
      "kw": [
-      "결혼",
-      "남자"
+      "남자",
+      "결혼"
      ],
      "top_post": {
       "t": "남자쪽 아버지는 목가님이고 여자쪽 친오빠가 신부님이면 결혼 힘들어?",
@@ -797,9 +800,9 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "충격",
+      "조각",
       "케이크",
-      "조각"
+      "충격"
      ],
      "top_post": {
       "t": "충격적인 조각케이크 가격",
@@ -811,9 +814,27 @@
   },
   {
    "name": "더쿠",
-   "np": 7,
+   "np": 10,
    "nc": 0,
    "topics": [
+    {
+     "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 6,
+     "issue_nc": 83,
+     "kw": [
+      "결산",
+      "연말",
+      "경악"
+     ],
+     "top_post": {
+      "t": "모두가 경악중인 배달의민족 연말결산",
+      "u": "https://theqoo.net/hot/4447487034",
+      "nc": 0
+     }
+    },
     {
      "t": "아이유 3억 기부 .twt",
      "nsite": 5,
@@ -834,53 +855,17 @@
      }
     },
     {
-     "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 83,
-     "kw": [
-      "연말",
-      "결산",
-      "경악"
-     ],
-     "top_post": {
-      "t": "모두가 경악중인 배달의민족 연말결산",
-      "u": "https://theqoo.net/hot/4447487034",
-      "nc": 0
-     }
-    },
-    {
-     "t": "현재 드라마 해리포터 스네이프 밈 현황 ㅋㅋㅋㅋ",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 53,
-     "kw": [
-      "해리포터",
-      "드라마",
-      "스네이프"
-     ],
-     "top_post": {
-      "t": "\"스네이프 때문에 껐다\"...'해리포터' 드라마, '미스 캐스팅' 논란→팬들 '갑론을박' [MHN:글로벌]",
-      "u": "https://theqoo.net/hot/4447178159",
-      "nc": 0
-     }
-    },
-    {
      "t": "연기대상 최초 국가와 베스트커플상 받음",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 46,
+     "issue_nc": 49,
      "kw": [
       "커플",
       "대상",
       "연기",
-      "국가"
+      "최초"
      ],
      "top_post": {
       "t": "연기대상 최초 국가와 베스트커플상 받음",
@@ -896,9 +881,9 @@
      "issue_np": 3,
      "issue_nc": 28,
      "kw": [
-      "모델",
       "배우",
-      "시절",
+      "모델",
+      "과거",
       "문상민"
      ],
      "top_post": {
@@ -915,9 +900,9 @@
      "issue_np": 3,
      "issue_nc": 3,
      "kw": [
-      "충격",
+      "조각",
       "케이크",
-      "조각"
+      "충격"
      ],
      "top_post": {
       "t": "충격적이라는 조각 케이크 가격",
@@ -934,8 +919,8 @@
      "issue_nc": 3,
      "kw": [
       "민원",
-      "폐원",
       "소아과",
+      "폐원",
       "동네"
      ],
      "top_post": {
@@ -943,14 +928,70 @@
       "u": "https://theqoo.net/hot/4447371276",
       "nc": 0
      }
+    },
+    {
+     "t": "‍네이버페이12원+15원+5원+1원+1원+1원+1원+랜덤 눌러봐++10원+눌러눌러 보험랜덤+보험랜덤 하나더…",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 2,
+     "kw": [
+      "페이",
+      "네이버",
+      "랜덤",
+      "보험"
+     ],
+     "top_post": {
+      "t": "‍네이버페이12원+15원+5원+1원+1원+1원+1원+랜덤 눌러봐++10원+눌러눌러 보험랜덤+보험랜덤 하나더+라이브미리보고5원받기",
+      "u": "https://theqoo.net/hot/4447085922",
+      "nc": 0
+     }
+    },
+    {
+     "t": "반응 좋은 sbs 연기대상 레드카펫 임지연 사진",
+     "nsite": 2,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 58,
+     "kw": [
+      "SBS",
+      "대상",
+      "연기",
+      "임지연"
+     ],
+     "top_post": {
+      "t": "2026 SBS 연기대상 대상 <소지섭>",
+      "u": "https://theqoo.net/hot/4447745420",
+      "nc": 0
+     }
     }
    ]
   },
   {
    "name": "루리웹",
-   "np": 33,
+   "np": 34,
    "nc": 0,
    "topics": [
+    {
+     "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
+     "nsite": 5,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 6,
+     "issue_nc": 83,
+     "kw": [
+      "결산",
+      "연말",
+      "경악"
+     ],
+     "top_post": {
+      "t": "나도 그림결산은 아니지만 연말결산할게",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77922359?m=all&t=now",
+      "nc": 0
+     }
+    },
     {
      "t": "아이유 3억 기부 .twt",
      "nsite": 5,
@@ -978,31 +1019,13 @@
      "issue_np": 6,
      "issue_nc": 120,
      "kw": [
+      "AI",
       "기업",
-      "나락",
-      "AI"
+      "나락"
      ],
      "top_post": {
       "t": "AI때문에 나락간 7개 기업",
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77915409?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 83,
-     "kw": [
-      "연말",
-      "결산",
-      "경악"
-     ],
-     "top_post": {
-      "t": "나도 그림결산은 아니지만 연말결산할게",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77922359?m=all&t=now",
       "nc": 0
      }
     },
@@ -1044,23 +1067,6 @@
      }
     },
     {
-     "t": "건보공단 인건비 사태, 이대로 묻혀서는 안 된다고 생각합니다.",
-     "nsite": 4,
-     "np_here": 2,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 8,
-     "kw": [
-      "공단",
-      "건보"
-     ],
-     "top_post": {
-      "t": "건보공단 : 응~~ 어쩌라고~~ 더 짖어봐~ 응~ 난 타격 없어~ ㅋㅋ",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77913096?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
      "t": "한국 웹툰을 트레이싱한 일본작가",
      "nsite": 3,
      "np_here": 2,
@@ -1070,8 +1076,8 @@
      "kw": [
       "한국",
       "웹툰",
-      "일본",
-      "작가"
+      "작가",
+      "일본"
      ],
      "top_post": {
       "t": "트위터에서 공론화된 한국웹툰 트레이싱",
@@ -1080,20 +1086,39 @@
      }
     },
     {
-     "t": "현재 드라마 해리포터 스네이프 밈 현황 ㅋㅋㅋㅋ",
+     "t": "연기대상 최초 국가와 베스트커플상 받음",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 49,
+     "kw": [
+      "커플",
+      "대상",
+      "연기",
+      "최초"
+     ],
+     "top_post": {
+      "t": "특이점이 온 연기대상 베스트커플상",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77929210?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "부자들이 취미로 하는 카페 가면 안 되는 이유 ㄷㄷㄷ;;",
      "nsite": 3,
      "np_here": 3,
      "nc_here": 0,
      "issue_np": 5,
-     "issue_nc": 53,
+     "issue_nc": 45,
      "kw": [
-      "해리포터",
-      "드라마",
-      "스네이프"
+      "카페",
+      "부자",
+      "취미"
      ],
      "top_post": {
-      "t": "해리포터 드라마 스네이프역 2순위였던 배우",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77917151?m=all&t=now",
+      "t": "부자들이 취미로 하는 카페 가면 안 되는 이유",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77918855?m=all&t=now",
       "nc": 0
      }
     }
@@ -1101,7 +1126,7 @@
   },
   {
    "name": "오늘의유머",
-   "np": 4,
+   "np": 5,
    "nc": 0,
    "topics": [
     {
@@ -1149,9 +1174,9 @@
      "issue_np": 3,
      "issue_nc": 28,
      "kw": [
-      "모델",
       "배우",
-      "시절",
+      "모델",
+      "과거",
       "문상민"
      ],
      "top_post": {
@@ -1168,12 +1193,29 @@
      "issue_np": 3,
      "issue_nc": 0,
      "kw": [
-      "머스크",
-      "일론"
+      "일론",
+      "머스크"
      ],
      "top_post": {
       "t": "일론머스크가 틀렸다고 지적한 직원",
       "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484305&s_no=484305&page=1",
+      "nc": 0
+     }
+    },
+    {
+     "t": "딴건 모르겠는데 삼권분립은 긁히네",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 2,
+     "issue_nc": 65,
+     "kw": [
+      "분립",
+      "삼권"
+     ],
+     "top_post": {
+      "t": "딴건 모르겠는데 삼권분립은 긁히네",
+      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484307&s_no=484307&page=1",
       "nc": 0
      }
     }
@@ -1181,16 +1223,33 @@
   },
   {
    "name": "SLR클럽",
-   "np": 5,
+   "np": 4,
    "nc": 0,
    "topics": [
     {
-     "t": "건보공단 인건비 사태, 이대로 묻혀서는 안 된다고 생각합니다.",
-     "nsite": 4,
+     "t": "불법 주정차의 새로운 강자 등장",
+     "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 8,
+     "issue_np": 3,
+     "issue_nc": 23,
+     "kw": [
+      "불법",
+      "주정차"
+     ],
+     "top_post": {
+      "t": "불법 주정차의 새로운 강자 등장",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680971",
+      "nc": 0
+     }
+    },
+    {
+     "t": "건보공단 인건비 사태, 이대로 묻혀서는 안 된다고 생각합니다.",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 5,
      "kw": [
       "공단",
       "건보"
@@ -1202,42 +1261,6 @@
      }
     },
     {
-     "t": "기초생활수급자 시세2억집있어도 월83만원받네요",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 76,
-     "kw": [
-      "기초",
-      "수급자",
-      "생활",
-      "지역"
-     ],
-     "top_post": {
-      "t": "기초수급자 많은 지역",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680969",
-      "nc": 0
-     }
-    },
-    {
-     "t": "불법 주정차의 새로운 강자 등장",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 23,
-     "kw": [
-      "주정차",
-      "불법"
-     ],
-     "top_post": {
-      "t": "불법 주정차의 새로운 강자 등장",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680971",
-      "nc": 0
-     }
-    },
-    {
      "t": "일론머스크가 틀렸다고 지적한 직원",
      "nsite": 3,
      "np_here": 1,
@@ -1245,8 +1268,8 @@
      "issue_np": 3,
      "issue_nc": 0,
      "kw": [
-      "머스크",
-      "일론"
+      "일론",
+      "머스크"
      ],
      "top_post": {
       "t": "일론 머스크의 미친 실행력.",
@@ -1262,9 +1285,9 @@
      "issue_np": 2,
      "issue_nc": 87,
      "kw": [
+      "이혜영",
       "대납",
-      "이상민",
-      "이혜영"
+      "이상민"
      ],
      "top_post": {
       "t": "이혜영, 이상민 빚 대납 종지부 찍은 한마디 ㄷㄷㄷㄷ",

@@ -1,0 +1,946 @@
+{
+ "설날": {
+  "peak_last_year": "2026-02-17",
+  "peak_this_year": "2027-02-16",
+  "index": 3250.0,
+  "est_peak_day_visitors": 9750,
+  "hot_days": 1,
+  "avg_index": 163.5
+ },
+ "홈택스": {
+  "peak_last_year": "2026-01-20",
+  "peak_this_year": "2027-01-19",
+  "index": 3250.0,
+  "est_peak_day_visitors": 9750,
+  "hot_days": 8,
+  "avg_index": 853.1
+ },
+ "연말정산 간소화": {
+  "peak_last_year": "2026-01-20",
+  "peak_this_year": "2027-01-19",
+  "index": 1300.0,
+  "est_peak_day_visitors": 3900,
+  "hot_days": 5,
+  "avg_index": 174.7
+ },
+ "발렌타인데이": {
+  "peak_last_year": "2026-02-14",
+  "peak_this_year": "2027-02-13",
+  "index": 500.0,
+  "est_peak_day_visitors": 1500,
+  "hot_days": 2,
+  "avg_index": 35.7
+ },
+ "국가장학금": {
+  "peak_last_year": "2026-02-03",
+  "peak_this_year": "2027-02-02",
+  "index": 325.0,
+  "est_peak_day_visitors": 975,
+  "hot_days": 4,
+  "avg_index": 76.9
+ },
+ "입춘": {
+  "peak_last_year": "2026-02-04",
+  "peak_this_year": "2027-02-03",
+  "index": 325.0,
+  "est_peak_day_visitors": 975,
+  "hot_days": 2,
+  "avg_index": 21.6
+ },
+ "등록금": {
+  "peak_last_year": "2026-02-03",
+  "peak_this_year": "2027-02-02",
+  "index": 250.0,
+  "est_peak_day_visitors": 750,
+  "hot_days": 6,
+  "avg_index": 72.7
+ },
+ "정시 경쟁률": {
+  "peak_last_year": "2025-12-31",
+  "peak_this_year": "2026-12-30",
+  "index": 232.1,
+  "est_peak_day_visitors": 696,
+  "hot_days": 1,
+  "avg_index": 10.2
+ },
+ "정시 발표": {
+  "peak_last_year": "2026-02-02",
+  "peak_this_year": "2027-02-01",
+  "index": 190.4,
+  "est_peak_day_visitors": 571,
+  "hot_days": 1,
+  "avg_index": 24.3
+ },
+ "한국사능력검정시험": {
+  "peak_last_year": "2026-01-06",
+  "peak_this_year": "2027-01-05",
+  "index": 171.1,
+  "est_peak_day_visitors": 513,
+  "hot_days": 5,
+  "avg_index": 33.1
+ },
+ "자동차세": {
+  "peak_last_year": "2026-01-13",
+  "peak_this_year": "2027-01-12",
+  "index": 162.5,
+  "est_peak_day_visitors": 488,
+  "hot_days": 6,
+  "avg_index": 43.1
+ },
+ "실업급여": {
+  "peak_last_year": "2026-01-05",
+  "peak_this_year": "2027-01-04",
+  "index": 144.4,
+  "est_peak_day_visitors": 433,
+  "hot_days": 44,
+  "avg_index": 77.2
+ },
+ "병무청": {
+  "peak_last_year": "2025-12-30",
+  "peak_this_year": "2026-12-29",
+  "index": 140.0,
+  "est_peak_day_visitors": 420,
+  "hot_days": 30,
+  "avg_index": 67.1
+ },
+ "부양가족 연말정산": {
+  "peak_last_year": "2026-01-19",
+  "peak_this_year": "2027-01-18",
+  "index": 116.1,
+  "est_peak_day_visitors": 348,
+  "hot_days": 7,
+  "avg_index": 15.3
+ },
+ "연말정산 월세": {
+  "peak_last_year": "2026-01-20",
+  "peak_this_year": "2027-01-19",
+  "index": 112.1,
+  "est_peak_day_visitors": 336,
+  "hot_days": 7,
+  "avg_index": 14.4
+ },
+ "ISA 계좌": {
+  "peak_last_year": "2025-12-30",
+  "peak_this_year": "2026-12-29",
+  "index": 106.6,
+  "est_peak_day_visitors": 320,
+  "hot_days": 33,
+  "avg_index": 53.2
+ },
+ "정시 원서접수": {
+  "peak_last_year": "2025-12-30",
+  "peak_this_year": "2026-12-29",
+  "index": 106.8,
+  "est_peak_day_visitors": 320,
+  "hot_days": 4,
+  "avg_index": 7.2
+ },
+ "근로장려금": {
+  "peak_last_year": "2025-12-18",
+  "peak_this_year": "2026-12-17",
+  "index": 103.2,
+  "est_peak_day_visitors": 310,
+  "hot_days": 2,
+  "avg_index": 21.3
+ },
+ "문화누리카드": {
+  "peak_last_year": "2026-02-02",
+  "peak_this_year": "2027-02-01",
+  "index": 103.2,
+  "est_peak_day_visitors": 310,
+  "hot_days": 5,
+  "avg_index": 27.9
+ },
+ "졸업식": {
+  "peak_last_year": "2026-02-20",
+  "peak_this_year": "2027-02-19",
+  "index": 101.6,
+  "est_peak_day_visitors": 305,
+  "hot_days": 16,
+  "avg_index": 37.6
+ },
+ "부가세 신고": {
+  "peak_last_year": "2026-01-19",
+  "peak_this_year": "2027-01-18",
+  "index": 99.8,
+  "est_peak_day_visitors": 299,
+  "hot_days": 12,
+  "avg_index": 22.2
+ },
+ "설 연휴": {
+  "peak_last_year": "2026-02-13",
+  "peak_this_year": "2027-02-12",
+  "index": 97.5,
+  "est_peak_day_visitors": 292,
+  "hot_days": 6,
+  "avg_index": 11.5
+ },
+ "소상공인 정책자금": {
+  "peak_last_year": "2026-02-09",
+  "peak_this_year": "2027-02-08",
+  "index": 97.5,
+  "est_peak_day_visitors": 292,
+  "hot_days": 1,
+  "avg_index": 11.9
+ },
+ "고용보험": {
+  "peak_last_year": "2026-01-05",
+  "peak_this_year": "2027-01-04",
+  "index": 97.0,
+  "est_peak_day_visitors": 291,
+  "hot_days": 42,
+  "avg_index": 50.0
+ },
+ "입춘대길": {
+  "peak_last_year": "2026-02-04",
+  "peak_this_year": "2027-02-03",
+  "index": 94.2,
+  "est_peak_day_visitors": 283,
+  "hot_days": 2,
+  "avg_index": 3.0
+ },
+ "월세 세액공제": {
+  "peak_last_year": "2026-01-19",
+  "peak_this_year": "2027-01-18",
+  "index": 91.5,
+  "est_peak_day_visitors": 275,
+  "hot_days": 8,
+  "avg_index": 14.0
+ },
+ "양도소득세": {
+  "peak_last_year": "2025-12-24",
+  "peak_this_year": "2026-12-23",
+  "index": 91.0,
+  "est_peak_day_visitors": 273,
+  "hot_days": 36,
+  "avg_index": 49.1
+ },
+ "기초연금": {
+  "peak_last_year": "2026-01-01",
+  "peak_this_year": "2026-12-31",
+  "index": 87.7,
+  "est_peak_day_visitors": 263,
+  "hot_days": 11,
+  "avg_index": 32.3
+ },
+ "청년미래적금": {
+  "peak_last_year": "2026-01-04",
+  "peak_this_year": "2027-01-03",
+  "index": 85.5,
+  "est_peak_day_visitors": 257,
+  "hot_days": 6,
+  "avg_index": 21.2
+ },
+ "인적공제": {
+  "peak_last_year": "2026-01-19",
+  "peak_this_year": "2027-01-18",
+  "index": 78.3,
+  "est_peak_day_visitors": 235,
+  "hot_days": 6,
+  "avg_index": 11.0
+ },
+ "연말정산 의료비": {
+  "peak_last_year": "2026-01-20",
+  "peak_this_year": "2027-01-19",
+  "index": 77.4,
+  "est_peak_day_visitors": 232,
+  "hot_days": 6,
+  "avg_index": 10.5
+ },
+ "연말정산 기간": {
+  "peak_last_year": "2026-01-20",
+  "peak_this_year": "2027-01-19",
+  "index": 75.1,
+  "est_peak_day_visitors": 225,
+  "hot_days": 5,
+  "avg_index": 15.6
+ },
+ "연말정산 서류": {
+  "peak_last_year": "2026-01-20",
+  "peak_this_year": "2027-01-19",
+  "index": 75.1,
+  "est_peak_day_visitors": 225,
+  "hot_days": 6,
+  "avg_index": 9.8
+ },
+ "운전면허 갱신": {
+  "peak_last_year": "2025-12-29",
+  "peak_this_year": "2026-12-28",
+  "index": 72.3,
+  "est_peak_day_visitors": 217,
+  "hot_days": 5,
+  "avg_index": 15.1
+ },
+ "SRT 예매": {
+  "peak_last_year": "2026-01-27",
+  "peak_this_year": "2027-01-26",
+  "index": 71.4,
+  "est_peak_day_visitors": 214,
+  "hot_days": 2,
+  "avg_index": 7.2
+ },
+ "학자금대출": {
+  "peak_last_year": "2026-02-03",
+  "peak_this_year": "2027-02-02",
+  "index": 68.4,
+  "est_peak_day_visitors": 205,
+  "hot_days": 14,
+  "avg_index": 25.4
+ },
+ "중소기업 소득세 감면": {
+  "peak_last_year": "2026-01-20",
+  "peak_this_year": "2027-01-19",
+  "index": 66.3,
+  "est_peak_day_visitors": 199,
+  "hot_days": 9,
+  "avg_index": 15.1
+ },
+ "자동차세 연납": {
+  "peak_last_year": "2026-01-13",
+  "peak_this_year": "2027-01-12",
+  "index": 65.0,
+  "est_peak_day_visitors": 195,
+  "hot_days": 6,
+  "avg_index": 9.9
+ },
+ "종합소득세": {
+  "peak_last_year": "2026-01-19",
+  "peak_this_year": "2027-01-18",
+  "index": 65.0,
+  "est_peak_day_visitors": 195,
+  "hot_days": 21,
+  "avg_index": 28.1
+ },
+ "지방세": {
+  "peak_last_year": "2026-01-13",
+  "peak_this_year": "2027-01-12",
+  "index": 63.7,
+  "est_peak_day_visitors": 191,
+  "hot_days": 40,
+  "avg_index": 32.1
+ },
+ "육아휴직": {
+  "peak_last_year": "2026-01-06",
+  "peak_this_year": "2027-01-05",
+  "index": 63.4,
+  "est_peak_day_visitors": 190,
+  "hot_days": 38,
+  "avg_index": 31.9
+ },
+ "전입신고": {
+  "peak_last_year": "2026-01-19",
+  "peak_this_year": "2027-01-18",
+  "index": 63.0,
+  "est_peak_day_visitors": 189,
+  "hot_days": 42,
+  "avg_index": 36.0
+ },
+ "최저시급": {
+  "peak_last_year": "2026-01-02",
+  "peak_this_year": "2027-01-01",
+  "index": 63.0,
+  "est_peak_day_visitors": 189,
+  "hot_days": 40,
+  "avg_index": 34.7
+ },
+ "건강보험료": {
+  "peak_last_year": "2026-01-19",
+  "peak_this_year": "2027-01-18",
+  "index": 59.2,
+  "est_peak_day_visitors": 178,
+  "hot_days": 44,
+  "avg_index": 34.1
+ },
+ "내일배움카드": {
+  "peak_last_year": "2026-01-19",
+  "peak_this_year": "2027-01-18",
+  "index": 57.5,
+  "est_peak_day_visitors": 172,
+  "hot_days": 46,
+  "avg_index": 35.0
+ },
+ "전기차 보조금": {
+  "peak_last_year": "2026-01-23",
+  "peak_this_year": "2027-01-22",
+  "index": 56.5,
+  "est_peak_day_visitors": 170,
+  "hot_days": 30,
+  "avg_index": 27.6
+ },
+ "대출금리": {
+  "peak_last_year": "2026-01-19",
+  "peak_this_year": "2027-01-18",
+  "index": 55.0,
+  "est_peak_day_visitors": 165,
+  "hot_days": 48,
+  "avg_index": 30.7
+ },
+ "주식 개장시간": {
+  "peak_last_year": "2026-01-02",
+  "peak_this_year": "2027-01-01",
+  "index": 54.4,
+  "est_peak_day_visitors": 163,
+  "hot_days": 2,
+  "avg_index": 1.3
+ },
+ "사회복지사 1급": {
+  "peak_last_year": "2026-01-17",
+  "peak_this_year": "2027-01-16",
+  "index": 53.9,
+  "est_peak_day_visitors": 162,
+  "hot_days": 2,
+  "avg_index": 3.9
+ },
+ "연말정산 신용카드": {
+  "peak_last_year": "2026-01-15",
+  "peak_this_year": "2027-01-14",
+  "index": 53.8,
+  "est_peak_day_visitors": 161,
+  "hot_days": 4,
+  "avg_index": 5.2
+ },
+ "공무원 원서접수": {
+  "peak_last_year": "2026-02-02",
+  "peak_this_year": "2027-02-01",
+  "index": 53.4,
+  "est_peak_day_visitors": 160,
+  "hot_days": 2,
+  "avg_index": 2.3
+ },
+ "근로소득 원천징수영수증": {
+  "peak_last_year": "2026-01-20",
+  "peak_this_year": "2027-01-19",
+  "index": 50.1,
+  "est_peak_day_visitors": 150,
+  "hot_days": 10,
+  "avg_index": 11.2
+ },
+ "한능검 접수": {
+  "peak_last_year": "2026-01-06",
+  "peak_this_year": "2027-01-05",
+  "index": 46.2,
+  "est_peak_day_visitors": 139,
+  "hot_days": 4,
+  "avg_index": 2.7
+ },
+ "청년도약계좌": {
+  "peak_last_year": "2026-01-04",
+  "peak_this_year": "2027-01-03",
+  "index": 45.3,
+  "est_peak_day_visitors": 136,
+  "hot_days": 34,
+  "avg_index": 23.0
+ },
+ "최저임금": {
+  "peak_last_year": "2026-02-03",
+  "peak_this_year": "2027-02-02",
+  "index": 45.5,
+  "est_peak_day_visitors": 136,
+  "hot_days": 40,
+  "avg_index": 23.0
+ },
+ "연말정산 환급": {
+  "peak_last_year": "2026-01-20",
+  "peak_this_year": "2027-01-19",
+  "index": 42.6,
+  "est_peak_day_visitors": 128,
+  "hot_days": 6,
+  "avg_index": 6.8
+ },
+ "청년월세지원": {
+  "peak_last_year": "2026-01-05",
+  "peak_this_year": "2027-01-04",
+  "index": 41.9,
+  "est_peak_day_visitors": 126,
+  "hot_days": 46,
+  "avg_index": 24.0
+ },
+ "연말정산 하는법": {
+  "peak_last_year": "2026-01-21",
+  "peak_this_year": "2027-01-20",
+  "index": 40.2,
+  "est_peak_day_visitors": 121,
+  "hot_days": 4,
+  "avg_index": 4.4
+ },
+ "연봉 실수령액": {
+  "peak_last_year": "2026-01-23",
+  "peak_this_year": "2027-01-22",
+  "index": 38.4,
+  "est_peak_day_visitors": 115,
+  "hot_days": 22,
+  "avg_index": 16.3
+ },
+ "전기요금": {
+  "peak_last_year": "2026-02-20",
+  "peak_this_year": "2027-02-19",
+  "index": 38.4,
+  "est_peak_day_visitors": 115,
+  "hot_days": 48,
+  "avg_index": 21.7
+ },
+ "코레일 설 예매": {
+  "peak_last_year": "2026-01-20",
+  "peak_this_year": "2027-01-19",
+  "index": 38.4,
+  "est_peak_day_visitors": 115,
+  "hot_days": 1,
+  "avg_index": 0.7
+ },
+ "운전면허 적성검사": {
+  "peak_last_year": "2025-12-29",
+  "peak_this_year": "2026-12-28",
+  "index": 33.0,
+  "est_peak_day_visitors": 99,
+  "hot_days": 6,
+  "avg_index": 5.2
+ },
+ "주휴수당": {
+  "peak_last_year": "2026-01-23",
+  "peak_this_year": "2027-01-22",
+  "index": 33.2,
+  "est_peak_day_visitors": 99,
+  "hot_days": 47,
+  "avg_index": 18.2
+ },
+ "확정일자": {
+  "peak_last_year": "2025-12-16",
+  "peak_this_year": "2026-12-15",
+  "index": 32.5,
+  "est_peak_day_visitors": 98,
+  "hot_days": 41,
+  "avg_index": 19.6
+ },
+ "사업장현황신고": {
+  "peak_last_year": "2026-02-10",
+  "peak_this_year": "2027-02-09",
+  "index": 31.8,
+  "est_peak_day_visitors": 96,
+  "hot_days": 6,
+  "avg_index": 3.9
+ },
+ "버스 요금": {
+  "peak_last_year": "2026-02-14",
+  "peak_this_year": "2027-02-13",
+  "index": 30.0,
+  "est_peak_day_visitors": 90,
+  "hot_days": 60,
+  "avg_index": 17.1
+ },
+ "공무원 봉급표": {
+  "peak_last_year": "2026-01-01",
+  "peak_this_year": "2026-12-31",
+  "index": 29.1,
+  "est_peak_day_visitors": 87,
+  "hot_days": 8,
+  "avg_index": 5.3
+ },
+ "주거급여": {
+  "peak_last_year": "2026-01-19",
+  "peak_this_year": "2027-01-18",
+  "index": 28.4,
+  "est_peak_day_visitors": 85,
+  "hot_days": 14,
+  "avg_index": 8.6
+ },
+ "여권 발급": {
+  "peak_last_year": "2025-12-15",
+  "peak_this_year": "2026-12-14",
+  "index": 26.0,
+  "est_peak_day_visitors": 78,
+  "hot_days": 58,
+  "avg_index": 14.3
+ },
+ "정시 추가합격": {
+  "peak_last_year": "2026-02-02",
+  "peak_this_year": "2027-02-01",
+  "index": 25.5,
+  "est_peak_day_visitors": 77,
+  "hot_days": 2,
+  "avg_index": 1.7
+ },
+ "가스요금": {
+  "peak_last_year": "2026-01-23",
+  "peak_this_year": "2027-01-22",
+  "index": 25.4,
+  "est_peak_day_visitors": 76,
+  "hot_days": 15,
+  "avg_index": 7.9
+ },
+ "전문대 정시": {
+  "peak_last_year": "2025-12-29",
+  "peak_this_year": "2026-12-28",
+  "index": 25.4,
+  "est_peak_day_visitors": 76,
+  "hot_days": 3,
+  "avg_index": 1.7
+ },
+ "등록면허세": {
+  "peak_last_year": "2026-01-20",
+  "peak_this_year": "2027-01-19",
+  "index": 24.8,
+  "est_peak_day_visitors": 74,
+  "hot_days": 9,
+  "avg_index": 3.1
+ },
+ "간호사 국시": {
+  "peak_last_year": "2026-01-23",
+  "peak_this_year": "2027-01-22",
+  "index": 24.1,
+  "est_peak_day_visitors": 72,
+  "hot_days": 2,
+  "avg_index": 0.9
+ },
+ "임용 2차": {
+  "peak_last_year": "2025-12-26",
+  "peak_this_year": "2026-12-25",
+  "index": 22.7,
+  "est_peak_day_visitors": 68,
+  "hot_days": 3,
+  "avg_index": 2.1
+ },
+ "병역판정검사": {
+  "peak_last_year": "2025-12-29",
+  "peak_this_year": "2026-12-28",
+  "index": 20.0,
+  "est_peak_day_visitors": 60,
+  "hot_days": 7,
+  "avg_index": 1.2
+ },
+ "물가상승률": {
+  "peak_last_year": "2026-01-02",
+  "peak_this_year": "2027-01-01",
+  "index": 19.6,
+  "est_peak_day_visitors": 59,
+  "hot_days": 13,
+  "avg_index": 3.9
+ },
+ "공무원 월급": {
+  "peak_last_year": "2025-12-31",
+  "peak_this_year": "2026-12-30",
+  "index": 19.5,
+  "est_peak_day_visitors": 58,
+  "hot_days": 26,
+  "avg_index": 4.8
+ },
+ "자동차세 연납 신청": {
+  "peak_last_year": "2026-01-13",
+  "peak_this_year": "2027-01-12",
+  "index": 18.8,
+  "est_peak_day_visitors": 57,
+  "hot_days": 11,
+  "avg_index": 2.1
+ },
+ "재산세": {
+  "peak_last_year": "2026-01-13",
+  "peak_this_year": "2027-01-12",
+  "index": 18.8,
+  "est_peak_day_visitors": 57,
+  "hot_days": 47,
+  "avg_index": 10.1
+ },
+ "토익 접수": {
+  "peak_last_year": "2026-01-20",
+  "peak_this_year": "2027-01-19",
+  "index": 18.8,
+  "est_peak_day_visitors": 57,
+  "hot_days": 30,
+  "avg_index": 6.1
+ },
+ "군인 월급": {
+  "peak_last_year": "2026-02-01",
+  "peak_this_year": "2027-01-31",
+  "index": 17.6,
+  "est_peak_day_visitors": 53,
+  "hot_days": 10,
+  "avg_index": 2.1
+ },
+ "소상공인 지원금": {
+  "peak_last_year": "2026-02-09",
+  "peak_this_year": "2027-02-08",
+  "index": 17.3,
+  "est_peak_day_visitors": 52,
+  "hot_days": 9,
+  "avg_index": 1.8
+ },
+ "아동수당": {
+  "peak_last_year": "2026-01-23",
+  "peak_this_year": "2027-01-22",
+  "index": 17.3,
+  "est_peak_day_visitors": 52,
+  "hot_days": 4,
+  "avg_index": 0.7
+ },
+ "사회복지사 시험": {
+  "peak_last_year": "2026-01-16",
+  "peak_this_year": "2027-01-15",
+  "index": 16.9,
+  "est_peak_day_visitors": 51,
+  "hot_days": 2,
+  "avg_index": 0.4
+ },
+ "교사 임용": {
+  "peak_last_year": "2026-02-05",
+  "peak_this_year": "2027-02-04",
+  "index": 16.2,
+  "est_peak_day_visitors": 49,
+  "hot_days": 12,
+  "avg_index": 1.9
+ },
+ "부가세 신고기간": {
+  "peak_last_year": "2026-01-19",
+  "peak_this_year": "2027-01-18",
+  "index": 16.2,
+  "est_peak_day_visitors": 49,
+  "hot_days": 11,
+  "avg_index": 2.1
+ },
+ "장애인연금": {
+  "peak_last_year": "2026-01-20",
+  "peak_this_year": "2027-01-19",
+  "index": 16.2,
+  "est_peak_day_visitors": 49,
+  "hot_days": 8,
+  "avg_index": 1.5
+ },
+ "기능사 접수": {
+  "peak_last_year": "2026-01-06",
+  "peak_this_year": "2027-01-05",
+  "index": 15.5,
+  "est_peak_day_visitors": 46,
+  "hot_days": 3,
+  "avg_index": 0.6
+ },
+ "4대보험 요율": {
+  "peak_last_year": "2026-02-03",
+  "peak_this_year": "2027-02-02",
+  "index": 14.9,
+  "est_peak_day_visitors": 45,
+  "hot_days": 3,
+  "avg_index": 0.5
+ },
+ "연말정산 자녀세액공제": {
+  "peak_last_year": "2026-01-21",
+  "peak_this_year": "2027-01-20",
+  "index": 14.7,
+  "est_peak_day_visitors": 44,
+  "hot_days": 5,
+  "avg_index": 0.8
+ },
+ "차상위계층": {
+  "peak_last_year": "2025-12-23",
+  "peak_this_year": "2026-12-22",
+  "index": 14.5,
+  "est_peak_day_visitors": 44,
+  "hot_days": 22,
+  "avg_index": 3.6
+ },
+ "설 기차표": {
+  "peak_last_year": "2026-01-18",
+  "peak_this_year": "2027-01-17",
+  "index": 14.3,
+  "est_peak_day_visitors": 43,
+  "hot_days": 1,
+  "avg_index": 0.2
+ },
+ "연차 계산": {
+  "peak_last_year": "2026-01-19",
+  "peak_this_year": "2027-01-18",
+  "index": 14.3,
+  "est_peak_day_visitors": 43,
+  "hot_days": 5,
+  "avg_index": 0.9
+ },
+ "육아휴직 급여": {
+  "peak_last_year": "2026-01-19",
+  "peak_this_year": "2027-01-18",
+  "index": 14.1,
+  "est_peak_day_visitors": 42,
+  "hot_days": 33,
+  "avg_index": 5.2
+ },
+ "간이과세자 부가세": {
+  "peak_last_year": "2026-01-20",
+  "peak_this_year": "2027-01-19",
+  "index": 13.7,
+  "est_peak_day_visitors": 41,
+  "hot_days": 6,
+  "avg_index": 1.0
+ },
+ "공시지가 조회": {
+  "peak_last_year": "2026-02-10",
+  "peak_this_year": "2027-02-09",
+  "index": 13.0,
+  "est_peak_day_visitors": 39,
+  "hot_days": 12,
+  "avg_index": 1.7
+ },
+ "에너지바우처": {
+  "peak_last_year": "2025-12-16",
+  "peak_this_year": "2026-12-15",
+  "index": 13.0,
+  "est_peak_day_visitors": 39,
+  "hot_days": 6,
+  "avg_index": 1.1
+ },
+ "컴활 접수": {
+  "peak_last_year": "2026-01-26",
+  "peak_this_year": "2027-01-25",
+  "index": 13.0,
+  "est_peak_day_visitors": 39,
+  "hot_days": 6,
+  "avg_index": 1.0
+ },
+ "문화누리카드 충전": {
+  "peak_last_year": "2026-01-24",
+  "peak_this_year": "2027-01-23",
+  "index": 12.4,
+  "est_peak_day_visitors": 37,
+  "hot_days": 2,
+  "avg_index": 0.3
+ },
+ "건강검진 대상자": {
+  "peak_last_year": "2026-02-12",
+  "peak_this_year": "2027-02-11",
+  "index": 11.7,
+  "est_peak_day_visitors": 35,
+  "hot_days": 1,
+  "avg_index": 0.2
+ },
+ "국민연금 인상": {
+  "peak_last_year": "2025-12-31",
+  "peak_this_year": "2026-12-30",
+  "index": 11.7,
+  "est_peak_day_visitors": 35,
+  "hot_days": 2,
+  "avg_index": 0.3
+ },
+ "연말정산 회사 제출": {
+  "peak_last_year": "2026-01-19",
+  "peak_this_year": "2027-01-18",
+  "index": 11.7,
+  "est_peak_day_visitors": 35,
+  "hot_days": 3,
+  "avg_index": 0.5
+ },
+ "퇴직금 계산": {
+  "peak_last_year": "2026-01-26",
+  "peak_this_year": "2027-01-25",
+  "index": 11.7,
+  "est_peak_day_visitors": 35,
+  "hot_days": 9,
+  "avg_index": 1.3
+ },
+ "국민연금 수령액": {
+  "peak_last_year": "2025-12-29",
+  "peak_this_year": "2026-12-28",
+  "index": 11.1,
+  "est_peak_day_visitors": 33,
+  "hot_days": 7,
+  "avg_index": 1.0
+ },
+ "정월대보름": {
+  "peak_last_year": "2026-02-02",
+  "peak_this_year": "2027-02-01",
+  "index": 9.1,
+  "est_peak_day_visitors": 27,
+  "hot_days": 1,
+  "avg_index": 0.1
+ },
+ "9급 공무원 시험일정": {
+  "peak_last_year": "2026-01-20",
+  "peak_this_year": "2027-01-19",
+  "index": 8.5,
+  "est_peak_day_visitors": 26,
+  "hot_days": 1,
+  "avg_index": 0.1
+ },
+ "금통위": {
+  "peak_last_year": "2026-01-15",
+  "peak_this_year": "2027-01-14",
+  "index": 8.3,
+  "est_peak_day_visitors": 25,
+  "hot_days": 1,
+  "avg_index": 0.1
+ },
+ "노후경유차": {
+  "peak_last_year": "2025-12-15",
+  "peak_this_year": "2026-12-14",
+  "index": 0.0,
+  "est_peak_day_visitors": 0,
+  "hot_days": 68,
+  "avg_index": 0.0
+ },
+ "부모급여": {
+  "peak_last_year": "2025-12-15",
+  "peak_this_year": "2026-12-14",
+  "index": 0.0,
+  "est_peak_day_visitors": 0,
+  "hot_days": 68,
+  "avg_index": 0.0
+ },
+ "소득분위": {
+  "peak_last_year": "2025-12-15",
+  "peak_this_year": "2026-12-14",
+  "index": 0.0,
+  "est_peak_day_visitors": 0,
+  "hot_days": 68,
+  "avg_index": 0.0
+ },
+ "수도 동파": {
+  "peak_last_year": "2025-12-15",
+  "peak_this_year": "2026-12-14",
+  "index": 0.0,
+  "est_peak_day_visitors": 0,
+  "hot_days": 68,
+  "avg_index": 0.0
+ },
+ "요양보호사 시험": {
+  "peak_last_year": "2025-12-15",
+  "peak_this_year": "2026-12-14",
+  "index": 0.0,
+  "est_peak_day_visitors": 0,
+  "hot_days": 68,
+  "avg_index": 0.0
+ },
+ "유류세 인하": {
+  "peak_last_year": "2025-12-15",
+  "peak_this_year": "2026-12-14",
+  "index": 0.0,
+  "est_peak_day_visitors": 0,
+  "hot_days": 68,
+  "avg_index": 0.0
+ },
+ "전문대 정시 발표": {
+  "peak_last_year": "2025-12-15",
+  "peak_this_year": "2026-12-14",
+  "index": 0.0,
+  "est_peak_day_visitors": 0,
+  "hot_days": 68,
+  "avg_index": 0.0
+ },
+ "코로나 독감": {
+  "peak_last_year": "2025-12-15",
+  "peak_this_year": "2026-12-14",
+  "index": 0.0,
+  "est_peak_day_visitors": 0,
+  "hot_days": 68,
+  "avg_index": 0.0
+ },
+ "폐차 지원금": {
+  "peak_last_year": "2025-12-15",
+  "peak_this_year": "2026-12-14",
+  "index": 0.0,
+  "est_peak_day_visitors": 0,
+  "hot_days": 68,
+  "avg_index": 0.0
+ },
+ "한파특보": {
+  "peak_last_year": "2025-12-15",
+  "peak_this_year": "2026-12-14",
+  "index": 0.0,
+  "est_peak_day_visitors": 0,
+  "hot_days": 68,
+  "avg_index": 0.0
+ }
+}

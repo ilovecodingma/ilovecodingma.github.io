@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-01 09:00",
+ "updated": "2027-01-01 10:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -13615,7 +13615,7 @@
    "expires": ""
   },
   {
-   "query": "연차 시기변경권과 대체",
+   "query": "연차 거절과 반차",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -13624,7 +13624,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/annual-leave-time-change-substitute-day-year-end-guide/",
-   "registered": "2026-12-09",
+   "registered": "2027-01-01",
    "expires": ""
   },
   {
@@ -16640,19 +16640,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/salary-withholding-tax-rate-adjust-80-120-percent-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
-   "query": "2027 최저임금 연차수당·해고예고수당 표",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/minimum-wage-2027-annual-leave-dismissal-pay-table/",
    "registered": "2026-12-11",
    "expires": ""
   },
