@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-01 15:00",
+ "updated": "2027-01-01 16:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -13953,19 +13953,6 @@
    "expires": ""
   },
   {
-   "query": "어린이보호구역 과태료·범칙금",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/school-zone-fine-penalty-children-protection-guide/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
    "query": "전기차 충전구역 주차 과태료",
    "tier": "장기",
    "signal": [
@@ -15955,7 +15942,7 @@
    "expires": ""
   },
   {
-   "query": "속도위반 과태료·범칙금·벌점표",
+   "query": "속도위반 과태료·범칙금·벌점",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -15964,7 +15951,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/speeding-fine-penalty-points-table-guide/",
-   "registered": "2026-12-10",
+   "registered": "2027-01-01",
    "expires": ""
   },
   {
@@ -19270,6 +19257,19 @@
    "expires": ""
   },
   {
+   "query": "공무원 시간외근무수당 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2027-01-01",
+   "expires": ""
+  },
+  {
    "query": "일반직 공무원 봉급 조회기",
    "tier": "장기",
    "signal": [
@@ -19426,6 +19426,19 @@
    "expires": ""
   },
   {
+   "query": "휴일·야간·연장수당 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2027-01-01",
+   "expires": ""
+  },
+  {
    "query": "연금저축·IRP 세액공제 계산기",
    "tier": "장기",
    "signal": [
@@ -19540,6 +19553,19 @@
    "status": "작성",
    "page": "/money/tools/unemployment/",
    "registered": "2026-12-28",
+   "expires": ""
+  },
+  {
+   "query": "보훈급여 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "/money/tools/veterans-benefit-calculator-2027/",
+   "registered": "2027-01-01",
    "expires": ""
   },
   {

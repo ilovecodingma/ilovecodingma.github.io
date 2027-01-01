@@ -5,6 +5,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 T, B = '/money/tools/', '/exam/bank/'
 # (주소·제목에 맞는 말, 있으면 빼는 말, 갈 곳, 설명, 단추 글)
 RULES = [
+ (r'civil-servant-overtime|공무원 시간외', r'', T+'civil-servant-overtime-pay-calculator-2027/', '직급과 야근한 날을 넣으면 한 달 수당이 나옵니다.', '내 시간외수당 계산하기'),
+ (r'휴일근로수당|야간수당|연장수당|overtime-night', r'공무원|군인|경찰|소방', T+'overtime-night-holiday-pay-calculator/', '시급이나 월급과 일한 시간을 넣으면 수당이 나옵니다.', '내 수당 계산하기'),
+ (r'보훈연금|보훈급여|veterans-benefit', r'시험|의료|기초연금', T+'veterans-benefit-calculator-2027/', '상이등급과 가족을 고르면 한 달 합계가 바로 나옵니다.', '내 보훈급여 계산하기'),
  (r'교사 호봉|교사 봉급|교원 봉급|teacher-(salary|pay)', r'임용|시험', T+'teacher-pay-step-calculator/', '호봉을 고르면 2027년 교사 봉급이 바로 나옵니다.', '내 호봉 봉급 보기'),
  (r'(경찰|소방)[^—]{0,12}(봉급|월급|호봉)', r'시험|채용|접수', T+'police-fire-pay-step-calculator/', '계급과 호봉을 고르면 2027년 봉급이 바로 나옵니다.', '내 계급 봉급 보기'),
  (r'(교정|공안)[^—]{0,12}(봉급|월급|호봉)', r'시험|채용|접수', T+'public-security-pay-step-calculator/', '계급과 호봉을 고르면 2027년 봉급이 바로 나옵니다.', '내 계급 봉급 보기'),

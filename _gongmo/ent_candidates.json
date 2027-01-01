@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01 14:30",
+ "at": "2027-01-01 15:30",
  "nitems": 515,
  "cands": [
   {
@@ -14,7 +14,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 56,
+   "n": 49,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -50,7 +50,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 32,
+   "n": 41,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -121,7 +121,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 27,
+   "n": 28,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -156,7 +156,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 21,
+   "n": 18,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -191,7 +191,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 19,
+   "n": 15,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -330,7 +330,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 18,
+   "n": 16,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -351,40 +351,6 @@
      "src": "동아일보",
      "title": "유재석, ‘2026 SBS 연예대상’ 대상 수상…“모든 순간이 감사”",
      "link": "https://sports.donga.com/ent/article/all/20261231/135296274/1"
-    }
-   ]
-  },
-  {
-   "kw": "남궁민",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 12,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231169000005"
-    },
-    {
-     "src": "동아일보",
-     "title": "남궁민, 남자 배우 최초 지상파 3사 대상 석권…26년 만의 대기록",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301397/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "남궁민, 고두심 이후 26년 만에 해냈다…지상파 3사 연기대상 석권",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294647.html"
-    },
-    {
-     "src": "뉴시스",
-     "title": "남궁민·장혁, KBS 연기대상 공동 수상…그랜드슬램·16년 만 영예(종합)",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932039"
     }
    ]
   },
@@ -491,6 +457,40 @@
    ]
   },
   {
+   "kw": "남궁민",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231169000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "남궁민, 남자 배우 최초 지상파 3사 대상 석권…26년 만의 대기록",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301397/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "남궁민, 고두심 이후 26년 만에 해냈다…지상파 3사 연기대상 석권",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294647.html"
+    },
+    {
+     "src": "뉴시스",
+     "title": "남궁민·장혁, KBS 연기대상 공동 수상…그랜드슬램·16년 만 영예(종합)",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932039"
+    }
+   ]
+  },
+  {
    "kw": "사과",
    "nsrc": 5,
    "srcs": [
@@ -500,7 +500,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 9,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -525,36 +525,70 @@
    ]
   },
   {
-   "kw": "최초",
+   "kw": "유재석",
    "nsrc": 5,
    "srcs": [
     "SBS",
+    "뉴시스",
     "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231001400005"
+    },
+    {
+     "src": "동아일보",
+     "title": "유재석, ‘2026 SBS 연예대상’ 대상 수상…“모든 순간이 감사”",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135296274/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'런닝맨·틈만 나면' 유재석 대상…SBS에서만 아홉 번째",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917316&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "'동갑내기' 유재석·김원희 티키타카…'틈만나면', 2주 연속 시즌 최고 시청률",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915746&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "연말",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
     "연합뉴스",
     "조선일보",
     "한겨레"
    ],
-   "n": 9,
+   "n": 8,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "남궁민, 남자 배우 최초 지상파 3사 대상 석권…26년 만의 대기록",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301397/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "리센느, MBC 연예대상 2관왕 ‘대세 입증’…비하인드 최초 공개",
-     "link": "https://sports.donga.com/ent/article/all/20261231/135296293/1"
+     "title": "박진영, 연말 콘서트 마쳐…\"환갑에 전성기 퍼포먼스 목표\"",
+     "link": "https://www.yna.co.kr/view/AKR20261227032900005"
     },
     {
      "src": "한겨레",
-     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
-     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
+     "title": "아이유, 연말 맞아 3억원 기부…올해만 9억원 나눔",
+     "link": "https://www.hani.co.kr/arti/culture/music/1294506.html"
+    },
+    {
+     "src": "SBS",
+     "title": "아이유, 연말 맞아 6곳에 총 3억 원 기부…올해만 9억 원 쾌척",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918263&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'4인 체제' 뉴진스, 자필로 연말 인사…민지 \"2027년도 최선 다할 것\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931326"
     }
    ]
   },
@@ -661,45 +695,11 @@
    ]
   },
   {
-   "kw": "유재석",
+   "kw": "위해",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231001400005"
-    },
-    {
-     "src": "동아일보",
-     "title": "유재석, ‘2026 SBS 연예대상’ 대상 수상…“모든 순간이 감사”",
-     "link": "https://sports.donga.com/ent/article/all/20261231/135296274/1"
-    },
-    {
-     "src": "SBS",
-     "title": "'런닝맨·틈만 나면' 유재석 대상…SBS에서만 아홉 번째",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917316&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "SBS",
-     "title": "'동갑내기' 유재석·김원희 티키타카…'틈만나면', 2주 연속 시즌 최고 시청률",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915746&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "연말",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
     "연합뉴스",
     "조선일보",
     "한겨레"
@@ -708,8 +708,81 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "박진영, 연말 콘서트 마쳐…\"환갑에 전성기 퍼포먼스 목표\"",
-     "link": "https://www.yna.co.kr/view/AKR20261227032900005"
+     "title": "개그맨 임우일, 결식아동 위해 지파운데이션에 1천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261231056600371"
+    },
+    {
+     "src": "동아일보",
+     "title": "딘딘, 위기 가정 위해 3000만 원 기부…새해부터 훈훈",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301600/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "은가은♥박현호, 어린 시절 집에 빨간 딱지…딸 위해 내 집 마련 결심 (살림남)",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301315/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "“목욕탕 청소일 아내 위해…” 건축 거장 김수근 움직인 사랑꾼의 학천탕",
+     "link": "https://www.hani.co.kr/arti/culture/travel/1294453.html"
+    }
+   ]
+  },
+  {
+   "kw": "에스파",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20270101037400005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘군인 가족’ 에스파 윈터, 생일에 2억 기부…순직·부상 군인 지원",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301701/1"
+    },
+    {
+     "src": "SBS",
+     "title": "산타 복장 무대로 SNS 화제…에스파, 'LEMONADE'로 통산 8번째 밀리언셀러",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918197&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "에스파 윈터, 생일 맞아 2억원 기부…호국장학재단·삼성서울병원",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932182"
+    }
+   ]
+  },
+  {
+   "kw": "맞아",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20270101037400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "김우빈, 올해도 새해 맞아 서울아산병원에 1억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20270101027800005"
     },
     {
      "src": "한겨레",
@@ -720,45 +793,6 @@
      "src": "SBS",
      "title": "아이유, 연말 맞아 6곳에 총 3억 원 기부…올해만 9억 원 쾌척",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918263&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'4인 체제' 뉴진스, 자필로 연말 인사…민지 \"2027년도 최선 다할 것\"",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931326"
-    }
-   ]
-  },
-  {
-   "kw": "장나라",
-   "nsrc": 5,
-   "srcs": [
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "진정한 파트너 된 장나라·김혜윤…'굿파트너2' 자체최고 시청률",
-     "link": "https://www.yna.co.kr/view/AKR20261227017400005"
-    },
-    {
-     "src": "동아일보",
-     "title": "장나라, 친부보다 김혜윤 택했다…피보다 진한 동맹 (굿파트너2)",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301654/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 장나라, '세월을 잊은 동안 미모' (SBS 연기대상)",
-     "link": "https://www.hankyung.com/article/202612314374H"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 장나라 '완벽한 미소'",
-     "link": "https://www.segye.com/newsView/20261231514605"
     }
    ]
   },
@@ -797,36 +831,36 @@
    ]
   },
   {
-   "kw": "에스파",
+   "kw": "최초",
    "nsrc": 5,
    "srcs": [
     "SBS",
-    "뉴시스",
     "동아일보",
     "연합뉴스",
-    "조선일보"
+    "조선일보",
+    "한겨레"
    ],
-   "n": 5,
+   "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[가요소식] 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20270101037400005"
+     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
+     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
     },
     {
      "src": "동아일보",
-     "title": "‘군인 가족’ 에스파 윈터, 생일에 2억 기부…순직·부상 군인 지원",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301701/1"
+     "title": "남궁민, 남자 배우 최초 지상파 3사 대상 석권…26년 만의 대기록",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301397/1"
     },
     {
-     "src": "SBS",
-     "title": "산타 복장 무대로 SNS 화제…에스파, 'LEMONADE'로 통산 8번째 밀리언셀러",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918197&plink=RSSLINK&cooper=RSSREADER"
+     "src": "동아일보",
+     "title": "리센느, MBC 연예대상 2관왕 ‘대세 입증’…비하인드 최초 공개",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135296293/1"
     },
     {
-     "src": "뉴시스",
-     "title": "에스파 윈터, 생일 맞아 2억원 기부…호국장학재단·삼성서울병원",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932182"
+     "src": "한겨레",
+     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
+     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
     }
    ]
   },
@@ -865,36 +899,36 @@
    ]
   },
   {
-   "kw": "복귀",
+   "kw": "장나라",
    "nsrc": 5,
    "srcs": [
-    "SBS",
-    "뉴시스",
+    "동아일보",
+    "세계일보",
     "연합뉴스",
     "조선일보",
-    "한겨레"
+    "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
-     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
+     "title": "진정한 파트너 된 장나라·김혜윤…'굿파트너2' 자체최고 시청률",
+     "link": "https://www.yna.co.kr/view/AKR20261227017400005"
     },
     {
-     "src": "한겨레",
-     "title": "가수 이소라, ‘정오의 희망곡’으로 17년 만에 MBC 라디오 디제이 복귀",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294122.html"
+     "src": "동아일보",
+     "title": "장나라, 친부보다 김혜윤 택했다…피보다 진한 동맹 (굿파트너2)",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301654/1"
     },
     {
-     "src": "SBS",
-     "title": "'4년 만의 복귀' 김래원, 야구로 승부수…'풀카운트' 2월 26일 첫 방송 확정",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919303&plink=RSSLINK&cooper=RSSREADER"
+     "src": "한국경제",
+     "title": "[포토+] 장나라, '세월을 잊은 동안 미모' (SBS 연기대상)",
+     "link": "https://www.hankyung.com/article/202612314374H"
     },
     {
-     "src": "뉴시스",
-     "title": "'복귀 시동' 가인 \"브아걸 유튜브 내가 하자고 해\"",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931185"
+     "src": "세계일보",
+     "title": "[포토] 장나라 '완벽한 미소'",
+     "link": "https://www.segye.com/newsView/20261231514605"
     }
    ]
   },
@@ -999,6 +1033,72 @@
    ]
   },
   {
+   "kw": "윤경호",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 13,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "윤경호, 10대 시절 사진 공개…이 정도면 실화 고증 (고딩형사)",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135296253/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 최대훈-소지섭-윤경호, '새해 복 많이 받으세양' (SBS 연기대상)",
+     "link": "https://www.hankyung.com/article/202612314372H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 윤경호 '깜찍한 볼하트'",
+     "link": "https://www.segye.com/newsView/20261231514921"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 최대훈-소지섭-윤경호 '완벽한 호흡'",
+     "link": "https://www.segye.com/newsView/20261231514895"
+    }
+   ]
+  },
+  {
+   "kw": "첫날",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20270101037400005"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] ITZY 류진, 새해 첫날 교통사고…‘고딩형사’ 무대인사 불참",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135302446/1"
+    },
+    {
+     "src": "SBS",
+     "title": "'데뷔 10년 차' 스트레이 키즈, 美 안방 거쳐 고척돔으로…새해 첫날 단독 공연",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919434&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "있지 류진, 새해 첫날 접촉사고…'고딩형사' 무대인사 불참",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932313"
+    }
+   ]
+  },
+  {
    "kw": "번째",
    "nsrc": 4,
    "srcs": [
@@ -1028,39 +1128,6 @@
      "src": "SBS",
      "title": "산타 복장 무대로 SNS 화제…에스파, 'LEMONADE'로 통산 8번째 밀리언셀러",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918197&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "위해",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "개그맨 임우일, 결식아동 위해 지파운데이션에 1천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261231056600371"
-    },
-    {
-     "src": "동아일보",
-     "title": "딘딘, 위기 가정 위해 3000만 원 기부…새해부터 훈훈",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301600/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "은가은♥박현호, 어린 시절 집에 빨간 딱지…딸 위해 내 집 마련 결심 (살림남)",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301315/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "임우일, 결식아동을 위해 1000만원 기부…누적 3000만원",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931139"
     }
    ]
   },
@@ -1098,6 +1165,39 @@
    ]
   },
   {
+   "kw": "무대인사",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "있지 류진, 접촉사고로 무대인사 불참…\"크게 다치진 않아\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101042600005"
+    },
+    {
+     "src": "동아일보",
+     "title": "[공식] ITZY 류진, 새해 첫날 교통사고…‘고딩형사’ 무대인사 불참",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135302446/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "있지 류진, 새해 첫날 접촉사고…'고딩형사' 무대인사 불참",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932313"
+    },
+    {
+     "src": "조선일보",
+     "title": "[사진]금동현, '고딩형사' 무대인사 왔어요",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2027/01/01/MEYGEMJQGA3DGMDFMEYWKZDGGI/"
+    }
+   ]
+  },
+  {
    "kw": "연속",
    "nsrc": 4,
    "srcs": [
@@ -1131,79 +1231,79 @@
    ]
   },
   {
-   "kw": "베스티",
+   "kw": "음악",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
     "연합뉴스",
     "조선일보",
-    "한국경제"
+    "한겨레"
    ],
    "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "[가요소식] 베스티, '연애의 조건' 역주행에 유튜브 월간 시청자 2억명",
-     "link": "https://www.yna.co.kr/view/AKR20261231075500005"
+     "title": "음악 권리자 단체들, 쿠팡플레이에 사용료 정산 촉구",
+     "link": "https://www.yna.co.kr/view/AKR20261230084600005"
     },
     {
      "src": "연합뉴스",
-     "title": "베스티 측 \"'연애의 조건' 음원 해외 무단유통 정황…법적대응\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230093800005"
+     "title": "윤항기, 후배들과 67년 음악 인생 집대성…\"나는 행복합니다!\"",
+     "link": "https://www.yna.co.kr/view/AKR20261230079100005"
     },
     {
-     "src": "한국경제",
-     "title": "[포토+] 베스티 강혜연-다혜, '눈부신 미모에 시선강탈' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612309572H"
+     "src": "한겨레",
+     "title": "베토벤 서거 200주기…새해 클래식 무대, 그의 음악 재조명 한다",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294566.html"
     },
     {
-     "src": "뉴시스",
-     "title": "'역주행' 베스티, 유튜브 월간 시청자 2억명 돌파",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931627"
+     "src": "한겨레",
+     "title": "가수·연주자 절반 “AI 음악 확산으로 수입 줄어들 것”",
+     "link": "https://www.hani.co.kr/arti/culture/music/1294118.html"
     }
    ]
   },
   {
-   "kw": "방탄소년",
+   "kw": "류진",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
+    "연합뉴스",
     "조선일보"
    ],
-   "n": 6,
+   "n": 5,
    "headlines": [
     {
+     "src": "연합뉴스",
+     "title": "있지 류진, 접촉사고로 무대인사 불참…\"크게 다치진 않아\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101042600005"
+    },
+    {
      "src": "동아일보",
-     "title": "방탄소년단, 완전체로 맞은 새해…“함께하고 싶은 순간 많아”",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301242/1"
-    },
-    {
-     "src": "SBS",
-     "title": "방탄소년단, 올해만 483만 관객 동원…30개 도시 77회 전석 매진 대기록",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917972&plink=RSSLINK&cooper=RSSREADER"
+     "title": "[공식] ITZY 류진, 새해 첫날 교통사고…‘고딩형사’ 무대인사 불참",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135302446/1"
     },
     {
      "src": "뉴시스",
-     "title": "방탄소년단, 2027년 새해 인사…\"더 많은 추억 만들길\"",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932093"
+     "title": "있지 류진, 새해 첫날 접촉사고…'고딩형사' 무대인사 불참",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932313"
     },
     {
-     "src": "뉴시스",
-     "title": "방탄소년단 '더 시티 아리랑' 싱가포르 마무리…명소 15곳 붉은빛 점등",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931016"
+     "src": "조선일보",
+     "title": "[사진]교통사고로 류진 불참한 '고딩형사' 무대인사",
+     "link": "https://www.chosun.com/entertainments/entertain_photo/2027/01/01/MY3WCMLDMI4TMMZYHA3TQMTBMM/"
     }
    ]
   },
   {
-   "kw": "맞아",
+   "kw": "생일",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
+    "동아일보",
     "연합뉴스",
-    "한겨레"
+    "조선일보"
    ],
    "n": 5,
    "headlines": [
@@ -1213,24 +1313,24 @@
      "link": "https://www.yna.co.kr/view/AKR20270101037400005"
     },
     {
-     "src": "연합뉴스",
-     "title": "김우빈, 올해도 새해 맞아 서울아산병원에 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20270101027800005"
+     "src": "동아일보",
+     "title": "김경민, 오늘(1일) 생일… ‘트롯픽’ 이벤트 주인공",
+     "link": "https://sports.donga.com/ent/article/all/20261229/135281218/1"
     },
     {
-     "src": "한겨레",
-     "title": "아이유, 연말 맞아 3억원 기부…올해만 9억원 나눔",
-     "link": "https://www.hani.co.kr/arti/culture/music/1294506.html"
+     "src": "뉴시스",
+     "title": "에스파 윈터, 생일 맞아 2억원 기부…호국장학재단·삼성서울병원",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932182"
     },
     {
-     "src": "SBS",
-     "title": "아이유, 연말 맞아 6곳에 총 3억 원 기부…올해만 9억 원 쾌척",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918263&plink=RSSLINK&cooper=RSSREADER"
+     "src": "조선일보",
+     "title": "[공식] 에스파 윈터, 1월 1일 생일 맞아 2억 기부…새해 따뜻하게 물들였다",
+     "link": "https://www.chosun.com/entertainments/music/2027/01/01/MI2DSZBSGJQWGODBGJSWCMRYGQ/"
     }
    ]
   },
   {
-   "kw": "김우빈",
+   "kw": "윈터",
    "nsrc": 4,
    "srcs": [
     "뉴시스",
@@ -1242,122 +1342,23 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "김우빈, 올해도 새해 맞아 서울아산병원에 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20270101027800005"
+     "title": "[가요소식] 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20270101037400005"
     },
     {
      "src": "동아일보",
-     "title": "김우빈, 새해 첫날부터 1억 원 기부…14년째 선행",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301609/1"
+     "title": "‘군인 가족’ 에스파 윈터, 생일에 2억 기부…순직·부상 군인 지원",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301701/1"
     },
     {
      "src": "뉴시스",
-     "title": "김우빈, 새해도 서울아산병원에 1억원 기부…14년째 선행",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932048"
+     "title": "에스파 윈터, 생일 맞아 2억원 기부…호국장학재단·삼성서울병원",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932182"
     },
     {
      "src": "조선일보",
-     "title": "[공식] 김우빈, 2027년 새해 첫날부터 전한 온기…서울아산병원에 1억 기부",
-     "link": "https://www.chosun.com/entertainments/enter_general/2027/01/01/GQ3TQMRZGRSDQM3BGVQTSNTBHA/"
-    }
-   ]
-  },
-  {
-   "kw": "둠스데이",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
-     "link": "https://www.yna.co.kr/view/AKR20270101026000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'둠스데이'·'듄 3'에 도전하는 '실조찬'…연초 극장가 격돌",
-     "link": "https://www.yna.co.kr/view/AKR20261231080700005"
-    },
-    {
-     "src": "세계일보",
-     "title": "‘어벤져스: 둠스데이’ 개봉 17일 만에 500만명 돌파… 2026년 개봉작 5번째",
-     "link": "https://www.segye.com/newsView/20270101504982"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'어벤져스: 둠스데이', 새해 첫날 누적관객 500만 돌파",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932049"
-    }
-   ]
-  },
-  {
-   "kw": "김부장",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "소지섭, '김부장'으로 첫 SBS 연기대상…\"배우 인생의 정점\"",
-     "link": "https://www.yna.co.kr/view/AKR20270101003400005"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 최대훈-소지섭-윤경호 '김부장'",
-     "link": "https://www.segye.com/newsView/20261231514412"
-    },
-    {
-     "src": "SBS",
-     "title": "\"정말 받고 싶었다\" 소지섭, 데뷔 30년 만에 첫 SBS 연기대상…'김부장' 8관왕 영예[종합]",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919321&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "조선일보",
-     "title": "[종합] \"오늘 만큼은 정말 받고 싶었다\"…'김부장' 소지섭, 데뷔 30년 만에 첫 대상 트로피",
-     "link": "https://www.chosun.com/entertainments/broadcast/2027/01/01/GRSTSMRVGMZDKNLCMIYTAOLDGA/"
-    }
-   ]
-  },
-  {
-   "kw": "예능",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[방송소식] MBN 신년 예능 '무한리필 선수촌'…안정환·김남일 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261231070800005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "부모 생업에 도전하는 전소미·김민경…tvN 예능 '열혈바지사장'",
-     "link": "https://www.yna.co.kr/view/AKR20261229061900005"
-    },
-    {
-     "src": "동아일보",
-     "title": "딘딘, 예능 최우수상 이어 3000만 원 기부…선행으로 새해맞이",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301247/1"
-    },
-    {
-     "src": "SBS",
-     "title": "'차티시에'부터 '석길여'까지…연기·예능·광고 꽉 잡은 차승원, 2027년도 쉼 없다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917868&plink=RSSLINK&cooper=RSSREADER"
+     "title": "[공식] 에스파 윈터, 1월 1일 생일 맞아 2억 기부…새해 따뜻하게 물들였다",
+     "link": "https://www.chosun.com/entertainments/music/2027/01/01/MI2DSZBSGJQWGODBGJSWCMRYGQ/"
     }
    ]
   }
