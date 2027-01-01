@@ -34,7 +34,7 @@ FAMILIES = {
     'carework': ('요양보호사', ['care-worker-'], []),
     'korcham': ('컴퓨터활용능력', ['korcham-'], ['korcham-computer-2']),
     'gumjeong': ('검정고시', ['gumjeong-'], ['gumjeong-social-basic']),
-    'itcert': ('ADsP·SQLD·AWS·리눅스', [], ['adsp-basic', 'sqld-basic', 'aws-clf-basic', 'linux-network-basic']),
+    'itcert': ('ADsP·SQLD·AWS·리눅스', ['sqld-', 'adsp-'], ['adsp-basic', 'sqld-basic', 'aws-clf-basic', 'linux-network-basic']),
     'ncs': ('NCS·GSAT 취업시험', [], ['ncs-communication', 'ncs-numerical', 'gsat-style-reasoning']),
     'driver': ('운전면허 필기', [], ['driver-license-written', 'driver-road-traffic-law', 'driver-safe-driving-first-aid', 'driver-signs-markings', 'driver-class1-extra']),
     'laborexam': ('근로기준법·노무', [], ['labor-standards-basic']),

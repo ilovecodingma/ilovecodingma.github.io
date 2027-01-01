@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-02 05:00",
+ "updated": "2027-01-02 06:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -12146,7 +12146,7 @@
    "expires": ""
   },
   {
-   "query": "운전경력 인정 신청",
+   "query": "자동차보험 운전경력 인정",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -12155,7 +12155,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/car-insurance-driving-career-recognition-apply/",
-   "registered": "2026-12-29",
+   "registered": "2027-01-02",
    "expires": ""
   },
   {
@@ -12182,19 +12182,6 @@
    "status": "작성",
    "page": "/money/guide/unemployment-apply-online-steps/",
    "registered": "2026-12-29",
-   "expires": ""
-  },
-  {
-   "query": "자동차보험 자녀 경력인정",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/car-insurance-driving-record-child-retroactive/",
-   "registered": "2026-11-10",
    "expires": ""
   },
   {
@@ -19202,6 +19189,19 @@
    "status": "작성",
    "page": "/money/tools/civil-servant-pay-step-calculator/",
    "registered": "2026-12-15",
+   "expires": ""
+  },
+  {
+   "query": "장애인 고용부담금 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2027-01-02",
    "expires": ""
   },
   {

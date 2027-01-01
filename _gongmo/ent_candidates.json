@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02 04:30",
+ "at": "2027-01-02 05:30",
  "nitems": 487,
  "cands": [
   {
@@ -262,7 +262,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 18,
+   "n": 17,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -1025,7 +1025,7 @@
    ]
   },
   {
-   "kw": "접촉사고",
+   "kw": "있지",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1091,7 +1091,7 @@
    ]
   },
   {
-   "kw": "있지",
+   "kw": "접촉사고",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1157,39 +1157,6 @@
    ]
   },
   {
-   "kw": "많은",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
-     "link": "https://www.yna.co.kr/view/AKR20270101031800005"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "돈스파이크 “내 잘못으로 많은 것 잃어…조금씩 더 나은사람 되겠다”",
-     "link": "https://biz.heraldcorp.com/article/10985161"
-    },
-    {
-     "src": "SBS",
-     "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919439&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "방탄소년단, 2027년 새해 인사…\"더 많은 추억 만들길\"",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932093"
-    }
-   ]
-  },
-  {
    "kw": "추억",
    "nsrc": 4,
    "srcs": [
@@ -1209,6 +1176,39 @@
      "src": "세계일보",
      "title": "가수 비, 미얀마 공연 논란에 “순수 민간문화 행사… 추억 전하려 해”",
      "link": "https://www.segye.com/newsView/20270101505256"
+    },
+    {
+     "src": "SBS",
+     "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919439&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "방탄소년단, 2027년 새해 인사…\"더 많은 추억 만들길\"",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932093"
+    }
+   ]
+  },
+  {
+   "kw": "많은",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "헤럴드경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101031800005"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "돈스파이크 “내 잘못으로 많은 것 잃어…조금씩 더 나은사람 되겠다”",
+     "link": "https://biz.heraldcorp.com/article/10985161"
     },
     {
      "src": "SBS",

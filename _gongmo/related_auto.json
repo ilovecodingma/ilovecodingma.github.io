@@ -6,7 +6,6 @@
 ],
 "nps-pension-age": [
 "nps-pension-increase-2027",
-"youth-monthly-rent-local-support-2026",
 "retirement-age-extension-status-pension-wage-guide"
 ],
 "no-rank-subscription": [
@@ -138,8 +137,8 @@
 "nhis-eligibility-certificate-issue"
 ],
 "dismissal-notice-allowance-claim": [
-"business-suspension-allowance-claim",
-"severance-calculation-3-months-average-wage"
+"severance-calculation-3-months-average-wage",
+"business-suspension-allowance-claim"
 ],
 "payslip-issuance-obligation-check": [
 "four-insurance-loss-report-late-cancel",
@@ -152,9 +151,7 @@
 "national-scholarship-income-bracket-lookup-payment-date",
 "regional-private-univ-talent-scholarship-2027"
 ],
-"minor-injury-future-treatment-cost-reform": [
-"car-insurance-driving-record-child-retroactive"
-],
+"minor-injury-future-treatment-cost-reform": [],
 "account-seizure-release-tax-arrears-notice": [],
 "retirement-income-tax-calculation-irp-reduction": [
 "severance-calculation-3-months-average-wage",
@@ -447,9 +444,6 @@
 "employment-insurance-nonenrollment-report-retroactive",
 "illness-resignation-unemployment-benefit"
 ],
-"car-insurance-driving-record-child-retroactive": [
-"minor-injury-future-treatment-cost-reform"
-],
 "vat-filing-deadline-missed-penalty": [
 "exempt-business-status-report-feb-10",
 "simplified-payment-statement-wage-monthly-2027-01-guide",
@@ -594,7 +588,8 @@
 "nurse-national-exam-2027-schedule": [
 "doctor-pharmacist-national-exam-2027-schedule",
 "nursing-civil-servant-2027-exam-schedule-quota-guide",
-"bar-exam-2027-16th-schedule-guide"
+"bar-exam-2027-16th-schedule-guide",
+"care-worker-2027-exam-schedule"
 ],
 "care-worker-2027-exam-schedule": [
 "toeic-speaking-2027-january-february-schedule-guide",
@@ -768,9 +763,9 @@
 ],
 "topik-exam-day-timetable-id-score-validity-guide": [
 "toeic-speaking-2027-january-february-schedule-guide",
-"bar-exam-2027-16th-schedule-guide",
-"doctor-pharmacist-national-exam-2027-schedule",
 "jpt-2027-test-schedule-guide",
+"doctor-pharmacist-national-exam-2027-schedule",
+"bar-exam-2027-16th-schedule-guide",
 "social-worker-1st-grade-2027-exam-schedule"
 ],
 "jlpt-2026-second-exam-score-release-passing-criteria-guide": [
@@ -854,8 +849,8 @@
 ],
 "labor-attorney-administrative-agent-2027-exam-schedule-guide": [
 "gtelp-2027-january-february-test-schedule-guide",
-"industrial-safety-engineer-2027-exam-schedule-guide",
-"cpa-2027-first-exam-application-jan-7-19-guide"
+"cpa-2027-first-exam-application-jan-7-19-guide",
+"industrial-safety-engineer-2027-exam-schedule-guide"
 ],
 "registration-license-tax-2027-january": [
 "simplified-taxpayer-under-48m-vat-still-file-jan-25-2027-guide",
@@ -931,10 +926,9 @@
 "pet-behavior-instructor-exam-schedule-2027": [
 "info-processing-engineer-2027-schedule-guide",
 "pet-law-changes-2027-calendar-feb-7-oct-28",
-"driving-civil-servant-2027-exam-subjects-schedule",
 "social-worker-1st-qualification-2nd-grade-experience-2080-hours-guide",
-"nursing-civil-servant-2027-exam-schedule-quota-guide",
-"industrial-safety-engineer-2027-exam-schedule-guide"
+"driving-civil-servant-2027-exam-subjects-schedule",
+"nursing-civil-servant-2027-exam-schedule-quota-guide"
 ],
 "self-employed-freelancer-childcare-allowance-2027": [],
 "severe-disability-dependent-rule-abolished-2027": [
@@ -1002,7 +996,7 @@
 "topik-exam-day-timetable-id-score-validity-guide",
 "care-worker-2027-exam-schedule",
 "nurse-national-exam-2027-schedule",
-"toeic-speaking-2027-january-february-schedule-guide"
+"master-craftsman-2027-81st-exam-schedule-guide"
 ],
 "daeip-2028-susi-jeongsi-schedule-table-guide": [
 "jeongsi-2027-recruitment-quota-guide",
@@ -1097,6 +1091,7 @@
 "youth-jeonse-wolse-combined-guarantee-2027": [
 "jeonse-vs-wolse",
 "youth-opportunity-fund-job-prep-loan-2027",
+"youth-monthly-rent-local-support-2026",
 "health-insurance-premium-calc",
 "wolse-tax-credit"
 ],
@@ -1186,7 +1181,6 @@
 "civil-servant-initial-step-career-recognition-2027-guide": [
 "public-institution-relocation-2nd-round-dec-23",
 "teacher-pay-2027-salary-table",
-"car-insurance-driving-career-recognition-apply",
 "civil-servant-pay-2027-schedule"
 ],
 "civil-servant-pay-day-prorated-absence-deduction-2027-guide": [
@@ -1200,8 +1194,8 @@
 ],
 "basic-pension-asset-basic-property-financial-2027-guide": [
 "severe-disability-dependent-rule-abolished-2027",
-"disability-pension-2027-amount",
-"basic-livelihood-car-asset-criteria-2027"
+"basic-livelihood-car-asset-criteria-2027",
+"disability-pension-2027-amount"
 ],
 "basic-pension-1962-born-apply-2027-month-table": [
 "child-allowance-livelihood-benefit-payment-dates-2027-calendar",
@@ -1272,7 +1266,8 @@
 ],
 "industrial-insurance-prevention-rate-risk-assessment-discount": [
 "employment-insurance-rate-2027-business-size-table",
-"industrial-accident-benefit-payment-certificate"
+"industrial-accident-benefit-payment-certificate",
+"car-tax-annual-prepay-january-2027-discount"
 ],
 "police-firefighter-recruit-physical-standard-vision-blood-pressure-guide": [
 "police-fire-rank-promotion-bonggeup-gap-2026",
@@ -1355,10 +1350,10 @@
 "youth-culture-pass-2027": [
 "transit-card-compare",
 "minsaeng-support-fund-2027-latest-status",
-"youth-tomorrow-savings-2027-35000-recruit",
-"livelihood-benefit-separate-payment-young-20s",
 "isolated-youth-support",
-"youth-monthly-rent-local-support-2026"
+"youth-monthly-rent-local-support-2026",
+"youth-tomorrow-savings-2027-35000-recruit",
+"livelihood-benefit-separate-payment-young-20s"
 ],
 "jeongsi-2027-baechipyo-how-to-read": [
 "snu-jeongsi-2027-schedule-score-formula-guide",
@@ -1386,12 +1381,12 @@
 ],
 "driving-civil-servant-2027-exam-subjects-schedule": [
 "nursing-civil-servant-2027-exam-schedule-quota-guide",
-"military-civilian-2027-exam-schedule-guide"
+"military-civilian-2027-exam-schedule-guide",
+"pet-behavior-instructor-exam-schedule-2027"
 ],
 "nursing-civil-servant-2027-exam-schedule-quota-guide": [
 "driving-civil-servant-2027-exam-subjects-schedule",
-"info-processing-engineer-2027-schedule-guide",
-"pet-behavior-instructor-exam-schedule-2027"
+"info-processing-engineer-2027-schedule-guide"
 ],
 "military-civilian-pay-2027-salary-table": [
 "civil-servant-pay-2027-salary-table-all-occupations",
