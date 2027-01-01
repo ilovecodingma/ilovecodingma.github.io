@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-01 14:00",
+ "updated": "2027-01-01 15:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -10157,19 +10157,6 @@
    "expires": ""
   },
   {
-   "query": "주민등록번호 변경 신청",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/resident-number-change-application/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "등기부 보는 법",
    "tier": "장기",
    "signal": [
@@ -17515,7 +17502,7 @@
    "expires": ""
   },
   {
-   "query": "개명신고 가족관계등록",
+   "query": "개명신고·주민등록번호 변경",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -17524,7 +17511,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/name-change-report-1month-family-register-passport-guide/",
-   "registered": "2026-12-11",
+   "registered": "2027-01-01",
    "expires": ""
   },
   {
