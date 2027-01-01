@@ -5,6 +5,14 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 T, B = '/money/tools/', '/exam/bank/'
 # (주소·제목에 맞는 말, 있으면 빼는 말, 갈 곳, 설명, 단추 글)
 RULES = [
+ (r'^(nps|civil-servant)-pension-increase|^nhis-dependent-registration', r'', T+'pension-increase-calculator-2027/', '지금 받는 연금을 넣으면 2027년 금액과 피부양자 기준 초과 여부가 나옵니다.', '오른 연금 계산하기'),
+ (r'^teacher-exam-2027-(schedule|secondary|first)', r'', T+'teacher-pay-step-calculator/', '발령 뒤 받을 봉급을 호봉별로 볼 수 있습니다.', '첫 호봉 봉급 보기'),
+ (r'^civil-servant-allowance-2027', r'', T+'civil-servant-overtime-pay-calculator-2027/', '직급과 야근한 날을 넣으면 한 달 수당이 나옵니다.', '내 시간외수당 계산하기'),
+ (r'^(civil-servant-field-worker|police-officer-2026-second-final)', r'', T+'police-fire-pay-step-calculator/', '계급과 호봉을 고르면 2027년 봉급이 바로 나옵니다.', '내 계급 봉급 보기'),
+ (r'^(military-civilian-pay|civil-servant-pay-day|civil-servant-annual-(leave|pay))', r'', T+'civil-servant-pay-step-calculator/', '직급과 호봉을 고르면 2027년 봉급과 수당이 바로 나옵니다.', '내 호봉 봉급 보기'),
+ (r'^police-firefighter-recruit-physical', r'', B+'police-science-basic/', '경찰학 기본 문제를 바로 풀어 볼 수 있습니다.', '경찰학 문제 풀기'),
+ (r'산업안전기사', r'', B+'industrial-safety-law-basic/', '산업안전보건법 기준을 문제로 바로 확인할 수 있습니다.', '산업안전 법규 문제 풀기'),
+ (r'^national-technical-qualification', r'', B+'engineer-info-processing-basic/', '정보처리기사 필기 개념을 문제로 바로 확인할 수 있습니다.', '정보처리기사 문제 풀기'),
  (r'civil-servant-overtime|공무원 시간외', r'', T+'civil-servant-overtime-pay-calculator-2027/', '직급과 야근한 날을 넣으면 한 달 수당이 나옵니다.', '내 시간외수당 계산하기'),
  (r'휴일근로수당|야간수당|연장수당|overtime-night', r'공무원|군인|경찰|소방', T+'overtime-night-holiday-pay-calculator/', '시급이나 월급과 일한 시간을 넣으면 수당이 나옵니다.', '내 수당 계산하기'),
  (r'보훈연금|보훈급여|veterans-benefit', r'시험|의료|기초연금', T+'veterans-benefit-calculator-2027/', '상이등급과 가족을 고르면 한 달 합계가 바로 나옵니다.', '내 보훈급여 계산하기'),

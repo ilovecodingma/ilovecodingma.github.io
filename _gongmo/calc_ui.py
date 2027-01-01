@@ -96,7 +96,7 @@ HUB = [('월급·근로', [('salary', '세금과 4대보험을 뺀 한 달 실�
        ('세금', [('year-end-tax-settlement-calculator-2026', '돌려받을 세금과 더 낼 세금'), ('income-tax-bracket-calculator', '과세표준별 세율과 세액'), ('capital-gains-tax-calculator-2027', '집·분양권·땅을 팔 때 세금'), ('gift-tax-calculator-2026', '관계별 공제와 증여세'), ('property-tax-calculator-2027', '공시가격으로 7월·9월 납부액 계산'),
                ('car-tax-prepay-discount-calculator', '연납으로 줄어드는 자동차세'), ('hometown-donation-tax-credit-calculator', '세액공제액과 답례품 한도'), ('pension', '연금저축과 IRP로 돌려받는 세금'), ('dividend', '고배당 기업 배당의 분리과세 세금'), ('stocktax', '주식을 팔 때 내는 거래세')]),
        ('대출·환전', [('loan', '상환 방식과 금리별 월 상환액·총이자'), ('fx', '환율 우대를 반영해 받는 외화')]),
-       ('복지·생활', [('median-income-2027-calculator', '가구원 수별 복지 급여 기준'), ('veterans-benefit-calculator-2027', '상이등급과 가족으로 한 달 보훈급여 합계'), ('zodiac-samjae-2027-calculator', '출생연도로 띠와 2027년 삼재 확인')])]
+       ('복지·생활', [('pension-increase-calculator-2027', '국민·공무원·군인연금의 2027년 월액과 피부양자 기준'), ('median-income-2027-calculator', '가구원 수별 복지 급여 기준'), ('veterans-benefit-calculator-2027', '상이등급과 가족으로 한 달 보훈급여 합계'), ('zodiac-samjae-2027-calculator', '출생연도로 띠와 2027년 삼재 확인')])]
 
 def hub(names):
     """names: {slug: 이름}. 묶음에 없는 새 계산기는 맨 끝에 붙인다"""

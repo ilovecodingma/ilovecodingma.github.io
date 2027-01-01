@@ -1,6 +1,6 @@
 {
- "at": "2027-01-01 16:30",
- "nitems": 514,
+ "at": "2027-01-01 17:30",
+ "nitems": 516,
  "cands": [
   {
    "kw": "연기대상",
@@ -14,7 +14,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 51,
+   "n": 49,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -33,7 +33,7 @@
     },
     {
      "src": "한겨레",
-     "title": "남궁민, 고두심 이후 26년 만에 해냈다…지상파 3사 연기대상 석권",
+     "title": "남궁민, 지상파 3사 연기대상 석권…고두심 이후 26년 만에 해냈다",
      "link": "https://www.hani.co.kr/arti/culture/culture_general/1294647.html"
     }
    ]
@@ -50,7 +50,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 40,
+   "n": 39,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -156,7 +156,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 19,
+   "n": 20,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -216,6 +216,76 @@
    ]
   },
   {
+   "kw": "데뷔",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 11,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 라잇썸, 데뷔 첫 일본 쇼케이스…\"팬 없었다면 불가능\"",
+     "link": "https://www.yna.co.kr/view/AKR20261229130000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "걸스데이·'미스트롯' 출신…여성 밴드 한강시스터즈 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261228083700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "SM 신인 보이그룹 익스틴스, 내년 1월 11일 데뷔",
+     "link": "https://www.yna.co.kr/view/AKR20261228038800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "김연자, 중3 때 무단결석으로 정학…15세에 가수 데뷔 (전현무계획5)",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301503/1"
+    }
+   ]
+  },
+  {
+   "kw": "아이유",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "헤럴드경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "아이유, 사랑의달팽이 등 6곳에 3억원 기부…올해 누적 9억원",
+     "link": "https://www.yna.co.kr/view/AKR20261231104100005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261230178100005"
+    },
+    {
+     "src": "한겨레",
+     "title": "아이유, 연말 맞아 3억원 기부…올해만 9억원 나눔",
+     "link": "https://www.hani.co.kr/arti/culture/music/1294506.html"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "아이유 신곡 ‘굿 걸 레시피’ KBS 부적격 판정…컴백 앞뒀는데 왜?",
+     "link": "https://biz.heraldcorp.com/article/10984736"
+    }
+   ]
+  },
+  {
    "kw": "논란에",
    "nsrc": 6,
    "srcs": [
@@ -247,41 +317,6 @@
      "src": "세계일보",
      "title": "가수 비, 미얀마 공연 논란에 “순수 민간문화 행사… 추억 전하려 해”",
      "link": "https://www.segye.com/newsView/20270101505256"
-    }
-   ]
-  },
-  {
-   "kw": "아이유",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한겨레",
-    "헤럴드경제"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "아이유, 사랑의달팽이 등 6곳에 3억원 기부…올해 누적 9억원",
-     "link": "https://www.yna.co.kr/view/AKR20261231104100005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261230178100005"
-    },
-    {
-     "src": "한겨레",
-     "title": "아이유, 연말 맞아 3억원 기부…올해만 9억원 나눔",
-     "link": "https://www.hani.co.kr/arti/culture/music/1294506.html"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "아이유 신곡 ‘굿 걸 레시피’ KBS 부적격 판정…컴백 앞뒀는데 왜?",
-     "link": "https://biz.heraldcorp.com/article/10984736"
     }
    ]
   },
@@ -345,13 +380,47 @@
     },
     {
      "src": "한겨레",
-     "title": "남궁민, 고두심 이후 26년 만에 해냈다…지상파 3사 연기대상 석권",
+     "title": "남궁민, 지상파 3사 연기대상 석권…고두심 이후 26년 만에 해냈다",
      "link": "https://www.hani.co.kr/arti/culture/culture_general/1294647.html"
     },
     {
      "src": "헤럴드경제",
      "title": "아이유, 6년 만에 지상파 음악방송 출연키로",
      "link": "https://biz.heraldcorp.com/article/10984688"
+    }
+   ]
+  },
+  {
+   "kw": "결혼",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 19,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "배우 박병은, 교제하던 연인과 내년 3월 결혼",
+     "link": "https://www.yna.co.kr/view/AKR20261230032700005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘솔로지옥3’ 유시은♥농구선수 이관희, 결혼 발표 “평생 함께할 인연” [DA이슈]",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135302926/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "허경환, 결혼·2세 소식 유재석에게 가장 먼저 알려…동기도 발표 1분 전 알았다 (놀뭐)",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135302811/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "허경환 결혼+2세 소식…박영진 “1분 전 알았다” 비화 (놀뭐)",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135302344/1"
     }
    ]
   },
@@ -365,7 +434,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 16,
+   "n": 15,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -386,74 +455,6 @@
      "src": "동아일보",
      "title": "유재석, ‘2026 SBS 연예대상’ 대상 수상…“모든 순간이 감사”",
      "link": "https://sports.donga.com/ent/article/all/20261231/135296274/1"
-    }
-   ]
-  },
-  {
-   "kw": "결혼",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 16,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "배우 박병은, 교제하던 연인과 내년 3월 결혼",
-     "link": "https://www.yna.co.kr/view/AKR20261230032700005"
-    },
-    {
-     "src": "동아일보",
-     "title": "허경환, 결혼·2세 소식 유재석에게 가장 먼저 알려…동기도 발표 1분 전 알았다 (놀뭐)",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135302811/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "허경환 결혼+2세 소식…박영진 “1분 전 알았다” 비화 (놀뭐)",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135302344/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "박병은, 50세에 장가간다…내년 3월 결혼",
-     "link": "https://www.hankyung.com/article/2026123001087"
-    }
-   ]
-  },
-  {
-   "kw": "데뷔",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 라잇썸, 데뷔 첫 일본 쇼케이스…\"팬 없었다면 불가능\"",
-     "link": "https://www.yna.co.kr/view/AKR20261229130000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "걸스데이·'미스트롯' 출신…여성 밴드 한강시스터즈 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261228083700005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "SM 신인 보이그룹 익스틴스, 내년 1월 11일 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261228038800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "김연자, 중3 때 무단결석으로 정학…15세에 가수 데뷔 (전현무계획5)",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301503/1"
     }
    ]
   },
@@ -492,40 +493,6 @@
    ]
   },
   {
-   "kw": "남궁민",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 8,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231169000005"
-    },
-    {
-     "src": "동아일보",
-     "title": "남궁민, 남자 배우 최초 지상파 3사 대상 석권…26년 만의 대기록",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301397/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "남궁민, 고두심 이후 26년 만에 해냈다…지상파 3사 연기대상 석권",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294647.html"
-    },
-    {
-     "src": "뉴시스",
-     "title": "남궁민·장혁, KBS 연기대상 공동 수상…그랜드슬램·16년 만 영예(종합)",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932039"
-    }
-   ]
-  },
-  {
    "kw": "유재석",
    "nsrc": 5,
    "srcs": [
@@ -535,7 +502,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 8,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -560,75 +527,41 @@
    ]
   },
   {
-   "kw": "이상민",
+   "kw": "사과",
    "nsrc": 5,
    "srcs": [
     "SBS",
     "뉴시스",
     "동아일보",
-    "조선일보",
-    "헤럴드경제"
+    "연합뉴스",
+    "조선일보"
    ],
    "n": 8,
    "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "배우 외모 혹평한 美 유명 소설가, '엄마의 반격'에 결국 사과",
+     "link": "https://www.yna.co.kr/view/AKR20261231052100009"
+    },
+    {
+     "src": "동아일보",
+     "title": "김연경, 작전판까지 집어 던지더니 결국 사과…“미친놈처럼 나오더라”",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301529/1"
+    },
     {
      "src": "동아일보",
      "title": "[전문] 이혜영, 이상민 ‘40억 빚 대납’ 발언 사과…“거짓말 취급에 상처”",
      "link": "https://sports.donga.com/ent/article/all/20261231/135297576/1"
     },
     {
-     "src": "헤럴드경제",
-     "title": "이혜영 ‘이상민 빚 대위변제 주장’ 이런 속사정 있었다…“내 재산, 이상민 빚 갚는 데 실제 사용돼”",
-     "link": "https://biz.heraldcorp.com/article/10985364"
-    },
-    {
      "src": "SBS",
      "title": "이혜영, '40억 빚 대납' 표현 사과…BUT \"내 재산, 이상민 빚 갚는 데 쓰여\" 주장[전문]",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918353&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "이상민·이혜영 '채무 대납' 공방 일단락…법조계가 짚은 법적 쟁점 3가지",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931393"
     }
    ]
   },
   {
-   "kw": "돌파",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
-     "link": "https://www.yna.co.kr/view/AKR20270101026000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "아이브 '애프터 라이크', 스포티파이 5억 스트리밍 돌파",
-     "link": "https://www.yna.co.kr/view/AKR20261230148900005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘어벤져스’ 끌고 ‘토이 스토리’ 밀고…디즈니, 올해 첫 글로벌 극장 매출 60억 달러 돌파",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135286420/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "‘어벤져스: 둠스데이’ 개봉 17일 만에 500만명 돌파… 2026년 개봉작 5번째",
-     "link": "https://www.segye.com/newsView/20270101504982"
-    }
-   ]
-  },
-  {
-   "kw": "연말",
+   "kw": "맞아",
    "nsrc": 5,
    "srcs": [
     "SBS",
@@ -641,8 +574,13 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "박진영, 연말 콘서트 마쳐…\"환갑에 전성기 퍼포먼스 목표\"",
-     "link": "https://www.yna.co.kr/view/AKR20261227032900005"
+     "title": "[가요소식] 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20270101037400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "김우빈, 올해도 새해 맞아 서울아산병원에 1억원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20270101027800005"
     },
     {
      "src": "한겨레",
@@ -653,45 +591,40 @@
      "src": "SBS",
      "title": "아이유, 연말 맞아 6곳에 총 3억 원 기부…올해만 9억 원 쾌척",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918263&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'4인 체제' 뉴진스, 자필로 연말 인사…민지 \"2027년도 최선 다할 것\"",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931326"
     }
    ]
   },
   {
-   "kw": "이혜영",
+   "kw": "남궁민",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
     "동아일보",
+    "연합뉴스",
     "조선일보",
-    "헤럴드경제"
+    "한겨레"
    ],
    "n": 7,
    "headlines": [
     {
+     "src": "연합뉴스",
+     "title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231169000005"
+    },
+    {
      "src": "동아일보",
-     "title": "[전문] 이혜영, 이상민 ‘40억 빚 대납’ 발언 사과…“거짓말 취급에 상처”",
-     "link": "https://sports.donga.com/ent/article/all/20261231/135297576/1"
+     "title": "남궁민, 남자 배우 최초 지상파 3사 대상 석권…26년 만의 대기록",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301397/1"
     },
     {
-     "src": "헤럴드경제",
-     "title": "이혜영 ‘이상민 빚 대위변제 주장’ 이런 속사정 있었다…“내 재산, 이상민 빚 갚는 데 실제 사용돼”",
-     "link": "https://biz.heraldcorp.com/article/10985364"
-    },
-    {
-     "src": "SBS",
-     "title": "이혜영, '40억 빚 대납' 표현 사과…BUT \"내 재산, 이상민 빚 갚는 데 쓰여\" 주장[전문]",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918353&plink=RSSLINK&cooper=RSSREADER"
+     "src": "한겨레",
+     "title": "남궁민, 지상파 3사 연기대상 석권…고두심 이후 26년 만에 해냈다",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294647.html"
     },
     {
      "src": "뉴시스",
-     "title": "이상민·이혜영 '채무 대납' 공방 일단락…법조계가 짚은 법적 쟁점 3가지",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931393"
+     "title": "남궁민·장혁, KBS 연기대상 공동 수상…그랜드슬램·16년 만 영예(종합)",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932039"
     }
    ]
   },
@@ -730,40 +663,6 @@
    ]
   },
   {
-   "kw": "맞아",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20270101037400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "김우빈, 올해도 새해 맞아 서울아산병원에 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20270101027800005"
-    },
-    {
-     "src": "한겨레",
-     "title": "아이유, 연말 맞아 3억원 기부…올해만 9억원 나눔",
-     "link": "https://www.hani.co.kr/arti/culture/music/1294506.html"
-    },
-    {
-     "src": "SBS",
-     "title": "아이유, 연말 맞아 6곳에 총 3억 원 기부…올해만 9억 원 쾌척",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918263&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "에스파",
    "nsrc": 5,
    "srcs": [
@@ -798,45 +697,11 @@
    ]
   },
   {
-   "kw": "어벤져스",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 6,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
-     "link": "https://www.yna.co.kr/view/AKR20270101026000005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "[박스오피스] 성탄절 연휴에도 '어벤져스' 1위…'듄3'은 예매율 선두",
-     "link": "https://www.yna.co.kr/view/AKR20261228037300005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘어벤져스’ 끌고 ‘토이 스토리’ 밀고…디즈니, 올해 첫 글로벌 극장 매출 60억 달러 돌파",
-     "link": "https://sports.donga.com/ent/article/all/20261230/135286420/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "‘어벤져스: 둠스데이’ 개봉 17일 만에 500만명 돌파… 2026년 개봉작 5번째",
-     "link": "https://www.segye.com/newsView/20270101504982"
-    }
-   ]
-  },
-  {
-   "kw": "최초",
+   "kw": "연말",
    "nsrc": 5,
    "srcs": [
     "SBS",
-    "동아일보",
+    "뉴시스",
     "연합뉴스",
     "조선일보",
     "한겨레"
@@ -845,23 +710,23 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "남궁민, 남자 배우 최초 지상파 3사 대상 석권…26년 만의 대기록",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301397/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "리센느, MBC 연예대상 2관왕 ‘대세 입증’…비하인드 최초 공개",
-     "link": "https://sports.donga.com/ent/article/all/20261231/135296293/1"
+     "title": "박진영, 연말 콘서트 마쳐…\"환갑에 전성기 퍼포먼스 목표\"",
+     "link": "https://www.yna.co.kr/view/AKR20261227032900005"
     },
     {
      "src": "한겨레",
-     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
-     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
+     "title": "아이유, 연말 맞아 3억원 기부…올해만 9억원 나눔",
+     "link": "https://www.hani.co.kr/arti/culture/music/1294506.html"
+    },
+    {
+     "src": "SBS",
+     "title": "아이유, 연말 맞아 6곳에 총 3억 원 기부…올해만 9억 원 쾌척",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918263&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'4인 체제' 뉴진스, 자필로 연말 인사…민지 \"2027년도 최선 다할 것\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931326"
     }
    ]
   },
@@ -976,7 +841,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 23,
+   "n": 22,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -989,14 +854,14 @@
      "link": "https://www.yna.co.kr/view/AKR20261230003800005"
     },
     {
-     "src": "연합뉴스",
-     "title": "'말자쇼' 김영희, 눈물의 첫 KBS 연예대상…\"후배들에게 희망 됐으면\"",
-     "link": "https://www.yna.co.kr/view/AKR20261227002000005"
-    },
-    {
      "src": "동아일보",
      "title": "리센느, MBC 연예대상 2관왕 ‘대세 입증’…비하인드 최초 공개",
      "link": "https://sports.donga.com/ent/article/all/20261231/135296293/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "유재석, ‘2026 SBS 연예대상’ 대상 수상…“모든 순간이 감사”",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135296274/1"
     }
    ]
   },
@@ -1034,6 +899,39 @@
    ]
   },
   {
+   "kw": "번째",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스"
+   ],
+   "n": 8,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
+     "link": "https://www.yna.co.kr/view/AKR20270101026000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231001400005"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘어벤져스: 둠스데이’ 개봉 17일 만에 500만명 돌파… 2026년 개봉작 5번째",
+     "link": "https://www.segye.com/newsView/20270101504982"
+    },
+    {
+     "src": "SBS",
+     "title": "산타 복장 무대로 SNS 화제…에스파, 'LEMONADE'로 통산 8번째 밀리언셀러",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918197&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "첫날",
    "nsrc": 4,
    "srcs": [
@@ -1067,68 +965,68 @@
    ]
   },
   {
-   "kw": "번째",
+   "kw": "주년",
    "nsrc": 4,
    "srcs": [
-    "SBS",
     "뉴시스",
     "세계일보",
-    "연합뉴스"
+    "연합뉴스",
+    "조선일보"
    ],
    "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
-     "link": "https://www.yna.co.kr/view/AKR20270101026000005"
+     "title": "산울림 50주년·소녀시대 20주년…특별한 해 맞는 스타들",
+     "link": "https://www.yna.co.kr/view/AKR20261231136400005"
     },
     {
      "src": "연합뉴스",
-     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231001400005"
+     "title": "[가요소식] 세이수미, 산울림 50주년 기념 신곡 '선물' 발매",
+     "link": "https://www.yna.co.kr/view/AKR20261230127000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 작사가 박창학, 35주년 앨범…이효리·이상순 등 참여",
+     "link": "https://www.yna.co.kr/view/AKR20261229049300005"
     },
     {
      "src": "세계일보",
-     "title": "‘어벤져스: 둠스데이’ 개봉 17일 만에 500만명 돌파… 2026년 개봉작 5번째",
-     "link": "https://www.segye.com/newsView/20270101504982"
-    },
-    {
-     "src": "SBS",
-     "title": "산타 복장 무대로 SNS 화제…에스파, 'LEMONADE'로 통산 8번째 밀리언셀러",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918197&plink=RSSLINK&cooper=RSSREADER"
+     "title": "‘양의 해’ 산울림·윤수일 데뷔 50주년… 소시·원걸·카라는 20주년 됐다",
+     "link": "https://www.segye.com/newsView/20270101507522"
     }
    ]
   },
   {
-   "kw": "사과",
+   "kw": "이상민",
    "nsrc": 4,
    "srcs": [
     "SBS",
     "뉴시스",
     "동아일보",
-    "연합뉴스"
+    "헤럴드경제"
    ],
    "n": 7,
    "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "배우 외모 혹평한 美 유명 소설가, '엄마의 반격'에 결국 사과",
-     "link": "https://www.yna.co.kr/view/AKR20261231052100009"
-    },
-    {
-     "src": "동아일보",
-     "title": "김연경, 작전판까지 집어 던지더니 결국 사과…“미친놈처럼 나오더라”",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301529/1"
-    },
     {
      "src": "동아일보",
      "title": "[전문] 이혜영, 이상민 ‘40억 빚 대납’ 발언 사과…“거짓말 취급에 상처”",
      "link": "https://sports.donga.com/ent/article/all/20261231/135297576/1"
     },
     {
+     "src": "헤럴드경제",
+     "title": "이혜영 ‘이상민 빚 대위변제 주장’ 이런 속사정 있었다…“내 재산, 이상민 빚 갚는 데 실제 사용돼”",
+     "link": "https://biz.heraldcorp.com/article/10985364"
+    },
+    {
      "src": "SBS",
      "title": "이혜영, '40억 빚 대납' 표현 사과…BUT \"내 재산, 이상민 빚 갚는 데 쓰여\" 주장[전문]",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918353&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "이상민·이혜영 '채무 대납' 공방 일단락…법조계가 짚은 법적 쟁점 3가지",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931393"
     }
    ]
   },
@@ -1166,6 +1064,72 @@
    ]
   },
   {
+   "kw": "돌파",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
+     "link": "https://www.yna.co.kr/view/AKR20270101026000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "아이브 '애프터 라이크', 스포티파이 5억 스트리밍 돌파",
+     "link": "https://www.yna.co.kr/view/AKR20261230148900005"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘어벤져스: 둠스데이’ 개봉 17일 만에 500만명 돌파… 2026년 개봉작 5번째",
+     "link": "https://www.segye.com/newsView/20270101504982"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'어벤져스: 둠스데이', 새해 첫날 누적관객 500만 돌파",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932049"
+    }
+   ]
+  },
+  {
+   "kw": "연속",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "CJ 이미경·하이브 이재상, 2년 연속 '영향력 있는 경영진' 선정(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261231116700005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "이미경 CJ부회장, 2년 연속 버라이어티 '엔터산업 영향력 있는 경영진'",
+     "link": "https://www.yna.co.kr/view/AKR20261231081900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "유료방송 가입률 4년 연속 하락…1인 가구는 80.3%로 4%p↓",
+     "link": "https://www.yna.co.kr/view/AKR20261230088300017"
+    },
+    {
+     "src": "SBS",
+     "title": "'동갑내기' 유재석·김원희 티키타카…'틈만나면', 2주 연속 시즌 최고 시청률",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915746&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "음악",
    "nsrc": 4,
    "srcs": [
@@ -1199,35 +1163,35 @@
    ]
   },
   {
-   "kw": "인사",
+   "kw": "이혜영",
    "nsrc": 4,
    "srcs": [
     "SBS",
     "뉴시스",
-    "연합뉴스",
-    "조선일보"
+    "동아일보",
+    "헤럴드경제"
    ],
    "n": 6,
    "headlines": [
     {
-     "src": "연합뉴스",
-     "title": "[인사] 부산영상위원회",
-     "link": "https://www.yna.co.kr/view/AKR20261230073400051"
+     "src": "동아일보",
+     "title": "[전문] 이혜영, 이상민 ‘40억 빚 대납’ 발언 사과…“거짓말 취급에 상처”",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135297576/1"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "이혜영 ‘이상민 빚 대위변제 주장’ 이런 속사정 있었다…“내 재산, 이상민 빚 갚는 데 실제 사용돼”",
+     "link": "https://biz.heraldcorp.com/article/10985364"
     },
     {
      "src": "SBS",
-     "title": "올해 새 출발 앞둔 뉴진스, SNS로 새해 인사",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919006&plink=RSSLINK&cooper=RSSREADER"
+     "title": "이혜영, '40억 빚 대납' 표현 사과…BUT \"내 재산, 이상민 빚 갚는 데 쓰여\" 주장[전문]",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918353&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "뉴시스",
-     "title": "방탄소년단, 2027년 새해 인사…\"더 많은 추억 만들길\"",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932093"
-    },
-    {
-     "src": "뉴시스",
-     "title": "[인사] KBS",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931603"
+     "title": "이상민·이혜영 '채무 대납' 공방 일단락…법조계가 짚은 법적 쟁점 3가지",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931393"
     }
    ]
   },
@@ -1294,6 +1258,39 @@
      "src": "조선일보",
      "title": "[공식] 에스파 윈터, 1월 1일 생일 맞아 2억 기부…새해 따뜻하게 물들였다",
      "link": "https://www.chosun.com/entertainments/music/2027/01/01/MI2DSZBSGJQWGODBGJSWCMRYGQ/"
+    }
+   ]
+  },
+  {
+   "kw": "어벤져스",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
+     "link": "https://www.yna.co.kr/view/AKR20270101026000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[박스오피스] 성탄절 연휴에도 '어벤져스' 1위…'듄3'은 예매율 선두",
+     "link": "https://www.yna.co.kr/view/AKR20261228037300005"
+    },
+    {
+     "src": "세계일보",
+     "title": "‘어벤져스: 둠스데이’ 개봉 17일 만에 500만명 돌파… 2026년 개봉작 5번째",
+     "link": "https://www.segye.com/newsView/20270101504982"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'어벤져스: 둠스데이', 새해 첫날 누적관객 500만 돌파",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932049"
     }
    ]
   },
