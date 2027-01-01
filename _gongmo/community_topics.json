@@ -1,14 +1,14 @@
 {
  "date": "2027-01-02",
- "updated": "2027-01-02 00:50",
+ "updated": "2027-01-02 01:50",
  "sites": 11,
- "npost": 2323,
+ "npost": 2343,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "MLB파크",
    "np": 15,
-   "nc": 1280,
+   "nc": 1424,
    "topics": [
     {
      "t": "부끄러움을 모르는 한국사회",
@@ -18,13 +18,30 @@
      "issue_np": 2,
      "issue_nc": 224,
      "kw": [
-      "사회",
-      "한국"
+      "한국",
+      "사회"
      ],
      "top_post": {
       "t": "부끄러움을 모르는 한국사회",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202701010120881834&m=view",
       "nc": 224
+     }
+    },
+    {
+     "t": "대한민국 역대급 미녀 레전드 ㄷㄷ..",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 198,
+     "issue_np": 2,
+     "issue_nc": 198,
+     "kw": [
+      "대한민국",
+      "역대"
+     ],
+     "top_post": {
+      "t": "대한민국 역대급 미녀 레전드 ㄷㄷ..",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612310120876992&m=view",
+      "nc": 198
      }
     },
     {
@@ -53,8 +70,8 @@
      "issue_nc": 155,
      "kw": [
       "아들",
-      "새해",
-      "카톡"
+      "카톡",
+      "새해"
      ],
      "top_post": {
       "t": "엄마와 아들의 새해 카톡..",
@@ -66,19 +83,19 @@
      "t": "난리난 양양군수 새해인사.ㅋㅋㅋㅋㅋ",
      "nsite": 2,
      "np_here": 1,
-     "nc_here": 130,
+     "nc_here": 133,
      "issue_np": 2,
-     "issue_nc": 130,
+     "issue_nc": 133,
      "kw": [
-      "새해",
+      "인사",
       "양양",
-      "군수",
-      "인사"
+      "새해",
+      "군수"
      ],
      "top_post": {
       "t": "난리난 양양군수 새해인사.ㅋㅋㅋㅋㅋ",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202701010120887393&m=view",
-      "nc": 130
+      "nc": 133
      }
     },
     {
@@ -89,9 +106,9 @@
      "issue_np": 2,
      "issue_nc": 154,
      "kw": [
+      "바람",
       "남편",
-      "확신",
-      "바람"
+      "확신"
      ],
      "top_post": {
       "t": "남편이 바람피는걸 확신하게 됐다는 사진",
@@ -123,43 +140,43 @@
      "np_here": 1,
      "nc_here": 85,
      "issue_np": 2,
-     "issue_nc": 103,
+     "issue_nc": 107,
      "kw": [
-      "아산역",
-      "에버랜드"
+      "에버랜드",
+      "아산역"
      ],
      "top_post": {
       "t": "에버랜드 가려고 아산역에서 내린 사람",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202701010120883367&m=view",
       "nc": 85
      }
-    },
-    {
-     "t": "[단독] 가수 비, 정부 ‘여행취소’ 권고도 무시하고 미얀마 무대 섰다",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 78,
-     "issue_np": 2,
-     "issue_nc": 81,
-     "kw": [
-      "무대",
-      "여행",
-      "정부",
-      "권고"
-     ],
-     "top_post": {
-      "t": "[단독] 가수 비, 정부 ‘여행취소’ 권고도 무시하고 미얀마 무대 섰다",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202701010120882596&m=view",
-      "nc": 78
-     }
     }
    ]
   },
   {
    "name": "인스티즈",
-   "np": 9,
-   "nc": 592,
+   "np": 10,
+   "nc": 739,
    "topics": [
+    {
+     "t": "한식이 설사를 일으키는 음식인것 같다는 외국인들",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 138,
+     "issue_np": 3,
+     "issue_nc": 138,
+     "kw": [
+      "식이",
+      "외국",
+      "설사",
+      "음식"
+     ],
+     "top_post": {
+      "t": "한식이 설사를 일으키는 음식인것 같다는 외국인들",
+      "u": "https://www.instiz.net/pt/7942067?green=1",
+      "nc": 138
+     }
+    },
     {
      "t": "공공기관 지방이전을 하면 생기는 일",
      "nsite": 4,
@@ -187,8 +204,8 @@
      "issue_np": 2,
      "issue_nc": 104,
      "kw": [
-      "주문",
-      "일본"
+      "일본",
+      "주문"
      ],
      "top_post": {
       "t": "어느 일본라멘집에서 한국어로 주문했더니 돌아오는 말",
@@ -206,8 +223,8 @@
      "kw": [
       "대납",
       "이혜영",
-      "이상민",
-      "논란"
+      "논란",
+      "이상민"
      ],
      "top_post": {
       "t": "이혜영 이상민 빚 대납 논란에 대한 최종 입장",
@@ -240,10 +257,10 @@
      "issue_np": 3,
      "issue_nc": 62,
      "kw": [
-      "커플",
       "대상",
+      "커플",
       "연기",
-      "국가"
+      "최초"
      ],
      "top_post": {
       "t": "연기대상 최초 국가와 베스트커플상 받음",
@@ -252,20 +269,22 @@
      }
     },
     {
-     "t": "여경 채용 급증으로 현재 폭발한 블라인드 상황 ㅎㄷㄷ",
-     "nsite": 2,
+     "t": "반응 좋은 sbs 연기대상 레드카펫 임지연 사진",
+     "nsite": 3,
      "np_here": 1,
-     "nc_here": 47,
-     "issue_np": 2,
-     "issue_nc": 66,
+     "nc_here": 52,
+     "issue_np": 4,
+     "issue_nc": 52,
      "kw": [
-      "여경",
-      "채용"
+      "대상",
+      "SBS",
+      "연기",
+      "임지연"
      ],
      "top_post": {
-      "t": "여경 채용 급증으로 현재 폭발한 블라인드 상황 ㅎㄷㄷ",
-      "u": "https://www.instiz.net/pt/7939495?green=1",
-      "nc": 47
+      "t": "반응 좋은 sbs 연기대상 레드카펫 임지연 사진",
+      "u": "https://www.instiz.net/pt/7942097?green=1",
+      "nc": 52
      }
     },
     {
@@ -285,32 +304,13 @@
       "u": "https://www.instiz.net/pt/7941359?green=1",
       "nc": 39
      }
-    },
-    {
-     "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 28,
-     "issue_np": 4,
-     "issue_nc": 35,
-     "kw": [
-      "한국",
-      "해외",
-      "브랜드",
-      "화제"
-     ],
-     "top_post": {
-      "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
-      "u": "https://www.instiz.net/pt/7941081?green=1",
-      "nc": 28
-     }
     }
    ]
   },
   {
    "name": "클리앙",
-   "np": 10,
-   "nc": 237,
+   "np": 9,
+   "nc": 170,
    "topics": [
     {
      "t": "공공기관 지방이전을 하면 생기는 일",
@@ -341,8 +341,8 @@
      "kw": [
       "대통령",
       "이재명",
-      "서스펙트",
-      "유주얼"
+      "유주얼",
+      "서스펙트"
      ],
      "top_post": {
       "t": "추경호 시장에게 다시 부탁하는 이재명 대통령",
@@ -351,38 +351,21 @@
      }
     },
     {
-     "t": "딴건 모르겠는데 삼권분립은 긁히네",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 69,
-     "issue_np": 2,
-     "issue_nc": 69,
-     "kw": [
-      "분립",
-      "삼권"
-     ],
-     "top_post": {
-      "t": "상명대 학생이 생각하는 삼권분립.TXT",
-      "u": "https://www.clien.net/service/board/park/19318469?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 69
-     }
-    },
-    {
      "t": "건보공단 인건비 사태, 이대로 묻혀서는 안 된다고 생각합니다.",
      "nsite": 3,
      "np_here": 2,
-     "nc_here": 19,
+     "nc_here": 21,
      "issue_np": 4,
-     "issue_nc": 19,
+     "issue_nc": 21,
      "kw": [
-      "공단",
       "건보",
+      "공단",
       "인건비"
      ],
      "top_post": {
       "t": "건보공단에 사법경찰???",
       "u": "https://www.clien.net/service/board/park/19318500?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 14
+      "nc": 16
      }
     },
     {
@@ -393,8 +376,8 @@
      "issue_np": 4,
      "issue_nc": 6,
      "kw": [
-      "새해",
-      "일출"
+      "일출",
+      "새해"
      ],
      "top_post": {
       "t": "정미년 우리나라 새해 일출",
@@ -406,8 +389,8 @@
   },
   {
    "name": "개드립",
-   "np": 7,
-   "nc": 109,
+   "np": 6,
+   "nc": 92,
    "topics": [
     {
      "t": "남편이 바람피는걸 확신하게 됐다는 사진",
@@ -417,9 +400,9 @@
      "issue_np": 2,
      "issue_nc": 154,
      "kw": [
+      "바람",
       "남편",
-      "확신",
-      "바람"
+      "확신"
      ],
      "top_post": {
       "t": "남편이 바람피는걸 확신하게 됐다는 사진",
@@ -442,23 +425,6 @@
       "t": "재미없는 남자랑 결혼한 이유",
       "u": "https://www.dogdrip.net/dogdrip/742302544?sort_index=popular&page=1",
       "nc": 23
-     }
-    },
-    {
-     "t": "여경 채용 급증으로 현재 폭발한 블라인드 상황 ㅎㄷㄷ",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 19,
-     "issue_np": 2,
-     "issue_nc": 66,
-     "kw": [
-      "여경",
-      "채용"
-     ],
-     "top_post": {
-      "t": "16년 여경 채용과 26년 여경 채용 변화",
-      "u": "https://www.dogdrip.net/dogdrip/742392239?sort_index=popular&page=1",
-      "nc": 19
      }
     },
     {
@@ -488,8 +454,8 @@
      "issue_np": 3,
      "issue_nc": 14,
      "kw": [
-      "조선업",
       "일본",
+      "조선업",
       "사건",
       "몰락"
      ],
@@ -503,18 +469,18 @@
      "t": "매달 남편과 소개팅하는 아내",
      "nsite": 4,
      "np_here": 1,
-     "nc_here": 8,
+     "nc_here": 10,
      "issue_np": 4,
-     "issue_nc": 10,
+     "issue_nc": 12,
      "kw": [
-      "남편",
       "아내",
+      "남편",
       "소개팅"
      ],
      "top_post": {
       "t": "매달 남편과 소개팅하는 아내",
       "u": "https://www.dogdrip.net/dogdrip/742400518?sort_index=popular&page=1",
-      "nc": 8
+      "nc": 10
      }
     },
     {
@@ -523,7 +489,7 @@
      "np_here": 1,
      "nc_here": 6,
      "issue_np": 4,
-     "issue_nc": 35,
+     "issue_nc": 37,
      "kw": [
       "한국",
       "해외",
@@ -548,11 +514,11 @@
      "nsite": 4,
      "np_here": 1,
      "nc_here": 26,
-     "issue_np": 6,
+     "issue_np": 5,
      "issue_nc": 26,
      "kw": [
-      "정산",
       "연말",
+      "정산",
       "그림"
      ],
      "top_post": {
@@ -585,8 +551,27 @@
   {
    "name": "보배드림",
    "np": 14,
-   "nc": 23,
+   "nc": 25,
    "topics": [
+    {
+     "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 4,
+     "issue_nc": 37,
+     "kw": [
+      "한국",
+      "해외",
+      "브랜드",
+      "화제"
+     ],
+     "top_post": {
+      "t": "해외에서 화제인 한국여자들의 심리",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059752&vdate=",
+      "nc": 3
+     }
+    },
     {
      "t": "예비남편이 문신으로 뭐라해서 속상하다는 여자",
      "nsite": 3,
@@ -595,9 +580,9 @@
      "issue_np": 4,
      "issue_nc": 36,
      "kw": [
-      "남편",
       "예비",
       "문신",
+      "남편",
       "여자"
      ],
      "top_post": {
@@ -631,8 +616,8 @@
      "issue_np": 3,
      "issue_nc": 14,
      "kw": [
-      "조선업",
       "일본",
+      "조선업",
       "사건",
       "몰락"
      ],
@@ -668,10 +653,10 @@
      "issue_np": 2,
      "issue_nc": 81,
      "kw": [
+      "가수",
       "무대",
-      "여행",
-      "정부",
-      "권고"
+      "무시",
+      "정부"
      ],
      "top_post": {
       "t": "가수 비 정부 여행금지 권고 무시하고 미안마 무대 섰네",
@@ -689,8 +674,8 @@
      "kw": [
       "대납",
       "이혜영",
-      "이상민",
-      "논란"
+      "논란",
+      "이상민"
      ],
      "top_post": {
       "t": "이혜영 40억 대납논란, 부정확한 표현에 사과",
@@ -706,31 +691,12 @@
      "issue_np": 4,
      "issue_nc": 6,
      "kw": [
-      "새해",
-      "일출"
+      "일출",
+      "새해"
      ],
      "top_post": {
       "t": "영덕 새해 일출",
       "u": "https://www.bobaedream.co.kr/view?code=best&No=1059628&vdate=",
-      "nc": 2
-     }
-    },
-    {
-     "t": "추경호 시장에게 다시 부탁하는 이재명 대통령",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 2,
-     "issue_np": 4,
-     "issue_nc": 73,
-     "kw": [
-      "대통령",
-      "이재명",
-      "서스펙트",
-      "유주얼"
-     ],
-     "top_post": {
-      "t": "자기들 뜻대로 안하니 이재명 대통령이 잘못했다 말하는 조국당..",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059723&vdate=",
       "nc": 2
      }
     }
@@ -764,10 +730,10 @@
      "np_here": 1,
      "nc_here": 2,
      "issue_np": 4,
-     "issue_nc": 10,
+     "issue_nc": 12,
      "kw": [
-      "남편",
       "아내",
+      "남편",
       "소개팅"
      ],
      "top_post": {
@@ -780,7 +746,7 @@
   },
   {
    "name": "더쿠",
-   "np": 6,
+   "np": 10,
    "nc": 0,
    "topics": [
     {
@@ -803,6 +769,25 @@
      }
     },
     {
+     "t": "한식이 설사를 일으키는 음식인것 같다는 외국인들",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 138,
+     "kw": [
+      "식이",
+      "외국",
+      "설사",
+      "음식"
+     ],
+     "top_post": {
+      "t": "한식이 설사를 유발하는 음식인것 같다는 외국인들",
+      "u": "https://theqoo.net/hot/4448256014",
+      "nc": 0
+     }
+    },
+    {
      "t": "연기대상 최초 국가와 베스트커플상 받음",
      "nsite": 3,
      "np_here": 1,
@@ -810,14 +795,33 @@
      "issue_np": 3,
      "issue_nc": 62,
      "kw": [
-      "커플",
       "대상",
+      "커플",
       "연기",
-      "국가"
+      "최초"
      ],
      "top_post": {
       "t": "연기대상 최초 국가와 베스트커플상 받음",
       "u": "https://theqoo.net/hot/4447517767",
+      "nc": 0
+     }
+    },
+    {
+     "t": "반응 좋은 sbs 연기대상 레드카펫 임지연 사진",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 52,
+     "kw": [
+      "대상",
+      "SBS",
+      "연기",
+      "임지연"
+     ],
+     "top_post": {
+      "t": "2026 SBS 연기대상 대상 <소지섭>",
+      "u": "https://theqoo.net/hot/4447745420",
       "nc": 0
      }
     },
@@ -845,10 +849,10 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 19,
+     "issue_nc": 21,
      "kw": [
-      "공단",
       "건보",
+      "공단",
       "인건비"
      ],
      "top_post": {
@@ -860,14 +864,15 @@
     {
      "t": "네이버페이100원+15원+10원+10원+1원+1원+1원+1원+1원+랜덤 눌러봐++10원+눌러눌러 보험랜덤+…",
      "nsite": 3,
-     "np_here": 1,
+     "np_here": 2,
      "nc_here": 0,
-     "issue_np": 4,
+     "issue_np": 5,
      "issue_nc": 4,
      "kw": [
       "페이",
       "네이버",
-      "랜덤"
+      "랜덤",
+      "보험"
      ],
      "top_post": {
       "t": "네이버페이100원+15원+10원+10원+1원+1원+1원+1원+1원+랜덤 눌러봐++10원+눌러눌러 보험랜덤+보험랜덤 하나더+라이브미리보고1원받기…",
@@ -881,12 +886,12 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 2,
-     "issue_nc": 130,
+     "issue_nc": 133,
      "kw": [
-      "새해",
+      "인사",
       "양양",
-      "군수",
-      "인사"
+      "새해",
+      "군수"
      ],
      "top_post": {
       "t": "양양군수 새해인사 영상 도랏",
@@ -926,7 +931,7 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 35,
+     "issue_nc": 37,
      "kw": [
       "한국",
       "해외",
@@ -942,13 +947,13 @@
     {
      "t": "2026년 연말정산",
      "nsite": 4,
-     "np_here": 3,
+     "np_here": 2,
      "nc_here": 0,
-     "issue_np": 6,
+     "issue_np": 5,
      "issue_nc": 26,
      "kw": [
-      "정산",
       "연말",
+      "정산",
       "그림"
      ],
      "top_post": {
@@ -963,10 +968,10 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 10,
+     "issue_nc": 12,
      "kw": [
-      "남편",
       "아내",
+      "남편",
       "소개팅"
      ],
      "top_post": {
@@ -983,14 +988,33 @@
      "issue_np": 3,
      "issue_nc": 62,
      "kw": [
-      "커플",
       "대상",
+      "커플",
       "연기",
-      "국가"
+      "최초"
      ],
      "top_post": {
       "t": "특이점이 온 연기대상 베스트커플상",
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77929210?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "반응 좋은 sbs 연기대상 레드카펫 임지연 사진",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 4,
+     "issue_nc": 52,
+     "kw": [
+      "대상",
+      "SBS",
+      "연기",
+      "임지연"
+     ],
+     "top_post": {
+      "t": "2025 SBS 연기대상 스초생 딸기 실종 사건",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77938673?m=all&t=now",
       "nc": 0
      }
     },
@@ -1016,11 +1040,11 @@
      "nsite": 3,
      "np_here": 4,
      "nc_here": 0,
-     "issue_np": 7,
-     "issue_nc": 45,
+     "issue_np": 8,
+     "issue_nc": 47,
      "kw": [
-      "새해",
       "첫날",
+      "새해",
       "출근"
      ],
      "top_post": {
@@ -1028,31 +1052,12 @@
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77928865?m=all&t=now",
       "nc": 0
      }
-    },
-    {
-     "t": "예비남편이 문신으로 뭐라해서 속상하다는 여자",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 36,
-     "kw": [
-      "남편",
-      "예비",
-      "문신",
-      "여자"
-     ],
-     "top_post": {
-      "t": "예비 남편이 문신가지고 뭐라고 해서 짜증난 예비 신부",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77934163?m=all&t=now",
-      "nc": 0
-     }
     }
    ]
   },
   {
    "name": "오늘의유머",
-   "np": 2,
+   "np": 1,
    "nc": 0,
    "topics": [
     {
@@ -1061,10 +1066,10 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 10,
+     "issue_nc": 12,
      "kw": [
-      "남편",
       "아내",
+      "남편",
       "소개팅"
      ],
      "top_post": {
@@ -1072,29 +1077,12 @@
       "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484322&s_no=484322&page=1",
       "nc": 0
      }
-    },
-    {
-     "t": "딴건 모르겠는데 삼권분립은 긁히네",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 2,
-     "issue_nc": 69,
-     "kw": [
-      "분립",
-      "삼권"
-     ],
-     "top_post": {
-      "t": "딴건 모르겠는데 삼권분립은 긁히네",
-      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484307&s_no=484307&page=1",
-      "nc": 0
-     }
     }
    ]
   },
   {
    "name": "SLR클럽",
-   "np": 2,
+   "np": 3,
    "nc": 0,
    "topics": [
     {
@@ -1107,8 +1095,8 @@
      "kw": [
       "대납",
       "이혜영",
-      "이상민",
-      "논란"
+      "논란",
+      "이상민"
      ],
      "top_post": {
       "t": "이혜영, 이상민 빚 대납 종지부 찍은 한마디 ㄷㄷㄷㄷ",
@@ -1124,12 +1112,29 @@
      "issue_np": 4,
      "issue_nc": 6,
      "kw": [
-      "새해",
-      "일출"
+      "일출",
+      "새해"
      ],
      "top_post": {
       "t": "새해일출",
       "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=681026",
+      "nc": 0
+     }
+    },
+    {
+     "t": "대한민국 역대급 미녀 레전드 ㄷㄷ..",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 2,
+     "issue_nc": 198,
+     "kw": [
+      "대한민국",
+      "역대"
+     ],
+     "top_post": {
+      "t": "대한민국 역대 긴 이름",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=681030",
       "nc": 0
      }
     }
