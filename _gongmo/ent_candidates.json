@@ -1,7 +1,43 @@
 {
- "at": "2027-01-01 10:30",
- "nitems": 518,
+ "at": "2027-01-01 11:30",
+ "nitems": 516,
  "cands": [
+  {
+   "kw": "연기대상",
+   "nsrc": 7,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "한국경제"
+   ],
+   "n": 59,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "소지섭, '김부장'으로 첫 SBS 연기대상…\"배우 인생의 정점\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101003400005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231169000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "지성, 11년 만에 MBC 연기대상…\"'판사 이한영' 모두에 주는 상\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231000900005"
+    },
+    {
+     "src": "한겨레",
+     "title": "남궁민, 고두심 이후 26년 만에 지상파 3사 연기대상 석권",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294647.html"
+    }
+   ]
+  },
   {
    "kw": "새해",
    "nsrc": 7,
@@ -14,7 +50,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 24,
+   "n": 27,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -39,37 +75,38 @@
    ]
   },
   {
-   "kw": "연기대상",
-   "nsrc": 6,
+   "kw": "공연",
+   "nsrc": 7,
    "srcs": [
     "SBS",
     "뉴시스",
+    "동아일보",
     "세계일보",
     "연합뉴스",
     "조선일보",
-    "한국경제"
+    "헤럴드경제"
    ],
-   "n": 58,
+   "n": 16,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "소지섭, '김부장'으로 첫 SBS 연기대상…\"배우 인생의 정점\"",
-     "link": "https://www.yna.co.kr/view/AKR20270101003400005"
+     "title": "가수 비, 미얀마 공연 논란에 \"정치적 목적없는 민간 문화 행사\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101028500005"
     },
     {
      "src": "연합뉴스",
-     "title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231169000005"
+     "title": "BTS, 올해 월드투어 483만명 동원…77회 공연 전석 매진(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261231071500005"
     },
     {
      "src": "연합뉴스",
-     "title": "지성, 11년 만에 MBC 연기대상…\"'판사 이한영' 모두에 주는 상\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231000900005"
+     "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
+     "link": "https://www.yna.co.kr/view/AKR20261229177200084"
     },
     {
-     "src": "한국경제",
-     "title": "[포토+] 이성욱-김영민-권승우, '신스틸러 등장' (SBS 연기대상)",
-     "link": "https://www.hankyung.com/article/202701014474H"
+     "src": "연합뉴스",
+     "title": "일본 재즈 피아니스트 히로미, 내년 5월 내한 공연",
+     "link": "https://www.yna.co.kr/view/AKR20261229088300005"
     }
    ]
   },
@@ -84,7 +121,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 22,
+   "n": 23,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -179,41 +216,6 @@
    ]
   },
   {
-   "kw": "공연",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
-   ],
-   "n": 14,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "가수 비, 미얀마 공연 논란에 \"정치적 목적없는 민간 문화 행사\"",
-     "link": "https://www.yna.co.kr/view/AKR20270101028500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 올해 월드투어 483만명 동원…77회 공연 전석 매진(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261231071500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
-     "link": "https://www.yna.co.kr/view/AKR20261229177200084"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "일본 재즈 피아니스트 히로미, 내년 5월 내한 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261229088300005"
-    }
-   ]
-  },
-  {
    "kw": "아이유",
    "nsrc": 6,
    "srcs": [
@@ -284,6 +286,41 @@
    ]
   },
   {
+   "kw": "지상파",
+   "nsrc": 6,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레",
+    "헤럴드경제"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261230178100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "남궁민, 남자 배우 최초 지상파 3사 대상 석권…26년 만의 대기록",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301397/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "남궁민, 고두심 이후 26년 만에 지상파 3사 연기대상 석권",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294647.html"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "아이유, 6년 만에 지상파 음악방송 출연키로",
+     "link": "https://biz.heraldcorp.com/article/10984688"
+    }
+   ]
+  },
+  {
    "kw": "수상",
    "nsrc": 5,
    "srcs": [
@@ -293,7 +330,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 17,
+   "n": 18,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -318,36 +355,36 @@
    ]
   },
   {
-   "kw": "결혼",
+   "kw": "남궁민",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "뉴시스",
+    "동아일보",
     "연합뉴스",
     "조선일보",
-    "한국경제"
+    "한겨레"
    ],
-   "n": 11,
+   "n": 12,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "배우 박병은, 교제하던 연인과 내년 3월 결혼",
-     "link": "https://www.yna.co.kr/view/AKR20261230032700005"
+     "title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231169000005"
     },
     {
-     "src": "한국경제",
-     "title": "박병은, 50세에 장가간다…내년 3월 결혼",
-     "link": "https://www.hankyung.com/article/2026123001087"
+     "src": "동아일보",
+     "title": "남궁민, 남자 배우 최초 지상파 3사 대상 석권…26년 만의 대기록",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301397/1"
     },
     {
-     "src": "SBS",
-     "title": "배우 박병은, 내년 3월 결혼…\"예비 신부는 비연예인\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915806&plink=RSSLINK&cooper=RSSREADER"
+     "src": "한겨레",
+     "title": "남궁민, 고두심 이후 26년 만에 지상파 3사 연기대상 석권",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294647.html"
     },
     {
      "src": "뉴시스",
-     "title": "MC몽, 결혼 앞두고 파혼설 확산 \"맹세코 제가 올린 글이…\"",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932086"
+     "title": "남궁민·장혁, KBS 연기대상 공동 수상…그랜드슬램·16년 만 영예(종합)",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932039"
     }
    ]
   },
@@ -361,7 +398,7 @@
     "연합뉴스",
     "조선일보"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -522,40 +559,6 @@
    ]
   },
   {
-   "kw": "베스티",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 베스티, '연애의 조건' 역주행에 유튜브 월간 시청자 2억명",
-     "link": "https://www.yna.co.kr/view/AKR20261231075500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "베스티 측 \"'연애의 조건' 음원 해외 무단유통 정황…법적대응\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230093800005"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 베스티 강혜연-다혜, '눈부신 미모에 시선강탈' (MBC 방송연예대상)",
-     "link": "https://www.hankyung.com/article/202612309572H"
-    },
-    {
-     "src": "SBS",
-     "title": "13년 만에 역주행인데…베스티 '연애의 조건', 해외 음원 무단 유통 피해",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916333&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "유재석",
    "nsrc": 5,
    "srcs": [
@@ -624,70 +627,70 @@
    ]
   },
   {
-   "kw": "아냐",
+   "kw": "장나라",
    "nsrc": 5,
    "srcs": [
-    "SBS",
     "동아일보",
+    "세계일보",
     "연합뉴스",
     "조선일보",
     "한국경제"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "방미심위 \"174곳 중 유일하게 법률상 이전 대상 공공기관 아냐\"",
-     "link": "https://www.yna.co.kr/view/AKR20261229171000017"
+     "title": "진정한 파트너 된 장나라·김혜윤…'굿파트너2' 자체최고 시청률",
+     "link": "https://www.yna.co.kr/view/AKR20261227017400005"
     },
     {
      "src": "동아일보",
-     "title": "비, 미얀마 공연 논란에 입장 밝혔다 “군부 연관 사실 아냐” [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301685/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘실조찬’ 이진욱 “회피형 아냐…사랑하는 사람 이겨서 뭐 하나” [DA인터뷰②]",
-     "link": "https://sports.donga.com/ent/article/all/20261231/135280336/2"
+     "title": "장나라, 친부보다 김혜윤 택했다…피보다 진한 동맹 (굿파트너2)",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301654/1"
     },
     {
      "src": "한국경제",
-     "title": "첸백시, 결국 엑소서 OUT…\"내년 1월 8일부터 멤버 아냐\"",
-     "link": "https://www.hankyung.com/article/2026123005387"
+     "title": "[포토+] 장나라, '세월을 잊은 동안 미모' (SBS 연기대상)",
+     "link": "https://www.hankyung.com/article/202612314374H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 장나라 '완벽한 미소'",
+     "link": "https://www.segye.com/newsView/20261231514605"
     }
    ]
   },
   {
-   "kw": "지상파",
+   "kw": "싶은",
    "nsrc": 5,
    "srcs": [
+    "SBS",
     "뉴시스",
     "동아일보",
     "연합뉴스",
-    "조선일보",
-    "헤럴드경제"
+    "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
-     "link": "https://www.yna.co.kr/view/AKR20261230178100005"
+     "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101031800005"
     },
     {
      "src": "동아일보",
-     "title": "남궁민, 남자 배우 최초 지상파 3사 대상 석권…26년 만의 대기록",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301397/1"
+     "title": "방탄소년단, 완전체로 맞은 새해…“함께하고 싶은 순간 많아”",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301242/1"
     },
     {
-     "src": "헤럴드경제",
-     "title": "아이유, 6년 만에 지상파 음악방송 출연키로",
-     "link": "https://biz.heraldcorp.com/article/10984688"
+     "src": "한국경제",
+     "title": "[포토+] 서수민, '깨물어주고 싶은 깜찍함' (SBS 연기대상)",
+     "link": "https://www.hankyung.com/article/202612314439H"
     },
     {
-     "src": "뉴시스",
-     "title": "남궁민, 장혁과 KBS 연기대상 공동 수상…지상파 3사 그랜드슬램",
-     "link": "https://www.newsis.com/view/NISX20261231_0003932021"
+     "src": "SBS",
+     "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919439&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -726,6 +729,40 @@
    ]
   },
   {
+   "kw": "허남준",
+   "nsrc": 5,
+   "srcs": [
+    "SBS",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "허남준·장근석·박희순의 생존 복수극…'화폐개혁' 내년 방송",
+     "link": "https://www.yna.co.kr/view/AKR20261228031900005"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 허남준, '여심 사로잡는 상남자 눈빛' (SBS 연기대상)",
+     "link": "https://www.hankyung.com/article/202612314385H"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 허남준 '매력적인 눈빛'",
+     "link": "https://www.segye.com/newsView/20261231514250"
+    },
+    {
+     "src": "SBS",
+     "title": "'대세' 허남준, 흙밭에서 맞은 지폐 비…'화폐개혁' 2027년 하반기 출격",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919429&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "연예대상",
    "nsrc": 4,
    "srcs": [
@@ -734,7 +771,7 @@
     "한겨레",
     "한국경제"
    ],
-   "n": 24,
+   "n": 23,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -767,7 +804,7 @@
     "연합뉴스",
     "한국경제"
    ],
-   "n": 16,
+   "n": 14,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -788,39 +825,6 @@
      "src": "연합뉴스",
      "title": "배우 박병은, 교제하던 연인과 내년 3월 결혼",
      "link": "https://www.yna.co.kr/view/AKR20261230032700005"
-    }
-   ]
-  },
-  {
-   "kw": "남궁민",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231169000005"
-    },
-    {
-     "src": "동아일보",
-     "title": "남궁민, 남자 배우 최초 지상파 3사 대상 석권…26년 만의 대기록",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301397/1"
-    },
-    {
-     "src": "뉴시스",
-     "title": "남궁민·장혁, KBS 연기대상 공동 수상…그랜드슬램·16년 만 영예(종합)",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932039"
-    },
-    {
-     "src": "뉴시스",
-     "title": "남궁민, 장혁과 KBS 연기대상 공동 수상…지상파 3사 그랜드슬램",
-     "link": "https://www.newsis.com/view/NISX20261231_0003932021"
     }
    ]
   },
@@ -858,6 +862,39 @@
    ]
   },
   {
+   "kw": "결혼",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "배우 박병은, 교제하던 연인과 내년 3월 결혼",
+     "link": "https://www.yna.co.kr/view/AKR20261230032700005"
+    },
+    {
+     "src": "한국경제",
+     "title": "박병은, 50세에 장가간다…내년 3월 결혼",
+     "link": "https://www.hankyung.com/article/2026123001087"
+    },
+    {
+     "src": "뉴시스",
+     "title": "MC몽, 결혼 앞두고 파혼설 확산 \"맹세코 제가 올린 글이…\"",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932086"
+    },
+    {
+     "src": "뉴시스",
+     "title": "조매력·송하예, 결혼 서두른 이유 \"아기가 찾아왔다\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930877"
+    }
+   ]
+  },
+  {
    "kw": "인사",
    "nsrc": 4,
    "srcs": [
@@ -891,35 +928,68 @@
    ]
   },
   {
-   "kw": "장나라",
+   "kw": "돌파",
    "nsrc": 4,
    "srcs": [
-    "세계일보",
+    "뉴시스",
+    "동아일보",
     "연합뉴스",
-    "조선일보",
-    "한국경제"
+    "조선일보"
    ],
-   "n": 7,
+   "n": 6,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "진정한 파트너 된 장나라·김혜윤…'굿파트너2' 자체최고 시청률",
-     "link": "https://www.yna.co.kr/view/AKR20261227017400005"
+     "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
+     "link": "https://www.yna.co.kr/view/AKR20270101026000005"
     },
     {
-     "src": "한국경제",
-     "title": "[포토+] 장나라, '세월을 잊은 동안 미모' (SBS 연기대상)",
-     "link": "https://www.hankyung.com/article/202612314374H"
+     "src": "연합뉴스",
+     "title": "아이브 '애프터 라이크', 스포티파이 5억 스트리밍 돌파",
+     "link": "https://www.yna.co.kr/view/AKR20261230148900005"
     },
     {
-     "src": "세계일보",
-     "title": "[포토] 장나라 '완벽한 미소'",
-     "link": "https://www.segye.com/newsView/20261231514605"
+     "src": "동아일보",
+     "title": "‘어벤져스’ 끌고 ‘토이 스토리’ 밀고…디즈니, 올해 첫 글로벌 극장 매출 60억 달러 돌파",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135286420/1"
     },
     {
-     "src": "조선일보",
-     "title": "사랑꾼 파티인줄..'결혼반지 공개' 소지섭→장나라.남궁민까지 트로피 들고 '가족♥' 눈길 [Oh!쎈 이슈]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2027/01/01/GMZDKNTDMI2GCODFMMYTOM3GGM/"
+     "src": "뉴시스",
+     "title": "'어벤져스: 둠스데이', 새해 첫날 누적관객 500만 돌파",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932049"
+    }
+   ]
+  },
+  {
+   "kw": "어벤져스",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
+     "link": "https://www.yna.co.kr/view/AKR20270101026000005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "[박스오피스] 성탄절 연휴에도 '어벤져스' 1위…'듄3'은 예매율 선두",
+     "link": "https://www.yna.co.kr/view/AKR20261228037300005"
+    },
+    {
+     "src": "동아일보",
+     "title": "‘어벤져스’ 끌고 ‘토이 스토리’ 밀고…디즈니, 올해 첫 글로벌 극장 매출 60억 달러 돌파",
+     "link": "https://sports.donga.com/ent/article/all/20261230/135286420/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'어벤져스: 둠스데이', 새해 첫날 누적관객 500만 돌파",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932049"
     }
    ]
   },
@@ -957,6 +1027,72 @@
    ]
   },
   {
+   "kw": "베스티",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "연합뉴스",
+    "조선일보",
+    "한국경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "[가요소식] 베스티, '연애의 조건' 역주행에 유튜브 월간 시청자 2억명",
+     "link": "https://www.yna.co.kr/view/AKR20261231075500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "베스티 측 \"'연애의 조건' 음원 해외 무단유통 정황…법적대응\"",
+     "link": "https://www.yna.co.kr/view/AKR20261230093800005"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 베스티 강혜연-다혜, '눈부신 미모에 시선강탈' (MBC 방송연예대상)",
+     "link": "https://www.hankyung.com/article/202612309572H"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'역주행' 베스티, 유튜브 월간 시청자 2억명 돌파",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931627"
+    }
+   ]
+  },
+  {
+   "kw": "위해",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "개그맨 임우일, 결식아동 위해 지파운데이션에 1천만원 기부",
+     "link": "https://www.yna.co.kr/view/AKR20261231056600371"
+    },
+    {
+     "src": "동아일보",
+     "title": "딘딘, 위기 가정 위해 3000만 원 기부…새해부터 훈훈",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301600/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "은가은♥박현호, 어린 시절 집에 빨간 딱지…딸 위해 내 집 마련 결심 (살림남)",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301315/1"
+    },
+    {
+     "src": "뉴시스",
+     "title": "임우일, 결식아동을 위해 1000만원 기부…누적 3000만원",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931139"
+    }
+   ]
+  },
+  {
    "kw": "방탄소년",
    "nsrc": 4,
    "srcs": [
@@ -986,6 +1122,39 @@
      "src": "뉴시스",
      "title": "방탄소년단 '더 시티 아리랑' 싱가포르 마무리…명소 15곳 붉은빛 점등",
      "link": "https://www.newsis.com/view/NISX20261231_0003931016"
+    }
+   ]
+  },
+  {
+   "kw": "많은",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101031800005"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "돈스파이크 “내 잘못으로 많은 것 잃어…조금씩 더 나은사람 되겠다”",
+     "link": "https://biz.heraldcorp.com/article/10985161"
+    },
+    {
+     "src": "SBS",
+     "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919439&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "방탄소년단, 2027년 새해 인사…\"더 많은 추억 만들길\"",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932093"
     }
    ]
   },
@@ -1089,35 +1258,35 @@
    ]
   },
   {
-   "kw": "위해",
+   "kw": "아냐",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
     "동아일보",
     "연합뉴스",
-    "조선일보"
+    "조선일보",
+    "한국경제"
    ],
    "n": 5,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "개그맨 임우일, 결식아동 위해 지파운데이션에 1천만원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261231056600371"
+     "title": "방미심위 \"174곳 중 유일하게 법률상 이전 대상 공공기관 아냐\"",
+     "link": "https://www.yna.co.kr/view/AKR20261229171000017"
     },
     {
      "src": "동아일보",
-     "title": "딘딘, 위기 가정 위해 3000만 원 기부…새해부터 훈훈",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301600/1"
+     "title": "비, 미얀마 공연 논란에 입장 밝혔다 “군부 연관 사실 아냐” [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301685/1"
     },
     {
      "src": "동아일보",
-     "title": "은가은♥박현호, 어린 시절 집에 빨간 딱지…딸 위해 내 집 마련 결심 (살림남)",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301315/1"
+     "title": "‘실조찬’ 이진욱 “회피형 아냐…사랑하는 사람 이겨서 뭐 하나” [DA인터뷰②]",
+     "link": "https://sports.donga.com/ent/article/all/20261231/135280336/2"
     },
     {
-     "src": "뉴시스",
-     "title": "임우일, 결식아동을 위해 1000만원 기부…누적 3000만원",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931139"
+     "src": "한국경제",
+     "title": "첸백시, 결국 엑소서 OUT…\"내년 1월 8일부터 멤버 아냐\"",
+     "link": "https://www.hankyung.com/article/2026123005387"
     }
    ]
   },
@@ -1155,13 +1324,13 @@
    ]
   },
   {
-   "kw": "싶은",
+   "kw": "많아",
    "nsrc": 4,
    "srcs": [
-    "뉴시스",
+    "SBS",
     "동아일보",
     "연합뉴스",
-    "한국경제"
+    "조선일보"
    ],
    "n": 4,
    "headlines": [
@@ -1176,179 +1345,14 @@
      "link": "https://sports.donga.com/ent/article/all/20270101/135301242/1"
     },
     {
-     "src": "한국경제",
-     "title": "[포토+] 서수민, '깨물어주고 싶은 깜찍함' (SBS 연기대상)",
-     "link": "https://www.hankyung.com/article/202612314439H"
-    },
-    {
-     "src": "뉴시스",
-     "title": "허경환, 눈물의 최우수상 소감 뒷얘기 \"하고 싶은 말 많았는데…\"",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932054"
-    }
-   ]
-  },
-  {
-   "kw": "맞아",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "김우빈, 올해도 새해 맞아 서울아산병원에 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20270101027800005"
-    },
-    {
-     "src": "한겨레",
-     "title": "아이유, 연말 맞아 3억원 기부…올해만 9억원 나눔",
-     "link": "https://www.hani.co.kr/arti/culture/music/1294506.html"
-    },
-    {
      "src": "SBS",
-     "title": "아이유, 연말 맞아 6곳에 총 3억 원 기부…올해만 9억 원 쾌척",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918263&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "에스파 윈터, 생일 맞아 2억원 기부…호국장학재단·삼성서울병원",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932182"
-    }
-   ]
-  },
-  {
-   "kw": "남자",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "초록우산-플레이브, 남자 고등학생 60여명 HPV 예방접종 지원",
-     "link": "https://www.yna.co.kr/view/AKR20261231111500371"
-    },
-    {
-     "src": "동아일보",
-     "title": "남궁민, 남자 배우 최초 지상파 3사 대상 석권…26년 만의 대기록",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301397/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 장승조, '미소가 멋진 남자' (SBS 연기대상)",
-     "link": "https://www.hankyung.com/article/202612314409H"
+     "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919439&plink=RSSLINK&cooper=RSSREADER"
     },
     {
      "src": "조선일보",
-     "title": "남궁민, KBS 연기대상 수상···남자 배우 최초 트리플크라운 달성[2026 KBS 연기대상]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MY2WKODDGJRDQN3FHEZTIZLCGI/"
-    }
-   ]
-  },
-  {
-   "kw": "인생",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "동아일보",
-    "연합뉴스",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "윤항기, 후배들과 67년 음악 인생 집대성…\"나는 행복합니다!\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230079100005"
-    },
-    {
-     "src": "동아일보",
-     "title": "서인영, “인생 내리막길 무서워”…홍진경의 뼈 있는 한마디 (산독기)",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301603/1"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“고딩엄빠 중 가장 성공”…17세 아빠, 햄버거 팔아 24채 건물주 ‘인생 역전’",
-     "link": "https://biz.heraldcorp.com/article/10983906"
-    },
-    {
-     "src": "SBS",
-     "title": "\"배우 인생 마지막 점을…\" 대상 트로피 든 소지섭",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919004&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
-   "kw": "너무",
-   "nsrc": 4,
-   "srcs": [
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "이제는 너무 멀어진 어린 시절의 단짝들…'우리는 외계인'",
-     "link": "https://www.yna.co.kr/view/AKR20261229166900005"
-    },
-    {
-     "src": "동아일보",
-     "title": "신슬기 비키니 너무 핫해…몸매 이 정도였어?",
-     "link": "https://sports.donga.com/ent/article/all/20261231/135300240/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "익숙한데 뭔가 너무 수상해…알고리즘, 감옥인가 천국인가 [.txt]",
-     "link": "https://www.hani.co.kr/arti/culture/book/1294623.html"
-    },
-    {
-     "src": "조선일보",
-     "title": "주상욱, 악역으로 '베스트 캐릭터상' 품었다…\"소지섭한테 맞을 때 너무 행복\" [2026 SBS 연기대상]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GRSWGZDDGUYDIM3CGY4TMYRRMU/"
-    }
-   ]
-  },
-  {
-   "kw": "안보현",
-   "nsrc": 4,
-   "srcs": [
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한국경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "배우 안보현, 소아암·희귀질환 환아에 1억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20261229109300005"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 안보현, '감탄을 부르는 멋짐' (SBS 연기대상)",
-     "link": "https://www.hankyung.com/article/202612314382H"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 안보현 '멋짐 폭발'",
-     "link": "https://www.segye.com/newsView/20261231514313"
-    },
-    {
-     "src": "조선일보",
-     "title": "안보현·정은채, '재벌X형사2' 통했다…나란히 최우수 연기상 거머쥐며 ‘겹경사’ [2026 SBS 연기대상]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2027/01/01/GQ2TQYLBGI2DSNTCMQ4GENDEGU/"
+     "title": "차승원, 가족사 공개 12년만..\"걱정이 많아\" 마음 몰라주는 24살 딸 ('핑계고')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2027/01/01/G44DSYTDHA3TGYJRMNRWENLCHA/"
     }
    ]
   }
