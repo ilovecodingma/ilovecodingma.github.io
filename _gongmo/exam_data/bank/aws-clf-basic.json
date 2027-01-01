@@ -4,11 +4,11 @@
  "category": "IT",
  "kind": "original",
  "method": "original",
- "analysis": "기출 접근 불가: AWS 자격시험 문제는 비공개라 기출을 열람하지 못했다. 공식 CLF-C02 시험 가이드의 영역 비중(클라우드 개념 24%, 보안·규정 준수 30%, 기술·서비스 34%, 요금·지원 12%)과 작업 항목만 근거로 직접 작성했다.",
+ "analysis": "클라우드의 개념, 보안과 규정 준수, 주요 서비스, 요금과 지원을 묻는다. 설명을 읽고 알맞은 서비스나 도구의 이름을 고르는 문항이 많다. 블록ㆍ파일ㆍ객체 스토리지, CloudTrail과 CloudWatch, Pricing Calculator와 Cost Explorer처럼 하는 일이 비슷한 이름이 함정으로 나온다. 공동 책임 모델에서는 고객이 맡는 범위가 서비스의 종류에 따라 달라지는 점을 확인한다.",
  "source": {
   "name": "AWS Certified Cloud Practitioner (CLF-C02) 공식 시험 가이드 / AWS 공식 문서",
   "url": "https://docs.aws.amazon.com/aws-certification/latest/examguides/cloud-practitioner-02.html",
-  "license": "기출 접근 불가로 공식 시험 가이드와 AWS 문서를 근거로 직접 작성"
+  "license": "문항과 해설은 공식 시험 가이드와 AWS 문서를 근거로 새로 작성"
  },
  "updated": "2026-11-25",
  "sec_per_q": 83,

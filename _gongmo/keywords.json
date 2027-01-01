@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-02 00:00",
+ "updated": "2027-01-02 01:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -14902,19 +14902,6 @@
    "expires": ""
   },
   {
-   "query": "한국은행 금통위원 금리전망(점도표)",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/bok-rate-outlook-dot-chart-november-2026-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
    "query": "우리 지역 미분양 아파트",
    "tier": "장기",
    "signal": [
@@ -16358,20 +16345,7 @@
    "expires": ""
   },
   {
-   "query": "FOMC 2027 일정",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/fomc-2027-meeting-schedule-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "금통위 2027 일정",
+   "query": "2027 금통위·FOMC 일정",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -16380,7 +16354,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/bok-2027-monetary-policy-meeting-schedule-guide/",
-   "registered": "2026-12-29",
+   "registered": "2027-01-02",
    "expires": ""
   },
   {
@@ -19954,8 +19928,8 @@
     "구글트렌드"
    ],
    "score": 5,
-   "status": "작성",
-   "page": "/issue/suneung-final-answer-confirmed-score-dec-11-1202/",
+   "status": "미작성",
+   "page": "",
    "registered": "2026-12-02",
    "expires": "2027-01-01"
   },
@@ -20006,8 +19980,8 @@
     "구글트렌드"
    ],
    "score": 5,
-   "status": "작성",
-   "page": "/issue/warren-buffett-dies-96-1202/",
+   "status": "미작성",
+   "page": "",
    "registered": "2026-12-02",
    "expires": "2027-01-01"
   },
@@ -20335,8 +20309,8 @@
     "구글트렌드"
    ],
    "score": 4,
-   "status": "작성",
-   "page": "/issue/minimum-wage-2027-10700-monthly-1202/",
+   "status": "미작성",
+   "page": "",
    "registered": "2026-12-02",
    "expires": "2027-01-01"
   },
@@ -20387,8 +20361,8 @@
     "구글트렌드"
    ],
    "score": 4,
-   "status": "작성",
-   "page": "/issue/realtor-37th-pass-announced-rate-1202/",
+   "status": "미작성",
+   "page": "",
    "registered": "2026-12-02",
    "expires": "2027-01-01"
   },
