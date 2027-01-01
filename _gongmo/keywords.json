@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-01 18:00",
+ "updated": "2027-01-01 19:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -10040,7 +10040,7 @@
    "expires": ""
   },
   {
-   "query": "휴대폰 분실·도난",
+   "query": "휴대폰 분실·도난 신고",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -10049,7 +10049,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/phone-loss-theft-report-steps/",
-   "registered": "2026-11-03",
+   "registered": "2027-01-01",
    "expires": ""
   },
   {
@@ -14265,7 +14265,7 @@
    "expires": ""
   },
   {
-   "query": "번호도용 문자차단 서비스 신청",
+   "query": "번호도용 문자차단 서비스",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -14274,7 +14274,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/number-theft-sms-block-service-apply/",
-   "registered": "2026-12-09",
+   "registered": "2027-01-01",
    "expires": ""
   },
   {
@@ -19434,7 +19434,7 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "",
+   "page": "/money/tools/pension-increase-calculator-2027/",
    "registered": "2027-01-01",
    "expires": ""
   },
