@@ -1,15 +1,33 @@
 {
  "date": "2027-01-01",
- "updated": "2027-01-01 18:50",
+ "updated": "2027-01-01 19:50",
  "sites": 11,
- "npost": 2316,
+ "npost": 2323,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "MLB파크",
    "np": 18,
-   "nc": 670,
+   "nc": 705,
    "topics": [
+    {
+     "t": "엄마와 아들의 새해 카톡..",
+     "nsite": 2,
+     "np_here": 2,
+     "nc_here": 123,
+     "issue_np": 3,
+     "issue_nc": 123,
+     "kw": [
+      "아들",
+      "카톡",
+      "새해"
+     ],
+     "top_post": {
+      "t": "엄마와 아들의 새해 카톡..",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202701010120886412&m=view",
+      "nc": 102
+     }
+    },
     {
      "t": "여자승무원이 까인 이유",
      "nsite": 2,
@@ -18,8 +36,8 @@
      "issue_np": 2,
      "issue_nc": 117,
      "kw": [
-      "승무원",
       "까인",
+      "승무원",
       "여자"
      ],
      "top_post": {
@@ -36,9 +54,9 @@
      "issue_np": 2,
      "issue_nc": 126,
      "kw": [
-      "발견",
+      "전국",
       "낙서",
-      "전국"
+      "발견"
      ],
      "top_post": {
       "t": "전국 산들에서 발견되고 있다는 낙서",
@@ -66,23 +84,6 @@
      }
     },
     {
-     "t": "엄마와 아들의 새해 카톡..",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 75,
-     "issue_np": 2,
-     "issue_nc": 75,
-     "kw": [
-      "아들",
-      "새해"
-     ],
-     "top_post": {
-      "t": "엄마와 아들의 새해 카톡..",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202701010120886412&m=view",
-      "nc": 75
-     }
-    },
-    {
      "t": "연기대상 역대 최고의 수상소감..",
      "nsite": 2,
      "np_here": 3,
@@ -90,10 +91,10 @@
      "issue_np": 4,
      "issue_nc": 68,
      "kw": [
-      "대상",
       "연기",
+      "대상",
       "수상",
-      "소감"
+      "KBS"
      ],
      "top_post": {
       "t": "KBS 연기대상 망가진 시점",
@@ -137,10 +138,10 @@
     },
     {
      "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
-     "nsite": 5,
+     "nsite": 4,
      "np_here": 2,
      "nc_here": 44,
-     "issue_np": 6,
+     "issue_np": 5,
      "issue_nc": 83,
      "kw": [
       "연말",
@@ -170,8 +171,8 @@
      "kw": [
       "이전",
       "기관",
-      "공공",
-      "지방"
+      "지방",
+      "공공"
      ],
      "top_post": {
       "t": "공공기관 지방이전을 하면 생기는 일",
@@ -187,8 +188,8 @@
      "issue_np": 3,
      "issue_nc": 89,
      "kw": [
-      "이혜영",
       "대납",
+      "이혜영",
       "논란",
       "이상민"
      ],
@@ -206,10 +207,10 @@
      "issue_np": 3,
      "issue_nc": 62,
      "kw": [
-      "대상",
       "연기",
+      "대상",
       "커플",
-      "최초"
+      "국가"
      ],
      "top_post": {
       "t": "연기대상 최초 국가와 베스트커플상 받음",
@@ -225,9 +226,9 @@
      "issue_np": 3,
      "issue_nc": 52,
      "kw": [
-      "대상",
-      "SBS",
       "연기",
+      "SBS",
+      "대상",
       "임지연"
      ],
      "top_post": {
@@ -244,10 +245,10 @@
      "issue_np": 2,
      "issue_nc": 51,
      "kw": [
+      "불법",
       "촬영",
-      "파워",
-      "접속",
-      "변기"
+      "핑크",
+      "파워"
      ],
      "top_post": {
       "t": "불법촬영물 보려고 접속했더니…변기에 앉아 있는 '핑크 파워레인저'",
@@ -263,8 +264,8 @@
      "issue_np": 2,
      "issue_nc": 52,
      "kw": [
-      "총회",
-      "학생"
+      "학생",
+      "총회"
      ],
      "top_post": {
       "t": "당황스러운 충남대 학생총회 자유발언........",
@@ -274,10 +275,10 @@
     },
     {
      "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
-     "nsite": 5,
+     "nsite": 4,
      "np_here": 1,
      "nc_here": 39,
-     "issue_np": 6,
+     "issue_np": 5,
      "issue_nc": 83,
      "kw": [
       "연말",
@@ -296,7 +297,7 @@
      "np_here": 1,
      "nc_here": 28,
      "issue_np": 3,
-     "issue_nc": 66,
+     "issue_nc": 68,
      "kw": [
       "한국",
       "브랜드",
@@ -312,9 +313,28 @@
   },
   {
    "name": "개드립",
-   "np": 9,
-   "nc": 291,
+   "np": 10,
+   "nc": 343,
    "topics": [
+    {
+     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 79,
+     "issue_np": 5,
+     "issue_nc": 82,
+     "kw": [
+      "유출",
+      "제주도",
+      "기름",
+      "민심"
+     ],
+     "top_post": {
+      "t": "기름 유출 사태에 전세기까지 띄워라",
+      "u": "https://www.dogdrip.net/dogdrip/742397519?sort_index=popular&page=1",
+      "nc": 48
+     }
+    },
     {
      "t": "일본인 : 한국이 철제 식기를 사용한건 나무가 없어서다!",
      "nsite": 2,
@@ -351,31 +371,12 @@
      }
     },
     {
-     "t": "아이유 3억 기부 .twt",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 38,
-     "issue_np": 5,
-     "issue_nc": 70,
-     "kw": [
-      "기부",
-      "아이유",
-      "연말",
-      "연시"
-     ],
-     "top_post": {
-      "t": "아이유, 연말연시 맞아 또 3억원 기부",
-      "u": "https://www.dogdrip.net/dogdrip/742257359?sort_index=popular&page=1",
-      "nc": 38
-     }
-    },
-    {
      "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 38,
+     "nc_here": 40,
      "issue_np": 3,
-     "issue_nc": 66,
+     "issue_nc": 68,
      "kw": [
       "한국",
       "브랜드",
@@ -384,6 +385,24 @@
      "top_post": {
       "t": "해외에서 화제가 되었던 한국의 경마경기",
       "u": "https://www.dogdrip.net/dogdrip/742383331?sort_index=popular&page=1",
+      "nc": 40
+     }
+    },
+    {
+     "t": "아이유 3억 기부 .twt",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 38,
+     "issue_np": 4,
+     "issue_nc": 57,
+     "kw": [
+      "아이유",
+      "기부",
+      "연말"
+     ],
+     "top_post": {
+      "t": "아이유, 연말연시 맞아 또 3억원 기부",
+      "u": "https://www.dogdrip.net/dogdrip/742257359?sort_index=popular&page=1",
       "nc": 38
      }
     },
@@ -407,25 +426,6 @@
      }
     },
     {
-     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 31,
-     "issue_np": 5,
-     "issue_nc": 34,
-     "kw": [
-      "제주도",
-      "유출",
-      "기름",
-      "민심"
-     ],
-     "top_post": {
-      "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
-      "u": "https://www.dogdrip.net/dogdrip/742248691?sort_index=popular&page=1",
-      "nc": 31
-     }
-    },
-    {
      "t": "부자들이 취미로 하는 카페 가면 안 되는 이유 ㄷㄷㄷ;;",
      "nsite": 2,
      "np_here": 1,
@@ -434,8 +434,8 @@
      "issue_nc": 45,
      "kw": [
       "취미",
-      "카페",
-      "부자"
+      "부자",
+      "카페"
      ],
      "top_post": {
       "t": "부자들이 취미로 하는 카페 가면 안 되는 이유 ㄷㄷㄷ;;",
@@ -464,16 +464,16 @@
   },
   {
    "name": "클리앙",
-   "np": 8,
-   "nc": 224,
+   "np": 10,
+   "nc": 290,
    "topics": [
     {
      "t": "딴건 모르겠는데 삼권분립은 긁히네",
      "nsite": 2,
      "np_here": 2,
-     "nc_here": 116,
+     "nc_here": 122,
      "issue_np": 3,
-     "issue_nc": 116,
+     "issue_nc": 122,
      "kw": [
       "분립",
       "삼권"
@@ -494,8 +494,8 @@
      "kw": [
       "이전",
       "기관",
-      "공공",
-      "지방"
+      "지방",
+      "공공"
      ],
      "top_post": {
       "t": "공공기관 이전 첫 빠따(?)였던 회사에서 장기 근무 중입니다.",
@@ -504,41 +504,40 @@
      }
     },
     {
+     "t": "추경호 시장에게 다시 부탁하는 이재명 대통령",
+     "nsite": 2,
+     "np_here": 3,
+     "nc_here": 71,
+     "issue_np": 4,
+     "issue_nc": 71,
+     "kw": [
+      "이재명",
+      "대통령",
+      "유주얼",
+      "서스펙트"
+     ],
+     "top_post": {
+      "t": "추경호 시장에게 다시 부탁하는 이재명 대통령",
+      "u": "https://www.clien.net/service/board/park/19317992?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 45
+     }
+    },
+    {
      "t": "아이유 3억 기부 .twt",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 12,
-     "issue_np": 5,
-     "issue_nc": 70,
+     "issue_np": 4,
+     "issue_nc": 57,
      "kw": [
-      "기부",
       "아이유",
-      "연말",
-      "연시"
+      "기부",
+      "연말"
      ],
      "top_post": {
       "t": "아이유 3억 기부 .twt",
       "u": "https://www.clien.net/service/board/park/19317984?od=T33&po=0&category=0&groupCd=clien_all",
       "nc": 12
-     }
-    },
-    {
-     "t": "건강보험공단 8년 세금 5200억 도둑질 사태 요약",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 11,
-     "issue_np": 3,
-     "issue_nc": 12,
-     "kw": [
-      "공단",
-      "건강",
-      "보험",
-      "세금"
-     ],
-     "top_post": {
-      "t": "건강보험공단 8년 세금 5200억 도둑질 사태 요약",
-      "u": "https://www.clien.net/service/board/park/19317870?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 11
      }
     },
     {
@@ -549,8 +548,8 @@
      "issue_np": 2,
      "issue_nc": 52,
      "kw": [
-      "총회",
-      "학생"
+      "학생",
+      "총회"
      ],
      "top_post": {
       "t": "재밌네요. 학생총회가 반대 스탠스 취하니 물어뜯는 모습이요.",
@@ -561,42 +560,17 @@
    ]
   },
   {
-   "name": "아카라이브",
-   "np": 1,
-   "nc": 25,
-   "topics": [
-    {
-     "t": "2026년 연말정산",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 25,
-     "issue_np": 8,
-     "issue_nc": 25,
-     "kw": [
-      "연말",
-      "정산",
-      "그림"
-     ],
-     "top_post": {
-      "t": "2026년 연말정산",
-      "u": "https://arca.live/b/live/193939381?p=1",
-      "nc": 25
-     }
-    }
-   ]
-  },
-  {
    "name": "네이트판",
    "np": 4,
-   "nc": 24,
+   "nc": 26,
    "topics": [
     {
      "t": "임신 중이고 남편이 전날 술을 마셔서 제가 운전해야 하는 상황이었어요. 차 안에 제가 타 있고...",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 12,
+     "nc_here": 14,
      "issue_np": 3,
-     "issue_nc": 12,
+     "issue_nc": 14,
      "kw": [
       "임신",
       "남편"
@@ -604,7 +578,7 @@
      "top_post": {
       "t": "임신 중이고 남편이 전날 술을 마셔서 제가 운전해야 하는 상황이었어요. 차 안에 제가 타 있고...",
       "u": "https://pann.nate.com/talk/375806077",
-      "nc": 12
+      "nc": 14
      }
     },
     {
@@ -649,8 +623,8 @@
      "issue_np": 3,
      "issue_nc": 2,
      "kw": [
-      "남편",
-      "아내"
+      "아내",
+      "남편"
      ],
      "top_post": {
       "t": "안녕하세요. 결혼 4년차 7개월 아들 하나 둔 30대 직장인 남편입니다. 최근 아내와 도저히 해결...",
@@ -661,29 +635,35 @@
    ]
   },
   {
-   "name": "보배드림",
-   "np": 11,
-   "nc": 23,
+   "name": "아카라이브",
+   "np": 1,
+   "nc": 25,
    "topics": [
     {
-     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
+     "t": "2026년 연말정산",
      "nsite": 4,
      "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 5,
-     "issue_nc": 34,
+     "nc_here": 25,
+     "issue_np": 8,
+     "issue_nc": 25,
      "kw": [
-      "제주도",
-      "유출",
-      "기름",
-      "민심"
+      "정산",
+      "연말",
+      "그림"
      ],
      "top_post": {
-      "t": "심각하다는 제주도 기름 유출 민심 근황",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059492&vdate=",
-      "nc": 3
+      "t": "2026년 연말정산",
+      "u": "https://arca.live/b/live/193939381?p=1",
+      "nc": 25
      }
-    },
+    }
+   ]
+  },
+  {
+   "name": "보배드림",
+   "np": 11,
+   "nc": 22,
+   "topics": [
     {
      "t": "재미없는 남자랑 결혼한 이유",
      "nsite": 4,
@@ -721,16 +701,35 @@
      }
     },
     {
+     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 5,
+     "issue_nc": 82,
+     "kw": [
+      "유출",
+      "제주도",
+      "기름",
+      "민심"
+     ],
+     "top_post": {
+      "t": "심각하다는 제주도 기름 유출 민심 근황",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059492&vdate=",
+      "nc": 3
+     }
+    },
+    {
      "t": "일본 조선업 레전드 사건",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 3,
      "issue_np": 3,
-     "issue_nc": 7,
+     "issue_nc": 9,
      "kw": [
+      "조선업",
       "사건",
       "일본",
-      "조선업",
       "몰락"
      ],
      "top_post": {
@@ -747,8 +746,8 @@
      "issue_np": 2,
      "issue_nc": 117,
      "kw": [
-      "승무원",
       "까인",
+      "승무원",
       "여자"
      ],
      "top_post": {
@@ -783,8 +782,8 @@
      "issue_np": 3,
      "issue_nc": 89,
      "kw": [
-      "이혜영",
       "대납",
+      "이혜영",
       "논란",
       "이상민"
      ],
@@ -802,10 +801,10 @@
      "issue_np": 2,
      "issue_nc": 51,
      "kw": [
+      "불법",
       "촬영",
-      "파워",
-      "접속",
-      "변기"
+      "핑크",
+      "파워"
      ],
      "top_post": {
       "t": "불법촬영물 보려고 접속했더니…변기에 앉아 있는 '핑크 파워레..",
@@ -821,11 +820,30 @@
    "nc": 0,
    "topics": [
     {
-     "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
-     "nsite": 5,
+     "t": "공공기관 지방이전을 하면 생기는 일",
+     "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 6,
+     "issue_nc": 201,
+     "kw": [
+      "이전",
+      "기관",
+      "지방",
+      "공공"
+     ],
+     "top_post": {
+      "t": "\"공공기관이 아닌곳까지 서울이 아닌 지방에 이전된다면 나쁜 일이 아니라 오히려 좋은 일 아닌가요?\"",
+      "u": "https://theqoo.net/hot/4447851463",
+      "nc": 0
+     }
+    },
+    {
+     "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 5,
      "issue_nc": 83,
      "kw": [
       "연말",
@@ -839,36 +857,16 @@
      }
     },
     {
-     "t": "공공기관 지방이전을 하면 생기는 일",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 6,
-     "issue_nc": 201,
-     "kw": [
-      "이전",
-      "기관",
-      "공공",
-      "지방"
-     ],
-     "top_post": {
-      "t": "\"공공기관이 아닌곳까지 서울이 아닌 지방에 이전된다면 나쁜 일이 아니라 오히려 좋은 일 아닌가요?\"",
-      "u": "https://theqoo.net/hot/4447851463",
-      "nc": 0
-     }
-    },
-    {
      "t": "아이유 3억 기부 .twt",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 70,
+     "issue_np": 4,
+     "issue_nc": 57,
      "kw": [
-      "기부",
       "아이유",
-      "연말",
-      "연시"
+      "기부",
+      "연말"
      ],
      "top_post": {
       "t": "새해맞이 아이유 3억 기부 인증",
@@ -884,10 +882,10 @@
      "issue_np": 3,
      "issue_nc": 62,
      "kw": [
-      "대상",
       "연기",
+      "대상",
       "커플",
-      "최초"
+      "국가"
      ],
      "top_post": {
       "t": "연기대상 최초 국가와 베스트커플상 받음",
@@ -921,10 +919,10 @@
      "issue_np": 4,
      "issue_nc": 68,
      "kw": [
-      "대상",
       "연기",
+      "대상",
       "수상",
-      "소감"
+      "KBS"
      ],
      "top_post": {
       "t": "[2026 KBS 연기대상] 대상 - 남궁민, 장혁 (w. 수상소감)",
@@ -940,9 +938,9 @@
      "issue_np": 3,
      "issue_nc": 52,
      "kw": [
-      "대상",
-      "SBS",
       "연기",
+      "SBS",
+      "대상",
       "임지연"
      ],
      "top_post": {
@@ -955,27 +953,9 @@
   },
   {
    "name": "루리웹",
-   "np": 22,
+   "np": 20,
    "nc": 0,
    "topics": [
-    {
-     "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
-     "nsite": 5,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 6,
-     "issue_nc": 83,
-     "kw": [
-      "연말",
-      "결산",
-      "경악"
-     ],
-     "top_post": {
-      "t": "나도 그림결산은 아니지만 연말결산할게",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77922359?m=all&t=now",
-      "nc": 0
-     }
-    },
     {
      "t": "공공기관 지방이전을 하면 생기는 일",
      "nsite": 4,
@@ -986,31 +966,12 @@
      "kw": [
       "이전",
       "기관",
-      "공공",
-      "지방"
+      "지방",
+      "공공"
      ],
      "top_post": {
       "t": "유게에서 지방 이전 이야기 할 필요가 없는 이유",
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77931748?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
-     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 34,
-     "kw": [
-      "제주도",
-      "유출",
-      "기름",
-      "민심"
-     ],
-     "top_post": {
-      "t": "현재 심각한 제주도 기름 유출 민심...",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77919553?m=all&t=now",
       "nc": 0
      }
     },
@@ -1039,8 +1000,8 @@
      "issue_np": 8,
      "issue_nc": 25,
      "kw": [
-      "연말",
       "정산",
+      "연말",
       "그림"
      ],
      "top_post": {
@@ -1074,7 +1035,7 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 66,
+     "issue_nc": 68,
      "kw": [
       "한국",
       "브랜드",
@@ -1094,14 +1055,50 @@
      "issue_np": 3,
      "issue_nc": 62,
      "kw": [
-      "대상",
       "연기",
+      "대상",
       "커플",
-      "최초"
+      "국가"
      ],
      "top_post": {
       "t": "특이점이 온 연기대상 베스트커플상",
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77929210?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "한국 웹툰을 트레이싱한 일본작가",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 56,
+     "kw": [
+      "작가",
+      "일본",
+      "웹툰",
+      "한국"
+     ],
+     "top_post": {
+      "t": "웹툰 작가조차 참을 수 없었던 것",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77928381?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
+     "t": "불법 주정차의 새로운 강자 등장",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 23,
+     "kw": [
+      "불법",
+      "주정차"
+     ],
+     "top_post": {
+      "t": "불법주정차의 신기원",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77920758?m=all&t=now",
       "nc": 0
      }
     }
@@ -1109,28 +1106,9 @@
   },
   {
    "name": "SLR클럽",
-   "np": 5,
+   "np": 4,
    "nc": 0,
    "topics": [
-    {
-     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
-     "nsite": 4,
-     "np_here": 2,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 34,
-     "kw": [
-      "제주도",
-      "유출",
-      "기름",
-      "민심"
-     ],
-     "top_post": {
-      "t": "제주도 벙커 C유 유출- 싸늘한 민심",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=681001",
-      "nc": 0
-     }
-    },
     {
      "t": "이혜영 이상민 빚 대납 논란에 대한 최종 입장",
      "nsite": 3,
@@ -1139,14 +1117,33 @@
      "issue_np": 3,
      "issue_nc": 89,
      "kw": [
-      "이혜영",
       "대납",
+      "이혜영",
       "논란",
       "이상민"
      ],
      "top_post": {
       "t": "이혜영, 이상민 빚 대납 종지부 찍은 한마디 ㄷㄷㄷㄷ",
       "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680964",
+      "nc": 0
+     }
+    },
+    {
+     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 5,
+     "issue_nc": 82,
+     "kw": [
+      "유출",
+      "제주도",
+      "기름",
+      "민심"
+     ],
+     "top_post": {
+      "t": "제주도 벙커 C유 유출- 싸늘한 민심",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=681001",
       "nc": 0
      }
     },
@@ -1166,25 +1163,6 @@
       "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680971",
       "nc": 0
      }
-    },
-    {
-     "t": "건강보험공단 8년 세금 5200억 도둑질 사태 요약",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 12,
-     "kw": [
-      "공단",
-      "건강",
-      "보험",
-      "세금"
-     ],
-     "top_post": {
-      "t": "건보공단 세금 도둑질. 有",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680951",
-      "nc": 0
-     }
     }
    ]
   },
@@ -1201,8 +1179,8 @@
      "issue_np": 3,
      "issue_nc": 2,
      "kw": [
-      "남편",
-      "아내"
+      "아내",
+      "남편"
      ],
      "top_post": {
       "t": "매달 남편과 소개팅하는 아내",
@@ -1216,7 +1194,7 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 116,
+     "issue_nc": 122,
      "kw": [
       "분립",
       "삼권"

@@ -227,6 +227,8 @@ def pages(page):
         srct = (f'출처: <a href="{E(src["url"])}" target="_blank" rel="noopener nofollow">{E(src.get("name", "공식 자료"))}</a>' if src.get('url') else E(src.get('name', '')))
         l_ = src.get('license') or ''   # 2026-12-30: 작업 메모 같은 말(기출 접근 불가, 파이썬 검증)이 화면에 나와 셋으로 정리
         lic = '' if not l_ else (f' · 이용 조건: {E(l_)}' if '공공누리' in l_ else ' · 만든 방법: ' + ('기출 유형을 참고해 새로 작성' if '기출을 분석' in l_ or '유형만 참고' in l_ else ('교과 범위에 맞춰 새로 작성' if '성취기준' in l_ or '강의계획' in l_ else '법령과 공식 자료를 근거로 새로 작성')))
+        if 'Open Government Licence' in l_:   # 2027-01-01: 영국 정부 자료 출처 표시 의무
+            lic += ' · Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener nofollow">Open Government Licence v3.0</a>.'
         note = (('실제 기출의 유형을 참고해 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.'
                  if d.get('method') == 'rework' else '공식 자료를 바탕으로 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.')
                 if d.get('kind') != 'public' else '기관이 재사용을 허용한 기출문제를 이용 조건에 맞춰 실었습니다.')
