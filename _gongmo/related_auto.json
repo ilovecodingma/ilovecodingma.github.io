@@ -54,7 +54,7 @@
 "nps-premium-prepayment-discount-50-plus-5years",
 "nps-payment-exception-apply-consequence",
 "fine-installment-deferral",
-"2027-nps-premium-increase-rate-10-percent"
+"nps-military-service-credit-2027"
 ],
 "employment-contract-basics": [
 "payslip-issuance-obligation-check"
@@ -216,9 +216,9 @@
 ],
 "nps-voluntary-enrollment-apply": [
 "2027-nps-premium-increase-rate-10-percent",
-"nps-pension-increase-2027",
+"nps-payment-exception-apply-consequence",
 "youth-tomorrow-savings-2027-35000-recruit",
-"nps-payment-exception-apply-consequence"
+"nps-pension-increase-2027"
 ],
 "unemployment-benefit-side-job-report": [
 "unemployment-benefit-conditions",
@@ -330,8 +330,8 @@
 ],
 "2027-system-changes-confirmed-so-far": [
 "self-employed-freelancer-childcare-allowance-2027",
-"jeonse-loan-basics",
-"wage-total-report-2027-march-15-industrial-employment-insurance"
+"wage-total-report-2027-march-15-industrial-employment-insurance",
+"jeonse-loan-basics"
 ],
 "bank-account-copy-online-vs-opening-certificate": [
 "woori-bank-hacking-data-leak-check-response",
@@ -414,7 +414,8 @@
 "nps-refund-lump-sum"
 ],
 "industrial-accident-survivor-benefit-calculation": [
-"nps-refund-lump-sum"
+"nps-refund-lump-sum",
+"business-suspension-allowance-claim"
 ],
 "illness-resignation-unemployment-benefit": [
 "unemployment-apply-online-steps",
@@ -469,7 +470,9 @@
 "industrial-accident-insurance-rate-2027": [
 "employment-insurance-rate-2027-business-size-table",
 "construction-industrial-insurance-estimated-premium-2027-march-31",
-"registration-license-tax-2027-january"
+"registration-license-tax-2027-january",
+"wage-total-report-2027-march-15-industrial-employment-insurance",
+"nps-health-insurance-rate-2027-table-guide"
 ],
 "severance-calculation-3-months-average-wage": [
 "ordinary-wage-hourly-calculation-2024-supreme-court",
@@ -746,14 +749,13 @@
 ],
 "resignation-notice-one-month-civil-code-660": [
 "dismissal-written-notice-effect-article-27",
-"overtime-night-holiday-pay",
-"fixed-term-worker-2year"
+"fixed-term-worker-2year",
+"overtime-night-holiday-pay"
 ],
 "salary-seizure-limit-2500000-2026": [],
 "age-65-unemployment-benefit-exclusion-employment-insurance": [
 "employment-insurance-nonenrollment-report-retroactive",
-"daily-worker-unemployment-benefit-conditions-1-3-rule",
-"industrial-insurance-monthly-premium-due-10th-new-hire-calc"
+"daily-worker-unemployment-benefit-conditions-1-3-rule"
 ],
 "ordinary-wage-hourly-calculation-2024-supreme-court": [
 "minimum-wage-shortfall-contract-void-penalty"
@@ -764,7 +766,8 @@
 "risk-assessment-fine-50-workers-2027"
 ],
 "dismissal-written-notice-effect-article-27": [
-"resignation-notice-one-month-civil-code-660"
+"resignation-notice-one-month-civil-code-660",
+"fixed-term-worker-2year"
 ],
 "topik-exam-day-timetable-id-score-validity-guide": [
 "toeic-speaking-2027-january-february-schedule-guide",
@@ -813,12 +816,12 @@
 "exempt-business-status-report-feb-10": [
 "vat-filing-deadline-missed-penalty",
 "simplified-payment-statement-wage-monthly-2027-01-guide",
+"registration-license-tax-2027-january",
 "year-end-withholding-receipt-issue-feb-28-2027"
 ],
 "simplified-taxpayer-under-48m-vat-still-file-jan-25-2027-guide": [
 "exempt-business-status-report-feb-10",
 "national-tax-filing-payment-calendar-2027-by-month",
-"industrial-accident-premium-per-employee-by-industry-2027",
 "registration-license-tax-2027-january"
 ],
 "nps-old-age-pension-claim-documents-guide": [
@@ -855,7 +858,7 @@
 ],
 "registration-license-tax-2027-january": [
 "simplified-taxpayer-under-48m-vat-still-file-jan-25-2027-guide",
-"industrial-accident-premium-per-employee-by-industry-2027"
+"industrial-accident-insurance-rate-2027"
 ],
 "new-year-eve-subway-bus-last-train-extension-2026-guide": [],
 "nps-military-service-credit-2027": [],
@@ -922,20 +925,16 @@
 "gtelp-2027-january-february-test-schedule-guide"
 ],
 "university-leave-of-absence-reasons-tuition-carryover": [
-"national-scholarship-income-bracket-lookup-payment-date",
-"national-scholarship-2027-esign-app-apply-steps"
+"national-scholarship-income-bracket-lookup-payment-date"
 ],
 "pet-behavior-instructor-exam-schedule-2027": [
 "info-processing-engineer-2027-schedule-guide",
 "pet-law-changes-2027-calendar-feb-7-oct-28",
 "driving-civil-servant-2027-exam-subjects-schedule",
-"social-worker-1st-qualification-2nd-grade-experience-2080-hours-guide",
 "nursing-civil-servant-2027-exam-schedule-quota-guide",
 "industrial-safety-engineer-2027-exam-schedule-guide"
 ],
-"self-employed-freelancer-childcare-allowance-2027": [
-"2027-system-changes-confirmed-so-far"
-],
+"self-employed-freelancer-childcare-allowance-2027": [],
 "severe-disability-dependent-rule-abolished-2027": [
 "basic-pension-asset-basic-property-financial-2027-guide",
 "welfare-application-reform-six-laws-2027"
@@ -954,6 +953,7 @@
 "severe-disability-dependent-rule-abolished-2027"
 ],
 "youth-tomorrow-savings-2027-35000-recruit": [
+"nps-voluntary-enrollment-apply",
 "youth-culture-pass-2027"
 ],
 "disability-activity-support-2027-copay-hours": [
@@ -1000,7 +1000,7 @@
 "topik-exam-day-timetable-id-score-validity-guide",
 "care-worker-2027-exam-schedule",
 "nurse-national-exam-2027-schedule",
-"master-craftsman-2027-81st-exam-schedule-guide"
+"toeic-speaking-2027-january-february-schedule-guide"
 ],
 "daeip-2028-susi-jeongsi-schedule-table-guide": [
 "jeongsi-2027-recruitment-quota-guide",
@@ -1048,8 +1048,8 @@
 "national-tax-filing-payment-calendar-2027-by-month": [
 "exempt-business-status-report-feb-10",
 "simplified-taxpayer-under-48m-vat-still-file-jan-25-2027-guide",
-"wage-total-report-2027-march-15-industrial-employment-insurance",
 "car-tax-calculation",
+"wage-total-report-2027-march-15-industrial-employment-insurance",
 "income-tax-rate-2027-table"
 ],
 "suneung-2027-test-takers-by-area-guide": [],
@@ -1148,11 +1148,6 @@
 "yonsei-jeongsi-2027-schedule-waitlist-guide",
 "hufs-jeongsi-2027-schedule-english-score-guide"
 ],
-"industrial-accident-premium-per-employee-by-industry-2027": [
-"industrial-insurance-monthly-premium-due-10th-new-hire-calc",
-"registration-license-tax-2027-january",
-"simplified-taxpayer-under-48m-vat-still-file-jan-25-2027-guide"
-],
 "civil-servant-overtime-pay-formula-2027-guide": [
 "civil-servant-field-worker-night-holiday-pay-2027-guide",
 "civil-servant-annual-pay-composition-grade9-grade7-2026-calc",
@@ -1230,7 +1225,8 @@
 "nontaxable-meal-allowance-four-insurance-base-200000": [],
 "daily-worker-four-insurance-criteria-nps-8days-2200000": [
 "family-member-four-insurance-obligation",
-"employment-insurance-income-based-coverage-2027"
+"employment-insurance-income-based-coverage-2027",
+"construction-industrial-insurance-estimated-premium-2027-march-31"
 ],
 "suneung-2027-absolute-grade-cut-english-history-foreign-guide": [
 "snu-jeongsi-2027-schedule-score-formula-guide",
@@ -1242,7 +1238,9 @@
 "snu-jeongsi-2027-schedule-score-formula-guide",
 "pusan-jeongsi-2027-schedule-english-score-guide"
 ],
-"teacher-exam-2027-secondary-first-round-result-dec-29-guide": [],
+"teacher-exam-2027-secondary-first-round-result-dec-29-guide": [
+"suneung-2027-grade-cut-check-guide"
+],
 "military-physical-exam-2027-self-select-jan-7-schedule": [
 "civil-servant-employment-physical-exam"
 ],
@@ -1258,17 +1256,13 @@
 "minor-injury-future-treatment-cost-reform"
 ],
 "wage-total-report-2027-march-15-industrial-employment-insurance": [
-"industrial-insurance-monthly-premium-due-10th-new-hire-calc"
+"2027-system-changes-confirmed-so-far"
 ],
 "construction-industrial-insurance-estimated-premium-2027-march-31": [
-"industrial-insurance-monthly-premium-due-10th-new-hire-calc",
 "four-insurance-loss-report-late-cancel",
+"employment-insurance-nonenrollment-report-retroactive",
 "fine-installment-deferral",
-"employment-insurance-nonenrollment-report-retroactive"
-],
-"industrial-insurance-monthly-premium-due-10th-new-hire-calc": [
-"industrial-accident-premium-per-employee-by-industry-2027",
-"age-65-unemployment-benefit-exclusion-employment-insurance"
+"daily-worker-four-insurance-criteria-nps-8days-2200000"
 ],
 "industrial-insurance-prevention-rate-risk-assessment-discount": [
 "employment-insurance-rate-2027-business-size-table",

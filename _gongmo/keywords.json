@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-01 10:00",
+ "updated": "2027-01-01 11:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -14811,7 +14811,7 @@
    "expires": ""
   },
   {
-   "query": "2027 군복무 크레딧",
+   "query": "국민연금 군복무·출산 크레딧",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -14820,7 +14820,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/nps-military-service-credit-2027/",
-   "registered": "2026-12-29",
+   "registered": "2027-01-01",
    "expires": ""
   },
   {
@@ -17073,19 +17073,6 @@
    "expires": ""
   },
   {
-   "query": "산재보험료 직원 1명 업종별 월 금액",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/industrial-accident-premium-per-employee-by-industry-2027/",
-   "registered": "2026-12-11",
-   "expires": ""
-  },
-  {
    "query": "일용근로내용 확인신고",
    "tier": "장기",
    "signal": [
@@ -17892,7 +17879,7 @@
    "expires": ""
   },
   {
-   "query": "사업주 산재보험 신고 기한 달력",
+   "query": "산재·고용보험료 납부와 신고 기한",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -17901,7 +17888,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/employer-industrial-insurance-report-deadline-calendar-2027/",
-   "registered": "2026-12-11",
+   "registered": "2027-01-01",
    "expires": ""
   },
   {
@@ -17927,19 +17914,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/construction-industrial-insurance-estimated-premium-2027-march-31/",
-   "registered": "2026-12-29",
-   "expires": ""
-  },
-  {
-   "query": "산재·고용보험료 납부",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/industrial-insurance-monthly-premium-due-10th-new-hire-calc/",
    "registered": "2026-12-29",
    "expires": ""
   },
