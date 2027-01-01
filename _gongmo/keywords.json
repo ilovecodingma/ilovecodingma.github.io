@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-01 20:00",
+ "updated": "2027-01-01 21:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -14252,7 +14252,7 @@
    "expires": ""
   },
   {
-   "query": "현금영수증 미발급 신고 포상금",
+   "query": "현금영수증 미발급 신고",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -14261,7 +14261,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/cash-receipt-nonissue-report-reward/",
-   "registered": "2026-12-09",
+   "registered": "2027-01-01",
    "expires": ""
   },
   {

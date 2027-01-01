@@ -1,31 +1,31 @@
 {
  "date": "2027-01-01",
- "updated": "2027-01-01 19:50",
+ "updated": "2027-01-01 20:50",
  "sites": 11,
- "npost": 2323,
+ "npost": 2335,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "MLB파크",
    "np": 18,
-   "nc": 705,
+   "nc": 712,
    "topics": [
     {
      "t": "엄마와 아들의 새해 카톡..",
      "nsite": 2,
      "np_here": 2,
-     "nc_here": 123,
+     "nc_here": 136,
      "issue_np": 3,
-     "issue_nc": 123,
+     "issue_nc": 136,
      "kw": [
       "아들",
-      "카톡",
-      "새해"
+      "새해",
+      "카톡"
      ],
      "top_post": {
       "t": "엄마와 아들의 새해 카톡..",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202701010120886412&m=view",
-      "nc": 102
+      "nc": 115
      }
     },
     {
@@ -37,8 +37,8 @@
      "issue_nc": 117,
      "kw": [
       "까인",
-      "승무원",
-      "여자"
+      "여자",
+      "승무원"
      ],
      "top_post": {
       "t": "여자승무원이 까인 이유",
@@ -54,33 +54,14 @@
      "issue_np": 2,
      "issue_nc": 126,
      "kw": [
-      "전국",
       "낙서",
+      "전국",
       "발견"
      ],
      "top_post": {
       "t": "전국 산들에서 발견되고 있다는 낙서",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612310120870575&m=view",
       "nc": 107
-     }
-    },
-    {
-     "t": "[공식] 아이유, 연말 맞아 3억 쾌척..올해 기부액만 9억",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 106,
-     "issue_np": 4,
-     "issue_nc": 109,
-     "kw": [
-      "연말",
-      "기부",
-      "올해",
-      "쾌척"
-     ],
-     "top_post": {
-      "t": "[공식] 아이유, 연말 맞아 3억 쾌척..올해 기부액만 9억",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612310120873293&m=view",
-      "nc": 84
      }
     },
     {
@@ -91,15 +72,34 @@
      "issue_np": 4,
      "issue_nc": 68,
      "kw": [
-      "연기",
       "대상",
+      "연기",
       "수상",
-      "KBS"
+      "소감"
      ],
      "top_post": {
       "t": "KBS 연기대상 망가진 시점",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202612310120875606&m=view",
       "nc": 28
+     }
+    },
+    {
+     "t": "난리난 양양군수 새해인사.ㅋㅋㅋㅋㅋ",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 55,
+     "issue_np": 2,
+     "issue_nc": 55,
+     "kw": [
+      "새해",
+      "군수",
+      "인사",
+      "양양"
+     ],
+     "top_post": {
+      "t": "난리난 양양군수 새해인사.ㅋㅋㅋㅋㅋ",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202701010120887393&m=view",
+      "nc": 55
      }
     },
     {
@@ -125,7 +125,7 @@
      "np_here": 1,
      "nc_here": 45,
      "issue_np": 2,
-     "issue_nc": 49,
+     "issue_nc": 51,
      "kw": [
       "남자",
       "여자"
@@ -158,8 +158,8 @@
   },
   {
    "name": "인스티즈",
-   "np": 10,
-   "nc": 518,
+   "np": 11,
+   "nc": 655,
    "topics": [
     {
      "t": "공공기관 지방이전을 하면 생기는 일",
@@ -181,6 +181,23 @@
      }
     },
     {
+     "t": "어느 일본라멘집에서 한국어로 주문했더니 돌아오는 말",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 104,
+     "issue_np": 2,
+     "issue_nc": 104,
+     "kw": [
+      "일본",
+      "주문"
+     ],
+     "top_post": {
+      "t": "어느 일본라멘집에서 한국어로 주문했더니 돌아오는 말",
+      "u": "https://www.instiz.net/pt/7940644?green=1",
+      "nc": 104
+     }
+    },
+    {
      "t": "이혜영 이상민 빚 대납 논란에 대한 최종 입장",
      "nsite": 3,
      "np_here": 1,
@@ -188,8 +205,8 @@
      "issue_np": 3,
      "issue_nc": 89,
      "kw": [
-      "대납",
       "이혜영",
+      "대납",
       "논란",
       "이상민"
      ],
@@ -207,10 +224,10 @@
      "issue_np": 3,
      "issue_nc": 62,
      "kw": [
-      "연기",
       "대상",
       "커플",
-      "국가"
+      "연기",
+      "최초"
      ],
      "top_post": {
       "t": "연기대상 최초 국가와 베스트커플상 받음",
@@ -226,9 +243,9 @@
      "issue_np": 3,
      "issue_nc": 52,
      "kw": [
-      "연기",
-      "SBS",
       "대상",
+      "SBS",
+      "연기",
       "임지연"
      ],
      "top_post": {
@@ -247,13 +264,30 @@
      "kw": [
       "불법",
       "촬영",
-      "핑크",
+      "접속",
       "파워"
      ],
      "top_post": {
       "t": "불법촬영물 보려고 접속했더니…변기에 앉아 있는 '핑크 파워레인저'",
       "u": "https://www.instiz.net/pt/7941952?green=1",
       "nc": 49
+     }
+    },
+    {
+     "t": "여경 채용 급증으로 현재 폭발한 블라인드 상황 ㅎㄷㄷ",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 47,
+     "issue_np": 2,
+     "issue_nc": 54,
+     "kw": [
+      "여경",
+      "채용"
+     ],
+     "top_post": {
+      "t": "여경 채용 급증으로 현재 폭발한 블라인드 상황 ㅎㄷㄷ",
+      "u": "https://www.instiz.net/pt/7939495?green=1",
+      "nc": 47
      }
     },
     {
@@ -272,67 +306,31 @@
       "u": "https://www.instiz.net/pt/7941777?green=1",
       "nc": 41
      }
-    },
-    {
-     "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 39,
-     "issue_np": 5,
-     "issue_nc": 83,
-     "kw": [
-      "연말",
-      "결산",
-      "경악"
-     ],
-     "top_post": {
-      "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
-      "u": "https://www.instiz.net/pt/7941359?green=1",
-      "nc": 39
-     }
-    },
-    {
-     "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 28,
-     "issue_np": 3,
-     "issue_nc": 68,
-     "kw": [
-      "한국",
-      "브랜드",
-      "해외"
-     ],
-     "top_post": {
-      "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
-      "u": "https://www.instiz.net/pt/7941081?green=1",
-      "nc": 28
-     }
     }
    ]
   },
   {
    "name": "개드립",
-   "np": 10,
-   "nc": 343,
+   "np": 9,
+   "nc": 271,
    "topics": [
     {
      "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
-     "nsite": 3,
+     "nsite": 4,
      "np_here": 2,
-     "nc_here": 79,
-     "issue_np": 5,
-     "issue_nc": 82,
+     "nc_here": 64,
+     "issue_np": 6,
+     "issue_nc": 67,
      "kw": [
+      "기름",
       "유출",
       "제주도",
-      "기름",
       "민심"
      ],
      "top_post": {
       "t": "기름 유출 사태에 전세기까지 띄워라",
       "u": "https://www.dogdrip.net/dogdrip/742397519?sort_index=popular&page=1",
-      "nc": 48
+      "nc": 33
      }
     },
     {
@@ -343,8 +341,8 @@
      "issue_np": 2,
      "issue_nc": 47,
      "kw": [
-      "일본인",
-      "한국"
+      "한국",
+      "일본인"
      ],
      "top_post": {
       "t": "일본인 : 한국이 철제 식기를 사용한건 나무가 없어서다!",
@@ -353,39 +351,21 @@
      }
     },
     {
-     "t": "훌쩍훌쩍 자퇴를 못 막는 서울대 교수님",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 41,
-     "issue_np": 2,
-     "issue_nc": 44,
-     "kw": [
-      "자퇴",
-      "서울대",
-      "교수"
-     ],
-     "top_post": {
-      "t": "훌쩍훌쩍 자퇴를 못 막는 서울대 교수님",
-      "u": "https://www.dogdrip.net/dogdrip/742246252?sort_index=popular&page=1",
-      "nc": 41
-     }
-    },
-    {
      "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
      "nsite": 3,
      "np_here": 1,
-     "nc_here": 40,
+     "nc_here": 46,
      "issue_np": 3,
-     "issue_nc": 68,
+     "issue_nc": 74,
      "kw": [
       "한국",
-      "브랜드",
-      "해외"
+      "해외",
+      "브랜드"
      ],
      "top_post": {
       "t": "해외에서 화제가 되었던 한국의 경마경기",
       "u": "https://www.dogdrip.net/dogdrip/742383331?sort_index=popular&page=1",
-      "nc": 40
+      "nc": 46
      }
     },
     {
@@ -393,8 +373,8 @@
      "nsite": 4,
      "np_here": 1,
      "nc_here": 38,
-     "issue_np": 4,
-     "issue_nc": 57,
+     "issue_np": 5,
+     "issue_nc": 79,
      "kw": [
       "아이유",
       "기부",
@@ -414,33 +394,15 @@
      "issue_np": 3,
      "issue_nc": 56,
      "kw": [
-      "작가",
       "일본",
-      "웹툰",
-      "한국"
+      "한국",
+      "작가",
+      "웹툰"
      ],
      "top_post": {
       "t": "한국 웹툰을 트레이싱한 일본작가",
       "u": "https://www.dogdrip.net/dogdrip/742248925?sort_index=popular&page=1",
       "nc": 38
-     }
-    },
-    {
-     "t": "부자들이 취미로 하는 카페 가면 안 되는 이유 ㄷㄷㄷ;;",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 31,
-     "issue_np": 2,
-     "issue_nc": 45,
-     "kw": [
-      "취미",
-      "부자",
-      "카페"
-     ],
-     "top_post": {
-      "t": "부자들이 취미로 하는 카페 가면 안 되는 이유 ㄷㄷㄷ;;",
-      "u": "https://www.dogdrip.net/dogdrip/742245833?sort_index=popular&page=1",
-      "nc": 31
      }
     },
     {
@@ -451,39 +413,58 @@
      "issue_np": 4,
      "issue_nc": 32,
      "kw": [
-      "남자",
-      "결혼"
+      "결혼",
+      "남자"
      ],
      "top_post": {
       "t": "재미없는 남자랑 결혼한 이유",
       "u": "https://www.dogdrip.net/dogdrip/742302544?sort_index=popular&page=1",
       "nc": 23
      }
+    },
+    {
+     "t": "일본 조선업 레전드 사건",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 8,
+     "issue_np": 3,
+     "issue_nc": 11,
+     "kw": [
+      "사건",
+      "일본",
+      "조선업",
+      "몰락"
+     ],
+     "top_post": {
+      "t": "일본 조선업의 몰락을 알린 사건",
+      "u": "https://www.dogdrip.net/dogdrip/742382318?sort_index=popular&page=1",
+      "nc": 8
+     }
+    },
+    {
+     "t": "여경 채용 급증으로 현재 폭발한 블라인드 상황 ㅎㄷㄷ",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 7,
+     "issue_np": 2,
+     "issue_nc": 54,
+     "kw": [
+      "여경",
+      "채용"
+     ],
+     "top_post": {
+      "t": "16년 여경 채용과 26년 여경 채용 변화",
+      "u": "https://www.dogdrip.net/dogdrip/742392239?sort_index=popular&page=1",
+      "nc": 7
+     }
     }
    ]
   },
   {
    "name": "클리앙",
-   "np": 10,
-   "nc": 290,
+   "np": 9,
+   "nc": 229,
    "topics": [
-    {
-     "t": "딴건 모르겠는데 삼권분립은 긁히네",
-     "nsite": 2,
-     "np_here": 2,
-     "nc_here": 122,
-     "issue_np": 3,
-     "issue_nc": 122,
-     "kw": [
-      "분립",
-      "삼권"
-     ],
-     "top_post": {
-      "t": "삼권 분립이라면서요.",
-      "u": "https://www.clien.net/service/board/park/19317718?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 65
-     }
-    },
     {
      "t": "공공기관 지방이전을 하면 생기는 일",
      "nsite": 4,
@@ -523,12 +504,29 @@
      }
     },
     {
+     "t": "딴건 모르겠는데 삼권분립은 긁히네",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 61,
+     "issue_np": 2,
+     "issue_nc": 61,
+     "kw": [
+      "삼권",
+      "분립"
+     ],
+     "top_post": {
+      "t": "상명대 학생이 생각하는 삼권분립.TXT",
+      "u": "https://www.clien.net/service/board/park/19318469?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 61
+     }
+    },
+    {
      "t": "아이유 3억 기부 .twt",
      "nsite": 4,
      "np_here": 1,
      "nc_here": 12,
-     "issue_np": 4,
-     "issue_nc": 57,
+     "issue_np": 5,
+     "issue_nc": 79,
      "kw": [
       "아이유",
       "기부",
@@ -560,27 +558,190 @@
    ]
   },
   {
-   "name": "네이트판",
-   "np": 4,
-   "nc": 26,
+   "name": "아카라이브",
+   "np": 1,
+   "nc": 25,
    "topics": [
     {
-     "t": "임신 중이고 남편이 전날 술을 마셔서 제가 운전해야 하는 상황이었어요. 차 안에 제가 타 있고...",
-     "nsite": 3,
+     "t": "2026년 연말정산",
+     "nsite": 4,
      "np_here": 1,
-     "nc_here": 14,
-     "issue_np": 3,
-     "issue_nc": 14,
+     "nc_here": 25,
+     "issue_np": 8,
+     "issue_nc": 25,
      "kw": [
-      "임신",
-      "남편"
+      "연말",
+      "정산",
+      "그림"
      ],
      "top_post": {
-      "t": "임신 중이고 남편이 전날 술을 마셔서 제가 운전해야 하는 상황이었어요. 차 안에 제가 타 있고...",
-      "u": "https://pann.nate.com/talk/375806077",
-      "nc": 14
+      "t": "2026년 연말정산",
+      "u": "https://arca.live/b/live/193939381?p=1",
+      "nc": 25
+     }
+    }
+   ]
+  },
+  {
+   "name": "보배드림",
+   "np": 10,
+   "nc": 19,
+   "topics": [
+    {
+     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 6,
+     "issue_nc": 67,
+     "kw": [
+      "기름",
+      "유출",
+      "제주도",
+      "민심"
+     ],
+     "top_post": {
+      "t": "심각하다는 제주도 기름 유출 민심 근황",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059492&vdate=",
+      "nc": 3
      }
     },
+    {
+     "t": "재미없는 남자랑 결혼한 이유",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 4,
+     "issue_nc": 32,
+     "kw": [
+      "결혼",
+      "남자"
+     ],
+     "top_post": {
+      "t": "재미없는 남자랑 결혼한 이유",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059498&vdate=",
+      "nc": 3
+     }
+    },
+    {
+     "t": "예비남편이 문신으로 뭐라해서 속상하다는 여자",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 3,
+     "issue_nc": 26,
+     "kw": [
+      "예비",
+      "남편",
+      "문신",
+      "여자"
+     ],
+     "top_post": {
+      "t": "예비 남편이 문신 문제로 뭐라 해서 속상하다는 여자",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059684&vdate=",
+      "nc": 3
+     }
+    },
+    {
+     "t": "일본 조선업 레전드 사건",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 3,
+     "issue_nc": 11,
+     "kw": [
+      "사건",
+      "일본",
+      "조선업",
+      "몰락"
+     ],
+     "top_post": {
+      "t": "일본 조선업 레전드 사건",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059660&vdate=",
+      "nc": 3
+     }
+    },
+    {
+     "t": "여자승무원이 까인 이유",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 3,
+     "issue_np": 2,
+     "issue_nc": 117,
+     "kw": [
+      "까인",
+      "여자",
+      "승무원"
+     ],
+     "top_post": {
+      "t": "여자 승무원이 애프터 까인 이유?",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059542&vdate=",
+      "nc": 3
+     }
+    },
+    {
+     "t": "이혜영 이상민 빚 대납 논란에 대한 최종 입장",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 2,
+     "issue_np": 3,
+     "issue_nc": 89,
+     "kw": [
+      "이혜영",
+      "대납",
+      "논란",
+      "이상민"
+     ],
+     "top_post": {
+      "t": "이혜영 40억 대납논란, 부정확한 표현에 사과",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059635&vdate=",
+      "nc": 2
+     }
+    },
+    {
+     "t": "불법촬영물 보려고 접속했더니…변기에 앉아 있는 '핑크 파워레인저'",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 2,
+     "issue_np": 2,
+     "issue_nc": 51,
+     "kw": [
+      "불법",
+      "촬영",
+      "접속",
+      "파워"
+     ],
+     "top_post": {
+      "t": "불법촬영물 보려고 접속했더니…변기에 앉아 있는 '핑크 파워레..",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059582&vdate=",
+      "nc": 2
+     }
+    },
+    {
+     "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 5,
+     "issue_nc": 83,
+     "kw": [
+      "연말",
+      "결산",
+      "경악"
+     ],
+     "top_post": {
+      "t": "신기한(?) 연말결산 결과 ㅎㄷㄷ",
+      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059598&vdate=",
+      "nc": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "네이트판",
+   "np": 3,
+   "nc": 14,
+   "topics": [
     {
      "t": "재미없는 남자랑 결혼한 이유",
      "nsite": 4,
@@ -589,8 +750,8 @@
      "issue_np": 4,
      "issue_nc": 32,
      "kw": [
-      "남자",
-      "결혼"
+      "결혼",
+      "남자"
      ],
      "top_post": {
       "t": "남자쪽 아버지는 목가님이고 여자쪽 친오빠가 신부님이면 결혼 힘들어?",
@@ -602,9 +763,9 @@
      "t": "40대 미혼 늙은남자들에 대한 여자들의 인식",
      "nsite": 2,
      "np_here": 1,
-     "nc_here": 4,
+     "nc_here": 6,
      "issue_np": 2,
-     "issue_nc": 49,
+     "issue_nc": 51,
      "kw": [
       "남자",
       "여자"
@@ -612,7 +773,7 @@
      "top_post": {
       "t": "요즘 남자 양말도 여자 판타롱스타킹 처럼 나오네",
       "u": "https://pann.nate.com/talk/375805354",
-      "nc": 4
+      "nc": 6
      }
     },
     {
@@ -635,188 +796,8 @@
    ]
   },
   {
-   "name": "아카라이브",
-   "np": 1,
-   "nc": 25,
-   "topics": [
-    {
-     "t": "2026년 연말정산",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 25,
-     "issue_np": 8,
-     "issue_nc": 25,
-     "kw": [
-      "정산",
-      "연말",
-      "그림"
-     ],
-     "top_post": {
-      "t": "2026년 연말정산",
-      "u": "https://arca.live/b/live/193939381?p=1",
-      "nc": 25
-     }
-    }
-   ]
-  },
-  {
-   "name": "보배드림",
-   "np": 11,
-   "nc": 22,
-   "topics": [
-    {
-     "t": "재미없는 남자랑 결혼한 이유",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 4,
-     "issue_nc": 32,
-     "kw": [
-      "남자",
-      "결혼"
-     ],
-     "top_post": {
-      "t": "재미없는 남자랑 결혼한 이유",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059498&vdate=",
-      "nc": 3
-     }
-    },
-    {
-     "t": "[공식] 아이유, 연말 맞아 3억 쾌척..올해 기부액만 9억",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 4,
-     "issue_nc": 109,
-     "kw": [
-      "연말",
-      "기부",
-      "올해",
-      "쾌척"
-     ],
-     "top_post": {
-      "t": "연말 기념으로 3억 기부한 아이유",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059621&vdate=",
-      "nc": 3
-     }
-    },
-    {
-     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 5,
-     "issue_nc": 82,
-     "kw": [
-      "유출",
-      "제주도",
-      "기름",
-      "민심"
-     ],
-     "top_post": {
-      "t": "심각하다는 제주도 기름 유출 민심 근황",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059492&vdate=",
-      "nc": 3
-     }
-    },
-    {
-     "t": "일본 조선업 레전드 사건",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 3,
-     "issue_nc": 9,
-     "kw": [
-      "조선업",
-      "사건",
-      "일본",
-      "몰락"
-     ],
-     "top_post": {
-      "t": "일본 조선업 레전드 사건",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059660&vdate=",
-      "nc": 3
-     }
-    },
-    {
-     "t": "여자승무원이 까인 이유",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 2,
-     "issue_nc": 117,
-     "kw": [
-      "까인",
-      "승무원",
-      "여자"
-     ],
-     "top_post": {
-      "t": "여자 승무원이 애프터 까인 이유?",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059542&vdate=",
-      "nc": 3
-     }
-    },
-    {
-     "t": "훌쩍훌쩍 자퇴를 못 막는 서울대 교수님",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 3,
-     "issue_np": 2,
-     "issue_nc": 44,
-     "kw": [
-      "자퇴",
-      "서울대",
-      "교수"
-     ],
-     "top_post": {
-      "t": "자퇴를 못막은 서울대 교수님",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059625&vdate=",
-      "nc": 3
-     }
-    },
-    {
-     "t": "이혜영 이상민 빚 대납 논란에 대한 최종 입장",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 2,
-     "issue_np": 3,
-     "issue_nc": 89,
-     "kw": [
-      "대납",
-      "이혜영",
-      "논란",
-      "이상민"
-     ],
-     "top_post": {
-      "t": "이혜영 40억 대납논란, 부정확한 표현에 사과",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059635&vdate=",
-      "nc": 2
-     }
-    },
-    {
-     "t": "불법촬영물 보려고 접속했더니…변기에 앉아 있는 '핑크 파워레인저'",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 2,
-     "issue_np": 2,
-     "issue_nc": 51,
-     "kw": [
-      "불법",
-      "촬영",
-      "핑크",
-      "파워"
-     ],
-     "top_post": {
-      "t": "불법촬영물 보려고 접속했더니…변기에 앉아 있는 '핑크 파워레..",
-      "u": "https://www.bobaedream.co.kr/view?code=best&No=1059582&vdate=",
-      "nc": 2
-     }
-    }
-   ]
-  },
-  {
    "name": "더쿠",
-   "np": 8,
+   "np": 9,
    "nc": 0,
    "topics": [
     {
@@ -861,8 +842,8 @@
      "nsite": 4,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 57,
+     "issue_np": 5,
+     "issue_nc": 79,
      "kw": [
       "아이유",
       "기부",
@@ -882,10 +863,10 @@
      "issue_np": 3,
      "issue_nc": 62,
      "kw": [
-      "연기",
       "대상",
       "커플",
-      "국가"
+      "연기",
+      "최초"
      ],
      "top_post": {
       "t": "연기대상 최초 국가와 베스트커플상 받음",
@@ -919,14 +900,33 @@
      "issue_np": 4,
      "issue_nc": 68,
      "kw": [
-      "연기",
       "대상",
+      "연기",
       "수상",
-      "KBS"
+      "소감"
      ],
      "top_post": {
       "t": "[2026 KBS 연기대상] 대상 - 남궁민, 장혁 (w. 수상소감)",
       "u": "https://theqoo.net/hot/4447639855",
+      "nc": 0
+     }
+    },
+    {
+     "t": "난리난 양양군수 새해인사.ㅋㅋㅋㅋㅋ",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 2,
+     "issue_nc": 55,
+     "kw": [
+      "새해",
+      "군수",
+      "인사",
+      "양양"
+     ],
+     "top_post": {
+      "t": "양양군수 새해인사 영상 도랏",
+      "u": "https://theqoo.net/hot/4447882440",
       "nc": 0
      }
     },
@@ -938,9 +938,9 @@
      "issue_np": 3,
      "issue_nc": 52,
      "kw": [
-      "연기",
-      "SBS",
       "대상",
+      "SBS",
+      "연기",
       "임지연"
      ],
      "top_post": {
@@ -953,7 +953,7 @@
   },
   {
    "name": "루리웹",
-   "np": 20,
+   "np": 21,
    "nc": 0,
    "topics": [
     {
@@ -976,6 +976,25 @@
      }
     },
     {
+     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 6,
+     "issue_nc": 67,
+     "kw": [
+      "기름",
+      "유출",
+      "제주도",
+      "민심"
+     ],
+     "top_post": {
+      "t": "이야 이번 기름유출 여론 진짜 박살났네",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77921512?m=all&t=now",
+      "nc": 0
+     }
+    },
+    {
      "t": "재미없는 남자랑 결혼한 이유",
      "nsite": 4,
      "np_here": 1,
@@ -983,8 +1002,8 @@
      "issue_np": 4,
      "issue_nc": 32,
      "kw": [
-      "남자",
-      "결혼"
+      "결혼",
+      "남자"
      ],
      "top_post": {
       "t": "AI와 결혼한 남자 이클리피아",
@@ -1000,8 +1019,8 @@
      "issue_np": 8,
      "issue_nc": 25,
      "kw": [
-      "정산",
       "연말",
+      "정산",
       "그림"
      ],
      "top_post": {
@@ -1011,35 +1030,16 @@
      }
     },
     {
-     "t": "[공식] 아이유, 연말 맞아 3억 쾌척..올해 기부액만 9억",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 4,
-     "issue_nc": 109,
-     "kw": [
-      "연말",
-      "기부",
-      "올해",
-      "쾌척"
-     ],
-     "top_post": {
-      "t": "‘기부 천사’ 아이유, 연말 맞아 3억 쾌척…올해 알려진 기부액만 9억원",
-      "u": "https://bbs.ruliweb.com/best/board/300446/read/3844506?m=all&t=now",
-      "nc": 0
-     }
-    },
-    {
      "t": "해외에선 망했지만 한국에선 살아남은 브랜드",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 68,
+     "issue_nc": 74,
      "kw": [
       "한국",
-      "브랜드",
-      "해외"
+      "해외",
+      "브랜드"
      ],
      "top_post": {
       "t": "한국 피자 브랜드 매출 근황",
@@ -1055,10 +1055,10 @@
      "issue_np": 3,
      "issue_nc": 62,
      "kw": [
-      "연기",
       "대상",
       "커플",
-      "국가"
+      "연기",
+      "최초"
      ],
      "top_post": {
       "t": "특이점이 온 연기대상 베스트커플상",
@@ -1074,10 +1074,10 @@
      "issue_np": 3,
      "issue_nc": 56,
      "kw": [
-      "작가",
       "일본",
-      "웹툰",
-      "한국"
+      "한국",
+      "작가",
+      "웹툰"
      ],
      "top_post": {
       "t": "웹툰 작가조차 참을 수 없었던 것",
@@ -1086,19 +1086,21 @@
      }
     },
     {
-     "t": "불법 주정차의 새로운 강자 등장",
+     "t": "예비남편이 문신으로 뭐라해서 속상하다는 여자",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 23,
+     "issue_nc": 26,
      "kw": [
-      "불법",
-      "주정차"
+      "예비",
+      "남편",
+      "문신",
+      "여자"
      ],
      "top_post": {
-      "t": "불법주정차의 신기원",
-      "u": "https://bbs.ruliweb.com/best/board/300143/read/77920758?m=all&t=now",
+      "t": "예비남편이 문신으로 뭐라해서 속상하다는 여자",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77932808?m=all&t=now",
       "nc": 0
      }
     }
@@ -1110,6 +1112,25 @@
    "nc": 0,
    "topics": [
     {
+     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
+     "nsite": 4,
+     "np_here": 2,
+     "nc_here": 0,
+     "issue_np": 6,
+     "issue_nc": 67,
+     "kw": [
+      "기름",
+      "유출",
+      "제주도",
+      "민심"
+     ],
+     "top_post": {
+      "t": "제주도 벙커 C유 유출- 싸늘한 민심",
+      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=681001",
+      "nc": 0
+     }
+    },
+    {
      "t": "이혜영 이상민 빚 대납 논란에 대한 최종 입장",
      "nsite": 3,
      "np_here": 1,
@@ -1117,33 +1138,14 @@
      "issue_np": 3,
      "issue_nc": 89,
      "kw": [
-      "대납",
       "이혜영",
+      "대납",
       "논란",
       "이상민"
      ],
      "top_post": {
       "t": "이혜영, 이상민 빚 대납 종지부 찍은 한마디 ㄷㄷㄷㄷ",
       "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=680964",
-      "nc": 0
-     }
-    },
-    {
-     "t": "현재 심각한 제주도 기름 유출 민심...ㄷㄷㄷ;;",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 0,
-     "issue_np": 5,
-     "issue_nc": 82,
-     "kw": [
-      "유출",
-      "제주도",
-      "기름",
-      "민심"
-     ],
-     "top_post": {
-      "t": "제주도 벙커 C유 유출- 싸늘한 민심",
-      "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=681001",
       "nc": 0
      }
     },
@@ -1193,11 +1195,11 @@
      "nsite": 2,
      "np_here": 1,
      "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 122,
+     "issue_np": 2,
+     "issue_nc": 61,
      "kw": [
-      "분립",
-      "삼권"
+      "삼권",
+      "분립"
      ],
      "top_post": {
       "t": "딴건 모르겠는데 삼권분립은 긁히네",
