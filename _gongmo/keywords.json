@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-01 16:00",
+ "updated": "2027-01-01 17:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -19114,20 +19114,7 @@
    "expires": ""
   },
   {
-   "query": "도시가스 명의변경·이사 정산",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/city-gas-name-change-move-settlement-guide/",
-   "registered": "2026-12-22",
-   "expires": ""
-  },
-  {
-   "query": "수도 명의변경·이사 정산",
+   "query": "이사 공과금 정산·명의변경",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -19136,7 +19123,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/water-bill-name-change-move-settlement-guide/",
-   "registered": "2026-12-22",
+   "registered": "2027-01-01",
    "expires": ""
   },
   {
@@ -19265,7 +19252,7 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "",
+   "page": "/money/tools/civil-servant-overtime-pay-calculator-2027/",
    "registered": "2027-01-01",
    "expires": ""
   },
@@ -19434,7 +19421,7 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "",
+   "page": "/money/tools/overtime-night-holiday-pay-calculator/",
    "registered": "2027-01-01",
    "expires": ""
   },
