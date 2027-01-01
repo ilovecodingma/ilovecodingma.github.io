@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-02 06:00",
+ "updated": "2027-01-02 07:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -15812,7 +15812,7 @@
    "expires": ""
   },
   {
-   "query": "운전면허 학과시험 합격점수·응시료",
+   "query": "운전면허 시험 순서·비용",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -15821,20 +15821,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/driving-license-written-test-pass-score-fee-guide/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "운전면허 도로주행 합격 기준·연습면허",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/driving-license-road-test-70-practice-license-guide/",
-   "registered": "2026-12-10",
+   "registered": "2027-01-02",
    "expires": ""
   },
   {
@@ -19200,7 +19187,7 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "",
+   "page": "/money/tools/disability-employment-levy-calculator-2027/",
    "registered": "2027-01-02",
    "expires": ""
   },
