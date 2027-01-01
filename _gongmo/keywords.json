@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-02 03:00",
+ "updated": "2027-01-02 04:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -19231,6 +19231,19 @@
    "expires": ""
   },
   {
+   "query": "근로장려금 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2027-01-02",
+   "expires": ""
+  },
+  {
    "query": "사업주 4대보험 부담액 계산기",
    "tier": "장기",
    "signal": [
@@ -19369,7 +19382,7 @@
    ],
    "score": 0,
    "status": "작성",
-   "page": "",
+   "page": "/money/tools/overseas-stock-tax-calculator/",
    "registered": "2027-01-02",
    "expires": ""
   },

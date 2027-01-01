@@ -5,6 +5,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 T, B = '/money/tools/', '/exam/bank/'
 # (주소·제목에 맞는 말, 있으면 빼는 말, 갈 곳, 설명, 단추 글)
 RULES = [
+ (r'^(eitc|child-tax-credit)', r'', T+'eitc-calculator-2027/', '가구와 총급여, 자녀 수를 넣으면 예상 장려금이 나옵니다.', '내 장려금 계산하기'),
  (r'^overseas-stock', r'', T+'overseas-stock-tax-calculator/', '이익과 손실을 넣으면 250만원 공제 뒤 낼 세금이 나옵니다.', '내 양도세 계산하기'),
  (r'^culture-nuri-card', r'', T+'median-income-2027-calculator/', '가구원 수와 소득을 넣으면 중위소득의 몇 %인지와 수급 기준이 나옵니다.', '우리 집 기준 확인하기'),
  (r'^(nps|civil-servant)-pension-increase|^nhis-dependent-registration', r'', T+'pension-increase-calculator-2027/', '지금 받는 연금을 넣으면 2027년 금액과 피부양자 기준 초과 여부가 나옵니다.', '오른 연금 계산하기'),
