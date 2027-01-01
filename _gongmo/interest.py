@@ -19,7 +19,7 @@ FAMILIES = {
     'korhist': ('한국사능력검정', ['korean-history-'], ['korean-history-basic', 'korean-history-advanced']),
     'csat': ('수능', ['csat-'], ['csat-math-1', 'csat-math-2', 'csat-english-vocab']),
     'jeongsi': ('정시·수시 입시', ['jeongsi-', 'susi-'], []),
-    'civil': ('공무원 5·7·9급·PSAT', ['civil-', 'psat-', 'diplomat-'], ['psat-basic', 'gov9-tax-law-basic', 'gov9-local-tax-law', 'gov9-accounting-basic', 'gov9-social-welfare-basic', 'gov9-education-basic', 'gov9-labor-law-basic', 'gov9-computer-basic', 'gov9-corrections-basic', 'gov9-customs-law-basic', 'gov9-career-counseling-basic', 'gov9-information-security-basic', 'gov9-korean-basic', 'gov9-english-basic', 'civil-servant-law-basic', 'gov9-public-admin-law-basic', 'admin-law-basic', 'public-administration-basic', 'constitution-basic', 'criminal-law-basic']),
+    'civil': ('공무원 5·7·9급·PSAT', ['civil-', 'psat-', 'diplomat-'], ['psat-basic', 'gov9-tax-law-basic', 'gov9-local-tax-law', 'gov9-accounting-basic', 'gov9-social-welfare-basic', 'gov9-education-basic', 'gov9-labor-law-basic', 'gov9-computer-basic', 'gov9-corrections-basic', 'gov9-customs-law-basic', 'gov9-international-law', 'gov9-career-counseling-basic', 'gov9-information-security-basic', 'gov9-korean-basic', 'gov9-english-basic', 'civil-servant-law-basic', 'gov9-public-admin-law-basic', 'admin-law-basic', 'public-administration-basic', 'constitution-basic', 'criminal-law-basic']),
     'fire': ('소방공무원', ['fire-'], ['fire-science-basic', 'fire-law-basic']),
     'police': ('경찰공무원', ['police-'], ['police-science-basic', 'police-criminal-procedure-basic', 'police-criminal-law-basic', 'constitution-basic']),
     'teacher': ('교원임용', ['teacher-'], []),

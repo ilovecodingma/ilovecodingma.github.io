@@ -5,6 +5,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 T, B = '/money/tools/', '/exam/bank/'
 # (주소·제목에 맞는 말, 있으면 빼는 말, 갈 곳, 설명, 단추 글)
 RULES = [
+ (r'^sinjeong-highway-toll', r'', '/money/guide/lunar-new-year-2027-holiday-guide/', '설날은 2월 7일, 대체공휴일은 2월 9일입니다.', '설 연휴 날짜와 연차 보기'),
+ (r'^veteran-honor-allowance', r'', '/money/guide/veterans-benefit-increase-2027/', '상이등급별 보상금과 유족 금액을 표로 볼 수 있습니다.', '2027년 보훈급여 금액표 보기'),
  (r'^(eitc|child-tax-credit)', r'', T+'eitc-calculator-2027/', '가구와 총급여, 자녀 수를 넣으면 예상 장려금이 나옵니다.', '내 장려금 계산하기'),
  (r'^overseas-stock', r'', T+'overseas-stock-tax-calculator/', '이익과 손실을 넣으면 250만원 공제 뒤 낼 세금이 나옵니다.', '내 양도세 계산하기'),
  (r'^culture-nuri-card', r'', T+'median-income-2027-calculator/', '가구원 수와 소득을 넣으면 중위소득의 몇 %인지와 수급 기준이 나옵니다.', '우리 집 기준 확인하기'),

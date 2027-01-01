@@ -33,15 +33,13 @@
 "medical-expense-tax-deduction-year-end",
 "year-end-tax-2027-changes",
 "jeonse-vs-wolse",
-"year-end-dependents-deduction-criteria",
 "child-tax-credit",
+"year-end-dependents-deduction-criteria",
 "cash-receipt-nonissue-report-reward"
 ],
 "child-tax-credit": [
-"year-end-tax-2027-changes",
 "wolse-tax-credit",
-"medical-expense-tax-deduction-year-end",
-"basic-pension-2027-increase-announce"
+"eitc"
 ],
 "transit-card-compare": [
 "youth-culture-pass-2027",
@@ -152,8 +150,7 @@
 "home-appliance-defect-refund-warranty": [],
 "national-scholarship": [
 "national-scholarship-income-bracket-lookup-payment-date",
-"regional-private-univ-talent-scholarship-2027",
-"suneung-2027-test-takers-by-area-guide"
+"regional-private-univ-talent-scholarship-2027"
 ],
 "minor-injury-future-treatment-cost-reform": [
 "car-insurance-driving-record-child-retroactive"
@@ -227,7 +224,6 @@
 "medical-expense-tax-deduction-year-end": [
 "year-end-dependents-deduction-criteria",
 "year-end-tax-simplified-data-supply-schedule",
-"child-tax-credit",
 "year-end-tax-2026-company-submission-calendar"
 ],
 "parttime-four-insurance": [
@@ -260,7 +256,9 @@
 "business-suspension-allowance-claim",
 "workplace-harassment-depression-industrial-accident-claim"
 ],
-"eitc": [],
+"eitc": [
+"year-end-dependents-deduction-criteria"
+],
 "health-insurance-after-quit": [
 "senior-implant-nhis-65-two-teeth-30-percent-guide"
 ],
@@ -549,6 +547,7 @@
 "computer-skills-license-2027-schedule",
 "jpt-2027-test-schedule-guide",
 "gtelp-2027-january-february-test-schedule-guide",
+"mock-exam-june-2028-date-guide",
 "licensed-realtor-2027-exam-schedule",
 "social-worker-1st-grade-2027-exam-schedule"
 ],
@@ -770,7 +769,6 @@
 "topik-exam-day-timetable-id-score-validity-guide": [
 "toeic-speaking-2027-january-february-schedule-guide",
 "bar-exam-2027-16th-schedule-guide",
-"mock-exam-june-2028-date-guide",
 "doctor-pharmacist-national-exam-2027-schedule",
 "jpt-2027-test-schedule-guide",
 "social-worker-1st-grade-2027-exam-schedule"
@@ -1008,7 +1006,8 @@
 ],
 "daeip-2028-susi-jeongsi-schedule-table-guide": [
 "jeongsi-2027-recruitment-quota-guide",
-"dongguk-jeongsi-2027-schedule-english-score-guide"
+"dongguk-jeongsi-2027-schedule-english-score-guide",
+"suneung-2027-test-takers-by-area-guide"
 ],
 "daeip-2028-recruitment-quota-348789-table-guide": [
 "social-integration-2028-opportunity-balance-quota-table-guide",
@@ -1090,8 +1089,8 @@
 "community-integrated-care-2026-2027-expansion": [
 "isolated-youth-support",
 "childcare-support",
-"disability-support",
 "just-dream-food-support-2027-300-sites",
+"disability-support",
 "klac-litigation-support-eligibility-cost-guide"
 ],
 "cold-wave-worker-health-protection-five-rules-2026-guide": [],
@@ -1150,10 +1149,10 @@
 ],
 "dongguk-jeongsi-2027-schedule-english-score-guide": [
 "konkuk-jeongsi-2027-schedule-english-score-guide",
-"hanyang-jeongsi-2027-schedule-english-score-guide",
+"hufs-jeongsi-2027-schedule-english-score-guide",
 "khu-jeongsi-2027-schedule-english-deduction-guide",
 "yonsei-jeongsi-2027-schedule-waitlist-guide",
-"hufs-jeongsi-2027-schedule-english-score-guide"
+"hanyang-jeongsi-2027-schedule-english-score-guide"
 ],
 "civil-servant-overtime-pay-formula-2027-guide": [
 "civil-servant-field-worker-night-holiday-pay-2027-guide",
@@ -1405,6 +1404,7 @@
 "income-tax-rate-2027-table": [
 "acquisition-tax-rate-housing",
 "national-tax-filing-payment-calendar-2027-by-month",
-"retirement-pension"
+"retirement-pension",
+"exempt-business-status-report-feb-10"
 ]
 }

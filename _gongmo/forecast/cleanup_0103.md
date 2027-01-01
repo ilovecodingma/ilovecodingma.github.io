@@ -16,3 +16,5 @@ christmas-post-office-2026, christmas-hospital-closed-days-2026, christmas-2026-
 방송이 끝난 안내 글 5편도 1/3 에 구글만 막음(글은 두고 지난 일 말투로 고침, 수상 결과를 보도로 확인하면 결과 글로 바꿔 막지 않음):
 sbs-gayo-daejeon-2026-lineup-time, sbs-drama-awards-2026-date-mc, kbs-entertainment-awards-2026-date-mc, sbs-entertainment-awards-2026-date-mc, mbc-drama-awards-2026-date-mc
 apan-star-awards-2026-date-winners 는 수상 결과가 있어 그대로 둠. 이 5편을 가리키는 관련 글 링크도 같이 확인.
+
+- sinjeong-highway-toll-2027-new-year-free-or-not: 주소는 두고 제목·도입을 설 통행료 중심으로 바꾼다(신정은 FAQ 한 칸만). 「신정 연휴에 움직인다면」 칸 삭제. stats 첫 칸도 설로.
