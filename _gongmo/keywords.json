@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-01 12:00",
+ "updated": "2027-01-01 13:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -10677,19 +10677,6 @@
    "expires": ""
   },
   {
-   "query": "자동차 번호판 재발급",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/vehicle-license-plate-lost-damaged-reissue/",
-   "registered": "2026-11-03",
-   "expires": ""
-  },
-  {
    "query": "인감증명서·본인서명사실확인서",
    "tier": "장기",
    "signal": [
@@ -19205,7 +19192,7 @@
    "expires": ""
   },
   {
-   "query": "자동차등록증 재발급",
+   "query": "자동차등록증·번호판 재발급",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -19214,7 +19201,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/car-registration-certificate-reissue-online-fee-guide/",
-   "registered": "2026-12-23",
+   "registered": "2027-01-01",
    "expires": ""
   },
   {
