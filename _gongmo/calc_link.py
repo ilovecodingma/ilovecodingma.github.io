@@ -5,6 +5,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 T, B = '/money/tools/', '/exam/bank/'
 # (주소·제목에 맞는 말, 있으면 빼는 말, 갈 곳, 설명, 단추 글)
 RULES = [
+ (r'^culture-nuri-card', r'', T+'median-income-2027-calculator/', '가구원 수와 소득을 넣으면 중위소득의 몇 %인지와 수급 기준이 나옵니다.', '우리 집 기준 확인하기'),
  (r'^(nps|civil-servant)-pension-increase|^nhis-dependent-registration', r'', T+'pension-increase-calculator-2027/', '지금 받는 연금을 넣으면 2027년 금액과 피부양자 기준 초과 여부가 나옵니다.', '오른 연금 계산하기'),
  (r'^teacher-exam-2027-(schedule|secondary|first)', r'', T+'teacher-pay-step-calculator/', '발령 뒤 받을 봉급을 호봉별로 볼 수 있습니다.', '첫 호봉 봉급 보기'),
  (r'^civil-servant-allowance-2027', r'', T+'civil-servant-overtime-pay-calculator-2027/', '직급과 야근한 날을 넣으면 한 달 수당이 나옵니다.', '내 시간외수당 계산하기'),

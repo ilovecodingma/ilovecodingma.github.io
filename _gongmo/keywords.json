@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-01 22:00",
+ "updated": "2027-01-01 23:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -15409,7 +15409,7 @@
    "expires": ""
   },
   {
-   "query": "중장년 경력지원제 2027",
+   "query": "50대 퇴직·재취업 지원",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -15418,7 +15418,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/middle-aged-career-support-program-2027/",
-   "registered": "2026-12-10",
+   "registered": "2027-01-01",
    "expires": ""
   },
   {
@@ -15432,19 +15432,6 @@
    "status": "작성",
    "page": "/money/guide/polytech-middle-aged-special-course-2027/",
    "registered": "2026-12-29",
-   "expires": ""
-  },
-  {
-   "query": "재취업지원서비스 500인 확대",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/reemployment-support-service-500-workers-2027/",
-   "registered": "2026-12-10",
    "expires": ""
   },
   {
