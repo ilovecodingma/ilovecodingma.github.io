@@ -1,14 +1,14 @@
 {
  "date": "2027-01-02",
- "updated": "2027-01-02 10:51",
+ "updated": "2027-01-02 11:50",
  "sites": 11,
- "npost": 2352,
+ "npost": 2357,
  "note": "출처(커뮤니티)별 집계예요. 작성자·연령·성별 정보는 수집하지 않아요. posts 는 이슈별로 뽑힌 일부라 전체 글 수가 아니에요.",
  "sources": [
   {
    "name": "MLB파크",
-   "np": 17,
-   "nc": 1215,
+   "np": 18,
+   "nc": 1250,
    "topics": [
     {
      "t": "부끄러움을 모르는 한국사회",
@@ -32,12 +32,13 @@
      "nsite": 2,
      "np_here": 2,
      "nc_here": 155,
-     "issue_np": 3,
+     "issue_np": 4,
      "issue_nc": 155,
      "kw": [
       "카톡",
       "아들",
-      "새해"
+      "새해",
+      "엄마"
      ],
      "top_post": {
       "t": "엄마와 아들의 새해 카톡..",
@@ -53,9 +54,9 @@
      "issue_np": 2,
      "issue_nc": 133,
      "kw": [
-      "군수",
-      "인사",
       "새해",
+      "인사",
+      "군수",
       "양양"
      ],
      "top_post": {
@@ -72,14 +73,49 @@
      "issue_np": 2,
      "issue_nc": 154,
      "kw": [
-      "남편",
       "바람",
+      "남편",
       "확신"
      ],
      "top_post": {
       "t": "남편이 바람피는걸 확신하게 됐다는 사진",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202701010120884120&m=view",
       "nc": 124
+     }
+    },
+    {
+     "t": "일본인 :한국 사람은 밥으로 사람을 협박합니다",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 89,
+     "issue_np": 5,
+     "issue_nc": 136,
+     "kw": [
+      "한국",
+      "일본인"
+     ],
+     "top_post": {
+      "t": "일본인 :한국 사람은 밥으로 사람을 협박합니다",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202701020120890717&m=view",
+      "nc": 89
+     }
+    },
+    {
+     "t": "전쟁 기념관에서 눈을 떠버린 중국인",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 88,
+     "issue_np": 2,
+     "issue_nc": 91,
+     "kw": [
+      "전쟁",
+      "중국인",
+      "기념관"
+     ],
+     "top_post": {
+      "t": "전쟁 기념관에서 눈을 떠버린 중국인",
+      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202701010120890087&m=view",
+      "nc": 88
      }
     },
     {
@@ -100,24 +136,6 @@
      }
     },
     {
-     "t": "전쟁 기념관에서 눈을 떠버린 중국인",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 84,
-     "issue_np": 2,
-     "issue_nc": 87,
-     "kw": [
-      "중국인",
-      "전쟁",
-      "기념관"
-     ],
-     "top_post": {
-      "t": "전쟁 기념관에서 눈을 떠버린 중국인",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202701010120890087&m=view",
-      "nc": 84
-     }
-    },
-    {
      "t": "중국쪽에서 한국 포탈 등에 댓글 많이단다네요.",
      "nsite": 2,
      "np_here": 2,
@@ -125,40 +143,21 @@
      "issue_np": 3,
      "issue_nc": 83,
      "kw": [
-      "한국",
-      "중국"
+      "중국",
+      "한국"
      ],
      "top_post": {
       "t": "중국쪽에서 한국 포탈 등에 댓글 많이단다네요.",
       "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202701010120887645&m=view",
       "nc": 70
      }
-    },
-    {
-     "t": "[단독] 가수 비, 정부 ‘여행취소’ 권고도 무시하고 미얀마 무대 섰다",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 78,
-     "issue_np": 2,
-     "issue_nc": 81,
-     "kw": [
-      "무대",
-      "가수",
-      "여행",
-      "무시"
-     ],
-     "top_post": {
-      "t": "[단독] 가수 비, 정부 ‘여행취소’ 권고도 무시하고 미얀마 무대 섰다",
-      "u": "https://mlbpark.donga.com/mp/b.php?b=bullpen&id=202701010120882596&m=view",
-      "nc": 78
-     }
     }
    ]
   },
   {
    "name": "인스티즈",
-   "np": 7,
-   "nc": 558,
+   "np": 9,
+   "nc": 616,
    "topics": [
     {
      "t": "한식이 설사를 일으키는 음식인것 같다는 외국인들",
@@ -168,10 +167,10 @@
      "issue_np": 3,
      "issue_nc": 141,
      "kw": [
-      "음식",
-      "식이",
       "외국",
-      "설사"
+      "설사",
+      "음식",
+      "식이"
      ],
      "top_post": {
       "t": "한식이 설사를 일으키는 음식인것 같다는 외국인들",
@@ -188,9 +187,9 @@
      "issue_nc": 135,
      "kw": [
       "지방",
+      "공공",
       "이전",
-      "기관",
-      "공공"
+      "기관"
      ],
      "top_post": {
       "t": "공공기관 지방이전을 하면 생기는 일",
@@ -206,8 +205,8 @@
      "issue_np": 2,
      "issue_nc": 104,
      "kw": [
-      "주문",
-      "일본"
+      "일본",
+      "주문"
      ],
      "top_post": {
       "t": "어느 일본라멘집에서 한국어로 주문했더니 돌아오는 말",
@@ -223,8 +222,8 @@
      "issue_np": 2,
      "issue_nc": 76,
      "kw": [
-      "사과",
-      "찰스엔터"
+      "찰스엔터",
+      "사과"
      ],
      "top_post": {
       "t": "찰스엔터 논란 사과",
@@ -240,14 +239,31 @@
      "issue_np": 3,
      "issue_nc": 52,
      "kw": [
-      "연기",
       "SBS",
+      "연기",
       "대상"
      ],
      "top_post": {
       "t": "반응 좋은 sbs 연기대상 레드카펫 임지연 사진",
       "u": "https://www.instiz.net/pt/7942097?green=1",
       "nc": 52
+     }
+    },
+    {
+     "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 39,
+     "issue_np": 3,
+     "issue_nc": 39,
+     "kw": [
+      "연말",
+      "결산"
+     ],
+     "top_post": {
+      "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
+      "u": "https://www.instiz.net/pt/7941359?green=1",
+      "nc": 39
      }
     },
     {
@@ -289,9 +305,125 @@
    ]
   },
   {
+   "name": "클리앙",
+   "np": 7,
+   "nc": 148,
+   "topics": [
+    {
+     "t": "딴건 모르겠는데 삼권분립은 긁히네",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 69,
+     "issue_np": 2,
+     "issue_nc": 69,
+     "kw": [
+      "삼권",
+      "분립"
+     ],
+     "top_post": {
+      "t": "상명대 학생이 생각하는 삼권분립.TXT",
+      "u": "https://www.clien.net/service/board/park/19318469?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 69
+     }
+    },
+    {
+     "t": "건보공단, 건강보험재정에서 4292억 빼돌려서 인건비로 부당사용",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 28,
+     "issue_np": 4,
+     "issue_nc": 29,
+     "kw": [
+      "공단",
+      "건보",
+      "인건비",
+      "보험"
+     ],
+     "top_post": {
+      "t": "건보공단 인건비 전직원 소급 해야죠",
+      "u": "https://www.clien.net/service/board/park/19318677?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 28
+     }
+    },
+    {
+     "t": "5·6급 직원을 4급으로 입력해 월급 더 타간 건보공단",
+     "nsite": 3,
+     "np_here": 2,
+     "nc_here": 21,
+     "issue_np": 4,
+     "issue_nc": 22,
+     "kw": [
+      "건보",
+      "공단",
+      "직원",
+      "월급"
+     ],
+     "top_post": {
+      "t": "건보공단에 사법경찰???",
+      "u": "https://www.clien.net/service/board/park/19318500?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 17
+     }
+    },
+    {
+     "t": "밤새 일해도 나아지지 않는 현실에 분노한 중국인",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 18,
+     "issue_np": 5,
+     "issue_nc": 20,
+     "kw": [
+      "중국인",
+      "한국",
+      "현실"
+     ],
+     "top_post": {
+      "t": "밤새 일해도 나아지지 않는 현실에 분노한 중국인",
+      "u": "https://www.clien.net/service/board/park/19318621?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 18
+     }
+    },
+    {
+     "t": "공공기관 지방이전을 하면 생기는 일",
+     "nsite": 4,
+     "np_here": 1,
+     "nc_here": 8,
+     "issue_np": 4,
+     "issue_nc": 135,
+     "kw": [
+      "지방",
+      "공공",
+      "이전",
+      "기관"
+     ],
+     "top_post": {
+      "t": "공공기관 뭐 잘못 하면 줘패던 분이",
+      "u": "https://www.clien.net/service/board/park/19318687?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 8
+     }
+    },
+    {
+     "t": "새해일출",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 4,
+     "issue_np": 4,
+     "issue_nc": 6,
+     "kw": [
+      "일출",
+      "새해"
+     ],
+     "top_post": {
+      "t": "정미년 우리나라 새해 일출",
+      "u": "https://www.clien.net/service/board/park/19318288?od=T33&po=0&category=0&groupCd=clien_all",
+      "nc": 4
+     }
+    }
+   ]
+  },
+  {
    "name": "개드립",
-   "np": 8,
-   "nc": 174,
+   "np": 7,
+   "nc": 144,
    "topics": [
     {
      "t": "일본인 :한국 사람은 밥으로 사람을 협박합니다",
@@ -299,10 +431,10 @@
      "np_here": 1,
      "nc_here": 47,
      "issue_np": 5,
-     "issue_nc": 123,
+     "issue_nc": 136,
      "kw": [
-      "일본인",
-      "한국"
+      "한국",
+      "일본인"
      ],
      "top_post": {
       "t": "일본인 : 한국이 철제 식기를 사용한건 나무가 없어서다!",
@@ -318,31 +450,13 @@
      "issue_np": 2,
      "issue_nc": 71,
      "kw": [
-      "고아라",
-      "연애"
+      "연애",
+      "고아라"
      ],
      "top_post": {
       "t": "배우 고아라.. 오늘 인스타에 공개연애 고백 같다고 올라옴",
       "u": "https://www.dogdrip.net/dogdrip/742409362?sort_index=popular&page=1",
       "nc": 41
-     }
-    },
-    {
-     "t": "매달 남편과 소개팅하는 아내",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 30,
-     "issue_np": 3,
-     "issue_nc": 32,
-     "kw": [
-      "남편",
-      "아내",
-      "소개팅"
-     ],
-     "top_post": {
-      "t": "매달 남편과 소개팅하는 아내",
-      "u": "https://www.dogdrip.net/dogdrip/742400518?sort_index=popular&page=1",
-      "nc": 30
      }
     },
     {
@@ -353,8 +467,8 @@
      "issue_np": 2,
      "issue_nc": 154,
      "kw": [
-      "남편",
       "바람",
+      "남편",
       "확신"
      ],
      "top_post": {
@@ -371,8 +485,8 @@
      "issue_np": 5,
      "issue_nc": 28,
      "kw": [
-      "한자",
       "한국인",
+      "한자",
       "주장",
       "한국"
      ],
@@ -428,8 +542,8 @@
      "issue_np": 4,
      "issue_nc": 22,
      "kw": [
-      "공단",
       "건보",
+      "공단",
       "직원",
       "월급"
      ],
@@ -442,160 +556,10 @@
    ]
   },
   {
-   "name": "클리앙",
-   "np": 8,
-   "nc": 141,
-   "topics": [
-    {
-     "t": "딴건 모르겠는데 삼권분립은 긁히네",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 69,
-     "issue_np": 2,
-     "issue_nc": 69,
-     "kw": [
-      "분립",
-      "삼권"
-     ],
-     "top_post": {
-      "t": "상명대 학생이 생각하는 삼권분립.TXT",
-      "u": "https://www.clien.net/service/board/park/19318469?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 69
-     }
-    },
-    {
-     "t": "5·6급 직원을 4급으로 입력해 월급 더 타간 건보공단",
-     "nsite": 3,
-     "np_here": 2,
-     "nc_here": 21,
-     "issue_np": 4,
-     "issue_nc": 22,
-     "kw": [
-      "공단",
-      "건보",
-      "직원",
-      "월급"
-     ],
-     "top_post": {
-      "t": "건보공단에 사법경찰???",
-      "u": "https://www.clien.net/service/board/park/19318500?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 17
-     }
-    },
-    {
-     "t": "포장하지 말고 한국의 현실을 알려달라는 중국인",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 18,
-     "issue_np": 5,
-     "issue_nc": 20,
-     "kw": [
-      "중국인",
-      "한국",
-      "현실"
-     ],
-     "top_post": {
-      "t": "밤새 일해도 나아지지 않는 현실에 분노한 중국인",
-      "u": "https://www.clien.net/service/board/park/19318621?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 18
-     }
-    },
-    {
-     "t": "건보공단, 건강보험재정에서 4292억 빼돌려서 인건비로 부당사용",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 12,
-     "issue_np": 4,
-     "issue_nc": 13,
-     "kw": [
-      "공단",
-      "인건비",
-      "건보",
-      "보험"
-     ],
-     "top_post": {
-      "t": "건보공단 인건비 전직원 소급 해야죠",
-      "u": "https://www.clien.net/service/board/park/19318677?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 12
-     }
-    },
-    {
-     "t": "PAYDAY 3 (0원/무료)",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 9,
-     "issue_np": 3,
-     "issue_nc": 53,
-     "kw": [
-      "PAYDAY",
-      "무료"
-     ],
-     "top_post": {
-      "t": "[에픽] PAYDAY3 무료배포 국내 계정 추가 방법",
-      "u": "https://www.clien.net/service/board/jirum/19318346?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 9
-     }
-    },
-    {
-     "t": "공공기관 지방이전을 하면 생기는 일",
-     "nsite": 4,
-     "np_here": 1,
-     "nc_here": 8,
-     "issue_np": 4,
-     "issue_nc": 135,
-     "kw": [
-      "지방",
-      "이전",
-      "기관",
-      "공공"
-     ],
-     "top_post": {
-      "t": "공공기관 뭐 잘못 하면 줘패던 분이",
-      "u": "https://www.clien.net/service/board/park/19318687?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 8
-     }
-    },
-    {
-     "t": "새해일출",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 4,
-     "issue_np": 4,
-     "issue_nc": 6,
-     "kw": [
-      "일출",
-      "새해"
-     ],
-     "top_post": {
-      "t": "정미년 우리나라 새해 일출",
-      "u": "https://www.clien.net/service/board/park/19318288?od=T33&po=0&category=0&groupCd=clien_all",
-      "nc": 4
-     }
-    }
-   ]
-  },
-  {
    "name": "아카라이브",
-   "np": 5,
-   "nc": 111,
+   "np": 4,
+   "nc": 67,
    "topics": [
-    {
-     "t": "PAYDAY 3 (0원/무료)",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 44,
-     "issue_np": 3,
-     "issue_nc": 53,
-     "kw": [
-      "PAYDAY",
-      "무료"
-     ],
-     "top_post": {
-      "t": "PAYDAY 3 (0원/무료)",
-      "u": "https://arca.live/b/live/194015048?p=1",
-      "nc": 44
-     }
-    },
     {
      "t": "2026년 연말정산",
      "nsite": 3,
@@ -640,8 +604,8 @@
      "issue_np": 5,
      "issue_nc": 28,
      "kw": [
-      "한자",
       "한국인",
+      "한자",
       "주장",
       "한국"
      ],
@@ -655,7 +619,7 @@
   },
   {
    "name": "보배드림",
-   "np": 11,
+   "np": 12,
    "nc": 21,
    "topics": [
     {
@@ -685,10 +649,10 @@
      "issue_np": 3,
      "issue_nc": 141,
      "kw": [
-      "음식",
-      "식이",
       "외국",
-      "설사"
+      "설사",
+      "음식",
+      "식이"
      ],
      "top_post": {
       "t": "한식이 설사를 일으키는 음식인것 같다는 외국인들",
@@ -704,9 +668,9 @@
      "issue_np": 4,
      "issue_nc": 36,
      "kw": [
-      "남편",
-      "예비",
       "문신",
+      "예비",
+      "남편",
       "여자"
      ],
      "top_post": {
@@ -721,10 +685,10 @@
      "np_here": 1,
      "nc_here": 3,
      "issue_np": 2,
-     "issue_nc": 87,
+     "issue_nc": 91,
      "kw": [
-      "중국인",
       "전쟁",
+      "중국인",
       "기념관"
      ],
      "top_post": {
@@ -741,9 +705,9 @@
      "issue_np": 2,
      "issue_nc": 81,
      "kw": [
-      "무대",
       "가수",
-      "여행",
+      "정부",
+      "권고",
       "무시"
      ],
      "top_post": {
@@ -753,7 +717,7 @@
      }
     },
     {
-     "t": "포장하지 말고 한국의 현실을 알려달라는 중국인",
+     "t": "밤새 일해도 나아지지 않는 현실에 분노한 중국인",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 2,
@@ -793,11 +757,11 @@
      "np_here": 1,
      "nc_here": 1,
      "issue_np": 4,
-     "issue_nc": 13,
+     "issue_nc": 29,
      "kw": [
       "공단",
-      "인건비",
       "건보",
+      "인건비",
       "보험"
      ],
      "top_post": {
@@ -810,8 +774,8 @@
   },
   {
    "name": "네이트판",
-   "np": 4,
-   "nc": 12,
+   "np": 3,
+   "nc": 10,
    "topics": [
     {
      "t": "40대 미혼 늙은남자들에 대한 여자들의 인식",
@@ -831,24 +795,6 @@
      }
     },
     {
-     "t": "매달 남편과 소개팅하는 아내",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 2,
-     "issue_np": 3,
-     "issue_nc": 32,
-     "kw": [
-      "남편",
-      "아내",
-      "소개팅"
-     ],
-     "top_post": {
-      "t": "안녕하세요. 결혼 4년차 7개월 아들 하나 둔 30대 직장인 남편입니다. 최근 아내와 도저히 해결...",
-      "u": "https://pann.nate.com/talk/375804526",
-      "nc": 2
-     }
-    },
-    {
      "t": "찰스엔터 논란 사과",
      "nsite": 2,
      "np_here": 1,
@@ -856,8 +802,8 @@
      "issue_np": 2,
      "issue_nc": 76,
      "kw": [
-      "사과",
-      "찰스엔터"
+      "찰스엔터",
+      "사과"
      ],
      "top_post": {
       "t": "아마 이 발언에 사람들이 뭐라해서 사과한듯? 영상 잘 올린거같고 찰스엔터 좋은 ...",
@@ -869,7 +815,7 @@
   },
   {
    "name": "더쿠",
-   "np": 8,
+   "np": 9,
    "nc": 0,
    "topics": [
     {
@@ -881,9 +827,9 @@
      "issue_nc": 135,
      "kw": [
       "지방",
+      "공공",
       "이전",
-      "기관",
-      "공공"
+      "기관"
      ],
      "top_post": {
       "t": "\"공공기관이 아닌곳까지 서울이 아닌 지방에 이전된다면 나쁜 일이 아니라 오히려 좋은 일 아닌가요?\"",
@@ -897,11 +843,11 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 13,
+     "issue_nc": 29,
      "kw": [
       "공단",
-      "인건비",
       "건보",
+      "인건비",
       "보험"
      ],
      "top_post": {
@@ -918,10 +864,10 @@
      "issue_np": 3,
      "issue_nc": 141,
      "kw": [
-      "음식",
-      "식이",
       "외국",
-      "설사"
+      "설사",
+      "음식",
+      "식이"
      ],
      "top_post": {
       "t": "한식이 설사를 유발하는 음식인것 같다는 외국인들",
@@ -937,13 +883,32 @@
      "issue_np": 3,
      "issue_nc": 52,
      "kw": [
-      "연기",
       "SBS",
+      "연기",
       "대상"
      ],
      "top_post": {
       "t": "2026 SBS 연기대상 대상 <소지섭>",
       "u": "https://theqoo.net/hot/4447745420",
+      "nc": 0
+     }
+    },
+    {
+     "t": "\"진짜, 멍뭉커플이 탄생했다\"",
+     "nsite": 3,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 3,
+     "issue_nc": 37,
+     "kw": [
+      "멍뭉",
+      "커플",
+      "탄생",
+      "연상"
+     ],
+     "top_post": {
+      "t": "[단독] \"진짜, 멍뭉커플이 탄생했다\"…박보영공명, 연상연하 데이트",
+      "u": "https://theqoo.net/hot/4448336422",
       "nc": 0
      }
     },
@@ -955,8 +920,8 @@
      "issue_np": 4,
      "issue_nc": 22,
      "kw": [
-      "공단",
       "건보",
+      "공단",
       "직원",
       "월급"
      ],
@@ -977,7 +942,7 @@
       "페이",
       "네이버",
       "랜덤",
-      "라이브"
+      "보험"
      ],
      "top_post": {
       "t": "네이버페이100원+15원+10원+10원+1원+1원+1원+1원+1원+랜덤 눌러봐++10원+눌러눌러 보험랜덤+보험랜덤 하나더+라이브미리보고1원받기…",
@@ -993,9 +958,9 @@
      "issue_np": 2,
      "issue_nc": 133,
      "kw": [
-      "군수",
-      "인사",
       "새해",
+      "인사",
+      "군수",
       "양양"
      ],
      "top_post": {
@@ -1008,7 +973,7 @@
   },
   {
    "name": "루리웹",
-   "np": 29,
+   "np": 30,
    "nc": 0,
    "topics": [
     {
@@ -1020,9 +985,9 @@
      "issue_nc": 135,
      "kw": [
       "지방",
+      "공공",
       "이전",
-      "기관",
-      "공공"
+      "기관"
      ],
      "top_post": {
       "t": "유게에서 지방 이전 이야기 할 필요가 없는 이유",
@@ -1055,11 +1020,11 @@
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 4,
-     "issue_nc": 13,
+     "issue_nc": 29,
      "kw": [
       "공단",
-      "인건비",
       "건보",
+      "인건비",
       "보험"
      ],
      "top_post": {
@@ -1074,10 +1039,10 @@
      "np_here": 3,
      "nc_here": 0,
      "issue_np": 5,
-     "issue_nc": 123,
+     "issue_nc": 136,
      "kw": [
-      "일본인",
-      "한국"
+      "한국",
+      "일본인"
      ],
      "top_post": {
       "t": "한국에서 유행하는 방어회 먹은 일본인.",
@@ -1103,23 +1068,6 @@
      }
     },
     {
-     "t": "PAYDAY 3 (0원/무료)",
-     "nsite": 3,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 3,
-     "issue_nc": 53,
-     "kw": [
-      "PAYDAY",
-      "무료"
-     ],
-     "top_post": {
-      "t": "핫딜 [에픽게임즈]PAYDAY3(무료)",
-      "u": "https://bbs.ruliweb.com/best/board/1020/read/110332?m=humor",
-      "nc": 0
-     }
-    },
-    {
      "t": "반응 좋은 sbs 연기대상 레드카펫 임지연 사진",
      "nsite": 3,
      "np_here": 1,
@@ -1127,8 +1075,8 @@
      "issue_np": 3,
      "issue_nc": 52,
      "kw": [
-      "연기",
       "SBS",
+      "연기",
       "대상"
      ],
      "top_post": {
@@ -1153,46 +1101,21 @@
       "u": "https://bbs.ruliweb.com/best/board/300143/read/77933005?m=all&t=now",
       "nc": 0
      }
-    }
-   ]
-  },
-  {
-   "name": "오늘의유머",
-   "np": 2,
-   "nc": 0,
-   "topics": [
+    },
     {
-     "t": "매달 남편과 소개팅하는 아내",
+     "t": "현재 모두가 경악중인 (n) 배민 연말결산.",
      "nsite": 3,
      "np_here": 1,
      "nc_here": 0,
      "issue_np": 3,
-     "issue_nc": 32,
+     "issue_nc": 39,
      "kw": [
-      "남편",
-      "아내",
-      "소개팅"
+      "연말",
+      "결산"
      ],
      "top_post": {
-      "t": "매달 남편과 소개팅하는 아내",
-      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484322&s_no=484322&page=1",
-      "nc": 0
-     }
-    },
-    {
-     "t": "딴건 모르겠는데 삼권분립은 긁히네",
-     "nsite": 2,
-     "np_here": 1,
-     "nc_here": 0,
-     "issue_np": 2,
-     "issue_nc": 69,
-     "kw": [
-      "분립",
-      "삼권"
-     ],
-     "top_post": {
-      "t": "딴건 모르겠는데 삼권분립은 긁히네",
-      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484307&s_no=484307&page=1",
+      "t": "(그림) 2026년 그림 연말 결산",
+      "u": "https://bbs.ruliweb.com/best/board/300143/read/77925028?m=all&t=now",
       "nc": 0
      }
     }
@@ -1217,6 +1140,30 @@
      "top_post": {
       "t": "새해일출",
       "u": "https://www.slrclub.com/bbs/vx2.php?id=best_article&no=681026",
+      "nc": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "오늘의유머",
+   "np": 1,
+   "nc": 0,
+   "topics": [
+    {
+     "t": "딴건 모르겠는데 삼권분립은 긁히네",
+     "nsite": 2,
+     "np_here": 1,
+     "nc_here": 0,
+     "issue_np": 2,
+     "issue_nc": 69,
+     "kw": [
+      "삼권",
+      "분립"
+     ],
+     "top_post": {
+      "t": "딴건 모르겠는데 삼권분립은 긁히네",
+      "u": "https://www.todayhumor.co.kr/board/view.php?table=bestofbest&no=484307&s_no=484307&page=1",
       "nc": 0
      }
     }
