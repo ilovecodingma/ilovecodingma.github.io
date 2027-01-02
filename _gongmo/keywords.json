@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-02 12:00",
+ "updated": "2027-01-02 13:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -18360,7 +18360,7 @@
    "expires": ""
   },
   {
-   "query": "2027 참전명예수당",
+   "query": "2027 참전명예수당과 지역별 참전수당",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -18369,7 +18369,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/veteran-honor-allowance-2027/",
-   "registered": "2026-12-16",
+   "registered": "2027-01-02",
    "expires": ""
   },
   {
@@ -19436,6 +19436,19 @@
    "status": "작성",
    "page": "/money/tools/severance/",
    "registered": "2026-12-28",
+   "expires": ""
+  },
+  {
+   "query": "병사 월급·군적금 계산기",
+   "tier": "장기",
+   "signal": [
+    "서치콘솔",
+    "자동완성"
+   ],
+   "score": 0,
+   "status": "작성",
+   "page": "",
+   "registered": "2027-01-02",
    "expires": ""
   },
   {

@@ -5755,8 +5755,9 @@ def calc_pages():
             p_ = f'/money/tools/{sl}/'
             secs = ''
             for sc in C.get('sections', []):
-                _tb = ('<div class="tblw"><table class="xt"><thead><tr>' + ''.join(f'<th>{E(x_)}</th>' for x_ in sc['table'][0]) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join(f'<td>{E(x_)}</td>' for x_ in r_) + '</tr>' for r_ in sc['table'][1:]) + '</tbody></table></div>') if sc.get('table') else ''   # 2026-11-12: 표(table) 구역이 그려지지 않던 것
-                secs += f'<h2>{E(sc["h"])}</h2>' + _tb + (f'<p>{E(sc["p"])}</p>' if sc.get('p') else '') + ('<ul class="gm-l">' + ''.join(f'<li>{E(x)}</li>' for x in sc['ul']) + '</ul>' if sc.get('ul') else '')
+                _tb = ('<div class="tblw"><table class="xt"><thead><tr>' + ''.join(f'<th>{E(x_)}</th>' for x_ in sc['table'][0]) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join((f'<td><b>{E(x_[1:])}</b></td>' if str(x_).startswith('*') else f'<td>{E(x_)}</td>') for x_ in r_) + '</tr>' for r_ in sc['table'][1:]) + '</tbody></table></div>') if sc.get('table') else ''   # 2026-11-12: 표(table) 구역이 그려지지 않던 것
+                _rt = lambda x_: re.sub(r'&lt;a href=&quot;(/[^&<>]*)&quot;&gt;(.*?)&lt;/a&gt;', r'<a href="\1">\2</a>', re.sub(r'&lt;(/?b)&gt;', r'<\1>', E(x_)))   # 2027-01-02: 본문 안 링크와 굵은 글씨
+                secs += f'<h2>{E(sc["h"])}</h2>' + (f'<p><b>{E(sc["a"])}</b></p>' if sc.get('a') else '') + _tb + (f'<p>{_rt(sc["p"])}</p>' if sc.get('p') else '') + ('<ul class="gm-l">' + ''.join(f'<li>{_rt(x)}</li>' for x in sc['ul']) + '</ul>' if sc.get('ul') else '')
             faq, fld_ = _faq([tuple(x) for x in C.get('faq', [])]) if C.get('faq') else ('', None)
             if faq:
                 secs += f'<h2>자주 묻는 질문</h2>{faq}'

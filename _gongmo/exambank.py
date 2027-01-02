@@ -99,7 +99,7 @@ one.style.position='relative';one.style.zIndex=5;var b=one.animate([{transform:'
 b.onfinish=function(){one.style.visibility='hidden';rr.animate([{transform:'none'},{transform:'scale(1.06,.94)'},{transform:'none'}],{duration:260});zz.animate([{transform:'none'},{transform:'translateX(-8px)'},{transform:'none'}],{duration:300});
 setTimeout(function(){say('만점입니다.');setTimeout(function(){say('다음 문제도 도전해 보세요.')},1700)},900)}},1100)}}
 function gate(){var n=count(),list=pool();if(cfg.o==='shuf')list=shuffle(list);list=list.slice(0,n);if(!list.length){res.innerHTML='<p class="nt">풀 문제가 없습니다.</p>';return}
-setup.hidden=true;res.innerHTML='<div class="ai"><b>시작하기 전에</b><br>'+(D.method==='rework'?'실제 기출의 유형을 참고해 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.':'공식 자료를 바탕으로 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.')+'</div><p class="nt">'+list.length+'문제 · '+(cfg.m==='t'?'제한 시간 '+Math.max(1,Math.round(list.length*SEC/60))+'분. 시간 끝나면 자동 채점':'시간 제한 없음. 다 풀고 채점')+'</p><div class="bar"><button id="b-go">시작</button><button class="g" id="b-no">설정으로</button></div>';
+setup.hidden=true;res.innerHTML='<div class="ai"><b>시작하기 전에</b><br>'+(D.method==='rework'?'실제 기출의 유형을 참고해 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.':D.method==='own'?'AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.':'공식 자료를 바탕으로 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.')+'</div><p class="nt">'+list.length+'문제 · '+(cfg.m==='t'?'제한 시간 '+Math.max(1,Math.round(list.length*SEC/60))+'분. 시간 끝나면 자동 채점':'시간 제한 없음. 다 풀고 채점')+'</p><div class="bar"><button id="b-go">시작</button><button class="g" id="b-no">설정으로</button></div>';
 document.getElementById('b-go').onclick=function(){render(list,cfg.m==='t');window.scrollTo(0,0)};document.getElementById('b-no').onclick=function(){res.innerHTML='';setup.hidden=false}}
 document.getElementById('bk-start').onclick=gate;
 gb.onclick=function(){grade(false)};
@@ -230,7 +230,7 @@ def pages(page):
         if 'Open Government Licence' in l_:   # 2027-01-01: 영국 정부 자료 출처 표시 의무
             lic += ' · Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" target="_blank" rel="noopener nofollow">Open Government Licence v3.0</a>.'
         note = (('실제 기출의 유형을 참고해 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.'
-                 if d.get('method') == 'rework' else '공식 자료를 바탕으로 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.')
+                 if d.get('method') == 'rework' else 'AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.' if d.get('method') == 'own' else '공식 자료를 바탕으로 AI로 새로 만든 연습문제입니다. 다른 AI로 한 번 더 대조했습니다.')
                 if d.get('kind') != 'public' else '기관이 재사용을 허용한 기출문제를 이용 조건에 맞춰 실었습니다.')
         if d.get('intro'):
             note = E(d['intro']) + ' ' + note

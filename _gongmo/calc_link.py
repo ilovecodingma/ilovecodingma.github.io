@@ -9,6 +9,7 @@ RULES = [
  (r'^veteran-honor-allowance', r'', '/money/guide/veterans-benefit-increase-2027/', '상이등급별 보상금과 유족 금액을 표로 볼 수 있습니다.', '2027년 보훈급여 금액표 보기'),
  (r'^(eitc|child-tax-credit)', r'', T+'eitc-calculator-2027/', '가구와 총급여, 자녀 수를 넣으면 예상 장려금이 나옵니다.', '내 장려금 계산하기'),
  (r'^overseas-stock', r'', T+'overseas-stock-tax-calculator/', '이익과 손실을 넣으면 250만원 공제 뒤 낼 세금이 나옵니다.', '내 양도세 계산하기'),
+ (r'^(soldier-(pay|savings)|military-(discharge|enlistment|physical)|army-technical|air-force-technical)', r'', T+'soldier-pay-savings-calculator-2027/', '군별 복무 기간과 적금 금액을 넣으면 전역할 때 받는 돈이 나옵니다.', '전역할 때 받는 돈 계산하기'),
  (r'^culture-nuri-card', r'', T+'median-income-2027-calculator/', '가구원 수와 소득을 넣으면 중위소득의 몇 %인지와 수급 기준이 나옵니다.', '우리 집 기준 확인하기'),
  (r'^(nps|civil-servant)-pension-increase|^nhis-dependent-registration', r'', T+'pension-increase-calculator-2027/', '지금 받는 연금을 넣으면 2027년 금액과 피부양자 기준 초과 여부가 나옵니다.', '오른 연금 계산하기'),
  (r'^teacher-exam-2027-(schedule|secondary|first)', r'', T+'teacher-pay-step-calculator/', '발령 뒤 받을 봉급을 호봉별로 볼 수 있습니다.', '첫 호봉 봉급 보기'),
