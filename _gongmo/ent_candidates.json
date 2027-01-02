@@ -1,6 +1,6 @@
 {
- "at": "2027-01-02 17:30",
- "nitems": 513,
+ "at": "2027-01-02 18:30",
+ "nitems": 514,
  "cands": [
   {
    "kw": "새해",
@@ -53,7 +53,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 11,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -66,14 +66,14 @@
      "link": "https://www.yna.co.kr/view/AKR20261228083700005"
     },
     {
-     "src": "연합뉴스",
-     "title": "SM 신인 보이그룹 익스틴스, 내년 1월 11일 데뷔",
-     "link": "https://www.yna.co.kr/view/AKR20261228038800005"
-    },
-    {
      "src": "동아일보",
      "title": "유성은 “데뷔 때 등산으로 살 뺐다”…13년 넘은 산 사랑",
      "link": "https://sports.donga.com/ent/article/all/20270102/135305021/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "소녀시대 벌써 데뷔 20주년…산울림·윤수일은 반세기",
+     "link": "https://www.hankyung.com/article/202701015113i"
     }
    ]
   },
@@ -444,6 +444,11 @@
    "headlines": [
     {
      "src": "연합뉴스",
+     "title": "MC몽, 연인과 비공개 결혼…\"힘든 시기에 힘 돼준 사람\"",
+     "link": "https://www.yna.co.kr/view/AKR20270102061100005"
+    },
+    {
+     "src": "연합뉴스",
      "title": "배우 박병은, 교제하던 연인과 내년 3월 결혼",
      "link": "https://www.yna.co.kr/view/AKR20261230032700005"
     },
@@ -456,45 +461,6 @@
      "src": "동아일보",
      "title": "‘솔로지옥3’ 유시은♥농구선수 이관희, 결혼 발표 “평생 함께할 인연” [DA이슈]",
      "link": "https://sports.donga.com/ent/article/all/20270101/135302926/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "허경환, 결혼·2세 소식 유재석에게 가장 먼저 알려…동기도 발표 1분 전 알았다 (놀뭐)",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135302811/1"
-    }
-   ]
-  },
-  {
-   "kw": "공연",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스"
-   ],
-   "n": 11,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "가수 비, 미얀마 공연 논란에 \"정치적 목적없는 민간 문화 행사\"",
-     "link": "https://www.yna.co.kr/view/AKR20270101028500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "BTS, 올해 월드투어 483만명 동원…77회 공연 전석 매진(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261231071500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
-     "link": "https://www.yna.co.kr/view/AKR20261229177200084"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "일본 재즈 피아니스트 히로미, 내년 5월 내한 공연",
-     "link": "https://www.yna.co.kr/view/AKR20261229088300005"
     }
    ]
   },
@@ -769,6 +735,39 @@
    ]
   },
   {
+   "kw": "공연",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "세계일보",
+    "연합뉴스"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "가수 비, 미얀마 공연 논란에 \"정치적 목적없는 민간 문화 행사\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101028500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "BTS, 올해 월드투어 483만명 동원…77회 공연 전석 매진(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261231071500005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
+     "link": "https://www.yna.co.kr/view/AKR20261229177200084"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "일본 재즈 피아니스트 히로미, 내년 5월 내한 공연",
+     "link": "https://www.yna.co.kr/view/AKR20261229088300005"
+    }
+   ]
+  },
+  {
    "kw": "임영웅",
    "nsrc": 4,
    "srcs": [
@@ -798,39 +797,6 @@
      "src": "뉴시스",
      "title": "송강호·공유·이효리·성시경·김고은·임영웅·안유진·카즈하…2027년 '붉은 양의 해' 빛낼 양띠 스타",
      "link": "https://www.newsis.com/view/NISX20261231_0003930633"
-    }
-   ]
-  },
-  {
-   "kw": "미얀마",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스"
-   ],
-   "n": 7,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "가수 비, 미얀마 공연 논란에 \"정치적 목적없는 민간 문화 행사\"",
-     "link": "https://www.yna.co.kr/view/AKR20270101028500005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "미얀마 수치 고문 아들, 가수 비 양곤 공연 취소 요청",
-     "link": "https://www.yna.co.kr/view/AKR20261229177200084"
-    },
-    {
-     "src": "동아일보",
-     "title": "비, 미얀마 공연 논란에 입장 밝혔다 “군부 연관 사실 아냐” [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301685/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "가수 비, 미얀마 공연 논란에 “순수 민간문화 행사… 추억 전하려 해”",
-     "link": "https://www.segye.com/newsView/20270101505256"
     }
    ]
   },
@@ -1132,39 +1098,6 @@
    ]
   },
   {
-   "kw": "논란에",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "가수 비, 미얀마 공연 논란에 \"정치적 목적없는 민간 문화 행사\"",
-     "link": "https://www.yna.co.kr/view/AKR20270101028500005"
-    },
-    {
-     "src": "동아일보",
-     "title": "비, 미얀마 공연 논란에 입장 밝혔다 “군부 연관 사실 아냐” [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301685/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "가수 비, 미얀마 공연 논란에 “순수 민간문화 행사… 추억 전하려 해”",
-     "link": "https://www.segye.com/newsView/20270101505256"
-    },
-    {
-     "src": "세계일보",
-     "title": "플라이투더스카이, 창원 공연 논란에 기획사 해명…“콘셉트 사전 공지”",
-     "link": "https://www.segye.com/newsView/20261231512461"
-    }
-   ]
-  },
-  {
    "kw": "돌파",
    "nsrc": 4,
    "srcs": [
@@ -1359,6 +1292,72 @@
      "src": "뉴시스",
      "title": "박보영♥공명, 새해 첫 커플 탄생…\"호감 갖고 알아가는 중\"",
      "link": "https://www.newsis.com/view/NISX20270102_0003932663"
+    }
+   ]
+  },
+  {
+   "kw": "몸매",
+   "nsrc": 4,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "한국경제",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "이미숙, 70세에 모두 놀랄 몸매 만들겠다…3년 운동 선언",
+     "link": "https://sports.donga.com/ent/article/all/20270102/135304830/1"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 장은실, '남자들도 부러워하는 근육 몸매' (SBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612302306H"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 송지효, '과감한 드레스에 드러난 볼륨 몸매' (SBS 연예대상)",
+     "link": "https://www.hankyung.com/article/202612302250H"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "몸매 유명했던 손나은이 어쩌다…깡마른 모습에 “안쓰럽다” 응원 봇물",
+     "link": "https://biz.heraldcorp.com/article/10986175"
+    }
+   ]
+  },
+  {
+   "kw": "연말",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "조선일보",
+    "한겨레",
+    "헤럴드경제"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "아이유, 연말 맞아 3억원 기부…올해만 9억원 나눔",
+     "link": "https://www.hani.co.kr/arti/culture/music/1294506.html"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘마흔살’ 된 지드래곤 수염 기른 모습이라니…이정재·장동건과 연말 파티",
+     "link": "https://biz.heraldcorp.com/article/10986155"
+    },
+    {
+     "src": "SBS",
+     "title": "아이유, 연말 맞아 6곳에 총 3억 원 기부…올해만 9억 원 쾌척",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918263&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "조선일보",
+     "title": "“그들만의 잔치, 그냥 그들끼리 하세요”..진정성 잃은 연말 시상식 '눈살' [Oh!쎈 초점]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2027/01/02/GRTDANZSGA2DCMDGMIYTAMZRGI/"
     }
    ]
   }
