@@ -28,7 +28,7 @@ FAMILIES = {
     'gisa': ('기사(Q-net)', ['qnet-gisa-', 'engineer-'], ['engineer-info-processing-basic']),
     'gineungsa': ('기능사(Q-net)', ['qnet-gineungsa-', 'qnet-gineungjang-'], ['electric-basic', 'heavy-equipment-safety-basic']),
     'gisulsa': ('기술사(Q-net)', ['qnet-gisulsa-'], []),
-    'realtor': ('공인중개사', ['qnet-realtor-'], ['realtor-law-basic']),
+    'realtor': ('공인중개사', ['qnet-realtor-'], ['realtor-law-basic', 'civil-law-basic']),
     'socialw': ('사회복지사 1급', ['qnet-social-worker-'], ['social-worker-law-basic', 'social-worker-practice-basic', 'social-worker-policy-basic']),
     'kuksiwon': ('보건의료 국가시험', ['kuksiwon-'], []),
     'carework': ('요양보호사', ['care-worker-'], []),
