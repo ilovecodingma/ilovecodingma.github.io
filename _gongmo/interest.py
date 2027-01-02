@@ -37,7 +37,7 @@ FAMILIES = {
     'itcert': ('ADsP·SQLD·AWS·리눅스', ['sqld-', 'adsp-'], ['adsp-basic', 'sqld-basic', 'aws-clf-basic', 'linux-network-basic']),
     'ncs': ('NCS·GSAT 취업시험', [], ['ncs-communication', 'ncs-numerical', 'gsat-style-reasoning']),
     'driver': ('운전면허 필기', [], ['driver-license-written', 'driver-road-traffic-law', 'driver-safe-driving-first-aid', 'driver-signs-markings', 'driver-class1-extra']),
-    'laborexam': ('근로기준법·노무', [], ['labor-standards-basic']),
+    'laborexam': ('근로기준법·노무', [], ['labor-standards-basic', 'social-insurance-law-basic', 'labor-relations-law-basic']),
     'transfer': ('편입 영어', [], ['transfer-english-basic']),
 }
 # 분야: 키 → (이름, 한 줄). 사이트에 실제 데이터가 있는 것만(apply.json·data.json·selfdev_data/items.json·news/brief.json·diet).
