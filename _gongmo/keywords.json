@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-02 10:00",
+ "updated": "2027-01-02 11:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -15292,7 +15292,7 @@
    "expires": ""
   },
   {
-   "query": "고용보험 미적용자 육아수당",
+   "query": "프리랜서·자영업자 출산급여와 육아수당",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -15301,20 +15301,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/self-employed-freelancer-childcare-allowance-2027/",
-   "registered": "2026-12-10",
-   "expires": ""
-  },
-  {
-   "query": "고용보험 미적용자 출산급여",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/uninsured-maternity-benefit-150man-freelancer/",
-   "registered": "2026-12-10",
+   "registered": "2027-01-02",
    "expires": ""
   },
   {
