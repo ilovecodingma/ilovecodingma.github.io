@@ -1,10 +1,10 @@
 {
  "id": "toeic-grammar-basic",
- "name": "토익 Part 5 문법 기본",
+ "name": "토익 Part 5·6 문법 기본",
  "category": "어학",
  "kind": "original",
  "method": "original",
- "analysis": "짧은 영어 문장의 빈칸에 들어갈 말을 고르며 품사 자리, 시제와 태, 전치사와 접속사, 관계사, 대명사, 분사, 가정법, 비교, 수량 표현을 묻는다. 101번부터 130번까지는 명사절, 도치, 복합관계사, 분사구문, 짝을 이루는 접속사, 수동태 뒤의 전치사, 부사 자리, 한정사와 수 일치, 시제를 다룬다. 뜻이 같아 보이는 by와 until, since와 for, while과 during은 뒤에 오는 말과 동사의 성격으로 가린다. 명사절과 복합관계사는 뒤 문장에 주어나 목적어가 빠져 있는지를 먼저 본다. 주어와 떨어져 있는 동사의 수, 접속사 자리에 놓인 접속부사, 모양이 비슷한 다른 품사에 주의한다.",
+ "analysis": "짧은 영어 문장이나 안내문, 전자우편의 빈칸에 들어갈 말을 고르며 품사 자리, 시제와 태, 전치사와 접속사, 관계사, 대명사, 분사, 가정법, 비교, 수량 표현을 묻는다. 명사절, 도치, 복합관계사, 분사구문, 짝을 이루는 접속사, 수동태 뒤의 전치사, 부사 자리, 한정사와 수 일치도 다룬다. 지문의 빈칸은 앞뒤 문장을 함께 읽어야 시제와 접속부사, 대명사가 정해진다. 뜻이 같아 보이는 by와 until, since와 for, while과 during은 뒤에 오는 말과 동사의 성격으로 가린다. 명사절과 복합관계사는 뒤 문장에 주어나 목적어가 빠져 있는지를 먼저 본다. 주어와 떨어져 있는 동사의 수, 접속사 자리에 놓인 접속부사, 모양이 비슷한 다른 품사에 주의한다.",
  "source": {
   "name": "ETS TOEIC Listening & Reading 공식 샘플 테스트(Part 5 유형 참고), 일반 영문법 규칙",
   "url": "https://www.mx.ets.org/content/dam/ets-org/pdfs/toeic/toeic-listening-reading-sample-test.pdf",
@@ -1579,8 +1579,608 @@
    "answer": 2,
    "explain": "정답은 3번 'worked'이다.\nfrom 2015 to 2019는 이미 끝난 과거의 기간이다. 끝난 기간에 있었던 일은 과거형으로 쓴다.\n해석: 바우어 씨는 2015년부터 2019년까지 마드리드에서 일했고 지금은 오슬로에 산다.\n오답: 1번: 현재의 일을 나타낸다. 2번: 현재완료는 끝난 시기를 밝힌 말과 함께 쓰지 않는다. 4번: 앞으로의 일을 나타낸다.",
    "ref_url": ""
+  },
+  {
+   "q": "Please get the contract ------- by both parties before you send it to us.",
+   "choices": [
+    "signed",
+    "sign",
+    "to sign",
+    "signing"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'signed'이다.\nget + 목적어 + 과거분사는 「~가 …되게 하다」라는 뜻이다. 계약서는 서명을 받는 쪽이므로 과거분사 signed를 쓴다.\n해석: 계약서를 저희에게 보내시기 전에 양쪽의 서명을 받아 주십시오.\n오답: 2번: 동사원형은 get의 목적어 뒤에 올 수 없다. 3번: 계약서가 서명하는 쪽이 되어 뜻이 맞지 않는다. 4번: 계약서가 스스로 서명한다는 뜻이 되고 by both parties와도 맞지 않는다.",
+   "ref_url": ""
+  },
+  {
+   "q": "The storage boxes are light ------- for one person to carry.",
+   "choices": [
+    "so",
+    "too",
+    "enough",
+    "rather"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 'enough'이다.\nenough는 형용사 뒤에 놓여 「~할 만큼 충분히」라는 뜻을 나타낸다. light enough to carry가 「들 수 있을 만큼 가벼운」이다.\n해석: 그 보관 상자는 한 사람이 들 수 있을 만큼 가볍다.\n오답: 1번: 형용사 앞에 놓고 뒤에 that절이 이어진다. 2번: 형용사 앞에 놓는 말이다. 4번: 형용사 앞에 놓는 말이다.",
+   "ref_url": ""
+  },
+  {
+   "q": "There was ------- a long line at the ticket window that we decided to come back later.",
+   "choices": [
+    "such",
+    "so",
+    "too",
+    "very"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'such'이다.\nsuch a + 형용사 + 명사 + that은 「매우 ~한 …여서」라는 뜻이다. 빈칸 뒤에 a long line이 이어지므로 such를 쓴다.\n해석: 매표소의 줄이 너무 길어서 우리는 나중에 다시 오기로 했다.\n오답: 2번: so 뒤에는 so long a line처럼 형용사가 바로 와야 한다. 3번: a 앞에 바로 놓을 수 없고 that절과 짝을 이루지 않는다. 4번: a 앞에 놓을 수 없고 뒤의 that절과도 이어지지 않는다.",
+   "ref_url": ""
+  },
+  {
+   "q": "After two years in sales, Ms. Kapoor is accustomed to ------- presentations in front of large groups.",
+   "choices": [
+    "gave",
+    "give",
+    "giving",
+    "be given"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 'giving'이다.\nbe accustomed to의 to는 전치사이다. 그래서 뒤에 동명사 giving을 쓴다.\n해석: 영업부에서 두 해를 보낸 Kapoor 씨는 많은 사람 앞에서 발표하는 데 익숙하다.\n오답: 1번: 과거 동사는 전치사의 목적어가 될 수 없다. 2번: 전치사 뒤에는 동사원형을 쓸 수 없다. 4번: 동사원형 be로 시작하므로 전치사 뒤에 올 수 없다.",
+   "ref_url": ""
+  },
+  {
+   "q": "The repair guide is well worth ------- before you call a technician.",
+   "choices": [
+    "be read",
+    "to read",
+    "reading",
+    "read"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 'reading'이다.\nbe worth 뒤에는 동명사를 써서 「~할 가치가 있다」라는 뜻을 나타낸다.\n해석: 기사를 부르기 전에 그 수리 안내서를 읽어 볼 만하다.\n오답: 1번: 동사원형 be로 시작하므로 worth 뒤에 올 수 없다. 2번: worth 뒤에는 to부정사를 쓰지 않는다. 4번: worth 뒤에는 동사원형이나 과거분사가 아니라 동명사가 온다.",
+   "ref_url": ""
+  },
+  {
+   "q": "The lights in the office are still on, so someone ------- to turn them off last night.",
+   "choices": [
+    "might be forgetting",
+    "has forgotten",
+    "must forget",
+    "must have forgotten"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 'must have forgotten'이다.\nmust have + 과거분사는 지난 일에 대한 강한 짐작을 나타낸다. 불이 아직 켜져 있는 것을 보고 어젯밤 일을 짐작하고 있다.\n해석: 사무실 불이 아직 켜져 있으니 어젯밤에 누군가 끄는 것을 잊은 것이 틀림없다.\n오답: 1번: 지금의 일을 짐작하는 말이므로 지난 일인 last night와 맞지 않는다. 2번: 현재완료는 last night처럼 끝난 때를 나타내는 말과 함께 쓰지 않는다. 3번: 지난 일인 last night에는 must have + 과거분사를 쓴다.",
+   "ref_url": ""
+  },
+  {
+   "q": "One of the two elevators is out of service, but ------- is working normally.",
+   "choices": [
+    "the other",
+    "any other",
+    "another",
+    "others"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'the other'이다.\n둘 가운데 하나를 말한 뒤 나머지 하나를 가리킬 때에는 the other를 쓴다.\n해석: 승강기 두 대 가운데 한 대는 멈추었지만 나머지 한 대는 정상으로 움직인다.\n오답: 2번: 「그 밖의 어느 것이든」이라는 뜻인데, 남은 것은 정해진 하나뿐이다. 3번: 정해지지 않은 다른 하나를 가리키므로 둘 가운데 남은 하나에는 쓰지 않는다. 4번: 여럿을 가리키므로 is와 수가 맞지 않는다.",
+   "ref_url": ""
+  },
+  {
+   "q": "The two engineers always check ------- reports for errors before submitting them.",
+   "choices": [
+    "each other",
+    "themselves",
+    "each other's",
+    "theirs"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 'each other's'이다.\n명사 reports 앞이므로 소유를 나타내는 말이 필요하다. each other's는 「서로의」라는 뜻이다.\n해석: 두 기사는 보고서를 내기 전에 늘 서로의 보고서에 잘못이 없는지 확인한다.\n오답: 1번: 소유를 나타내지 못하므로 reports를 꾸밀 수 없다. 2번: 목적어 자리에 혼자 쓰는 말이므로 명사를 꾸밀 수 없다. 4번: 뒤에 명사가 올 수 없는 소유대명사이다.",
+   "ref_url": ""
+  },
+  {
+   "q": "This suitcase holds twice as ------- books as the one I used last year.",
+   "choices": [
+    "most",
+    "many",
+    "more",
+    "much"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'many'이다.\n「몇 배만큼 많은」은 배수 + as many + 셀 수 있는 명사의 복수형 + as로 나타낸다. books가 셀 수 있는 명사이므로 many를 쓴다.\n해석: 이 여행 가방에는 지난해에 쓰던 것보다 두 배 많은 책이 들어간다.\n오답: 1번: as와 as 사이에는 최상급을 쓰지 않는다. 3번: as와 as 사이에는 비교급을 쓰지 않는다. 4번: 셀 수 없는 명사 앞에 쓰므로 books와 맞지 않는다.",
+   "ref_url": ""
+  },
+  {
+   "q": "All passengers are asked to remain ------- until the bus comes to a complete stop.",
+   "choices": [
+    "seated",
+    "seats",
+    "seating",
+    "seat"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'seated'이다.\nremain 뒤에는 상태를 나타내는 말이 온다. 과거분사 seated는 「앉아 있는」이라는 뜻이다.\n해석: 모든 승객은 버스가 완전히 멈출 때까지 자리에 앉아 계셔야 합니다.\n오답: 2번: 「좌석들」이라는 명사이므로 승객이 좌석이라는 뜻이 된다. 3번: 「좌석 배치」라는 명사여서 승객의 상태를 나타내지 못한다. 4번: 「앉히다」라는 동사 또는 「좌석」이라는 명사여서 승객의 상태를 나타내지 못한다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Ms. Yoon explained ------- why the shipment had been late.",
+   "choices": [
+    "we",
+    "ourselves",
+    "to us",
+    "us"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 'to us'이다.\nexplain은 설명을 듣는 사람 앞에 to를 붙인다. 그래서 explained to us why의 꼴이 된다.\n해석: Yoon 씨는 물건이 왜 늦었는지 우리에게 설명했다.\n오답: 1번: 주어 모양이므로 explained 뒤에 올 수 없다. 2번: 주어가 we일 때 쓰는 말이며, explain은 사람을 바로 목적어로 쓰지도 않는다. 4번: explain은 사람을 바로 목적어로 쓰지 않는다.",
+   "ref_url": ""
+  },
+  {
+   "q": "The café ------- its prices twice last year because of higher rent.",
+   "choices": [
+    "risen",
+    "raising",
+    "rose",
+    "raised"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 'raised'이다.\nits prices라는 목적어가 있으므로 「올리다」라는 뜻의 타동사 raise를 쓴다. last year가 있으므로 과거형이다.\n해석: 그 카페는 임대료가 올라 지난해에 가격을 두 번 올렸다.\n오답: 1번: rise의 과거분사이므로 혼자 동사가 될 수 없고 목적어도 쓰지 않는다. 2번: have나 be 없이 혼자 문장의 동사가 될 수 없다. 3번: rise는 「오르다」라는 자동사여서 목적어를 쓰지 않는다.",
+   "ref_url": ""
+  },
+  {
+   "q": "The garden center on Hill Road sells mostly plants, ------- the one on Mill Street sells mostly tools.",
+   "choices": [
+    "instead of",
+    "unlike",
+    "whereas",
+    "despite"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 'whereas'이다.\n뒤에 주어와 동사가 있는 절이 이어지고 두 가게를 견주고 있으므로 접속사 whereas가 알맞다.\n해석: Hill Road의 원예점은 주로 식물을 파는 데 비해 Mill Street의 가게는 주로 도구를 판다.\n오답: 1번: 전치사 구실을 하므로 뒤에 명사나 동명사가 온다. 2번: 전치사이므로 뒤에 절이 아니라 명사가 온다. 4번: 전치사이므로 뒤에 주어와 동사를 갖춘 절이 올 수 없다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Please bring an umbrella ------- it rains during the walking tour.",
+   "choices": [
+    "because of",
+    "in case of",
+    "in spite of",
+    "in case"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 'in case'이다.\n뒤에 it rains라는 절이 있으므로 접속사 구실을 하는 in case를 쓴다. 「~할 경우에 대비하여」라는 뜻이다.\n해석: 걸어서 둘러보는 동안 비가 올 수도 있으니 우산을 가져오십시오.\n오답: 1번: of로 끝나므로 뒤에 명사가 와야 한다. 2번: of로 끝나므로 뒤에 명사가 와야 한다. 3번: of로 끝나므로 뒤에 명사가 와야 한다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Please write your name clearly on the form ------- the staff can read it.",
+   "choices": [
+    "in order to",
+    "so as to",
+    "due to",
+    "so that"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 'so that'이다.\n뒤에 주어와 can read가 있는 절이 이어지므로 목적을 나타내는 접속사 so that을 쓴다.\n해석: 직원이 읽을 수 있도록 서식에 이름을 또렷하게 적어 주십시오.\n오답: 1번: 뒤에 동사원형이 와야 한다. 2번: 뒤에 동사원형이 와야 한다. 3번: 전치사 구실을 하므로 뒤에 명사가 와야 한다.",
+   "ref_url": ""
+  },
+  {
+   "q": "------- tickets for the boat show go on sale, they usually sell out within an hour.",
+   "choices": [
+    "Soon",
+    "Once",
+    "During",
+    "Upon"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'Once'이다.\n쉼표 앞뒤에 절이 하나씩 있으므로 접속사가 필요하다. Once는 「일단 ~하면」이라는 뜻의 접속사이다.\n해석: 보트 쇼의 표는 일단 팔기 시작하면 보통 한 시간 안에 모두 팔린다.\n오답: 1번: 부사여서 두 절을 이어 주지 못한다. 3번: 전치사이므로 뒤에 주어와 동사를 갖춘 절이 올 수 없다. 4번: 전치사이므로 뒤에 명사나 동명사가 온다.",
+   "ref_url": ""
+  },
+  {
+   "q": "The cafeteria will stay closed ------- the new ovens have been tested.",
+   "choices": [
+    "until",
+    "prior to",
+    "by",
+    "within"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'until'이다.\n뒤에 절이 이어지므로 접속사가 필요하다. 닫힌 상태가 시험이 끝날 때까지 이어지므로 until이 알맞다.\n해석: 새 오븐의 시험이 끝날 때까지 구내식당은 문을 닫는다.\n오답: 2번: 전치사 구실을 하므로 뒤에 명사나 동명사가 온다. 3번: 전치사이므로 뒤에 절이 올 수 없다. 4번: 전치사이므로 뒤에 two weeks처럼 기간을 나타내는 명사가 온다.",
+   "ref_url": ""
+  },
+  {
+   "q": "The guide answered every question in a ------- way.",
+   "choices": [
+    "friendly",
+    "friendliest",
+    "friendliness",
+    "friend"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'friendly'이다.\n명사 way를 꾸미는 형용사 자리이다. friendly는 -ly로 끝나지만 「친절한」이라는 뜻의 형용사이다.\n해석: 안내인은 모든 질문에 친절하게 답했다.\n오답: 2번: 최상급이므로 앞에 a가 아니라 the가 온다. 3번: 「친절함」이라는 명사이므로 way를 꾸미지 못한다. 4번: 「친구」라는 명사이므로 way의 성질을 나타내지 못한다.",
+   "ref_url": ""
+  },
+  {
+   "q": "The passengers ------- for the 9:15 bus should move to Platform 2.",
+   "choices": [
+    "waited",
+    "are waiting",
+    "wait",
+    "waiting"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 'waiting'이다.\n문장의 동사는 should move이므로 빈칸은 passengers를 꾸미는 분사 자리이다. 승객이 기다리는 쪽이므로 현재분사를 쓴다.\n해석: 9시 15분 버스를 기다리는 승객은 2번 승차장으로 옮겨 가야 한다.\n오답: 1번: wait for는 기다리는 쪽이 주어이므로 과거분사로 승객을 꾸밀 수 없다. 2번: 동사가 should move와 겹치고 둘을 이어 주는 말이 없다. 3번: 동사가 should move와 겹치고 둘을 이어 주는 말이 없다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Drivers should avoid ------- on Oak Street between 4 and 6 p.m.",
+   "choices": [
+    "park",
+    "to park",
+    "parking",
+    "to parking"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 'parking'이다.\navoid는 동명사를 목적어로 쓴다.\n해석: 운전자는 오후 4시부터 6시 사이에 Oak Street에 주차하지 않는 것이 좋다.\n오답: 1번: 동사 avoid 바로 뒤에 동사원형이 올 수 없다. 2번: avoid 뒤에는 to부정사를 쓰지 않는다. 4번: avoid는 전치사 없이 바로 목적어를 쓴다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Our office is ------- the bank and the post office, so it is easy to find.",
+   "choices": [
+    "throughout",
+    "among",
+    "between",
+    "into"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 'between'이다.\nbetween A and B는 「A와 B 사이에」라는 뜻이다.\n해석: 우리 사무실은 은행과 우체국 사이에 있어 찾기 쉽다.\n오답: 1번: 어떤 곳이나 기간의 전체에 걸쳐 있음을 나타낸다. 2번: 셋 이상의 무리 속에 있을 때 쓴다. 4번: 안으로 들어가는 움직임을 나타내므로 위치를 말하는 is와 맞지 않는다.",
+   "ref_url": ""
+  },
+  {
+   "q": "On concert days, a free shuttle runs ------- the evening, so you can leave at any time.",
+   "choices": [
+    "throughout",
+    "onto",
+    "among",
+    "in between"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'throughout'이다.\n언제든 떠날 수 있다고 했으므로 「저녁 내내」라는 뜻의 throughout이 알맞다.\n해석: 공연이 있는 날에는 저녁 내내 무료 셔틀이 다니므로 언제든 떠날 수 있다.\n오답: 2번: 어떤 것의 위로 옮겨 가는 움직임을 나타낸다. 3번: 사람이나 물건의 무리 속을 나타내며 기간에는 쓰지 않는다. 4번: 둘 사이를 나타내는데 뒤에 the evening 하나만 있다.",
+   "ref_url": ""
+  },
+  {
+   "q": "------- all of the seats had been sold by Monday morning.",
+   "choices": [
+    "Closely",
+    "Much",
+    "Most",
+    "Almost"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 'Almost'이다.\nAlmost는 「거의」라는 뜻의 부사로 all을 꾸밀 수 있다.\n해석: 월요일 아침까지 거의 모든 좌석이 팔렸다.\n오답: 1번: 「면밀히, 가까이」라는 뜻이어서 all을 꾸미지 않는다. 2번: 셀 수 없는 양을 나타내며 all 앞에 놓지 않는다. 3번: 「대부분」이라는 뜻이며 Most of the seats처럼 all 없이 쓴다.",
+   "ref_url": ""
+  },
+  {
+   "q": "The ------- for the accountant position will be interviewed on Thursday.",
+   "choices": [
+    "apply",
+    "applicable",
+    "applications",
+    "applicants"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 'applicants'이다.\n면접을 받는 것은 사람이므로 「지원자」라는 뜻의 applicants가 알맞다.\n해석: 회계 담당 자리에 지원한 사람들은 목요일에 면접을 본다.\n오답: 1번: 동사이므로 관사 The 뒤의 명사 자리에 올 수 없다. 2번: 「해당되는」이라는 형용사이므로 혼자 주어가 될 수 없다. 3번: 「지원서」라는 뜻이며 지원서가 면접을 받을 수는 없다.",
+   "ref_url": ""
+  },
+  {
+   "q": "A list of the new members ------- on the office door every Friday morning.",
+   "choices": [
+    "are posted",
+    "have posted",
+    "is posted",
+    "posting"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 'is posted'이다.\n주어의 중심은 단수 명사 list이다. 명단은 붙여지는 것이므로 단수형 수동태 is posted를 쓴다.\n해석: 새 회원의 명단은 금요일 아침마다 사무실 문에 붙는다.\n오답: 1번: 바로 앞의 members가 아니라 list에 수를 맞추어야 한다. 2번: 수가 맞지 않고, 명단이 무엇을 붙인다는 능동의 뜻이 된다. 4번: be동사 없이 혼자 문장의 동사가 될 수 없다.",
+   "ref_url": ""
+  },
+  {
+   "q": "By the time the guests arrive next Friday evening, the chef ------- all the dishes.",
+   "choices": [
+    "will have prepared",
+    "had been preparing",
+    "had prepared",
+    "to have prepared"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'will have prepared'이다.\n다음 주 금요일 저녁의 한 시점까지 일이 끝나 있을 것이므로 미래완료 will have + 과거분사를 쓴다.\n해석: 다음 주 금요일 저녁 손님들이 도착할 때쯤이면 주방장이 모든 요리를 준비해 두었을 것이다.\n오답: 2번: 과거의 한 시점까지 이어지던 일을 나타내므로 next Friday와 맞지 않는다. 3번: 과거의 한 시점보다 앞선 일을 나타내므로 next Friday와 맞지 않는다. 4번: to부정사이므로 혼자 문장의 동사가 될 수 없다.",
+   "ref_url": ""
+  },
+  {
+   "q": "I would appreciate it if you ------- me a copy of the floor plan.",
+   "choices": [
+    "to be sent",
+    "could send",
+    "be sent",
+    "sending"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'could send'이다.\nwould appreciate it if 뒤에는 공손하게 부탁하는 could + 동사원형을 쓸 수 있다.\n해석: 평면도를 한 부 보내 주시면 감사하겠습니다.\n오답: 1번: to부정사이므로 if절의 동사가 될 수 없다. 3번: 바로 앞에 조동사가 없고, 부탁받는 사람이 보내진다는 뜻이 된다. 4번: be동사 없이 혼자 if절의 동사가 될 수 없다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Ms. Tanner works ------- than anyone else in the accounting office.",
+   "choices": [
+    "hardest",
+    "hard",
+    "hardly",
+    "harder"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 'harder'이다.\n뒤에 than이 있으므로 비교급을 쓴다. 「열심히」라는 뜻의 부사 hard의 비교급은 harder이다.\n해석: Tanner 씨는 회계 사무실의 다른 누구보다 열심히 일한다.\n오답: 1번: 최상급이므로 than과 함께 쓸 수 없다. 2번: 원급이므로 than과 함께 쓸 수 없다. 3번: 「거의 ~않다」라는 뜻이며 than과 함께 쓸 수도 없다.",
+   "ref_url": ""
+  },
+  {
+   "q": "The report was written by Ms. Boyd -------, not by her assistant.",
+   "choices": [
+    "her own",
+    "herself",
+    "she",
+    "her"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'herself'이다.\n바로 앞의 Ms. Boyd를 힘주어 「본인이 직접」이라고 말하는 자리이므로 herself를 쓴다.\n해석: 그 보고서는 조수가 아니라 Boyd 씨가 직접 썼다.\n오답: 1번: 「자신의」라는 뜻으로 뒤에 명사가 이어져야 한다. 3번: 주어 모양이므로 by 뒤의 이름을 되풀이해 힘주어 말할 수 없다. 4번: 목적어 모양의 대명사는 앞의 이름을 힘주어 말할 때 쓰지 않는다.",
+   "ref_url": ""
+  },
+  {
+   "q": "A colleague of ------- recommended this restaurant to us.",
+   "choices": [
+    "my",
+    "mine",
+    "I",
+    "myself"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'mine'이다.\na + 명사 + of 뒤에는 소유대명사를 써서 「내 동료 한 사람」을 a colleague of mine으로 나타낸다.\n해석: 내 동료 한 사람이 우리에게 이 식당을 추천해 주었다.\n오답: 1번: 소유를 나타내므로 바로 뒤에 명사가 와야 한다. 3번: 주어 모양이므로 전치사 of 뒤에 올 수 없다. 4번: 앞에 나온 I를 가리킬 때 쓰며, 이 문장에는 가리킬 I가 없다.",
+   "ref_url": ""
+  },
+  {
+   "q": "To: All Staff\nFrom: Building Office\n\nThank you for your patience during the work on the parking garage. The repairs took a week longer than we had planned. We are happy to report that the garage ------- on Monday morning. Every space has been in use again since then. If you borrowed a temporary permit for the lot on Pine Street, please return it to the front desk by Friday. That lot is no longer available to our employees.",
+   "choices": [
+    "would reopen",
+    "is reopening",
+    "will reopen",
+    "reopened"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 'reopened'이다.\n다음 문장에서 그때부터 모든 자리를 다시 쓰고 있다고 했다. 월요일은 이미 지난 때이므로 과거형을 쓴다.\n해석: 월요일 아침에 주차장이 다시 문을 열었음을 기쁘게 알려 드립니다.\n오답: 1번: 실제로 일어난 지난 일을 그대로 알리는 글이므로 맞지 않는다. 2번: 앞으로의 예정을 나타내어 이미 쓰고 있다는 내용과 맞지 않는다. 3번: 이미 모든 자리를 쓰고 있다는 다음 문장과 맞지 않는다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Notice to Museum Visitors\n\nOur new café on the second floor ------- on September 3. Workers are still putting in the kitchen, and we have not yet finished painting the walls. Until everything is ready, drinks and sandwiches are being sold at a small counter near the main entrance. The counter is open from 10 a.m. to 4 p.m. every day except Monday. We are sorry for the noise and hope to see you at the café soon.",
+   "choices": [
+    "opened",
+    "had opened",
+    "has opened",
+    "will open"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 'will open'이다.\n아직 주방을 들이고 벽을 칠하는 중이라고 했다. 9월 3일은 앞으로 올 날이므로 미래를 나타내는 will open을 쓴다.\n해석: 2층의 새 카페는 9월 3일에 문을 엽니다.\n오답: 1번: 아직 공사가 끝나지 않았다는 내용과 맞지 않는다. 2번: 과거의 어떤 때보다 앞서 열었다는 뜻이므로 맞지 않는다. 3번: 이미 열었다는 뜻이며 September 3처럼 정해진 날짜와 함께 쓰지도 않는다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Dear Mr. Quinn,\n\nI am writing about your order for twelve office chairs. We ------- all of them. The truck left our warehouse at seven this morning, and the driver expects to reach your building on Thursday afternoon. Someone will need to sign for the delivery. If nobody is available that day, please call me so that we can choose another time. The invoice will follow by email next week.\n\nSincerely,\nDana Holt",
+   "choices": [
+    "are going to ship",
+    "have shipped",
+    "would have shipped",
+    "will ship"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'have shipped'이다.\n다음 문장에서 트럭이 편지를 쓴 날 아침에 창고를 떠났다고 했다. 보내는 일은 이미 끝났으므로 현재완료를 쓴다.\n해석: 저희는 의자를 모두 보냈습니다.\n오답: 1번: 앞으로 보낸다는 뜻이어서 이미 떠났다는 내용과 맞지 않는다. 3번: 보내지 못했다는 뜻이 되어 내용과 맞지 않는다. 4번: 트럭이 이미 떠났다는 다음 문장과 맞지 않는다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Employee of the Year: Joan Hale\n\nWhen Ms. Hale took over the Dunmore branch in 2021, it served only nine regular customers. She began visiting local shops in person and wrote to every owner once a month. By the end of her first year, the number ------- to more than eighty. Three of her customers later told us that her letters were the reason they chose our company. Ms. Hale now trains new managers at the head office.",
+   "choices": [
+    "had risen",
+    "rises",
+    "has risen",
+    "will have risen"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'had risen'이다.\n첫해가 끝난 때는 과거의 한 시점이다. 그때까지 이미 늘어난 것을 나타내므로 과거완료를 쓴다.\n해석: 첫해가 끝날 무렵에는 그 수가 여든이 넘게 늘어나 있었다.\n오답: 2번: 되풀이되는 일이나 지금의 일을 나타내므로 지난 일과 맞지 않는다. 3번: 지금까지 이어지는 일을 나타내므로 과거의 첫해가 끝난 때와 맞지 않는다. 4번: 앞으로의 한 시점까지를 나타내므로 2021년에 시작한 첫해와 맞지 않는다.",
+   "ref_url": ""
+  },
+  {
+   "q": "A Short History of Fenwick Books\n\nFenwick Books first opened its doors in 1987 in a former bank building. For many years, the shop ------- only secondhand novels. That changed in 2024, when the present owner started to order new titles from publishers. Today, more than half of the shelves hold new books, and there is a large section for children. The old bank safe is still there, and young readers love to sit inside it.",
+   "choices": [
+    "sold",
+    "will sell",
+    "has sold",
+    "sells"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'sold'이다.\n2024년에 그것이 바뀌었다고 했으므로 헌 소설만 팔던 것은 끝난 지난 일이다. 그래서 과거형을 쓴다.\n해석: 여러 해 동안 그 가게는 헌 소설만 팔았다.\n오답: 2번: 앞으로의 일을 나타내므로 지난 역사를 말하는 글과 맞지 않는다. 3번: 지금까지도 헌 소설만 판다는 뜻이 되어 2024년에 바뀌었다는 내용과 맞지 않는다. 4번: 지금도 헌 소설만 판다는 뜻이 되어 뒤의 내용과 맞지 않는다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Branch News\n\nThe Ashby Road branch is the smallest of our offices. Only six people work there, and it does not even have a meeting room. -------, it brought in more new clients last year than any other branch. The team says the secret is simple: every caller speaks to a real person within one minute. Next month, two members of the Ashby Road team will visit our other offices to share their methods with the rest of us.",
+   "choices": [
+    "Consequently",
+    "For example",
+    "Similarly",
+    "Nevertheless"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 'Nevertheless'이다.\n앞에서는 사무실이 작고 시설도 모자란다고 했고, 뒤에서는 새 고객을 가장 많이 모았다고 했다. 뜻밖의 결과이므로 「그럼에도」가 알맞다.\n해석: 그럼에도 그 지점은 지난해에 다른 어느 지점보다 많은 새 고객을 모았다.\n오답: 1번: 「그 결과」라는 뜻이며, 작고 시설이 모자란 것이 좋은 성과의 까닭이라고 볼 수 없다. 2번: 뒤의 문장이 앞 내용의 보기가 아니다. 3번: 앞뒤가 비슷한 내용이 아니라 서로 어긋나는 내용이다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Dear Customers,\n\nHeavy snow closed both highways near our depot on Tuesday night. None of our trucks could leave until late Wednesday afternoon. -------, some orders will arrive one or two days later than promised. You do not need to do anything, and there is no change to what you paid. To see the new delivery date, please open the link in your order email. We are sorry for the trouble and thank you for your understanding.",
+   "choices": [
+    "As a result",
+    "For instance",
+    "In contrast",
+    "Otherwise"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'As a result'이다.\n눈 때문에 트럭이 떠나지 못한 것이 까닭이고 주문이 늦게 도착하는 것이 결과이다.\n해석: 그 결과 일부 주문은 약속한 날보다 하루나 이틀 늦게 도착합니다.\n오답: 2번: 늦게 도착하는 것은 앞 내용의 보기가 아니라 결과이다. 3번: 앞뒤의 내용이 서로 견주어지는 것이 아니다. 4번: 「그렇지 않으면」이라는 뜻이므로 트럭이 떠났다면 늦는다는 말이 된다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Saving Energy at Home\n\nYou do not have to buy new machines to lower your electric bill. Small changes in your daily habits can make a clear difference. -------, washing clothes in cold water uses much less power than washing them in hot water. Turning off the lights when you leave a room also helps. Try one new habit each week, write down the numbers on your meter, and compare them at the end of the month.",
+   "choices": [
+    "For instance",
+    "Nevertheless",
+    "However",
+    "In contrast"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'For instance'이다.\n앞에서 작은 습관이 차이를 만든다고 했고, 뒤의 찬물 빨래는 그 습관의 한 보기이다.\n해석: 예를 들어 찬물로 빨래하면 뜨거운 물로 할 때보다 전기를 훨씬 적게 쓴다.\n오답: 2번: 「그럼에도」라는 뜻인데, 뒤의 내용은 앞의 내용과 어긋나지 않는다. 3번: 앞뒤의 내용이 서로 어긋나지 않는다. 4번: 찬물 빨래는 작은 습관과 견주어지는 것이 아니라 그 하나이다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Join the Riverside Gym\n\nMembers of the Riverside Gym can use the swimming pool and the weight room at no extra cost. -------, they receive a clean towel at every visit and a ten percent discount at the juice bar. Membership costs $30 a month, and you may cancel at any time. If you would like to look around before you decide, come to the front desk on any weekday morning and ask for a free tour.",
+   "choices": [
+    "Nevertheless",
+    "In addition",
+    "Otherwise",
+    "Instead"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'In addition'이다.\n앞에서 회원이 받는 혜택을 말했고 뒤에서 또 다른 혜택을 더하고 있다.\n해석: 그 밖에도 회원은 올 때마다 깨끗한 수건을 받고 주스 바에서 10퍼센트 할인을 받습니다.\n오답: 1번: 앞뒤가 서로 어긋나는 내용이 아니라 모두 혜택이다. 3번: 「그렇지 않으면」이라는 뜻이므로 혜택을 더하는 말이 되지 못한다. 4번: 「그 대신」이라는 뜻이므로 앞의 혜택이 없다는 말이 된다.",
+   "ref_url": ""
+  },
+  {
+   "q": "To Our Festival Guests\n\nEvery summer we print thousands of paper programs, and most of them end up on the ground. We will not print any this year. -------, the full schedule will be shown on large boards at each gate and beside the main stage. You can also take a picture of a board with your phone and carry the schedule with you. Thank you for helping us to keep the park clean.",
+   "choices": [
+    "For example",
+    "Otherwise",
+    "Instead",
+    "Likewise"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 'Instead'이다.\n올해는 종이 안내지를 찍지 않는다고 했고 뒤에서 그것을 대신할 게시판을 말했다.\n해석: 그 대신 전체 일정은 문마다 그리고 주 무대 옆에 있는 큰 게시판에 나옵니다.\n오답: 1번: 게시판은 종이를 찍지 않는다는 말의 보기가 아니라 대신하는 방법이다. 2번: 「그렇지 않으면」이라는 뜻이므로 종이를 찍으면 게시판을 둔다는 말이 된다. 4번: 「마찬가지로」라는 뜻인데, 앞은 하지 않는 일이고 뒤는 하는 일이다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Factory Tour Information\n\nAll tours begin at the visitor center with a short film about the history of our company. The film lasts about ten minutes. -------, guests put on safety glasses and walk through the main workshop with a guide. The walk takes about forty minutes and ends at the gift shop. Please wear flat shoes, and leave large bags in the lockers beside the entrance. Children under eight are not allowed in the workshop.",
+   "choices": [
+    "Otherwise",
+    "Afterward",
+    "Previously",
+    "In contrast"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'Afterward'이다.\n먼저 영화를 보고 그다음에 작업장을 걷는 차례이다. 그래서 「그 뒤에」라는 뜻의 Afterward가 알맞다.\n해석: 그 뒤에 손님들은 보안경을 쓰고 안내인과 함께 주 작업장을 걷습니다.\n오답: 1번: 「그렇지 않으면」이라는 뜻이므로 차례를 말하는 글과 맞지 않는다. 3번: 「그전에」라는 뜻인데, 견학은 영화로 시작한다고 했다. 4번: 앞뒤를 견주는 것이 아니라 일의 차례를 말하고 있다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Hi Marta,\n\nTwo rooms are free for our workshop on May 9. The Maple Room has forty seats and a large screen. The Cedar Room has only fifteen seats, and its screen is broken. Thirty people have signed up so far, and the speaker is planning to show some slides. For these reasons, I have reserved the -------. Could you let the speaker know and ask whether she needs a microphone?\n\nThanks,\nOwen",
+   "choices": [
+    "both",
+    "former",
+    "others",
+    "latter"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'former'이다.\n서른 명이 오고 화면도 필요하므로 먼저 말한 Maple Room이 알맞다. 둘 가운데 앞의 것은 the former라고 한다.\n해석: 이런 까닭으로 나는 앞의 방을 예약했습니다.\n오답: 1번: the both라고 쓰지 않으며, Cedar Room은 조건에 맞지 않는다. 3번: 두 방 말고 다른 방은 나오지 않는다. 4번: 뒤에 말한 Cedar Room을 가리키는데, 자리가 모자라고 화면도 고장 났다.",
+   "ref_url": ""
+  },
+  {
+   "q": "To: Design Department\nFrom: Claire Benton\n\nMr. Soto and Ms. Reed have joined our department this week. Mr. Soto will work on packaging, and Ms. Reed will be in charge of the company website. They share Room 12 and have not met many people here yet. When you have a few minutes, please stop by and introduce yourself to -------. We will also have a welcome lunch for the two new members on Friday at noon in the staff lounge.",
+   "choices": [
+    "him",
+    "those",
+    "them",
+    "her"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 'them'이다.\n새로 온 사람은 Soto 씨와 Reed 씨 두 명이고 둘 다 아직 아는 사람이 많지 않다고 했다. 두 사람을 함께 가리키므로 them을 쓴다.\n해석: 잠깐 틈이 날 때 들러서 두 사람에게 자신을 소개해 주십시오.\n오답: 1번: 한 사람만 가리키므로 두 사람을 모두 맞이하자는 내용과 맞지 않는다. 2번: 사람을 가리키려면 those who work here처럼 꾸미는 말이 뒤에 와야 한다. 4번: 한 사람만 가리키므로 두 사람을 모두 맞이하자는 내용과 맞지 않는다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Hi Ben,\n\nYesterday I visited the two places on our list for the company picnic. Hollis Park has a covered kitchen, but there is nowhere to park. Sandy Point has plenty of parking, but cooking is not allowed there. As you know, we need both a kitchen and parking. I am afraid that ------- will work for us. I will look at a third place, Miller Farm, tomorrow and call you in the afternoon.\n\nBest,\nLena",
+   "choices": [
+    "each",
+    "both",
+    "either",
+    "neither"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 'neither'이다.\n한 곳은 주차할 데가 없고 다른 한 곳은 요리할 수 없다. 둘 다 조건에 맞지 않으므로 neither를 쓴다.\n해석: 아쉽게도 두 곳 모두 우리에게 맞지 않을 것 같습니다.\n오답: 1번: 두 곳이 저마다 맞는다는 뜻이 된다. 2번: 두 곳이 모두 맞는다는 뜻이어서 앞의 내용과 어긋난다. 3번: 두 곳 가운데 어느 쪽이든 맞는다는 뜻이 된다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Author Talk at the Town Library\n\nOn Thursday at 7 p.m., Dr. Imani Clarke will speak about her new book, Quiet Cities. Mr. Paul Renner, our head librarian, will introduce the speaker, but he has to leave before the talk ends. Copies of the book will be on sale at the back of the room. After the talk, ------- will be happy to sign them. The event is free, but seats are limited, so please reserve yours online.",
+   "choices": [
+    "he",
+    "she",
+    "they",
+    "it"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'she'이다.\n책에 서명할 사람은 그 책을 쓴 Clarke 박사이다. her new book에서 박사를 her로 받았으므로 she를 쓴다.\n해석: 강연이 끝난 뒤 박사가 기쁘게 책에 서명해 드립니다.\n오답: 1번: Renner 씨를 가리키는데, 책을 쓴 사람이 아니고 강연이 끝나기 전에 떠난다. 3번: 두 사람이 함께 서명한다는 뜻인데, Renner 씨는 먼저 떠난다. 4번: 책을 가리키게 되어 책이 서명한다는 뜻이 된다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Company Concert: New Entry System\n\nLast year, everyone had to show a printed ticket at the gate. This year, the guards will simply scan your employee card, and your name will appear on their screen. You ------- bring a printed ticket. If you have already printed one, you are welcome to bring it with you and keep it as a souvenir. The doors open at six, and the music starts at seven. Please arrive early to find a good seat.",
+   "choices": [
+    "are required to",
+    "had better",
+    "do not have to",
+    "must not"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 'do not have to'이다.\n카드만 찍으면 들어갈 수 있으므로 종이 표는 필요 없다. 그러나 가져와도 된다고 했으므로 「~할 필요가 없다」가 알맞다.\n해석: 종이 표를 가져올 필요는 없습니다.\n오답: 1번: 「가져와야 한다」라는 뜻이어서 바뀐 방식과 맞지 않는다. 2번: 「가져오는 것이 좋다」라는 뜻인데, 카드만으로 들어갈 수 있다. 4번: 「가져와서는 안 된다」라는 뜻인데, 바로 뒤에서 가져와도 된다고 했다.",
+   "ref_url": ""
+  },
+  {
+   "q": "To: Kitchen Staff\nFrom: Rosa Lindt, Manager\n\nGood news! Two officers from the city health office came to our kitchen on Tuesday. They checked the refrigerators, the sinks, and the storage shelves, and they found no problems at all. According to their letter, we ------- again in six months. Until then, please continue to write the temperature of each refrigerator in the blue notebook twice a day. Thank you all for your careful work.",
+   "choices": [
+    "have been inspected",
+    "will be inspected",
+    "will inspect",
+    "have inspected"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'will be inspected'이다.\n점검은 시의 담당자가 하고 우리 주방은 점검을 받는다. 여섯 달 뒤의 일이므로 미래의 수동태를 쓴다.\n해석: 그 편지에 따르면 우리는 여섯 달 뒤에 다시 점검을 받는다.\n오답: 1번: 이미 끝난 일을 나타내므로 여섯 달 뒤의 일과 맞지 않는다. 3번: 우리가 점검하는 쪽이 되는데, 점검하는 쪽은 시의 담당자이다. 4번: 우리가 점검하는 쪽이 되고, 앞으로의 일도 나타내지 못한다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Saturday Craft Market\n\nThe Elm Street Craft Market takes place every Saturday from 9 a.m. to 3 p.m. All of the stalls stand under one large roof, and the ground is paved. The market will be held ------- it rains. There is no need to check the weather before you come. More than forty local artists sell pottery, candles, and wooden toys. Free parking is available behind the school, just two minutes away on foot.",
+   "choices": [
+    "even if",
+    "as if",
+    "unless",
+    "only if"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'even if'이다.\n지붕이 있고 바닥도 포장되어 있어 날씨를 확인할 필요가 없다고 했다. 비가 와도 열린다는 뜻이므로 even if가 알맞다.\n해석: 비가 오더라도 시장은 열립니다.\n오답: 2번: 「마치 ~인 것처럼」이라는 뜻이어서 내용과 맞지 않는다. 3번: 비가 오지 않을 때만 열린다는 뜻이 되어 날씨를 확인할 필요가 생긴다. 4번: 비가 올 때만 열린다는 뜻이 된다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Hi Grace,\n\nHere is the update you asked for. In March, our café served 900 lunches. In April, the office tower next door closed for repairs, and the number dropped to 640. Because we served ------- meals than in March, I have changed our order with the bakery. It will now bring 40 loaves a week instead of 60. The tower will open again in July, so I plan to go back to the old order then.\n\nRegards,\nTomas",
+   "choices": [
+    "as many",
+    "more",
+    "fewer",
+    "the fewest"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 'fewer'이다.\n점심의 수가 900에서 640으로 줄었다고 했다. 셀 수 있는 meals 앞이고 뒤에 than이 있으므로 few의 비교급 fewer를 쓴다.\n해석: 3월보다 식사를 적게 냈기 때문에 나는 빵집에 넣는 주문을 바꾸었습니다.\n오답: 1번: 뒤에 than이 아니라 as가 와야 하고, 수가 같다는 뜻이 된다. 2번: 수가 늘었다는 뜻이 되어 900에서 640으로 줄었다는 내용과 맞지 않는다. 4번: 최상급이므로 than과 함께 쓸 수 없다.",
+   "ref_url": ""
+  },
+  {
+   "q": "Dear Ms. Farrow,\n\nThank you for your help at our charity dinner on Saturday. Two of our cooks were ill, and three hundred guests were on their way. You came with only one hour's notice and stayed in the kitchen until midnight. Without you, we ------- the meal on time. In the end, every guest was served by seven thirty, and many of them praised the soup. We hope to see you again next year.\n\nWarm regards,\nHugo Lang",
+   "choices": [
+    "will not have served",
+    "could not have served",
+    "cannot serve",
+    "did not serve"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'could not have served'이다.\n토요일에 이미 끝난 일을 거꾸로 생각해 「당신이 없었다면 ~하지 못했을 것이다」라고 말하고 있다. 지난 일의 반대는 could not have + 과거분사로 나타낸다.\n해석: 당신이 없었다면 우리는 제시간에 식사를 내지 못했을 것입니다.\n오답: 1번: 앞으로의 한 시점까지를 나타내므로 지난 일과 맞지 않는다. 3번: 지금 할 수 없다는 뜻이어서 이미 끝난 토요일의 일과 맞지 않는다. 4번: 실제로 제시간에 내지 못했다는 뜻인데, 모두 7시 30분까지 식사를 받았다.",
+   "ref_url": ""
   }
  ],
- "verified": "2027-01-01 51~100번의 보기 네 개를 빈칸에 하나씩 넣어 정답이 하나인지 확인. 2027-01-02 101~130번도 같은 방법으로 확인",
- "intro": "토익 Part 5처럼 짧은 문장의 빈칸을 채우며 기본 문법을 익히는 문제입니다. 문항 수는 실제 시험의 출제 비율이 아닙니다."
+ "verified": "2027-01-02 131~180번의 보기 네 개를 빈칸에 하나씩 넣어 정답이 하나인지 확인. 2027-01-01 51~100번의 보기 네 개를 빈칸에 하나씩 넣어 정답이 하나인지 확인. 2027-01-02 101~130번도 같은 방법으로 확인",
+ "intro": "토익 Part 5와 Part 6처럼 빈칸을 채우며 기본 문법을 익히는 문제입니다. 한 문장의 빈칸 160문항과 짧은 지문의 빈칸 20문항으로 이루어져 있습니다. 문항 수는 실제 시험의 출제 비율이 아닙니다."
 }

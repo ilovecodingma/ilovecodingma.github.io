@@ -1,6 +1,6 @@
 {
  "_schema": "query, tier(단기|중기|장기), signal[], score, status(미작성|작성|내림), page, registered, expires(빈칸=유지)",
- "updated": "2027-01-02 08:00",
+ "updated": "2027-01-02 09:00",
  "items": [
   {
    "query": "내일 날씨",
@@ -9117,7 +9117,7 @@
    "expires": ""
   },
   {
-   "query": "운전면허 갱신",
+   "query": "운전면허 갱신·적성검사",
    "tier": "장기",
    "signal": [
     "지식iN",
@@ -9126,7 +9126,7 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/driver-license-renewal/",
-   "registered": "2026-11-03",
+   "registered": "2027-01-02",
    "expires": ""
   },
   {
@@ -13975,19 +13975,6 @@
    "score": 0,
    "status": "작성",
    "page": "/money/guide/used-car-acquisition-tax-rate-reduction-guide/",
-   "registered": "2026-12-09",
-   "expires": ""
-  },
-  {
-   "query": "75세 이상 운전면허 갱신",
-   "tier": "장기",
-   "signal": [
-    "지식iN",
-    "자동완성"
-   ],
-   "score": 0,
-   "status": "작성",
-   "page": "/money/guide/age-75-license-renewal-cognitive-test-guide/",
    "registered": "2026-12-09",
    "expires": ""
   },
