@@ -1,6 +1,6 @@
 {
- "at": "2027-01-02 08:30",
- "nitems": 491,
+ "at": "2027-01-02 09:30",
+ "nitems": 495,
  "cands": [
   {
    "kw": "새해",
@@ -87,7 +87,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 21,
+   "n": 20,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -262,7 +262,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 19,
+   "n": 17,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -330,7 +330,7 @@
     "조선일보",
     "한국경제"
    ],
-   "n": 9,
+   "n": 10,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -364,7 +364,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 8,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -593,40 +593,6 @@
    ]
   },
   {
-   "kw": "싶은",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
-     "link": "https://www.yna.co.kr/view/AKR20270101031800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "방탄소년단, 완전체로 맞은 새해…“함께하고 싶은 순간 많아”",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301242/1"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 서수민, '깨물어주고 싶은 깜찍함' (SBS 연기대상)",
-     "link": "https://www.hankyung.com/article/202612314439H"
-    },
-    {
-     "src": "SBS",
-     "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919439&plink=RSSLINK&cooper=RSSREADER"
-    }
-   ]
-  },
-  {
    "kw": "김연경",
    "nsrc": 5,
    "srcs": [
@@ -669,7 +635,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 10,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -760,6 +726,39 @@
    ]
   },
   {
+   "kw": "최고",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "조진웅 은퇴작 된 '두번째 시그널'…7.4% 자체 최고 종영",
+     "link": "https://www.yna.co.kr/view/AKR20261229036800005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "\"올해 아시아 최고 승자는 블랙핑크 리사\"<美경제방송>",
+     "link": "https://www.yna.co.kr/view/AKR20261228074800009"
+    },
+    {
+     "src": "SBS",
+     "title": "1997년 데뷔한 SBS서 대상 품은 소지섭…'2026 SBS 연기대상' 최고 9%",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919285&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "SBS",
+     "title": "'동갑내기' 유재석·김원희 티키타카…'틈만나면', 2주 연속 시즌 최고 시청률",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915746&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
    "kw": "번째",
    "nsrc": 4,
    "srcs": [
@@ -789,6 +788,39 @@
      "src": "SBS",
      "title": "산타 복장 무대로 SNS 화제…에스파, 'LEMONADE'로 통산 8번째 밀리언셀러",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918197&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "연말",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "조선일보",
+    "한겨레",
+    "헤럴드경제"
+   ],
+   "n": 6,
+   "headlines": [
+    {
+     "src": "한겨레",
+     "title": "아이유, 연말 맞아 3억원 기부…올해만 9억원 나눔",
+     "link": "https://www.hani.co.kr/arti/culture/music/1294506.html"
+    },
+    {
+     "src": "헤럴드경제",
+     "title": "‘마흔살’ 된 지드래곤 수염 기른 모습이라니…이정재·장동건과 연말 파티",
+     "link": "https://biz.heraldcorp.com/article/10986155"
+    },
+    {
+     "src": "SBS",
+     "title": "아이유, 연말 맞아 6곳에 총 3억 원 기부…올해만 9억 원 쾌척",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918263&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "조선일보",
+     "title": "“그들만의 잔치, 그냥 그들끼리 하세요”..진정성 잃은 연말 시상식 '눈살' [Oh!쎈 초점]",
+     "link": "https://www.chosun.com/entertainments/broadcast/2027/01/02/GRTDANZSGA2DCMDGMIYTAMZRGI/"
     }
    ]
   },
@@ -991,7 +1023,7 @@
    ]
   },
   {
-   "kw": "접촉사고",
+   "kw": "있지",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1024,7 +1056,7 @@
    ]
   },
   {
-   "kw": "있지",
+   "kw": "접촉사고",
    "nsrc": 4,
    "srcs": [
     "SBS",
@@ -1086,6 +1118,39 @@
      "src": "조선일보",
      "title": "'2억 기부' 에스파 윈터, 새해부터 이게 무슨 질문이야..\"나 더러워요?\"",
      "link": "https://www.chosun.com/entertainments/broadcast/2027/01/01/G44DMYRWG5RDKNBZMVSTMMDDGQ/"
+    }
+   ]
+  },
+  {
+   "kw": "싶은",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "한국경제"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101031800005"
+    },
+    {
+     "src": "한국경제",
+     "title": "[포토+] 서수민, '깨물어주고 싶은 깜찍함' (SBS 연기대상)",
+     "link": "https://www.hankyung.com/article/202612314439H"
+    },
+    {
+     "src": "SBS",
+     "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919439&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "허경환, 눈물의 최우수상 소감 뒷얘기 \"하고 싶은 말 많았는데…\"",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932054"
     }
    ]
   },
@@ -1222,6 +1287,39 @@
    ]
   },
   {
+   "kw": "인생",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "동아일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 4,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "윤항기, 후배들과 67년 음악 인생 집대성…\"나는 행복합니다!\"",
+     "link": "https://www.yna.co.kr/view/AKR20261230079100005"
+    },
+    {
+     "src": "동아일보",
+     "title": "서인영, “인생 내리막길 무서워”…홍진경의 뼈 있는 한마디 (산독기)",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301603/1"
+    },
+    {
+     "src": "SBS",
+     "title": "\"배우 인생 마지막 점을…\" 대상 트로피 든 소지섭",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919004&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "조선일보",
+     "title": "리센느, 정산 받았나..'한끼 110만원' 초호화 식사 '인생 역전' ('전참시')",
+     "link": "https://www.chosun.com/entertainments/broadcast/2027/01/02/MM2TCNJQHAYDEMZZGI3DGYLDMY/"
+    }
+   ]
+  },
+  {
    "kw": "시작",
    "nsrc": 4,
    "srcs": [
@@ -1251,103 +1349,6 @@
      "src": "조선일보",
      "title": "류효영, '싱글 대디' ♥이태성 내조 시작?→개인전 나레이션 참여",
      "link": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MI4TOOLBGI2DQNZXME2TSMDGHE/"
-    }
-   ]
-  },
-  {
-   "kw": "해명",
-   "nsrc": 4,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "헤럴드경제"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "제롬, ‘쇼윈도 가족’ 의혹에 직접 해명…“정말 찐 모습”",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301438/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "플라이투더스카이, 창원 공연 논란에 기획사 해명…“콘셉트 사전 공지”",
-     "link": "https://www.segye.com/newsView/20261231512461"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "“돈 쉽게 버네” 플라이투더스카이 ‘날먹 공연’ 논란에…“사전 공지된 프로그램” 해명",
-     "link": "https://biz.heraldcorp.com/article/10985231"
-    },
-    {
-     "src": "뉴시스",
-     "title": "비 측 \"특정 세력 연관, 사실과 다르다\"…미얀마 공연 정면 해명",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932142"
-    }
-   ]
-  },
-  {
-   "kw": "연예대상",
-   "nsrc": 3,
-   "srcs": [
-    "연합뉴스",
-    "한겨레",
-    "한국경제"
-   ],
-   "n": 20,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231001400005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230003800005"
-    },
-    {
-     "src": "한겨레",
-     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
-     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 우월한 비율 뽐내는 '골때녀' (SBS 연예대상)",
-     "link": "https://www.hankyung.com/article/202612302318H"
-    }
-   ]
-  },
-  {
-   "kw": "수상",
-   "nsrc": 3,
-   "srcs": [
-    "뉴시스",
-    "연합뉴스",
-    "한겨레"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 전도연, 카프리영화제 최우수 여배우상 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261230182300109"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 조지아영화비평가協에서도 국제영화상 수상",
-     "link": "https://www.yna.co.kr/view/AKR20261229005500075"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "'가능한 사랑' 수상 행진…카프리영화제서 최우수 국제영화상",
-     "link": "https://www.yna.co.kr/view/AKR20261229002000109"
-    },
-    {
-     "src": "한겨레",
-     "title": "김연경, MBC 연예대상 수상…여성 운동선수 최초",
-     "link": "https://www.hani.co.kr/arti/culture/entertainment/1294386.html"
     }
    ]
   }
