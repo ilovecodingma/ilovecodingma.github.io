@@ -34,7 +34,7 @@
     "45g"
    ],
    "answer": 0,
-   "explain": "정답은 1번 '37.5g'이다.\n소금의 양은 물을 섞는 것과 달리 더하는 만큼 전체 무게도 함께 늘어난다는 점이 핵심이다.\n식: 처음 소금 250×0.08 = 20g. 소금 x g을 넣으면 20 + x = 0.2×(250 + x). 20 + x = 50 + 0.2x에서 0.8x = 30이므로 x = 37.5g이다. 검산: 소금 57.5g ÷ 전체 287.5g = 20%.\n오답: 40g이면 60÷290 ≈ 20.7%, 30g이면 50÷280 ≈ 17.9%, 45g이면 65÷295 ≈ 22.0%로 20%가 되지 않는다.\n함정: 전체 무게가 250g에서 고정된 것으로 보고 50 - 20 = 30g으로 계산하기 쉽다.",
+   "explain": "정답은 1번 '37.5g'이다.\n소금을 더하면 소금의 양과 전체 무게가 함께 늘어난다.\n식: 처음 소금 250×0.08 = 20g\n20 + x = 0.2×(250 + x), 0.8x = 30, x = 37.5g\n검산: 소금 57.5g ÷ 전체 287.5g = 20%\n오답: 2번: 60 ÷ 290으로 약 20.7%가 되어 20%보다 진하다. 3번: 전체 무게가 250g 그대로라고 보고 50 - 20으로 계산한 값이다. 실제로는 50 ÷ 280으로 약 17.9%이다. 4번: 65 ÷ 295로 약 22.0%가 되어 20%보다 진하다.",
    "ref_url": "https://www.ncs.go.kr",
    "fig": "<svg viewBox=\"0 0 600 114\" width=\"600\" height=\"114\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" style=\"max-width:100%;height:auto\"><rect x=\"10.0\" y=\"40\" width=\"116.0\" height=\"36\" fill=\"#ff4d7d\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"68.0\" y=\"63.0\" text-anchor=\"middle\" fill=\"currentColor\">57.5</text><text x=\"68.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"#ff4d7d\">소금 57.5g</text><rect x=\"126.0\" y=\"40\" width=\"464.0\" height=\"36\" fill=\"currentColor\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1\"/><text x=\"358.0\" y=\"63.0\" text-anchor=\"middle\" fill=\"currentColor\">230</text><text x=\"358.0\" y=\"30.0\" text-anchor=\"middle\" fill=\"currentColor\">물 230g</text><text x=\"300.0\" y=\"104.0\" text-anchor=\"middle\" fill=\"currentColor\">전체 287.5g 중 소금 57.5g = 20%</text></svg>"
   },
@@ -47,7 +47,7 @@
     "7.5일"
    ],
    "answer": 3,
-   "explain": "정답은 4번 '7.5일'이다.\n일의 양을 1로 두고 하루에 하는 양을 더한다.\n식: A는 하루 1/12, B는 하루 1/20이므로 둘이 함께 하면 하루 1/12 + 1/20 = 5/60 + 3/60 = 8/60 = 2/15다. 걸리는 날은 1 ÷ (2/15) = 15/2 = 7.5일이다.\n오답: 8일이면 2/15 × 8 = 16/15로 일이 1을 넘는다. 6.5일이면 13/15로 일이 끝나지 않는다. 16일은 12와 20의 산술평균이다.\n함정: 시간을 평균하는 방식은 틀리다. 함께 일할 때는 일률(하루 일의 양)을 더한다.",
+   "explain": "정답은 4번 '7.5일'이다.\n일의 양을 1로 두고 하루에 하는 양을 더한다.\n식: 1/12 + 1/20 = 5/60 + 3/60 = 2/15\n걸리는 날은 1 ÷ 2/15 = 15/2 = 7.5일이다.\n오답: 1번: 2/15 × 8 = 16/15로 일의 양 1을 넘으므로 그 전에 끝난다. 2번: 2/15 × 6.5 = 13/15로 일이 아직 2/15 남는다. 3번: 12일과 20일의 평균이다. 둘이 함께 하면 혼자 하는 12일보다 짧아야 한다.",
    "ref_url": "https://www.ncs.go.kr",
    "fig": "<svg viewBox=\"0 0 600 128\" width=\"600\" height=\"128\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"14\" fill=\"currentColor\" style=\"max-width:100%;height:auto\"><text x=\"10.0\" y=\"20.0\" text-anchor=\"start\" fill=\"currentColor\">하루 일의 양(전체 일 = 100%)</text><text x=\"87.0\" y=\"52.0\" text-anchor=\"end\" fill=\"currentColor\">A 하루 일량</text><rect x=\"93\" y=\"35.0\" width=\"260.6\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.35\"/><text x=\"359.6\" y=\"52.0\" text-anchor=\"start\" fill=\"currentColor\">8.33333%</text><text x=\"87.0\" y=\"82.0\" text-anchor=\"end\" fill=\"currentColor\">B 하루 일량</text><rect x=\"93\" y=\"65.0\" width=\"156.4\" height=\"24\" fill=\"currentColor\" fill-opacity=\"0.35\"/><text x=\"255.4\" y=\"82.0\" text-anchor=\"start\" fill=\"currentColor\">5%</text><text x=\"87.0\" y=\"112.0\" text-anchor=\"end\" fill=\"#ff4d7d\">함께</text><rect x=\"93\" y=\"95.0\" width=\"417.0\" height=\"24\" fill=\"#ff4d7d\" fill-opacity=\"0.9\"/><text x=\"516.0\" y=\"112.0\" text-anchor=\"start\" fill=\"#ff4d7d\">13.3333%</text></svg>"
   },
