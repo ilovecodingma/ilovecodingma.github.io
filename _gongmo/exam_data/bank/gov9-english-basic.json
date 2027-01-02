@@ -5,7 +5,7 @@
  "category": "공무원",
  "kind": "original",
  "method": "original",
- "analysis": "이메일과 안내문, 공고문 같은 실용문, 업무 대화, 짧은 설명글을 읽는 문항이 중심이다. 어휘와 어법은 문장의 앞뒤 뜻으로 답을 고르게 하고, 독해는 제목과 요지, 빈칸, 글의 순서, 문장 넣기, 흐름에서 벗어난 문장을 묻는다. 지문의 날짜나 조건을 조금 바꾼 보기와 지문에 없는 내용을 덧붙인 보기가 함정으로 쓰인다.",
+ "analysis": "이메일과 안내문, 공고문 같은 실용문, 업무 대화, 짧은 설명글을 읽는 문항이 중심이다. 어휘와 어법은 문장의 앞뒤 뜻으로 답을 고르게 하고, 독해는 제목과 요지, 빈칸, 글의 순서, 문장 넣기, 흐름에서 벗어난 문장을 묻는다. 글에 드러난 심경과 빗댄 말의 뜻, 지문에서 미루어 알 수 있는 내용도 다룬다. 지문의 날짜나 조건을 조금 바꾼 보기와 지문에 없는 내용을 덧붙인 보기가 함정으로 쓰인다.",
  "source": {
   "name": "인사혁신처 9급 국어·영어 과목 개편 내용 발표(2023. 11. 20.)",
   "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=156600584",
@@ -2172,6 +2172,366 @@
    ],
    "answer": 3,
    "explain": "정답은 4번 '(4)'이다.\n글은 전화로 받은 말을 상대에게 다시 읽어 주면 좋은 까닭을 말하는데, (4)는 전화기의 색을 말해 흐름에서 벗어난다.\n해석: 전화를 끊기 전에 받아 적은 말을 상대에게 다시 읽어 준다. (1) 전화번호의 숫자 하나만 틀려도 적어 둔 말 전체가 쓸모없어질 수 있다. (2) 적은 내용을 다시 들으면 상대가 그런 잘못을 바로잡을 수 있다. (3) 또한 상대는 부탁이 잘 전해졌다고 안심한다. (4) 많은 젊은 구매자에게 전화기의 색은 아주 중요하다.\n오답: 1번: 잘못 적으면 생기는 문제를 들어 다시 읽어야 하는 까닭을 말한다. 2번: such a mistake가 (1)의 틀린 숫자를 받아 다시 읽는 일의 좋은 점을 말한다. 3번: also로 다시 읽는 일의 좋은 점을 하나 더한다.\n핵심 표현: hang up 「전화를 끊다」, digit 「숫자 하나」, read back 「다시 읽어 주다」",
+   "ref_url": ""
+  },
+  {
+   "q": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?\n\nAll food stalls must ______ with the safety rules; a stall that breaks them will be closed at once.",
+   "choices": [
+    "comply",
+    "compete",
+    "interfere",
+    "part"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'comply'이다.\n규칙을 어긴 노점은 바로 문을 닫게 된다고 했으므로 규칙을 「지켜야」 한다는 말이 온다. comply with는 「~을 지키다」라는 뜻이다.\n해석: 모든 음식 노점은 안전 규칙을 지켜야 하며, 규칙을 어긴 노점은 바로 문을 닫게 된다.\n오답: 2번: compete with는 「~와 겨루다」라는 뜻이다. 3번: interfere with는 「~을 방해하다」라는 뜻이다. 4번: part with는 「~을 내주다, ~와 헤어지다」라는 뜻이다.\n핵심 표현: comply with 「~을 지키다」, at once 「곧바로」",
+   "ref_url": ""
+  },
+  {
+   "q": "다음 문장의 scarce와 의미가 가장 가까운 것은?\n\nParking spaces are scarce near the station, so most visitors come by bus.",
+   "choices": [
+    "in short supply",
+    "free of charge",
+    "open to all",
+    "clearly marked"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'in short supply'이다.\n주차할 자리를 찾기 어려워 방문객이 버스를 탄다는 흐름이다. scarce는 「드문, 모자라는」이라는 뜻이다.\n해석: 역 근처에는 주차할 자리가 모자라서 방문객은 거의 버스로 온다.\n오답: 2번: 「무료인」이라는 뜻이다. 3번: 「누구나 쓸 수 있는」이라는 뜻이다. 4번: 「분명하게 표시된」이라는 뜻이다.\n핵심 표현: scarce 「모자라는」, in short supply 「공급이 부족한」",
+   "ref_url": ""
+  },
+  {
+   "q": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?\n\nThe museum moved the painting to a ______ home for six months while its own gallery was being repaired.",
+   "choices": [
+    "permanent",
+    "temporary",
+    "hazardous",
+    "previous"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'temporary'이다.\n전시실을 고치는 여섯 달 동안만 옮겨 둔 곳이므로 「임시의」라는 말이 온다.\n해석: 박물관은 전시실을 고치는 여섯 달 동안 그 그림을 임시로 둘 곳으로 옮겼다.\n오답: 1번: 「영구적인」이라는 뜻이므로 여섯 달 동안이라는 말과 맞지 않는다. 3번: 「위험한」이라는 뜻이므로 그림을 옮겨 둘 곳으로 맞지 않는다. 4번: 「이전의」라는 뜻이다. 그림이 전에 있던 곳이라는 말은 없다.\n핵심 표현: temporary 「임시의」, permanent 「영구적인」",
+   "ref_url": ""
+  },
+  {
+   "q": "다음 문장의 carry out과 의미가 가장 가까운 것은?\n\nA team of five will carry out the survey in March and report the results in April.",
+   "choices": [
+    "conduct",
+    "remove",
+    "cancel",
+    "predict"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'conduct'이다.\n조사를 3월에 하고 결과를 4월에 알린다는 흐름이다. carry out은 「실시하다」라는 뜻이다.\n해석: 다섯 명으로 이루어진 팀이 3월에 조사를 실시하고 4월에 결과를 보고할 것이다.\n오답: 2번: 「치우다, 없애다」라는 뜻이다. 3번: 「취소하다」라는 뜻이다. 4번: 「예측하다」라는 뜻이다.\n핵심 표현: carry out 「실시하다」, conduct a survey 「조사를 하다」",
+   "ref_url": ""
+  },
+  {
+   "q": "어법상 빈칸에 들어갈 말로 가장 적절한 것은?\n\nThe clerk spent the whole morning ______ the returned letters by street name.",
+   "choices": [
+    "to sort",
+    "sorted",
+    "sorting",
+    "sorts"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 'sorting'이다.\nspend 시간 -ing는 「~하는 데 시간을 쓰다」라는 뜻이다.\n해석: 그 직원은 돌아온 편지를 거리 이름에 따라 나누는 데 아침 내내 시간을 썼다.\n오답: 1번: spend 시간 뒤에서 그 시간에 한 일을 나타낼 때에는 -ing를 쓴다. 2번: 직원이 편지를 나누는 것이므로 과거분사를 쓰지 않는다. 4번: 앞에 이미 동사 spent가 있으므로 동사를 잇는 말 없이 또 쓸 수 없다.\n핵심 표현: spend A doing 「~하는 데 A를 쓰다」, sort 「나누다」",
+   "ref_url": ""
+  },
+  {
+   "q": "어법상 빈칸에 들어갈 말로 가장 적절한 것은?\n\nThe longer the line at the counter grew, ______ the visitors became.",
+   "choices": [
+    "the most impatient",
+    "more impatient",
+    "as impatient",
+    "the more impatient"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 'the more impatient'이다.\nthe 비교급 ~, the 비교급 …은 「~할수록 더 …하다」라는 뜻이다.\n해석: 창구의 줄이 길어질수록 방문객은 더 초조해졌다.\n오답: 1번: 최상급이 아니라 비교급을 쓴다. 2번: 뒤의 비교급 앞에도 the를 써야 한다. 3번: as는 as ~ as로 정도가 같음을 나타낼 때 쓴다.\n핵심 표현: the 비교급 ~, the 비교급 … 「~할수록 더 …하다」, impatient 「초조한」",
+   "ref_url": ""
+  },
+  {
+   "q": "어법상 빈칸에 들어갈 말로 가장 적절한 것은?\n\nNeither the manager nor her assistants ______ aware of the change until this morning.",
+   "choices": [
+    "has been",
+    "were",
+    "is",
+    "was"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'were'이다.\nneither A nor B가 주어이면 동사는 B에 맞춘다. B가 복수인 her assistants이고 지난 일이므로 were를 쓴다.\n해석: 이날 아침까지 관리자도 그의 보조 직원들도 그 변경을 알지 못했다.\n오답: 1번: her assistants가 복수이므로 has를 쓸 수 없다. 3번: 주어의 수에도 맞지 않고 지난 일을 나타내지도 못한다. 4번: 동사에 가까운 her assistants가 복수이므로 단수 동사를 쓸 수 없다.\n핵심 표현: neither A nor B 「A도 B도 아닌」, be aware of 「~을 알다」",
+   "ref_url": ""
+  },
+  {
+   "q": "(1)~(4) 가운데 어법상 옳지 않은 것은?\n\nMs. Novak, (1) who moved here from a quiet village, (2) is not used to (3) work in an office (4) where the phones never stop ringing.",
+   "choices": [
+    "(1) who",
+    "(2) is",
+    "(3) work",
+    "(4) where"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 '(3) work'이다.\nbe used to는 「~에 익숙하다」라는 뜻이며 여기의 to는 전치사이다. 뒤에는 동명사 working을 써야 한다.\n해석: 조용한 마을에서 이사 온 노박은 전화벨이 그치지 않는 사무실에서 일하는 데 익숙하지 않다.\n오답: 1번: 사람인 Ms. Novak을 받아 덧붙여 설명하는 관계대명사로 옳다. 2번: 주어 Ms. Novak은 단수이므로 옳다. 4번: 장소인 an office를 받고 뒤에 빠진 성분이 없는 절이 오므로 옳다.\n핵심 표현: be used to doing 「~하는 데 익숙하다」, used to do 「전에는 ~했다」",
+   "ref_url": ""
+  },
+  {
+   "q": "다음 가운데 어법상 옳은 문장은?",
+   "choices": [
+    "The old clock tower is worth visiting.",
+    "There are few informations on this page.",
+    "She explained me the new parking rule.",
+    "We discussed about the plan for an hour."
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'The old clock tower is worth visiting.'이다.\nbe worth -ing는 「~할 만한 가치가 있다」라는 뜻으로 바르게 쓰였다.\n해석: 그 오래된 시계탑은 가 볼 만하다.\n오답: 2번: information은 셀 수 없는 명사이다. There is little information으로 고친다. 3번: explain은 사람을 바로 목적어로 쓰지 않는다. explained the new parking rule to me로 고친다. 4번: discuss는 전치사 없이 목적어를 쓴다. discussed the plan으로 고친다.\n핵심 표현: be worth doing 「~할 만하다」, explain A to B 「B에게 A를 설명하다」",
+   "ref_url": ""
+  },
+  {
+   "q": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?\n\nA: Hello, I found this wallet on the bench outside.\nB: Thank you for bringing it in. Did you see who left it?\nA: No, the bench was empty when I got there.\nB: I see. We'll keep it here and try to find the owner. ______\nA: Sure. It was about ten minutes ago, just after the two o'clock bus left.",
+   "choices": [
+    "Could you tell me when you found it?",
+    "Do you know where the bus stop is?",
+    "Could you tell me how much is inside?",
+    "Would you like to leave your phone number?"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'Could you tell me when you found it?'이다.\nA가 이어서 10분쯤 전이라고 때를 답했으므로 언제 찾았는지를 묻는 말이 와야 한다.\n해석: A: 안녕하십니까, 바깥 의자에서 이 지갑을 주웠습니다. B: 가져다주셔서 고맙습니다. 누가 두고 갔는지 보셨습니까? A: 아니요, 갔을 때 의자는 비어 있었습니다. B: 알겠습니다. 저희가 맡아 두고 주인을 찾아보겠습니다. 언제 주우셨는지 말씀해 주시겠습니까? A: 네. 10분쯤 전, 두 시 버스가 막 떠난 뒤였습니다.\n오답: 2번: 버스 정류장의 위치를 묻는 말이므로 때를 말한 답과 맞지 않는다. 3번: 안에 든 돈을 묻는 말이므로 때를 말한 답과 맞지 않는다. 4번: 연락처를 묻는 말이므로 때를 말한 답과 맞지 않는다.\n핵심 표현: bring in 「가져다주다」, owner 「주인」",
+   "ref_url": ""
+  },
+  {
+   "q": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?\n\nMills: How is the welcome speech coming along?\nRao: It's finished, but it runs for twelve minutes.\nMills: The director only has five. The band has to start at ten past.\nRao: Then ______\nMills: Good. The guests care more about those than about our history anyway.",
+   "choices": [
+    "I'll read the whole speech more loudly",
+    "I'll add a few more lines about our history",
+    "I'll cut the history part and keep the thank-yous",
+    "I'll ask the band to play for twelve minutes"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 'I'll cut the history part and keep the thank-yous'이다.\n시간이 5분뿐이어서 연설을 줄여야 한다. Mills가 손님들은 회관의 역사보다 「그것들」을 더 중요하게 여긴다고 했으므로, 역사를 빼고 다른 것을 남긴다는 말이 와야 한다.\n해석: Mills: 환영 연설은 어떻게 되어 갑니까? Rao: 다 썼는데 12분이 걸립니다. Mills: 관장님은 5분밖에 없습니다. 악단이 10분에는 시작해야 합니다. Rao: 그러면 역사 부분을 빼고 감사 인사를 남기겠습니다. Mills: 좋습니다. 손님들은 어차피 우리 역사보다 그것을 더 중요하게 여깁니다.\n오답: 1번: 크게 읽어도 길이는 줄지 않는다. 2번: 이미 긴 연설이 더 길어지고, 역사보다 다른 것이 중요하다는 답과 어긋난다. 4번: 악단의 연주 시간은 연설을 줄이는 일과 이어지지 않는다.\n핵심 표현: come along 「되어 가다」, run for 「(시간이) ~ 동안 이어지다」",
+   "ref_url": ""
+  },
+  {
+   "q": "두 사람의 대화가 자연스럽지 않은 것은?",
+   "choices": [
+    "A: The hallway light is flickering.\nB: I'll ask someone to replace it.",
+    "A: How far is the harbor from here?\nB: It opens at nine every morning.",
+    "A: Who is covering the desk at noon?\nB: Jamal said he would.",
+    "A: These chairs are heavier than they look.\nB: Let me take the other end."
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'A: How far is the harbor from here?\nB: It opens at nine every morning.'이다.\n항구까지의 거리를 물었는데 여는 시각을 답했으므로 자연스럽지 않다.\n해석: A: 여기서 항구까지 얼마나 멉니까? B: 아침마다 아홉 시에 엽니다.\n오답: 1번: 복도 등이 깜박인다는 말에 갈아 달라고 하겠다고 답했다. 3번: 누가 창구를 맡는지 묻자 맡을 사람을 답했다. 4번: 의자가 무겁다는 말에 함께 들겠다고 답했다.\n핵심 표현: how far 「얼마나 먼」, cover the desk 「창구를 대신 맡다」",
+   "ref_url": ""
+  },
+  {
+   "q": "다음 이메일의 목적으로 가장 적절한 것은?\n\nTo: All Fairbrook Pool Members\nFrom: Fairbrook Sports Center\nSubject: Changing Rooms in June\n\nDear Members,\n\nThe men's and women's changing rooms will be repainted in June. The pool itself will stay open at its usual hours.\n\nFrom June 1 to June 10, the men's changing room will be closed. From June 11 to June 20, the women's changing room will be closed. During each period, please use the small gym on the second floor to change. The lockers there have no locks, so bring your own.\n\nMembers who would rather stay away in June may move that month's fee to July. To do so, reply to this email by May 25.\n\nFairbrook Sports Center",
+   "choices": [
+    "수영장의 여닫는 시간이 여름부터 바뀐다는 것을 알리려고",
+    "회비를 내지 않은 회원에게 낼 날짜를 알리려고",
+    "탈의실을 쓸 수 없는 기간과 대신 쓸 곳을 알리려고",
+    "2층에 새로 만든 체육실을 회원들에게 소개하려고"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 '탈의실을 쓸 수 없는 기간과 대신 쓸 곳을 알리려고'이다.\n6월에 탈의실을 새로 칠하느라 닫는 기간을 밝히고 2층 작은 체육실에서 갈아입으라고 안내한다.\n해석: 6월에 남녀 탈의실을 새로 칠한다. 수영장은 평소 시간대로 연다. 6월 1일부터 10일까지는 남자 탈의실을, 11일부터 20일까지는 여자 탈의실을 닫는다. 그동안에는 2층의 작은 체육실에서 갈아입으면 된다. 그곳의 사물함에는 자물쇠가 없으니 각자 가져와야 한다. 6월에 쉬고 싶은 회원은 그달 회비를 7월로 옮길 수 있으며, 5월 25일까지 이 이메일에 답장하면 된다.\n오답: 1번: 수영장은 평소 시간대로 연다고 했다. 2번: 회비는 쉬려는 회원이 7월로 옮길 수 있다는 내용으로만 나온다. 4번: 체육실은 탈의실 대신 쓸 곳으로 나왔을 뿐이며 새로 만들었다는 말은 없다.\n핵심 표현: repaint 「새로 칠하다」, would rather do 「차라리 ~하고 싶다」",
+   "ref_url": ""
+  },
+  {
+   "q": "다음 이메일에 따를 때, 6월 5일에 수영하러 가는 남자 회원이 할 일로 옳은 것은?\n\nTo: All Fairbrook Pool Members\nFrom: Fairbrook Sports Center\nSubject: Changing Rooms in June\n\nDear Members,\n\nThe men's and women's changing rooms will be repainted in June. The pool itself will stay open at its usual hours.\n\nFrom June 1 to June 10, the men's changing room will be closed. From June 11 to June 20, the women's changing room will be closed. During each period, please use the small gym on the second floor to change. The lockers there have no locks, so bring your own.\n\nMembers who would rather stay away in June may move that month's fee to July. To do so, reply to this email by May 25.\n\nFairbrook Sports Center",
+   "choices": [
+    "남자 탈의실을 쓰되 평소보다 일찍 나온다",
+    "5월 25일까지 수영하러 간다고 답장한다",
+    "6월 11일이 지난 뒤로 수영을 미루어야 한다",
+    "자물쇠를 가지고 가서 2층에서 옷을 갈아입는다"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 '자물쇠를 가지고 가서 2층에서 옷을 갈아입는다'이다.\n6월 1일부터 10일까지는 남자 탈의실을 닫으므로 2층의 작은 체육실을 써야 한다. 그곳 사물함에는 자물쇠가 없어 각자 가져와야 한다.\n해석: The lockers there have no locks, so bring your own.은 「그곳의 사물함에는 자물쇠가 없으니 각자 가져오십시오.」라는 뜻이다.\n오답: 1번: 6월 5일에는 남자 탈의실이 닫혀 있다. 2번: 답장은 6월 회비를 7월로 옮기려는 회원이 한다. 3번: 수영장은 평소대로 열므로 미룰 필요가 없다.\n핵심 표현: bring your own 「각자 가져오다」, period 「기간」",
+   "ref_url": ""
+  },
+  {
+   "q": "다음 안내문의 내용과 일치하지 않는 것은?\n\nFairbrook Night Market Returns!\n\n- Dates: Every Friday and Saturday in August\n- Hours: 6 p.m. to 11 p.m.\n- Place: Riverside Parking Lot (no parking there on market days after 3 p.m.)\n- Payment: Cash and cards are accepted at food stalls. Craft stalls accept cash only.\n- Cups: Drinks are sold in reusable cups. Pay a $2 deposit and get it back when you return the cup to any stall.\n\nIn case of heavy rain, the market will close for the night. Check the market page after 4 p.m.",
+   "choices": [
+    "컵은 음료를 산 노점에 돌려주어야 돈을 받는다",
+    "공예품을 카드로 살 수 없다",
+    "비가 많이 오면 그날 밤에는 장을 열지 않는다",
+    "장이 서는 날 오후 4시에는 그곳에 차를 세울 수 없다"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 '컵은 음료를 산 노점에 돌려주어야 돈을 받는다'이다.\n컵은 어느 노점에나(to any stall) 돌려주어도 맡긴 돈 2달러를 돌려받는다.\n해석: 페어브룩 야시장이 돌아옵니다. 8월 금요일과 토요일마다, 오후 6시부터 11시까지, 강변 주차장에서 연다. 장이 서는 날 오후 3시부터는 그곳에 차를 세울 수 없다. 음식 노점은 현금과 카드를 받고, 공예품 노점은 현금만 받는다. 음료는 다시 쓰는 컵에 담아 팔며, 2달러를 맡기고 컵을 어느 노점에나 돌려주면 돌려받는다. 비가 많이 오면 그날 밤은 닫으니 오후 4시 뒤에 시장 누리집을 확인한다.\n오답: 2번: 공예품 노점은 현금만 받는다고 했다. 3번: 비가 많이 오면 그날 밤은 닫는다고 했다. 4번: 장이 서는 날 오후 3시부터는 차를 세울 수 없다고 했다.\n핵심 표현: deposit 「맡기는 돈」, reusable 「다시 쓸 수 있는」",
+   "ref_url": ""
+  },
+  {
+   "q": "다음 안내문의 in case of와 의미가 가장 가까운 것은?\n\nFairbrook Night Market Returns!\n\n- Dates: Every Friday and Saturday in August\n- Hours: 6 p.m. to 11 p.m.\n- Place: Riverside Parking Lot (no parking there on market days after 3 p.m.)\n- Payment: Cash and cards are accepted at food stalls. Craft stalls accept cash only.\n- Cups: Drinks are sold in reusable cups. Pay a $2 deposit and get it back when you return the cup to any stall.\n\nIn case of heavy rain, the market will close for the night. Check the market page after 4 p.m.",
+   "choices": [
+    "because of",
+    "instead of",
+    "in spite of",
+    "if there is"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 'if there is'이다.\n비가 많이 오는 경우에 시장을 닫는다는 뜻이다. in case of 뒤에는 명사가 와서 「~이 있을 경우에」라는 뜻을 나타낸다.\n해석: In case of heavy rain, the market will close for the night.은 「비가 많이 오면 시장은 그날 밤 문을 닫습니다.」라는 뜻이다.\n오답: 1번: 「~ 때문에」라는 뜻이며 아직 비가 올지 모르는 때의 말로 맞지 않는다. 2번: 「~ 대신에」라는 뜻이다. 3번: 「~에도 불구하고」라는 뜻이므로 비가 와도 닫는다는 이상한 말이 된다.\n핵심 표현: in case of 「~이 있을 경우에」, in spite of 「~에도 불구하고」",
+   "ref_url": ""
+  },
+  {
+   "q": "다음 글의 내용과 일치하는 것은?\n\nFairbrook Senior Ride Program\n\nResidents aged 70 or over can call us for a ride to a clinic, a pharmacy, or the town hall. Rides are free, but you need to register once before your first trip. You can register by phone or at the town hall front desk.\n\nPlease book at least one day ahead. Drivers can help you to the door, but they cannot go inside with you. If you need someone to stay with you, one companion of any age may ride along at no cost.\n\nRides run on weekdays from 9 a.m. to 4 p.m. We do not offer rides for shopping.",
+   "choices": [
+    "차를 탈 때마다 먼저 등록해야 한다",
+    "함께 타는 사람은 70세가 안 되어도 된다",
+    "필요하면 그날 바로 예약하여 탈 수 있다",
+    "운전자가 병원 안까지 함께 들어간다"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 '함께 타는 사람은 70세가 안 되어도 된다'이다.\none companion of any age라고 했으므로 함께 타는 사람의 나이는 따지지 않는다.\n해석: 70세 이상 주민은 병원, 약국, 읍사무소에 갈 때 전화로 차를 부를 수 있다. 요금은 없지만 처음 타기 전에 한 번 등록해야 한다. 등록은 전화나 읍사무소 안내 창구에서 한다. 적어도 하루 전에 예약한다. 운전자는 문 앞까지 도와줄 수 있지만 안까지 함께 들어갈 수는 없다. 곁에 있어 줄 사람이 필요하면 나이와 관계없이 한 명이 돈을 내지 않고 함께 탈 수 있다. 차는 평일 오전 9시부터 오후 4시까지 다니며, 장을 보러 가는 데에는 쓸 수 없다.\n오답: 1번: 처음 타기 전에 한 번만 등록하면 된다. 3번: 적어도 하루 전에 예약하라고 했다. 4번: 운전자는 안까지 함께 들어갈 수 없다고 했다.\n핵심 표현: companion 「함께 가는 사람」, at no cost 「돈을 내지 않고」",
+   "ref_url": ""
+  },
+  {
+   "q": "다음 글에서 추론할 수 있는 것으로 가장 적절한 것은?\n\nA hardware store in Fairbrook put a small bell on its counter with a note: \"Ring if you need help.\" On the first day, hardly anyone rang it, though several people stood at the shelves looking lost. The next morning the owner changed the note. It now read, \"Ring the bell. We like being asked.\" By the end of the week, the bell was ringing every few minutes. The shelves, the prices, and the number of workers were the same as before.",
+   "choices": [
+    "첫날 손님들은 종이 있는 줄 몰라서 누르지 못했다",
+    "쪽지를 바꾼 뒤에 물건의 값을 내려 손님이 늘었다",
+    "첫날 손님들은 도움이 필요해도 부탁하기를 망설였다",
+    "쪽지를 바꾼 뒤에 직원이 늘어 더 빨리 도와주었다"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 '첫날 손님들은 도움이 필요해도 부탁하기를 망설였다'이다.\n첫날에는 헤매는 손님이 여럿 있었는데도 종을 누르지 않았다. 바꾼 것은 물어도 반긴다는 쪽지뿐인데 종이 울리기 시작했으므로, 그전에는 부탁하기를 망설였다고 볼 수 있다.\n해석: 페어브룩의 한 철물점이 계산대에 작은 종과 「도움이 필요하면 누르십시오」라는 쪽지를 두었다. 첫날 몇 사람이 선반 앞에서 헤매고 있었지만 종을 누른 사람은 거의 없었다. 다음 날 아침 주인은 쪽지를 「종을 누르십시오. 저희는 질문을 반깁니다.」로 바꾸었다. 그 주가 끝날 무렵 종은 몇 분마다 울렸다. 선반과 값, 직원 수는 전과 같았다.\n오답: 1번: 쪽지의 말만 바꾸었고 종을 더 눈에 띄게 했다는 내용은 없다. 2번: 값은 전과 같다고 했고 손님이 늘었다는 말은 없다. 4번: 직원 수는 전과 같다고 했다.\n핵심 표현: hardly anyone 「거의 아무도 ~않다」, look lost 「헤매는 듯 보이다」",
+   "ref_url": ""
+  },
+  {
+   "q": "다음 글에 드러난 Nina의 심경 변화로 가장 적절한 것은?\n\nNina checked the clock again. The guest speaker should have arrived at two, and it was already ten to three. Forty people were waiting behind the door, and his phone was off. She walked up and down the hall, trying to think of something to tell them. Then the elevator opened, and a man with wet hair hurried out, holding a bag of slides above his head. \"The bridge was closed,\" he said. \"I ran.\" Nina let out a long breath, and for the first time that afternoon she smiled.",
+   "choices": [
+    "bored → surprised",
+    "anxious → relieved",
+    "hopeful → disappointed",
+    "proud → embarrassed"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'anxious → relieved'이다.\n강연자가 오지 않고 연락도 되지 않아 복도를 오가며 애태우다가, 강연자가 도착하자 길게 숨을 내쉬고 미소를 지었다.\n해석: 니나는 다시 시계를 보았다. 초청 강연자는 두 시에 왔어야 하는데 벌써 세 시 10분 전이었다. 문 뒤에서 마흔 명이 기다렸고 그의 전화기는 꺼져 있었다. 니나는 그들에게 할 말을 생각해 내려 애쓰며 복도를 오갔다. 그때 승강기가 열리고 머리가 젖은 남자가 슬라이드 가방을 머리 위로 들고 급히 나왔다. 「다리가 막혀서 뛰어왔습니다.」 니나는 길게 숨을 내쉬었고 그날 오후 처음으로 미소를 지었다.\n오답: 1번: 지루해한 것이 아니라 할 말을 찾으며 애태웠다. 3번: 기다리던 사람이 왔고 미소를 지었으므로 실망한 것이 아니다. 4번: 자랑스러워하거나 부끄러워하는 모습은 나오지 않는다.\n핵심 표현: let out a breath 「숨을 내쉬다」, anxious 「불안한」, relieved 「안도한」",
+   "ref_url": ""
+  },
+  {
+   "q": "(1)~(4)의 he 가운데 가리키는 대상이 나머지와 다른 것은?\n\nMr. Adler showed his young neighbor Luis how to repair a bicycle. For the first few weeks, Luis only watched. Then Mr. Adler handed him the tools and sat down on a box. When a bolt would not move, (1) he looked up for help, but no answer came. So (2) he tried again, this time turning the bolt the other way, and it came free. Without a word, the old man nodded, and (3) he went back to his tea. Years later, in the shop that (4) he opened on the same street, Luis still keeps that wooden box.",
+   "choices": [
+    "(1)",
+    "(2)",
+    "(3)",
+    "(4)"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 '(3)'이다.\n(1)과 (2)는 연장을 받아 나사를 돌리던 루이스이고, (4)는 가게를 연 루이스이다. (3)은 고개를 끄덕인 the old man, 곧 애들러를 가리킨다.\n해석: 애들러는 젊은 이웃 루이스에게 자전거 고치는 법을 보여 주었다. 처음 몇 주 동안 루이스는 보기만 했다. 그 뒤 애들러는 연장을 건네고 상자에 앉았다. 나사가 움직이지 않자 (1) 그는 도움을 바라며 고개를 들었지만 답은 없었다. 그래서 (2) 그는 나사를 반대쪽으로 돌려 보았고 나사가 풀렸다. 노인은 말없이 고개를 끄덕였고 (3) 그는 다시 차를 마셨다. 여러 해가 지난 뒤, 같은 거리에 (4) 그가 연 가게에 루이스는 아직도 그 나무 상자를 두고 있다.\n오답: 1번: 나사가 움직이지 않아 도움을 바라며 고개를 든 사람은 루이스이다. 2번: 나사를 반대쪽으로 돌려 푼 사람은 루이스이다. 4번: 그 가게에 상자를 둔 사람이 루이스이므로 가게를 연 사람도 루이스이다.\n핵심 표현: hand A B 「A에게 B를 건네다」, come free 「풀리다」",
+   "ref_url": ""
+  },
+  {
+   "q": "다음 글의 내용을 한 문장으로 요약할 때, (A)와 (B)에 들어갈 말로 가장 적절한 것은?\n\nA town library wanted to know which books its readers loved most. It first counted how many times each book had been borrowed. Cookbooks came out on top. Then a worker looked at how long people kept the books. Most cookbooks came back within three days, while a set of old sea stories was kept until the last possible day and was often renewed. Borrowing numbers had shown which books people picked up, but not which ones they stayed with.\n\n[요약] The number of times a book is borrowed tells us what readers ____(A)____, but how long they keep it may tell us more about what they ____(B)____.",
+   "choices": [
+    "(A) return / (B) forget",
+    "(A) choose / (B) forget",
+    "(A) return / (B) enjoy",
+    "(A) choose / (B) enjoy"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 '(A) choose / (B) enjoy'이다.\n빌린 횟수는 사람들이 집어 든 책을, 가지고 있는 기간은 오래 곁에 둔 책을 보여 주었다. 그러므로 (A)에는 고른다는 말이, (B)에는 즐긴다는 말이 온다.\n해석: 한 도서관이 독자가 가장 좋아하는 책을 알아보려 했다. 빌린 횟수를 세니 요리책이 가장 많았다. 그러나 가지고 있는 기간을 보니 요리책은 거의 사흘 안에 돌아왔고, 오래된 바다 이야기 책들은 마지막 날까지 가지고 있거나 기간을 늘린 일이 많았다. 빌린 횟수는 사람들이 어떤 책을 집어 드는지를 보여 주었지만 어떤 책을 오래 곁에 두는지는 보여 주지 못했다.\n오답: 1번: 빌린 횟수는 집어 든 책을 보여 주고, 오래 가지고 있는 기간은 즐긴 책을 보여 준다. 2번: 오래 가지고 있고 기간까지 늘린 책을 잊은 책이라고 할 수 없다. 3번: 빌린 횟수가 보여 주는 것은 돌려준 책이 아니라 집어 든 책이다.\n핵심 표현: pick up 「집어 들다」, renew 「기간을 늘리다」",
+   "ref_url": ""
+  },
+  {
+   "q": "다음 글에서 글쓴이가 주장하는 바로 가장 적절한 것은?\n\nTowns like to celebrate the opening of a new playground. There are ribbons, speeches, and photographs. Nobody cuts a ribbon when a broken swing is fixed. So money flows to new things, and the old ones slowly fall apart. I would like to see this turned around. Before a council votes for anything new, it should first set aside the money to look after it for the next ten years. If that money cannot be found, the new thing should wait.",
+   "choices": [
+    "의회는 앞으로 10년 동안 새 시설을 짓지 말아야 한다",
+    "새 시설을 짓기 전에 돌볼 돈부터 마련해야 한다",
+    "새 시설을 여는 행사는 더 크게 열어야 한다",
+    "낡은 놀이터는 고치지 말고 새로 지어야 한다"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 '새 시설을 짓기 전에 돌볼 돈부터 마련해야 한다'이다.\n글쓴이는 의회가 새것에 찬성하기 전에 앞으로 10년 동안 돌볼 돈을 먼저 떼어 두어야 하며, 그 돈이 없으면 새것을 미루어야 한다고 말한다.\n해석: 마을은 새 놀이터를 여는 것을 축하하기 좋아한다. 리본과 연설과 사진이 있다. 부서진 그네를 고쳤다고 리본을 자르는 사람은 없다. 그래서 돈은 새것으로 흘러가고 오래된 것은 천천히 망가진다. 나는 이것이 바뀌기를 바란다. 의회는 새것에 표를 던지기 전에 앞으로 10년 동안 그것을 돌볼 돈을 먼저 떼어 두어야 한다. 그 돈을 마련할 수 없다면 새것은 기다려야 한다.\n오답: 1번: 돌볼 돈을 마련하면 새것을 지을 수 있다고 본다. 3번: 여는 행사를 더 크게 하자는 말은 없다. 4번: 돌볼 돈 없이 새것을 짓는 일을 말리는 글이다.\n핵심 표현: set aside 「떼어 두다」, fall apart 「망가지다」",
+   "ref_url": ""
+  },
+  {
+   "q": "밑줄 친 (A)와 (B)에 들어갈 말로 가장 적절한 것은?\n\nGlass and plastic bottles can both be used again, but each has its weak point. Glass keeps its shape and taste for years. ____(A)____, it is heavy, so moving it takes more fuel. Plastic is light and easy to carry. It scratches easily, though, and the scratches are hard to clean. ____(B)____, a café that wants to reuse its bottles has to think about how far they will travel and how often they will be washed.",
+   "choices": [
+    "(A) Similarly / (B) Therefore",
+    "(A) However / (B) Therefore",
+    "(A) However / (B) For example",
+    "(A) Similarly / (B) For example"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 '(A) However / (B) Therefore'이다.\n(A)의 앞은 유리의 좋은 점이고 뒤는 무겁다는 나쁜 점이므로 However가 온다. (B)의 뒤는 앞에서 말한 두 재료의 약점에서 나온 결론이므로 Therefore가 온다.\n해석: 유리병과 플라스틱병은 모두 다시 쓸 수 있지만 저마다 약점이 있다. 유리는 여러 해 동안 모양과 맛을 지킨다. 그러나 무거워서 옮기는 데 연료가 더 든다. 플라스틱은 가볍고 나르기 쉽다. 하지만 잘 긁히고 긁힌 자국은 닦기 어렵다. 그러므로 병을 다시 쓰려는 카페는 병이 얼마나 멀리 가고 몇 번이나 씻기는지를 생각해야 한다.\n오답: 1번: (A)의 앞뒤는 비슷한 내용이 아니라 좋은 점과 나쁜 점이다. 3번: (B)의 뒤는 앞말의 예가 아니라 앞말에서 나온 결론이다. 4번: (A)의 앞뒤는 반대되는 내용이고 (B)의 뒤는 결론이다.\n핵심 표현: weak point 「약점」, scratch 「긁히다」",
+   "ref_url": ""
+  },
+  {
+   "q": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?\n\nA bus driver in Fairbrook greets each passenger by looking at the person first and the card second. It adds less than a second to each stop. New drivers sometimes ask her whether the greeting slows the bus down. She tells them to watch what happens at the back door. Passengers who have been greeted, she says, are more likely to move along, hold the door for others, and make room for the next person. In her view, the second she gives at the front ______.",
+   "choices": [
+    "comes back to her at the other end of the bus",
+    "matters only when the bus is nearly empty",
+    "is the reason her bus is always late",
+    "should be given to the drivers of other buses"
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'comes back to her at the other end of the bus'이다.\n앞문에서 1초를 더 쓰지만, 인사를 받은 승객이 안으로 들어가고 문을 잡아 주고 자리를 내주어 시간이 줄어든다고 했다. 그러므로 앞에서 쓴 시간이 뒤에서 돌아온다는 말이 온다.\n해석: 페어브룩의 한 버스 기사는 카드보다 사람을 먼저 보며 승객에게 인사한다. 정류장마다 1초가 채 더 들지 않는다. 새 기사들이 인사 때문에 버스가 늦어지는지 물으면 그는 뒷문에서 일어나는 일을 보라고 한다. 인사를 받은 승객은 안으로 들어가고, 남을 위해 문을 잡아 주고, 다음 사람에게 자리를 내주는 일이 더 많다고 한다. 그가 보기에 앞에서 쓴 1초는 버스의 다른 쪽 끝에서 돌아온다.\n오답: 2번: 버스가 비었을 때에만 중요하다는 말은 없고 자리를 내주는 승객의 이야기와도 맞지 않는다. 3번: 인사 때문에 늦는다는 뜻이 되어 기사의 생각과 반대이다. 4번: 다른 버스의 기사에게 시간을 준다는 말은 글과 이어지지 않는다.\n핵심 표현: be likely to do 「~할 가능성이 크다」, make room for 「~에게 자리를 내주다」",
+   "ref_url": ""
+  },
+  {
+   "q": "밑줄 친 빈칸에 들어갈 말로 가장 적절한 것은?\n\nWhen people move to a new office, they usually unpack everything on the first day. One team in Fairbrook tried something different. They left their boxes closed and opened one only when they needed something from it. After two months, eleven of their thirty boxes were still taped shut. Nobody could say what was inside. The team did not open them to find out. They had already learned the most important fact about the contents: ______.",
+   "choices": [
+    "they had cost a lot of money",
+    "no one had missed them",
+    "they belonged to another team",
+    "someone had packed them badly"
+   ],
+   "answer": 1,
+   "explain": "정답은 2번 'no one had missed them'이다.\n두 달 동안 필요할 때에만 상자를 열었는데 열한 개는 그대로였다. 안에 든 것을 찾은 사람이 없었다는 것이 그 물건에 관하여 알게 된 가장 중요한 사실이다.\n해석: 사람들은 새 사무실로 옮기면 첫날에 모두 풀어놓는다. 페어브룩의 한 팀은 다르게 해 보았다. 상자를 닫아 두고 필요한 것이 있을 때에만 열었다. 두 달 뒤 서른 상자 가운데 열한 개는 여전히 테이프가 붙어 있었다. 안에 무엇이 있는지 말할 수 있는 사람은 없었다. 팀은 알아보려고 열지 않았다. 그 물건에 관한 가장 중요한 사실을 이미 알았기 때문이다. 아무도 그것을 아쉬워하지 않았다는 것이다.\n오답: 1번: 상자에 든 것의 값은 나오지 않고 안에 무엇이 있는지도 모른다고 했다. 3번: 다른 팀의 물건이라는 말은 없고 자기 팀의 상자라고 했다. 4번: 짐을 잘못 쌌다는 말은 없다.\n핵심 표현: unpack 「짐을 풀다」, miss 「없어서 아쉬워하다」",
+   "ref_url": ""
+  },
+  {
+   "q": "주어진 문장 다음에 이어질 글의 순서로 가장 적절한 것은?\n\nThe Fairbrook Hotel kept losing its umbrellas.\n\n(A) Within a month, umbrellas with the hotel's name could be seen all over town, and some new guests said that was how they had first heard of it.\n(B) It lent them to guests on rainy days, and about one in three never came back.\n(C) The manager first thought of asking for a deposit, but then she had another idea: she printed the hotel's name on each one in large letters.",
+   "choices": [
+    "(B) - (A) - (C)",
+    "(A) - (B) - (C)",
+    "(C) - (B) - (A)",
+    "(B) - (C) - (A)"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 '(B) - (C) - (A)'이다.\n(B)의 It과 them은 주어진 문장의 호텔과 우산을 받아 우산을 잃게 된 사정을 말한다. (C)는 그 문제를 두고 관리자가 떠올린 방법이고, (A)는 이름을 크게 찍은 뒤에 생긴 일이다.\n해석: 페어브룩 호텔은 우산을 자꾸 잃어버렸다. (B) 비 오는 날 손님에게 빌려주었는데 셋 가운데 하나쯤은 돌아오지 않았다. (C) 관리자는 처음에 돈을 맡아 두려 했지만 다른 생각이 떠올랐다. 우산마다 호텔 이름을 큰 글씨로 찍은 것이다. (A) 한 달이 안 되어 호텔 이름이 적힌 우산을 마을 곳곳에서 볼 수 있었고, 새 손님 몇몇은 그것으로 호텔을 처음 알았다고 했다.\n오답: 1번: (A)의 이름이 적힌 우산보다 이름을 찍었다는 (C)가 먼저 와야 한다. 2번: (A)에는 호텔 이름이 적힌 우산이 나오는데 이름을 찍은 일은 (C)에서 처음 나온다. 3번: (C)의 방법은 우산이 돌아오지 않는다는 (B)의 사정이 나온 뒤에 와야 한다.\n핵심 표현: deposit 「맡기는 돈」, hear of 「~에 관하여 듣다」",
+   "ref_url": ""
+  },
+  {
+   "q": "주어진 문장이 들어갈 위치로 가장 적절한 것은?\n\nIn the second group, however, each person was given one small part to check.\n\nA publisher asked two groups to look for mistakes in the same thirty-page guidebook. ( 1 ) In the first group, everyone read the whole book from beginning to end. ( 2 ) They found many mistakes in the early pages but almost none in the last ten. ( 3 ) They found mistakes in every part, and they finished sooner. ( 4 ) The publisher now divides every book before it is checked.",
+   "choices": [
+    "( 1 )",
+    "( 2 )",
+    "( 3 )",
+    "( 4 )"
+   ],
+   "answer": 2,
+   "explain": "정답은 3번 '( 3 )'이다.\n주어진 문장은 however로 첫 모둠과 다른 둘째 모둠의 방법을 말한다. ( 3 )의 앞은 첫 모둠의 결과이고, 뒤는 모든 부분에서 잘못을 찾았다는 둘째 모둠의 결과이다.\n해석: 한 출판사가 두 모둠에게 같은 30쪽짜리 안내서에서 잘못을 찾게 했다. 첫 모둠에서는 모두가 처음부터 끝까지 책 전체를 읽었다. 그들은 앞쪽에서는 잘못을 많이 찾았지만 마지막 열 쪽에서는 거의 찾지 못했다. 그러나 둘째 모둠에서는 저마다 작은 부분 하나씩을 맡아 살폈다. 그들은 모든 부분에서 잘못을 찾았고 더 빨리 끝냈다. 이제 그 출판사는 살피기 전에 책을 나눈다.\n오답: 1번: 첫 모둠이 나오기 전이므로 however로 견줄 말이 없다. 2번: 뒤의 결과는 책 전체를 읽은 첫 모둠의 것이므로 사이에 둘째 모둠이 끼어들 수 없다. 4번: 둘째 모둠의 결과가 나온 뒤이므로 그 방법을 소개하기에 늦다.\n핵심 표현: from beginning to end 「처음부터 끝까지」, divide 「나누다」",
+   "ref_url": ""
+  },
+  {
+   "q": "다음 글의 제목으로 가장 적절한 것은?\n\nA dentist in Fairbrook used to call patients the day before a visit to remind them. About one in ten still failed to come. Last spring the office tried a small change. At the end of each visit, the patient, not the clerk, wrote the next date on the card. The reminder calls went on as before. Over the next six months, the number of missed visits fell by half. People seem to treat a date differently when it is in their own handwriting.",
+   "choices": [
+    "The Rising Cost of Missed Visits",
+    "How to Choose a Dentist You Can Trust",
+    "Why Patients Dislike Reminder Calls",
+    "Write It Yourself, and You Will Show Up"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 'Write It Yourself, and You Will Show Up'이다.\n다음 날짜를 환자가 손수 적게 하자 오지 않는 사람이 절반으로 줄었다는 것이 글의 핵심이다.\n해석: 페어브룩의 한 치과는 예약 전날 환자에게 전화로 알려 주었다. 그래도 열 명 가운데 한 명쯤은 오지 않았다. 지난봄 치과는 작은 변화를 시도했다. 진료가 끝날 때 직원이 아니라 환자가 다음 날짜를 카드에 적게 했다. 알림 전화는 전과 같이 했다. 그 뒤 여섯 달 동안 오지 않는 일이 절반으로 줄었다. 사람들은 자기 손으로 적은 날짜를 다르게 대하는 듯하다.\n오답: 1번: 오지 않아서 드는 돈은 나오지 않고, 그런 일은 오히려 줄었다. 2번: 믿을 만한 치과를 고르는 방법은 나오지 않는다. 3번: 환자가 알림 전화를 싫어한다는 말은 없다.\n핵심 표현: show up 「나타나다, 오다」, by half 「절반만큼」",
+   "ref_url": ""
+  },
+  {
+   "q": "다음 글의 마지막 문장에 있는 we were painting the lid가 뜻하는 바로 가장 적절한 것은?\n\nOur office got many complaints about slow replies. We answered by making the replies prettier. We chose a friendlier greeting, a cleaner layout, and a new logo. The complaints kept coming. Finally someone followed a single letter through the building and found that it sat in a tray for nine days before anybody opened it. We moved the tray to the front desk, and the replies began to go out in two days. Looking back, I can see that the pot was cracked and we were painting the lid.",
+   "choices": [
+    "불만을 듣고도 아무 일도 하지 않고 있었다",
+    "답장을 너무 빨리 보내려고 서두르고 있었다",
+    "낡은 물건을 버리지 않고 아껴 쓰고 있었다",
+    "겉모습만 손보고 진짜 문제는 그대로 두고 있었다"
+   ],
+   "answer": 3,
+   "explain": "정답은 4번 '겉모습만 손보고 진짜 문제는 그대로 두고 있었다'이다.\n답장이 늦는 것이 문제인데 인사말과 모양, 로고만 바꾸었다. 금이 간 냄비는 편지가 아흐레 동안 쌓여 있던 진짜 문제를, 뚜껑을 칠하는 일은 겉모습만 꾸민 일을 빗댄 말이다.\n해석: 우리 사무실은 답장이 늦다는 불만을 많이 받았다. 우리는 답장을 더 예쁘게 만드는 것으로 답했다. 더 다정한 인사말과 깔끔한 모양, 새 로고를 골랐다. 불만은 이어졌다. 마침내 누군가 편지 한 통을 따라가 보니, 아무도 열지 않은 채 아흐레 동안 상자에 놓여 있었다. 우리는 상자를 안내 창구로 옮겼고 답장은 이틀 만에 나가기 시작했다. 돌아보니 냄비에 금이 갔는데 우리는 뚜껑을 칠하고 있었다.\n오답: 1번: 인사말과 모양, 로고를 바꾸는 일을 했다. 2번: 답장이 늦은 것이 문제였고 서둘렀다는 말은 없다. 3번: 냄비와 뚜껑은 빗댄 말이며 물건을 아껴 쓴 이야기는 나오지 않는다.\n핵심 표현: look back 「돌아보다」, layout 「짜임, 배치」",
+   "ref_url": ""
+  },
+  {
+   "q": "다음 문의에 대한 답장으로 가장 적절한 것은?\n\nHello,\nI booked the small meeting room for Thursday at 10 a.m. Two more people have decided to join us, so there will be nine of us now. I know the small room seats six. Is there a larger room free at the same time? We cannot change the time because one guest has a train at noon.\nRegards, Priya Shah",
+   "choices": [
+    "The large room is free on Thursday at 10 a.m., so I have moved your booking there. It seats twelve.",
+    "The garden room is free on Thursday at 10 a.m., so I have moved your booking there. It seats eight.",
+    "The large room is free on Thursday at 3 p.m., so I have moved your booking there. It seats twelve.",
+    "The small room is still yours on Thursday at 10 a.m. Please remember that it seats only six people."
+   ],
+   "answer": 0,
+   "explain": "정답은 1번 'The large room is free on Thursday at 10 a.m., so I have moved your booking there. It seats twelve.'이다.\n아홉 명이 들어갈 더 큰 방이 같은 시각에 비어 있는지 물었고 시각은 바꿀 수 없다고 했다. 목요일 오전 10시에 열두 명이 앉는 방으로 옮겨 주었다는 답이 물음에 맞는다.\n해석: 목요일 오전 10시에 작은 회의실을 예약했습니다. 두 사람이 더 오기로 해서 이제 아홉 명입니다. 작은 방에는 여섯 명이 앉는 것으로 압니다. 같은 시각에 비어 있는 더 큰 방이 있습니까? 손님 한 분이 정오에 기차를 타야 해서 시각은 바꿀 수 없습니다.\n오답: 2번: 여덟 명이 앉는 방에는 아홉 명이 들어갈 수 없다. 3번: 시각을 바꿀 수 없다고 했는데 오후 3시로 옮겼다. 4번: 아홉 명이 들어갈 더 큰 방을 물었는데 작은 방을 그대로 쓰라고 했다.\n핵심 표현: seat 「~명이 앉을 수 있다」, booking 「예약」",
    "ref_url": ""
   }
  ]

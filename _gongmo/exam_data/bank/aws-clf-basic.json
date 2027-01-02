@@ -282,7 +282,7 @@
     "Amazon Connect"
    ],
    "answer": 1,
-   "explain": "정답은 2번 AWS Snow Family이다.\n① Snow Family는 Snowcone, Snowball, Snowmobile 같은 물리 장치로 대용량 데이터를 오프라인으로 옮기고 엣지 컴퓨팅도 지원한다.\n② 문제의 '페타바이트 규모를 네트워크 대신 물리 장치로'가 Snow Family이다.\n③ 오답: 1번 Kinesis는 실시간 스트리밍 데이터를 처리한다. 3번 Glue는 데이터를 추출·변환·적재(ETL)하는 서비스이다. 4번 Connect는 클라우드 콘택트 센터 서비스이다.\n④ 함정: 네트워크로 옮기는 데 오래 걸리는 대용량이 단서이다.",
+   "explain": "정답은 2번 AWS Snow Family이다.\n① Snow Family는 Snowball 같은 물리 장치로 대용량 데이터를 오프라인으로 옮기고 엣지 컴퓨팅도 지원한다. Snowcone은 주문이 끝났고, Snowball Edge는 2025년 11월 7일부터 기존 고객만 쓸 수 있다.\n② 문제의 '페타바이트 규모를 네트워크 대신 물리 장치로'가 Snow Family이다.\n③ 오답: 1번 Kinesis는 실시간 스트리밍 데이터를 처리한다. 3번 Glue는 데이터를 추출·변환·적재(ETL)하는 서비스이다. 4번 Connect는 클라우드 콘택트 센터 서비스이다.\n④ 함정: 네트워크로 옮기는 데 오래 걸리는 대용량이 단서이다.",
    "ref_url": "https://docs.aws.amazon.com/snowball/latest/developer-guide/whatissnowball.html"
   }
  ]
