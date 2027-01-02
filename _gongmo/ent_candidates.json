@@ -1,6 +1,6 @@
 {
- "at": "2027-01-02 16:30",
- "nitems": 511,
+ "at": "2027-01-02 17:30",
+ "nitems": 513,
  "cands": [
   {
    "kw": "새해",
@@ -16,7 +16,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 44,
+   "n": 43,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -53,7 +53,7 @@
     "한국경제",
     "헤럴드경제"
    ],
-   "n": 12,
+   "n": 11,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -125,12 +125,17 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 26,
+   "n": 28,
    "headlines": [
     {
      "src": "연합뉴스",
      "title": "박보영·공명 연상연하 커플 탄생…\"조심스럽게 알아가는 단계\"",
      "link": "https://www.yna.co.kr/view/AKR20270102043000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "박보영♥공명 공식 커플 됐다…“응원하며 알아가는 친구 생겼다”",
+     "link": "https://sports.donga.com/ent/article/all/20270102/135305353/1"
     },
     {
      "src": "동아일보",
@@ -141,27 +146,92 @@
      "src": "동아일보",
      "title": "박보영♥공명 열애 인정 “서로 호감, 조심스럽게 알아가는 단계” [공식]",
      "link": "https://sports.donga.com/ent/article/all/20270102/135305181/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "박보영♥공명 디스패치 열애설 떴다…소속사 입장 확인 중",
-     "link": "https://sports.donga.com/ent/article/all/20270102/135305178/1"
     }
    ]
   },
   {
-   "kw": "기부",
+   "kw": "복귀",
    "nsrc": 7,
    "srcs": [
     "SBS",
     "뉴시스",
     "동아일보",
+    "세계일보",
     "연합뉴스",
     "조선일보",
+    "한겨레"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "노현정, 약 20년 만 방송 복귀…KBS '옥탑방의 문제아들' 출연",
+     "link": "https://www.yna.co.kr/view/AKR20270102036900005"
+    },
+    {
+     "src": "연합뉴스",
+     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
+     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
+    },
+    {
+     "src": "동아일보",
+     "title": "노현정, 현대家 며느리 된 지 20년…친정 KBS로 방송 복귀",
+     "link": "https://sports.donga.com/ent/article/all/20270102/135304857/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "노현정 전 아나운서 20년 만에 방송 복귀…KBS ‘옥탑방의 문제아들’ 출연",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294734.html"
+    }
+   ]
+  },
+  {
+   "kw": "공명",
+   "nsrc": 6,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 25,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박보영·공명 연상연하 커플 탄생…\"조심스럽게 알아가는 단계\"",
+     "link": "https://www.yna.co.kr/view/AKR20270102043000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "박보영♥공명 공식 커플 됐다…“응원하며 알아가는 친구 생겼다”",
+     "link": "https://sports.donga.com/ent/article/all/20270102/135305353/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "박보영♥공명, 열애 인정…“선후배로 지내다 호감, 알아가는 단계”[공식]",
+     "link": "https://sports.donga.com/ent/article/all/20270102/135305191/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "박보영♥공명 열애 인정 “서로 호감, 조심스럽게 알아가는 단계” [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20270102/135305181/1"
+    }
+   ]
+  },
+  {
+   "kw": "기부",
+   "nsrc": 6,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "동아일보",
+    "연합뉴스",
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 19,
+   "n": 17,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -182,41 +252,6 @@
      "src": "연합뉴스",
      "title": "개그맨 임우일, 결식아동 위해 지파운데이션에 1천만원 기부",
      "link": "https://www.yna.co.kr/view/AKR20261231056600371"
-    }
-   ]
-  },
-  {
-   "kw": "공명",
-   "nsrc": 6,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "세계일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 23,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박보영·공명 연상연하 커플 탄생…\"조심스럽게 알아가는 단계\"",
-     "link": "https://www.yna.co.kr/view/AKR20270102043000005"
-    },
-    {
-     "src": "동아일보",
-     "title": "박보영♥공명, 열애 인정…“선후배로 지내다 호감, 알아가는 단계”[공식]",
-     "link": "https://sports.donga.com/ent/article/all/20270102/135305191/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "박보영♥공명 열애 인정 “서로 호감, 조심스럽게 알아가는 단계” [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20270102/135305181/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "박보영♥공명 디스패치 열애설 떴다…소속사 입장 확인 중",
-     "link": "https://sports.donga.com/ent/article/all/20270102/135305178/1"
     }
    ]
   },
@@ -256,58 +291,18 @@
    ]
   },
   {
-   "kw": "복귀",
-   "nsrc": 6,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보",
-    "한겨레"
-   ],
-   "n": 9,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "노현정, 약 20년 만 방송 복귀…KBS '옥탑방의 문제아들' 출연",
-     "link": "https://www.yna.co.kr/view/AKR20270102036900005"
-    },
-    {
-     "src": "연합뉴스",
-     "title": "이소라, '정오의 희망곡' 새 DJ…17년 만에 MBC 라디오 복귀",
-     "link": "https://www.yna.co.kr/view/AKR20261229031800005"
-    },
-    {
-     "src": "동아일보",
-     "title": "노현정, 현대家 며느리 된 지 20년…친정 KBS로 방송 복귀",
-     "link": "https://sports.donga.com/ent/article/all/20270102/135304857/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "노현정 전 아나운서 20년 만에 방송 복귀…KBS ‘옥탑방의 문제아들’ 출연",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294734.html"
-    }
-   ]
-  },
-  {
-   "kw": "알아가는",
+   "kw": "열애",
    "nsrc": 6,
    "srcs": [
     "뉴시스",
     "동아일보",
     "세계일보",
-    "연합뉴스",
     "조선일보",
-    "한겨레"
+    "한겨레",
+    "헤럴드경제"
    ],
-   "n": 8,
+   "n": 15,
    "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "박보영·공명 연상연하 커플 탄생…\"조심스럽게 알아가는 단계\"",
-     "link": "https://www.yna.co.kr/view/AKR20270102043000005"
-    },
     {
      "src": "동아일보",
      "title": "박보영♥공명, 열애 인정…“선후배로 지내다 호감, 알아가는 단계”[공식]",
@@ -322,6 +317,46 @@
      "src": "한겨레",
      "title": "배우 박보영·공명 열애 인정…“서로 조심스럽게 알아가는 단계”",
      "link": "https://www.hani.co.kr/arti/culture/culture_general/1294738.html"
+    },
+    {
+     "src": "세계일보",
+     "title": "박보영·공명 열애 인정…“조심스럽게 알아가는 단계”",
+     "link": "https://www.segye.com/newsView/20270102504715"
+    }
+   ]
+  },
+  {
+   "kw": "알아가는",
+   "nsrc": 6,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 10,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박보영·공명 연상연하 커플 탄생…\"조심스럽게 알아가는 단계\"",
+     "link": "https://www.yna.co.kr/view/AKR20270102043000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "박보영♥공명 공식 커플 됐다…“응원하며 알아가는 친구 생겼다”",
+     "link": "https://sports.donga.com/ent/article/all/20270102/135305353/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "박보영♥공명, 열애 인정…“선후배로 지내다 호감, 알아가는 단계”[공식]",
+     "link": "https://sports.donga.com/ent/article/all/20270102/135305191/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "박보영♥공명 열애 인정 “서로 호감, 조심스럽게 알아가는 단계” [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20270102/135305181/1"
     }
    ]
   },
@@ -336,7 +371,7 @@
     "한겨레",
     "헤럴드경제"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -355,8 +390,43 @@
     },
     {
      "src": "세계일보",
-     "title": "박보영·공명 연상연하 커플 탄생…\"조심스럽게 알아가는 단계\"",
-     "link": "https://www.segye.com/newsView/20270102504610"
+     "title": "박보영·공명 열애 인정…“조심스럽게 알아가는 단계”",
+     "link": "https://www.segye.com/newsView/20270102504715"
+    }
+   ]
+  },
+  {
+   "kw": "노현정",
+   "nsrc": 6,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "노현정, 약 20년 만 방송 복귀…KBS '옥탑방의 문제아들' 출연",
+     "link": "https://www.yna.co.kr/view/AKR20270102036900005"
+    },
+    {
+     "src": "동아일보",
+     "title": "노현정, 현대家 며느리 된 지 20년…친정 KBS로 방송 복귀",
+     "link": "https://sports.donga.com/ent/article/all/20270102/135304857/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "노현정 전 아나운서 20년 만에 방송 복귀…KBS ‘옥탑방의 문제아들’ 출연",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294734.html"
+    },
+    {
+     "src": "세계일보",
+     "title": "노현정 전 아나운서, 20년 만에 방송 복귀…‘옥탑방의 문제아들’ 출격",
+     "link": "https://www.segye.com/newsView/20270102504739"
     }
    ]
   },
@@ -395,40 +465,6 @@
    ]
   },
   {
-   "kw": "열애",
-   "nsrc": 5,
-   "srcs": [
-    "뉴시스",
-    "동아일보",
-    "조선일보",
-    "한겨레",
-    "헤럴드경제"
-   ],
-   "n": 13,
-   "headlines": [
-    {
-     "src": "동아일보",
-     "title": "박보영♥공명, 열애 인정…“선후배로 지내다 호감, 알아가는 단계”[공식]",
-     "link": "https://sports.donga.com/ent/article/all/20270102/135305191/1"
-    },
-    {
-     "src": "동아일보",
-     "title": "박보영♥공명 열애 인정 “서로 호감, 조심스럽게 알아가는 단계” [공식]",
-     "link": "https://sports.donga.com/ent/article/all/20270102/135305181/1"
-    },
-    {
-     "src": "한겨레",
-     "title": "배우 박보영·공명 열애 인정…“서로 조심스럽게 알아가는 단계”",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294738.html"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "37세 박보영, 데뷔 후 첫 공개 열애. 직접 입장 밝혔다…“서로 응원하며 조심스럽게 알아가고 있는 친구”",
-     "link": "https://biz.heraldcorp.com/article/10986258"
-    }
-   ]
-  },
-  {
    "kw": "공연",
    "nsrc": 5,
    "srcs": [
@@ -459,40 +495,6 @@
      "src": "연합뉴스",
      "title": "일본 재즈 피아니스트 히로미, 내년 5월 내한 공연",
      "link": "https://www.yna.co.kr/view/AKR20261229088300005"
-    }
-   ]
-  },
-  {
-   "kw": "소지섭",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "세계일보",
-    "연합뉴스",
-    "한국경제"
-   ],
-   "n": 10,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "소지섭, '김부장'으로 첫 SBS 연기대상…\"배우 인생의 정점\"",
-     "link": "https://www.yna.co.kr/view/AKR20270101003400005"
-    },
-    {
-     "src": "한국경제",
-     "title": "[포토+] 최대훈-소지섭-윤경호, '새해 복 많이 받으세양' (SBS 연기대상)",
-     "link": "https://www.hankyung.com/article/202612314372H"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 소지섭 '김부장의 볼하트'",
-     "link": "https://www.segye.com/newsView/20261231514905"
-    },
-    {
-     "src": "세계일보",
-     "title": "[포토] 최대훈-소지섭-윤경호 '완벽한 호흡'",
-     "link": "https://www.segye.com/newsView/20261231514895"
     }
    ]
   },
@@ -531,6 +533,40 @@
    ]
   },
   {
+   "kw": "커플",
+   "nsrc": 5,
+   "srcs": [
+    "뉴시스",
+    "동아일보",
+    "세계일보",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 9,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "박보영·공명 연상연하 커플 탄생…\"조심스럽게 알아가는 단계\"",
+     "link": "https://www.yna.co.kr/view/AKR20270102043000005"
+    },
+    {
+     "src": "동아일보",
+     "title": "박보영♥공명 공식 커플 됐다…“응원하며 알아가는 친구 생겼다”",
+     "link": "https://sports.donga.com/ent/article/all/20270102/135305353/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "2027년 새해 첫 열애설 박보영♥공명…‘4살 연상연하’ 커플 탄생",
+     "link": "https://sports.donga.com/ent/article/all/20270102/135305041/1"
+    },
+    {
+     "src": "세계일보",
+     "title": "박보영·공명 연상연하 커플 탄생…\"조심스럽게 알아가는 단계\"",
+     "link": "https://www.segye.com/newsView/20270102504610"
+    }
+   ]
+  },
+  {
    "kw": "맞아",
    "nsrc": 5,
    "srcs": [
@@ -565,36 +601,36 @@
    ]
   },
   {
-   "kw": "커플",
+   "kw": "소지섭",
    "nsrc": 5,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "동아일보",
     "세계일보",
     "연합뉴스",
-    "조선일보"
+    "한국경제"
    ],
-   "n": 8,
+   "n": 9,
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "박보영·공명 연상연하 커플 탄생…\"조심스럽게 알아가는 단계\"",
-     "link": "https://www.yna.co.kr/view/AKR20270102043000005"
+     "title": "소지섭, '김부장'으로 첫 SBS 연기대상…\"배우 인생의 정점\"",
+     "link": "https://www.yna.co.kr/view/AKR20270101003400005"
     },
     {
-     "src": "동아일보",
-     "title": "2027년 새해 첫 열애설 박보영♥공명…‘4살 연상연하’ 커플 탄생",
-     "link": "https://sports.donga.com/ent/article/all/20270102/135305041/1"
-    },
-    {
-     "src": "세계일보",
-     "title": "박보영·공명 연상연하 커플 탄생…\"조심스럽게 알아가는 단계\"",
-     "link": "https://www.segye.com/newsView/20270102504610"
+     "src": "한국경제",
+     "title": "[포토+] 최대훈-소지섭-윤경호, '새해 복 많이 받으세양' (SBS 연기대상)",
+     "link": "https://www.hankyung.com/article/202612314372H"
     },
     {
      "src": "세계일보",
-     "title": "박보영·공명, 새해 첫 커플 탄생…\"호감 갖고 알아가는 중\"",
-     "link": "https://www.segye.com/newsView/20270102504606"
+     "title": "[포토] 소지섭 '김부장의 볼하트'",
+     "link": "https://www.segye.com/newsView/20261231514905"
+    },
+    {
+     "src": "세계일보",
+     "title": "[포토] 최대훈-소지섭-윤경호 '완벽한 호흡'",
+     "link": "https://www.segye.com/newsView/20261231514895"
     }
    ]
   },
@@ -608,7 +644,7 @@
     "조선일보",
     "한겨레"
    ],
-   "n": 6,
+   "n": 7,
    "headlines": [
     {
      "src": "연합뉴스",
@@ -633,11 +669,11 @@
    ]
   },
   {
-   "kw": "노현정",
+   "kw": "아이유",
    "nsrc": 5,
    "srcs": [
+    "SBS",
     "뉴시스",
-    "동아일보",
     "연합뉴스",
     "조선일보",
     "한겨레"
@@ -646,57 +682,23 @@
    "headlines": [
     {
      "src": "연합뉴스",
-     "title": "노현정, 약 20년 만 방송 복귀…KBS '옥탑방의 문제아들' 출연",
-     "link": "https://www.yna.co.kr/view/AKR20270102036900005"
+     "title": "아이유, 사랑의달팽이 등 6곳에 3억원 기부…올해 누적 9억원",
+     "link": "https://www.yna.co.kr/view/AKR20261231104100005"
     },
     {
-     "src": "동아일보",
-     "title": "노현정, 현대家 며느리 된 지 20년…친정 KBS로 방송 복귀",
-     "link": "https://sports.donga.com/ent/article/all/20270102/135304857/1"
+     "src": "연합뉴스",
+     "title": "'새해 컴백' 아이유, 6년 만에 지상파 음악방송 출연",
+     "link": "https://www.yna.co.kr/view/AKR20261230178100005"
     },
     {
      "src": "한겨레",
-     "title": "노현정 전 아나운서 20년 만에 방송 복귀…KBS ‘옥탑방의 문제아들’ 출연",
-     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294734.html"
-    },
-    {
-     "src": "뉴시스",
-     "title": "'현대家 며느리' 노현정, 20년 만에 KBS 복귀…첫 예능은 '옥문아'",
-     "link": "https://www.newsis.com/view/NISX20270102_0003932505"
-    }
-   ]
-  },
-  {
-   "kw": "에스파",
-   "nsrc": 5,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스",
-    "조선일보"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "[가요소식] 에스파 윈터, 새해 첫날 생일 맞아 2억원 기부",
-     "link": "https://www.yna.co.kr/view/AKR20270101037400005"
-    },
-    {
-     "src": "동아일보",
-     "title": "‘군인 가족’ 에스파 윈터, 생일에 2억 기부…순직·부상 군인 지원",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301701/1"
+     "title": "아이유, 연말 맞아 3억원 기부…올해만 9억원 나눔",
+     "link": "https://www.hani.co.kr/arti/culture/music/1294506.html"
     },
     {
      "src": "SBS",
-     "title": "산타 복장 무대로 SNS 화제…에스파, 'LEMONADE'로 통산 8번째 밀리언셀러",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918197&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "에스파 윈터, 생일 맞아 2억원 기부…호국장학재단·삼성서울병원",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932182"
+     "title": "아이유, 연말 맞아 6곳에 총 3억 원 기부…올해만 9억 원 쾌척",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918263&plink=RSSLINK&cooper=RSSREADER"
     }
    ]
   },
@@ -895,6 +897,39 @@
      "src": "SBS",
      "title": "'동갑내기' 유재석·김원희 티키타카…'틈만나면', 2주 연속 시즌 최고 시청률",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915746&plink=RSSLINK&cooper=RSSREADER"
+    }
+   ]
+  },
+  {
+   "kw": "인정",
+   "nsrc": 4,
+   "srcs": [
+    "동아일보",
+    "세계일보",
+    "조선일보",
+    "한겨레"
+   ],
+   "n": 7,
+   "headlines": [
+    {
+     "src": "동아일보",
+     "title": "박보영♥공명, 열애 인정…“선후배로 지내다 호감, 알아가는 단계”[공식]",
+     "link": "https://sports.donga.com/ent/article/all/20270102/135305191/1"
+    },
+    {
+     "src": "동아일보",
+     "title": "박보영♥공명 열애 인정 “서로 호감, 조심스럽게 알아가는 단계” [공식]",
+     "link": "https://sports.donga.com/ent/article/all/20270102/135305181/1"
+    },
+    {
+     "src": "한겨레",
+     "title": "배우 박보영·공명 열애 인정…“서로 조심스럽게 알아가는 단계”",
+     "link": "https://www.hani.co.kr/arti/culture/culture_general/1294738.html"
+    },
+    {
+     "src": "세계일보",
+     "title": "박보영·공명 열애 인정…“조심스럽게 알아가는 단계”",
+     "link": "https://www.segye.com/newsView/20270102504715"
     }
    ]
   },
@@ -1196,6 +1231,39 @@
    ]
   },
   {
+   "kw": "사과",
+   "nsrc": 4,
+   "srcs": [
+    "SBS",
+    "뉴시스",
+    "연합뉴스",
+    "조선일보"
+   ],
+   "n": 5,
+   "headlines": [
+    {
+     "src": "연합뉴스",
+     "title": "배우 외모 혹평한 美 유명 소설가, '엄마의 반격'에 결국 사과",
+     "link": "https://www.yna.co.kr/view/AKR20261231052100009"
+    },
+    {
+     "src": "SBS",
+     "title": "이혜영, '40억 빚 대납' 표현 사과…BUT \"내 재산, 이상민 빚 갚는 데 쓰여\" 주장[전문]",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918353&plink=RSSLINK&cooper=RSSREADER"
+    },
+    {
+     "src": "뉴시스",
+     "title": "'대상' 김연경, 작전판 투척 사과…\"지도자 무게감 컸다\"",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932406"
+    },
+    {
+     "src": "뉴시스",
+     "title": "찰스엔터, 승헌쓰 논란에 사과 \"안일했다\"",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931982"
+    }
+   ]
+  },
+  {
    "kw": "유재석",
    "nsrc": 4,
    "srcs": [
@@ -1291,72 +1359,6 @@
      "src": "뉴시스",
      "title": "박보영♥공명, 새해 첫 커플 탄생…\"호감 갖고 알아가는 중\"",
      "link": "https://www.newsis.com/view/NISX20270102_0003932663"
-    }
-   ]
-  },
-  {
-   "kw": "연말",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "조선일보",
-    "한겨레",
-    "헤럴드경제"
-   ],
-   "n": 5,
-   "headlines": [
-    {
-     "src": "한겨레",
-     "title": "아이유, 연말 맞아 3억원 기부…올해만 9억원 나눔",
-     "link": "https://www.hani.co.kr/arti/culture/music/1294506.html"
-    },
-    {
-     "src": "헤럴드경제",
-     "title": "‘마흔살’ 된 지드래곤 수염 기른 모습이라니…이정재·장동건과 연말 파티",
-     "link": "https://biz.heraldcorp.com/article/10986155"
-    },
-    {
-     "src": "SBS",
-     "title": "아이유, 연말 맞아 6곳에 총 3억 원 기부…올해만 9억 원 쾌척",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918263&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "조선일보",
-     "title": "“그들만의 잔치, 그냥 그들끼리 하세요”..진정성 잃은 연말 시상식 '눈살' [Oh!쎈 초점]",
-     "link": "https://www.chosun.com/entertainments/broadcast/2027/01/02/GRTDANZSGA2DCMDGMIYTAMZRGI/"
-    }
-   ]
-  },
-  {
-   "kw": "류진",
-   "nsrc": 4,
-   "srcs": [
-    "SBS",
-    "뉴시스",
-    "동아일보",
-    "연합뉴스"
-   ],
-   "n": 4,
-   "headlines": [
-    {
-     "src": "연합뉴스",
-     "title": "있지 류진, 접촉사고로 무대인사 불참…\"크게 다치진 않아\"",
-     "link": "https://www.yna.co.kr/view/AKR20270101042600005"
-    },
-    {
-     "src": "동아일보",
-     "title": "[공식] ITZY 류진, 새해 첫날 교통사고…‘고딩형사’ 무대인사 불참",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135302446/1"
-    },
-    {
-     "src": "SBS",
-     "title": "일정 위해 이동하다 차량 접촉사고…있지 류진, 병원서 정밀 검사·치료 예정",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919596&plink=RSSLINK&cooper=RSSREADER"
-    },
-    {
-     "src": "뉴시스",
-     "title": "있지 류진, 새해 첫날 접촉사고…'고딩형사' 무대인사 불참",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932313"
     }
    ]
   }
